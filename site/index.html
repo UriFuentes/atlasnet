@@ -283,9 +283,13 @@ function buildPaths(){for(const f of S.countries){const p=new Path2D(),g=f.geome
  for(const poly of polys)for(const r of poly){r.forEach(([x,y],i)=>{if(x>180||x<-180)wrap=true;const [a,b]=px(x,y);i?p.lineTo(a,b):p.moveTo(a,b)});p.closePath()}
  f.path=p;f.wrap=wrap;f.polys=polys}}
 function each(x,f,fn){fn();if(f.wrap)for(const d of [MAP.W,-MAP.W]){x.save();x.translate(d,0);fn();x.restore()}}
-function buildBase(img){const c=document.createElement('canvas');c.width=MAP.W;c.height=MAP.H;const x=c.getContext('2d');x.drawImage(img,0,0,MAP.W,MAP.H);
- x.strokeStyle='rgba(255,255,255,.3)';x.lineWidth=1.1*MAP.W/4096;x.lineJoin='round';for(const f of S.countries)each(x,f,()=>x.stroke(f.path));MAP.base=c}
-function drawPolys(){const H=heat();S.heat=H;if(!MAP.base)return;const x=MAP.ctx,k=MAP.W/4096;x.drawImage(MAP.base,0,0);x.lineJoin='round';
+/* the surface image comes from map tiles (see HI below); this canvas is a transparent layer on top that holds the colours,
+   the polar caps the tiles don't reach (beyond ±85°) and, until the 1:10m border lines arrive, the 1:50m borders */
+function buildBase(img,strokes){MAP.img=img=img||MAP.img;const c=document.createElement('canvas');c.width=MAP.W;c.height=MAP.H;const x=c.getContext('2d');
+ if(HI.on){const cap=Math.ceil((90-HI.LAT+.6)/180*MAP.H),sh=img.height*cap/MAP.H;x.drawImage(img,0,0,img.width,sh,0,0,MAP.W,cap);x.drawImage(img,0,img.height-sh,img.width,sh,0,MAP.H-cap,MAP.W,cap)}
+ else x.drawImage(img,0,0,MAP.W,MAP.H);
+ if(strokes!==false){x.strokeStyle='rgba(255,255,255,.3)';x.lineWidth=1.1*MAP.W/4096;x.lineJoin='round';for(const f of S.countries)each(x,f,()=>x.stroke(f.path))}MAP.base=c}
+function drawPolys(){const H=heat();S.heat=H;if(!MAP.base)return;const x=MAP.ctx,k=MAP.W/4096;x.clearRect(0,0,MAP.W,MAP.H);x.drawImage(MAP.base,0,0);x.lineJoin='round';
  if(S.mode==='econ'){if(ECO)for(const f of S.countries){const n=f.properties.n,e=ECO.countries[n],v=e?IND[S.ind].g(e):null,c=indColor(S.ind,v);
    each(x,f,()=>{if(c){x.fillStyle=rgba(c,.62);x.fill(f.path,'evenodd');x.strokeStyle=rgba(c,.95);x.lineWidth=1.2*k;x.stroke(f.path)}
     if(n===S.country){x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
@@ -294,7 +298,66 @@ function drawPolys(){const H=heat();S.heat=H;if(!MAP.base)return;const x=MAP.ctx
   each(x,f,()=>{if(h){x.fillStyle=rgba(CATS[h.cat].c,.16+.36*i);x.fill(f.path,'evenodd');x.strokeStyle=rgba(CATS[h.cat].c,.6+.4*i);x.lineWidth=1.6*k;x.stroke(f.path)}
    if(n===S.country){x.fillStyle='rgba(255,255,255,.1)';x.fill(f.path,'evenodd');x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
  drawEl(x,k);if(MAP.tex)MAP.tex.needsUpdate=true}
-function attachTex(){let m;try{m=world.globeMaterial()}catch(e){}if(!m||!m.map||!m.map.image){setTimeout(attachTex,120);return}MAP.tex=m.map;MAP.tex.dispose();MAP.tex.image=MAP.cv;MAP.tex.needsUpdate=true}
+function attachTex(){let m;try{m=world.globeMaterial()}catch(e){}if(!m||!m.map||!m.map.image){setTimeout(attachTex,120);return}/* a new texture object: reusing the loaded one keeps its old mipmaps, which show through as black when zoomed out */
+ const o=m.map,t=new o.constructor(MAP.cv);t.colorSpace=o.colorSpace;t.needsUpdate=true;m.map=t;m.needsUpdate=true;o.dispose();MAP.tex=t;hiStart()}
+
+/* ---------- high-resolution surface ----------
+   Natural Earth grey relief (1:10m source) cut into Web Mercator packs that ship with the page (img/tiles; the artifact
+   can't load images from other sites). globe.gl's tile engine picks the tiles for the current zoom; it asks for a URL,
+   we hand it a placeholder and paint each tile from base.jpg (zoom 0-2) or from its zoom-3 pack (zoom 3-5) once loaded.
+   Tiles mix the colour canvas into their shading (hiShader); the old sphere only survives as polar caps. Borders are line meshes. */
+const HI={f:0,on:false,LAT:85.0511,packs:{},want:new Set(),R:100};
+async function hiLoad(){try{const r=await fetch('img/tiles/index.json');if(!r.ok)return;HI.idx=await r.json();HI.has=new Set(HI.idx.packs);
+  const b=new Image();b.src='img/tiles/base.jpg';await b.decode();HI.base=b;
+  const p=document.createElement('canvas');p.width=p.height=1;const px=p.getContext('2d');px.fillStyle=`rgb(${HI.idx.water},${HI.idx.water},${HI.idx.water})`;px.fillRect(0,0,1,1);HI.PH=p.toDataURL();
+  HI.on=true}catch(e){HI.on=false}}
+function hiStart(){if(!HI.on||HI.gl)return;const gm=world.globeMaterial();let gr,te,gl;
+ world.scene().traverse(o=>{if(o.material===gm)gl=o;if(o.type==='LineSegments'&&o.geometry&&o.geometry.type==='GeoJsonGeometry')gr=o;if(!te&&o.type==='Group'&&'tileUrl' in o)te=o});
+ if(!gl||!gr){HI.on=false;return}
+ HI.T={Texture:gm.map.constructor,LineSegments:gr.constructor,LineMat:gr.material.constructor,
+  Geo:Object.getPrototypeOf(gr.geometry.constructor),Attr:gr.geometry.attributes.position.constructor};HI.gl=gl;
+ world.globeTileEngineMaxLevel(HI.idx.maxLevel).globeTileEngineUrl((x,y,l)=>{HI.dirty=true;return HI.PH+'#'+l+'/'+x+'/'+y});
+ /* the old sphere is hidden (the engine does that); only two small caps of it remain for the poles, which Mercator tiles don't reach */
+ const G=gl.geometry.constructor;HI.cap=(t0,t1,mat)=>{const g=new G(HI.R*.9995,64,3,0,Math.PI*2,t0,t1-t0),uv=g.attributes.uv,n=uv.count;/* just under the tiles where they overlap */
+   for(let i=0;i<n;i++){const iy=Math.floor(i/65);uv.setY(i,1-(t0+(t1-t0)*iy/3)/Math.PI)}const m=new gl.constructor(g,mat);m.rotation.copy(gl.rotation);gl.parent.add(m);return m};
+ buildBase(null,true);drawPolys();requestAnimationFrame(hiTick);hiBorders()}
+/* tiles blend the colour layer (MAP.cv, equirectangular) into their own shading: one pass instead of a second transparent globe */
+function hiShader(sh){const u=this.userData.ov||[-180,360];sh.uniforms.ovMap={value:MAP.tex};sh.uniforms.ovL0={value:u[0]};sh.uniforms.ovLs={value:u[1]};
+ /* colour-layer coordinates per vertex: longitude from the tile's own span (tiles never straddle ±180), latitude from the position */
+ sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nuniform float ovL0,ovLs;varying vec2 vOv;').replace('#include <begin_vertex>','#include <begin_vertex>\nvOv=vec2((ovL0+uv.x*ovLs+180.)/360.,asin(clamp(normalize(position).y,-1.,1.))/PI+.5);');
+ sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\nuniform sampler2D ovMap;varying vec2 vOv;').replace('#include <map_fragment>',
+  '#include <map_fragment>\nvec4 ov=texture2D(ovMap,vOv);ov.a*=step(abs(vOv.y-.5),.466);diffuseColor.rgb=mix(diffuseColor.rgb,ov.rgb,ov.a);')}/* not the painted polar caps (beyond 84°) */
+function hiTick(){requestAnimationFrame(hiTick);/* tiles arrive asynchronously: look for unpainted ones a few times a second (a short loop over the visible tiles) */
+ if(++HI.f%6&&!HI.dirty)return;if(!HI.caps&&HI.te){const t=HI.te.children.find(m=>m.material&&m.material.map&&m.material.map.__k);
+  if(t){const M=new t.material.constructor({map:MAP.tex}),c=(90-HI.LAT+.1)*Math.PI/180;HI.caps=[HI.cap(0,c,M),HI.cap(Math.PI-c,Math.PI,M)]}}/* polar caps, shaded like the tiles */
+ if(!HI.te){world.scene().traverse(o=>{if(!HI.te&&o.type==='Group'&&'tileUrl' in o&&o.tileUrl)HI.te=o});if(!HI.te)return;
+  /* the engine's black backing sphere has 32k triangles; a coarser one does the same job */
+  const bk=HI.te.children.find(m=>!m.material.map&&m.geometry.parameters&&m.geometry.parameters.radius<HI.R);if(bk){const G=bk.geometry.constructor,p=bk.geometry.parameters;bk.geometry.dispose();bk.geometry=new G(p.radius,48,24)}}HI.dirty=false;
+ const L=HI.te.level;for(const m of HI.te.children){const mp=m.material&&m.material.map;if(!mp||!mp.image)continue;const k=mp.__k;
+  /* coarser tiles the engine keeps underneath: draw them after the current level and pushed back, so the depth test drops them wherever a sharp tile exists */
+  if(k){const d=L-+k.key.split('/')[0],mt=m.material;m.visible=d<2;/* only the next-coarser level is kept as gap filler */if(d>0){m.renderOrder=d;mt.polygonOffset=true;mt.polygonOffsetFactor=1;mt.polygonOffsetUnits=4*d}else if(m.renderOrder){m.renderOrder=0;mt.polygonOffset=false}}
+  if(k&&(!k.low||!(HI.packs[k.low]||{}).img))continue;const key=k?k.key:(mp.image.src||'').split('#')[1];if(!key)continue;hiPaint(m,key)}}
+function hiPaint(m,key){const [l,x,y]=key.split('/').map(Number),c=document.createElement('canvas'),T=HI.T;let img,sx,sy,sw,low=false;
+ if(l>=3){const d=l-3,pk=(x>>d)+'-'+(y>>d);if(HI.has.has(pk)){const P=HI.packs[pk];
+   if(P&&P.img){img=P.img;sw=2048>>d;sx=(x-((x>>d)<<d))*sw;sy=(y-((y>>d)<<d))*sw}else{low=pk;hiPack(pk)}}}
+ if(!img){img=HI.base;sw=2048/2**l;sx=x*sw;sy=y*sw}/* base.jpg is the whole world at zoom 2; deeper tiles use a blurry crop until their pack loads */
+ const n=Math.max(16,Math.min(512,Math.round(sw)));c.width=c.height=n;const g=c.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(img,sx,sy,sw,sw,0,0,n,n);
+ const old=m.material.map,t=new T.Texture(c);t.colorSpace=old.colorSpace;t.needsUpdate=true;t.__k={key,low};
+ m.material.map=t;if(!m.material.__ov){m.material.__ov=1;m.material.userData.ov=[x/2**l*360-180,360/2**l];m.material.onBeforeCompile=hiShader;m.material.customProgramCacheKey=()=>'atlas-ov'}m.material.needsUpdate=true;old.dispose()}
+function hiPack(pk){if(HI.packs[pk])return;const P=HI.packs[pk]={};const i=new Image();i.src='img/tiles/'+pk+'.jpg';
+ i.decode().then(()=>{P.img=i;HI.dirty=true}).catch(()=>{HI.has.delete(pk);HI.dirty=true})}
+async function hiBorders(){try{const r=await fetch('data/borders10.json');if(!r.ok)return;const B=await r.json(),q=B.q,R=HI.R*1.0025,D=Math.PI/180,T=HI.T;
+  const xyz=(lng,lat)=>{const ph=(90-lat)*D,th=(90-lng)*D;return [R*Math.sin(ph)*Math.cos(th),R*Math.cos(ph),R*Math.sin(ph)*Math.sin(th)]};
+  /* lines are split into 15° cells so the renderer skips the ones off screen */
+  const mesh=(lines,cell)=>{const out={};for(const L of lines){let x=L[0],y=L[1],a=xyz(x/q,y/q);for(let i=2;i<L.length;i+=2){const nx=x+L[i],ny=y+L[i+1],b=xyz(nx/q,ny/q);
+    /* skip the cut lines Natural Earth adds along the antimeridian and the south pole */
+    if(!((Math.abs(x)===180*q&&Math.abs(nx)===180*q)||(y<=-89.99*q&&ny<=-89.99*q))){const k=Math.floor((x+nx)/2/q/cell)+'_'+Math.floor((y+ny)/2/q/cell);(out[k]=out[k]||[]).push(...a,...b)}x=nx;y=ny;a=b}}
+   const mat=new T.LineMat({color:0xffffff,transparent:true,opacity:.3,depthWrite:false});
+   return Object.values(out).map(v=>{const g=new T.Geo();g.setAttribute('position',new T.Attr(new Float32Array(v),3));g.computeBoundingSphere();
+    const m=new T.LineSegments(g,mat);m.renderOrder=11;HI.gl.parent.add(m);return m})};
+  /* 1:10m detail only when zoomed in; a lighter copy of the same lines from further out */
+  HI.lines=mesh(B.lines,15);HI.coarse=mesh(B.coarse||B.lines,45);hiLod();buildBase(null,false);drawPolys()}catch(e){}}
+function hiLod(){if(!HI.lines)return;const near=(S.alt||2.2)<.9;if(near===HI.near)return;HI.near=near;HI.lines.forEach(m=>m.visible=near);HI.coarse.forEach(m=>m.visible=!near)}
 function inRing(r,x,y){let c=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const [xi,yi]=r[i],[xj,yj]=r[j];if((yi>y)!==(yj>y)&&x<(xj-xi)*(y-yi)/(yj-yi)+xi)c=!c}return c}
 function countryAt(lat,lng){for(const f of S.countries){const b=f.bb;for(const L of [lng,lng+360,lng-360]){if(L<b[0]||L>b[2]||lat<b[1]||lat>b[3])continue;
  for(const poly of f.polys)if(inRing(poly[0],L,lat)&&!poly.slice(1).some(h=>inRing(h,L,lat)))return f}}return null}
@@ -321,7 +384,7 @@ function drawLayers(progressive){
 world.onPointClick(s=>openStory(s,true)).onArcClick(a=>openStory(a.s,true))
  .onGlobeClick(({lat,lng},ev)=>{if(S.el)hideTip();const f=countryAt(lat,lng);if(f)openCountry(f.properties.n,true);else if(S.country&&!S.story)closeSide()});
 
-world.onZoom(p=>{S.alt=p.altitude});
+world.onZoom(p=>{S.alt=p.altitude;hiLod()});
 /* city names: flat text on one 2D overlay, redrawn only when the camera actually moves */
 const LC=$('#labels'),LX=LC.getContext('2d'),LD=Math.min(devicePixelRatio||1,2);let lastCam='';
 function sizeLabels(){LC.width=innerWidth*LD;LC.height=innerHeight*LD;lastCam=''}
@@ -627,7 +690,7 @@ world.polygonGeoJsonGeometry(g=>g.f.geometry).polygonCapColor(g=>g.col?rgba(g.co
  .onPolygonHover(g=>{if(!S.el||mobile())return;S.el.hover=g||null;world.polygonsData(S.el.regs);if(g)showTip(g,PTR[0],PTR[1]);else hideTip()})
  .onPolygonClick((g,ev)=>{if(!S.el||!g)return;S.el.hover=g;world.polygonsData(S.el.regs);showTip(g,ev?ev.clientX:PTR[0],ev?ev.clientY:PTR[1])});
 const PTR=[0,0];addEventListener('pointermove',e=>{PTR[0]=e.clientX;PTR[1]=e.clientY;if(S.el&&S.el.hover&&!tip.hidden&&!mobile())showTipPos(e.clientX,e.clientY)},{passive:true});
-window.__atlas={S,world};
+window.__atlas={S,world,HI};
 function stopEl(){if(!S.el)return;S.el=null;hideTip();world.polygonsData([]);drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;
@@ -674,7 +737,7 @@ function fmtDate(s){const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1
  log('Loading news feed');bar(.1);S.news=await getJSON('data/news.json','news feed');log('News feed',true);bar(.3);
  log('Loading borders');const C=await getJSON('data/countries.json','borders');log('Borders · '+C.features.length+' countries & territories',true);bar(.7);
  for(const f of C.features){f.bb=bbox(f.geometry);S.byName[f.properties.n]=f}S.countries=C.features;buildPaths();
- log('Painting map');const img=new Image();img.src='img/earth-gray.jpg';await img.decode();buildBase(img);log('Map',true);attachTex();
+ log('Painting map');const img=new Image();img.src='img/earth-gray.jpg';await Promise.all([img.decode(),hiLoad()]);buildBase(img);log('Map',true);attachTex();
  log('Loading cities');S.cities=await getJSON('data/cities.json','cities');prepCities();log('Cities',true);bar(.85);requestAnimationFrame(drawLabels);
  $('#day').innerHTML=S.news.days.map((d,i)=>`<option value="${i}">${esc(fmtDate(d.date))}</option>`).join('');
  const u=new Date(S.news.updated);$('#upd').textContent=isNaN(u)?'—':u.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/Puerto_Rico'})+' AST';

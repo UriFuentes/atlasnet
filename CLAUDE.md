@@ -9,7 +9,7 @@ ATLAS is a situation-room style world view on a 3D globe: daily geopolitical new
 ## House rules
 
 - **"commit changes"** means: commit the file changes to this repo with a one-sentence commit message, then push. **Do not add Claude as co-author** (no `Co-Authored-By` or session trailer lines).
-- **Performance: at least 60 fps on phone and desktop.** Countries are painted in 2D onto a 4096×2048 canvas used as the globe texture (not 3D polygons). Only small, temporary sets of vector polygons are allowed (e.g. the election overlay for one country, ~100 shapes). Don't add per-frame work over thousands of DOM/SVG elements; use a canvas for animations (see the seat-chart Orbit animation).
+- **Performance: at least 60 fps on phone and desktop.** The surface is globe.gl map tiles (512 px, zoom 0–5) cut from our own image packs; country colours are painted in 2D onto a 4096×2048 transparent canvas that the tile shader blends in (not 3D polygons, no second globe layer). Borders are one set of 1:10m line meshes (a lighter 0.04° copy when zoomed out). Only small, temporary sets of vector polygons are allowed (e.g. the election overlay for one country, ~100 shapes). Don't add per-frame work over thousands of DOM/SVG elements; use a canvas for animations (see the seat-chart Orbit animation).
 - **Data integrity:** never invent figures. Seats change only from certified/officially final results. Leave gaps as "No information" in the UI.
 - **Research and scraping go to Haiku sub-agents** (Agent tool, `model: haiku`, `effort: low`, run in parallel in the background). The main session (Opus) orchestrates: writes instruction + job files, reviews outputs, builds, validates, publishes. Every helper output needs a source URL per claim. Tell helpers not to create reminders/scheduled tasks.
 - Ask clarifying questions before big features; Uriel likes being offered options (AskUserQuestion) and seeing previews.
@@ -24,7 +24,9 @@ site/                       exactly what the artifact serves
   data/politics.json        leaders, chambers (seats, position, official colour, gov/opp side), cabinet, elections
   data/economy.json         IMF/WB series 10y + forecasts, ranks, region/world aggregates, trade partners, FX, policy rates, ratings, wages
   data/countries.json       simplified country/territory shapes (237 entities; territories are separate)
-  data/cities.json, country-names.json, img/earth-gray.jpg
+  data/borders10.json       1:10m border lines (zoomed in) + a coarse copy (zoomed out), delta-encoded
+  img/tiles/                base.jpg (world, zoom 0-2) + <x>-<y>.jpg packs per zoom-3 tile (zoom 3-5), index.json; Natural Earth GRAY_HR_SR_W
+  data/cities.json, country-names.json, img/earth-gray.jpg (boot image + polar caps)
   data/regions/<ISO3>.json  state/province shapes for the election overlay (only countries whose results have regions)
   data/elections/<ISO3>.json + index.json   certified results (187 countries/territories; regions {} = national only)
   data/election-calendar.json               election cycles for every country (see below)
@@ -35,8 +37,9 @@ pipelines/
   elections/  build_regions.py (Natural Earth admin-1 → regions), ELECTIONS.md (helper rules), validate.py, build.py  [pilot, 29 countries]
               build_regions_world.py, ELECTIONS_WORLD.md, validate_world.py, build_world.py, helper_out_world/  [all other countries, Dec 2026]
   calendar/   CALENDAR.md (helper rules), merge.py, calendar_status.py, election-calendar.md
-  map/, news/ initial builders
-tests/        Playwright screenshot + frame-timing scripts (headless Chrome + SwiftShader)
+  map/        build_countries.py (1:50m shapes for fills/picking), build_borders10.py (1:10m lines), build_tiles.py (relief tile packs)
+  news/       initial builders
+tests/        Playwright screenshot + frame-timing scripts (headless Chrome + SwiftShader); perf_tiles.py compares an old index.html with the current one
 ```
 
 The pipeline scripts use absolute paths under `/home/claude/...` (they were written in Claude's cloud workspace). Adjust paths if running elsewhere.
@@ -61,7 +64,8 @@ Use the claude-artifacts tools (`publish_files`, mode `"patch"`, only the change
 - Seat charts: **Party | Bloc | Alignment**, plus an **Overlay** switch shown under Bloc. Party and Alignment share left–right seating; Bloc and Overlay share government/opposition seating. Moving between seatings uses the **Orbit** animation (seats travel along the arc) drawn on a temporary canvas.
 - Election results map: Politics → Results map → Legislative / Presidential (Governor for Puerto Rico). Regions are globe.gl polygons for that one country, coloured by the leader, stronger with a bigger share; hover/tap shows every party's share and votes.
 - Sections without data show "No information".
-- `window.__atlas = {S, world}` is a test hook used by the Playwright scripts.
+- Map tiles (HI in index.html): the artifact can't load images from other sites, so the tiles ship with the page. globe.gl's tile engine asks for a URL; we return a placeholder and paint each tile from `img/tiles` (base.jpg, or its zoom-3 pack once loaded). Only the next-coarser tile level is kept underneath as gap filler.
+- `window.__atlas = {S, world, HI}` is a test hook used by the Playwright scripts.
 
 ## Scheduled tasks (Claude scheduled tasks, run in the cloud, push notification when done)
 
