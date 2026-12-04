@@ -4,7 +4,7 @@ Usage: python build_borders10.py <ne_10m_admin_0_countries.geojson> <ne_10m_admi
 Every 1:10m country is assigned to an entity of <site>/data/countries.json (by name, else by location),
 with the same disputed-area choices as build_countries.py (Crimea with Ukraine, Golan Heights with Syria,
 Somaliland/N. Cyprus/Siachen merged). Writes <site>/data/borders10.json: {"q":1000,"lines":[[x0,y0,dx,dy,...],...]}
-with coordinates in thousandths of a degree, delta-encoded; "coarse" is the same at 0.04° for distant views.
+with coordinates in thousandths of a degree, delta-encoded, and <site>/data/borders-coarse.json, the same at 0.04° for distant views.
 """
 import json, sys
 from shapely.geometry import shape, Point
@@ -45,6 +45,9 @@ def encode(tol):
         out.append(flat)
     return out
 out, coarse = encode(TOL), encode(COARSE)
-s = json.dumps({'q': 1000, 'lines': out, 'coarse': coarse}, separators=(',', ':'))
+# two files: the page loads the coarse lines at boot and the 1:10m lines only when the view zooms in
+s = json.dumps({'q': 1000, 'lines': out}, separators=(',', ':'))
+c = json.dumps({'q': 1000, 'lines': coarse}, separators=(',', ':'))
 open(f'{SITE}/data/borders10.json', 'w', encoding='utf-8').write(s)
-print('\n'.join(report)); print(len(out), 'lines', sum(len(o) // 2 for o in out), 'points; coarse', sum(len(o) // 2 for o in coarse), 'points;', len(s) // 1024, 'KB')
+open(f'{SITE}/data/borders-coarse.json', 'w', encoding='utf-8').write(c)
+print('\n'.join(report)); print(len(out), 'lines', sum(len(o) // 2 for o in out), 'points,', len(s) // 1024, 'KB; coarse', sum(len(o) // 2 for o in coarse), 'points,', len(c) // 1024, 'KB')
