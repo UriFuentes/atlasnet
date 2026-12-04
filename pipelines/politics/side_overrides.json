@@ -1,0 +1,34 @@
+{
+ "Russia": {
+  "State Duma": {
+   "KPRF": "opp",
+   "LDPR": "opp",
+   "NP": "opp",
+   "SR": "opp"
+  },
+  "_note": "KPRF, LDPR, New People and SRZP are the Duma's systemic opposition.",
+  "Federation Council": {
+   "LDPR": "opp",
+   "KPRF": "opp",
+   "SR": "opp"
+  }
+ },
+ "Sweden": {
+  "Riksdag": {
+   "Sweden Democrats": "none"
+  },
+  "_coalition": "M–C–KD–L minority government",
+  "_ruling": "Kristersson II government (Moderates, Centre, Christian Democrats, Liberals), minority; elected by the Riksdag 30 Nov 2026"
+ },
+ "Brazil": {
+  "Chamber of Deputies": {
+   "UP": "opp",
+   "Republicanos": "none"
+  },
+  "Federal Senate": {
+   "UP": "opp",
+   "Republicanos": "none"
+  },
+  "_coalition": "PT-led coalition (Lula)"
+ }
+}

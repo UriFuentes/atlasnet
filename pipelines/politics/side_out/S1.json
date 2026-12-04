@@ -1,0 +1,446 @@
+{
+ "Netherlands": {
+  "House of Representatives": {
+   "Democrats 66": "gov",
+   "People's Party for Freedom and Democracy": "gov",
+   "Christian Democratic Appeal": "gov",
+   "PRO (Progressief Nederland; GroenLinks-PvdA)": "opp",
+   "Party for Freedom": "opp",
+   "JA21": "opp",
+   "Forum for Democracy": "opp",
+   "Markuszower Group": "opp",
+   "Socialist Party": "opp",
+   "Party for the Animals": "opp",
+   "BoerBurgerBeweging": "opp",
+   "ChristenUnie": "opp",
+   "Reformed Political Party": "opp",
+   "DENK": "opp",
+   "50PLUS": "opp",
+   "Volt Netherlands": "opp",
+   "Keijzer Group": "opp"
+  },
+  "Senate": {
+   "People's Party for Freedom and Democracy": "gov",
+   "Democrats 66": "gov",
+   "Christian Democratic Appeal": "gov",
+   "PRO (Progressief Nederland; GroenLinks-PvdA)": "opp",
+   "BoerBurgerBeweging": "opp",
+   "Party for Freedom": "opp",
+   "Socialist Party": "opp",
+   "ChristenUnie": "opp",
+   "Forum for Democracy": "opp",
+   "JA21": "opp",
+   "Reformed Political Party": "opp",
+   "Volt Netherlands": "opp",
+   "50PLUS": "opp",
+   "OPNL": "opp",
+   "Party for the Animals": "opp",
+   "Independents": "none"
+  },
+  "_coalition": "D66-VVD-CDA (Jetten cabinet)",
+  "_note": "Minority cabinet. Parties labelled by cabinet membership; no support agreements named in the source."
+ },
+ "Papua New Guinea": {
+  "National Parliament": {
+   "Pangu Pati": "gov",
+   "PNC Party": "none",
+   "United Resources Party": "none",
+   "Independents": "none",
+   "National Alliance Party": "none",
+   "People's Party": "none",
+   "Social Democratic Party": "none",
+   "People's First Party": "none",
+   "National Party": "none",
+   "PNG Party": "none",
+   "United Labour Party": "none",
+   "Advance PNG Party": "none",
+   "Liberal Party": "none",
+   "Allegiance Party": "none",
+   "PNG Greens": "none",
+   "Melanesian Alliance Party": "none",
+   "New Generation Party": "none",
+   "Our Development Party": "none",
+   "People's Labour Party": "none",
+   "People's Movement for Change": "none",
+   "People's Progress Party": "none",
+   "People's Reform Party": "none",
+   "Destiny Party": "none",
+   "The Healthy and Educated (T.H.E.) Party": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "Pangu Pati-led coalition (Marape–Rosso government)",
+  "_note": "Only Pangu Pati is placed as gov, from the ruling field. Coalition membership of the other parties is not stated in the source and was not verified, so they are set to none."
+ },
+ "Ireland": {
+  "Dáil Éireann": {
+   "Fianna Fáil": "gov",
+   "Sinn Féin": "opp",
+   "Fine Gael": "gov",
+   "Social Democrats": "opp",
+   "Labour Party": "opp",
+   "Independent Ireland": "none",
+   "People Before Profit–Solidarity": "opp",
+   "Aontú": "opp",
+   "Green Party": "opp",
+   "100% Redress": "none",
+   "Independents": "none",
+   "Ceann Comhairle (Speaker)": "none"
+  },
+  "Seanad Éireann": {
+   "Fianna Fáil": "gov",
+   "Fine Gael": "gov",
+   "Sinn Féin": "opp",
+   "Labour Party": "opp",
+   "Aontú": "opp",
+   "Green Party": "opp",
+   "Social Democrats": "opp",
+   "Independents": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "Fianna Fáil–Fine Gael (with independents)",
+  "_note": "Alignment of Independent Ireland, 100% Redress and the independent members is not stated in the source, so they are set to none."
+ },
+ "Malaysia": {
+  "Dewan Rakyat (House of Representatives)": {
+   "Pakatan Harapan": "gov",
+   "Barisan Nasional": "gov",
+   "Gabungan Parti Sarawak": "gov",
+   "Gabungan Rakyat Sabah": "gov",
+   "Heritage Party (WARISAN)": "none",
+   "Social Democratic Harmony Party (KDM)": "none",
+   "Homeland Solidarity Party (STAR)": "none",
+   "Parti Bangsa Malaysia": "none",
+   "Independents (government-aligned)": "support",
+   "Pan-Malaysian Islamic Party (PN)": "opp",
+   "Wawasan (PN component)": "opp",
+   "Malaysian United Indigenous Party": "opp",
+   "Malaysian United Democratic Alliance": "none",
+   "Vacant": "none"
+  },
+  "Dewan Negara (Senate)": {
+   "Pakatan Harapan": "gov",
+   "Barisan Nasional": "gov",
+   "Gabungan Parti Sarawak": "gov",
+   "Gabungan Rakyat Sabah": "gov",
+   "Perikatan Nasional": "opp",
+   "Independents": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "Unity Government (PH–BN–GPS–GRS)",
+  "_note": "WARISAN, KDM, STAR, PBM and MUDA are not placed because the source does not state their alignment."
+ },
+ "Kenya": {
+  "National Assembly": {
+   "United Democratic Alliance": "gov",
+   "Orange Democratic Movement": "gov",
+   "Jubilee Party": "none",
+   "Wiper Democratic Movement": "none",
+   "Amani National Congress": "none",
+   "FORD–Kenya": "none",
+   "DAP–Kenya": "none",
+   "Kenya African National Union": "none",
+   "United Democratic Movement": "none",
+   "Pamoja African Alliance": "none",
+   "Other small parties": "none",
+   "Independents": "none",
+   "Speaker (ex officio)": "none",
+   "Unallocated / not shown in source table (nominated seats, vacancies)": "none"
+  },
+  "Senate": {
+   "Kenya Kwanza": "gov",
+   "Azimio la Umoja–One Kenya": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "Kenya Kwanza (UDA-led) with ODM",
+  "_note": "ODM is placed as gov because the ruling field describes it as part of a broad-based arrangement. The source does not give the alignment of Jubilee, Wiper, Azimio or the smaller parties, so they are set to none."
+ },
+ "Iraq": {
+  "Council of Representatives": {
+   "Reconstruction and Development Coalition": "gov",
+   "Kurdistan Democratic Party": "none",
+   "Progress Party": "none",
+   "State of Law Coalition": "gov",
+   "Al-Sadiqoun Bloc": "gov",
+   "Badr Organization": "gov",
+   "Patriotic Union of Kurdistan": "none",
+   "Alliance of Nation State Forces": "none",
+   "Azem Alliance": "none",
+   "National Sovereignty Alliance": "none",
+   "Iraqi Fundamental Coalition": "none",
+   "Ishraqat Kanoon": "none",
+   "Rights Movement": "none",
+   "Tasmim Alliance": "none",
+   "Other lists (28 smaller lists)": "none",
+   "Minority quota seats (Christian 5, Feyli, Yazidi, Mandaean, Shabak 1 each)": "none"
+  },
+  "_coalition": "Shia Coordination Framework-based broad coalition (PM Ali al-Zaidi)",
+  "_note": "The source gives only the ruling field, so the Shia Coordination Framework lists are placed as gov on that basis and the Kurdish, Sunni and other blocs are set to none. Individual alignment was not verified in this pass."
+ },
+ "Mexico": {
+  "Chamber of Deputies": {
+   "National Regeneration Movement": "gov",
+   "National Action Party": "opp",
+   "Ecologist Green Party of Mexico": "gov",
+   "Labor Party": "gov",
+   "Institutional Revolutionary Party": "opp",
+   "Citizens' Movement": "opp",
+   "Independent": "none"
+  },
+  "Senate of the Republic": {
+   "National Regeneration Movement": "gov",
+   "National Action Party": "opp",
+   "Ecologist Green Party of Mexico": "gov",
+   "Institutional Revolutionary Party": "opp",
+   "Labor Party": "gov",
+   "Citizens' Movement": "opp",
+   "No party": "none"
+  },
+  "_coalition": "Morena–PVEM–PT (Sigamos Haciendo Historia)"
+ },
+ "Hong Kong": {
+  "Legislative Council": {
+   "Democratic Alliance for the Betterment and Progress of Hong Kong": "gov",
+   "Business and Professionals Alliance for Hong Kong": "gov",
+   "Hong Kong Federation of Trade Unions": "gov",
+   "Liberal Party": "gov",
+   "New People's Party": "gov",
+   "Hong Kong Federation of Education Workers": "gov",
+   "Hong Kong Federation of Labour Unions": "gov",
+   "Roundtable": "gov",
+   "Professional Power": "gov",
+   "Kowloon West New Dynamic": "gov",
+   "New Territories Association of Societies": "gov",
+   "Independents": "none"
+  },
+  "_coalition": "Pro-establishment bloc (no formal coalition)",
+  "_note": "Non-partisan executive-led system with no opposition parties. Establishment-aligned parties are placed as permitted parties (gov) and independents as none."
+ },
+ "Israel": {
+  "Knesset": {
+   "Likud": "gov",
+   "Yashar!": "opp",
+   "B'Yachad (Together)": "opp",
+   "Joint List": "opp",
+   "The Democrats": "opp",
+   "United Arab List (Ra'am)": "none",
+   "Yisrael Beiteinu": "opp",
+   "Otzma Yehudit": "none",
+   "United Torah Judaism": "none",
+   "Shas": "none",
+   "Religious Zionist Party": "none"
+  },
+  "_coalition": "Caretaker Likud-led government",
+  "_note": "Caretaker government. The source names only Likud as the governing party, so Otzma, UTJ, Shas and RZP are set to none rather than assumed to be in the caretaker cabinet. Ra'am is also set to none."
+ },
+ "Portugal": {
+  "Assembly of the Republic": {
+   "Social Democratic Party": "gov",
+   "Chega": "opp",
+   "Socialist Party": "opp",
+   "Liberal Initiative": "opp",
+   "LIVRE": "opp",
+   "Portuguese Communist Party": "opp",
+   "CDS – People's Party": "gov",
+   "Left Bloc": "opp",
+   "People-Animals-Nature": "opp",
+   "Together for the People": "opp"
+  },
+  "_coalition": "PSD–CDS-PP (Democratic Alliance)",
+  "_note": "Minority government. No parliamentary support agreement is named in the source, so no party is labelled support."
+ },
+ "Mauritius": {
+  "National Assembly": {
+   "Labour Party": "gov",
+   "Mauritian Militant Movement": "gov",
+   "New Democrats": "none",
+   "Rezistans ek Alternativ": "none",
+   "Rodrigues People's Organisation": "none",
+   "Alliance Liberation": "none",
+   "Militant Socialist Movement": "none",
+   "Mauritian Social Democratic Party": "none",
+   "Independents": "none"
+  },
+  "_coalition": "Alliance du Changement (Labour-led)",
+  "_note": "The source names only Labour as the ruling party. MMM is placed as gov as a partner in the Labour-led alliance, which was not confirmed against the source. The other small parties are set to none."
+ },
+ "Tunisia": {
+  "Assembly of the Representatives of the People": {
+   "Independents": "none",
+   "Voice of the Republic": "none",
+   "National Independent Bloc": "none",
+   "Honesty and Work": "none",
+   "Al Ahrar": "none",
+   "For the People to Triumph": "none",
+   "National Sovereign League": "none",
+   "Vacant": "none"
+  },
+  "National Council of Regions and Districts": {
+   "Indirectly elected (non-partisan)": "none"
+  },
+  "_coalition": "",
+  "_note": "Ruling field is null and no governing party or coalition is identified in the source. Presidential system with PM Sara Zaafarani. No party can be placed, so all are set to none."
+ },
+ "Antigua and Barbuda": {
+  "House of Representatives": {
+   "Antigua and Barbuda Labour Party": "gov",
+   "United Progressive Party": "opp",
+   "Barbuda People's Movement": "opp"
+  },
+  "Senate": {
+   "Government senators (appointed on PM's advice, incl. 1 from Barbuda)": "gov",
+   "Opposition senators (appointed on Opposition Leader's advice)": "opp",
+   "Senator appointed on Barbuda Council's advice": "none",
+   "Independent senator (Governor-General's discretion)": "none"
+  },
+  "_coalition": "",
+  "_note": "Single-party government (ABLP)."
+ },
+ "Iceland": {
+  "Althing": {
+   "Social Democratic Alliance": "gov",
+   "Reform Party (Viðreisn)": "gov",
+   "People's Party": "gov",
+   "Independence Party": "opp",
+   "Centre Party": "opp",
+   "Progressive Party": "opp",
+   "Independent": "none"
+  },
+  "_coalition": "Social Democratic Alliance–Reform Party–People's Party"
+ },
+ "Serbia": {
+  "National Assembly": {
+   "Student List": "opp",
+   "Aleksandar Vučić – United Serbia (SNS-led list, with SPS, SDPS, Greens and allies)": "gov",
+   "Alliance of Vojvodina Hungarians": "none",
+   "Albanian Coalition": "none",
+   "Rasim Ljajić – Humane": "none",
+   "SDA of Sandžak": "none",
+   "Usame Zukorlić – Movement for Unification": "none"
+  },
+  "_coalition": "Caretaker SNS-led cabinet (PM Đuro Macut)",
+  "_note": "Caretaker SNS-led cabinet is labelled gov. Student List is labelled opp because it is the incoming majority but has not formed a government. Minority lists are not placed as the source does not state their alignment."
+ },
+ "Cyprus": {
+  "House of Representatives": {
+   "Democratic Rally": "opp",
+   "Progressive Party of Working People": "opp",
+   "National Popular Front": "opp",
+   "Democratic Party": "gov",
+   "ALMA – Citizens for Cyprus": "opp",
+   "Direct Democracy Cyprus": "opp"
+  },
+  "_coalition": "President's party DIKO (minority)",
+  "_note": "Presidential system: government is the president's party and its formal allies. DIKO is the only ally named in the source. Other parties are opp as non-allies."
+ },
+ "United States": {
+  "House of Representatives": {
+   "Democratic Party": "opp",
+   "Republican Party": "gov",
+   "Not yet called / not assigned in AP count": "none"
+  },
+  "Senate": {
+   "Democratic Party": "opp",
+   "Independents (caucus with Democrats)": "opp",
+   "Republican Party": "gov"
+  },
+  "_coalition": "Republican executive (Trump administration)",
+  "_note": "Presidential system: government is the president's party as of 3 Dec 2026. Democrats won both chambers in the Nov 2026 midterms and take over on 3 Jan 2027."
+ },
+ "El Salvador": {
+  "Legislative Assembly": {
+   "Nuevas Ideas": "gov",
+   "National Coalition Party": "opp",
+   "Christian Democratic Party": "opp",
+   "Nationalist Republican Alliance": "opp",
+   "Vamos": "opp"
+  },
+  "_coalition": "Nuevas Ideas",
+  "_note": "No formal allies are named in the source. Other parties are placed as opp as non-allies."
+ },
+ "New Caledonia": {
+  "Congress of New Caledonia": {
+   "Les Loyalistes": "none",
+   "Les Républicains (LR)": "none",
+   "Non-attached members": "none",
+   "Kanaky NC (pro-independence group)": "none",
+   "National Union for Independence (UNI)": "none"
+  },
+  "_coalition": "Collegial government elected by Congress",
+  "_note": "Composition of the collegial government is not stated in the source, and the President's party Oceanian Awakening is not a row in the chamber table. No party is placed."
+ },
+ "Curaçao": {
+  "Estates of Curaçao (Parliament)": {
+   "Movement for the Future of Curaçao": "gov",
+   "National People's Party": "opp",
+   "Real Alternative Party": "opp",
+   "Partido MAN-PIN": "opp"
+  },
+  "_coalition": "MFK (ruling party)",
+  "_note": "Only MFK is named as the ruling party. The other parties are treated as opp because they are not named in the government, which was not confirmed beyond the ruling field."
+ },
+ "Macao": {
+  "Legislative Assembly": {
+   "Indirectly elected (functional constituencies)": "none",
+   "Appointed by Chief Executive": "none",
+   "Pro-establishment directly elected (ACUM 3, UNIPRO 2, UPD 2, UGM 2, AGMM 2)": "gov",
+   "New Hope (pro-democracy)": "opp"
+  },
+  "_coalition": "Pro-establishment bloc",
+  "_note": "Non-partisan legislature. The pro-establishment directly elected group is placed as gov; functional and appointed seats have no party and are set to none."
+ },
+ "Turks and Caicos Islands": {
+  "House of Assembly": {
+   "Progressive National Party": "gov",
+   "People's Democratic Movement": "opp",
+   "Independent": "none",
+   "Ex officio members (Deputy Governor, Attorney General)": "none"
+  },
+  "_coalition": "Progressive National Party",
+  "_note": "Ex officio members are officials, not party members, and are set to none."
+ },
+ "Ghana": {
+  "Parliament of Ghana": {
+   "National Democratic Congress": "gov",
+   "New Patriotic Party": "opp",
+   "Independents": "none"
+  },
+  "_coalition": "NDC",
+  "_note": "Presidential system: NDC is the president's party."
+ },
+ "Singapore": {
+  "Parliament of Singapore": {
+   "People's Action Party": "gov",
+   "Workers' Party (10 elected + 2 NCMPs)": "opp",
+   "Nominated Members of Parliament (non-partisan)": "none"
+  },
+  "_coalition": "People's Action Party"
+ },
+ "Malta": {
+  "House of Representatives": {
+   "Labour Party": "gov",
+   "Nationalist Party": "opp"
+  },
+  "_coalition": "Labour Party"
+ },
+ "St. Pierre and Miquelon": {
+  "Territorial Council": {
+   "Archipelago Tomorrow": "gov",
+   "Focus on the Future": "opp"
+  },
+  "_coalition": "Archipel Demain"
+ },
+ "Guinea-Bissau": {
+  "National Transitional Council": {
+   "Appointed (non-partisan, incl. 10 military officers)": "none"
+  },
+  "_coalition": "Military junta (High Military Command)",
+  "_note": "Appointed, non-partisan body with no party. The source does not say the members are loyal to the junta, so it is set to none."
+ },
+ "Niue": {
+  "Legislative Assembly": {
+   "Independents / non-partisan (14 village + 6 common roll)": "none"
+  },
+  "_coalition": "",
+  "_note": "Non-partisan legislature with no political parties."
+ }
+}

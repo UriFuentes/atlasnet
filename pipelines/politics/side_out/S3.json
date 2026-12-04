@@ -1,0 +1,457 @@
+{
+  "Pakistan": {
+    "National Assembly": {
+      "Pakistan Muslim League (N)": "gov",
+      "Muttahida Qaumi Movement–Pakistan": "gov",
+      "Pakistan Muslim League (Q)": "gov",
+      "Istehkam-e-Pakistan Party": "none",
+      "PML (Z)": "none",
+      "Balochistan Awami Party": "gov",
+      "National Party": "none",
+      "Independents (government-aligned)": "gov",
+      "Pakistan Peoples Party": "support",
+      "Independents (mostly PTI-backed)": "opp",
+      "Jamiat Ulema-e-Islam (F)": "opp",
+      "Sunni Ittehad Council": "opp",
+      "Majlis Wahdat-e-Muslimeen": "none",
+      "PKNAP": "none",
+      "PKMAP": "none",
+      "BNP–Mengal": "none"
+    },
+    "Senate": {
+      "Pakistan Peoples Party": "support",
+      "PML-N": "gov",
+      "Balochistan Awami Party": "gov",
+      "MQM-P": "gov",
+      "Awami National Party": "opp",
+      "National Party": "none",
+      "PML-Q": "gov",
+      "Independents (government side)": "gov",
+      "Pakistan Tehreek-e-Insaf": "opp",
+      "JUI-F": "opp",
+      "MWM": "none",
+      "SIC": "opp",
+      "Independents (opposition side)": "opp",
+      "Vacant": "none",
+      "Unaccounted in source breakdown": "none"
+    },
+    "_coalition": "PML(N)-led coalition",
+    "_note": "PPP labelled support per the ruling field (outside the cabinet). Small parties (IPP, PML-Z, National Party, Balochistan nationalist parties, MWM) set to none where federal alignment could not be confirmed. Not checked against Wikipedia."
+  },
+  "Bosnia and Herzegovina": {
+    "House of Representatives": {
+      "Party of Democratic Action": "opp",
+      "Alliance of Independent Social Democrats": "gov",
+      "Social Democratic Party of BiH": "gov",
+      "Croatian Democratic Union of BiH": "gov",
+      "Union for a Better Future of BiH": "opp",
+      "Democratic Front": "opp",
+      "People and Justice": "gov",
+      "Serb Democratic Party": "none",
+      "PSS (Republika Srpska list)": "none",
+      "Our Party": "gov",
+      "People's European Union": "none",
+      "United Srpska": "none",
+      "List for Justice and Order": "none",
+      "HDZ 1990": "opp",
+      "DNS-NPS": "none",
+      "SP-DEMOS": "none"
+    },
+    "House of Peoples": {
+      "Party of Democratic Action (Bosniak caucus)": "opp",
+      "Democratic Front (Bosniak caucus)": "opp",
+      "Union for a Better Future (Bosniak caucus)": "opp",
+      "CL (Bosniak caucus)": "none",
+      "HDZ BiH (Croat caucus)": "gov",
+      "HDZ 1990 (Croat caucus)": "opp",
+      "Independent (Croat caucus)": "none",
+      "SNSD (Serb caucus)": "gov",
+      "SDS (Serb caucus)": "none",
+      "PDP (Serb caucus)": "none"
+    },
+    "_coalition": "SNSD–SDP BiH–HDZ BiH–NS–NiP (caretaker)",
+    "_note": "Caretaker: labels follow the government in office now, per the ruling field. Parties not named in the ruling field (SBiH and DF as opposition by general knowledge; others none) were not checked against a source."
+  },
+  "France": {
+    "National Assembly": {
+      "National Rally": "opp",
+      "Together for the Republic (Ensemble)": "gov",
+      "La France Insoumise – New Popular Front": "opp",
+      "Socialists and Affiliated": "none",
+      "Republican Right": "none",
+      "Ecologist and Social Group": "opp",
+      "The Democrats (MoDem)": "gov",
+      "Horizons and Affiliated": "gov",
+      "Liberties, Independents, Overseas and Territories": "none",
+      "Democratic and Republican Left": "opp",
+      "Union of the Right for the Republic": "none",
+      "Non-attached members": "none"
+    },
+    "Senate": {
+      "The Republicans (incl. affiliated)": "none",
+      "Union Centriste et Indépendants (incl. affiliated)": "none",
+      "Socialist, Ecologist and Republican": "opp",
+      "Communist, Republican, Citizen and Ecologist – Kanaky": "opp",
+      "European Democratic and Social Rally": "none",
+      "Rally of Democrats, Progressives and Independents": "none",
+      "Ecologist – Solidarity and Territories": "opp",
+      "The Independents – Republic and Territories": "none",
+      "National Union for the Territories (RN/UDR)": "opp",
+      "Senators not on any group list": "none"
+    },
+    "_coalition": "Lecornu government (minority)",
+    "_note": "Cabinet-party labels (Ensemble, MoDem, Horizons) from general knowledge of the Lecornu cabinet, not checked against a source. Groups without a confirmed cabinet or support arrangement set to none rather than guessed."
+  },
+  "Spain": {
+    "Congress of Deputies": {
+      "People's Party": "opp",
+      "Spanish Socialist Workers' Party": "gov",
+      "Vox": "opp",
+      "Republican Left of Catalonia": "support",
+      "Sumar / Frente Amplio": "gov",
+      "EH Bildu": "support",
+      "Junts per Catalunya": "opp",
+      "Adelante Andalucía": "none",
+      "Basque Nationalist Party": "support",
+      "Compromís": "support",
+      "Galician Nationalist Bloc": "support",
+      "Navarrese People's Union": "opp",
+      "Other (not yet itemised)": "none"
+    },
+    "Senate": {
+      "People's Party": "opp",
+      "Spanish Socialist Workers' Party": "gov",
+      "ERC-EH Bildu": "support",
+      "Basque Nationalist Party": "support",
+      "Together for Catalonia": "opp",
+      "Vox": "opp",
+      "Others (Compromís, BNG, CCa, AHI, UPN, MM, EiFS, ASG, GBai)": "none",
+      "Vacant": "none"
+    },
+    "_coalition": "PSOE–Sumar (caretaker)",
+    "_note": "Caretaker government after the 29 Nov 2026 election, per the ruling field. Support labels for ERC, EH Bildu, PNV, Compromís and BNG come from general knowledge of their voting alignment, not from a checked source."
+  },
+  "Switzerland": {
+    "National Council": {
+      "Swiss People's Party": "gov",
+      "Social Democratic Party": "gov",
+      "The Centre": "gov",
+      "FDP.The Liberals": "gov",
+      "Green Party": "opp",
+      "Green Liberal Party": "opp",
+      "Evangelical People's Party": "opp",
+      "Federal Democratic Union": "opp",
+      "Geneva Citizens' Movement": "opp",
+      "Ticino League": "opp"
+    },
+    "Council of States": {
+      "The Centre": "gov",
+      "FDP.The Liberals": "gov",
+      "Social Democratic Party": "gov",
+      "Swiss People's Party": "gov",
+      "Green Party": "opp",
+      "Green Liberal Party": "opp",
+      "Geneva Citizens' Movement": "opp"
+    },
+    "_coalition": "Four-party grand coalition (SVP, SP, FDP, Centre)",
+    "_note": "Federal Council parties are gov. Non-cabinet parties are labelled opp per the definition; Switzerland has no formal government-opposition split, so opp here means outside the Federal Council."
+  },
+  "Nigeria": {
+    "Senate": {
+      "All Progressives Congress": "gov",
+      "African Democratic Congress": "opp",
+      "People's Democratic Party": "opp",
+      "Nigeria Democratic Congress": "opp",
+      "All Progressives Grand Alliance": "none",
+      "Accord": "none",
+      "Unreconciled (source figures sum to 108)": "none",
+      "Vacant": "none"
+    },
+    "House of Representatives": {
+      "All Progressives Congress": "gov",
+      "People's Democratic Party": "opp",
+      "Labour Party": "opp",
+      "New Nigeria Peoples Party": "none",
+      "All Progressives Grand Alliance": "none",
+      "Social Democratic Party": "opp",
+      "African Democratic Congress": "opp",
+      "Young Progressives Party": "none"
+    },
+    "_coalition": "",
+    "_note": "Presidential system: government is the APC. Formal APC allies could not be confirmed from the source, so smaller parties are none. Not checked against Wikipedia."
+  },
+  "Nepal": {
+    "House of Representatives": {
+      "Rastriya Swatantra Party": "gov",
+      "Nepali Congress": "opp",
+      "CPN (Unified Marxist–Leninist)": "opp",
+      "Nepali Communist Party": "opp",
+      "Shram Sanskriti Party": "none",
+      "Rastriya Prajatantra Party": "opp",
+      "Independents": "none"
+    },
+    "National Assembly": {
+      "Nepali Congress": "opp",
+      "Nepali Communist Party": "opp",
+      "CPN (Unified Marxist–Leninist)": "opp",
+      "People's Socialist Party, Nepal": "none",
+      "Janamorcha Nepal": "none",
+      "Vacant": "none"
+    },
+    "_coalition": "RSP single-party majority",
+    "_note": "RSP is the ruling party but does not appear in the National Assembly list in the source; left as given. Shram Sanskriti and Janamorcha alignment not confirmed."
+  },
+  "Sri Lanka": {
+    "Parliament of Sri Lanka": {
+      "National People's Power": "gov",
+      "Samagi Jana Balawegaya": "opp",
+      "Ilankai Tamil Arasu Kachchi": "opp",
+      "New Democratic Front": "none",
+      "Sri Lanka Podujana Peramuna": "opp",
+      "Sri Lanka Muslim Congress": "none",
+      "Sri Lanka Bhoomiputra Party": "none",
+      "United National Party": "opp",
+      "Democratic Tamil National Alliance": "opp",
+      "Tamil National People's Front": "opp",
+      "All Ceylon Makkal Congress": "none",
+      "Sri Lanka Labour Party": "none",
+      "Independent": "none"
+    },
+    "_coalition": "",
+    "_note": "NPP single-party government. Alignment of minor parties not checked against a source; set to none where unclear."
+  },
+  "Malawi": {
+    "National Assembly": {
+      "Democratic Progressive Party": "gov",
+      "Independents": "none",
+      "Malawi Congress Party": "opp",
+      "United Transformation Movement": "opp",
+      "United Democratic Front": "opp",
+      "Alliance for Democracy": "none",
+      "People's Party": "opp",
+      "National Democratic Party": "none",
+      "PDP (party name as abbreviated in source)": "none",
+      "Freedom Party": "none",
+      "Vacant": "none"
+    },
+    "_coalition": "",
+    "_note": "DPP has no outright majority and relies on independents and allies; per the rule, independents are none. Minor-party alignment not checked against a source."
+  },
+  "South Sudan": {
+    "Transitional National Legislative Assembly": {
+      "SPLM": "gov",
+      "SPLM-IO": "gov",
+      "South Sudan Opposition Alliance": "opp",
+      "Independents": "none",
+      "Former Detainees": "none"
+    },
+    "Council of States": {
+      "SPLM": "gov",
+      "SPLM-IO": "gov",
+      "South Sudan Opposition Alliance": "opp",
+      "Independents": "none",
+      "Vacant": "none"
+    },
+    "_coalition": "Revitalised Transitional Government of National Unity (SPLM-led)",
+    "_note": "SPLM-IO is treated as part of the unity government per the ruling field's transitional government; SSOA treated as opposition."
+  },
+  "Norway": {
+    "Storting": {
+      "Labour Party": "gov",
+      "Progress Party": "opp",
+      "Conservative Party": "opp",
+      "Centre Party": "support",
+      "Socialist Left Party": "support",
+      "Red Party": "support",
+      "Green Party": "support",
+      "Christian Democratic Party": "opp",
+      "Liberal Party": "opp"
+    },
+    "_coalition": "Labour minority government",
+    "_note": "Support labels for Centre, SV, Red and Green reflect budget agreements with Labour from general knowledge; not checked against a 2026 source."
+  },
+  "Zambia": {
+    "National Assembly": {
+      "United Party for National Development": "gov",
+      "National Reconciliation Party for Unity and Prosperity": "none",
+      "Resolute Party": "none",
+      "Citizens First": "opp",
+      "Zambia Must Prosper": "none",
+      "Independents": "none",
+      "Nominated (presidential appointees)": "none",
+      "Ex officio": "none",
+      "To be determined": "none"
+    },
+    "_coalition": "",
+    "_note": "Presidential appointees and ex officio members have no party: none. Opposition status of NRPUP and Resolute Party not confirmed."
+  },
+  "Germany": {
+    "Bundestag": {
+      "Christian Democratic Union / Christian Social Union": "gov",
+      "Alternative for Germany": "opp",
+      "Social Democratic Party": "gov",
+      "Alliance 90/The Greens": "opp",
+      "The Left": "opp",
+      "Non-attached (incl. SSW)": "none"
+    },
+    "Bundesrat": {
+      "State government delegations (appointed, not party-allocated)": "none"
+    },
+    "_coalition": "CDU/CSU–SPD grand coalition",
+    "_note": "Bundesrat delegations are not party-allocated, so none."
+  },
+  "Luxembourg": {
+    "Chamber of Deputies": {
+      "Christian Social People's Party": "gov",
+      "Democratic Party": "gov",
+      "Luxembourg Socialist Workers' Party": "opp",
+      "Alternative Democratic Reform Party": "opp",
+      "The Greens": "opp",
+      "Pirate Party": "opp",
+      "The Left": "opp"
+    },
+    "_coalition": "CSV–DP",
+    "_note": ""
+  },
+  "Suriname": {
+    "National Assembly": {
+      "National Democratic Party": "gov",
+      "Progressive Reform Party": "gov",
+      "General Liberation and Development Party (ABOP)": "gov",
+      "National Party of Suriname": "gov",
+      "Pertjajah Luhur": "gov",
+      "Brotherhood and Unity in Politics": "gov",
+      "Alternative 2020": "none"
+    },
+    "_coalition": "NDP-led six-party coalition",
+    "_note": "Coalition membership inferred from the six-party count (six of seven parties in the house); Alternative 2020 treated as outside it. Not checked against a source."
+  },
+  "Latvia": {
+    "Saeima": {
+      "United List": "gov",
+      "Latvia First": "opp",
+      "Sovereign Power–Alliance of Young Latvians": "opp",
+      "National Alliance": "gov",
+      "The Progressives": "opp",
+      "New Unity": "opp"
+    },
+    "_coalition": "United List–National Alliance",
+    "_note": "Per the ruling field; PM Andris Kulbergs. New Unity and The Progressives labelled opp as they are outside that coalition."
+  },
+  "Åland": {
+    "Parliament of Åland (Lagting)": {
+      "Liberals for Åland": "gov",
+      "Åland Centre": "gov",
+      "Åland Social Democrats": "gov",
+      "Non-aligned Coalition": "none",
+      "Moderate Coalition for Åland": "opp",
+      "Sustainable Initiative": "none"
+    },
+    "_coalition": "Liberals for Åland–Åland Centre–Åland Social Democrats",
+    "_note": ""
+  },
+  "Fiji": {
+    "Parliament of Fiji": {
+      "People's Alliance": "gov",
+      "People First Party": "none",
+      "National Federation Party": "gov",
+      "Social Democratic Liberal Party": "gov",
+      "Independents (mostly ex-FijiFirst, incl. One Nation)": "none"
+    },
+    "_coalition": "People's Alliance–NFP–SODELPA",
+    "_note": "People First Party alignment not confirmed, so none."
+  },
+  "St. Kitts and Nevis": {
+    "National Assembly": {
+      "Saint Kitts and Nevis Labour Party": "gov",
+      "Concerned Citizens' Movement": "opp",
+      "People's Labour Party": "gov",
+      "People's Action Movement": "gov",
+      "Appointed senators and ex officio Attorney General": "none"
+    },
+    "_coalition": "SKNLP–PAM–PLP",
+    "_note": "Appointed senators and the ex officio Attorney General are not party-allocated, so none."
+  },
+  "French Polynesia": {
+    "Assembly of French Polynesia": {
+      "Tavini Huiraatira": "gov",
+      "A Fano Tia (breakaway pro-independence group)": "gov",
+      "Tapura Huiraatira": "opp",
+      "Independents (not in a party)": "none"
+    },
+    "_coalition": "Tavini–A Fano Tia (pro-independence)",
+    "_note": "Government no longer holds an absolute majority; A Fano Tia labelled gov per the ruling field."
+  },
+  "Mozambique": {
+    "Assembly of the Republic": {
+      "FRELIMO": "gov",
+      "Optimist Party for the Development of Mozambique (PODEMOS)": "opp",
+      "RENAMO": "opp",
+      "Democratic Movement of Mozambique": "opp"
+    },
+    "_coalition": "",
+    "_note": ""
+  },
+  "Anguilla": {
+    "House of Assembly": {
+      "Anguilla United Front": "gov",
+      "Anguilla Progressive Movement": "opp",
+      "Ex officio members (Deputy Governor, Attorney General)": "none"
+    },
+    "_coalition": "",
+    "_note": "Ex officio members are not party-allocated, so none."
+  },
+  "Cabo Verde": {
+    "National Assembly": {
+      "African Party for the Independence of Cape Verde": "gov",
+      "Movement for Democracy": "opp",
+      "Union for a Cape Verde of Change (UCID)": "opp"
+    },
+    "_coalition": "",
+    "_note": "PAICV governs alone per the ruling field, with Francisco Carvalho as PM."
+  },
+  "Hungary": {
+    "National Assembly": {
+      "Tisza Party": "gov",
+      "Fidesz–KDNP": "opp",
+      "Our Homeland Movement": "opp"
+    },
+    "_coalition": "",
+    "_note": ""
+  },
+  "Bahrain": {
+    "Council of Representatives": {
+      "Independents": "none"
+    },
+    "Consultative Council (Shura)": {
+      "Appointed by the King (non-partisan)": "none"
+    },
+    "_coalition": "Non-partisan royal government",
+    "_note": "Shura members are appointed by the King, but the source does not say they are loyal to the ruler, so the rule gives none. A reviewer could reclassify them as gov."
+  },
+  "Marshall Islands": {
+    "Nitijela": {
+      "Independents / informal party groupings (not itemised)": "none"
+    },
+    "Council of Iroij": {
+      "Traditional chiefs (iroij; advisory, non-partisan)": "none"
+    },
+    "_coalition": "Kein Ad / Heine government",
+    "_note": "The source gives no party labels, so every row is none."
+  },
+  "U.S. Virgin Islands": {
+    "Legislature of the Virgin Islands": {
+      "Democratic Party": "gov",
+      "Independents": "none"
+    },
+    "_coalition": "",
+    "_note": "Governor is Democratic, so the Democratic Party is gov per the presidential-style rule."
+  },
+  "Saudi Arabia": {
+    "Consultative Assembly (Shura Council)": {
+      "Appointed by the King (non-partisan)": "none"
+    },
+    "_coalition": "House of Saud",
+    "_note": "Shura members are appointed by the King, but the source does not say they are loyal to the ruler, so the rule gives none. A reviewer could reclassify them as gov."
+  }
+}

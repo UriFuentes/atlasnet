@@ -1,0 +1,453 @@
+{
+ "Argentina": {
+  "Chamber of Deputies": {
+   "La Libertad Avanza": "gov",
+   "Fuerza Patria": "opp",
+   "United Provinces": "none",
+   "Republican Proposal": "gov",
+   "Federal Innovation": "none",
+   "Radical Civic Union": "gov",
+   "Left Front (FIT-U)": "opp",
+   "Independence": "none",
+   "Elijo Catamarca": "none",
+   "Federal Country": "none",
+   "Integration and Development Movement": "gov",
+   "Provincias Unidas / PyT": "none",
+   "Civic Coalition–ARI": "opp",
+   "Federal Meeting": "support",
+   "Adelante Buenos Aires": "none",
+   "Por Santa Cruz": "gov",
+   "Defendamos Córdoba": "none",
+   "La Neuquinidad": "none",
+   "Primero San Luis": "none"
+  },
+  "Senate": {
+   "Popular bloc (Justicialist/Peronist)": "opp",
+   "La Libertad Avanza": "gov",
+   "Radical Civic Union": "gov",
+   "Country Momentum (PRO and allies)": "gov",
+   "Federal Conviction": "support",
+   "Front for the Renewal of Concord": "none",
+   "For Santa Cruz": "gov",
+   "Salteños First": "none",
+   "La Neuquinidad": "none"
+  },
+  "_coalition": "LLA with PRO, UCR, MID and allies (Fuerza del Cambio)",
+  "_note": "Minority government. Federal Meeting labelled support (expected to back Milei); Federal Conviction backed the 2026 budget. Provincial blocs without a verified alignment are none."
+ },
+ "Brazil": {
+  "Chamber of Deputies": {
+   "Liberal Party": "opp",
+   "Workers' Party federation (PT–PCdoB–PV)": "gov",
+   "União Progressista (União Brasil–PP)": "gov",
+   "Social Democratic Party": "gov",
+   "Republicanos": "gov",
+   "Brazilian Democratic Movement": "gov",
+   "Podemos": "none",
+   "PSOL–Rede federation": "gov",
+   "Brazilian Socialist Party": "gov",
+   "PSDB–Cidadania federation": "opp",
+   "Novo": "opp",
+   "PRD–Solidariedade": "none",
+   "Democratic Labour Party": "gov",
+   "Avante": "none",
+   "Missão": "opp"
+  },
+  "Federal Senate": {
+   "Liberal Party": "opp",
+   "União Progressista (União Brasil–PP)": "gov",
+   "Workers' Party": "gov",
+   "Brazilian Democratic Movement": "gov",
+   "Republicanos": "gov",
+   "Social Democratic Party": "gov",
+   "Brazilian Socialist Party": "gov",
+   "Novo": "opp",
+   "Brazilian Social Democracy Party": "opp",
+   "Podemos": "none",
+   "Rede Sustentabilidade": "gov",
+   "Democratic Labour Party": "gov"
+  },
+  "_coalition": "PT-led coalition (Lula) with PSD, MDB, PSB, PDT, PSOL-Rede, União Progressista and Republicanos in the cabinet",
+  "_note": "Cabinet posts held by PSD, MDB, União Brasil (federation with PP), PSB, PDT, PSOL, Rede, PCdoB, PP and Republicanos per 2026 reporting. Alignment of União Progressista and Republicanos is contested, so review them. Podemos, PRD–SD and Avante are unverified and left none."
+ },
+ "Philippines": {
+  "House of Representatives": {
+   "Lakas-CMD": "gov",
+   "National Unity Party": "gov",
+   "Partido Federal ng Pilipinas": "gov",
+   "Nationalist People's Coalition": "gov",
+   "Nacionalista Party": "gov",
+   "Liberal Party": "support",
+   "Party-list representatives (all parties)": "none",
+   "Makabayan-affiliated / MKTZNU": "none",
+   "1-Cebu": "none",
+   "Centrist Democratic Party": "none",
+   "Laban ng Demokratikong Pilipino": "none",
+   "Navoteno": "none",
+   "PDP-Laban": "none",
+   "Independents (incl. 3 HTL)": "none",
+   "Vacant": "none"
+  },
+  "Senate": {
+   "Nationalist People's Coalition": "gov",
+   "Nacionalista Party": "gov",
+   "PDP-Laban": "none",
+   "Independents": "none",
+   "Akbayan": "none",
+   "Katipunan ng Nagkakaisang Pilipino": "none",
+   "Lakas-CMD": "gov",
+   "Liberal Party": "none",
+   "Partido Masang Pilipino": "none"
+  },
+  "_coalition": "Lakas-CMD-led supermajority with PFP, NUP, NPC and Nacionalista",
+  "_note": "Gov and support labels follow the House supermajority alliance pacts. Liberal Party labelled support in the House as a bloc member outside cabinet. PDP-Laban, Makabayan and Senate alignments of Akbayan and the Liberal senator are unverified and left none."
+ },
+ "Gabon": {
+  "National Assembly": {
+   "Democratic Union of Builders": "gov",
+   "Gabonese Democratic Party": "gov",
+   "UDB–PDG joint tickets": "gov",
+   "Rally for the Fatherland and Modernity": "gov",
+   "National Union": "gov",
+   "Gabonese Social Democrats": "gov",
+   "Christian Democratic Bloc": "none",
+   "Democratic Socialist Front": "none",
+   "Rally for the New Republic": "none",
+   "Social Democratic Party": "none",
+   "Union for the Republic": "gov",
+   "Independents": "none",
+   "Vacant (elections cancelled/pending)": "none"
+  },
+  "Senate": {
+   "Democratic Union of Builders": "gov",
+   "Gabonese Democratic Party": "gov",
+   "National Union": "gov",
+   "Electoral alliances (USD/PDG, UDB/PRC, PDG/UDB, RPM/BDC)": "none",
+   "Independents": "none",
+   "Vacant (2 seats not yet filled: Okano, Ndolou)": "none"
+  },
+  "_coalition": "Presidential bloc around UDB (PDG, UN, RPM, UPR, SDG)",
+  "_note": "Presidential system; gov = president's party and the formal presidential coalition formed April 2026. The PDG is the former ruling party now aligned with the president. The mixed electoral-alliance row is none because its members cannot be placed individually."
+ },
+ "DR Congo": {
+  "National Assembly": {
+   "UDPS/Tshisekedi": "gov",
+   "AFDC-A and allies": "none",
+   "Alliance for Change / Union for the Congolese Nation": "none",
+   "Act and Build": "none",
+   "AAAP": "none",
+   "2A / TDC": "none",
+   "Alliance bloc 50": "none",
+   "Movement for the Liberation of the Congo": "none",
+   "Ensemble pour la République": "none",
+   "4AC": "none",
+   "AACPG": "none",
+   "Alliance 2024": "none",
+   "ANB": "none",
+   "AA/C": "none",
+   "Coalition of Democrats": "none",
+   "Other parties (fewer than 10 seats each)": "none",
+   "Carryover from previous legislature (no vote held in some constituencies)": "none"
+  },
+  "Senate": {
+   "Party breakdown not found (indirectly elected by provincial assemblies)": "none"
+  },
+  "_coalition": "Sacred Union of the Nation (USN)",
+  "_note": "Only the UDPS is placed as gov. The other blocs' membership in the Sacred Union was not verified, so they are none. Semi-presidential; the PM also sits in the executive. Senate has no party breakdown."
+ },
+ "Dominican Republic": {
+  "Chamber of Deputies": {
+   "Modern Revolutionary Party": "gov",
+   "Social Christian Reformist Party": "gov",
+   "Dominicans for Change": "none",
+   "ALPAÍS": "none",
+   "Civic Renovation Party": "none",
+   "Liberal Reformist Party": "none",
+   "People's Force": "opp",
+   "Dominican Liberation Party": "opp",
+   "Dominican Revolutionary Party": "opp",
+   "Quisqueyano Christian Democratic Party": "none",
+   "Independent": "none"
+  },
+  "Senate": {
+   "Modern Revolutionary Party": "gov",
+   "Social Christian Reformist Party": "gov",
+   "People First Party": "none",
+   "People's Force": "opp",
+   "Independent": "none"
+  },
+  "_coalition": "PRM and allies",
+  "_note": "Presidential system. Minor parties unverified and left none."
+ },
+ "Czechia": {
+  "Chamber of Deputies": {
+   "ANO 2011": "gov",
+   "Freedom and Direct Democracy": "gov",
+   "Motorists for Themselves": "gov",
+   "Civic Democratic Party (SPOLU)": "opp",
+   "Mayors and Independents": "opp",
+   "Czech Pirate Party": "opp",
+   "KDU-CSL (SPOLU)": "opp",
+   "TOP 09 (SPOLU)": "opp"
+  },
+  "Senate": {
+   "Senate club ODS and TOP 09": "opp",
+   "Senate club Mayors and Independents": "opp",
+   "Senate club ANO and Social Democrats": "gov",
+   "Senate club KDU-CSL and Independents": "opp",
+   "Senate club SEN 21 and Pirates": "opp",
+   "Non-attached": "none"
+  },
+  "_coalition": "ANO-SPD-Motorists (Babiš III)"
+ },
+ "Bangladesh": {
+  "Jatiya Sangsad (House of the Nation)": {
+   "Bangladesh Nationalist Party": "gov",
+   "Bangladesh Jamaat-e-Islami": "opp",
+   "National Citizen Party": "opp",
+   "Bangladesh Khelafat Majlish": "opp",
+   "Bangladesh Jatiya Party": "opp",
+   "Gono Odhikar Parishad": "none",
+   "Greater Sunni Alliance": "none",
+   "Jatiya Ganotantrik Party": "none",
+   "Khelafat Majlish (other) / KM": "none",
+   "Islami Andolan Bangladesh": "none",
+   "Independents": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "BNP government",
+  "_note": "Parliamentary; gov = BNP as the ruling party. Jamaat and NCP labelled opp; minor parties' alignments were not verified, so they are none."
+ },
+ "Senegal": {
+  "National Assembly": {
+   "PASTEF": "gov",
+   "Takku Wallu Sénégal": "opp",
+   "Jàmm ak Njariñ": "none",
+   "Sàmm Sa Kàddu": "none",
+   "Andu Nawlé": "none",
+   "Farlu": "none",
+   "Jël Linu Moom": "none",
+   "Kiraay ak Natangue": "none",
+   "Sénégaal Kese": "none",
+   "Sopi Senegal": "none",
+   "And Ci Koolutè": "none",
+   "And Beesal Sénégal": "none"
+  },
+  "_coalition": "PASTEF government",
+  "_note": "Semi-presidential. Small groups unverified and left none."
+ },
+ "Ecuador": {
+  "National Assembly": {
+   "National Democratic Action": "gov",
+   "Citizen Revolution": "opp",
+   "Pachakutik": "opp",
+   "Social Christian Party": "none",
+   "Provincial movements": "none",
+   "Popular Unity": "opp",
+   "Patriotic Society Party": "none",
+   "RETO": "none",
+   "Independents": "none"
+  },
+  "_coalition": "ADN government",
+  "_note": "Social Christian Party and provincial movements unverified, left none."
+ },
+ "Greece": {
+  "Hellenic Parliament": {
+   "New Democracy": "gov",
+   "PASOK–KINAL": "opp",
+   "Independents": "none",
+   "Communist Party of Greece": "opp",
+   "Syriza": "opp",
+   "Greek Solution": "opp",
+   "Niki": "opp",
+   "Course of Freedom": "opp",
+   "Vacant": "none"
+  },
+  "_coalition": "New Democracy majority government"
+ },
+ "South Korea": {
+  "National Assembly": {
+   "Democratic Party of Korea": "gov",
+   "People Power Party": "opp",
+   "Rebuilding Korea Party": "none",
+   "Progressive Party": "none",
+   "Reform Party": "opp",
+   "Basic Income Party": "none",
+   "Social Democratic Party": "none",
+   "Independents": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "DPK presidential government",
+  "_note": "Presidential system; gov = President Lee Jae Myung's party. Minor parties unverified and left none."
+ },
+ "Sweden": {
+  "Riksdag": {
+   "Social Democratic Party": "opp",
+   "Moderate Party": "gov",
+   "Sweden Democrats": "support",
+   "Left Party": "opp",
+   "Centre Party": "gov",
+   "Christian Democrats": "gov",
+   "Green Party": "opp",
+   "Liberals": "gov"
+  },
+  "_coalition": "M-C-KD-L minority government; SD supports from outside cabinet",
+  "_note": "Kristersson was re-elected PM on 30 Nov 2026, so the caretaker government in the ruling field has been replaced by a four-party minority government (M, C, KD, L). SD supports from outside the cabinet."
+ },
+ "Northern Mariana Islands": {
+  "House of Representatives": {
+   "Independents": "none",
+   "Republican Party": "gov",
+   "Democratic Party": "opp"
+  },
+  "Senate": {
+   "Republican Party (elected 2026)": "gov",
+   "Independents (elected 2026)": "none",
+   "Democratic Party (elected 2026)": "opp",
+   "Holdover senators not up in 2026 (party split not verified)": "none"
+  },
+  "_coalition": "US presidential party (GOP) allies",
+  "_note": "Commonwealth with a non-partisan-dominated legislature. Applied the presidential-system rule: the Republican Party (President Trump's party) is gov and the Democratic Party is opp. Independents none. Holdover senators' party split is unverified, so none."
+ },
+ "Zimbabwe": {
+  "National Assembly": {
+   "ZANU-PF": "gov",
+   "Citizens Coalition for Change": "opp"
+  },
+  "Senate": {
+   "ZANU-PF": "gov",
+   "Citizens Coalition for Change": "opp",
+   "Chiefs": "none",
+   "Persons with disabilities": "none",
+   "Youth": "none"
+  },
+  "_coalition": "ZANU-PF dominant-party government",
+  "_note": "Chiefs and reserved-seat groups are non-partisan, so none."
+ },
+ "Togo": {
+  "National Assembly": {
+   "Union for the Republic": "gov",
+   "Alliance of Democrats for Integral Development": "none",
+   "National Alliance for Change": "opp",
+   "Democratic Forces for the Republic": "opp",
+   "Dynamic for the Majority of the People": "none"
+  },
+  "Senate": {
+   "Senators": "none"
+  },
+  "_coalition": "UNIR (PM Faure Gnassingbé)",
+  "_note": "Parliamentary with a ceremonial president; the PM heads the government. Small parties unverified and left none. Senate party breakdown not found, UNIR-dominated, so none."
+ },
+ "Bermuda": {
+  "House of Assembly": {
+   "Progressive Labour Party": "gov",
+   "One Bermuda Alliance": "opp"
+  },
+  "Senate": {
+   "Progressive Labour Party (Premier's nominees)": "gov",
+   "One Bermuda Alliance (Opposition Leader's nominees)": "opp",
+   "Governor's appointees (independent)": "none"
+  },
+  "_coalition": "PLP government"
+ },
+ "Costa Rica": {
+  "Legislative Assembly": {
+   "Sovereign People's Party": "gov",
+   "National Liberation Party": "opp",
+   "Broad Front": "opp",
+   "Social Christian Unity Party": "opp",
+   "Citizens' Agenda Coalition (Coalición Agenda Ciudadana)": "none"
+  },
+  "_coalition": "PPSO government",
+  "_note": "Presidential system; gov = President Laura Fernández's party."
+ },
+ "Honduras": {
+  "National Congress": {
+   "National Party": "gov",
+   "Liberal Party": "opp",
+   "Liberty and Refoundation": "opp",
+   "Innovation and Unity Party": "none",
+   "Christian Democratic Party": "none"
+  },
+  "_coalition": "National Party government (President Asfura)",
+  "_note": "Presidential system. Liberal Party labelled opp, not verified against the government, so review. PINU and DC left none."
+ },
+ "Bahamas": {
+  "House of Assembly": {
+   "Progressive Liberal Party": "gov",
+   "Free National Movement": "opp"
+  },
+  "Senate": {
+   "Progressive Liberal Party (government appointees)": "gov",
+   "Free National Movement (opposition appointees)": "opp"
+  },
+  "_coalition": "PLP government"
+ },
+ "Jamaica": {
+  "House of Representatives": {
+   "Jamaica Labour Party": "gov",
+   "People's National Party": "opp"
+  },
+  "Senate": {
+   "Jamaica Labour Party": "gov",
+   "People's National Party": "opp"
+  },
+  "_coalition": "JLP government"
+ },
+ "Tanzania": {
+  "National Assembly (Bunge)": {
+   "Chama Cha Mapinduzi": "gov",
+   "Alliance for Change and Transparency": "opp",
+   "Chama cha Demokrasia na Maendeleo (CHAUMMA)": "opp",
+   "Attorney General (ex officio)": "none"
+  },
+  "_coalition": "CCM dominant-party government",
+  "_note": "Attorney General sits ex officio with no party, so none."
+ },
+ "Djibouti": {
+  "National Assembly": {
+   "Union for the Presidential Majority": "gov",
+   "UDJ–PDD coalition": "opp",
+   "Centre of Unified Democrats": "none"
+  },
+  "_coalition": "UMP presidential majority",
+  "_note": "Dominant-party presidential state. Alignment of CDU not verified, so none."
+ },
+ "Saint Helena": {
+  "Legislative Council": {
+   "Elected members (non-partisan independents)": "none",
+   "Attorney General (ex officio)": "none",
+   "Speaker and Deputy Speaker (presiding officers)": "none"
+  },
+  "_note": "Non-partisan legislature; all rows are non-party or presiding officers, so none."
+ },
+ "Laos": {
+  "National Assembly": {
+   "Lao People's Revolutionary Party": "gov",
+   "Independents (party-vetted)": "none"
+  },
+  "_coalition": "LPRP sole legal party",
+  "_note": "Party-vetted independents are not shown to be appointed by or loyal to the ruler, so none."
+ },
+ "Somalia": {
+  "House of the People": {
+   "Indirectly elected, clan-based (no party breakdown available)": "none"
+  },
+  "Upper House (Senate)": {
+   "Indirectly elected by federal member states (no party breakdown available)": "none"
+  },
+  "_note": "No party breakdown available for either chamber; clan-based and state-elected seats have no party, so none."
+ },
+ "Cuba": {
+  "National Assembly of People's Power": {
+   "Communist Party of Cuba (officially nominated candidates; 442 are party members)": "gov"
+  },
+  "_coalition": "Communist Party of Cuba (sole legal party)"
+ },
+ "Monaco": {
+  "National Council": {
+   "Monegasque National Union (Priorite Monaco, Horizon Monaco, Union Monegasque)": "gov"
+  },
+  "_coalition": "Monegasque National Union government (Minister of State Mirmand)"
+ }
+}

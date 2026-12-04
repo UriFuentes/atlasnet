@@ -1,0 +1,1661 @@
+[
+{
+"name": "Zimbabwe",
+"num": "716",
+"iso3": "ZWE",
+"iso2": "ZW",
+"currency": "USD"
+},
+{
+"name": "Zambia",
+"num": "894",
+"iso3": "ZMB",
+"iso2": "ZM",
+"currency": "ZMW"
+},
+{
+"name": "Yemen",
+"num": "887",
+"iso3": "YEM",
+"iso2": "YE",
+"currency": "YER"
+},
+{
+"name": "Vietnam",
+"num": "704",
+"iso3": "VNM",
+"iso2": "VN",
+"currency": "VND"
+},
+{
+"name": "Venezuela",
+"num": "862",
+"iso3": "VEN",
+"iso2": "VE",
+"currency": "VES"
+},
+{
+"name": "Vatican",
+"num": "336",
+"iso3": "VAT",
+"iso2": "VA",
+"currency": "EUR"
+},
+{
+"name": "Vanuatu",
+"num": "548",
+"iso3": "VUT",
+"iso2": "VU",
+"currency": "VUV"
+},
+{
+"name": "Uzbekistan",
+"num": "860",
+"iso3": "UZB",
+"iso2": "UZ",
+"currency": "UZS"
+},
+{
+"name": "Uruguay",
+"num": "858",
+"iso3": "URY",
+"iso2": "UY",
+"currency": "UYU"
+},
+{
+"name": "Micronesia",
+"num": "583",
+"iso3": "FSM",
+"iso2": "FM",
+"currency": "USD"
+},
+{
+"name": "Marshall Islands",
+"num": "584",
+"iso3": "MHL",
+"iso2": "MH",
+"currency": "USD"
+},
+{
+"name": "Northern Mariana Islands",
+"num": "580",
+"iso3": "MNP",
+"iso2": "MP",
+"currency": "USD"
+},
+{
+"name": "U.S. Virgin Islands",
+"num": "850",
+"iso3": "VIR",
+"iso2": "VI",
+"currency": "USD"
+},
+{
+"name": "Guam",
+"num": "316",
+"iso3": "GUM",
+"iso2": "GU",
+"currency": "USD"
+},
+{
+"name": "American Samoa",
+"num": "016",
+"iso3": "ASM",
+"iso2": "AS",
+"currency": "USD"
+},
+{
+"name": "Puerto Rico",
+"num": "630",
+"iso3": "PRI",
+"iso2": "PR",
+"currency": "USD"
+},
+{
+"name": "United States",
+"num": "840",
+"iso3": "USA",
+"iso2": "US",
+"currency": "USD"
+},
+{
+"name": "South Georgia",
+"num": "239",
+"iso3": "SGS",
+"iso2": "GS",
+"currency": "GBP"
+},
+{
+"name": "British Indian Ocean Territory",
+"num": "086",
+"iso3": "IOT",
+"iso2": "IO",
+"currency": "USD"
+},
+{
+"name": "Saint Helena",
+"num": "654",
+"iso3": "SHN",
+"iso2": "SH",
+"currency": "SHP"
+},
+{
+"name": "Pitcairn Is.",
+"num": "612",
+"iso3": "PCN",
+"iso2": "PN",
+"currency": "NZD"
+},
+{
+"name": "Anguilla",
+"num": "660",
+"iso3": "AIA",
+"iso2": "AI",
+"currency": "XCD"
+},
+{
+"name": "Falkland Islands",
+"num": "238",
+"iso3": "FLK",
+"iso2": "FK",
+"currency": "FKP"
+},
+{
+"name": "Cayman Islands",
+"num": "136",
+"iso3": "CYM",
+"iso2": "KY",
+"currency": "KYD"
+},
+{
+"name": "Bermuda",
+"num": "060",
+"iso3": "BMU",
+"iso2": "BM",
+"currency": "BMD"
+},
+{
+"name": "British Virgin Islands",
+"num": "092",
+"iso3": "VGB",
+"iso2": "VG",
+"currency": "USD"
+},
+{
+"name": "Turks and Caicos Islands",
+"num": "796",
+"iso3": "TCA",
+"iso2": "TC",
+"currency": "USD"
+},
+{
+"name": "Montserrat",
+"num": "500",
+"iso3": "MSR",
+"iso2": "MS",
+"currency": "XCD"
+},
+{
+"name": "Jersey",
+"num": "832",
+"iso3": "JEY",
+"iso2": "JE",
+"currency": "GBP"
+},
+{
+"name": "Guernsey",
+"num": "831",
+"iso3": "GGY",
+"iso2": "GG",
+"currency": "GBP"
+},
+{
+"name": "Isle of Man",
+"num": "833",
+"iso3": "IMN",
+"iso2": "IM",
+"currency": "GBP"
+},
+{
+"name": "United Kingdom",
+"num": "826",
+"iso3": "GBR",
+"iso2": "GB",
+"currency": "GBP"
+},
+{
+"name": "United Arab Emirates",
+"num": "784",
+"iso3": "ARE",
+"iso2": "AE",
+"currency": "AED"
+},
+{
+"name": "Ukraine",
+"num": "804",
+"iso3": "UKR",
+"iso2": "UA",
+"currency": "UAH"
+},
+{
+"name": "Uganda",
+"num": "800",
+"iso3": "UGA",
+"iso2": "UG",
+"currency": "UGX"
+},
+{
+"name": "Turkmenistan",
+"num": "795",
+"iso3": "TKM",
+"iso2": "TM",
+"currency": "TMT"
+},
+{
+"name": "Turkey",
+"num": "792",
+"iso3": "TUR",
+"iso2": "TR",
+"currency": "TRY"
+},
+{
+"name": "Tunisia",
+"num": "788",
+"iso3": "TUN",
+"iso2": "TN",
+"currency": "TND"
+},
+{
+"name": "Trinidad and Tobago",
+"num": "780",
+"iso3": "TTO",
+"iso2": "TT",
+"currency": "TTD"
+},
+{
+"name": "Tonga",
+"num": "776",
+"iso3": "TON",
+"iso2": "TO",
+"currency": "TOP"
+},
+{
+"name": "Togo",
+"num": "768",
+"iso3": "TGO",
+"iso2": "TG",
+"currency": "XOF"
+},
+{
+"name": "Timor-Leste",
+"num": "626",
+"iso3": "TLS",
+"iso2": "TL",
+"currency": "USD"
+},
+{
+"name": "Thailand",
+"num": "764",
+"iso3": "THA",
+"iso2": "TH",
+"currency": "THB"
+},
+{
+"name": "Tanzania",
+"num": "834",
+"iso3": "TZA",
+"iso2": "TZ",
+"currency": "TZS"
+},
+{
+"name": "Tajikistan",
+"num": "762",
+"iso3": "TJK",
+"iso2": "TJ",
+"currency": "TJS"
+},
+{
+"name": "Taiwan",
+"num": "158",
+"iso3": "TWN",
+"iso2": "TW",
+"currency": "TWD"
+},
+{
+"name": "Syria",
+"num": "760",
+"iso3": "SYR",
+"iso2": "SY",
+"currency": "SYP"
+},
+{
+"name": "Switzerland",
+"num": "756",
+"iso3": "CHE",
+"iso2": "CH",
+"currency": "CHF"
+},
+{
+"name": "Sweden",
+"num": "752",
+"iso3": "SWE",
+"iso2": "SE",
+"currency": "SEK"
+},
+{
+"name": "Eswatini",
+"num": "748",
+"iso3": "SWZ",
+"iso2": "SZ",
+"currency": "SZL"
+},
+{
+"name": "Suriname",
+"num": "740",
+"iso3": "SUR",
+"iso2": "SR",
+"currency": "SRD"
+},
+{
+"name": "South Sudan",
+"num": "728",
+"iso3": "SSD",
+"iso2": "SS",
+"currency": "SSP"
+},
+{
+"name": "Sudan",
+"num": "729",
+"iso3": "SDN",
+"iso2": "SD",
+"currency": "SDG"
+},
+{
+"name": "Sri Lanka",
+"num": "144",
+"iso3": "LKA",
+"iso2": "LK",
+"currency": "LKR"
+},
+{
+"name": "Spain",
+"num": "724",
+"iso3": "ESP",
+"iso2": "ES",
+"currency": "EUR"
+},
+{
+"name": "South Korea",
+"num": "410",
+"iso3": "KOR",
+"iso2": "KR",
+"currency": "KRW"
+},
+{
+"name": "South Africa",
+"num": "710",
+"iso3": "ZAF",
+"iso2": "ZA",
+"currency": "ZAR"
+},
+{
+"name": "Somalia",
+"num": "706",
+"iso3": "SOM",
+"iso2": "SO",
+"currency": "SOS"
+},
+{
+"name": "Solomon Islands",
+"num": "090",
+"iso3": "SLB",
+"iso2": "SB",
+"currency": "SBD"
+},
+{
+"name": "Slovakia",
+"num": "703",
+"iso3": "SVK",
+"iso2": "SK",
+"currency": "EUR"
+},
+{
+"name": "Slovenia",
+"num": "705",
+"iso3": "SVN",
+"iso2": "SI",
+"currency": "EUR"
+},
+{
+"name": "Singapore",
+"num": "702",
+"iso3": "SGP",
+"iso2": "SG",
+"currency": "SGD"
+},
+{
+"name": "Sierra Leone",
+"num": "694",
+"iso3": "SLE",
+"iso2": "SL",
+"currency": "SLE"
+},
+{
+"name": "Seychelles",
+"num": "690",
+"iso3": "SYC",
+"iso2": "SC",
+"currency": "SCR"
+},
+{
+"name": "Serbia",
+"num": "688",
+"iso3": "SRB",
+"iso2": "RS",
+"currency": "RSD"
+},
+{
+"name": "Senegal",
+"num": "686",
+"iso3": "SEN",
+"iso2": "SN",
+"currency": "XOF"
+},
+{
+"name": "Saudi Arabia",
+"num": "682",
+"iso3": "SAU",
+"iso2": "SA",
+"currency": "SAR"
+},
+{
+"name": "São Tomé and Príncipe",
+"num": "678",
+"iso3": "STP",
+"iso2": "ST",
+"currency": "STN"
+},
+{
+"name": "San Marino",
+"num": "674",
+"iso3": "SMR",
+"iso2": "SM",
+"currency": "EUR"
+},
+{
+"name": "Samoa",
+"num": "882",
+"iso3": "WSM",
+"iso2": "WS",
+"currency": "WST"
+},
+{
+"name": "St. Vincent and the Grenadines",
+"num": "670",
+"iso3": "VCT",
+"iso2": "VC",
+"currency": "XCD"
+},
+{
+"name": "Saint Lucia",
+"num": "662",
+"iso3": "LCA",
+"iso2": "LC",
+"currency": "XCD"
+},
+{
+"name": "St. Kitts and Nevis",
+"num": "659",
+"iso3": "KNA",
+"iso2": "KN",
+"currency": "XCD"
+},
+{
+"name": "Rwanda",
+"num": "646",
+"iso3": "RWA",
+"iso2": "RW",
+"currency": "RWF"
+},
+{
+"name": "Russia",
+"num": "643",
+"iso3": "RUS",
+"iso2": "RU",
+"currency": "RUB"
+},
+{
+"name": "Romania",
+"num": "642",
+"iso3": "ROU",
+"iso2": "RO",
+"currency": "RON"
+},
+{
+"name": "Qatar",
+"num": "634",
+"iso3": "QAT",
+"iso2": "QA",
+"currency": "QAR"
+},
+{
+"name": "Portugal",
+"num": "620",
+"iso3": "PRT",
+"iso2": "PT",
+"currency": "EUR"
+},
+{
+"name": "Poland",
+"num": "616",
+"iso3": "POL",
+"iso2": "PL",
+"currency": "PLN"
+},
+{
+"name": "Philippines",
+"num": "608",
+"iso3": "PHL",
+"iso2": "PH",
+"currency": "PHP"
+},
+{
+"name": "Peru",
+"num": "604",
+"iso3": "PER",
+"iso2": "PE",
+"currency": "PEN"
+},
+{
+"name": "Paraguay",
+"num": "600",
+"iso3": "PRY",
+"iso2": "PY",
+"currency": "PYG"
+},
+{
+"name": "Papua New Guinea",
+"num": "598",
+"iso3": "PNG",
+"iso2": "PG",
+"currency": "PGK"
+},
+{
+"name": "Panama",
+"num": "591",
+"iso3": "PAN",
+"iso2": "PA",
+"currency": "PAB"
+},
+{
+"name": "Palau",
+"num": "585",
+"iso3": "PLW",
+"iso2": "PW",
+"currency": "USD"
+},
+{
+"name": "Pakistan",
+"num": "586",
+"iso3": "PAK",
+"iso2": "PK",
+"currency": "PKR"
+},
+{
+"name": "Oman",
+"num": "512",
+"iso3": "OMN",
+"iso2": "OM",
+"currency": "OMR"
+},
+{
+"name": "Norway",
+"num": "578",
+"iso3": "NOR",
+"iso2": "NO",
+"currency": "NOK"
+},
+{
+"name": "North Korea",
+"num": "408",
+"iso3": "PRK",
+"iso2": "KP",
+"currency": "KPW"
+},
+{
+"name": "Nigeria",
+"num": "566",
+"iso3": "NGA",
+"iso2": "NG",
+"currency": "NGN"
+},
+{
+"name": "Niger",
+"num": "562",
+"iso3": "NER",
+"iso2": "NE",
+"currency": "XOF"
+},
+{
+"name": "Nicaragua",
+"num": "558",
+"iso3": "NIC",
+"iso2": "NI",
+"currency": "NIO"
+},
+{
+"name": "New Zealand",
+"num": "554",
+"iso3": "NZL",
+"iso2": "NZ",
+"currency": "NZD"
+},
+{
+"name": "Niue",
+"num": "570",
+"iso3": "NIU",
+"iso2": "NU",
+"currency": "NZD"
+},
+{
+"name": "Cook Islands",
+"num": "184",
+"iso3": "COK",
+"iso2": "CK",
+"currency": "NZD"
+},
+{
+"name": "Netherlands",
+"num": "528",
+"iso3": "NLD",
+"iso2": "NL",
+"currency": "EUR"
+},
+{
+"name": "Aruba",
+"num": "533",
+"iso3": "ABW",
+"iso2": "AW",
+"currency": "AWG"
+},
+{
+"name": "Curaçao",
+"num": "531",
+"iso3": "CUW",
+"iso2": "CW",
+"currency": "XCG"
+},
+{
+"name": "Nepal",
+"num": "524",
+"iso3": "NPL",
+"iso2": "NP",
+"currency": "NPR"
+},
+{
+"name": "Nauru",
+"num": "520",
+"iso3": "NRU",
+"iso2": "NR",
+"currency": "AUD"
+},
+{
+"name": "Namibia",
+"num": "516",
+"iso3": "NAM",
+"iso2": "NA",
+"currency": "ZAR"
+},
+{
+"name": "Mozambique",
+"num": "508",
+"iso3": "MOZ",
+"iso2": "MZ",
+"currency": "MZN"
+},
+{
+"name": "Morocco",
+"num": "504",
+"iso3": "MAR",
+"iso2": "MA",
+"currency": "MAD"
+},
+{
+"name": "Western Sahara",
+"num": "732",
+"iso3": "ESH",
+"iso2": "EH",
+"currency": "MAD"
+},
+{
+"name": "Montenegro",
+"num": "499",
+"iso3": "MNE",
+"iso2": "ME",
+"currency": "EUR"
+},
+{
+"name": "Mongolia",
+"num": "496",
+"iso3": "MNG",
+"iso2": "MN",
+"currency": "MNT"
+},
+{
+"name": "Moldova",
+"num": "498",
+"iso3": "MDA",
+"iso2": "MD",
+"currency": "MDL"
+},
+{
+"name": "Monaco",
+"num": "492",
+"iso3": "MCO",
+"iso2": "MC",
+"currency": "EUR"
+},
+{
+"name": "Mexico",
+"num": "484",
+"iso3": "MEX",
+"iso2": "MX",
+"currency": "MXN"
+},
+{
+"name": "Mauritius",
+"num": "480",
+"iso3": "MUS",
+"iso2": "MU",
+"currency": "MUR"
+},
+{
+"name": "Mauritania",
+"num": "478",
+"iso3": "MRT",
+"iso2": "MR",
+"currency": "MRU"
+},
+{
+"name": "Malta",
+"num": "470",
+"iso3": "MLT",
+"iso2": "MT",
+"currency": "EUR"
+},
+{
+"name": "Mali",
+"num": "466",
+"iso3": "MLI",
+"iso2": "ML",
+"currency": "XOF"
+},
+{
+"name": "Maldives",
+"num": "462",
+"iso3": "MDV",
+"iso2": "MV",
+"currency": "MVR"
+},
+{
+"name": "Malaysia",
+"num": "458",
+"iso3": "MYS",
+"iso2": "MY",
+"currency": "MYR"
+},
+{
+"name": "Malawi",
+"num": "454",
+"iso3": "MWI",
+"iso2": "MW",
+"currency": "MWK"
+},
+{
+"name": "Madagascar",
+"num": "450",
+"iso3": "MDG",
+"iso2": "MG",
+"currency": "MGA"
+},
+{
+"name": "North Macedonia",
+"num": "807",
+"iso3": "MKD",
+"iso2": "MK",
+"currency": "MKD"
+},
+{
+"name": "Luxembourg",
+"num": "442",
+"iso3": "LUX",
+"iso2": "LU",
+"currency": "EUR"
+},
+{
+"name": "Lithuania",
+"num": "440",
+"iso3": "LTU",
+"iso2": "LT",
+"currency": "EUR"
+},
+{
+"name": "Liechtenstein",
+"num": "438",
+"iso3": "LIE",
+"iso2": "LI",
+"currency": "CHF"
+},
+{
+"name": "Libya",
+"num": "434",
+"iso3": "LBY",
+"iso2": "LY",
+"currency": "LYD"
+},
+{
+"name": "Liberia",
+"num": "430",
+"iso3": "LBR",
+"iso2": "LR",
+"currency": "LRD"
+},
+{
+"name": "Lesotho",
+"num": "426",
+"iso3": "LSO",
+"iso2": "LS",
+"currency": "ZAR"
+},
+{
+"name": "Lebanon",
+"num": "422",
+"iso3": "LBN",
+"iso2": "LB",
+"currency": "LBP"
+},
+{
+"name": "Latvia",
+"num": "428",
+"iso3": "LVA",
+"iso2": "LV",
+"currency": "EUR"
+},
+{
+"name": "Laos",
+"num": "418",
+"iso3": "LAO",
+"iso2": "LA",
+"currency": "LAK"
+},
+{
+"name": "Kyrgyzstan",
+"num": "417",
+"iso3": "KGZ",
+"iso2": "KG",
+"currency": "KGS"
+},
+{
+"name": "Kuwait",
+"num": "414",
+"iso3": "KWT",
+"iso2": "KW",
+"currency": "KWD"
+},
+{
+"name": "Kosovo",
+"num": null,
+"iso3": "XKX",
+"iso2": "XK",
+"currency": "EUR"
+},
+{
+"name": "Kiribati",
+"num": "296",
+"iso3": "KIR",
+"iso2": "KI",
+"currency": "AUD"
+},
+{
+"name": "Kenya",
+"num": "404",
+"iso3": "KEN",
+"iso2": "KE",
+"currency": "KES"
+},
+{
+"name": "Kazakhstan",
+"num": "398",
+"iso3": "KAZ",
+"iso2": "KZ",
+"currency": "KZT"
+},
+{
+"name": "Jordan",
+"num": "400",
+"iso3": "JOR",
+"iso2": "JO",
+"currency": "JOD"
+},
+{
+"name": "Japan",
+"num": "392",
+"iso3": "JPN",
+"iso2": "JP",
+"currency": "JPY"
+},
+{
+"name": "Jamaica",
+"num": "388",
+"iso3": "JAM",
+"iso2": "JM",
+"currency": "JMD"
+},
+{
+"name": "Italy",
+"num": "380",
+"iso3": "ITA",
+"iso2": "IT",
+"currency": "EUR"
+},
+{
+"name": "Israel",
+"num": "376",
+"iso3": "ISR",
+"iso2": "IL",
+"currency": "ILS"
+},
+{
+"name": "Palestine",
+"num": "275",
+"iso3": "PSE",
+"iso2": "PS",
+"currency": "ILS"
+},
+{
+"name": "Ireland",
+"num": "372",
+"iso3": "IRL",
+"iso2": "IE",
+"currency": "EUR"
+},
+{
+"name": "Iraq",
+"num": "368",
+"iso3": "IRQ",
+"iso2": "IQ",
+"currency": "IQD"
+},
+{
+"name": "Iran",
+"num": "364",
+"iso3": "IRN",
+"iso2": "IR",
+"currency": "IRR"
+},
+{
+"name": "Indonesia",
+"num": "360",
+"iso3": "IDN",
+"iso2": "ID",
+"currency": "IDR"
+},
+{
+"name": "India",
+"num": "356",
+"iso3": "IND",
+"iso2": "IN",
+"currency": "INR"
+},
+{
+"name": "Iceland",
+"num": "352",
+"iso3": "ISL",
+"iso2": "IS",
+"currency": "ISK"
+},
+{
+"name": "Hungary",
+"num": "348",
+"iso3": "HUN",
+"iso2": "HU",
+"currency": "HUF"
+},
+{
+"name": "Honduras",
+"num": "340",
+"iso3": "HND",
+"iso2": "HN",
+"currency": "HNL"
+},
+{
+"name": "Haiti",
+"num": "332",
+"iso3": "HTI",
+"iso2": "HT",
+"currency": "HTG"
+},
+{
+"name": "Guyana",
+"num": "328",
+"iso3": "GUY",
+"iso2": "GY",
+"currency": "GYD"
+},
+{
+"name": "Guinea-Bissau",
+"num": "624",
+"iso3": "GNB",
+"iso2": "GW",
+"currency": "XOF"
+},
+{
+"name": "Guinea",
+"num": "324",
+"iso3": "GIN",
+"iso2": "GN",
+"currency": "GNF"
+},
+{
+"name": "Guatemala",
+"num": "320",
+"iso3": "GTM",
+"iso2": "GT",
+"currency": "GTQ"
+},
+{
+"name": "Grenada",
+"num": "308",
+"iso3": "GRD",
+"iso2": "GD",
+"currency": "XCD"
+},
+{
+"name": "Greece",
+"num": "300",
+"iso3": "GRC",
+"iso2": "GR",
+"currency": "EUR"
+},
+{
+"name": "Ghana",
+"num": "288",
+"iso3": "GHA",
+"iso2": "GH",
+"currency": "GHS"
+},
+{
+"name": "Germany",
+"num": "276",
+"iso3": "DEU",
+"iso2": "DE",
+"currency": "EUR"
+},
+{
+"name": "Georgia",
+"num": "268",
+"iso3": "GEO",
+"iso2": "GE",
+"currency": "GEL"
+},
+{
+"name": "Gambia",
+"num": "270",
+"iso3": "GMB",
+"iso2": "GM",
+"currency": "GMD"
+},
+{
+"name": "Gabon",
+"num": "266",
+"iso3": "GAB",
+"iso2": "GA",
+"currency": "XAF"
+},
+{
+"name": "France",
+"num": "250",
+"iso3": "FRA",
+"iso2": "FR",
+"currency": "EUR"
+},
+{
+"name": "St. Pierre and Miquelon",
+"num": "666",
+"iso3": "SPM",
+"iso2": "PM",
+"currency": "EUR"
+},
+{
+"name": "Wallis and Futuna",
+"num": "876",
+"iso3": "WLF",
+"iso2": "WF",
+"currency": "XPF"
+},
+{
+"name": "St-Martin",
+"num": "663",
+"iso3": "MAF",
+"iso2": "MF",
+"currency": "EUR"
+},
+{
+"name": "St-Barthélemy",
+"num": "652",
+"iso3": "BLM",
+"iso2": "BL",
+"currency": "EUR"
+},
+{
+"name": "French Polynesia",
+"num": "258",
+"iso3": "PYF",
+"iso2": "PF",
+"currency": "XPF"
+},
+{
+"name": "New Caledonia",
+"num": "540",
+"iso3": "NCL",
+"iso2": "NC",
+"currency": "XPF"
+},
+{
+"name": "French Southern Lands",
+"num": "260",
+"iso3": "ATF",
+"iso2": "TF",
+"currency": "EUR"
+},
+{
+"name": "Åland",
+"num": "248",
+"iso3": "ALA",
+"iso2": "AX",
+"currency": "EUR"
+},
+{
+"name": "Finland",
+"num": "246",
+"iso3": "FIN",
+"iso2": "FI",
+"currency": "EUR"
+},
+{
+"name": "Fiji",
+"num": "242",
+"iso3": "FJI",
+"iso2": "FJ",
+"currency": "FJD"
+},
+{
+"name": "Ethiopia",
+"num": "231",
+"iso3": "ETH",
+"iso2": "ET",
+"currency": "ETB"
+},
+{
+"name": "Estonia",
+"num": "233",
+"iso3": "EST",
+"iso2": "EE",
+"currency": "EUR"
+},
+{
+"name": "Eritrea",
+"num": "232",
+"iso3": "ERI",
+"iso2": "ER",
+"currency": "ERN"
+},
+{
+"name": "Equatorial Guinea",
+"num": "226",
+"iso3": "GNQ",
+"iso2": "GQ",
+"currency": "XAF"
+},
+{
+"name": "El Salvador",
+"num": "222",
+"iso3": "SLV",
+"iso2": "SV",
+"currency": "USD"
+},
+{
+"name": "Egypt",
+"num": "818",
+"iso3": "EGY",
+"iso2": "EG",
+"currency": "EGP"
+},
+{
+"name": "Ecuador",
+"num": "218",
+"iso3": "ECU",
+"iso2": "EC",
+"currency": "USD"
+},
+{
+"name": "Dominican Republic",
+"num": "214",
+"iso3": "DOM",
+"iso2": "DO",
+"currency": "DOP"
+},
+{
+"name": "Dominica",
+"num": "212",
+"iso3": "DMA",
+"iso2": "DM",
+"currency": "XCD"
+},
+{
+"name": "Djibouti",
+"num": "262",
+"iso3": "DJI",
+"iso2": "DJ",
+"currency": "DJF"
+},
+{
+"name": "Greenland",
+"num": "304",
+"iso3": "GRL",
+"iso2": "GL",
+"currency": "DKK"
+},
+{
+"name": "Faroe Islands",
+"num": "234",
+"iso3": "FRO",
+"iso2": "FO",
+"currency": "DKK"
+},
+{
+"name": "Denmark",
+"num": "208",
+"iso3": "DNK",
+"iso2": "DK",
+"currency": "DKK"
+},
+{
+"name": "Czechia",
+"num": "203",
+"iso3": "CZE",
+"iso2": "CZ",
+"currency": "CZK"
+},
+{
+"name": "Cyprus",
+"num": "196",
+"iso3": "CYP",
+"iso2": "CY",
+"currency": "EUR"
+},
+{
+"name": "Cuba",
+"num": "192",
+"iso3": "CUB",
+"iso2": "CU",
+"currency": "CUP"
+},
+{
+"name": "Croatia",
+"num": "191",
+"iso3": "HRV",
+"iso2": "HR",
+"currency": "EUR"
+},
+{
+"name": "Côte d'Ivoire",
+"num": "384",
+"iso3": "CIV",
+"iso2": "CI",
+"currency": "XOF"
+},
+{
+"name": "Costa Rica",
+"num": "188",
+"iso3": "CRI",
+"iso2": "CR",
+"currency": "CRC"
+},
+{
+"name": "DR Congo",
+"num": "180",
+"iso3": "COD",
+"iso2": "CD",
+"currency": "CDF"
+},
+{
+"name": "Congo",
+"num": "178",
+"iso3": "COG",
+"iso2": "CG",
+"currency": "XAF"
+},
+{
+"name": "Comoros",
+"num": "174",
+"iso3": "COM",
+"iso2": "KM",
+"currency": "KMF"
+},
+{
+"name": "Colombia",
+"num": "170",
+"iso3": "COL",
+"iso2": "CO",
+"currency": "COP"
+},
+{
+"name": "China",
+"num": "156",
+"iso3": "CHN",
+"iso2": "CN",
+"currency": "CNY"
+},
+{
+"name": "Macao",
+"num": "446",
+"iso3": "MAC",
+"iso2": "MO",
+"currency": "MOP"
+},
+{
+"name": "Hong Kong",
+"num": "344",
+"iso3": "HKG",
+"iso2": "HK",
+"currency": "HKD"
+},
+{
+"name": "Chile",
+"num": "152",
+"iso3": "CHL",
+"iso2": "CL",
+"currency": "CLP"
+},
+{
+"name": "Chad",
+"num": "148",
+"iso3": "TCD",
+"iso2": "TD",
+"currency": "XAF"
+},
+{
+"name": "Central African Republic",
+"num": "140",
+"iso3": "CAF",
+"iso2": "CF",
+"currency": "XAF"
+},
+{
+"name": "Cabo Verde",
+"num": "132",
+"iso3": "CPV",
+"iso2": "CV",
+"currency": "CVE"
+},
+{
+"name": "Canada",
+"num": "124",
+"iso3": "CAN",
+"iso2": "CA",
+"currency": "CAD"
+},
+{
+"name": "Cameroon",
+"num": "120",
+"iso3": "CMR",
+"iso2": "CM",
+"currency": "XAF"
+},
+{
+"name": "Cambodia",
+"num": "116",
+"iso3": "KHM",
+"iso2": "KH",
+"currency": "KHR"
+},
+{
+"name": "Myanmar",
+"num": "104",
+"iso3": "MMR",
+"iso2": "MM",
+"currency": "MMK"
+},
+{
+"name": "Burundi",
+"num": "108",
+"iso3": "BDI",
+"iso2": "BI",
+"currency": "BIF"
+},
+{
+"name": "Burkina Faso",
+"num": "854",
+"iso3": "BFA",
+"iso2": "BF",
+"currency": "XOF"
+},
+{
+"name": "Bulgaria",
+"num": "100",
+"iso3": "BGR",
+"iso2": "BG",
+"currency": "BGN"
+},
+{
+"name": "Brunei",
+"num": "096",
+"iso3": "BRN",
+"iso2": "BN",
+"currency": "BND"
+},
+{
+"name": "Brazil",
+"num": "076",
+"iso3": "BRA",
+"iso2": "BR",
+"currency": "BRL"
+},
+{
+"name": "Botswana",
+"num": "072",
+"iso3": "BWA",
+"iso2": "BW",
+"currency": "BWP"
+},
+{
+"name": "Bosnia and Herzegovina",
+"num": "070",
+"iso3": "BIH",
+"iso2": "BA",
+"currency": "BAM"
+},
+{
+"name": "Bolivia",
+"num": "068",
+"iso3": "BOL",
+"iso2": "BO",
+"currency": "BOB"
+},
+{
+"name": "Bhutan",
+"num": "064",
+"iso3": "BTN",
+"iso2": "BT",
+"currency": "INR"
+},
+{
+"name": "Benin",
+"num": "204",
+"iso3": "BEN",
+"iso2": "BJ",
+"currency": "XOF"
+},
+{
+"name": "Belize",
+"num": "084",
+"iso3": "BLZ",
+"iso2": "BZ",
+"currency": "BZD"
+},
+{
+"name": "Belgium",
+"num": "056",
+"iso3": "BEL",
+"iso2": "BE",
+"currency": "EUR"
+},
+{
+"name": "Belarus",
+"num": "112",
+"iso3": "BLR",
+"iso2": "BY",
+"currency": "BYN"
+},
+{
+"name": "Barbados",
+"num": "052",
+"iso3": "BRB",
+"iso2": "BB",
+"currency": "BBD"
+},
+{
+"name": "Bangladesh",
+"num": "050",
+"iso3": "BGD",
+"iso2": "BD",
+"currency": "BDT"
+},
+{
+"name": "Bahrain",
+"num": "048",
+"iso3": "BHR",
+"iso2": "BH",
+"currency": "BHD"
+},
+{
+"name": "Bahamas",
+"num": "044",
+"iso3": "BHS",
+"iso2": "BS",
+"currency": "BSD"
+},
+{
+"name": "Azerbaijan",
+"num": "031",
+"iso3": "AZE",
+"iso2": "AZ",
+"currency": "AZN"
+},
+{
+"name": "Austria",
+"num": "040",
+"iso3": "AUT",
+"iso2": "AT",
+"currency": "EUR"
+},
+{
+"name": "Australia",
+"num": "036",
+"iso3": "AUS",
+"iso2": "AU",
+"currency": "AUD"
+},
+{
+"name": "Australian Indian Ocean Territories",
+"num": null,
+"iso3": null,
+"iso2": null,
+"currency": null
+},
+{
+"name": "Heard and McDonald Islands",
+"num": "334",
+"iso3": "HMD",
+"iso2": "HM",
+"currency": "AUD"
+},
+{
+"name": "Norfolk Island",
+"num": "574",
+"iso3": "NFK",
+"iso2": "NF",
+"currency": "AUD"
+},
+{
+"name": "Armenia",
+"num": "051",
+"iso3": "ARM",
+"iso2": "AM",
+"currency": "AMD"
+},
+{
+"name": "Argentina",
+"num": "032",
+"iso3": "ARG",
+"iso2": "AR",
+"currency": "ARS"
+},
+{
+"name": "Antigua and Barbuda",
+"num": "028",
+"iso3": "ATG",
+"iso2": "AG",
+"currency": "XCD"
+},
+{
+"name": "Angola",
+"num": "024",
+"iso3": "AGO",
+"iso2": "AO",
+"currency": "AOA"
+},
+{
+"name": "Andorra",
+"num": "020",
+"iso3": "AND",
+"iso2": "AD",
+"currency": "EUR"
+},
+{
+"name": "Algeria",
+"num": "012",
+"iso3": "DZA",
+"iso2": "DZ",
+"currency": "DZD"
+},
+{
+"name": "Albania",
+"num": "008",
+"iso3": "ALB",
+"iso2": "AL",
+"currency": "ALL"
+},
+{
+"name": "Afghanistan",
+"num": "004",
+"iso3": "AFG",
+"iso2": "AF",
+"currency": "AFN"
+},
+{
+"name": "Antarctica",
+"num": "010",
+"iso3": "ATA",
+"iso2": "AQ",
+"currency": null
+},
+{
+"name": "Sint Maarten",
+"num": "534",
+"iso3": "SXM",
+"iso2": "SX",
+"currency": "XCG"
+}
+]

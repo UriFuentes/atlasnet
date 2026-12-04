@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATLAS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm, dark situation room — precise, factual, no theatrics.
+   IDEA: a monitoring console wall: one big globe, status bars, a briefing board.
+   PICTURE: the globe itself, full-bleed, glowing countries and moving arcs.
+   COLOUR and TYPE: near-black, grayscale terrain, five category hues; Plex Sans + Plex Mono.
+   LAYOUT: globe fills the screen; briefing left, story card right, ticker along the foot. */
+:root{color-scheme:dark;--bg:#05070a;--panel:rgba(10,13,18,.86);--line:rgba(255,255,255,.09);--ink:#e8eaed;--dim:#8b939c;--faint:#5b636c;
+--conflict:#ff4d4d;--diplomacy:#35d0e6;--trade:#ffb02e;--elections:#a98bff;--other:#e8eaed;--top:52px;--tick:40px;--left:340px;--right:400px}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);overflow:hidden}
+body{font:15px/1.5 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--diplomacy);outline-offset:2px}
+#globe{position:fixed;inset:0}
+#labels{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+.scan{position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0 1px,transparent 1px 3px);mix-blend-mode:screen}
+.vignette{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.6))}
+/* top bar */
+header{position:fixed;top:0;left:0;right:0;height:var(--top);display:flex;align-items:center;gap:16px;padding:0 16px;background:linear-gradient(rgba(5,7,10,.92),rgba(5,7,10,.6));border-bottom:1px solid var(--line);z-index:20}
+.brand{display:flex;align-items:baseline;gap:10px}
+.brand b{font:600 18px/1 "IBM Plex Mono",monospace;letter-spacing:.32em}
+.live{display:inline-flex;align-items:center;gap:6px;font:500 11px/1 "IBM Plex Mono",monospace;color:var(--conflict)}
+.live i{width:7px;height:7px;border-radius:50%;background:var(--conflict);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.status{flex:1;display:flex;gap:18px;justify-content:center;font:12px/1 "IBM Plex Mono",monospace;color:var(--dim);white-space:nowrap;overflow:hidden}
+.status span b{color:var(--ink);font-weight:500}
+.ctrl{display:flex;gap:8px;align-items:center}
+select,.btn{white-space:nowrap;height:34px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);border-radius:6px;padding:0 10px;font:12px "IBM Plex Mono",monospace}
+.btn[aria-pressed=true]{border-color:var(--diplomacy);color:var(--diplomacy)}
+/* panels */
+.panel{position:fixed;background:var(--panel);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);z-index:15;display:flex;flex-direction:column}
+#brief{top:calc(var(--top) + 12px);left:12px;bottom:calc(var(--tick) + 12px);width:var(--left);border-radius:10px}
+#side{top:calc(var(--top) + 12px);right:12px;bottom:calc(var(--tick) + 12px);width:var(--right);border-radius:10px;transform:translateX(calc(100% + 24px));transition:transform .35s ease}
+#side.open{transform:none}
+.ph{display:flex;align-items:center;justify-content:space-between;padding:12px 14px 8px;font:500 11px/1.2 "IBM Plex Mono",monospace;color:var(--dim);letter-spacing:.08em}
+.handle{display:none}
+.filters{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 10px;border-bottom:1px solid var(--line)}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 10px;border-radius:15px;border:1px solid var(--line);font-size:12px;color:var(--ink);background:rgba(255,255,255,.03)}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.chip small{color:var(--dim);font:11px "IBM Plex Mono",monospace}
+.chip[aria-pressed=false]{opacity:.38}
+.list{overflow-y:auto;flex:1;padding:6px 0;scrollbar-width:thin}
+.item{display:grid;grid-template-columns:3px 1fr;gap:10px;width:100%;text-align:left;padding:10px 14px;border-bottom:1px solid rgba(255,255,255,.04)}
+.item:hover,.item.on{background:rgba(255,255,255,.05)}
+.item .bar{background:var(--c);border-radius:2px}
+.item h3{margin:0 0 4px;font-size:14px;line-height:1.35;font-weight:500}
+.meta{display:flex;gap:8px;align-items:center;font:11px/1.3 "IBM Plex Mono",monospace;color:var(--dim)}
+.pips{display:inline-flex;gap:2px}.pips i{width:5px;height:5px;border-radius:1px;background:rgba(255,255,255,.18)}.pips i.f{background:var(--c)}
+/* side card */
+.card{overflow-y:auto;flex:1;padding:4px 18px 18px}
+.close{width:34px;height:34px;border-radius:6px;font-size:18px;color:var(--dim)}
+.close:hover{color:var(--ink);background:rgba(255,255,255,.06)}
+.cat{display:inline-flex;align-items:center;gap:6px;font:500 11px "IBM Plex Mono",monospace;color:var(--c)}
+.cat i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.card h2{font-size:22px;line-height:1.22;margin:10px 0 10px;font-weight:600;text-wrap:balance}
+.card p{margin:0 0 12px;color:#cfd3d8}
+.why{border-left:2px solid var(--c);padding:6px 0 6px 12px;margin:14px 0;color:var(--ink)}
+.why b{display:block;font:500 11px "IBM Plex Mono",monospace;color:var(--dim);margin-bottom:3px;letter-spacing:.06em}
+.lbl{font:500 11px "IBM Plex Mono",monospace;color:var(--dim);letter-spacing:.06em;margin:16px 0 8px}
+.cts{display:flex;flex-wrap:wrap;gap:6px}
+.ct{min-height:32px;padding:0 10px;border-radius:6px;border:1px solid var(--line);font-size:13px;background:rgba(255,255,255,.03)}
+.ct:hover{border-color:var(--c)}
+.src a{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
+.src a span{color:var(--dim);font:12px "IBM Plex Mono",monospace;white-space:nowrap}
+.src a:hover{color:var(--diplomacy)}
+.tabs{display:flex;gap:4px;margin:12px 0 4px;border-bottom:1px solid var(--line)}
+.tab{padding:8px 12px;font-size:13px;color:var(--dim);border-bottom:2px solid transparent}
+.tab[aria-selected=true]{color:var(--ink);border-color:var(--diplomacy)}
+.tab:disabled{opacity:.45;cursor:default}
+.soon{color:var(--dim);font-size:13px;padding:10px 0}
+.kv{display:grid;grid-template-columns:8.5em 1fr;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.kv span{color:var(--dim);font:12px/1.6 "IBM Plex Mono",monospace}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:14px 0 4px}
+.seg button{min-height:32px;padding:0 10px;font:12px "IBM Plex Mono",monospace;color:var(--dim)}
+.seg button[aria-pressed=true]{background:rgba(255,255,255,.08);color:var(--ink)}
+.chamber{margin:14px 0 18px}
+.chh{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.chh b{font-weight:600}.chh span{font:11px "IBM Plex Mono",monospace;color:var(--dim);text-align:right}
+.hemi{width:100%;height:auto;display:block;margin:6px 0 2px}
+.pl{display:grid;grid-template-columns:10px 1fr auto;gap:4px 8px;align-items:center;font-size:13px}
+.pl i{width:10px;height:10px;border-radius:2px}
+.pl em{font-style:normal;color:var(--dim);font-size:12px}
+.pl b{font:500 12px "IBM Plex Mono",monospace;text-align:right}
+.gbar{position:relative;height:8px;border-radius:2px;overflow:hidden;display:flex;background:#1b2027;margin:8px 0 4px}
+.gbar i{display:block;height:100%}.gbar u{position:absolute;top:-2px;bottom:-2px;width:1px;background:#fff}
+.gsum{display:flex;justify-content:space-between;gap:8px;font:11px "IBM Plex Mono",monospace;color:var(--dim);margin-bottom:8px}.gsum b{color:var(--ink);font-weight:500}
+.pl .gh{grid-column:1/-1;display:flex;justify-content:space-between;font:11px "IBM Plex Mono",monospace;letter-spacing:.08em;color:var(--dim);border-top:1px solid var(--line);padding-top:7px;margin-top:5px}
+.pl .gh:first-child{border-top:0;margin-top:0;padding-top:0}.pl .gh b{color:var(--ink)}
+/* economy */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:8px;margin:8px 0 4px}
+.tl{border:1px solid var(--line);border-radius:6px;padding:8px 10px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.tl span{font:11px "IBM Plex Mono",monospace;color:var(--dim);letter-spacing:.04em}.tl b{font:600 18px/1.2 "IBM Plex Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.tl small{font:11px "IBM Plex Mono",monospace;color:var(--dim);display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap}.rk{color:#cfd5db}
+.noinfo{margin:8px 0 4px;padding:12px;border:1px dashed var(--line);border-radius:6px;text-align:center;font:11px "IBM Plex Mono",monospace;letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
+.tl.na b{font:500 12px "IBM Plex Mono",monospace;color:var(--dim);text-transform:uppercase;letter-spacing:.06em;padding:4px 0}
+.ch{margin:12px 0 2px}.lc{width:100%;height:auto;display:block;margin-top:4px}.lc .ax{fill:#7d858e;font:9px "IBM Plex Mono",monospace}
+.ckey{display:flex;flex-wrap:wrap;gap:12px;font:11px "IBM Plex Mono",monospace;color:var(--dim);margin:10px 0 0}.ckey span{display:inline-flex;align-items:center;gap:5px}
+.ckey i{width:12px;height:2px;display:inline-block}.ckey i.dsh{background:repeating-linear-gradient(90deg,#8b939c 0 3px,transparent 3px 5px)}.ckey i.fc{width:12px;height:2px;background:repeating-linear-gradient(90deg,#e8eaed 0 1.5px,transparent 1.5px 4px)}.ckey i.up{width:10px;height:8px;background:rgba(61,220,151,.45)}.ckey i.dn{width:10px;height:8px;background:rgba(255,90,90,.45)}
+.ptab{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}.ptab th{font:11px "IBM Plex Mono",monospace;color:var(--dim);text-align:right;font-weight:400}
+.ptab td{padding:5px 0;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.ptab td:first-child{text-align:left;white-space:normal;width:55%}
+.pb{display:flex;gap:2px;height:3px;margin-top:4px;max-width:180px}.pb i{display:block;height:100%;border-radius:1px}
+.lnk{color:var(--ink);text-decoration:underline;text-decoration-color:rgba(255,255,255,.3);text-underline-offset:3px;padding:0;font-size:13px}
+.rt td{font-size:13px}.dim{color:var(--dim);font-size:12px}
+.vbs{margin:10px 0 6px}.vb{display:grid;grid-template-columns:128px 1fr 34px;gap:8px;align-items:center;font-size:12px;margin:6px 0}.vb b{font:500 12px "IBM Plex Mono",monospace;text-align:right}
+.vbt{position:relative;height:8px;background:#1b2027;border-radius:2px}.vbt i{display:block;height:100%;border-radius:2px}.vbt u{position:absolute;left:66.7%;top:-3px;bottom:-3px;width:1px;background:#fff}
+.vbl{display:grid;grid-template-columns:128px 1fr 34px;gap:8px;font:10px "IBM Plex Mono",monospace;color:var(--dim)}.vbr{position:relative;display:flex;justify-content:space-between}.vbr .us{position:absolute;left:66.7%;transform:translateX(-50%)}
+.chamber{position:relative}.ovl{display:inline-flex;align-items:center;gap:7px;min-height:32px;margin:14px 0 4px 8px;padding:0 10px;border:1px solid var(--line);border-radius:6px;font:12px "IBM Plex Mono",monospace;color:var(--dim);vertical-align:top}.ovl[hidden]{display:none}.ovl i{width:22px;height:12px;border-radius:6px;background:#2a3038;position:relative;transition:background .2s}.ovl i::after{content:'';position:absolute;top:2px;left:2px;width:8px;height:8px;border-radius:50%;background:#8b939c;transition:transform .2s,background .2s}.ovl[aria-pressed=true]{color:var(--ink)}.ovl[aria-pressed=true] i{background:linear-gradient(90deg,#d7263d,#e6d27c,#3f7fd0)}.ovl[aria-pressed=true] i::after{transform:translateX(10px);background:#fff}.hemi .harc{transition:opacity .35s ease}.hemi.anim circle[data-g]{visibility:hidden}@media (prefers-reduced-motion:reduce){.hemi .harc{transition:none}}
+.seg+.seg{margin-left:6px}
+.item.er{display:grid;grid-template-columns:4px 28px 1fr auto;gap:8px;align-items:center;padding:8px 14px;width:100%;text-align:left}
+.item.er .bar{height:16px;width:4px;border-radius:2px;background:var(--c)}.ern{font:11px "IBM Plex Mono",monospace;color:var(--dim)}.ert{font-size:13px}.item.er b{font:500 12px "IBM Plex Mono",monospace}
+.elg{display:flex;flex-direction:column;gap:5px;min-width:220px;background:rgba(8,11,15,.72);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.elg b{color:var(--ink);font-weight:500}.eramp{height:8px;border-radius:2px}.elr{display:flex;justify-content:space-between}.elg .end{display:inline-flex;align-items:center;gap:5px}.elg .end i{width:8px;height:8px;border-radius:2px;background:#5b636b;border:1px solid #8b939c}
+body.econ #count{opacity:.4}
+@media (max-width:760px){.seg button{padding:0 8px}.live{font-size:0;gap:0}#mode{width:auto;max-width:24vw}body.econ .legend{display:flex;left:12px;right:12px;bottom:calc(var(--tick) + 66px)}body.econ #brief.up~.legend{display:none}body.econ .elg{min-width:0;width:100%}body.econ.sideopen .legend{display:none}#ind{max-width:44vw}}
+.ctab{width:100%;border-collapse:collapse;font-size:14px}.ctab td{padding:6px 0;border-bottom:1px solid var(--line)}.ctab td:first-child{color:var(--dim);font:12px "IBM Plex Mono",monospace;width:8.5em}
+.coord{font:12px "IBM Plex Mono",monospace;color:var(--dim)}
+.empty{color:var(--dim);padding:18px 0;font-size:14px}
+/* ticker */
+footer{position:fixed;left:0;right:0;bottom:0;height:var(--tick);display:flex;align-items:center;background:rgba(5,7,10,.92);border-top:1px solid var(--line);z-index:20;overflow:hidden}
+.tlabel{flex:none;position:relative;z-index:2;padding:0 12px;height:100%;display:flex;align-items:center;font:600 11px "IBM Plex Mono",monospace;color:#05070a;background:var(--trade);letter-spacing:.08em}
+.track{display:flex;flex:none;width:max-content;white-space:nowrap;animation:tick 160s linear infinite}
+footer:hover .track{animation-play-state:paused}
+.track button{flex:none;padding:0 22px;height:var(--tick);font-size:13px;color:#cfd3d8;display:inline-flex;align-items:center;gap:8px}
+.track button i{width:6px;height:6px;border-radius:50%;background:var(--c)}
+.track button:hover{color:#fff}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* legend + tag */
+.legend{position:fixed;right:16px;bottom:calc(var(--tick) + 14px);z-index:10;display:flex;gap:12px;font:11px "IBM Plex Mono",monospace;color:var(--dim);transition:right .35s}
+body.sideopen .legend{right:calc(var(--right) + 30px)}
+.legend span{display:inline-flex;align-items:center;gap:5px}.legend i{width:7px;height:7px;border-radius:50%;background:var(--c)}
+.tag{pointer-events:none;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:flex-start;gap:2px;font-family:"IBM Plex Mono",monospace}
+.tag .c{background:#0b0d10;color:#fff;font-size:11px;padding:2px 6px;border:1px solid rgba(255,255,255,.5)}
+.tag .n{background:var(--c,#fff);color:#05070a;font-weight:600;font-size:12px;padding:2px 6px;letter-spacing:.06em}
+.tip{font:13px/1.35 "IBM Plex Sans",sans-serif;max-width:260px;background:rgba(10,13,18,.95);border:1px solid var(--line);padding:8px 10px;border-radius:6px;color:var(--ink)}
+.tip small{display:block;font:11px "IBM Plex Mono",monospace;color:var(--dim);margin-top:3px}
+/* boot */
+#boot{position:fixed;inset:0;z-index:50;background:#030406;display:flex;align-items:center;justify-content:center;transition:opacity .8s}
+#boot.gone{opacity:0;pointer-events:none}
+.bootbox{width:min(440px,86vw);font:13px/1.8 "IBM Plex Mono",monospace;color:var(--dim)}
+.bootbox b{display:block;color:var(--ink);font-size:22px;letter-spacing:.4em;margin-bottom:14px}
+.bootbox .ok{color:var(--diplomacy)}
+.prog{height:2px;background:rgba(255,255,255,.08);margin-top:14px}.prog i{display:block;height:100%;width:0;background:var(--diplomacy);transition:width .3s}
+/* phone */
+@media (max-width:760px){
+ :root{--top:48px;--tick:36px}
+ .brand small,.status .x{display:none}
+ .btn,select{padding:0 8px;font-size:11px}
+ .status{visibility:hidden}
+ #brief{left:0;right:0;width:auto;top:auto;bottom:var(--tick);height:58vh;border-radius:14px 14px 0 0;transform:translateY(calc(100% - 58px));transition:transform .35s ease}
+ #brief.up{transform:none}
+ .handle{display:block;width:40px;height:4px;border-radius:2px;background:rgba(255,255,255,.25);margin:8px auto 0}
+ #brief .ph{min-height:46px}
+ #side{left:0;right:0;width:auto;top:auto;bottom:var(--tick);height:72vh;border-radius:14px 14px 0 0;transform:translateY(110%);z-index:16}
+ #side.open{transform:none}
+ .legend{display:none}
+ .card h2{font-size:20px}
+}
+@media (prefers-reduced-motion:reduce){.track{animation:none}.live i{animation:none}}
+</style>
+</head>
+<body>
+<div id="boot" role="status" aria-live="polite"><div class="bootbox"><b>ATLAS</b><div id="bootlog">Initializing…</div><div class="prog"><i id="bootbar"></i></div></div></div>
+
+<div id="globe" aria-label="Interactive globe of today's world news"></div>
+<canvas id="labels" aria-hidden="true"></canvas>
+<div class="vignette"></div><div class="scan"></div>
+
+<header>
+ <div class="brand"><b>ATLAS</b><span class="live"><i></i>LIVE</span></div>
+ <div class="status mono">
+  <span>UTC <b id="utc">--:--</b></span>
+  <span class="x">SJU <b id="sju">--:--</b></span>
+  <span class="x">LON <b id="lon">--:--</b></span>
+  <span class="x">TYO <b id="tyo">--:--</b></span>
+  <span><b id="count">0</b> stories</span>
+  <span class="x">updated <b id="upd">—</b></span>
+ </div>
+ <div class="ctrl">
+  <label class="mono" for="day" style="position:absolute;left:-9999px">Day</label>
+  <select id="mode" aria-label="Globe mode"><option value="news">News</option><option value="econ">Economy</option></select>
+  <select id="ind" aria-label="Economy indicator" hidden></select>
+  <select id="day" aria-label="Choose a day from the last 7 days"></select>
+  <button class="btn" id="snd" aria-pressed="false" title="Sound">SFX OFF</button>
+ </div>
+</header>
+
+<aside class="panel" id="brief" aria-label="Daily briefing">
+ <div class="handle" aria-hidden="true"></div>
+ <button class="ph" id="briefhead" style="width:100%"><span>DAILY BRIEFING · <span id="bdate"></span></span><span id="bcount"></span></button>
+ <div class="filters" id="filters" role="group" aria-label="Topic filters"></div>
+ <div class="list" id="list"></div>
+</aside>
+
+<section class="panel" id="side" aria-live="polite">
+ <div class="ph"><span id="sidehead">STORY</span><button class="close" id="close" aria-label="Close">×</button></div>
+ <div class="card" id="card"></div>
+</section>
+
+<div class="legend" id="legend"></div>
+
+<footer><div class="tlabel">HEADLINES</div><div class="track" id="track"></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
+<script>
+{
+const CATS={conflict:{n:'Conflict & security',c:'#ff4d4d'},diplomacy:{n:'Diplomacy & alliances',c:'#35d0e6'},trade:{n:'Trade, sanctions & energy',c:'#ffb02e'},elections:{n:'Elections & leadership',c:'#a98bff'},other:{n:'Other',c:'#e8eaed'}};
+const PRI=['conflict','trade','elections','diplomacy','other'];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rgba=(hex,a)=>{const n=parseInt(hex.slice(1),16);return `rgba(${n>>16},${n>>8&255},${n&255},${a})`};
+const mobile=()=>innerWidth<=760;
+const S={news:null,countries:[],byName:{},cities:[],day:0,on:new Set(Object.keys(CATS)),story:null,country:null,alt:2.4,small:false};
+
+/* ---------- boot ---------- */
+const log=(t,ok)=>{$('#bootlog').innerHTML+=`<br>${ok?'<span class="ok">[ OK ]</span> ':'… '}${esc(t)}`};
+const bar=p=>$('#bootbar').style.width=(p*100)+'%';
+async function getJSON(url,label){
+  const r=await fetch(url);if(!r.ok)throw new Error(url+' '+r.status);
+  const rd=r.body.getReader();let got=0,chunks=[];
+  for(;;){const {done,value}=await rd.read();if(done)break;chunks.push(value);got+=value.length;$('#bootlog').lastChild.textContent=` ${label} ${(got/1024|0)} KB`;}
+  const b=new Uint8Array(got);let o=0;for(const c of chunks){b.set(c,o);o+=c.length}
+  return JSON.parse(new TextDecoder().decode(b));
+}
+
+/* ---------- sound ---------- */
+let AC=null,sfx=false;
+function blip(f=880,d=.06,v=.04){if(!sfx||!AC)return;const o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(v,AC.currentTime);g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d)}
+$('#snd').addEventListener('click',()=>{try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();AC.resume()}catch(e){}sfx=!sfx;$('#snd').setAttribute('aria-pressed',sfx);$('#snd').textContent=sfx?'SFX ON':'SFX OFF';blip(1200,.08)});
+
+/* ---------- clocks ---------- */
+function clocks(){const f=tz=>new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:tz});
+$('#utc').textContent=f('UTC');$('#sju').textContent=f('America/Puerto_Rico');$('#lon').textContent=f('Europe/London');$('#tyo').textContent=f('Asia/Tokyo')}
+clocks();setInterval(clocks,20000);
+
+/* ---------- globe ---------- */
+const world=new Globe($('#globe'),{animateIn:true})
+ .backgroundColor('#05070a').globeImageUrl('img/earth-gray.jpg').showAtmosphere(true).atmosphereColor('#7fa6b8').atmosphereAltitude(.13)
+ .arcAltitudeAutoScale(.32).arcsTransitionDuration(900)
+ .pointResolution(14).pointsTransitionDuration(400)
+ .ringMaxRadius(3.2).ringPropagationSpeed(2.2).ringRepeatPeriod(1100)
+ .htmlElementsData([]).htmlAltitude(.02);
+try{const m=world.globeMaterial();m.color&&m.color.set('#a9adb2')}catch(e){}
+const ctr=world.controls();ctr.autoRotate=true;ctr.autoRotateSpeed=.35;ctr.minDistance=115;ctr.maxDistance=900;
+let idleT;ctr.addEventListener('start',()=>{ctr.autoRotate=false;clearTimeout(idleT);idleT=setTimeout(()=>{if(!S.story&&!S.country)ctr.autoRotate=true},45000)});
+function size(){world.width(innerWidth).height(innerHeight);sizeLabels();offset()}
+function offset(){let x=0,y=0;if(mobile()){if(S.story||S.country)y=-innerHeight*.22}else{x=(($('#brief').offsetWidth||0)+12)/2;if(S.story||S.country)x-=(($('#side').offsetWidth||0)+12)/2}
+ try{world.globeOffset([x,y])}catch(e){}lastCam=''}
+addEventListener('resize',size);
+
+const stories=()=>S.news?S.news.days[S.day].stories:[];
+const visible=()=>stories().filter(s=>S.on.has(s.cat));
+
+/* heatmap: count each visible story toward every country it involves */
+function heat(){const m={};for(const s of visible())for(const c of s.countries){(m[c]=m[c]||{n:0,cats:{}}).n++;m[c].cats[s.cat]=(m[c].cats[s.cat]||0)+1}
+ let mx=1;for(const k in m){mx=Math.max(mx,m[k].n);m[k].cat=Object.entries(m[k].cats).sort((a,b)=>b[1]-a[1]||PRI.indexOf(a[0])-PRI.indexOf(b[0]))[0][0]}S.max=mx;return m}
+/* 2D countries: borders and fills are painted onto the globe's surface image (no 3D meshes) */
+const MAP={W:4096};MAP.H=MAP.W/2;MAP.cv=document.createElement('canvas');MAP.cv.width=MAP.W;MAP.cv.height=MAP.H;MAP.ctx=MAP.cv.getContext('2d');
+const px=(lng,lat)=>[(lng+180)/360*MAP.W,(90-lat)/180*MAP.H];
+function buildPaths(){for(const f of S.countries){const p=new Path2D(),g=f.geometry,polys=g.type==='Polygon'?[g.coordinates]:g.coordinates;let wrap=false;
+ for(const poly of polys)for(const r of poly){r.forEach(([x,y],i)=>{if(x>180||x<-180)wrap=true;const [a,b]=px(x,y);i?p.lineTo(a,b):p.moveTo(a,b)});p.closePath()}
+ f.path=p;f.wrap=wrap;f.polys=polys}}
+function each(x,f,fn){fn();if(f.wrap)for(const d of [MAP.W,-MAP.W]){x.save();x.translate(d,0);fn();x.restore()}}
+function buildBase(img){const c=document.createElement('canvas');c.width=MAP.W;c.height=MAP.H;const x=c.getContext('2d');x.drawImage(img,0,0,MAP.W,MAP.H);
+ x.strokeStyle='rgba(255,255,255,.3)';x.lineWidth=1.1*MAP.W/4096;x.lineJoin='round';for(const f of S.countries)each(x,f,()=>x.stroke(f.path));MAP.base=c}
+function drawPolys(){const H=heat();S.heat=H;if(!MAP.base)return;const x=MAP.ctx,k=MAP.W/4096;x.drawImage(MAP.base,0,0);x.lineJoin='round';
+ if(S.mode==='econ'){if(ECO)for(const f of S.countries){const n=f.properties.n,e=ECO.countries[n],v=e?IND[S.ind].g(e):null,c=indColor(S.ind,v);
+   each(x,f,()=>{if(c){x.fillStyle=rgba(c,.62);x.fill(f.path,'evenodd');x.strokeStyle=rgba(c,.95);x.lineWidth=1.2*k;x.stroke(f.path)}
+    if(n===S.country){x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
+  if(MAP.tex)MAP.tex.needsUpdate=true;return}
+ for(const f of S.countries){const n=f.properties.n,h=H[n];if(!h&&n!==S.country)continue;const i=h?h.n/S.max:0;
+  each(x,f,()=>{if(h){x.fillStyle=rgba(CATS[h.cat].c,.16+.36*i);x.fill(f.path,'evenodd');x.strokeStyle=rgba(CATS[h.cat].c,.6+.4*i);x.lineWidth=1.6*k;x.stroke(f.path)}
+   if(n===S.country){x.fillStyle='rgba(255,255,255,.1)';x.fill(f.path,'evenodd');x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
+ if(MAP.tex)MAP.tex.needsUpdate=true}
+function attachTex(){let m;try{m=world.globeMaterial()}catch(e){}if(!m||!m.map||!m.map.image){setTimeout(attachTex,120);return}MAP.tex=m.map;MAP.tex.dispose();MAP.tex.image=MAP.cv;MAP.tex.needsUpdate=true}
+function inRing(r,x,y){let c=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const [xi,yi]=r[i],[xj,yj]=r[j];if((yi>y)!==(yj>y)&&x<(xj-xi)*(y-yi)/(yj-yi)+xi)c=!c}return c}
+function countryAt(lat,lng){for(const f of S.countries){const b=f.bb;for(const L of [lng,lng+360,lng-360]){if(L<b[0]||L>b[2]||lat<b[1]||lat>b[3])continue;
+ for(const poly of f.polys)if(inRing(poly[0],L,lat)&&!poly.slice(1).some(h=>inRing(h,L,lat)))return f}}return null}
+function arcsFor(list){const out=[];
+ for(const s of list){if(s.space)continue;for(const c of s.countries){const f=S.byName[c];if(!f)continue;const [lng,lat]=f.properties.c;
+  if(Math.hypot(lat-s.lat,lng-s.lng)<4)continue;
+  const base={s,startLat:s.lat,startLng:s.lng,endLat:lat,endLng:lng,col:CATS[s.cat].c};
+  out.push({...base,k:0},{...base,k:1},{...base,k:2})}}return out}
+function drawLayers(progressive){
+ const v=S.mode==='econ'?[]:visible();
+ world.pointsData(v).pointLat('lat').pointLng('lng').pointAltitude(s=>s.space?.32:.012).pointRadius(s=>[0,.3,.42,.6][s.level]).pointColor(s=>CATS[s.cat].c)
+  .pointLabel(s=>mobile()?'':`<div class="tip">${esc(s.headline)}<small>${esc(s.place)} · ${esc(CATS[s.cat].n)}</small></div>`)
+  .ringsData(v.filter(s=>!s.space)).ringLat('lat').ringLng('lng').ringColor(s=>t=>rgba(CATS[s.cat].c,.9*(1-t)))
+  .ringMaxRadius(s=>[0,1.8,2.5,3.4][s.level]).ringPropagationSpeed(s=>[0,1.4,1.8,2.4][s.level]).ringRepeatPeriod(s=>[0,3400,2300,1200][s.level]);
+ const A=arcsFor(v);
+ /* flat line arcs: faint trail (k0) + a moving glow made of a bright short head (k1) over a dim long tail (k2), leading edges aligned */
+ const AL=[.32,1,.16],DL=[1,.045,.17],SW=[null,.11,.42];
+ world.arcColor(a=>[rgba(a.col,AL[a.k]),rgba(a.col,AL[a.k])]).arcStroke(a=>SW[a.k]).arcCurveResolution(48).arcCircularResolution(4)
+  .arcDashLength(a=>DL[a.k]).arcDashGap(a=>a.k?1-DL[a.k]:0).arcDashInitialGap(a=>a.k?DL[2]-DL[a.k]:0).arcDashAnimateTime(a=>a.k?2600:0)
+  .arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.s.headline)}</div>`);
+ if(progressive){let i=0;const step=()=>{if(S.mode==='econ'){world.arcsData([]);return}i+=2;world.arcsData(A.slice(0,i));if(i%6===0)blip(500+i*20,.03,.02);if(i<A.length)setTimeout(step,110)};step()}else world.arcsData(A);
+ drawPolys();
+}
+world.onPointClick(s=>openStory(s,true)).onArcClick(a=>openStory(a.s,true))
+ .onGlobeClick(({lat,lng})=>{const f=countryAt(lat,lng);if(f)openCountry(f.properties.n,true);else if(S.country&&!S.story)closeSide()});
+
+world.onZoom(p=>{S.alt=p.altitude});
+/* city names: flat text on one 2D overlay, redrawn only when the camera actually moves */
+const LC=$('#labels'),LX=LC.getContext('2d'),LD=Math.min(devicePixelRatio||1,2);let lastCam='';
+function sizeLabels(){LC.width=innerWidth*LD;LC.height=innerHeight*LD;lastCam=''}
+function prepCities(){const r=Math.PI/180;S.cities=S.cities.map(c=>{const ph=(90-c[1])*r,th=(90-c[2])*r;return {n:c[0],lat:c[1],lng:c[2],cap:c[3],u:[Math.sin(ph)*Math.cos(th),Math.cos(ph),Math.sin(ph)*Math.sin(th)]}}).sort((a,b)=>b.cap-a.cap)}
+function drawLabels(){requestAnimationFrame(drawLabels);if(!S.cities.length)return;
+ const cam=world.camera().position,key=cam.x.toFixed(2)+','+cam.y.toFixed(2)+','+cam.z.toFixed(2);if(key===lastCam)return;lastCam=key;
+ LX.setTransform(LD,0,0,LD,0,0);LX.clearRect(0,0,innerWidth,innerHeight);const alt=cam.length()/100-1;if(alt>1.15)return;
+ const all=alt<.6,boxes=[];let drawn=0;LX.font='500 11px "IBM Plex Mono",monospace';LX.textBaseline='middle';LX.lineJoin='round';
+ for(const c of S.cities){if(!all&&!c.cap)continue;
+  if(c.u[0]*cam.x+c.u[1]*cam.y+c.u[2]*cam.z<103)continue;/* behind the horizon (globe radius 100) */
+  const p=world.getScreenCoords(c.lat,c.lng,.004);if(!p||p.x<0||p.y<0||p.x>innerWidth||p.y>innerHeight)continue;
+  const w=c.w||(c.w=LX.measureText(c.n).width),b=[p.x+4,p.y-8,p.x+10+w,p.y+8];if(boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]))continue;boxes.push(b);
+  LX.fillStyle=c.cap?'rgba(230,234,238,.88)':'rgba(190,196,202,.62)';LX.beginPath();LX.arc(p.x,p.y,c.cap?2:1.5,0,7);LX.fill();
+  LX.strokeStyle='rgba(5,7,10,.85)';LX.lineWidth=3;LX.strokeText(c.n,p.x+7,p.y);LX.fillText(c.n,p.x+7,p.y);if(++drawn>=120)break}}
+/* ---------- UI ---------- */
+function pips(l,c){return `<span class="pips" style="--c:${c}" title="Hotspot level ${l} of 3">${[1,2,3].map(i=>`<i class="${i<=l?'f':''}"></i>`).join('')}</span>`}
+function renderFilters(){if(S.mode==='econ'){$('#filters').innerHTML='';$('#legend').innerHTML=ecoLegend();return}const all=stories();
+ $('#filters').innerHTML=Object.entries(CATS).map(([k,v])=>`<button class="chip" style="--c:${v.c}" data-k="${k}" aria-pressed="${S.on.has(k)}"><i></i>${esc(v.n)} <small>${all.filter(s=>s.cat===k).length}</small></button>`).join('');
+ $('#legend').innerHTML=Object.entries(CATS).map(([k,v])=>`<span style="--c:${v.c}"><i></i>${esc(v.n.split(' ')[0].replace(',',''))}</span>`).join('')}
+function sorted(list){return [...list].sort((a,b)=>b.level-a.level||(a.cat==='other')-(b.cat==='other'))}
+function renderList(){if(S.mode==='econ'){$('#bdate').textContent=ECO?IND[S.ind].n.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=ecoRankList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ECONOMY · ';return}{const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='DAILY BRIEFING · ';if(S.news&&S.news.days[S.day])$('#bdate').textContent=fmtDate(S.news.days[S.day].date)}const v=sorted(visible());$('#bcount').textContent=v.length+' / '+stories().length;$('#count').textContent=v.length;
+ $('#list').innerHTML=v.length?v.map(s=>`<button class="item${S.story===s?' on':''}" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty" style="padding:18px 14px">No stories match these filters.</div>';
+ const t=sorted(visible());const items=t.map(s=>`<button data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><i></i>${esc(s.headline)}</button>`).join('');$('#track').innerHTML=items+items}
+function find(id){return stories().find(s=>s.id===id)}
+function fly(lat,lng,alt=1.55){ctr.autoRotate=false;world.pointOfView({lat,lng,altitude:alt},1300)}
+function openStory(s,go){S.story=s;S.country=null;world.htmlElementsData([]);blip(980,.07);
+ const c=CATS[s.cat].c;$('#sidehead').textContent=s.space?'STORY · ORBIT':'STORY';
+ const thread=(s.thread||[]).map(t=>`<button class="ct" style="--c:${c}" data-day="${esc(t.date)}" data-sid="${esc(t.id)}">${esc(t.date)}</button>`).join('');
+ $('#card').innerHTML=`<div class="cat" style="--c:${c}"><i></i>${esc(CATS[s.cat].n)} · ${pips(s.level,c)}</div>
+ <h2>${esc(s.headline)}</h2><div class="coord">${esc(s.place)} · ${fmtLL(s.lat,s.lng)} · ${esc(S.news.days[S.day].date)}</div><br>
+ <p>${esc(s.summary)}</p><div class="why" style="--c:${c}"><b>WHY IT MATTERS</b>${esc(s.why)}</div>
+ <div class="lbl">COUNTRIES INVOLVED</div><div class="cts">${s.countries.map(n=>`<button class="ct" style="--c:${c}" data-country="${esc(n)}">${esc(n)}</button>`).join('')}</div>
+ <div class="lbl">SOURCES</div><div class="src">${s.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}<span>open ↗</span></a>`).join('')}</div>
+ <div class="lbl">DEVELOPING STORY</div>${thread?`<div class="cts">${thread}</div>`:'<div class="soon">No earlier coverage in the last 7 days yet.</div>'}
+ <div class="soon" style="margin-top:14px">${esc(S.news.note||'')}</div>`;
+ openSide();renderList();drawPolys();if(go)fly(s.lat,s.lng,s.space?2.1:1.5)}
+function fmtLL(lat,lng){return `${Math.abs(lat).toFixed(2)}°${lat>=0?'N':'S'} ${Math.abs(lng).toFixed(2)}°${lng>=0?'E':'W'}`}
+/* ---------- country panel: News + Politics ---------- */
+const POS=['far-left','left','centre-left','centre','centre-right','right','far-right'];
+const SPEC={'far-left':'#8b1a2b','left':'#d7263d','centre-left':'#f08a6c','centre':'#e6d27c','centre-right':'#86b6e8','right':'#3f7fd0','far-right':'#20407e','big-tent':'#a194cc'};
+let POL=null,polLoading=false;try{S.polMode=({gov:'bloc',overview:'bloc',official:'party',spectrum:'align'})[localStorage.getItem('atlas-polmode')]||localStorage.getItem('atlas-polmode')||'bloc'}catch(e){S.polMode='bloc'}if(!['party','bloc','overlay','align'].includes(S.polMode))S.polMode='bloc';try{S.ovl=localStorage.getItem('atlas-ovl')==='1'||S.polMode==='overlay'}catch(e){S.ovl=false}
+S.ctab='news';
+async function loadPol(){if(POL||polLoading)return;polLoading=true;try{const r=await fetch('data/politics.json');POL=r.ok?await r.json():{countries:{}}}catch(e){POL={countries:{}}}polLoading=false;if(S.country&&S.ctab==='politics')openCountry(S.country,false)}
+function pOrder(p){const i=POS.indexOf(p.position);return p.position==='big-tent'?3:i<0?7:i}
+function pColor(p,mode){if((mode==='overview'||mode==='official'||mode==='gov')&&/^#[0-9a-f]{6}$/i.test(p.color||''))return p.color;return SPEC[p.position]||'#6b737b'}
+const SIDES=[['gov','GOVERNMENT','#eef3f7',1],['support','SUPPORTS GOVT','#eef3f7',.75],['opp','OPPOSITION','#6f7b88',.4],['none','OTHER / UNPLACED','#3a4149',.4]];
+const sideI=p=>{const i=SIDES.findIndex(x=>x[0]===p.side);return i<0?3:i};
+const hasSides=ch=>ch.parties.some(p=>p.side==='gov'||p.side==='opp');
+function sideSums(ch){const t={gov:0,support:0,opp:0,none:0};for(const p of ch.parties)t[SIDES[sideI(p)][0]]+=p.seats||0;return t}
+const GSEAT=m=>m==='bloc'||m==='overlay',OFFI=m=>m==='bloc'||m==='party';
+function hemi(ch,mode){const hs=hasSides(ch),byPos=(a,b)=>pOrder(a)-pOrder(b)||b.seats-a.seats,bySide=(a,b)=>sideI(a)-sideI(b)||b.seats-a.seats;
+ const N=Math.max(ch.total||0,ch.parties.reduce((a,p)=>a+(p.seats||0),0));if(!N)return '';const r0=.36;
+ const cap=R=>{const st=(1-r0)/R;let c=0;for(let i=0;i<R;i++)c+=Math.floor(Math.PI*(r0+(1-r0)*(i+.5)/R)/st)+1;return c};
+ let rows=1;while(cap(rows)<N&&rows<80)rows++;const st=(1-r0)/rows,radii=[...Array(rows)].map((_,i)=>r0+(1-r0)*(i+.5)/rows);
+ const caps=radii.map(r=>Math.floor(Math.PI*r/st)+1),C=caps.reduce((a,b)=>a+b,0),al=caps.map(c=>Math.floor(N*c/C));
+ let rem=N-al.reduce((a,b)=>a+b,0);const fr=caps.map((c,i)=>[N*c/C-al[i],i]).sort((a,b)=>b[0]-a[0]);for(let k=0;rem>0;k++,rem--)al[fr[k%rows][1]]++;
+ const seats=[];radii.forEach((r,i)=>{const n=al[i];for(let j=0;j<n;j++)seats.push([r,n===1?Math.PI/2:Math.PI*(1-j/(n-1))])});seats.sort((a,b)=>b[1]-a[1]);
+ const offs=order=>{const m=new Map();let k=0;for(const p of order){m.set(p,k);k+=p.seats||0}return m};
+ const gOrder=[...ch.parties].sort(hs?bySide:byPos),oG=offs(gOrder),oA=offs([...ch.parties].sort(byPos));
+ const rr=(st*100*.42).toFixed(2),xy=q=>`cx="${(q[0]*Math.cos(q[1])*100).toFixed(1)}" cy="${(-q[0]*Math.sin(q[1])*100).toFixed(1)}"`,f4=q=>q[0].toFixed(4)+','+q[1].toFixed(4);
+ let out='',used=0;
+ for(const p of ch.parties){const oc=pColor(p,'overview'),sc=pColor(p,'align'),op=hs?SIDES[sideI(p)][3]:1;
+  for(let j=0;j<(p.seats||0);j++){const g=seats[oG.get(p)+j],l=seats[oA.get(p)+j];if(!g||!l)continue;used++;
+   out+=`<circle ${xy(GSEAT(mode)?g:l)} r="${rr}" fill="${esc(OFFI(mode)?oc:sc)}"${GSEAT(mode)&&op<1?` style="fill-opacity:${op}"`:''} data-g="${f4(g)}" data-l="${f4(l)}" data-o="${esc(oc)}" data-s="${esc(sc)}" data-op="${op}"/>`}}
+ let arcs='';
+ if(hs){const band=[];let k=0;for(const p of gOrder){const n=p.seats||0;if(!n)continue;const si=sideI(p),b=band[band.length-1];if(b&&b.si===si)b.k1=k+n-1;else band.push({si,k0:k,k1:k+n-1});k+=n}
+  const R=104,pt=a=>`${(R*Math.cos(a)).toFixed(2)} ${(-R*Math.sin(a)).toFixed(2)}`;
+  band.forEach((b,i)=>{const nx=band[i+1];if(!seats[b.k1])return;const a0=i===0?Math.PI:(seats[b.k0][1]+seats[b.k0-1][1])/2,a1=nx&&seats[b.k1+1]?(seats[b.k1][1]+seats[b.k1+1][1])/2:0;const S_=SIDES[b.si];if(S_[0]==='none')return;
+   arcs+=`<path d="M${pt(a0-.004)} A${R} ${R} 0 0 1 ${pt(a1+.004)}" fill="none" stroke="${S_[2]}" stroke-width="2.4"${S_[0]==='support'?' stroke-dasharray="3 2"':''}/>`});
+  arcs=`<g class="harc" style="opacity:${GSEAT(mode)?1:0}">${arcs}</g>`}
+ for(let k=used;k<seats.length;k++)out+=`<circle ${xy(seats[k])} r="${rr}" fill="#2a3038"/>`;
+ return `<svg class="hemi" viewBox="-108 -110 216 118" role="img" aria-label="${esc(ch.name)} seat chart"><line x1="0" y1="2" x2="0" y2="-106" stroke="rgba(255,255,255,.55)" stroke-width=".5" stroke-dasharray="2 2"/>${arcs}${out}<text x="0" y="6" fill="#8b939c" font-size="6" font-family="IBM Plex Mono,monospace" text-anchor="middle">MAJORITY ${esc(ch.majority||Math.floor(N/2)+1)}</text></svg>`}
+const POLNOTE={party:'Seats arranged left to right by party position, in official party colours.',
+ bloc:'Government seats sit on the left at full brightness under a white arc; opposition is dimmed under a grey arc. Dashed arc = outside support. Official party colours.',
+ overlay:'Bloc seating, coloured by each party’s left–right position. Grey = independent, appointed or unplaced.',
+ align:'Seats arranged left to right by party position (approximate). Grey = independent, appointed or unplaced.'};
+/* Orbit transition: seats travel along the chamber's curve (angle and radius interpolated separately) */
+let polAnim=0;
+function setPolMode(m){const old=S.polMode;if(m===old)return;S.polMode=m;try{localStorage.setItem('atlas-polmode',m)}catch(e){}
+ const card=$('#card');if(!card)return;
+ card.querySelectorAll('[data-polmode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.polmode===m||(b.dataset.polmode==='bloc'&&GSEAT(m))));card.querySelectorAll('[data-ovl]').forEach(b=>{b.hidden=!GSEAT(m);b.setAttribute('aria-pressed',m==='overlay')});
+ card.querySelectorAll('.pl i[data-o]').forEach(i=>i.style.background=OFFI(m)?i.dataset.o:i.dataset.s);
+ const note=card.querySelector('.pmnote');if(note)note.textContent=POLNOTE[m];
+ const moving=GSEAT(old)!==GSEAT(m),toA=!GSEAT(m),token=++polAnim;
+ const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,dur=reduce?0:moving?900:380;
+ card.querySelectorAll('svg.hemi .harc').forEach(g=>{g.style.transitionDelay=GSEAT(m)&&moving?'.62s':'0s';g.style.opacity=GSEAT(m)?1:0});
+ const final=c=>{const q=(toA?c.dataset.l:c.dataset.g).split(','),r=+q[0],an=+q[1],o=GSEAT(m)?+c.dataset.op:1;
+  c.setAttribute('cx',(r*Math.cos(an)*100).toFixed(1));c.setAttribute('cy',(-r*Math.sin(an)*100).toFixed(1));c.setAttribute('fill',OFFI(m)?c.dataset.o:c.dataset.s);c.style.fillOpacity=o<1?o:''};
+ card.querySelectorAll('canvas.hanim').forEach(x=>x.remove());card.querySelectorAll('svg.hemi.anim').forEach(x=>x.classList.remove('anim'));
+ const svgs=[...card.querySelectorAll('svg.hemi')];
+ if(!dur){svgs.forEach(sv=>sv.querySelectorAll('circle[data-g]').forEach(final));return}
+ /* Orbit: draw seats on a temporary canvas over each chart (angle and radius interpolated separately), then hand back to the SVG */
+ const ez=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),dpr=Math.min(2,window.devicePixelRatio||1);
+ const jobs=svgs.map(sv=>{const cs=[...sv.querySelectorAll('circle[data-g]')];if(!cs.length)return null;const box=sv.getBoundingClientRect(),host=sv.parentElement.getBoundingClientRect();
+  const cv=document.createElement('canvas');cv.className='hanim';cv.width=Math.round(box.width*dpr);cv.height=Math.round(box.height*dpr);
+  cv.style.cssText=`position:absolute;left:${box.left-host.left}px;top:${box.top-host.top}px;width:${box.width}px;height:${box.height}px;pointer-events:none`;sv.parentElement.appendChild(cv);
+  const k=cv.width/216,groups=new Map(),rad=+cs[0].getAttribute('r')*k;
+  for(const c of cs){const g=c.dataset.g.split(',').map(Number),l=c.dataset.l.split(',').map(Number),op=+c.dataset.op;
+   const c0=OFFI(old)?c.dataset.o:c.dataset.s,c1=OFFI(m)?c.dataset.o:c.dataset.s,o0=GSEAT(old)?op:1,o1=GSEAT(m)?op:1,key=c0+c1+o0+o1;
+   if(!groups.has(key))groups.set(key,{a:rgb(c0),b:rgb(c1),o0,o1,pts:[]});const A=GSEAT(old)?g:l,B=toA?l:g;groups.get(key).pts.push(A[0],A[1],B[0],B[1])}
+  sv.classList.add('anim');return{sv,cv,x:cv.getContext('2d'),k,rad,groups:[...groups.values()],cs}}).filter(Boolean);
+ const t0=performance.now();
+ const frame=now=>{if(token!==polAnim){jobs.forEach(j=>j.cv.remove());return}const t=Math.min(1,(now-t0)/dur),e=ez(t);
+  for(const j of jobs){const x=j.x,k=j.k,ox=108*k,oy=110*k;x.clearRect(0,0,j.cv.width,j.cv.height);
+   for(const g of j.groups){x.fillStyle=`rgb(${g.a.map((v,i)=>Math.round(v+(g.b[i]-v)*e)).join(',')})`;x.globalAlpha=g.o0+(g.o1-g.o0)*e;x.beginPath();const P=g.pts;
+    for(let i=0;i<P.length;i+=4){let r,an;if(moving){r=P[i]+(P[i+2]-P[i])*e;an=P[i+1]+(P[i+3]-P[i+1])*e}else{r=P[i+2];an=P[i+3]}
+     const cx=ox+r*Math.cos(an)*100*k,cy=oy-r*Math.sin(an)*100*k;x.moveTo(cx+j.rad,cy);x.arc(cx,cy,j.rad,0,6.2832)}x.fill()}}
+  if(t<1)requestAnimationFrame(frame);else for(const j of jobs){j.cs.forEach(final);j.sv.classList.remove('anim');j.cv.remove()}};
+ requestAnimationFrame(frame)}
+function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading politics data…</div>'}
+ const d=POL.countries[name];if(!d)return NOINFO;
+ const L=d.leaders||{},row=(k,v)=>v?`<div class="kv"><span>${esc(k)}</span><b style="font-weight:500">${esc(v)}</b></div>`:'';
+ const ldr=x=>x&&x.name?(x.title?x.title+': ':'')+x.name:null,m=S.polMode;
+ let h=row('System',d.system)+row('Head of state',ldr(L.headOfState))+row('Head of government',ldr(L.headOfGovernment))+row('Governing',d.ruling);
+ if(d.chambers&&d.chambers.length){h+=`<div class="seg" role="group" aria-label="Chamber view"><button data-polmode="party" aria-pressed="${m==='party'}">Party</button><button data-polmode="bloc" aria-pressed="${GSEAT(m)}">Bloc</button><button data-polmode="align" aria-pressed="${m==='align'}">Alignment</button></div><button class="ovl" data-ovl aria-pressed="${m==='overlay'}" title="Colour Bloc seats by left–right position"${GSEAT(m)?'':' hidden'}><i></i>Overlay</button>`;
+  for(const ch of d.chambers){const hs=hasSides(ch),ps=[...ch.parties].sort(hs?((a,b)=>sideI(a)-sideI(b)||b.seats-a.seats):((a,b)=>b.seats-a.seats));
+   const prow=p=>`<i style="background:${esc(pColor(p,OFFI(m)?'overview':'align'))}" data-o="${esc(pColor(p,'overview'))}" data-s="${esc(pColor(p,'align'))}"></i><span>${esc(p.short&&p.short!==p.name?p.short:p.name)} <em>${esc(p.short&&p.short!==p.name?p.name:'')}</em></span><b>${esc(p.seats)}</b>`;
+   let list='',sum='';
+   if(hs){const t=sideSums(ch),N=Math.max(ch.total||0,t.gov+t.support+t.opp+t.none)||1,maj=ch.majority||Math.floor(N/2)+1;
+    for(const [key,lab] of SIDES){const g=ps.filter(p=>SIDES[sideI(p)][0]===key);if(!g.length)continue;list+=`<div class="gh"><span>${lab}${key==='gov'&&d.coalition?' · '+esc(d.coalition):''}</span><b>${t[key]}</b></div>`+g.map(prow).join('')}
+    sum=`<div class="gbar" aria-hidden="true">${SIDES.map(([k,,c,o])=>t[k]?`<i style="width:${100*t[k]/N}%;background:${c};opacity:${k==='support'?.6:1}"></i>`:'').join('')}<u style="left:${100*maj/N}%"></u></div><div class="gsum"><span>GOVT <b>${t.gov}</b>${t.support?` + ${t.support} support`:''}</span><span>${t.gov>=maj?'MAJORITY':t.gov+t.support>=maj?'MAJORITY WITH SUPPORT':'MINORITY'}</span><span>OPP <b>${t.opp}</b></span></div>`}
+   else list=ps.map(prow).join('');
+   h+=`<div class="chamber"><div class="chh"><b>${esc(ch.name)}</b><span>${esc(ch.total)} seats${ch.asOf?' · '+esc(ch.asOf):''}</span></div>${hemi(ch,m)}${sum}<div class="pl">${list}</div></div>`}
+  h+=`<div class="soon pmnote">${esc(POLNOTE[m])}</div>`}
+ else h+=`<div class="lbl">LEGISLATURE</div>${NOINFO}`;
+ const cab=(d.cabinet||[]).filter(c=>c.name);if(!cab.length)h+=`<div class="lbl">CABINET</div>${NOINFO}`;if(cab.length)h+=`<div class="lbl">CABINET</div><table class="ctab">${cab.map(c=>`<tr><td>${esc(c.role)}</td><td>${esc(c.name)}</td></tr>`).join('')}</table>`;
+ const e=d.elections||{};if(!e.last&&!e.next)h+=`<div class="lbl">ELECTIONS</div>${NOINFO}`;if(e.last||e.next)h+=`<div class="lbl">ELECTIONS</div><table class="ctab">${e.last?`<tr><td>Last</td><td>${esc(e.last.date||'')} · ${esc(e.last.what||'')}</td></tr>`:''}${e.next?`<tr><td>Next</td><td>${esc(e.next.date||'')} · ${esc(e.next.what||'')}</td></tr>`:''}</table>`;
+ if(d.notes)h+=`<div class="soon" style="margin-top:12px">${esc(d.notes)}</div>`;
+ if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
+ return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
+function openCountry(name,go){const f=S.byName[name];if(!f)return;const same=S.country===name;S.country=name;S.story=null;if(!same)blip(660,.07);
+ const [lng,lat]=f.properties.c,h=S.heat&&S.heat[name],c=h?CATS[h.cat].c:'#ffffff';
+ if(!same){const el=document.createElement('div');el.className='tag';el.style.setProperty('--c',c);
+  const a=document.createElement('span');a.className='c';a.textContent=fmtLL(lat,lng);const b=document.createElement('span');b.className='n';b.textContent=name.toUpperCase();el.append(a,b);
+  world.htmlElementsData([{lat,lng,el}]).htmlLat('lat').htmlLng('lng').htmlElement('el')}
+ const mine=sorted(visible().filter(s=>s.countries.includes(name))),t=S.ctab;
+ $('#sidehead').textContent='COUNTRY';
+ const news=mine.length?mine.map(s=>`<button class="item" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c};padding-inline:0"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty">No stories involving '+esc(name)+' today'+(S.on.size<5?' with these filters':'')+'.</div>';
+ $('#card').innerHTML=`<h2>${esc(name)}</h2><div class="coord">${fmtLL(lat,lng)}</div>
+ <div class="tabs" role="tablist"><button class="tab" role="tab" data-tab="news" aria-selected="${t==='news'}">News</button><button class="tab" role="tab" data-tab="economy" aria-selected="${t==='economy'}">Economy</button><button class="tab" role="tab" data-tab="politics" aria-selected="${t==='politics'}">Politics</button></div>
+ ${t==='politics'?polHTML(name):t==='economy'?ecoHTML(name):news}`;
+ if(!same||go){openSide();renderList();drawPolys()}if(go)fly(lat,lng,Math.min(S.alt,1.8))}
+function openSide(){$('#side').classList.add('open');document.body.classList.add('sideopen');if(mobile())$('#brief').classList.remove('up');offset()}
+function closeSide(){S.story=null;S.country=null;world.htmlElementsData([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();drawPolys();offset();blip(420,.05)}
+$('#close').addEventListener('click',closeSide);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&(S.story||S.country))closeSide()});
+/* ---------- ECONOMY ---------- */
+let ECO=null,ecoLoading=false;S.mode='news';S.ind='gdppc';
+try{S.ecoPPP=localStorage.getItem('atlas-ecoppp')==='1';S.ecoCmp=localStorage.getItem('atlas-ecocmp')||'region'}catch(e){S.ecoPPP=false;S.ecoCmp='region'}
+async function loadEco(){if(ECO||ecoLoading)return;ecoLoading=true;try{const r=await fetch('data/economy.json');ECO=r.ok?await r.json():{countries:{},agg:{}}}catch(e){ECO={countries:{},agg:{}}}ecoLoading=false;
+ if(S.mode==='econ'){drawPolys();renderList();renderFilters()}if(S.country&&S.ctab==='economy')openCountry(S.country,false)}
+const nf=(x,d=0)=>x==null?'—':Number(x).toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
+const fBn=b=>b==null?'—':Math.abs(b)>=1000?'$'+nf(b/1000,2)+'T':Math.abs(b)>=1?'$'+nf(b,Math.abs(b)<10?1:0)+'B':'$'+nf(b*1000,0)+'M';
+const fUsd=v=>v==null?'—':'$'+nf(v,0),fPct=v=>v==null?'—':nf(v,1)+'%',fPop=m=>m==null?'—':m>=1000?nf(m/1000,2)+'B':m>=1?nf(m,1)+'M':nf(m*1000,0)+'K';
+const NOINFO='<div class="noinfo">No information</div>';
+const RATING=['AAA','AA+','AA','AA−','A+','A','A−','BBB+','BBB','BBB−','BB+','BB','BB−','B+','B','B−','CCC+','CCC','CCC−','CC','C','SD','D'];
+const rScore=r=>{const i=RATING.indexOf(r);return i<0?null:RATING.length-i};
+/* indicators: key, label, value getter, scale type, domain, formatter, series key for charts */
+const IND={
+ gdp:{n:'GDP (nominal)',f:fBn,t:'log',g:e=>lastVal(e,'gdp')},
+ gdppc:{n:'GDP per person',f:fUsd,t:'log',g:e=>lastVal(e,'gdppc')},
+ gdppcPPP:{n:'GDP per person (PPP)',f:v=>fUsd(v)+' PPP',t:'log',g:e=>lastVal(e,'gdppcPPP')},
+ growth:{n:'Real GDP growth',f:fPct,t:'div',d:[-6,8],g:e=>lastVal(e,'growth')},
+ infl:{n:'Inflation',f:fPct,t:'seq',d:[0,25],g:e=>lastVal(e,'infl')},
+ unemp:{n:'Unemployment',f:fPct,t:'seq',d:[0,25],g:e=>lastVal(e,'unemp')},
+ debt:{n:'Government debt (% GDP)',f:fPct,t:'seq',d:[0,150],g:e=>lastVal(e,'debt')},
+ balance:{n:'Budget balance (% GDP)',f:fPct,t:'div',d:[-10,6],g:e=>lastVal(e,'balance')},
+ ca:{n:'Current account (% GDP)',f:fPct,t:'div',d:[-15,15],g:e=>lastVal(e,'ca')},
+ wage:{n:'Wage buying power (US = 100)',f:v=>v==null?'—':nf(v,0),t:'seq',d:[0,120],g:e=>e.wage&&e.wage.vsUS},
+ price:{n:'Price level (US = 100)',f:v=>v==null?'—':nf(v,0),t:'seq',d:[10,150],g:e=>e.priceLevel&&e.priceLevel.v},
+ policy:{n:'Central bank policy rate',f:fPct,t:'seq',d:[0,25],g:e=>e.policy&&e.policy.rate},
+ rating:{n:'S&P credit rating',f:v=>v==null?'—':RATING[RATING.length-v],t:'seq',d:[1,23],g:e=>e.rating&&e.rating.sp?rScore(e.rating.sp.r):null}};
+function YI(y){return y-ECO.years[0]}
+function lastVal(e,k){const s=e&&e.s[k];if(!s)return null;const lim=YI(ECO.years[1]);for(let i=Math.min(lim,s.v.length-1);i>=0;i--)if(s.v[i]!=null)return s.v[i];return null}
+function lastYear(e,k){const s=e&&e.s[k];if(!s)return null;const lim=YI(ECO.years[1]);for(let i=Math.min(lim,s.v.length-1);i>=0;i--)if(s.v[i]!=null)return ECO.years[0]+i;return null}
+/* colour ramps (dark-theme friendly) */
+const SEQ=['#10263a','#164b63','#1d7a85','#3fae8f','#a6d96a','#f2e85c'],DIV_N='#ff5a5a',DIV_0='#39424c',DIV_P='#35d0e6';
+const hx=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)),mix=(a,b,t)=>{const A=hx(a),B=hx(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('')};
+function ramp(t){t=Math.max(0,Math.min(1,t));const n=SEQ.length-1,i=Math.min(n-1,Math.floor(t*n));return mix(SEQ[i],SEQ[i+1],t*n-i)}
+function indDomain(k){const I=IND[k];if(I.t!=='log')return I.d;if(I._d)return I._d;const v=Object.values(ECO.countries).map(I.g).filter(x=>x>0).sort((a,b)=>a-b);
+ I._d=[v[Math.floor(v.length*.03)],v[Math.floor(v.length*.97)]];return I._d}
+function indColor(k,v){if(v==null)return null;const I=IND[k],d=indDomain(k);
+ if(I.t==='div'){return v<0?mix(DIV_0,DIV_N,Math.min(1,v/d[0])):mix(DIV_0,DIV_P,Math.min(1,v/d[1]))}
+ if(I.t==='log')return ramp((Math.log(Math.max(v,d[0]))-Math.log(d[0]))/(Math.log(d[1])-Math.log(d[0])));
+ return ramp((v-d[0])/(d[1]-d[0]))}
+function ecoLegend(){const I=IND[S.ind];if(!ECO)return '';const d=indDomain(S.ind);
+ const stops=I.t==='div'?`${DIV_N},${DIV_0},${DIV_P}`:SEQ.join(',');
+ const lo=I.t==='div'?I.f(d[0]):I.f(d[0]),hi=I.f(d[1]);
+ return `<div class="elg"><b>${esc(I.n)}</b><div class="eramp" style="background:linear-gradient(90deg,${stops})"></div><div class="elr"><span>${S.ind==='rating'?'D':esc(lo)}</span>${I.t==='div'?'<span>0</span>':''}<span>${S.ind==='rating'?'AAA':esc(hi)}</span></div><span class="end"><i></i>No data</span></div>`}
+/* small SVG line chart: series=[{v,c,dash,w,name}], forecast shading after the last actual year */
+function niceTicks(lo,hi,n=4){const raw=(hi-lo)/n,mag=Math.pow(10,Math.floor(Math.log10(raw))),st=[1,2,2.5,5,10].map(m=>m*mag).find(m=>raw<=m)||10*mag;
+ const out=[];for(let v=Math.ceil(lo/st)*st;v<=hi+st*1e-9;v+=st)out.push(+v.toFixed(10));return out}
+function lineChart(series,{fmt=v=>nf(v,1),zero=false,h=126}={}){const Y0=ECO.years[0],YA=ECO.years[1],W=320,L=44,R=10,T=10,B=20;
+ const all=series.flatMap(s=>s.v.filter(v=>v!=null));if(!all.length)return NOINFO;
+ let lo=Math.min(...all),hi=Math.max(...all);if(zero){lo=Math.min(lo,0);hi=Math.max(hi,0)}if(lo===hi){lo-=1;hi+=1}
+ let tk=niceTicks(lo,hi);const st=tk.length>1?tk[1]-tk[0]:Math.abs(hi-lo)/4;lo=Math.floor(lo/st+1e-9)*st;hi=Math.ceil(hi/st-1e-9)*st;tk=[];for(let v=lo;v<=hi+st*1e-6;v+=st)tk.push(+v.toFixed(10));const pad=(hi-lo)*.03;lo-=pad;hi+=pad;
+ const n=series.reduce((m,s)=>Math.max(m,s.v.length),0),last=Math.max(Y0+n-1,YA),X=i=>L+(W-L-R)*i/(last-Y0),Yv=v=>T+(h-T-B)*(1-(v-lo)/(hi-lo));
+ let o=`<svg class="lc" viewBox="0 0 ${W} ${h}" role="img">`;
+ /* grid: a horizontal line per tick, a vertical line per year */
+ for(let y=Y0;y<=last;y++)o+=`<line x1="${X(y-Y0).toFixed(1)}" x2="${X(y-Y0).toFixed(1)}" y1="${T}" y2="${h-B}" stroke="rgba(255,255,255,${y===YA&&last>YA?.28:.06})" stroke-width="${y===YA&&last>YA?.8:.5}"${y===YA&&last>YA?' stroke-dasharray="2 2"':''}/>`;
+ for(const t of tk){const yy=Yv(t).toFixed(1);o+=`<line x1="${L}" x2="${W-R}" y1="${yy}" y2="${yy}" stroke="rgba(255,255,255,${t===0?.3:.08})" stroke-width="${t===0?.7:.5}"/><text x="${L-5}" y="${(+yy+3).toFixed(1)}" class="ax" text-anchor="end">${esc(fmt(t))}</text>`}
+ if(last>YA)o+=`<text x="${X(last-Y0)-2}" y="${T+8}" class="ax" text-anchor="end">FORECAST</text>`;
+ o+=[Y0,YA,last].filter((y,i,a)=>a.indexOf(y)===i).map(y=>`<text x="${X(y-Y0)}" y="${h-6}" class="ax" text-anchor="middle">${y}</text>`).join('');
+ /* green/red shading under each actual year-on-year move (none under forecasts) */
+ const base=Yv(lo<0&&hi>0?0:lo);
+ for(const s of series){if(!s.shade)continue;for(let i=1;i<=YA-Y0&&i<s.v.length;i++){const a=s.v[i-1],b=s.v[i];if(a==null||b==null||a===b)continue;
+   const x0=X(i-1).toFixed(1),x1=X(i).toFixed(1);o+=`<path d="M${x0} ${Yv(a).toFixed(1)}L${x1} ${Yv(b).toFixed(1)}L${x1} ${base.toFixed(1)}L${x0} ${base.toFixed(1)}Z" fill="${b>a?'#3ddc97':'#ff5a5a'}" fill-opacity=".2"/>`}}
+ for(const s of series){const seg=(a,b,dash)=>{let d='',pen=false;for(let i=a;i<=b&&i<s.v.length;i++){const v=s.v[i];if(v==null){pen=false;continue}d+=(pen?'L':'M')+X(i).toFixed(1)+' '+Yv(v).toFixed(1);pen=true}
+   return d?`<path d="${d}" fill="none" stroke="${s.c}" stroke-width="${s.w||1.6}" ${dash?`stroke-dasharray="${dash}"`:''} stroke-linejoin="round" stroke-linecap="round"/>`:''};
+  if(s.dash)o+=seg(0,n-1,s.dash);else o+=seg(0,YA-Y0,null)+seg(YA-Y0,n-1,'0.1 3.4');
+  if(!s.dash)s.v.forEach((v,i)=>{if(v!=null)o+=`<circle cx="${X(i).toFixed(1)}" cy="${Yv(v).toFixed(1)}" r="${i===YA-Y0?2.6:i>YA-Y0?1.2:1.6}" fill="${s.c}"><title>${Y0+i}${i>YA-Y0?' (forecast)':''}: ${esc(fmt(v))}${s.name?' · '+esc(s.name):''}</title></circle>`})}
+ return o+'</svg>'}
+function rankTxt(e,k){const r=e.rank&&e.rank[k];return r?`<span class="rk" title="Rank among ${r[1]} economies, highest = #1${r[2]?' ('+r[2]+')':''}">#${r[0]} of ${r[1]}</span>`:''}
+function tile(label,val,sub,rk){const none=val==null||val==='—'||val==='—%';return `<div class="tl${none?' na':''}"><span>${esc(label)}</span><b>${none?'No information':esc(val)}</b><small>${sub?esc(sub):''}${rk||''}</small></div>`}
+function ecoHTML(name){if(!ECO){loadEco();return '<div class="empty">Loading economy data…</div>'}
+ const e=ECO.countries[name];if(!e||!Object.keys(e.s).length&&!e.wage&&!e.policy)return NOINFO;
+ const ppp=S.ecoPPP,cmpKey=S.ecoCmp==='world'||!e.region?'World':e.region,AG=ECO.agg[cmpKey]||{},YA=ECO.years[1];
+ const gk=ppp?'gdpPPP':'gdp',pk=ppp?'gdppcPPP':'gdppc',ly=k=>{const y=lastYear(e,k);return y?String(y)+(y>YA?' est.':''):''};
+ let h=`<div class="kv"><span>Region</span><b style="font-weight:500">${esc(e.region||'—')}${e.income?' · '+esc(e.income):''}</b></div>`;
+ h+=`<div class="seg"><button data-eco="nom" aria-pressed="${!ppp}">Nominal USD</button><button data-eco="ppp" aria-pressed="${ppp}">PPP</button></div> <div class="seg"><button data-eco="region" aria-pressed="${S.ecoCmp!=='world'}">vs Region</button><button data-eco="world" aria-pressed="${S.ecoCmp==='world'}">vs World</button></div>`;
+ h+=`<div class="lbl">CORE · ${YA}</div><div class="tiles">`+
+  tile(ppp?'GDP (PPP)':'GDP',fBn(lastVal(e,gk)),ly(gk),rankTxt(e,gk))+tile(ppp?'Per person (PPP)':'Per person',fUsd(lastVal(e,pk)),ly(pk),rankTxt(e,pk))+
+  tile('Real growth',fPct(lastVal(e,'growth')),ly('growth'),rankTxt(e,'growth'))+tile('Inflation',fPct(lastVal(e,'infl')),ly('infl'),rankTxt(e,'infl'))+
+  tile('Unemployment',fPct(lastVal(e,'unemp')),ly('unemp'),rankTxt(e,'unemp'))+tile('Population',fPop(lastVal(e,'pop')),ly('pop'),rankTxt(e,'pop'))+'</div>';
+ const cmpLine=k=>AG[k]?{v:AG[k],c:'#8b939c',dash:'2 3',w:1.2,name:cmpKey+' average'}:null;
+ const chart=(title,k,fmt,zero,cmp=true)=>{const s=e.s[k];if(!s)return `<div class="ch"><div class="chh"><b>${esc(title)}</b></div>${NOINFO}</div>`;const ser=[{v:s.v,c:'#e8eaed',name,shade:true}];const c=cmp&&cmpLine(k);if(c)ser.unshift(c);
+  return `<div class="ch"><div class="chh"><b>${esc(title)}</b><span>${esc(s.src)}</span></div>${lineChart(ser,{fmt,zero})}</div>`};
+ const key=`<div class="ckey"><span><i style="background:#e8eaed"></i>${esc(name)}</span><span><i class="dsh"></i>${esc(cmpKey)} avg.</span><span><i class="fc"></i>IMF forecast</span><span><i class="up"></i>Rise</span><span><i class="dn"></i>Fall</span></div>`;
+ h+=key+chart(ppp?'GDP, PPP (billions, intl $)':'GDP (billions, US$)',gk,v=>fBn(v),false,false)+chart(ppp?'GDP per person (PPP $)':'GDP per person (US$)',pk,fUsd)+
+  chart('Real GDP growth (%)','growth',fPct,true)+chart('Inflation (%)','infl',fPct,true)+chart('Unemployment (%)','unemp',fPct);
+ {h+=`<div class="lbl">PUBLIC FINANCES</div><div class="tiles">`+tile('Govt debt / GDP',fPct(lastVal(e,'debt')),ly('debt'),rankTxt(e,'debt'))+tile('Budget balance / GDP',fPct(lastVal(e,'balance')),ly('balance'),rankTxt(e,'balance'))+'</div>'+
+  chart('Government debt (% of GDP)','debt',fPct)+chart('Budget balance (% of GDP)','balance',fPct,true)}
+ /* trade */
+ {const ex=lastVal(e,'exports'),im=lastVal(e,'imports');
+  h+=`<div class="lbl">TRADE</div><div class="tiles">`+tile('Exports',fBn(ex),ly('exports'),rankTxt(e,'exports'))+tile('Imports',fBn(im),ly('imports'),rankTxt(e,'imports'))+
+   tile('Trade balance',ex!=null&&im!=null?(ex-im<0?'−':'')+fBn(Math.abs(ex-im)):'—',ly('exports'))+tile('Current account',fPct(lastVal(e,'ca')),ly('ca')? ly('ca')+' · % GDP':'',rankTxt(e,'ca'))+'</div>';
+  if(e.s.exports)h+=`<div class="ch"><div class="chh"><b>Exports vs imports (billions, US$)</b><span>WB</span></div><div class="ckey"><span><i style="background:#3fae8f"></i>Exports</span><span><i style="background:#ffb02e"></i>Imports</span></div>${lineChart([{v:e.s.exports.v,c:'#3fae8f',name:'Exports'},{v:(e.s.imports||{v:[]}).v,c:'#ffb02e',name:'Imports'}],{fmt:fBn})}</div>`;else h+=`<div class="ch"><div class="chh"><b>Exports vs imports</b></div>${NOINFO}</div>`;
+  if(!e.partners)h+=`<div class="chh" style="margin-top:12px"><b>Top trading partners</b></div>${NOINFO}`;
+  if(e.partners){const P=e.partners,mx=Math.max(...P.top.map(p=>p.x+p.m));
+   h+=`<div class="chh" style="margin-top:12px"><b>Top trading partners · ${P.year}</b><span>goods · UN Comtrade</span></div><table class="ptab"><tr><th></th><th>Exports</th><th>Imports</th></tr>${P.top.map(p=>`<tr><td>${S.byName[p.n]?`<button class="lnk" data-country="${esc(p.n)}">${esc(p.n)}</button>`:esc(p.n)}<span class="pb"><i style="width:${100*p.x/mx}%;background:#3fae8f"></i><i style="width:${100*p.m/mx}%;background:#ffb02e"></i></span></td><td>${fBn(p.x)}</td><td>${fBn(p.m)}</td></tr>`).join('')}</table>`}}
+ /* markets & money */
+ h+=`<div class="lbl">MARKETS &amp; MONEY</div><div class="tiles">`;
+ const fx=e.fxNow,cur=e.currency;
+ h+=tile('Currency',cur||'—',fx&&cur!=='USD'?`${nf(fx.rate,fx.rate<10?3:fx.rate<1000?2:0)} per US$`:cur==='USD'?'US dollar':'');
+ const p=e.policy;h+=tile('Policy rate',p&&p.rate!=null?fPct(p.rate):'—',p&&p.rate!=null&&p.asOf?'since '+p.asOf:'',p&&p.rate!=null?rankTxt(e,'policy'):'');
+ const sp=e.rating&&e.rating.sp;h+=tile('S&P rating',sp?sp.r:'—',sp?sp.outlook:'not rated',rankTxt(e,'rating'))+'</div>';
+ if(p&&(p.bank||p.note||p.src))h+=`<div class="soon" style="margin-top:6px">${esc(p.bank||'')}${p.note?' '+esc(p.note):''}${p.src&&/^https?:/.test(p.src)?` · <a href="${esc(p.src)}" target="_blank" rel="noopener">source ↗</a>`:p.src==='BIS'?' · BIS policy rate statistics':''}</div>`;
+ if(cur!=='USD')h+=`<div class="ch"><div class="chh"><b>${esc(cur||'Currency')} per US$ (yearly avg.)</b><span>${e.s.fx?'WB':''}</span></div>${e.s.fx?lineChart([{v:e.s.fx.v,c:'#a98bff',name:cur,shade:true}],{fmt:v=>nf(v,v<10?2:0)}):NOINFO}</div>`;
+ if(p&&p.hist&&p.hist.some(v=>v!=null))h+=`<div class="ch"><div class="chh"><b>Policy rate (%, year end)</b><span>BIS</span></div>${lineChart([{v:p.hist,c:'#35d0e6',name:'Policy rate',shade:true}],{fmt:fPct,zero:true})}</div>`;
+ if(!e.rating)h+=`<div class="chh" style="margin-top:12px"><b>Credit ratings</b></div>${NOINFO}`;
+ if(e.rating){const R=e.rating;h+=`<table class="ctab rt">${[['sp','S&P'],['fitch','Fitch'],['moodys',"Moody's"]].filter(([k])=>R[k]).map(([k,l])=>`<tr><td>${l}</td><td><b>${esc(R[k].r)}</b> <span class="dim">${esc(R[k].outlook||'')}</span></td><td class="dim">${esc(R[k].date||'')}</td></tr>`).join('')}</table>`}
+ /* cost of living vs wages */
+ if(!e.wage&&!e.priceLevel)h+=`<div class="lbl">WAGES VS PRICES</div>${NOINFO}`;
+ if(e.wage||e.priceLevel){const w=e.wage||{},pl=e.priceLevel;
+  h+=`<div class="lbl">WAGES VS PRICES</div><div class="tiles">`+tile('Avg monthly wage',w.usd!=null?fUsd(w.usd):'—',w.year?w.year+' · US$':'',rankTxt(e,'wage'))+tile('Buying power',w.ppp!=null?fUsd(w.ppp)+' PPP':'—',w.year?String(w.year):'')+'</div>';
+  const bar=(l,v,c)=>v==null?'':`<div class="vb"><span>${l}</span><span class="vbt"><i style="width:${Math.min(100,v/1.5)}%;background:${c}"></i><u></u></span><b>${v}</b></div>`;
+  h+=`<div class="vbs">${bar('Prices',pl&&pl.v,'#ffb02e')}${bar('Wage buying power',w.vsUS,'#3fae8f')}<div class="vbl"><span></span><span class="vbr"><span>0</span><span class="us">US = 100</span><span>150</span></span><span></span></div></div>`;
+  if(pl&&w.vsUS!=null){const r=w.vsUS/pl.v;h+=`<div class="soon">After adjusting for local prices, average pay here buys ${w.vsUS}% of what average US pay buys${w.year!==w.usYear?'':''} (${w.year}). Prices overall are ${pl.v}% of US levels (${pl.year}).</div>`}
+  else h+='<div class="soon">Buying power adjusts the wage for local prices (PPP). 100 = United States.</div>'}
+ h+=`<div class="lbl">SOURCES</div><div class="soon">IMF World Economic Outlook (Oct 2026, forecasts dashed) · World Bank WDI · ILOSTAT (wages) · UN Comtrade (partners) · BIS and central banks (policy rates) · S&amp;P, Fitch, Moody's via Wikipedia · <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a> (${esc((ECO.fxDate||'').slice(5,16))}). Regional/world averages are GDP-weighted (unemployment by population). Ranks: highest = #1.</div>`;
+ return h}
+/* globe economy mode */
+function ecoRankList(){if(!ECO){loadEco();return '<div class="empty">Loading economy data…</div>'}const I=IND[S.ind];
+ const v=Object.entries(ECO.countries).map(([n,e])=>[n,I.g(e)]).filter(([n,x])=>x!=null&&S.byName[n]).sort((a,b)=>b[1]-a[1]);
+ return v.map(([n,x],i)=>`<button class="item er" data-country="${esc(n)}" style="--c:${indColor(S.ind,x)}"><span class="bar"></span><span class="ern">${i+1}</span><span class="ert">${esc(n)}</span><b>${esc(I.f(x))}</b></button>`).join('')}
+function setMode(m){S.mode=m;document.body.classList.toggle('econ',m==='econ');$('#mode').value=m;$('#ind').hidden=m!=='econ';$('#day').hidden=m==='econ';
+ if(m==='econ'){loadEco();S.ctab='economy'}else if(S.ctab==='economy')S.ctab='news';
+ try{localStorage.setItem('atlas-mode',m)}catch(e){}drawLayers(false);renderFilters();renderList();if(S.country)openCountry(S.country,false);blip(m==='econ'?700:600,.05)}
+$('#ind').innerHTML=Object.entries(IND).map(([k,v])=>`<option value="${k}">${esc(v.n)}</option>`).join('');$('#ind').value=S.ind;
+$('#mode').addEventListener('change',e=>setMode(e.target.value));
+$('#ind').addEventListener('change',e=>{S.ind=e.target.value;try{localStorage.setItem('atlas-ind',S.ind)}catch(x){}drawPolys();renderFilters();renderList();blip(880,.04)});
+try{const i=localStorage.getItem('atlas-ind');if(i&&IND[i]){S.ind=i;$('#ind').value=i}}catch(e){}
+
+document.addEventListener('click',e=>{const t=e.target.closest('[data-id],[data-k],[data-country],[data-day],[data-tab],[data-polmode],[data-eco],[data-ovl]');if(!t)return;
+ if(t.dataset.eco){const v=t.dataset.eco;if(v==='ppp'||v==='nom')S.ecoPPP=v==='ppp';else S.ecoCmp=v;try{localStorage.setItem('atlas-ecoppp',S.ecoPPP?'1':'0');localStorage.setItem('atlas-ecocmp',S.ecoCmp)}catch(e){}blip(820,.04);if(S.country)openCountry(S.country,false);return}
+ if(t.dataset.tab){S.ctab=t.dataset.tab;blip(760,.04);if(S.country)openCountry(S.country,false);return}
+ if(t.hasAttribute('data-ovl')){blip(820,.04);S.ovl=S.polMode!=='overlay';try{localStorage.setItem('atlas-ovl',S.ovl?'1':'0')}catch(x){}setPolMode(S.ovl?'overlay':'bloc');return}
+ if(t.dataset.polmode){blip(820,.04);const v=t.dataset.polmode;setPolMode(v==='bloc'?(S.ovl?'overlay':'bloc'):v);return}
+ if(t.dataset.k){const k=t.dataset.k;S.on.has(k)?S.on.delete(k):S.on.add(k);if(!S.on.size)S.on.add(k);blip(S.on.has(k)?900:500,.05);renderFilters();renderList();drawLayers(false);if(S.country)openCountry(S.country,false);return}
+ if(t.dataset.country){openCountry(t.dataset.country,true);return}
+ if(t.dataset.day){const i=S.news.days.findIndex(d=>d.date===t.dataset.day);if(i>=0){setDay(i);const s=find(t.dataset.sid);if(s)openStory(s,true)}return}
+ const s=find(t.dataset.id);if(s)openStory(s,true)});
+$('#briefhead').addEventListener('click',()=>{if(mobile())$('#brief').classList.toggle('up')});
+$('#day').addEventListener('change',e=>setDay(+e.target.value));
+function setDay(i){S.day=i;$('#day').value=i;closeSide();const d=S.news.days[i];$('#bdate').textContent=fmtDate(d.date);renderFilters();renderList();drawLayers(true)}
+function fmtDate(s){const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}).toUpperCase()}
+
+/* ---------- load ---------- */
+(async()=>{try{
+ log('Loading news feed');bar(.1);S.news=await getJSON('data/news.json','news feed');log('News feed',true);bar(.3);
+ log('Loading borders');const C=await getJSON('data/countries.json','borders');log('Borders · '+C.features.length+' countries & territories',true);bar(.7);
+ for(const f of C.features){f.bb=bbox(f.geometry);S.byName[f.properties.n]=f}S.countries=C.features;buildPaths();
+ log('Painting map');const img=new Image();img.src='img/earth-gray.jpg';await img.decode();buildBase(img);log('Map',true);attachTex();
+ log('Loading cities');S.cities=await getJSON('data/cities.json','cities');prepCities();log('Cities',true);bar(.85);requestAnimationFrame(drawLabels);
+ $('#day').innerHTML=S.news.days.map((d,i)=>`<option value="${i}">${esc(fmtDate(d.date))}</option>`).join('');
+ const u=new Date(S.news.updated);$('#upd').textContent=isNaN(u)?'—':u.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/Puerto_Rico'})+' AST';
+ log('Rendering globe');bar(1);size();
+ setTimeout(()=>{$('#boot').classList.add('gone');setDay(0);try{if(localStorage.getItem('atlas-mode')==='econ')setMode('econ')}catch(e){}world.pointOfView({lat:24,lng:-30,altitude:2.4},0);world.pointOfView({lat:30,lng:20,altitude:2.2},2600)},500);
+}catch(err){log('Error: '+err.message)}})();
+function bbox(g){let a=[180,90,-180,-90];const walk=c=>{if(typeof c[0]==='number'){a[0]=Math.min(a[0],c[0]);a[1]=Math.min(a[1],c[1]);a[2]=Math.max(a[2],c[0]);a[3]=Math.max(a[3],c[1])}else c.forEach(walk)};walk(g.coordinates);return a}
+}
+</script>
+</body>
+</html>

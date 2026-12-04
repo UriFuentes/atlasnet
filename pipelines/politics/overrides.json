@@ -1,0 +1,181 @@
+{
+ "Spain": {
+  "chambers_replace": {
+   "Congress of Deputies": {
+    "name": "Congress of Deputies",
+    "type": "lower",
+    "total": 350,
+    "majority": 176,
+    "asOf": "2026-11-29",
+    "parties": [
+     {
+      "name": "People's Party",
+      "short": "PP",
+      "seats": 132,
+      "position": "centre-right"
+     },
+     {
+      "name": "Spanish Socialist Workers' Party",
+      "short": "PSOE",
+      "seats": 116,
+      "position": "centre-left"
+     },
+     {
+      "name": "Vox",
+      "short": "Vox",
+      "seats": 52,
+      "position": "far-right"
+     },
+     {
+      "name": "Republican Left of Catalonia",
+      "short": "ERC",
+      "seats": 11,
+      "position": "left"
+     },
+     {
+      "name": "Sumar / Frente Amplio",
+      "short": "Sumar",
+      "seats": 10,
+      "position": "left"
+     },
+     {
+      "name": "EH Bildu",
+      "short": "EH Bildu",
+      "seats": 7,
+      "position": "left"
+     },
+     {
+      "name": "Junts per Catalunya",
+      "short": "Junts",
+      "seats": 5,
+      "position": "centre-right"
+     },
+     {
+      "name": "Adelante Andalucía",
+      "short": "AA",
+      "seats": 4,
+      "position": "left"
+     },
+     {
+      "name": "Basque Nationalist Party",
+      "short": "EAJ-PNV",
+      "seats": 3,
+      "position": "centre-right"
+     },
+     {
+      "name": "Compromís",
+      "short": "Compromís",
+      "seats": 3,
+      "position": "left"
+     },
+     {
+      "name": "Galician Nationalist Bloc",
+      "short": "BNG",
+      "seats": 3,
+      "position": "left"
+     },
+     {
+      "name": "Navarrese People's Union",
+      "short": "UPN",
+      "seats": 2,
+      "position": "right"
+     },
+     {
+      "name": "Other (not yet itemised)",
+      "short": "Other",
+      "seats": 2,
+      "position": null
+     }
+    ],
+    "source": "https://www.lisanews.org/elecciones-generales-2026/resultados-elecciones-generales-29n/"
+   }
+  },
+  "notes_add": "Congress shows the 29 Nov 2026 provisional result (Interior Ministry, 99.99% counted); the new Cortes has not yet been constituted, and Pedro Sánchez remains acting Prime Minister until a new government is formed. Small-party seats from news tallies (politicaelectoral.com, lisanews.org); 2 seats not itemised. The Senate shown is the outgoing chamber.",
+  "sources_add": [
+   "https://www.lisanews.org/elecciones-generales-2026/resultados-elecciones-generales-29n/",
+   "https://www.politicaelectoral.com/en/espana/generales-2026/nacional",
+   "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"
+  ]
+ },
+ "Morocco": {
+  "leaders": {
+   "headOfState": {
+    "title": "King",
+    "name": "Mohammed VI"
+   },
+   "headOfGovernment": {
+    "title": "Head of Government",
+    "name": "Fatima Ezzahra El Mansouri"
+   }
+  },
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Nasser Bourita"
+   },
+   {
+    "role": "Defence",
+    "name": "Abdeltif Loudyi (Minister Delegate, National Defence Administration)"
+   },
+   {
+    "role": "Finance",
+    "name": "Fouzi Lekjaa"
+   },
+   {
+    "role": "Interior",
+    "name": "Abdelouafi Laftit"
+   }
+  ],
+  "sources_add": [
+   "https://maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony",
+   "https://www.thenationalnews.com/news/mena/2026/10/16/morocco-government-sworn-in-under-first-female-prime-minister-fatima-el-mansouri/"
+  ]
+ },
+ "Paraguay": {
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Pedro Alliana"
+   },
+   "headOfGovernment": null
+  },
+  "notes_add": "Pedro Alliana became president on 6 Nov 2026 after the Senate removed Santiago Peña over the Ueno Bank collapse; he serves until August 2028.",
+  "sources_add": [
+   "https://www.aljazeera.com/news/2026/11/7/paraguays-santiago-pena-under-arrest-new-president-pedro-alliana-sworn-in"
+  ]
+ },
+ "Serbia": {
+  "leaders": {
+   "headOfState": {
+    "title": "Acting President (Speaker of the National Assembly)",
+    "name": "Aleksandar Čupić"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister (caretaker)",
+    "name": "Đuro Macut"
+   }
+  },
+  "elections_next": {
+   "date": "2026-12-27",
+   "what": "Presidential election"
+  },
+  "sources_add": [
+   "https://n1info.rs/english/news/serbian-parliament-speaker-cupic-calls-presidential-election-for-december-27/"
+  ]
+ },
+ "Romania": {
+  "leaders": {
+   "headOfState": {
+    "title": "President",
+    "name": "Nicușor Dan"
+   },
+   "headOfGovernment": {
+    "title": "Prime Minister",
+    "name": "Luca Niculescu"
+   }
+  },
+  "sources_add": [
+   "https://www.euronews.com/2026/10/21/new-romanian-prime-minister-luca-niculescu-and-cabinet-members-sworn-in"
+  ]
+ }
+}

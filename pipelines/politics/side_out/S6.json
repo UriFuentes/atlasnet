@@ -1,0 +1,446 @@
+{
+ "Algeria": {
+  "People's National Assembly": {
+   "National Liberation Front": "gov",
+   "National Democratic Rally": "gov",
+   "Future Front": "none",
+   "Movement of Society for Peace": "opp",
+   "National Construction Movement": "none",
+   "Voice of the People Party": "none",
+   "Socialist Forces Front": "opp",
+   "New Dawn Party": "none",
+   "Freedom and Justice Party": "none",
+   "Dignity Party": "opp",
+   "Justice and Development Front": "none",
+   "Rally for Culture and Democracy": "opp",
+   "Rally for Hope for Algeria": "none",
+   "Workers' Party": "opp",
+   "Jil Jadid": "opp",
+   "Renaissance Movement": "none",
+   "Other single-seat parties (FAN, ANR, FBG, FCL, PRA, PUND)": "none",
+   "Independents": "none"
+  },
+  "Council of the Nation": {
+   "National Liberation Front": "gov",
+   "National Democratic Rally": "gov",
+   "Future Front": "none",
+   "National Construction Movement": "none",
+   "Socialist Forces Front": "opp",
+   "Movement of Society for Peace": "opp",
+   "Voice of the People Party": "none",
+   "Rally for Hope for Algeria": "none",
+   "Freedom and Justice Party": "none",
+   "Presidential appointees (one third)": "gov",
+   "Independents": "none"
+  },
+  "_coalition": "FLN–RND presidential alliance",
+  "_note": "Ghrieb government is FLN and RND plus independents; the Wikipedia infobox names MSP as the opposition party. Pro-presidential small parties (Future Front, El Binaa, Voice of the People, Rally for Hope, New Dawn, Freedom and Justice, Renaissance, Justice and Development Front) were not confirmed as cabinet or formal support and are left as none. Other opposition labels are general and were not re-checked against a source in this run."
+ },
+ "Colombia": {
+  "Senate": {
+   "Historic Pact (incl. presidential runner-up seat, Iván Cepeda)": "opp",
+   "Democratic Centre": "gov",
+   "Liberal Party": "gov",
+   "Alianza por Colombia (Green Alliance)": "opp",
+   "Conservative Party": "gov",
+   "Party of the U": "gov",
+   "Radical Change (with Alma)": "gov",
+   "Ahora Colombia": "none",
+   "National Salvation Movement": "gov",
+   "MAIS (Indigenous seat)": "none",
+   "AICO (Indigenous seat)": "none"
+  },
+  "Chamber of Representatives": {
+   "Historic Pact": "opp",
+   "Liberal Party": "gov",
+   "Democratic Centre": "gov",
+   "Conservative Party": "gov",
+   "Party of the U": "gov",
+   "Radical Change": "gov",
+   "Green Alliance": "opp",
+   "Historic Pact–Green Alliance joint lists": "opp",
+   "Democratic Centre–MIRA joint lists": "gov",
+   "Pr1mero Córdoba (CoR–MIRA)": "none",
+   "Creemos": "gov",
+   "Independent Social Alliance": "gov",
+   "Afro-Colombian seats (CCEN)": "none",
+   "Other single-seat parties and joint lists (itemised on Wikipedia)": "none",
+   "Indigenous seat (MUMC)": "none",
+   "Peace constituencies, international, Raizal and VP runner-up seats (party breakdown not itemised)": "none"
+  },
+  "_coalition": "Congressional government coalition (CD, PC, La U, PL, CR, Salvación Nacional, Creemos, ASI)",
+  "_note": "Coalition announced in Jul–Sep 2026 with the Liberal Party joining around 7–8 Sep; the Green Alliance and Historic Pact are opposition. Joint lists and minor or Indigenous seats not clearly placed are left as none."
+ },
+ "Belgium": {
+  "Chamber of Representatives": {
+   "New Flemish Alliance": "gov",
+   "Reformist Movement": "gov",
+   "Les Engagés": "gov",
+   "Vooruit": "gov",
+   "Christen-Democratisch en Vlaams": "gov",
+   "Vlaams Belang": "opp",
+   "Socialist Party": "opp",
+   "Workers' Party of Belgium": "opp",
+   "Anders": "opp",
+   "Groen": "opp",
+   "Ecolo": "opp",
+   "DéFI": "opp",
+   "Independent": "none"
+  },
+  "Senate": {
+   "New Flemish Alliance": "gov",
+   "Reformist Movement": "gov",
+   "Vlaams Belang": "opp",
+   "Workers' Party of Belgium": "opp",
+   "Socialist Party": "opp",
+   "Les Engagés": "gov",
+   "Christen-Democratisch en Vlaams": "gov",
+   "Vooruit": "gov",
+   "Ecolo-Groen": "opp",
+   "Anders": "opp"
+  },
+  "_coalition": "Arizona (N-VA, MR, Les Engagés, Vooruit, CD&V)"
+ },
+ "Romania": {
+  "Chamber of Deputies": {
+   "Social Democratic Party": "gov",
+   "National Liberal Party": "support",
+   "Democratic Alliance of Hungarians in Romania": "support",
+   "National minorities group": "support",
+   "UPR group": "support",
+   "AMT": "none",
+   "Alliance for the Union of Romanians": "opp",
+   "Save Romania Union": "opp",
+   "SOS Romania": "opp",
+   "UNIT group": "none",
+   "Independents": "none",
+   "Vacant": "none"
+  },
+  "Senate": {
+   "Social Democratic Party": "gov",
+   "National Liberal Party": "support",
+   "Democratic Alliance of Hungarians in Romania": "support",
+   "PACE": "none",
+   "Alliance for the Union of Romanians": "opp",
+   "Save Romania Union": "opp",
+   "Independents": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "PSD minority cabinet (PNL, UDMR, UPR and minorities give confidence and supply)",
+  "_note": "AMT, UNIT and PACE are not described in the source, so they are left as none."
+ },
+ "Guatemala": {
+  "Congress of the Republic": {
+   "Semilla Movement": "gov",
+   "Winaq-URNG": "none",
+   "Vamos": "opp",
+   "National Unity of Hope": "opp",
+   "Cabal": "none",
+   "Valor": "none",
+   "VIVA": "none",
+   "Todos": "opp",
+   "Partido de Avanzada Nacional": "none",
+   "VOS": "none",
+   "Bien": "none",
+   "Republican Commitment, Renewal and Order (CREO)": "none",
+   "Victoria": "none",
+   "Unionista": "opp",
+   "Elefante": "opp",
+   "Cambio": "opp",
+   "Azul": "none"
+  },
+  "_coalition": "",
+  "_note": "Semilla is a minority government bloc (party registration cancelled March 2026; bloc reinstated). The opposition alliance is led by Vamos with UNE, Todos, Unionista, Elefante and Cambio. Blocs that swing between the two (Cabal, Valor, VIVA, Victoria, Bien, VOS, PPN, CREO, Azul, Winaq-URNG) are left as none."
+ },
+ "Croatia": {
+  "Sabor (Croatian Parliament)": {
+   "Croatian Democratic Union": "gov",
+   "Homeland Movement": "gov",
+   "Social Democratic Party": "opp",
+   "We Can!": "opp",
+   "The Bridge": "opp",
+   "Centre–NPS–GLAS": "opp",
+   "DOMiNO–HS": "none",
+   "Independent Democratic Serb Party": "opp",
+   "Drito–DZNL": "none",
+   "Istrian Democratic Assembly": "none",
+   "HSLS and independents": "support",
+   "HNS–HSS and independents": "support",
+   "Nezavisni–HSU": "support",
+   "DO i SIP": "none",
+   "Independents": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "HDZ–DP (Plenković III, minority government)",
+  "_note": "Support from HSLS, HNS, HSU and independents per the cabinet article; the Serb party SDSS is excluded from government by DP's condition and is opposition. Drito–DZNL, DOMiNO–HS, DO i SIP and IDS are not described in the sources checked and are left as none."
+ },
+ "Kosovo": {
+  "Assembly of the Republic of Kosovo": {
+   "Vetëvendosje (Self-Determination)": "gov",
+   "Democratic Party of Kosovo": "opp",
+   "Democratic League of Kosovo": "opp",
+   "Alliance for the Future of Kosovo": "opp",
+   "Serb List": "opp",
+   "Turkish Democratic Party of Kosovo": "gov",
+   "For Freedom, Justice and Survival": "support",
+   "Vakat Coalition": "support",
+   "New Democratic Initiative of Kosovo": "none",
+   "New Democratic Party": "none",
+   "Social Democratic Union": "none",
+   "Ashkali Social Democratic Party": "support",
+   "Egyptian Liberal Party": "support",
+   "Unique Gorani Party": "support",
+   "United Roma Party of Kosovo": "none"
+  },
+  "_coalition": "LVV with KDTP (Deputy PM) and minority-party support",
+  "_note": "KDTP president is Third Deputy PM, so KDTP is gov. Other minority parties are labelled support from a report that lists them as backing Kurti's government; their exact ministerial status was not confirmed. Single-seat parties not named in that report are left as none."
+ },
+ "North Macedonia": {
+  "Assembly (Sobranie)": {
+   "Your Macedonia (VMRO-DPMNE-led)": "gov",
+   "VLEN (Albanian coalition)": "gov",
+   "ZNAM": "gov",
+   "For a European Future (SDSM-led)": "opp",
+   "European Front (DUI-led)": "opp",
+   "LEVICA (The Left)": "opp",
+   "Alliance for Albanians (LSh)": "none",
+   "Alternative (ASh)": "none",
+   "PDSh": "none",
+   "TDP": "none",
+   "Independents": "none",
+   "Other / not itemised in source": "none"
+  },
+  "_coalition": "VMRO-DPMNE–VLEN–ZNAM",
+  "_note": "Cabinet reshuffle agreed with VLEN and ZNAM in June 2026. The Democratic Party of Serbs has a minister in the cabinet but is not a row in this source, so it is not labelled."
+ },
+ "Austria": {
+  "National Council (Nationalrat)": {
+   "Freedom Party of Austria": "opp",
+   "Austrian People's Party": "gov",
+   "Social Democratic Party of Austria": "gov",
+   "NEOS – The New Austria and Liberal Forum": "gov",
+   "The Greens – The Green Alternative": "opp"
+  },
+  "Federal Council (Bundesrat)": {
+   "Austrian People's Party": "gov",
+   "Social Democratic Party of Austria": "gov",
+   "Freedom Party of Austria": "opp",
+   "The Greens": "opp",
+   "NEOS": "gov"
+  },
+  "_coalition": "ÖVP–SPÖ–NEOS (Stocker government)"
+ },
+ "Côte d'Ivoire": {
+  "National Assembly": {
+   "Rally of Houphouëtists for Democracy and Peace": "gov",
+   "Democratic Party of Côte d'Ivoire–RDA": "opp",
+   "Independents": "none",
+   "Ivorian Popular Front": "opp",
+   "Union for the Republic": "none",
+   "Le Buffle": "none"
+  },
+  "Senate": {
+   "Rally of Houphouëtists for Democracy and Peace": "gov",
+   "Democratic Party of Côte d'Ivoire–RDA": "opp",
+   "Independents": "none",
+   "Appointed by the President": "gov"
+  },
+  "_coalition": "RHDP",
+  "_note": "The PDCI left the RHDP and is the main opposition party. Senators appointed by the President are labelled gov under the appointed-by-ruler rule."
+ },
+ "Estonia": {
+  "Riigikogu": {
+   "Estonian Reform Party": "gov",
+   "Estonia 200": "gov",
+   "Social Democratic Party": "opp",
+   "Isamaa": "opp",
+   "Conservative People's Party of Estonia": "opp",
+   "Estonian Centre Party": "opp",
+   "Parempoolsed": "opp",
+   "ERK": "opp",
+   "Independents": "none"
+  },
+  "_coalition": "Reform–Estonia 200 (minority government)"
+ },
+ "Solomon Islands": {
+  "National Parliament": {
+   "Solomon Islands Democratic Party": "gov",
+   "Our Party": "opp",
+   "United Party": "gov",
+   "People First Party": "gov",
+   "Kadere Party": "opp",
+   "Democratic Alliance Party": "gov",
+   "U4C": "gov",
+   "Solomon Islands People's Alliance (SIPRA)": "gov",
+   "Independents": "none"
+  },
+  "_coalition": "GREAT Coalition (SIDP-led)",
+  "_note": "The GREAT coalition is described as six parties; the six are taken from the bloc that formed before the May 2026 vote (SIDP, UP, PFP, DAP, U4C, SIPRA), which matches the sources but was not confirmed line by line. Our Party and Kadere were in the previous government and are opposition. Independents are not labelled."
+ },
+ "Nicaragua": {
+  "National Assembly": {
+   "Sandinista National Liberation Front": "gov",
+   "Constitutionalist Liberal Party": "gov",
+   "Nicaraguan Liberal Alliance": "gov",
+   "YATAMA": "gov",
+   "Independent Liberal Party": "gov",
+   "CCN": "gov",
+   "APRE": "gov",
+   "Unlisted in source infobox": "none"
+  },
+  "_coalition": "FSLN and permitted parties",
+  "_note": "De facto one-party state; the permitted parties are labelled gov under the allied/permitted rule, not from a cabinet check."
+ },
+ "New Zealand": {
+  "House of Representatives": {
+   "National Party": "gov",
+   "Labour Party": "opp",
+   "Green Party": "opp",
+   "ACT New Zealand": "gov",
+   "New Zealand First": "gov",
+   "Opportunity Party": "opp",
+   "Te Pāti Māori": "opp"
+  },
+  "_coalition": "National–ACT–NZ First (caretaker)",
+  "_note": "Caretaker government in office after the 7 Nov 2026 election; government formation pending, so labels reflect the government in office now."
+ },
+ "Vanuatu": {
+  "Parliament": {
+   "Leaders Party of Vanuatu": "gov",
+   "Iauko Group": "gov",
+   "Vanua'aku Pati": "gov",
+   "Graon mo Jastis Pati (Land and Justice Party)": "gov",
+   "Reunification Movement for Change": "gov",
+   "Union of Moderate Parties": "opp",
+   "Rural Development Party": "opp"
+  },
+  "_coalition": "Napat five-party coalition (LPV, IG, VP, GJP, RMC)",
+  "_note": "The UMP leads the opposition; the RDP is outside the five-party coalition."
+ },
+ "Saint Lucia": {
+  "House of Assembly": {
+   "Saint Lucia Labour Party": "gov",
+   "United Workers Party": "opp",
+   "Independents": "none"
+  },
+  "Senate": {
+   "Saint Lucia Labour Party (government appointees)": "gov",
+   "United Workers Party (opposition appointees)": "opp",
+   "Independents (appointed by Governor-General)": "none"
+  },
+  "_coalition": "",
+  "_note": "Senate independents are appointed by the Governor-General and are non-partisan, so they are labelled none."
+ },
+ "Belize": {
+  "House of Representatives": {
+   "People's United Party": "gov",
+   "United Democratic Party": "opp"
+  },
+  "Senate": {
+   "People's United Party appointees": "gov",
+   "United Democratic Party appointees": "opp",
+   "Civil society / business / labour / NGO appointees (non-partisan)": "none"
+  },
+  "_coalition": ""
+ },
+ "Cambodia": {
+  "National Assembly": {
+   "Cambodian People's Party": "gov",
+   "FUNCINPEC": "gov"
+  },
+  "Senate": {
+   "Cambodian People's Party (elected 55, appointed 2)": "gov",
+   "Khmer Will Party": "opp",
+   "Independents (appointed)": "none"
+  },
+  "_coalition": "CPP–FUNCINPEC",
+  "_note": "FUNCINPEC is labelled gov as a permitted party allied with the CPP; no cabinet post check was done. Khmer Will Party is described as an opposition party."
+ },
+ "Grenada": {
+  "House of Representatives": {
+   "National Democratic Congress": "gov",
+   "New National Party": "opp"
+  },
+  "Senate": {
+   "Government-advised appointees": "gov",
+   "Opposition-advised appointees": "opp",
+   "Independent appointees": "none"
+  },
+  "_coalition": ""
+ },
+ "Aruba": {
+  "Parliament of Aruba (Staten)": {
+   "Aruban People's Party": "gov",
+   "People's Electoral Movement": "opp",
+   "FUTURO": "gov",
+   "Patriotic Party of Aruba": "opp"
+  },
+  "_coalition": "AVP–FUTURO"
+ },
+ "Guyana": {
+  "National Assembly": {
+   "People's Progressive Party/Civic": "gov",
+   "We Invest in Nationhood": "opp",
+   "A Partnership for National Unity / PNCR": "opp",
+   "Forward Guyana Movement": "opp"
+  },
+  "_coalition": "",
+  "_note": "Presidential system: government is the president's party. Forward Guyana Movement has no formal alliance with the PPP/C, so it is labelled opp."
+ },
+ "Taiwan": {
+  "Legislative Yuan": {
+   "Kuomintang": "opp",
+   "Democratic Progressive Party": "gov",
+   "Taiwan People's Party": "opp",
+   "Independent": "none"
+  },
+  "_coalition": ""
+ },
+ "Cook Islands": {
+  "Parliament of the Cook Islands": {
+   "Cook Islands Party": "gov",
+   "Cook Islands United Party": "opp",
+   "Independents": "none"
+  },
+  "_coalition": "",
+  "_note": "Independents are not labelled; some may back the government, which the source does not say."
+ },
+ "North Korea": {
+  "Supreme People's Assembly": {
+   "Workers' Party of Korea": "gov",
+   "Social organizations": "gov",
+   "Friendly parties (Chondoist Chongu, Social Democratic) and religious organizations": "gov"
+  },
+  "_coalition": "Democratic Front (WPK-led)",
+  "_note": "One-party state. The friendly parties are labelled gov as permitted parties under the united-front rule. Social organizations are not parties; they sit in the WPK-led united-front lists and are labelled gov on that basis."
+ },
+ "Jersey": {
+  "States Assembly": {
+   "Independents (incl. six linked to Value Jersey)": "none",
+   "Reform Jersey": "opp"
+  },
+  "_coalition": "",
+  "_note": "No party government; the Council of Ministers is independent-led. Reform Jersey is labelled opp as a party outside government."
+ },
+ "Seychelles": {
+  "National Assembly": {
+   "United Seychelles": "gov",
+   "Linyon Demokratik Seselwa": "opp"
+  },
+  "_coalition": ""
+ },
+ "Burkina Faso": {
+  "Transitional Legislative Assembly": {
+   "Appointed (non-partisan): head of state, defence and security forces, civil society, regions, former parties": "gov"
+  },
+  "_coalition": "MPSR military junta",
+  "_note": "Members are appointed by the junta, so they are labelled gov under the appointed-by-ruler rule."
+ },
+ "Micronesia": {
+  "Congress of the Federated States of Micronesia": {
+   "Independents (no political parties)": "none"
+  },
+  "_coalition": "",
+  "_note": "No political parties in the legislature."
+ }
+}

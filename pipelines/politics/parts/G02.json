@@ -1,0 +1,2607 @@
+[
+ {
+  "country": "Algeria",
+  "system": "Semi-presidential republic",
+  "leaders": null,
+  "ruling": "Presidential alliance led by FLN with RND; independent PM Sifi Ghrieb",
+  "chambers": [
+   {
+    "name": "People's National Assembly",
+    "type": "lower",
+    "total": 407,
+    "majority": 204,
+    "asOf": "2026-07-02",
+    "parties": [
+     {
+      "name": "National Liberation Front",
+      "short": "FLN",
+      "seats": 91,
+      "position": "big-tent"
+     },
+     {
+      "name": "National Democratic Rally",
+      "short": "RND",
+      "seats": 74,
+      "position": "centre-right"
+     },
+     {
+      "name": "Future Front",
+      "short": "FM",
+      "seats": 56,
+      "position": "centre-right"
+     },
+     {
+      "name": "Movement of Society for Peace",
+      "short": "MSP",
+      "seats": 43,
+      "position": "right"
+     },
+     {
+      "name": "National Construction Movement",
+      "short": "El Binaa",
+      "seats": 40,
+      "position": "right"
+     },
+     {
+      "name": "Voice of the People Party",
+      "short": "PVP",
+      "seats": 16,
+      "position": null
+     },
+     {
+      "name": "Socialist Forces Front",
+      "short": "FFS",
+      "seats": 12,
+      "position": "centre-left"
+     },
+     {
+      "name": "New Dawn Party",
+      "short": "PFD",
+      "seats": 6,
+      "position": null
+     },
+     {
+      "name": "Freedom and Justice Party",
+      "short": "PLJ",
+      "seats": 6,
+      "position": null
+     },
+     {
+      "name": "Dignity Party",
+      "short": "El Karama",
+      "seats": 5,
+      "position": null
+     },
+     {
+      "name": "Justice and Development Front",
+      "short": "FJD",
+      "seats": 4,
+      "position": null
+     },
+     {
+      "name": "Rally for Culture and Democracy",
+      "short": "RCD",
+      "seats": 4,
+      "position": "centre-left"
+     },
+     {
+      "name": "Rally for Hope for Algeria",
+      "short": "TAJ",
+      "seats": 3,
+      "position": null
+     },
+     {
+      "name": "Workers' Party",
+      "short": "PT",
+      "seats": 3,
+      "position": "far-left"
+     },
+     {
+      "name": "Jil Jadid",
+      "short": "Jil Jadid",
+      "seats": 3,
+      "position": "centre"
+     },
+     {
+      "name": "Renaissance Movement",
+      "short": "MRI",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Other single-seat parties (FAN, ANR, FBG, FCL, PRA, PUND)",
+      "short": "Others",
+      "seats": 6,
+      "position": null
+     },
+     {
+      "name": "Independents",
+      "short": "Ind.",
+      "seats": 33,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/2026_Algerian_parliamentary_election"
+   },
+   {
+    "name": "Council of the Nation",
+    "type": "upper",
+    "total": 174,
+    "majority": 88,
+    "asOf": "2025-03-09",
+    "parties": [
+     {
+      "name": "National Liberation Front",
+      "short": "FLN",
+      "seats": 41,
+      "position": "big-tent"
+     },
+     {
+      "name": "National Democratic Rally",
+      "short": "RND",
+      "seats": 25,
+      "position": "centre-right"
+     },
+     {
+      "name": "Future Front",
+      "short": "FM",
+      "seats": 15,
+      "position": "centre-right"
+     },
+     {
+      "name": "National Construction Movement",
+      "short": "El Binaa",
+      "seats": 7,
+      "position": "right"
+     },
+     {
+      "name": "Socialist Forces Front",
+      "short": "FFS",
+      "seats": 4,
+      "position": "centre-left"
+     },
+     {
+      "name": "Movement of Society for Peace",
+      "short": "MSP",
+      "seats": 4,
+      "position": "right"
+     },
+     {
+      "name": "Voice of the People Party",
+      "short": "PVP",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Rally for Hope for Algeria",
+      "short": "TAJ",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Freedom and Justice Party",
+      "short": "PFJ",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Presidential appointees (one third)",
+      "short": "Appointed",
+      "seats": 58,
+      "position": null
+     },
+     {
+      "name": "Independents",
+      "short": "Ind.",
+      "seats": 15,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Council_of_the_Nation"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ahmed Attaf"
+   },
+   {
+    "role": "Defence",
+    "name": "Abdelmadjid Tebboune (President; also Minister of National Defence)"
+   },
+   {
+    "role": "Finance",
+    "name": "Abdelkrim Bouzerd"
+   },
+   {
+    "role": "Interior",
+    "name": "Said Sayoud"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-07-02",
+    "what": "Legislative election (People's National Assembly)"
+   },
+   "next": {
+    "date": "2029-09",
+    "what": "Presidential election (Tebboune re-elected 7 Sep 2024; 5-year term)"
+   }
+  },
+  "notes": "APN composition is the final July 2026 result (Constitutional Court, 18 Jul 2026); turnout about 21%. Council of the Nation figure is from the March 2025 partial renewal (one third presidential appointees); half is renewed every 3 years (next about 2028). Cabinet is the Ghrieb government (CIA list updated Apr 2026); as of mid/late 2026 reports said the government had not formally resigned after the legislative election, so a reshuffle may follow. Gen. Said Chanegriha is Minister-Delegate for Defence. Party positions partly from general knowledge.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Algerian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Council_of_the_Nation",
+   "https://www.cia.gov/resources/world-leaders/historical-data/2026-october/algeria/",
+   "https://maghrebemergent.news/fr/algerie-politique-pourquoi-le-gouvernement-na-t-il-pas-presente-sa-demission/",
+   "https://www.aps.dz/en/algeria/national-news/mrqe9nyo-national-liberation-front-party-in-lead-with-91-seats"
+  ]
+ },
+ {
+  "country": "Austria",
+  "system": "Federal parliamentary republic",
+  "leaders": null,
+  "ruling": "ÖVP–SPÖ–NEOS coalition (Stocker government)",
+  "chambers": [
+   {
+    "name": "National Council (Nationalrat)",
+    "type": "lower",
+    "total": 183,
+    "majority": 92,
+    "asOf": "2024-09-29",
+    "parties": [
+     {
+      "name": "Freedom Party of Austria",
+      "short": "FPÖ",
+      "seats": 57,
+      "position": "far-right"
+     },
+     {
+      "name": "Austrian People's Party",
+      "short": "ÖVP",
+      "seats": 51,
+      "position": "centre-right"
+     },
+     {
+      "name": "Social Democratic Party of Austria",
+      "short": "SPÖ",
+      "seats": 41,
+      "position": "centre-left"
+     },
+     {
+      "name": "NEOS – The New Austria and Liberal Forum",
+      "short": "NEOS",
+      "seats": 18,
+      "position": "centre"
+     },
+     {
+      "name": "The Greens – The Green Alternative",
+      "short": "Greens",
+      "seats": 16,
+      "position": "centre-left"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/National_Council_(Austria)"
+   },
+   {
+    "name": "Federal Council (Bundesrat)",
+    "type": "upper",
+    "total": 60,
+    "majority": 31,
+    "asOf": "2025-07",
+    "parties": [
+     {
+      "name": "Austrian People's Party",
+      "short": "ÖVP",
+      "seats": 22,
+      "position": "centre-right"
+     },
+     {
+      "name": "Social Democratic Party of Austria",
+      "short": "SPÖ",
+      "seats": 18,
+      "position": "centre-left"
+     },
+     {
+      "name": "Freedom Party of Austria",
+      "short": "FPÖ",
+      "seats": 16,
+      "position": "far-right"
+     },
+     {
+      "name": "The Greens",
+      "short": "Greens",
+      "seats": 3,
+      "position": "centre-left"
+     },
+     {
+      "name": "NEOS",
+      "short": "NEOS",
+      "seats": 1,
+      "position": "centre"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Federal_Council_(Austria)"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Beate Meinl-Reisinger"
+   },
+   {
+    "role": "Defence",
+    "name": "Klaudia Tanner"
+   },
+   {
+    "role": "Finance",
+    "name": "Markus Marterbauer"
+   },
+   {
+    "role": "Interior",
+    "name": "Gerhard Karner"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-09-29",
+    "what": "Legislative election (National Council)"
+   },
+   "next": {
+    "date": "2029-09",
+    "what": "Legislative election (National Council)"
+   }
+  },
+  "notes": "Federal Council seats are delegated by the state diets and shift after state elections; figure is as of July 2025 per Wikipedia and may be slightly stale. Chancellor Christian Stocker (ÖVP).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Council_(Austria)",
+   "https://en.wikipedia.org/wiki/Federal_Council_(Austria)",
+   "https://en.wikipedia.org/wiki/Stocker_government"
+  ]
+ },
+ {
+  "country": "Bermuda",
+  "system": "Parliamentary democracy under a constitutional monarchy (British Overseas Territory)",
+  "leaders": {
+   "headOfState": {
+    "title": "Governor (representing King Charles III)",
+    "name": "Andrew Murdoch"
+   },
+   "headOfGovernment": {
+    "title": "Premier",
+    "name": "E. David Burt"
+   }
+  },
+  "ruling": "Progressive Labour Party (PLP)",
+  "chambers": [
+   {
+    "name": "House of Assembly",
+    "type": "lower",
+    "total": 36,
+    "majority": 19,
+    "asOf": "2025-02-18",
+    "parties": [
+     {
+      "name": "Progressive Labour Party",
+      "short": "PLP",
+      "seats": 25,
+      "position": "centre-left"
+     },
+     {
+      "name": "One Bermuda Alliance",
+      "short": "OBA",
+      "seats": 11,
+      "position": "centre-right"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/2025_Bermudian_general_election"
+   },
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 11,
+    "majority": 6,
+    "asOf": "2025-02",
+    "parties": [
+     {
+      "name": "Progressive Labour Party (Premier's nominees)",
+      "short": "PLP",
+      "seats": 5,
+      "position": "centre-left"
+     },
+     {
+      "name": "One Bermuda Alliance (Opposition Leader's nominees)",
+      "short": "OBA",
+      "seats": 3,
+      "position": "centre-right"
+     },
+     {
+      "name": "Governor's appointees (independent)",
+      "short": "Independent",
+      "seats": 3,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Senate_of_Bermuda"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "David Burt (Premier; holds External Affairs)"
+   },
+   {
+    "role": "Defence",
+    "name": "Ryan Robinson Perinchief (Minister of National Security; Defence portfolio sits under National Security)"
+   },
+   {
+    "role": "Finance",
+    "name": "David Burt (Premier and Minister of Finance)"
+   },
+   {
+    "role": "Interior",
+    "name": "Alexa Lightbourne (Minister of Home Affairs)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-02-18",
+    "what": "General election (House of Assembly)"
+   },
+   "next": {
+    "date": "2030-02",
+    "what": "General election (must be held within 5 years)"
+   }
+  },
+  "notes": "UK is responsible for defence and foreign affairs; Premier holds delegated External Affairs. Senate seats are all appointed by the Governor (5 on Premier's advice, 3 on Opposition Leader's advice, 3 at Governor's discretion); the Senate split is a snapshot and may have shifted with the July 2026 cabinet changes (Perinchief appointed senator and National Security Minister on 3 Jul 2026). PLP 25 / OBA 11 per Reuters and bermudaelection.com (Wikipedia house article was internally inconsistent).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Bermudian_general_election",
+   "https://bermudaelection.com/all/2025-general-election/",
+   "https://en.wikipedia.org/wiki/Senate_of_Bermuda",
+   "https://en.wikipedia.org/wiki/Bermuda",
+   "https://www.gov.bm/news/premiers-remarks-swearing-in-new-cabinet-ministers",
+   "https://www.parliament.bm/about/view/8",
+   "https://www.gov.bm/sites/default/files/2025-03/Ministers%20and%20Responsibilities%20Assigned%20-%2025%20February%202025.pdf"
+  ]
+ },
+ {
+  "country": "Burundi",
+  "system": "Unitary dominant-party presidential republic",
+  "leaders": null,
+  "ruling": "CNDD–FDD",
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 111,
+    "majority": 56,
+    "asOf": "2025-06-05",
+    "parties": [
+     {
+      "name": "National Council for the Defense of Democracy – Forces for the Defense of Democracy",
+      "short": "CNDD–FDD",
+      "seats": 108,
+      "position": null
+     },
+     {
+      "name": "Twa (reserved seats)",
+      "short": "Twa",
+      "seats": 3,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/2025_Burundian_parliamentary_election"
+   },
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 13,
+    "majority": 7,
+    "asOf": "2025-07-23",
+    "parties": [
+     {
+      "name": "National Council for the Defense of Democracy – Forces for the Defense of Democracy",
+      "short": "CNDD–FDD",
+      "seats": 10,
+      "position": null
+     },
+     {
+      "name": "Twa (co-opted)",
+      "short": "Twa",
+      "seats": 3,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Senate_(Burundi)"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Edouard Bizimana"
+   },
+   {
+    "role": "Defence",
+    "name": "Marie-Chantal Nijimbere"
+   },
+   {
+    "role": "Finance",
+    "name": "Alain Ndikumana"
+   },
+   {
+    "role": "Interior",
+    "name": "Léonidas Ndaruzaniye"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-07-23",
+    "what": "Senate election (legislative election to National Assembly held 2025-06-05)"
+   },
+   "next": {
+    "date": "2027-05",
+    "what": "Presidential election (7-year term from June 2020)"
+   }
+  },
+  "notes": "CNDD–FDD won all 100 directly elected Assembly seats; 11 co-opted seats (8 CNDD–FDD, 3 Twa) bring the Assembly to 111. Senate was cut from 39 to 13 seats after the 2023 reduction of provinces from 18 to 5. Cabinet from CIA list (updated May 2026); PM is Nestor Ntahontuye. Next presidential date is inferred from the 7-year term.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Burundian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Senate_(Burundi)",
+   "https://www.idea.int/democracytracker/report/burundi/june-2025",
+   "https://www.cia.gov/resources/world-leaders/foreign-governments/burundi",
+   "https://en.wikipedia.org/wiki/Burundi"
+  ]
+ },
+ {
+  "country": "Colombia",
+  "system": "Unitary presidential republic",
+  "leaders": null,
+  "ruling": "De la Espriella government (right-wing; no majority in Congress)",
+  "chambers": [
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 103,
+    "majority": 52,
+    "asOf": "2026-03-08",
+    "parties": [
+     {
+      "name": "Historic Pact (incl. presidential runner-up seat, Iván Cepeda)",
+      "short": "PH",
+      "seats": 26,
+      "position": "left"
+     },
+     {
+      "name": "Democratic Centre",
+      "short": "CD",
+      "seats": 17,
+      "position": "right"
+     },
+     {
+      "name": "Liberal Party",
+      "short": "PL",
+      "seats": 13,
+      "position": "centre"
+     },
+     {
+      "name": "Alianza por Colombia (Green Alliance)",
+      "short": "AV",
+      "seats": 10,
+      "position": "centre-left"
+     },
+     {
+      "name": "Conservative Party",
+      "short": "PC",
+      "seats": 10,
+      "position": "centre-right"
+     },
+     {
+      "name": "Party of the U",
+      "short": "La U",
+      "seats": 9,
+      "position": "centre-right"
+     },
+     {
+      "name": "Radical Change (with Alma)",
+      "short": "CR",
+      "seats": 7,
+      "position": "centre-right"
+     },
+     {
+      "name": "Ahora Colombia",
+      "short": "Ahora",
+      "seats": 5,
+      "position": null
+     },
+     {
+      "name": "National Salvation Movement",
+      "short": "MSN",
+      "seats": 4,
+      "position": "right"
+     },
+     {
+      "name": "MAIS (Indigenous seat)",
+      "short": "MAIS",
+      "seats": 1,
+      "position": "left"
+     },
+     {
+      "name": "AICO (Indigenous seat)",
+      "short": "AICO",
+      "seats": 1,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/2026_Colombian_parliamentary_election"
+   },
+   {
+    "name": "Chamber of Representatives",
+    "type": "lower",
+    "total": 183,
+    "majority": 92,
+    "asOf": "2026-03-08",
+    "parties": [
+     {
+      "name": "Historic Pact",
+      "short": "PH",
+      "seats": 36,
+      "position": "left"
+     },
+     {
+      "name": "Liberal Party",
+      "short": "PL",
+      "seats": 25,
+      "position": "centre"
+     },
+     {
+      "name": "Democratic Centre",
+      "short": "CD",
+      "seats": 24,
+      "position": "right"
+     },
+     {
+      "name": "Conservative Party",
+      "short": "PC",
+      "seats": 18,
+      "position": "centre-right"
+     },
+     {
+      "name": "Party of the U",
+      "short": "La U",
+      "seats": 11,
+      "position": "centre-right"
+     },
+     {
+      "name": "Radical Change",
+      "short": "CR",
+      "seats": 9,
+      "position": "centre-right"
+     },
+     {
+      "name": "Green Alliance",
+      "short": "AV",
+      "seats": 4,
+      "position": "centre-left"
+     },
+     {
+      "name": "Historic Pact–Green Alliance joint lists",
+      "short": "PH–AV",
+      "seats": 4,
+      "position": null
+     },
+     {
+      "name": "Democratic Centre–MIRA joint lists",
+      "short": "CD–MIRA",
+      "seats": 3,
+      "position": null
+     },
+     {
+      "name": "Pr1mero Córdoba (CoR–MIRA)",
+      "short": "Córdoba",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Creemos",
+      "short": "Creemos",
+      "seats": 2,
+      "position": "right"
+     },
+     {
+      "name": "Independent Social Alliance",
+      "short": "ASI",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Afro-Colombian seats (CCEN)",
+      "short": "CCEN",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Other single-seat parties and joint lists (itemised on Wikipedia)",
+      "short": "Other",
+      "seats": 21,
+      "position": null
+     },
+     {
+      "name": "Indigenous seat (MUMC)",
+      "short": "MUMC",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Peace constituencies, international, Raizal and VP runner-up seats (party breakdown not itemised)",
+      "short": "Special",
+      "seats": 19,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/2026_Colombian_parliamentary_election"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Omar Bula Escobar"
+   },
+   {
+    "role": "Defence",
+    "name": "Jorge Eduardo Mora"
+   },
+   {
+    "role": "Finance",
+    "name": "Miguel Gómez Martínez"
+   },
+   {
+    "role": "Interior",
+    "name": "Rodrigo Lara"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-06-21",
+    "what": "Presidential election runoff (Abelardo de la Espriella 49.7% vs Iván Cepeda 48.7%)"
+   },
+   "next": {
+    "date": "2030-03",
+    "what": "Legislative elections (presidential election follows in May/June 2030)"
+   }
+  },
+  "notes": "Congress was elected 8 Mar 2026 and installed 20 Jul 2026; President Abelardo de la Espriella (sworn in 7 Aug 2026), VP José Manuel Restrepo. Senate total 103 = 102 elected + presidential runner-up seat (assigned here to Historic Pact); the Wikipedia Colombia-Congress infobox still shows pre-election numbers (108/188) so the 2026 election article was used. Chamber: seats counted from Wikipedia's party table (164 itemised incl. joint lists) plus 19 not itemised by party; 'Other' 21 is the sum of 21 single-seat joint/small-party entries. Chamber seat disputes (Cundinamarca, Afro, Indigenous) were still being resolved in July 2026. Positions partly from general knowledge.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Colombian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Congress_of_Colombia",
+   "https://en.wikipedia.org/wiki/Colombia",
+   "https://senado.gov.co/index.php/el-senado/noticias/7439-el-senado-se-renueva-42-nuevos-rostros-llegan-al-capitolio-para-el-periodo-2026-2030",
+   "https://www.infobae.com/colombia/2026/08/08/abelardo-de-la-espriella-posesiono-18-ministros-de-su-gabinete-fue-en-un-acto-privado-en-el-batallon-pichincha-de-cali/",
+   "https://directoriolegislativo.org/?p=26877"
+  ]
+ },
+ {
+  "country": "Côte d'Ivoire",
+  "system": "Unitary presidential republic",
+  "leaders": null,
+  "ruling": "RHDP (Rally of Houphouëtists for Democracy and Peace)",
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 255,
+    "majority": 128,
+    "asOf": "2025-12-27",
+    "parties": [
+     {
+      "name": "Rally of Houphouëtists for Democracy and Peace",
+      "short": "RHDP",
+      "seats": 196,
+      "position": "centre-right"
+     },
+     {
+      "name": "Democratic Party of Côte d'Ivoire–RDA",
+      "short": "PDCI–RDA",
+      "seats": 32,
+      "position": "centre-right"
+     },
+     {
+      "name": "Independents",
+      "short": "Ind.",
+      "seats": 24,
+      "position": null
+     },
+     {
+      "name": "Ivorian Popular Front",
+      "short": "FPI",
+      "seats": 1,
+      "position": "centre-left"
+     },
+     {
+      "name": "Union for the Republic",
+      "short": "UNPR",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Le Buffle",
+      "short": "Le Buffle",
+      "seats": 1,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/2025_Ivorian_parliamentary_election"
+   },
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 99,
+    "majority": 50,
+    "asOf": "2023-12-23",
+    "parties": [
+     {
+      "name": "Rally of Houphouëtists for Democracy and Peace",
+      "short": "RHDP",
+      "seats": 58,
+      "position": "centre-right"
+     },
+     {
+      "name": "Democratic Party of Côte d'Ivoire–RDA",
+      "short": "PDCI–RDA",
+      "seats": 6,
+      "position": "centre-right"
+     },
+     {
+      "name": "Independents",
+      "short": "Ind.",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Appointed by the President",
+      "short": "Appointed",
+      "seats": 33,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/2023_Ivorian_senatorial_election"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Nialé Kaba"
+   },
+   {
+    "role": "Defence",
+    "name": "Téné Birahima Ouattara (Vice-Prime Minister and Minister of Defence)"
+   },
+   {
+    "role": "Finance",
+    "name": "Adama Coulibaly"
+   },
+   {
+    "role": "Interior",
+    "name": "Vagondo Diomandé"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-12-27",
+    "what": "Legislative election (National Assembly)"
+   },
+   "next": {
+    "date": "2030-10",
+    "what": "Presidential election (Ouattara re-elected Oct 2025; 5-year term; legislative election due Dec 2030)"
+   }
+  },
+  "notes": "National Assembly figure from the 27 Dec 2025 election (Wikipedia article lead says RHDP 197 but table and body give 196, which sums to 255). Senate: 66 elected in Sept 2023 (RHDP 56, PDCI 6, independents 2) plus 2 RHDP seats in Guémon (partial vote 23 Dec 2023) and 33 presidential appointees; Wikipedia's Senate page showed a different, non-summing split so this was reconstructed from news reports. Government: Beugré Mambé II (formed 23 Jan 2026, PM Robert Beugré Mambé), still in office per mid-2026 reports. Next date for presidential election inferred from the 5-year term.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Ivorian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Senate_(Ivory_Coast)",
+   "https://www.fratmat.info/article/232860/politique/eacutelections-senatoriales/senatoriale-2023-contentieux-ouvert-depuis-dimanche",
+   "https://fr.allafrica.com/stories/202601240039.html",
+   "https://www.afrique-sur7.fr/cote-divoire-voici-la-liste-du-nouveau-gouvernement",
+   "https://fr.apanews.net/cote-divoire/rci-un-nouveau-gouvernement-avec-un-vice-premier-ministre/"
+  ]
+ },
+ {
+  "country": "Eritrea",
+  "system": "Unitary one-party presidential republic (authoritarian)",
+  "leaders": null,
+  "ruling": "People's Front for Democracy and Justice (PFDJ), sole legal party",
+  "chambers": [],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Osman Saleh Mohammed"
+   },
+   {
+    "role": "Defence",
+    "name": null
+   },
+   {
+    "role": "Finance",
+    "name": "Giorgis Teklemicael"
+   },
+   {
+    "role": "Interior",
+    "name": "Woldemichael Abraha (Minister of Local Government)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": null,
+    "what": "No national legislative or presidential election has ever been held since independence (1993)"
+   },
+   "next": {
+    "date": null,
+    "what": "None scheduled"
+   }
+  },
+  "notes": "The 150-seat National Assembly (75 PFDJ Central Council members plus 75 elected in 1993) has not functioned or met in practice for over two decades and the 1997 constitution is unimplemented, so chambers is left empty. President Isaias Afwerki heads both state and government. Cabinet from CIA World Leaders (last updated Oct 2024): Defence minister post is blank there; Filipos Woldeyohannes is long listed as Defence Minister/army chief on Wikipedia but this is not confirmed, so null. Finance is 'Finance & National Development' (Giorgis Teklemicael). Interior equivalent is Minister of Local Government.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eritrea",
+   "https://www.cia.gov/resources/world-leaders/foreign-governments/eritrea",
+   "https://en.wikipedia.org/wiki/Ministry_of_Defence_(Eritrea)"
+  ]
+ },
+ {
+  "country": "Gabon",
+  "system": "Presidential republic (president is also head of government; post-transition)",
+  "leaders": null,
+  "ruling": "Democratic Union of Builders (UDB)",
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 145,
+    "majority": 73,
+    "asOf": "2025-10-18",
+    "parties": [
+     {
+      "name": "Democratic Union of Builders",
+      "short": "UDB",
+      "seats": 101,
+      "position": "big-tent"
+     },
+     {
+      "name": "Gabonese Democratic Party",
+      "short": "PDG",
+      "seats": 17,
+      "position": "big-tent"
+     },
+     {
+      "name": "UDB–PDG joint tickets",
+      "short": "UDB/PDG",
+      "seats": 4,
+      "position": null
+     },
+     {
+      "name": "Rally for the Fatherland and Modernity",
+      "short": "RPM",
+      "seats": 3,
+      "position": "centre-right"
+     },
+     {
+      "name": "National Union",
+      "short": "UN",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Gabonese Social Democrats",
+      "short": "SDG",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Christian Democratic Bloc",
+      "short": "BDC",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Democratic Socialist Front",
+      "short": "FDS",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Rally for the New Republic",
+      "short": "RNR",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Social Democratic Party",
+      "short": "PSD",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Union for the Republic",
+      "short": "UPR",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Independents",
+      "short": "Ind.",
+      "seats": 8,
+      "position": null
+     },
+     {
+      "name": "Vacant (elections cancelled/pending)",
+      "short": "Vacant",
+      "seats": 3,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/2025_Gabonese_parliamentary_election"
+   },
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 70,
+    "majority": 36,
+    "asOf": "2025-11-29",
+    "parties": [
+     {
+      "name": "Democratic Union of Builders",
+      "short": "UDB",
+      "seats": 46,
+      "position": "big-tent"
+     },
+     {
+      "name": "Gabonese Democratic Party",
+      "short": "PDG",
+      "seats": 5,
+      "position": "big-tent"
+     },
+     {
+      "name": "National Union",
+      "short": "UN",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Electoral alliances (USD/PDG, UDB/PRC, PDG/UDB, RPM/BDC)",
+      "short": "Alliances",
+      "seats": 13,
+      "position": null
+     },
+     {
+      "name": "Independents",
+      "short": "Ind.",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Vacant (2 seats not yet filled: Okano, Ndolou)",
+      "short": "Vacant",
+      "seats": 2,
+      "position": null
+     }
+    ],
+    "source": "https://apanews.net/gabon-udb-secures-landslide-victory-in-senate-elections/"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Marie-Edith Tassyla-Ye-Doumbeneny"
+   },
+   {
+    "role": "Defence",
+    "name": "Brigitte Onkanowa (Minister of State, National Defence)"
+   },
+   {
+    "role": "Finance",
+    "name": "Thierry Minko"
+   },
+   {
+    "role": "Interior",
+    "name": "Adrien Nguema Mba"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-11-29",
+    "what": "Senate election, second round (indirect); National Assembly elections held 27 Sep–18 Oct 2025"
+   },
+   "next": {
+    "date": "2030-09",
+    "what": "Legislative election (5-year term); presidential due April 2032 (7-year term from April 2025)"
+   }
+  },
+  "notes": "Assembly seat counts follow Wikipedia (UDB 101, PDG 17, joint tickets 4, independents 8; 3 seats vacant after cancelled polls in Lékoni-Lékori 1st, Ndougou 2nd, Ntem 2nd) — IDEA lists 137 of 145 seats declared on 1 Nov, later rounds filled most. Senate: Constitutional Court proclaimed 68 of 70 seats on 2 Dec 2025 (UDB 46, PDG 5, UN 2, 2 independents, rest in electoral alliances: 13 by subtraction); 2 seats pending. Government of 31 formed 1 Jan 2026; Hermann Immongault is Vice-President of the Government; Oligui Nguema is President and head of government. Next-election dates inferred from term lengths.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Gabonese_parliamentary_election",
+   "https://apanews.net/gabon-udb-secures-landslide-victory-in-senate-elections/",
+   "https://www.idea.int/democracytracker/report/gabon/november-2025",
+   "https://afrique.le360.ma/politique/gabon-voici-la-composition-du-nouveau-gouvernement_WWY5YIGNM5FI5ABGXWRBG7H2RM/",
+   "https://www.mirandalawfirm.com/download/2744/33ef848dbf0d7ec0775acaa907923272/Gabon_2026.pdf"
+  ]
+ },
+ {
+  "country": "Guernsey",
+  "system": "Parliamentary democracy; Crown dependency (Bailiwick of Guernsey)",
+  "leaders": {
+   "headOfState": {
+    "title": "Lieutenant Governor (representing King Charles III)",
+    "name": "Sir Richard Cripwell"
+   },
+   "headOfGovernment": {
+    "title": "President of the Policy & Resources Committee (Chief Minister)",
+    "name": "Lindsay de Sausmarez"
+   }
+  },
+  "ruling": "No parties in government (consensus committee system; Policy & Resources Committee led by independents)",
+  "chambers": [
+   {
+    "name": "States of Deliberation",
+    "type": "unicameral",
+    "total": 40,
+    "majority": 21,
+    "asOf": "2025-06-18",
+    "parties": [
+     {
+      "name": "Independents (non-party Deputies)",
+      "short": "Independent",
+      "seats": 35,
+      "position": null
+     },
+     {
+      "name": "Forward Guernsey",
+      "short": "Forward Guernsey",
+      "seats": 3,
+      "position": null
+     },
+     {
+      "name": "Alderney Representatives",
+      "short": "Alderney",
+      "seats": 2,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/States_of_Guernsey"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Lindsay de Sausmarez (President, Policy & Resources; external affairs)"
+   },
+   {
+    "role": "Defence",
+    "name": null
+   },
+   {
+    "role": "Finance",
+    "name": "Charles Parkinson (Policy & Resources member, treasury role)"
+   },
+   {
+    "role": "Interior",
+    "name": "Marc Leadbeater (President, Committee for Home Affairs)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-06-18",
+    "what": "General election (States of Guernsey)"
+   },
+   "next": {
+    "date": "2029-06",
+    "what": "General election (4-year term, 2025–2029)"
+   }
+  },
+  "notes": "Guernsey has no ministers or ruling party; government is by States committees. Defence and foreign affairs are UK responsibilities, so Defence is null. Finance listed is Charles Parkinson, who per Guernsey Press (27 May 2026) returned to a treasury role on the Policy & Resources Committee after Gavin St Pier was replaced by Andrew Niles; Yvonne Burford is vice-president. Wikipedia lists 40 seats (38 People's Deputies + 2 Alderney Representatives). Wikipedia infobox said next election 2030; committees are 'the 2025-29 States', so 2029 is used. Bailiff Sir Richard McMahon was due to retire end of Aug 2026.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/States_of_Guernsey",
+   "https://en.wikipedia.org/wiki/President_of_the_Policy_and_Resources_Committee_of_Guernsey",
+   "https://governmenthouse.gg/the-role-of-the-lieutenant-governor-in-the-bailiwick-of-guernsey/current-post-holder/",
+   "https://guernseypress.com/news/2026/05/27/burford-becomes-vice-president-of-senior-committee",
+   "https://guernseypress.com/news/2025/07/05/states-elects-new-line-up-of-committee-presidents"
+  ]
+ },
+ {
+  "country": "Indonesia",
+  "system": "Unitary presidential republic",
+  "leaders": null,
+  "ruling": "Advanced Indonesia Coalition Plus (Gerindra-led; all major parties except PDI-P)",
+  "chambers": [
+   {
+    "name": "House of Representatives (DPR)",
+    "type": "lower",
+    "total": 580,
+    "majority": 291,
+    "asOf": "2024-02-14",
+    "parties": [
+     {
+      "name": "Indonesian Democratic Party of Struggle",
+      "short": "PDI-P",
+      "seats": 110,
+      "position": "centre-left"
+     },
+     {
+      "name": "Golkar Party",
+      "short": "Golkar",
+      "seats": 102,
+      "position": "centre-right"
+     },
+     {
+      "name": "Great Indonesia Movement Party",
+      "short": "Gerindra",
+      "seats": 86,
+      "position": "right"
+     },
+     {
+      "name": "NasDem Party",
+      "short": "NasDem",
+      "seats": 69,
+      "position": "centre"
+     },
+     {
+      "name": "National Awakening Party",
+      "short": "PKB",
+      "seats": 68,
+      "position": "centre"
+     },
+     {
+      "name": "Prosperous Justice Party",
+      "short": "PKS",
+      "seats": 53,
+      "position": "right"
+     },
+     {
+      "name": "National Mandate Party",
+      "short": "PAN",
+      "seats": 48,
+      "position": "centre"
+     },
+     {
+      "name": "Democratic Party",
+      "short": "Demokrat",
+      "seats": 44,
+      "position": "centre-right"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/People's_Representative_Council"
+   },
+   {
+    "name": "Regional Representative Council (DPD)",
+    "type": "upper",
+    "total": 152,
+    "majority": 77,
+    "asOf": "2024-02-14",
+    "parties": [
+     {
+      "name": "Non-partisan regional representatives (4 per province, 38 provinces)",
+      "short": "Non-partisan",
+      "seats": 152,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Regional_Representative_Council"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Arrmanatha Christiawan Nasir"
+   },
+   {
+    "role": "Defence",
+    "name": "Sjafrie Sjamsoeddin"
+   },
+   {
+    "role": "Finance",
+    "name": "Suahasil Nazara"
+   },
+   {
+    "role": "Interior",
+    "name": "Muhammad Tito Karnavian (Minister of Home Affairs)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-02-14",
+    "what": "General election (legislative and presidential)"
+   },
+   "next": {
+    "date": "2029-02",
+    "what": "General election (legislative and presidential, expected 2029)"
+   }
+  },
+  "notes": "President Prabowo Subianto (Red and White Cabinet). Cabinet reflects 1 Oct 2026 reshuffle (Arrmanatha Nasir replaced Sugiono at Foreign Affairs) and 14 Sep 2026 appointment of Suahasil Nazara as Finance Minister (previous: Purbaya Yudhi Sadewa, appointed Sep 2025). Home Affairs: Tito Karnavian per last verified lists (one RRI report ambiguously described Dudung Abdurachman as Home Minister, but AFP/Malay Mail and Setkab say he became Coordinating Minister for Political and Security Affairs). Exact 2029 election month assumed (Feb). Party positions from general knowledge.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/People's_Representative_Council",
+   "https://en.wikipedia.org/wiki/Regional_Representative_Council",
+   "https://setkab.go.id/en/president-prabowo-inaugurates-new-ministers-vice-ministers-at-state-palace/",
+   "https://setkab.go.id/e000",
+   "https://www.malaymail.com/amp/news/world/2026/10/01/prabowo-reshuffles-cabinet-names-new-foreign-political-security-ministers/237285",
+   "https://setkab.go.id/en/cabinet-profile/"
+  ]
+ },
+ {
+  "country": "Jordan",
+  "system": "Unitary parliamentary constitutional monarchy",
+  "leaders": null,
+  "ruling": "Non-partisan government appointed by the King (PM Jafar Hassan)",
+  "chambers": [
+   {
+    "name": "House of Representatives",
+    "type": "lower",
+    "total": 138,
+    "majority": 70,
+    "asOf": "2024-09-10",
+    "parties": [
+     {
+      "name": "Islamic Action Front",
+      "short": "IAF",
+      "seats": 31,
+      "position": "right"
+     },
+     {
+      "name": "National Charter Party",
+      "short": "Mithaq",
+      "seats": 21,
+      "position": "centre-right"
+     },
+     {
+      "name": "Eradah Party (Irada and National Change)",
+      "short": "Eradah",
+      "seats": 19,
+      "position": null
+     },
+     {
+      "name": "Progress Party (Taqaddum)",
+      "short": "Taqaddum",
+      "seats": 8,
+      "position": null
+     },
+     {
+      "name": "National Islamic Party",
+      "short": "NIP",
+      "seats": 7,
+      "position": null
+     },
+     {
+      "name": "National Union Movement",
+      "short": "NUM",
+      "seats": 5,
+      "position": null
+     },
+     {
+      "name": "Azem Party",
+      "short": "Azem",
+      "seats": 5,
+      "position": null
+     },
+     {
+      "name": "Blessed Land Party",
+      "short": "Blessed Land",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Labour Party",
+      "short": "Labour",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Namaa–Labour",
+      "short": "Namaa",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Civil Democratic Party",
+      "short": "Civil Democratic",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Youth Party",
+      "short": "Youth",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Local lists / non-party",
+      "short": "Local lists",
+      "seats": 34,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/2024_Jordanian_general_election"
+   },
+   {
+    "name": "Senate (House of Notables)",
+    "type": "upper",
+    "total": 69,
+    "majority": 35,
+    "asOf": "2024-10",
+    "parties": [
+     {
+      "name": "Appointed by the King (non-partisan)",
+      "short": "Appointed",
+      "seats": 69,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Senate_(Jordan)"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Ayman Safadi (First Deputy Prime Minister)"
+   },
+   {
+    "role": "Defence",
+    "name": "Jafar Hassan (Prime Minister and Minister of Defence)"
+   },
+   {
+    "role": "Finance",
+    "name": "Abdul Hakim al-Shibli"
+   },
+   {
+    "role": "Interior",
+    "name": "Mazin al-Farayah"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-09-10",
+    "what": "Parliamentary election (House of Representatives)"
+   },
+   "next": {
+    "date": "2028-09",
+    "what": "Parliamentary election (4-year term)"
+   }
+  },
+  "notes": "House table is from the 2024 election article (the Wikipedia legislature page listed a different grouping: 39 independents and 'Umma 31', which is believed to be a mislabel of the Islamic Action Front's 31). Senate members are appointed by the King; exact date of current Senate not confirmed (asOf approximate). Cabinet is the Jafar Hassan government formed 18 Sep 2024; reshuffles occurred 14 Jul and early Aug 2026 (Labour/Transport, Education, deputy PM titles) without any reported change at Foreign, Defence, Finance or Interior, though I could not confirm the Finance and Interior holders after Aug 2026.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Jordanian_general_election",
+   "https://en.wikipedia.org/wiki/House_of_Representatives_(Jordan)",
+   "https://en.wikipedia.org/wiki/Senate_(Jordan)",
+   "https://www.cia.gov/resources/world-leaders/foreign-governments/jordan",
+   "https://moin.gov.jo/En/NewsDetails/Royal_Decree_Approves_Formation_of_New_Government_Led_by_Jaafar_Hassan",
+   "https://www.jordannews.jo/Section-29/Analysis/A-Cabinet-Reshuffle-Without-New-Ministers-54180"
+  ]
+ },
+ {
+  "country": "Lesotho",
+  "system": "Parliamentary constitutional monarchy",
+  "leaders": null,
+  "ruling": "RFP-led coalition (Revolution for Prosperity with BAP, AD, MEC, LCD and others)",
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 120,
+    "majority": 61,
+    "asOf": "2022-10-07",
+    "parties": [
+     {
+      "name": "Revolution for Prosperity",
+      "short": "RFP",
+      "seats": 57,
+      "position": null
+     },
+     {
+      "name": "Democratic Congress",
+      "short": "DC",
+      "seats": 26,
+      "position": null
+     },
+     {
+      "name": "All Basotho Convention",
+      "short": "ABC",
+      "seats": 8,
+      "position": "right"
+     },
+     {
+      "name": "Basotho Action Party",
+      "short": "BAP",
+      "seats": 6,
+      "position": null
+     },
+     {
+      "name": "Alliance of Democrats",
+      "short": "AD",
+      "seats": 4,
+      "position": null
+     },
+     {
+      "name": "Movement for Economic Change",
+      "short": "MEC",
+      "seats": 4,
+      "position": null
+     },
+     {
+      "name": "Lesotho Congress for Democracy",
+      "short": "LCD",
+      "seats": 3,
+      "position": null
+     },
+     {
+      "name": "Socialist Revolutionaries",
+      "short": "SR",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Basotho National Party",
+      "short": "BNP",
+      "seats": 2,
+      "position": "right"
+     },
+     {
+      "name": "Other single-seat parties (LPC, HOPE, PFD, BCM, MPS, NIP, UFC, BPP)",
+      "short": "Others",
+      "seats": 8,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Lesotho"
+   },
+   {
+    "name": "Senate",
+    "type": "upper",
+    "total": 33,
+    "majority": 17,
+    "asOf": "2022-11",
+    "parties": [
+     {
+      "name": "Principal Chiefs (hereditary)",
+      "short": "Chiefs",
+      "seats": 22,
+      "position": null
+     },
+     {
+      "name": "Nominated by the King on the PM's advice",
+      "short": "Nominated",
+      "seats": 11,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Senate_of_Lesotho"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Limpho Tau"
+   },
+   {
+    "role": "Defence",
+    "name": "Samuel Ntsokoane Matekane (Prime Minister and Minister of Defence and National Security)"
+   },
+   {
+    "role": "Finance",
+    "name": "Retšelisitsoe Matlanyane"
+   },
+   {
+    "role": "Interior",
+    "name": "Voeswa Tsheka (Minister of Home Affairs and Police)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-10-07",
+    "what": "General election (National Assembly)"
+   },
+   "next": {
+    "date": "2027-10",
+    "what": "General election (5-year term; expected late 2027)"
+   }
+  },
+  "notes": "National Assembly figures are the October 2022 result (Wikipedia shows no later changes; defections/floor-crossing since then not verified). Senate: 22 principal chiefs plus 11 royal nominees, exact sitting date approximate. Cabinet changed in a 29 Apr 2026 reshuffle (Home Affairs and Police split from Local Government; Limpho Tau became Foreign Minister) with further changes 17 Jun 2026; one local report put Lejone Mpotjoane at Defence while gov.ls and CIA (June 2026) still show PM Matekane holding Defence and National Security.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Assembly_of_Lesotho",
+   "https://en.wikipedia.org/wiki/Senate_of_Lesotho",
+   "https://www.gov.ls/cabinet/",
+   "https://lesothotribune.co.ls/matekane-triggers-cabinet-reshuffle-faces-rebellion/",
+   "https://www.cia.gov/resources/world-leaders/historical-data/2026-july/lesotho/"
+  ]
+ },
+ {
+  "country": "Maldives",
+  "system": "Unitary presidential republic",
+  "leaders": null,
+  "ruling": "People's National Congress (PNC)",
+  "chambers": [
+   {
+    "name": "People's Majlis",
+    "type": "unicameral",
+    "total": 93,
+    "majority": 47,
+    "asOf": "2024-04-21",
+    "parties": [
+     {
+      "name": "People's National Congress",
+      "short": "PNC",
+      "seats": 73,
+      "position": "right"
+     },
+     {
+      "name": "Maldivian Democratic Party",
+      "short": "MDP",
+      "seats": 12,
+      "position": "centre-left"
+     },
+     {
+      "name": "Independents",
+      "short": "Ind.",
+      "seats": 4,
+      "position": null
+     },
+     {
+      "name": "Maldives Development Alliance",
+      "short": "MDA",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Jumhooree Party",
+      "short": "JP",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Maldives National Party",
+      "short": "MNP",
+      "seats": 1,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/2024_Maldivian_parliamentary_election"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Iruthisham Adam"
+   },
+   {
+    "role": "Defence",
+    "name": "Hassan Rasheed (Minister of Defence and National Service)"
+   },
+   {
+    "role": "Finance",
+    "name": "Hassan Zareer (Minister of Finance and Public Enterprises)"
+   },
+   {
+    "role": "Interior",
+    "name": "Ali Ihusaan (Minister of Homeland Security, Labour and Technology)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-04-21",
+    "what": "Parliamentary election (People's Majlis)"
+   },
+   "next": {
+    "date": "2028-09",
+    "what": "Presidential election (Muizzu elected Sep–Oct 2023; parliamentary election due about April 2029)"
+   }
+  },
+  "notes": "PNC won 66 seats in April 2024; later independents joined it, giving 73 per Wikipedia (independents reduced here from 11 to 4 accordingly). Cabinet was cut to 15 on 14 Apr 2026 after local-council poll losses; names taken from presidency.gov.mv cabinet page (Hassan Rasheed Defence, Hassan Zareer Finance, listed after later reshuffles). Maldives' parliamentary term is 5 years, so the next parliamentary election is about 2029; presidential 2028 (month approximated).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Maldivian_parliamentary_election",
+   "https://presidency.gov.mv/government/cabinet/16",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Mohamed_Muizzu",
+   "https://thepeninsulaqatar.com/article/15/04/2026/maldives-president-slashes-cabinet-after-poll-debacle"
+  ]
+ },
+ {
+  "country": "Mongolia",
+  "system": "Semi-presidential republic (unitary parliamentary-leaning)",
+  "leaders": null,
+  "ruling": "MPP-led coalition (MPP, HUN, National Coalition) under PM Nyam-Osoryn Uchral",
+  "chambers": [
+   {
+    "name": "State Great Khural",
+    "type": "unicameral",
+    "total": 126,
+    "majority": 64,
+    "asOf": "2024-06-28",
+    "parties": [
+     {
+      "name": "Mongolian People's Party",
+      "short": "MPP",
+      "seats": 68,
+      "position": "centre-left"
+     },
+     {
+      "name": "Democratic Party",
+      "short": "DP",
+      "seats": 42,
+      "position": "centre-right"
+     },
+     {
+      "name": "HUN Party",
+      "short": "HUN",
+      "seats": 7,
+      "position": null
+     },
+     {
+      "name": "National Coalition",
+      "short": "National Coalition",
+      "seats": 4,
+      "position": null
+     },
+     {
+      "name": "Civil Will–Green Party",
+      "short": "CWGP",
+      "seats": 4,
+      "position": null
+     },
+     {
+      "name": "Independent",
+      "short": "Ind.",
+      "seats": 1,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/State_Great_Khural"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Batmunkhiin Battsetseg"
+   },
+   {
+    "role": "Defence",
+    "name": "Dambyn Batlut"
+   },
+   {
+    "role": "Finance",
+    "name": "Zagdjavyn Mendsaikhan"
+   },
+   {
+    "role": "Interior",
+    "name": "Sainbuyangiin Amarsaikhan (Minister of Justice and Internal Affairs)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2024-06-28",
+    "what": "Parliamentary election (State Great Khural)"
+   },
+   "next": {
+    "date": "2028-06",
+    "what": "Parliamentary election (4-year term); presidential election due 2027"
+   }
+  },
+  "notes": "Composition per Wikipedia infobox (MPP 68, DP 42, HUN 7, National Coalition 4, CWGP 4, 1 independent; HUN won 8 in 2024). PM Uchral took office around 30 Mar 2026 after PM Zandanshatar resigned; cabinet sworn in 3 Apr 2026. Defence Minister name taken from Mongolia Weekly cabinet list (transliteration may vary; 'Batlut Dambyn'); I could not run a further search to cross-check. Presidential election: Khurelsukh's single six-year term ends 2027.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/State_Great_Khural",
+   "https://www.mongoliaweekly.org/post/prime-minister-uchral-names-his-cabinet",
+   "https://mongolia.gogo.mn/r/96n85",
+   "https://www.cia.gov/resources/world-leaders/foreign-governments/mongolia"
+  ]
+ },
+ {
+  "country": "New Caledonia",
+  "system": "Sui generis collectivity of France with a collegial government elected by Congress",
+  "leaders": {
+   "headOfState": {
+    "title": "High Commissioner of the Republic (representing France)",
+    "name": "Jacques Billant"
+   },
+   "headOfGovernment": {
+    "title": "President of the Government",
+    "name": "Milakulo Tukumuli"
+   }
+  },
+  "ruling": "Collegial government elected by Congress; President Milakulo Tukumuli (Oceanian Awakening, elected 31 Jul 2026)",
+  "chambers": [
+   {
+    "name": "Congress of New Caledonia",
+    "type": "unicameral",
+    "total": 54,
+    "majority": 28,
+    "asOf": "2026-07",
+    "parties": [
+     {
+      "name": "Les Loyalistes",
+      "short": "Loyalistes",
+      "seats": 18,
+      "position": "centre-right"
+     },
+     {
+      "name": "Les Républicains (LR)",
+      "short": "LR",
+      "seats": 6,
+      "position": "right"
+     },
+     {
+      "name": "Non-attached members",
+      "short": "Non-attached",
+      "seats": 4,
+      "position": null
+     },
+     {
+      "name": "Kanaky NC (pro-independence group)",
+      "short": "Kanaky NC",
+      "seats": 19,
+      "position": "left"
+     },
+     {
+      "name": "National Union for Independence (UNI)",
+      "short": "UNI",
+      "seats": 7,
+      "position": "left"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Congress_of_New_Caledonia"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null
+   },
+   {
+    "role": "Defence",
+    "name": null
+   },
+   {
+    "role": "Finance",
+    "name": null
+   },
+   {
+    "role": "Interior",
+    "name": null
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-06-28",
+    "what": "Provincial elections (electing the Congress)"
+   },
+   "next": {
+    "date": "2031-06",
+    "what": "Provincial elections (5-year term)"
+   }
+  },
+  "notes": "Composition is current group membership per Wikipedia's Congress page (majority bloc 28 = Loyalistes 18, LR 6, 4 non-attached; pro-independence 26). Virginie Ruffenach (LR) became Congress President on 10 Jul 2026. Foreign affairs and defence are French competences; the four cabinet posts are left null because New Caledonia's government is a collegial body with local portfolios and no named holders of those posts were verified (web-search budget ran out). Status of the Bougival Accord / planned 2026 referendum not confirmed. Next-election date inferred from 5-year term. Party positions partly from general knowledge.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Congress_of_New_Caledonia",
+   "https://en.wikipedia.org/wiki/Milakulo_Tukumuli",
+   "https://en.wikipedia.org/wiki/Jacques_Billant",
+   "https://en.wikipedia.org/wiki/New_Caledonia"
+  ]
+ },
+ {
+  "country": "Norway",
+  "system": "Unitary parliamentary constitutional monarchy",
+  "leaders": null,
+  "ruling": "Labour Party minority government (PM Jonas Gahr Støre)",
+  "chambers": [
+   {
+    "name": "Storting",
+    "type": "unicameral",
+    "total": 169,
+    "majority": 85,
+    "asOf": "2025-09-08",
+    "parties": [
+     {
+      "name": "Labour Party",
+      "short": "Ap",
+      "seats": 53,
+      "position": "centre-left"
+     },
+     {
+      "name": "Progress Party",
+      "short": "FrP",
+      "seats": 47,
+      "position": "right"
+     },
+     {
+      "name": "Conservative Party",
+      "short": "H",
+      "seats": 24,
+      "position": "centre-right"
+     },
+     {
+      "name": "Centre Party",
+      "short": "Sp",
+      "seats": 9,
+      "position": "centre"
+     },
+     {
+      "name": "Socialist Left Party",
+      "short": "SV",
+      "seats": 9,
+      "position": "left"
+     },
+     {
+      "name": "Red Party",
+      "short": "R",
+      "seats": 9,
+      "position": "far-left"
+     },
+     {
+      "name": "Green Party",
+      "short": "MDG",
+      "seats": 8,
+      "position": "left"
+     },
+     {
+      "name": "Christian Democratic Party",
+      "short": "KrF",
+      "seats": 7,
+      "position": "centre-right"
+     },
+     {
+      "name": "Liberal Party",
+      "short": "V",
+      "seats": 3,
+      "position": "centre"
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Storting"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Espen Barth Eide"
+   },
+   {
+    "role": "Defence",
+    "name": "Tore Onshuus Sandvik"
+   },
+   {
+    "role": "Finance",
+    "name": "Jens Stoltenberg"
+   },
+   {
+    "role": "Interior",
+    "name": "Astri Aas-Hansen (Minister of Justice and Public Security)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-09-08",
+    "what": "Parliamentary election (Storting)"
+   },
+   "next": {
+    "date": "2029-09",
+    "what": "Parliamentary election (fixed 4-year term)"
+   }
+  },
+  "notes": "The Centre Party left the coalition in Jan 2025; Labour governs alone and relies on SV, Sp, R and MDG for majorities. Cabinet holders per Wikipedia 'Cabinet of Norway' table. Interior role is covered by the Ministry of Justice and Public Security (a separate Ministry of Local Government exists).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Storting",
+   "https://en.wikipedia.org/wiki/Politics_of_Norway",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Norway"
+  ]
+ },
+ {
+  "country": "Pitcairn Is.",
+  "system": "Self-governing British Overseas Territory under a constitutional monarchy",
+  "leaders": {
+   "headOfState": {
+    "title": "Governor (representing King Charles III; also UK High Commissioner to New Zealand)",
+    "name": "Louise Cantillon"
+   },
+   "headOfGovernment": {
+    "title": "Mayor",
+    "name": "Shawn Christian"
+   }
+  },
+  "ruling": null,
+  "chambers": [
+   {
+    "name": "Island Council",
+    "type": "unicameral",
+    "total": 10,
+    "majority": 6,
+    "asOf": "2023",
+    "parties": [
+     {
+      "name": "Mayor and Chairman (ex officio)",
+      "short": "Ex officio",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Elected councillors",
+      "short": "Elected",
+      "seats": 4,
+      "position": null
+     },
+     {
+      "name": "Co-opted member",
+      "short": "Co-opted",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Appointed by the Governor (incl. Island Secretary)",
+      "short": "Appointed",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Non-resident Commissioner",
+      "short": "Commissioner",
+      "seats": 1,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Politics_of_the_Pitcairn_Islands"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null
+   },
+   {
+    "role": "Defence",
+    "name": null
+   },
+   {
+    "role": "Finance",
+    "name": null
+   },
+   {
+    "role": "Interior",
+    "name": null
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": null,
+    "what": "Island Council / Mayoral election (date not confirmed from sources read)"
+   },
+   "next": {
+    "date": null,
+    "what": "Not confirmed (Mayor serves a 3-year term; councillors elected every 1-2 years)"
+   }
+  },
+  "notes": "Population is about 40; no political parties. Council structure is from Wikipedia's 'Politics of the Pitcairn Islands' page, flagged there as needing updates, so seat categories may be outdated. Governor and Mayor names come from the main 'Pitcairn Islands' article (the politics article lists Iona Thomas as Governor and Simon Young as Mayor from Jan 2023, which looks stale). UK is responsible for defence and foreign affairs; no ministers, so all cabinet posts are null.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pitcairn_Islands",
+   "https://en.wikipedia.org/wiki/Politics_of_the_Pitcairn_Islands"
+  ]
+ },
+ {
+  "country": "Samoa",
+  "system": "Unitary parliamentary republic",
+  "leaders": null,
+  "ruling": "FAST (Faʻatuatua i le Atua Samoa ua Tasi), led by PM Laʻauli Leuatea Schmidt",
+  "chambers": [
+   {
+    "name": "Legislative Assembly (Fono)",
+    "type": "unicameral",
+    "total": 52,
+    "majority": 27,
+    "asOf": "2025-08-29",
+    "parties": [
+     {
+      "name": "Faʻatuatua i le Atua Samoa ua Tasi",
+      "short": "FAST",
+      "seats": 34,
+      "position": null
+     },
+     {
+      "name": "Human Rights Protection Party",
+      "short": "HRPP",
+      "seats": 13,
+      "position": null
+     },
+     {
+      "name": "Samoa Uniting Party",
+      "short": "SUP",
+      "seats": 3,
+      "position": null
+     },
+     {
+      "name": "Independents",
+      "short": "Ind.",
+      "seats": 2,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Samoa"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Laʻauli Leuatea Schmidt (Prime Minister; Foreign Affairs and Trade)"
+   },
+   {
+    "role": "Defence",
+    "name": null
+   },
+   {
+    "role": "Finance",
+    "name": "Mulipola Anarosa Ale Molioʻo (Deputy PM and Finance)"
+   },
+   {
+    "role": "Interior",
+    "name": "Laʻauli Leuatea Schmidt (Minister of Police and Prisons)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-08-29",
+    "what": "General election (Legislative Assembly)"
+   },
+   "next": {
+    "date": "2030-08",
+    "what": "General election (5-year term)"
+   }
+  },
+  "notes": "Seat counts follow the legislature page infobox (current, 52 seats incl. a sixth woman member under the gender quota); the 2025 election article shows 51 directly elected seats at the first count (FAST 30, rising to 31 after an independent joined; HRPP 14; SUP 3; independents 4), so the 34/13/3/2 split reflects later changes and may be slightly stale. Deputy PM Toelupe Onesemo was convicted and his seat voided (by-election pending); Mulipola Anarosa Ale Molioʻo now listed as Deputy PM and Finance by CIA (updated 27 Aug 2026). Samoa has no military (defence is by NZ treaty), so Defence is null.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Samoa",
+   "https://en.wikipedia.org/wiki/2025_Samoan_general_election",
+   "https://www.cia.gov/resources/world-leaders/foreign-governments/samoa"
+  ]
+ },
+ {
+  "country": "Slovenia",
+  "system": "Unitary parliamentary republic",
+  "leaders": null,
+  "ruling": "SDS-led coalition (SDS, Demokrati, NSi–SLS–FOKUS) under PM Janez Janša; Resni.ca supports externally",
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "lower",
+    "total": 90,
+    "majority": 46,
+    "asOf": "2026-03-22",
+    "parties": [
+     {
+      "name": "Freedom Movement",
+      "short": "GS",
+      "seats": 29,
+      "position": "centre-left"
+     },
+     {
+      "name": "Slovenian Democratic Party",
+      "short": "SDS",
+      "seats": 28,
+      "position": "right"
+     },
+     {
+      "name": "NSi, SLS and FOKUS (joint list)",
+      "short": "NSF",
+      "seats": 9,
+      "position": "centre-right"
+     },
+     {
+      "name": "Social Democrats",
+      "short": "SD",
+      "seats": 6,
+      "position": "centre-left"
+     },
+     {
+      "name": "Democrats (Demokrati)",
+      "short": "DEM",
+      "seats": 6,
+      "position": "centre-right"
+     },
+     {
+      "name": "Levica and Vesna",
+      "short": "LV",
+      "seats": 5,
+      "position": "left"
+     },
+     {
+      "name": "Resni.ca",
+      "short": "Resni.ca",
+      "seats": 5,
+      "position": null
+     },
+     {
+      "name": "Italian and Hungarian national minorities",
+      "short": "Minorities",
+      "seats": 2,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election"
+   },
+   {
+    "name": "National Council",
+    "type": "upper",
+    "total": 40,
+    "majority": 21,
+    "asOf": "2022-11-24",
+    "parties": [
+     {
+      "name": "Local interests",
+      "short": "Local",
+      "seats": 22,
+      "position": null
+     },
+     {
+      "name": "Non-commercial activities",
+      "short": "Non-commercial",
+      "seats": 6,
+      "position": null
+     },
+     {
+      "name": "Employers",
+      "short": "Employers",
+      "seats": 4,
+      "position": null
+     },
+     {
+      "name": "Employees",
+      "short": "Employees",
+      "seats": 4,
+      "position": null
+     },
+     {
+      "name": "Farmers, crafts, trades and independent professions",
+      "short": "Farmers/crafts",
+      "seats": 4,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/National_Council_(Slovenia)"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Tone Kajzer"
+   },
+   {
+    "role": "Defence",
+    "name": "Valentin Hajdinjak"
+   },
+   {
+    "role": "Finance",
+    "name": "Andrej Šircelj"
+   },
+   {
+    "role": "Interior",
+    "name": "Franci Matoz (Interior and Public Administration)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2026-03-22",
+    "what": "Parliamentary election (National Assembly)"
+   },
+   "next": {
+    "date": "2027-10",
+    "what": "Presidential election (Pirc Musar's term ends late 2027; National Council election also due Nov 2027; parliamentary election due 2030)"
+   }
+  },
+  "notes": "Hung parliament after 22 Mar 2026; Golob's Freedom Movement failed to form a government; Janša was elected PM on 22 May 2026 with 51 votes (one source says government took office 4 Jun 2026). National Council is an advisory, non-party chamber of 40 interest representatives; its composition is by interest group, not party. Cabinet holders per Wikipedia 'Government of Slovenia' (SDS: Foreign, Finance, Interior; NSi: Defence) and CIA list (updated 11 Jun 2026). Next-election dates inferred from term lengths.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election",
+   "https://en.wikipedia.org/wiki/National_Council_(Slovenia)",
+   "https://en.wikipedia.org/wiki/Government_of_Slovenia",
+   "https://en.wikipedia.org/wiki/Slovenia",
+   "https://www.cia.gov/resources/world-leaders/foreign-governments/slovenia"
+  ]
+ },
+ {
+  "country": "St. Kitts and Nevis",
+  "system": "Federal parliamentary democracy under a constitutional monarchy",
+  "leaders": null,
+  "ruling": "SKNLP-led coalition (St Kitts and Nevis Labour Party with PAM and PLP) under PM Terrance Drew",
+  "chambers": [
+   {
+    "name": "National Assembly",
+    "type": "unicameral",
+    "total": 15,
+    "majority": 8,
+    "asOf": "2022-08-05",
+    "parties": [
+     {
+      "name": "Saint Kitts and Nevis Labour Party",
+      "short": "SKNLP",
+      "seats": 6,
+      "position": "centre-left"
+     },
+     {
+      "name": "Concerned Citizens' Movement",
+      "short": "CCM",
+      "seats": 3,
+      "position": null
+     },
+     {
+      "name": "People's Labour Party",
+      "short": "PLP",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "People's Action Movement",
+      "short": "PAM",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Appointed senators and ex officio Attorney General",
+      "short": "Appointed",
+      "seats": 4,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Saint_Kitts_and_Nevis"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Denzil Douglas"
+   },
+   {
+    "role": "Defence",
+    "name": "Terrance Drew (Prime Minister; National Security)"
+   },
+   {
+    "role": "Finance",
+    "name": "Terrance Drew (Prime Minister; Minister of Finance)"
+   },
+   {
+    "role": "Interior",
+    "name": "Terrance Drew (Prime Minister; National Security, Citizenship and Immigration)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2022-08-05",
+    "what": "General election (National Assembly)"
+   },
+   "next": {
+    "date": "2027",
+    "what": "General election (due within 5 years of the 2022 poll)"
+   }
+  },
+  "notes": "11 elected seats (SKNLP 6, CCM 3, PLP 1, PAM 1) plus 3 appointed senators (two on the PM's advice, one on the Opposition Leader's) and the Attorney General ex officio. No separate defence or interior minister is listed: the PM holds Finance, National Security and Citizenship/Immigration (CIA list updated Aug 2024, may be stale). Nevis has its own Island Assembly and Premier (Mark Brantley); that is not included. Whether a snap election has been called was not verified.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Assembly_of_Saint_Kitts_and_Nevis",
+   "https://www.cia.gov/resources/world-leaders/foreign-governments/saint-kitts-and-nevis",
+   "https://en.wikipedia.org/wiki/Cabinet_of_Saint_Kitts_and_Nevis",
+   "https://en.wikipedia.org/wiki/Politics_of_Saint_Kitts_and_Nevis"
+  ]
+ },
+ {
+  "country": "Tajikistan",
+  "system": "Unitary presidential republic (dominant-party, authoritarian)",
+  "leaders": null,
+  "ruling": "People's Democratic Party of Tajikistan (PDPT)",
+  "chambers": [
+   {
+    "name": "Assembly of Representatives (Majlisi Namoyandagon)",
+    "type": "lower",
+    "total": 63,
+    "majority": 32,
+    "asOf": "2025-03-02",
+    "parties": [
+     {
+      "name": "People's Democratic Party of Tajikistan",
+      "short": "PDPT",
+      "seats": 49,
+      "position": "big-tent"
+     },
+     {
+      "name": "Agrarian Party of Tajikistan",
+      "short": "APT",
+      "seats": 7,
+      "position": null
+     },
+     {
+      "name": "Party of Economic Reforms",
+      "short": "PER",
+      "seats": 5,
+      "position": null
+     },
+     {
+      "name": "Socialist Party of Tajikistan",
+      "short": "SPT",
+      "seats": 1,
+      "position": "left"
+     },
+     {
+      "name": "Democratic Party of Tajikistan",
+      "short": "DPT",
+      "seats": 1,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)"
+   },
+   {
+    "name": "National Assembly (Majlisi Milli)",
+    "type": "upper",
+    "total": 33,
+    "majority": 17,
+    "asOf": "2025-03-28",
+    "parties": [
+     {
+      "name": "Indirectly elected members (25, by local councils)",
+      "short": "Elected",
+      "seats": 25,
+      "position": null
+     },
+     {
+      "name": "Appointed by the President",
+      "short": "Appointed",
+      "seats": 8,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_of_Tajikistan"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Sirojiddin Muhriddin"
+   },
+   {
+    "role": "Defence",
+    "name": "Emomali Sobirzoda"
+   },
+   {
+    "role": "Finance",
+    "name": "Fayziddin Qahhorzoda"
+   },
+   {
+    "role": "Interior",
+    "name": "Ramazon Rahimzoda"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-03-02",
+    "what": "Parliamentary election (Assembly of Representatives)"
+   },
+   "next": {
+    "date": "2027-11",
+    "what": "Presidential election (7-year term from Nov 2020; parliamentary election due 2030)"
+   }
+  },
+  "notes": "Upper chamber: Wikipedia infobox says 33 seats while body text says 31 after the president's appointments; 33 (25 elected + 8 appointed) used here; former presidents are life members by right but none are separate from the sitting president. Cabinet from CIA World Leaders (updated Dec 2025); PM Kokhir Rasulzoda. Next-election dates inferred from term lengths.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Assembly_of_Representatives_(Tajikistan)",
+   "https://en.wikipedia.org/wiki/National_Assembly_of_Tajikistan",
+   "https://www.cia.gov/resources/world-leaders/foreign-governments/tajikistan"
+  ]
+ },
+ {
+  "country": "Turks and Caicos Islands",
+  "system": "Self-governing British Overseas Territory under a constitutional monarchy",
+  "leaders": {
+   "headOfState": {
+    "title": "Governor (representing King Charles III)",
+    "name": "Dileeni Daniel-Selvaratnam"
+   },
+   "headOfGovernment": {
+    "title": "Premier",
+    "name": "Washington Misick"
+   }
+  },
+  "ruling": "Progressive National Party (PNP)",
+  "chambers": [
+   {
+    "name": "House of Assembly",
+    "type": "unicameral",
+    "total": 21,
+    "majority": 11,
+    "asOf": "2025-02-07",
+    "parties": [
+     {
+      "name": "Progressive National Party",
+      "short": "PNP",
+      "seats": 16,
+      "position": null
+     },
+     {
+      "name": "People's Democratic Movement",
+      "short": "PDM",
+      "seats": 2,
+      "position": null
+     },
+     {
+      "name": "Independent",
+      "short": "Ind.",
+      "seats": 1,
+      "position": null
+     },
+     {
+      "name": "Ex officio members (Deputy Governor, Attorney General)",
+      "short": "Ex officio",
+      "seats": 2,
+      "position": null
+     }
+    ],
+    "source": "https://en.wikipedia.org/wiki/House_of_Assembly_of_the_Turks_and_Caicos_Islands"
+   }
+  ],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": null
+   },
+   {
+    "role": "Defence",
+    "name": null
+   },
+   {
+    "role": "Finance",
+    "name": "Washington Misick (Premier; Finance, Trade and Investment)"
+   },
+   {
+    "role": "Interior",
+    "name": "Otis Chuck Morris (Home Affairs, Transportation and Communications)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-02-07",
+    "what": "General election (House of Assembly)"
+   },
+   "next": {
+    "date": "2030-02",
+    "what": "General election (expected 2030)"
+   }
+  },
+  "notes": "UK is responsible for foreign affairs and defence, so those cabinet posts are null. Finance and Home Affairs holders come from Wikipedia's cabinet table (dated to Feb 2021 appointments, listed there with a 'Nov 2022' header), so the post-2025 portfolio holders were not re-verified. The Governor name is from the Wikipedia country article.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/House_of_Assembly_of_the_Turks_and_Caicos_Islands",
+   "https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands",
+   "https://en.wikipedia.org/wiki/Cabinet_of_the_Turks_and_Caicos_Islands"
+  ]
+ },
+ {
+  "country": "Vatican",
+  "system": "Unitary elective absolute (theocratic) monarchy; Pope as sovereign of Vatican City State",
+  "leaders": null,
+  "ruling": null,
+  "chambers": [],
+  "cabinet": [
+   {
+    "role": "Foreign affairs",
+    "name": "Paul Richard Gallagher (Archbishop, Secretary for Relations with States and International Organizations; Holy See)"
+   },
+   {
+    "role": "Defence",
+    "name": null
+   },
+   {
+    "role": "Finance",
+    "name": "Maximino Caballero Ledo (Prefect, Secretariat for the Economy; Holy See)"
+   },
+   {
+    "role": "Interior",
+    "name": "Raffaella Petrini (President of the Pontifical Commission and Governorate of Vatican City State)"
+   }
+  ],
+  "elections": {
+   "last": {
+    "date": "2025-05-08",
+    "what": "Papal conclave (Robert Prevost elected Pope Leo XIV)"
+   },
+   "next": {
+    "date": null,
+    "what": "None scheduled; held only on a vacancy of the papacy"
+   }
+  },
+  "notes": "No elected legislature: the Pope holds legislative, executive and judicial power; the Pontifical Commission for Vatican City State (cardinals appointed for 5-year terms) legislates in his name, so chambers is empty. Pope Leo XIV is head of state; Pietro Parolin is Secretary of State (not verified in this session). The 'cabinet' is a loose mapping to Holy See / Governorate officials: Gallagher and Caballero Ledo are from my background knowledge and were not re-verified against a current source (Wikipedia's Vatican City page gave only Petrini). Defence is handled by Italy (Pontifical Swiss Guard is ceremonial/security), so null.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vatican_City",
+   "https://www.cia.gov/resources/world-leaders/foreign-governments/holy-see-vatican-city"
+  ]
+ }
+]

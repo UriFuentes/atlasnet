@@ -1,0 +1,455 @@
+{
+  "Egypt": {
+    "House of Representatives": {
+      "Nation's Future Party": "gov",
+      "Homeland Defenders Party": "gov",
+      "National Front Party": "gov",
+      "Republican People's Party": "gov",
+      "New Wafd Party": "opp",
+      "Al-Nour Party": "gov",
+      "Congress Party": "gov",
+      "Will of a Generation Party": "gov",
+      "Freedom Party": "gov",
+      "Consciousness Party": "gov",
+      "Egyptian Social Democratic Party": "opp",
+      "Reform and Development Party": "gov",
+      "Justice Party": "opp",
+      "National Progressive Unionist Party (Tagammu)": "opp",
+      "Conservative Party": "gov",
+      "Independents": "none"
+    },
+    "Senate": {
+      "Nation's Future Party": "gov",
+      "Homeland Defenders Party": "gov",
+      "National Front Party": "gov",
+      "Republican People's Party": "gov",
+      "New Wafd Party": "opp",
+      "Congress Party": "gov",
+      "Freedom Party": "gov",
+      "Al-Nour Party": "gov",
+      "Seven other parties with 1 seat each": "none",
+      "Egyptian Social Democratic Party": "opp",
+      "Republican Democratic Party": "none",
+      "Justice Party": "opp",
+      "National Progressive Unionist Party (Tagammu)": "opp",
+      "Independents": "none"
+    },
+    "_coalition": "Nation's Future Party-led pro-government bloc",
+    "_note": "House labels match Wikipedia's split of the Second Madbouly Cabinet bloc (447 government, 40 opposition): the 11 pro-government parties sum to 447 and Wafd, ESDP, Justice and Tagammu sum to 40. Senate labels are inferred from the House alignment, not checked directly. Senate 'Republican Democratic Party' (a different party from the House RDP) and 'Others (7)' are set to none."
+  },
+  "Congo": {
+    "National Assembly": {
+      "Congolese Party of Labour": "gov",
+      "Pan-African Union for Social Democracy": "opp",
+      "UDH-Yuki": "none",
+      "Rally for Democracy and Social Progress": "none",
+      "Movement for Action and Renewal": "none",
+      "Club 2002": "none",
+      "Congolese Party for Renewal": "none",
+      "URDP": "none",
+      "Rally of Citizens": "none",
+      "MUST": "none",
+      "MCDDI": "none",
+      "Party for Liberal Renewal": "none",
+      "DRD": "none",
+      "APC": "none",
+      "MDP": "none",
+      "Independents": "none"
+    },
+    "Senate": {
+      "Congolese Party of Labour": "gov",
+      "RDPS": "none",
+      "MAR": "none",
+      "Club 2002": "none",
+      "UPADS": "opp",
+      "PRL": "none",
+      "UDLC": "none",
+      "MCDDI": "none",
+      "LCEM": "none",
+      "Independents": "none",
+      "Vacant/unlisted": "none"
+    },
+    "_coalition": "Congolese Party of Labour (PCT)-led coalition",
+    "_note": "Only the PCT (ruling) and UPADS (opposition, by its party history) are labeled. Coalition membership of the small parties could not be verified, so they are none."
+  },
+  "Guinea": {
+    "National Assembly": {
+      "Generation for Modernity and Development (GMD)": "gov",
+      "Union for a Popular Movement": "none",
+      "Nouveau Départ": "none",
+      "Rassemblement guinéen pour le travail": "none",
+      "Forces des intègres pour la démocratie et la liberté": "none",
+      "Union pour la démocratie et le développement": "none",
+      "Front pour l'alliance nationale": "none",
+      "Avenir Guinée nouvelle": "none",
+      "Front démocratique de Guinée": "none",
+      "Osons": "none",
+      "Parti de l'action citoyenne par le travail": "none",
+      "Rassemblement des guinéens pour l'alternance": "none",
+      "Bloc libéral": "none",
+      "Parti des démocrates pour l'espoir": "none",
+      "Rassemblement pour la démocratie nationale": "none",
+      "Alliance pour le renouveau et le progrès": "none",
+      "Nouvelle génération pour la république": "none",
+      "Union démocratique de Guinée": "none",
+      "Rassemblement pour une Guinée prospère": "none",
+      "Alternance démocratique pour le changement": "none",
+      "Union des forces du changement": "none",
+      "Rassemblement pour la renaissance et le développement": "none"
+    },
+    "_coalition": "GMD (Generation for Modernity and Development) coalition",
+    "_note": "Only GMD is labeled gov, as the ruling pro-Doumbouya coalition. Other parties' alignment could not be verified, so they are none."
+  },
+  "Liberia": {
+    "Senate": {
+      "Coalition for Democratic Change": "opp",
+      "Independents": "none",
+      "Unity Party": "gov",
+      "Collaborating Political Parties": "none",
+      "Movement for Democracy and Reconstruction": "none",
+      "People's Unification Party": "none",
+      "All Liberian Party": "none",
+      "Liberia Restoration Party": "none"
+    },
+    "House of Representatives": {
+      "Coalition for Democratic Change": "opp",
+      "Unity Party": "gov",
+      "Liberty Party": "none",
+      "Movement for Democracy and Reconstruction": "none",
+      "People's Unification Party": "none",
+      "All Liberian Party": "none",
+      "Liberia National Union": "none",
+      "Liberia Transformation Party": "none",
+      "Movement for Progressive Change": "none",
+      "Liberia Restoration Party": "none",
+      "National Democratic Coalition": "none",
+      "Independents": "none"
+    },
+    "_coalition": "Unity Party (president's party)",
+    "_note": "Presidential system with no separate head of government, so the president's party is gov. Only UP and CDC are labeled; small-party alignment could not be verified."
+  },
+  "Paraguay": {
+    "Chamber of Deputies": {
+      "Colorado Party (ANR-PC)": "gov",
+      "Authentic Radical Liberal Party": "opp",
+      "National Crusade Party": "none",
+      "CDN": "none",
+      "National Encounter Party": "none",
+      "PPH": "none",
+      "PPQ": "none",
+      "PPS": "none"
+    },
+    "Senate": {
+      "Colorado Party (ANR-PC)": "gov",
+      "Authentic Radical Liberal Party": "opp",
+      "Independents": "none",
+      "National Crusade Party": "none",
+      "FG": "none",
+      "PPQ": "none",
+      "PPH": "none",
+      "PDP": "none",
+      "National Encounter Party": "none",
+      "CDN": "none"
+    },
+    "_coalition": "Colorado Party (ANR-PC)",
+    "_note": "The input lists the head of state as Pedro Alliana, which does not match my understanding of Paraguay's president; the head-of-state field should be verified. Small-party alignment could not be verified, so they are none."
+  },
+  "Thailand": {
+    "House of Representatives": {
+      "Bhumjaithai Party": "gov",
+      "Pheu Thai Party": "gov",
+      "Palang Pracharath Party": "gov",
+      "Prachachat Party": "gov",
+      "Economic Party": "gov",
+      "Pheu Chart Thai Party": "gov",
+      "Thai Sang Thai Party": "gov",
+      "United Thai Nation Party": "gov",
+      "Other small government-side parties (9 parties, 1 seat each)": "gov",
+      "Kla Tham Party (supporting)": "support",
+      "People's Party": "opp",
+      "Democrat Party": "opp",
+      "Thai Ruam Palang Party": "none",
+      "Thai Liberal Party": "none",
+      "Thai Pakdee Party": "none"
+    },
+    "Senate": {
+      "Indirectly selected from professional groups (non-partisan; informal 'Blue Group' linked to Bhumjaithai estimated >150)": "none"
+    },
+    "_coalition": "Bhumjaithai–Pheu Thai coalition",
+    "_note": "The input's coalition is taken as current. A cached Wikipedia article on Anutin says Bhumjaithai withdrew from the governing coalition in June 2025, so this should be rechecked. The Senate is non-partisan, so its Bhumjaithai-linked bloc is none. Democrat Party is opp by the input's grouping; TRP, TLP and Thai Pakdee are none because their alignment is not stated."
+  },
+  "Russia": {
+    "State Duma": {
+      "United Russia": "gov",
+      "Communist Party of the Russian Federation": "gov",
+      "Liberal Democratic Party of Russia": "gov",
+      "New People": "gov",
+      "A Just Russia - For Truth": "gov",
+      "Rodina": "gov",
+      "Independents": "none"
+    },
+    "Federation Council": {
+      "United Russia (de facto affiliation)": "gov",
+      "Liberal Democratic Party of Russia": "gov",
+      "Communist Party of the Russian Federation": "gov",
+      "A Just Russia": "gov",
+      "Independents / non-party": "none",
+      "Vacant": "none"
+    },
+    "_coalition": "United Russia (dominant party)",
+    "_note": "Dominant-party rule: the permitted systemic parties (KPRF, LDPR, New People, A Just Russia, Rodina) are labeled gov, not opp, following the rule for permitted parties. Independents and vacant seats are none."
+  },
+  "Azerbaijan": {
+    "National Assembly (Milli Majlis)": {
+      "New Azerbaijan Party": "gov",
+      "Civic Solidarity Party": "support",
+      "Justice, Law, Democracy": "none",
+      "Republican Alternative Party": "none",
+      "Democratic Enlightenment Party": "none",
+      "Motherland Party": "none",
+      "Democratic Reforms Party": "none",
+      "Great Order Party": "none",
+      "Azerbaijan Popular Front Party (AMIP)": "opp",
+      "Unity Party (BAP)": "none",
+      "National Front Party": "none",
+      "Independents": "none"
+    },
+    "_coalition": "New Azerbaijan Party (YAP)",
+    "_note": "Only YAP (ruling) and Civic Solidarity Party (inferred as a pro-government party) and AMIP (opposition) are labeled. The other small parties could not be verified, so they are none."
+  },
+  "Peru": {
+    "Chamber of Deputies": {
+      "Popular Force": "gov",
+      "Together for Peru": "none",
+      "Party of Good Government": "none",
+      "Popular Renewal": "gov",
+      "Civic Party OBRAS": "none",
+      "Ahora Nación": "none"
+    },
+    "Senate": {
+      "Popular Force": "gov",
+      "Together for Peru": "none",
+      "Popular Renewal": "gov",
+      "Party of Good Government": "none",
+      "Civic Party OBRAS": "none",
+      "Ahora Nación": "none"
+    },
+    "_coalition": "Popular Force with Popular Renewal as ally",
+    "_note": "The input lists the head of state as Keiko Fujimori, which should be verified. Popular Renewal is labeled gov as the stated ally. Other parties' alignment could not be verified, so they are none."
+  },
+  "Uganda": {
+    "Parliament of Uganda": {
+      "National Resistance Movement": "gov",
+      "National Unity Platform": "opp",
+      "Uganda People's Congress": "none",
+      "Forum for Democratic Change": "opp",
+      "Democratic Party": "none",
+      "People's Front for Freedom": "none",
+      "Alliance for National Transformation": "none",
+      "Independents": "none",
+      "Ex officio": "none",
+      "Military": "none"
+    },
+    "_coalition": "National Resistance Movement (NRM)",
+    "_note": "Ex officio members and UPDF military representatives have no party, so they are none. Alignment of UPC, DP, PFF and ANT could not be verified."
+  },
+  "Panama": {
+    "National Assembly": {
+      "Realizing Goals": "gov",
+      "Democratic Revolutionary Party": "support",
+      "Democratic Change": "support",
+      "Panameñista Party": "none",
+      "Another Way Movement": "opp",
+      "People's Party": "none",
+      "Alliance Party": "gov",
+      "Nationalist Republican Liberal Movement": "none",
+      "Independents": "none"
+    },
+    "_coalition": "Realizing Goals (RM) with Alliance Party",
+    "_note": "Per the input, President Mulino governs with legislative support from PRD and CD, so those are support. Another Way Movement (MOCA) is labeled opp as part of the Vamos opposition coalition, per Wikipedia's split. Panameñista and the others could not be verified."
+  },
+  "Albania": {
+    "Parliament (Kuvendi)": {
+      "Socialist Party of Albania": "gov",
+      "Social Democratic Party of Albania": "support",
+      "Democratic Party of Albania - Alliance for a Magnificent Albania": "opp",
+      "Mundesia": "none",
+      "Shqiperia Behet": "none",
+      "Bashke": "none",
+      "Party for Justice, Integration and Unity": "none",
+      "Independent": "none"
+    },
+    "_coalition": "Socialist Party (PS), supported by PSD",
+    "_note": "Wikipedia's Rama IV government article lists 81 government seats and 56 opposition seats, which does not exactly match the input seat counts; the input is used here."
+  },
+  "Botswana": {
+    "National Assembly": {
+      "Umbrella for Democratic Change": "gov",
+      "Botswana Congress Party": "gov",
+      "Botswana Patriotic Front": "gov",
+      "Botswana Democratic Party": "opp",
+      "Independents": "none",
+      "Specially elected members": "none",
+      "President (ex officio)": "gov",
+      "Speaker (ex officio)": "none"
+    },
+    "_coalition": "Umbrella for Democratic Change (UDC) with BPF",
+    "_note": "BCP is labeled gov as a constituent of the UDC, which the input lists separately, so the input's structure should be rechecked. Specially elected members are none."
+  },
+  "Madagascar": {
+    "National Assembly": {
+      "Isika Rehetra Miaraka amin'i Andry Rajoelina": "none",
+      "Independents": "none",
+      "Firaisankina": "none",
+      "FIVOI": "none",
+      "KOL": "none",
+      "AMHM": "none",
+      "GYMP": "none"
+    },
+    "_coalition": "",
+    "_note": "The government is a military junta (Randrianirina) after the October 2025 suspension of the constitution. No party's alignment with the junta is stated in the input, and none could be verified, so all rows are none. The assembly's status under the transition should be checked."
+  },
+  "Tajikistan": {
+    "Assembly of Representatives (Majlisi Namoyandagon)": {
+      "People's Democratic Party of Tajikistan": "gov",
+      "Agrarian Party of Tajikistan": "gov",
+      "Party of Economic Reforms": "gov",
+      "Socialist Party of Tajikistan": "gov",
+      "Democratic Party of Tajikistan": "gov"
+    },
+    "National Assembly (Majlisi Milli)": {
+      "Indirectly elected members (25, by local councils)": "none",
+      "Appointed by the President": "none"
+    },
+    "_coalition": "People's Democratic Party of Tajikistan (PDPT)",
+    "_note": "Dominant-party rule: the permitted minor parties are labeled gov. The 8 presidential appointees have no party and no stated loyalty, so they are none."
+  },
+  "Maldives": {
+    "People's Majlis": {
+      "People's National Congress": "gov",
+      "Maldivian Democratic Party": "opp",
+      "Independents": "none",
+      "Maldives Development Alliance": "none",
+      "Jumhooree Party": "none",
+      "Maldives National Party": "none"
+    },
+    "_coalition": "People's National Congress (PNC)",
+    "_note": "Presidential system: the president's party is gov. Coalition partners' alignment could not be verified, so they are none."
+  },
+  "Angola": {
+    "National Assembly": {
+      "People's Movement for the Liberation of Angola": "gov",
+      "National Union for the Total Independence of Angola": "opp",
+      "National Liberation Front of Angola": "none",
+      "Social Renewal Party": "none",
+      "Humanist Party of Angola": "none"
+    },
+    "_coalition": "MPLA",
+    "_note": "Only MPLA (ruling) and UNITA (main opposition) are labeled. The small parties could not be verified."
+  },
+  "British Virgin Islands": {
+    "House of Assembly": {
+      "Virgin Islands Party": "gov",
+      "Progressive Virgin Islands Movement": "opp",
+      "National Democratic Party": "none",
+      "Progressives United": "none",
+      "Ex officio (Speaker and Attorney General)": "none"
+    },
+    "_coalition": "Virgin Islands Party (minority/with floor-crosser support)",
+    "_note": "The input describes the VIP government as a minority with floor-crosser support, and the floor-crossers' party is not named. NDP and Progressives United are none. The Speaker and Attorney General are ex officio, so they are none."
+  },
+  "Georgia": {
+    "Parliament of Georgia": {
+      "Georgian Dream": "gov",
+      "For Georgia": "opp",
+      "People's Power": "opp",
+      "European Socialists": "opp",
+      "Vacant (opposition mandates revoked/boycotted)": "none"
+    },
+    "_coalition": "Georgian Dream",
+    "_note": "Vacant seats are none. Opposition labels are based on the parties' positions in parliament, and the vacancies are from mandates revoked or boycotted."
+  },
+  "St. Vincent and the Grenadines": {
+    "House of Assembly": {
+      "New Democratic Party (elected)": "gov",
+      "Unity Labour Party (elected)": "opp",
+      "Senators (government-appointed)": "gov",
+      "Senators (opposition-appointed)": "opp",
+      "Speaker and Attorney General (non-elected)": "none"
+    },
+    "_coalition": "New Democratic Party (NDP)",
+    "_note": "Government-appointed senators are gov and opposition-appointed senators are opp. The Speaker and Attorney General are non-elected, so they are none."
+  },
+  "Samoa": {
+    "Legislative Assembly (Fono)": {
+      "Faʻatuatua i le Atua Samoa ua Tasi": "gov",
+      "Human Rights Protection Party": "opp",
+      "Samoa Uniting Party": "none",
+      "Independents": "none"
+    },
+    "_coalition": "FAST (Faʻatuatua i le Atua Samoa ua Tasi)",
+    "_note": "Samoa Uniting Party's alignment could not be verified, so it is none."
+  },
+  "Armenia": {
+    "National Assembly": {
+      "Civil Contract": "gov",
+      "Strong Armenia": "opp",
+      "Armenia Alliance": "opp"
+    },
+    "_coalition": "Civil Contract",
+    "_note": ""
+  },
+  "Central African Republic": {
+    "National Assembly": {
+      "United Hearts Movement": "gov",
+      "Independents and other affiliated parties (sworn in)": "none",
+      "Vacant (runoff results pending)": "none"
+    },
+    "_coalition": "United Hearts Movement (MCU)",
+    "_note": "Affiliated parties grouped under 'Other' are not named, so they are none. The vacancies are uncalled."
+  },
+  "Isle of Man": {
+    "House of Keys": {
+      "Independents": "none",
+      "Manx Labour Party": "opp"
+    },
+    "Legislative Council": {
+      "Non-partisan (8 elected by the Keys, President of Tynwald, Bishop of Sodor and Man, Attorney General non-voting)": "none"
+    },
+    "_coalition": "",
+    "_note": "The Council of Ministers is non-partisan, so no party is gov. Manx Labour is labeled opp as the only party in opposition to the government."
+  },
+  "Brunei": {
+    "Legislative Council": {
+      "Appointed members (non-partisan)": "none",
+      "Ex officio members (cabinet)": "gov"
+    },
+    "_coalition": "",
+    "_note": "Absolute monarchy. Ex officio cabinet members are gov. Appointed members are non-partisan and not stated to be loyal to the Sultan, so they are none."
+  },
+  "Oman": {
+    "Council of State": {
+      "Appointed (non-partisan)": "none"
+    },
+    "Consultative Assembly (Majlis al-Shura)": {
+      "Elected (non-partisan)": "none"
+    },
+    "_coalition": "",
+    "_note": "Absolute monarchy with no parties. Appointed and elected members are non-partisan, and loyalty to the Sultan is not stated, so all rows are none."
+  },
+  "United Arab Emirates": {
+    "Federal National Council": {
+      "Indirectly elected members (non-partisan)": "none",
+      "Appointed by the rulers of the emirates": "none"
+    },
+    "_coalition": "",
+    "_note": "Federal absolute monarchy with no parties. The appointees are appointed by the rulers, but loyalty is not stated, so they are none."
+  },
+  "Wallis and Futuna": {
+    "Territorial Assembly": {
+      "Locally elected members (non-partisan lists; breakdown not available)": "none"
+    },
+    "_coalition": "",
+    "_note": "Non-partisan lists with no breakdown and no ruling party in the input, so none."
+  }
+}

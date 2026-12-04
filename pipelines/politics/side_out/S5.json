@@ -1,0 +1,459 @@
+{
+ "United Kingdom": {
+  "House of Commons": {
+   "Labour Party": "gov",
+   "Conservative Party": "opp",
+   "Liberal Democrats": "opp",
+   "Reform UK": "opp",
+   "Scottish National Party": "opp",
+   "Democratic Unionist Party": "opp",
+   "Green Party of England and Wales": "opp",
+   "Independent Alliance": "none",
+   "Plaid Cymru": "opp",
+   "Social Democratic and Labour Party": "opp",
+   "Your Party": "opp",
+   "Alliance Party": "opp",
+   "Restore Britain": "opp",
+   "Traditional Unionist Voice": "opp",
+   "Ulster Unionist Party": "opp",
+   "Independents": "none",
+   "Sinn Féin (abstentionist)": "opp",
+   "Speaker": "none"
+  },
+  "House of Lords": {
+   "Labour": "gov",
+   "Conservative": "opp",
+   "Crossbench": "none",
+   "Liberal Democrats": "opp",
+   "Bishops (Lords Spiritual)": "none",
+   "Non-affiliated": "none",
+   "Democratic Unionist Party": "opp",
+   "Ulster Unionist Party": "opp",
+   "Green Party of England and Wales": "opp",
+   "Plaid Cymru": "opp",
+   "Independents": "none",
+   "Lord Speaker": "none"
+  },
+  "_coalition": "",
+  "_note": "Single-party Labour government under PM Andy Burnham."
+ },
+ "South Africa": {
+  "National Assembly": {
+   "African National Congress": "gov",
+   "Democratic Alliance": "gov",
+   "uMkhonto weSizwe": "opp",
+   "Economic Freedom Fighters": "opp",
+   "Inkatha Freedom Party": "gov",
+   "Patriotic Alliance": "gov",
+   "Freedom Front Plus": "gov",
+   "ActionSA": "opp",
+   "African Christian Democratic Party": "opp",
+   "United Democratic Movement": "gov",
+   "Rise Mzansi": "gov",
+   "Build One South Africa": "opp",
+   "African Transformation Movement": "opp",
+   "Al Jama-ah": "gov",
+   "National Coloured Congress": "opp",
+   "Pan Africanist Congress": "gov",
+   "United Africans Transformation": "opp",
+   "Good": "gov"
+  },
+  "National Council of Provinces": {
+   "African National Congress": "gov",
+   "Democratic Alliance": "gov",
+   "Economic Freedom Fighters": "opp",
+   "uMkhonto weSizwe": "opp",
+   "Freedom Front Plus": "gov",
+   "Inkatha Freedom Party": "gov",
+   "Patriotic Alliance": "gov",
+   "United Democratic Movement": "gov",
+   "ActionSA": "opp"
+  },
+  "_coalition": "GNU",
+  "_note": "Parties not named in the ruling field's GNU list (MK, EFF, ActionSA, ACDP, BOSA, ATM, NCC, UAT) are labelled opp by exclusion."
+ },
+ "Japan": {
+  "House of Representatives": {
+   "Liberal Democratic Party": "gov",
+   "Centrist Reform Alliance": "opp",
+   "Nippon Ishin no Kai (Japan Innovation Party)": "gov",
+   "Democratic Party for the People": "opp",
+   "Sanseitō": "opp",
+   "Team Mirai": "opp",
+   "Japanese Communist Party": "opp",
+   "Independents and others": "none"
+  },
+  "House of Councillors": {
+   "Liberal Democratic Party and independents group": "gov",
+   "Nippon Ishin no Kai": "gov",
+   "Constitutional Democratic Party and independents": "opp",
+   "Democratic Party for the People and Shin-Ryokufūkai": "opp",
+   "Kōmeitō": "opp",
+   "Sanseitō": "opp",
+   "Japanese Communist Party": "opp",
+   "Party of Life": "opp",
+   "Conservative Party of Japan": "none",
+   "Okinawa Whirlwind": "none",
+   "Team Mirai and independent": "opp",
+   "Social Democratic Party": "opp",
+   "Unaffiliated (incl. President and Vice President of the House)": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "LDP–Ishin",
+  "_note": "Takaichi cabinet is an LDP–Ishin coalition. Alignment of Conservative Party of Japan and Okinawa Whirlwind is not stated in the source, so they are none."
+ },
+ "Poland": {
+  "Sejm": {
+   "Civic Coalition": "gov",
+   "Law and Justice": "opp",
+   "Development Plus": "opp",
+   "Polish Coalition": "gov",
+   "The Left": "gov",
+   "Confederation": "opp",
+   "Poland 2050": "gov",
+   "Centre": "opp",
+   "Independents": "none",
+   "Razem": "opp",
+   "Direct Democracy": "opp",
+   "Confederation of the Polish Crown": "opp"
+  },
+  "Senate": {
+   "Civic Coalition": "gov",
+   "The Left": "gov",
+   "Third Way (TD)": "gov",
+   "NP–C caucus": "opp",
+   "Law and Justice": "opp",
+   "R+ caucus": "opp",
+   "Non-aligned": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "KO–PSL–PL2050–Lewica",
+  "_note": "Development Plus (Rozwój Plus) is Morawiecki's breakaway group from PiS and is outside the coalition, so opp. Third Way (TD) is the PSL and Poland 2050 Senate caucus, labelled gov."
+ },
+ "Denmark": {
+  "Folketing": {
+   "Social Democrats": "gov",
+   "Green Left": "gov",
+   "Moderates": "gov",
+   "Social Liberal Party": "gov",
+   "Red–Green Alliance": "opp",
+   "The Alternative": "opp",
+   "Social Democratic Party (Faroe Islands)": "none",
+   "Union Party (Faroe Islands)": "none",
+   "Inuit Ataqatigiit (Greenland)": "none",
+   "Naleraq (Greenland)": "none",
+   "Venstre": "opp",
+   "Danish People's Party": "opp",
+   "Liberal Alliance": "opp",
+   "Conservative People's Party": "opp",
+   "Denmark Democrats": "opp",
+   "Citizens' Party": "opp",
+   "Independents": "none"
+  },
+  "_coalition": "S–SF–M–RV",
+  "_note": "Frederiksen III coalition. Faroese and Greenlandic members have no formal link to the Danish cabinet, so they are none."
+ },
+ "Cameroon": {
+  "National Assembly": {
+   "Cameroon People's Democratic Movement": "gov",
+   "National Union for Democracy and Progress": "none",
+   "Social Democratic Front": "opp",
+   "Cameroonian Party for National Reconciliation": "none",
+   "Cameroonian Democratic Union": "none",
+   "Front for the Salvation of Cameroon": "none",
+   "Movement for the Defence of the Republic": "none",
+   "Union of Socialist Movements": "none",
+   "Vacant": "none"
+  },
+  "Senate": {
+   "Cameroon People's Democratic Movement": "gov",
+   "National Union for Democracy and Progress": "none",
+   "Cameroon National Salvation Front": "none",
+   "Social Democratic Front": "opp",
+   "Movement for the Defence of the Republic": "none",
+   "National Alliance for Democracy and Progress": "none",
+   "Union of Peoples of Cameroon": "none"
+  },
+  "_coalition": "",
+  "_note": "Ruling field names only CPDM. Alignments of the small parties could not be verified on Wikipedia, so they are none. SDF is opp."
+ },
+ "Iran": {
+  "Islamic Consultative Assembly (Majlis)": {
+   "Front of Islamic Revolution Stability": "none",
+   "Islamic Coalition Party": "none",
+   "PJPII (abbreviation as on Wikipedia)": "none",
+   "SPIR": "none",
+   "SDIR": "none",
+   "DJP": "none",
+   "YEKTA": "none",
+   "ISE": "none",
+   "IAPI": "none",
+   "ECP": "none",
+   "MDP": "none",
+   "UIIPP": "none",
+   "AFIL": "none",
+   "Independents (incl. unaffiliated principlists and reformists)": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "",
+  "_note": "Presidential system with no formal governing party. Pezeshkian has no party and Majlis factions are not formally in or out of the government, so every row is none."
+ },
+ "Lesotho": {
+  "National Assembly": {
+   "Revolution for Prosperity": "gov",
+   "Democratic Congress": "opp",
+   "All Basotho Convention": "opp",
+   "Basotho Action Party": "gov",
+   "Alliance of Democrats": "gov",
+   "Movement for Economic Change": "gov",
+   "Lesotho Congress for Democracy": "gov",
+   "Socialist Revolutionaries": "none",
+   "Basotho National Party": "none",
+   "Other single-seat parties (LPC, HOPE, PFD, BCM, MPS, NIP, UFC, BPP)": "none"
+  },
+  "Senate": {
+   "Principal Chiefs (hereditary)": "none",
+   "Nominated by the King on the PM's advice": "none"
+  },
+  "_coalition": "RFP–BAP–AD–MEC–LCD",
+  "_note": "Socialist Revolutionaries and Basotho National Party are not named in the ruling field, so they are none. Senate has no parties, so it is none throughout."
+ },
+ "Rwanda": {
+  "Chamber of Deputies": {
+   "Rwandan Patriotic Front": "gov",
+   "Centrist Democratic Party": "gov",
+   "Ideal Democratic Party": "gov",
+   "Party for Progress and Concord": "gov",
+   "Rwandan Socialist Party": "gov",
+   "Social Democratic Party": "gov",
+   "Liberal Party": "gov",
+   "Social Party Imberakuri": "opp",
+   "Democratic Green Party of Rwanda": "gov",
+   "Indirectly elected members (women, youth, disability reserved seats; party split not given)": "none"
+  },
+  "Senate": {
+   "Elected and appointed (non-partisan)": "none"
+  },
+  "_coalition": "RPF-led coalition",
+  "_note": "Permitted parties in the RPF-led coalition are labelled gov. Social Party Imberakuri is opp. Alignments of the smaller permitted parties were not checked against a live source."
+ },
+ "Ukraine": {
+  "Verkhovna Rada": {
+   "Servant of the People": "gov",
+   "Platform for Life and Peace": "opp",
+   "European Solidarity": "opp",
+   "Batkivshchyna": "opp",
+   "Holos": "opp",
+   "Dovira": "opp",
+   "For the Future": "opp",
+   "Restoration of Ukraine": "opp",
+   "Independents": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "",
+  "_note": "Single-party majority under martial law."
+ },
+ "Slovakia": {
+  "National Council": {
+   "Direction - Social Democracy": "gov",
+   "Voice - Social Democracy": "gov",
+   "Slovak National Party": "gov",
+   "Non-affiliated (government side)": "gov",
+   "Progressive Slovakia": "opp",
+   "S-ZL parliamentary group (abbreviation as given on Wikipedia)": "opp",
+   "Christian Democratic Movement": "opp",
+   "Freedom and Solidarity": "opp",
+   "Non-affiliated (opposition side)": "opp"
+  },
+  "_coalition": "Smer-SD–Hlas-SD–SNS",
+  "_note": "Non-affiliated members are labelled by the side the source gives them."
+ },
+ "Belarus": {
+  "House of Representatives": {
+   "Belaya Rus": "gov",
+   "Independents": "none",
+   "Republican Party of Labour and Justice": "opp",
+   "Communist Party of Belarus": "opp",
+   "Liberal Democratic Party of Belarus": "opp"
+  },
+  "Council of the Republic": {
+   "Belaya Rus": "gov",
+   "Communist Party of Belarus": "opp",
+   "Independents (incl. 8 presidential appointees)": "none"
+  },
+  "_coalition": "Belaya Rus (pro-presidential)",
+  "_note": "RPTS, KPB and LDPB are systemic opposition parties that generally back the presidency, so their label is uncertain. Independents are non-partisan, so none."
+ },
+ "China": {
+  "National People's Congress": {
+   "Chinese Communist Party, China Zhi Gong Party and independents (not broken out in source)": "gov",
+   "Chinese Peasants' and Workers' Democratic Party": "gov",
+   "Jiusan Society": "gov",
+   "China Democratic League": "gov",
+   "China Association for Promoting Democracy": "gov",
+   "China National Democratic Construction Association": "gov",
+   "Revolutionary Committee of the Chinese Kuomintang": "gov",
+   "Taiwan Democratic Self-Government League": "gov"
+  },
+  "_coalition": "CCP-led united front",
+  "_note": "Eight minor parties are labelled gov under the CCP-led united front."
+ },
+ "Moldova": {
+  "Parliament of Moldova": {
+   "Party of Action and Solidarity": "gov",
+   "Party of Socialists of the Republic of Moldova": "opp",
+   "Party of Communists of the Republic of Moldova": "opp",
+   "Alternative Bloc": "opp",
+   "Our Party": "opp",
+   "Democracy at Home Party": "opp",
+   "Unaffiliated": "none"
+  },
+  "_coalition": "",
+  "_note": "Single-party PAS majority under the Tofan cabinet."
+ },
+ "Uzbekistan": {
+  "Legislative Chamber": {
+   "Liberal Democratic Party": "gov",
+   "Milliy Tiklanish (National Revival)": "gov",
+   "Adolat Social Democratic Party": "gov",
+   "People's Democratic Party": "gov",
+   "Ecological Party": "gov"
+  },
+  "Senate": {
+   "Senators elected by regional councils (84)": "none",
+   "Senators appointed by the President (16)": "gov"
+  },
+  "_coalition": "UzLiDeP-led pro-presidential bloc",
+  "_note": "Dominant-party state: the five parties are treated as permitted members of the pro-presidential bloc. Presidential appointees are labelled gov; elected senators are nonpartisan and none."
+ },
+ "Mongolia": {
+  "State Great Khural": {
+   "Mongolian People's Party": "gov",
+   "Democratic Party": "opp",
+   "HUN Party": "gov",
+   "National Coalition": "gov",
+   "Civil Will–Green Party": "opp",
+   "Independent": "none"
+  },
+  "_coalition": "MPP–HUN–National Coalition",
+  "_note": "Civil Will–Green Party is not among the listed coalition partners, so opp."
+ },
+ "Barbados": {
+  "House of Assembly": {
+   "Barbados Labour Party": "gov"
+  },
+  "Senate": {
+   "Barbados Labour Party": "gov",
+   "Independents": "none",
+   "Democratic Labour Party": "opp",
+   "Friends of Democracy": "none"
+  },
+  "_coalition": "",
+  "_note": "Single-party BLP government under PM Mia Mottley. Friends of Democracy alignment is not stated, so none."
+ },
+ "Bulgaria": {
+  "National Assembly": {
+   "Progressive Bulgaria": "gov",
+   "GERB–SDS": "opp",
+   "We Continue the Change – Democratic Bulgaria": "opp",
+   "Movement for Rights and Freedoms": "opp",
+   "Revival": "opp"
+  },
+  "_coalition": "",
+  "_note": "Single-party majority government under PM Rumen Radev."
+ },
+ "Greenland": {
+  "Inatsisartut": {
+   "Democrats": "gov",
+   "Naleraq": "opp",
+   "Inuit Ataqatigiit": "gov",
+   "Siumut": "opp",
+   "Atassut": "gov"
+  },
+  "_coalition": "Democrats–Inuit Ataqatigiit–Atassut",
+  "_note": "Siumut is not named in the ruling coalition, so opp."
+ },
+ "Timor-Leste": {
+  "National Parliament": {
+   "National Congress for Timorese Reconstruction": "gov",
+   "Fretilin": "opp",
+   "Democratic Party": "gov",
+   "KHUNTO": "opp",
+   "People's Liberation Party": "none"
+  },
+  "_coalition": "CNRT–PD (Alliance for Change and Progress)",
+  "_note": "PLP is not named in the ruling field, so none."
+ },
+ "São Tomé and Príncipe": {
+  "National Assembly": {
+   "Movement for the Liberation of São Tomé and Príncipe–Social Democratic Party": "opp",
+   "Independent Democratic Action": "gov",
+   "Independent Citizens' Movement–Socialist Party/National Unity Party": "support",
+   "Basta Movement": "none"
+  },
+  "_coalition": "ADI–MCI-PS/PUN parliamentary agreement",
+  "_note": "Ramos government rests on a parliamentary agreement with MCI-PS/PUN, labelled support. Basta alignment is not stated, so none."
+ },
+ "Benin": {
+  "National Assembly": {
+   "Progressive Union Renewal": "gov",
+   "Republican Bloc": "gov"
+  },
+  "Senate": {
+   "Appointed by the President (14) and statutory members (11)": "gov"
+  },
+  "_coalition": "UPR–Republican Bloc",
+  "_note": "Presidential system. The Senate row mixes 14 presidential appointees with 11 statutory members, and is labelled gov as a presidential-appointee bloc."
+ },
+ "Comoros": {
+  "Assembly of the Union": {
+   "Convention for the Renewal of the Comoros": "gov",
+   "Party for the Reform of Institutions": "none",
+   "Independents": "none"
+  },
+  "_coalition": "",
+  "_note": "PARI alignment is not stated in the ruling field, so none."
+ },
+ "Kiribati": {
+  "House of Assembly (Maneaba ni Maungatabu)": {
+   "Tobwaan Kiribati Party": "gov",
+   "Boutokaan Kiribati Moa": "none",
+   "Independents": "none"
+  },
+  "_coalition": "",
+  "_note": "Boutokaan Kiribati Moa alignment is not stated in the source, so none."
+ },
+ "Guam": {
+  "Legislature of Guam": {
+   "Republican Party of Guam": "opp",
+   "Democratic Party of Guam": "gov"
+  },
+  "_coalition": "",
+  "_note": "Caretaker period: the outgoing Democratic administration (Gov. Lou Leon Guerrero) is in office, so Democrats are labelled gov. Republican Vicente 'Tony' Ada takes office 4 Jan 2027, and the labels will change then."
+ },
+ "Palau": {
+  "House of Delegates": {
+   "Non-partisan members": "none"
+  },
+  "Senate": {
+   "Non-partisan members": "none"
+  },
+  "_coalition": "",
+  "_note": "No political parties; all members are nonpartisan, so none."
+ },
+ "Vietnam": {
+  "National Assembly": {
+   "Communist Party of Vietnam": "gov",
+   "Independents (non-party)": "none"
+  },
+  "_coalition": "",
+  "_note": "Sole legal party. Non-party independents are none."
+ },
+ "Western Sahara": {
+  "Sahrawi National Council (SADR parliament in exile)": {
+   "Polisario Front (Popular Front for the Liberation of Saguia el-Hamra and Río de Oro)": "gov"
+  },
+  "_coalition": "",
+  "_note": "Contested: no single government. Polisario leads the SADR government in exile and is labelled gov for this chamber. Morocco administers about 80% of the territory and is not represented in this chamber."
+ }
+}

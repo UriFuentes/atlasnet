@@ -1,0 +1,461 @@
+{
+ "Morocco": {
+  "House of Representatives": {
+   "Authenticity and Modernity Party": "gov",
+   "National Rally of Independents": "opp",
+   "Istiqlal Party": "gov",
+   "Justice and Development Party": "opp",
+   "Popular Movement": "opp",
+   "Socialist Union of Popular Forces": "gov",
+   "Party of Progress and Socialism": "gov",
+   "Constitutional Union": "opp",
+   "Democratic and Social Movement": "opp",
+   "Left Alliance": "opp",
+   "Front of Democratic Forces": "opp",
+   "Party of Equity": "opp",
+   "Party of New Democrats": "opp",
+   "Party of Unity and Democracy": "opp"
+  },
+  "House of Councillors": {
+   "Authenticity and Modernity Party": "gov",
+   "Istiqlal Party": "gov",
+   "Socialist Union of Popular Forces": "gov",
+   "General Union of Moroccan Workers": "none",
+   "Constitutional Union": "opp",
+   "Democratic and Social Movement": "opp",
+   "Democratic Labour Federation": "none",
+   "National Rally of Independents": "opp",
+   "Popular Movement": "opp",
+   "General Confederation of Moroccan Enterprises": "none",
+   "Moroccan Labour Union": "none",
+   "Justice and Development Party": "opp",
+   "Democratic Confederation of Labour": "none",
+   "National Union of Moroccan Workers": "none",
+   "Party of Renaissance and Virtue": "opp",
+   "Al Amal": "none",
+   "Independent": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "PAM–Istiqlal–USFP–PPS",
+  "_note": "Four-party coalition announced 12 Oct 2026 per Wikipedia (Fatima Ezzahra El Mansouri cabinet). Parties outside it labelled opp, with no formal support deal found. House of Councillors union/employer electoral seats have no party alignment and are labelled none."
+ },
+ "Chile": {
+  "Chamber of Deputies": {
+   "Republican Party": "gov",
+   "Independent Democratic Union": "gov",
+   "National Renewal, Evópoli and independents": "gov",
+   "Independents (no parliamentary group)": "none",
+   "National Libertarian Party": "none",
+   "Party of the People": "none",
+   "Broad Front": "opp",
+   "Socialist, Liberal and independents": "opp",
+   "Communist Party and independents": "opp",
+   "Party for Democracy and independents": "opp",
+   "Christian Democrats, Social Green Regionalist Federation and independents": "opp"
+  },
+  "Senate": {
+   "National Renewal": "gov",
+   "Socialist Party": "opp",
+   "Republican Party": "gov",
+   "Independent Democratic Union": "gov",
+   "Party for Democracy": "opp",
+   "Christian Democratic Party": "opp",
+   "Social Green Regionalist Federation": "opp",
+   "Communist Party": "opp",
+   "Democrats": "none",
+   "Evópoli": "gov",
+   "Broad Front": "opp",
+   "Independents (no pact)": "none",
+   "Liberal Party": "opp",
+   "National Libertarian Party": "none",
+   "Social Christian Party": "none"
+  },
+  "_coalition": "Kast government (REP, UDI, RN/Evópoli)",
+  "_note": "Kast government per ruling field. Alignment of PNL, PDG, Demócratas, PSC not verified, so none."
+ },
+ "Italy": {
+  "Chamber of Deputies": {
+   "Brothers of Italy": "gov",
+   "Democratic Party–IDP": "opp",
+   "League": "gov",
+   "Forza Italia–EPP": "gov",
+   "Five Star Movement": "opp",
+   "Greens and Left Alliance": "opp",
+   "Action–Popular Ecologist Rights–Renew (AZ-PER-RE)": "opp",
+   "Noi Moderati–MAIE–Centro Popolare": "gov",
+   "Italia Viva–Il Centro–Renew Europe": "opp",
+   "Mixed group (government-supporting)": "support",
+   "Mixed group (opposition)": "opp",
+   "Vacant": "none"
+  },
+  "Senate of the Republic": {
+   "Brothers of Italy": "gov",
+   "Democratic Party–IDP": "opp",
+   "League–Sardinian Action Party": "gov",
+   "Five Star Movement": "opp",
+   "Forza Italia–Berlusconi Presidente–EPP": "gov",
+   "Italia Viva–Azione/Renew Europe": "opp",
+   "Noi Moderati–UDC–CI–NcI–Alt (government-supporting)": "gov",
+   "For the Autonomies (SVP–PATT, Campobase)": "none",
+   "Mixed group": "none"
+  },
+  "_coalition": "Centre-right coalition (FdI–Lega–FI–NM)",
+  "_note": "Meloni government per Wikipedia. For the Autonomies (Senate) has no confirmed cabinet or formal support link, so none. Mixed group (Senate) is unaffiliated, so none."
+ },
+ "Myanmar": {
+  "House of Representatives (Pyithu Hluttaw)": {
+   "Union Solidarity and Development Party": "gov",
+   "Shan Nationalities Democratic Party": "gov",
+   "Pa-O National Organisation": "gov",
+   "Mon Unity Party": "gov",
+   "National Unity Party": "gov",
+   "Naga National Party": "gov",
+   "Other single-seat parties (DNDP, KNDP, INLP, KSPP, SSP, RNP)": "none",
+   "Independent": "none",
+   "Military appointees (Tatmadaw)": "gov",
+   "Vacant (cancelled constituencies)": "none"
+  },
+  "House of Nationalities (Amyotha Hluttaw)": {
+   "Union Solidarity and Development Party": "gov",
+   "National Unity Party": "gov",
+   "People's Party": "gov",
+   "Mon Unity Party": "gov",
+   "Karen National Democratic Party": "gov",
+   "Arakan Front Party": "gov",
+   "Zomi National Party": "gov",
+   "Pa-O National Organisation": "gov",
+   "Other single-seat parties (12 parties)": "none",
+   "Military appointees (Tatmadaw)": "gov",
+   "Vacant (cancelled constituencies)": "none"
+  },
+  "_coalition": "USDP with permitted, military-aligned parties",
+  "_note": "Military-dominated system. Permitted parties are labelled gov as allies of the USDP-led government. Alignment of the minor parties is not verified in the source. Tatmadaw appointees are labelled gov as appointed by the ruling military. Others and Independent are none."
+ },
+ "Namibia": {
+  "National Assembly": {
+   "South West Africa People's Organisation": "gov",
+   "Independent Patriots for Change": "opp",
+   "Affirmative Repositioning": "opp",
+   "Popular Democratic Movement": "opp",
+   "Landless People's Movement": "opp",
+   "United Democratic Front": "opp",
+   "Namibian Economic Freedom Fighters": "opp",
+   "South West Africa National Union": "opp",
+   "Republican Party": "opp",
+   "National Unity Democratic Organisation": "opp",
+   "All People's Party": "opp",
+   "National Democratic Party": "opp",
+   "Body of Christ Party": "opp",
+   "Appointed by the President (non-voting)": "none"
+  },
+  "National Council": {
+   "South West Africa People's Organisation": "gov",
+   "Popular Democratic Movement": "opp",
+   "United Democratic Front": "opp"
+  },
+  "_coalition": "",
+  "_note": "SWAPO is the ruling party and the President is from SWAPO. Presidential appointees (non-voting) have no stated loyalty or party, so none."
+ },
+ "Mauritania": {
+  "National Assembly": {
+   "El Insaf": "gov",
+   "Tewassoul": "opp",
+   "Union for Democracy and Progress": "opp",
+   "Alliance for Justice and Democracy / Movement for Renewal": "opp",
+   "National Democratic Alliance": "none",
+   "El Islah": "opp",
+   "El Karama": "opp",
+   "Sawab–RAG": "opp",
+   "Nida El Watan": "opp",
+   "Hope Mauritania": "opp",
+   "HATEM": "none",
+   "HIWAR": "none",
+   "El Vadila": "none",
+   "People's Forces (FRUD)": "none",
+   "State of Justice": "none",
+   "Independents": "none"
+  },
+  "_coalition": "El Insaf",
+  "_note": "El Insaf is the ruling party per the ruling field. Alignment of smaller groups (AND, HATEM, HIWAR, El Vadila, FRUD, State of Justice) was not verified, so none."
+ },
+ "Canada": {
+  "House of Commons": {
+   "Liberal Party of Canada": "gov",
+   "Conservative Party of Canada": "opp",
+   "Bloc Québécois": "opp",
+   "New Democratic Party": "opp",
+   "Green Party of Canada": "opp",
+   "Vacant": "none"
+  },
+  "Senate": {
+   "Independent Senators Group": "none",
+   "Progressive Senate Group": "none",
+   "Canadian Senators Group": "none",
+   "Conservative Party caucus": "opp",
+   "Government Representative's Office": "gov",
+   "Non-affiliated": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "",
+  "_note": "Liberal government with no formal coalition partner in the data. Senate groups are non-partisan caucuses, so none, except the Conservative caucus (opp) and the Government Representative's Office (gov)."
+ },
+ "Slovenia": {
+  "National Assembly": {
+   "Freedom Movement": "opp",
+   "Slovenian Democratic Party": "gov",
+   "NSi, SLS and FOKUS (joint list)": "gov",
+   "Social Democrats": "opp",
+   "Democrats (Demokrati)": "gov",
+   "Levica and Vesna": "opp",
+   "Resni.ca": "support",
+   "Italian and Hungarian national minorities": "none"
+  },
+  "National Council": {
+   "Local interests": "none",
+   "Non-commercial activities": "none",
+   "Employers": "none",
+   "Employees": "none",
+   "Farmers, crafts, trades and independent professions": "none"
+  },
+  "_coalition": "SDS–Demokrati–NSi/SLS/FOKUS",
+  "_note": "Resni.ca supports externally per ruling field. National Council seats are functional and non-party, so none."
+ },
+ "Lithuania": {
+  "Seimas": {
+   "Social Democratic Party of Lithuania": "gov",
+   "Homeland Union – Lithuanian Christian Democrats": "opp",
+   "Dawn of Nemunas": "opp",
+   "Union of Democrats 'For Lithuania'": "gov",
+   "Liberals' Movement": "opp",
+   "Farmers and Greens Union": "gov",
+   "Electoral Action of Poles in Lithuania – Christian Families Alliance": "gov",
+   "National Alliance": "opp",
+   "People and Justice Union": "opp",
+   "Independents": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "LSDP–DSVL–LVŽS–LLRA-KŠS",
+  "_note": "Coalition per ruling field. Christian Families part of LLRA-KŠS is taken as the coalition's Christian Families partner."
+ },
+ "Puerto Rico": {
+  "Senate": {
+   "New Progressive Party": "gov",
+   "Popular Democratic Party": "opp",
+   "Puerto Rican Independence Party": "opp",
+   "Proyecto Dignidad": "opp",
+   "Independent (write-in, Eliezer Molina)": "none"
+  },
+  "House of Representatives": {
+   "New Progressive Party": "gov",
+   "Popular Democratic Party": "opp",
+   "Puerto Rican Independence Party": "opp",
+   "Proyecto Dignidad": "opp",
+   "Independent": "none"
+  },
+  "_coalition": "",
+  "_note": "PNP is the governing party under Governor Jenniffer González Colón."
+ },
+ "Montenegro": {
+  "Parliament of Montenegro": {
+   "Europe Now!": "gov",
+   "Together! (DPS–SD–LP–UDSh)": "opp",
+   "For the Future of Montenegro (NSD–DNP–RP)": "gov",
+   "Aleksa and Dritan – Count Bravely! (Democrats–URA)": "gov",
+   "Bosniak Party": "gov",
+   "SNP–DEMOS": "none",
+   "Albanian Forum": "gov",
+   "Albanian Alliance": "gov",
+   "Croatian Civic Initiative": "gov"
+  },
+  "_coalition": "Europe Now!-led coalition (ZBCG, Democrats–URA, minority parties)",
+  "_note": "Spajić government per ruling field. Minority parties are labelled gov as coalition members per the ruling field. SNP–DEMOS alignment is not verified, so none."
+ },
+ "Uruguay": {
+  "Chamber of Representatives": {
+   "Broad Front": "gov",
+   "National Party": "opp",
+   "Colorado Party": "opp",
+   "Sovereign Identity": "opp",
+   "Open Cabildo": "opp",
+   "Independent Party": "opp"
+  },
+  "Senate": {
+   "Broad Front (16 senators + Vice President presiding)": "gov",
+   "National Party": "opp",
+   "Colorado Party": "opp"
+  },
+  "_coalition": "Frente Amplio (single party)",
+  "_note": "Broad Front holds the presidency per ruling field."
+ },
+ "Faroe Islands": {
+  "Løgting": {
+   "People's Party": "gov",
+   "Union Party": "gov",
+   "Social Democratic Party": "gov",
+   "Republic": "opp",
+   "Progress": "opp",
+   "Centre Party": "opp",
+   "Sjálvstýri": "none"
+  },
+  "_coalition": "People's Party–Union Party–Social Democratic Party",
+  "_note": "Coalition per ruling field. Sjálvstýri is labelled none as its alignment is not stated."
+ },
+ "Kyrgyzstan": {
+  "Supreme Council (Jogorku Kenesh)": {
+   "Yntymak Mekenchil group": "gov",
+   "Eldik group": "gov",
+   "El Umutu–Ata Zhurt group": "gov",
+   "Ala-Too group": "gov",
+   "Ishenim group (formerly Adilet Kyrgyzstan)": "none",
+   "Non-attached": "none",
+   "Vacant (annulled 13th district)": "none"
+  },
+  "_coalition": "",
+  "_note": "No ruling party; the four pro-presidential groups are labelled gov per the ruling field. Ishenim alignment is not stated, so none."
+ },
+ "Sint Maarten": {
+  "Parliament of Sint Maarten": {
+   "National Alliance": "opp",
+   "Unified Resilient St. Maarten Movement": "gov",
+   "Democratic Party": "gov",
+   "United People's Party": "opp",
+   "Party for Progress": "gov",
+   "Soualiga Action Movement": "gov",
+   "Nation Opportunity Wealth (N.O.W.)": "opp"
+  },
+  "_coalition": "URSM–DP–PFP–SAM",
+  "_note": "Coalition per ruling field."
+ },
+ "Gambia": {
+  "National Assembly": {
+   "National People's Party": "gov",
+   "National Reconciliation Party": "none",
+   "Alliance for Patriotic Reorientation and Construction": "opp",
+   "United Democratic Party": "opp",
+   "Independents": "none",
+   "People's Democratic Organisation for Independence and Socialism": "opp"
+  },
+  "_coalition": "",
+  "_note": "NPP is the ruling party per the ruling field. NRP alignment was not verified, so none."
+ },
+ "Venezuela": {
+  "National Assembly": {
+   "Great Patriotic Pole (PSUV-led)": "gov",
+   "Democratic Alliance": "opp",
+   "UNT–UNICA": "none",
+   "Neighborhood Force": "none",
+   "Pencil Alliance": "none",
+   "Indigenous representatives": "none"
+  },
+  "_coalition": "Great Patriotic Pole (PSUV-led)",
+  "_note": "Acting presidency under Delcy Rodríguez. Alignment of UNT–UNICA, Neighborhood Force, Pencil Alliance and Indigenous representatives was not verified, so none."
+ },
+ "Eswatini": {
+  "House of Assembly": {
+   "Elected members (non-partisan)": "none",
+   "Appointed by the King": "gov",
+   "Attorney General (ex officio)": "gov"
+  },
+  "Senate": {
+   "Appointed by the King": "gov",
+   "Elected by the House of Assembly": "none"
+  },
+  "_coalition": "",
+  "_note": "Non-party system under King Mswati III. King-appointed members are labelled gov as appointed by the ruler. The Attorney General is labelled gov as a government officer, which is an inference."
+ },
+ "Pitcairn Is.": {
+  "Island Council": {
+   "Mayor and Chairman (ex officio)": "none",
+   "Elected councillors": "none",
+   "Co-opted member": "none",
+   "Appointed by the Governor (incl. Island Secretary)": "none",
+   "Non-resident Commissioner": "none"
+  },
+  "_coalition": "",
+  "_note": "Nonpartisan council with no ruling party. Appointees are not stated to be loyal to the ruler, so none."
+ },
+ "Ethiopia": {
+  "House of Peoples' Representatives": {
+   "Prosperity Party": "gov",
+   "Opposition parties and independents": "opp",
+   "Vacant / elections not held or pending rerun": "none"
+  },
+  "House of Federation": {
+   "Indirectly selected by state councils (not itemised)": "none"
+  },
+  "_coalition": "Prosperity Party",
+  "_note": "Prosperity Party is the ruling party. House of Federation members are not itemised by party."
+ },
+ "Montserrat": {
+  "Legislative Assembly": {
+   "United Alliance": "gov",
+   "People's Democratic Movement": "opp",
+   "Movement for Change and Prosperity": "opp",
+   "Ex officio members (Attorney General, Financial Secretary)": "none"
+  },
+  "_coalition": "United Alliance",
+  "_note": "United Alliance is the governing party per the ruling field. Ex officio members have no party, so none."
+ },
+ "American Samoa": {
+  "Senate": {
+   "Non-partisan": "none"
+  },
+  "House of Representatives": {
+   "Non-partisan": "none",
+   "Swains Island delegate": "none"
+  },
+  "_coalition": "",
+  "_note": "Non-partisan legislature with no parties, so none throughout."
+ },
+ "Bhutan": {
+  "National Council": {
+   "Non-partisan (20 elected, 5 appointed by the King)": "none"
+  },
+  "National Assembly": {
+   "People's Democratic Party": "gov",
+   "Bhutan Tendrel Party": "opp"
+  },
+  "_coalition": "PDP",
+  "_note": "PDP is the ruling party per the ruling field. Bhutan Tendrel Party labelled opp as the non-government party in the National Assembly."
+ },
+ "Guernsey": {
+  "States of Deliberation": {
+   "Independents (non-party Deputies)": "none",
+   "Forward Guernsey": "none",
+   "Alderney Representatives": "none"
+  },
+  "_coalition": "",
+  "_note": "Consensus committee system with no parties in government. Independents and the other blocs cannot be placed as government or opposition, so none."
+ },
+ "St-Martin": {
+  "Territorial Council": {
+   "RSM - Alternative (majority list)": "gov",
+   "UD (opposition list; full name not verified)": "opp",
+   "Generation Hope": "none"
+  },
+  "_coalition": "RSM-Alternative",
+  "_note": "RSM-Alternative is the majority list per the ruling field. Generation Hope alignment is not verified, so none."
+ },
+ "Tonga": {
+  "Legislative Assembly": {
+   "People's Representatives (all independents)": "gov",
+   "Nobles' Representatives": "gov"
+  },
+  "_coalition": "Non-party government (independents and nobles)",
+  "_note": "Non-party government per the ruling field, which includes independents and nobles. Labelled gov on that basis. Cabinet membership of individual members was not verified."
+ },
+ "Mali": {
+  "National Transitional Council": {
+   "Appointed (non-partisan)": "gov"
+  },
+  "_coalition": "",
+  "_note": "Military junta. Members are appointed by the junta, so labelled gov."
+ },
+ "Qatar": {
+  "Consultative Assembly (Shura Council)": {
+   "Appointed by the Emir (non-partisan)": "gov"
+  },
+  "_coalition": "",
+  "_note": "Absolute monarchy. Members are appointed by the Emir, so labelled gov."
+ }
+}

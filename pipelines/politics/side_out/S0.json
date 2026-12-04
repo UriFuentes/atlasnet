@@ -1,0 +1,449 @@
+{
+  "India": {
+    "_coalition": "National Democratic Alliance (NDA)",
+    "_note": "Lok Sabha: NDA allies labelled gov; Rajya Sabha 'Nationalist Congress Party' (no suffix) treated as the Ajit Pawar NDA faction, unverified. AIADMK (Rajya Sabha) left as none because its current NDA status was not verified. Parties with unclear alignment (AD(WPD), Kerala Congress, UPPL, ZPM, PMK, RLM, BSP, DMDK) left as none.",
+    "Lok Sabha": {
+      "Bharatiya Janata Party": "gov",
+      "Indian National Congress": "opp",
+      "Samajwadi Party": "opp",
+      "NCPI (abbreviation as given on Wikipedia, not expanded; NDA member)": "gov",
+      "Dravida Munnetra Kazhagam": "opp",
+      "Telugu Desam Party": "gov",
+      "Shiv Sena": "gov",
+      "Janata Dal (United)": "gov",
+      "All India Trinamool Congress": "opp",
+      "Nationalist Congress Party - Sharadchandra Pawar": "opp",
+      "Lok Janshakti Party (Ram Vilas)": "gov",
+      "Communist Party of India (Marxist)": "opp",
+      "Rashtriya Janata Dal": "opp",
+      "YSR Congress Party": "opp",
+      "Aam Aadmi Party": "opp",
+      "Indian Union Muslim League": "opp",
+      "Shiv Sena (UBT)": "opp",
+      "Jharkhand Mukti Morcha": "opp",
+      "Janata Dal (Secular)": "gov",
+      "Jana Sena Party": "gov",
+      "Rashtriya Lok Dal": "gov",
+      "Communist Party of India": "opp",
+      "Communist Party of India (Marxist-Leninist) Liberation": "opp",
+      "Jammu & Kashmir National Conference": "opp",
+      "Viduthalai Chiruthaigal Katchi": "opp",
+      "AD(WPD) (abbreviation as given on Wikipedia, not expanded)": "none",
+      "Apna Dal (Soneylal)": "gov",
+      "Asom Gana Parishad": "gov",
+      "AJSU Party": "gov",
+      "Hindustani Awam Morcha (Secular)": "gov",
+      "Nationalist Congress Party (Ajit Pawar faction)": "gov",
+      "Sikkim Krantikari Morcha": "gov",
+      "Bharat Adivasi Party": "opp",
+      "Kerala Congress": "none",
+      "Marumalarchi Dravida Munnetra Kazhagam": "opp",
+      "Rashtriya Loktantrik Party": "opp",
+      "Revolutionary Socialist Party": "opp",
+      "All India Majlis-e-Ittehadul Muslimeen": "opp",
+      "Azad Samaj Party (Kanshi Ram)": "opp",
+      "Jammu and Kashmir Awami Ittihad Party": "opp",
+      "Shiromani Akali Dal": "opp",
+      "United People's Party Liberal": "none",
+      "Zoram People's Movement": "none",
+      "Independents": "none",
+      "Vacant": "none"
+    },
+    "Rajya Sabha": {
+      "Bharatiya Janata Party": "gov",
+      "Indian National Congress": "opp",
+      "All India Trinamool Congress": "opp",
+      "Dravida Munnetra Kazhagam": "opp",
+      "Biju Janata Dal": "opp",
+      "All India Anna Dravida Munnetra Kazhagam": "none",
+      "Janata Dal (United)": "gov",
+      "Nationalist Congress Party": "gov",
+      "Telugu Desam Party": "gov",
+      "Samajwadi Party": "opp",
+      "YSR Congress Party": "opp",
+      "Communist Party of India (Marxist)": "opp",
+      "Jammu & Kashmir National Conference": "opp",
+      "Jharkhand Mukti Morcha": "opp",
+      "Rashtriya Janata Dal": "opp",
+      "Aam Aadmi Party": "opp",
+      "Bharat Rashtra Samithi": "opp",
+      "Shiv Sena": "gov",
+      "Communist Party of India": "opp",
+      "Indian Union Muslim League": "opp",
+      "United People's Party Liberal": "none",
+      "Asom Gana Parishad": "gov",
+      "Jana Sena Party": "gov",
+      "National People's Party": "gov",
+      "Pattali Makkal Katchi": "none",
+      "Rashtriya Lok Dal": "gov",
+      "Rashtriya Lok Morcha": "none",
+      "Republican Party of India (Athawale)": "gov",
+      "Kerala Congress (M)": "opp",
+      "Nationalist Congress Party - Sharadchandra Pawar": "opp",
+      "Shiv Sena (UBT)": "opp",
+      "Bahujan Samaj Party": "none",
+      "Desiya Murpokku Dravida Kazhagam": "none",
+      "Makkal Needhi Maiam": "opp",
+      "Zoram People's Movement": "none",
+      "Independents": "none",
+      "Nominated": "none",
+      "Vacant": "none"
+    }
+  },
+  "Lebanon": {
+    "_coalition": "Salam cabinet",
+    "_note": "Gov labels for the blocs with ministers in the Salam cabinet (formed 8 Feb 2025), checked against the cabinet article: Lebanese Forces (4 of 24), Democratic Gathering/PSP (2), Kataeb (1), Amal (2), Hezbollah (2), plus the government-aligned independents. Strong Lebanon (FPM) shows no cabinet seats in that article and its alignment was not verified, so none. Blocs not checked against the cabinet list are none. Cabinet ministers are mostly independent technocrats.",
+    "Parliament (Assembly of Representatives)": {
+      "Strong Republic (Lebanese Forces)": "gov",
+      "Loyalty to the Resistance (Hezbollah)": "gov",
+      "Development and Liberation (Amal)": "gov",
+      "Democratic Gathering": "gov",
+      "Kataeb": "gov",
+      "Armenian Revolutionary Federation": "none",
+      "Forces of Change": "none",
+      "National Moderation": "none",
+      "National Compatibility": "none",
+      "Independent Consultative Gathering": "none",
+      "Independent National Bloc": "none",
+      "Human Homeland Project": "none",
+      "Renewal": "none",
+      "Change Alliance Bloc": "none",
+      "Popular Nasserist Organization": "none",
+      "Independents (aligned with government)": "gov",
+      "Strong Lebanon (Free Patriotic Movement)": "none",
+      "ReLebanon": "none",
+      "Islamic Group": "none",
+      "Independents (opposition)": "opp",
+      "Vacant": "none"
+    }
+  },
+  "Australia": {
+    "_coalition": "",
+    "_note": "Single-party Labor government. Crossbench and minor parties are judgement calls: Greens and Katter's Australian Party labelled opp (not in government, not a formal supply partner); Centre Alliance, Community Strong, Jacqui Lambie Network, United Australia Party, Australia's Voice left as none.",
+    "House of Representatives": {
+      "Australian Labor Party": "gov",
+      "Liberal Party of Australia": "opp",
+      "National Party of Australia": "opp",
+      "Pauline Hanson's One Nation": "opp",
+      "Community Strong": "none",
+      "Australian Greens": "opp",
+      "Katter's Australian Party": "opp",
+      "Centre Alliance": "none",
+      "Independents": "none"
+    },
+    "Senate": {
+      "Australian Labor Party": "gov",
+      "Liberal Party of Australia": "opp",
+      "National Party of Australia": "opp",
+      "Australian Greens": "opp",
+      "Pauline Hanson's One Nation": "opp",
+      "Jacqui Lambie Network": "none",
+      "United Australia Party": "none",
+      "Australia's Voice": "none",
+      "Independents": "none"
+    }
+  },
+  "Turkey": {
+    "_coalition": "People's Alliance (AKP-MHP)",
+    "_note": "Presidential system: government = the president's party (AKP) and its formal ally MHP. 'New Party (Yeni Parti)' (91 seats) and the smaller parties not verified, so none. Other parties labelled opp are the non-allied opposition blocs.",
+    "Grand National Assembly": {
+      "Justice and Development Party": "gov",
+      "New Party (Yeni Parti)": "none",
+      "Peoples' Equality and Democracy Party": "opp",
+      "Nationalist Movement Party": "gov",
+      "Republican People's Party": "opp",
+      "Good Party": "opp",
+      "New Path Party group": "opp",
+      "Independents": "none",
+      "Free Cause Party": "none",
+      "New Welfare Party": "opp",
+      "Workers' Party of Turkey": "opp",
+      "Democratic Regions Party": "opp",
+      "Labour Party": "opp",
+      "Felicity Party": "opp",
+      "Democratic Left Party": "opp",
+      "Democrat Party": "none",
+      "Vacant": "none"
+    }
+  },
+  "Jordan": {
+    "_coalition": "",
+    "_note": "Non-partisan government appointed by the King, with no party holding cabinet posts per the ruling field. Only the Islamic Action Front is labelled opp. The other blocs' alignment with the cabinet was not verified, so none. The Senate (House of Notables) is appointed by the King with no party and the source does not say loyal, so none.",
+    "House of Representatives": {
+      "Islamic Action Front": "opp",
+      "National Charter Party": "none",
+      "Eradah Party (Irada and National Change)": "none",
+      "Progress Party (Taqaddum)": "none",
+      "National Islamic Party": "none",
+      "National Union Movement": "none",
+      "Azem Party": "none",
+      "Blessed Land Party": "none",
+      "Labour Party": "none",
+      "Namaa–Labour": "none",
+      "Civil Democratic Party": "none",
+      "Youth Party": "none",
+      "Local lists / non-party": "none"
+    },
+    "Senate (House of Notables)": {
+      "Appointed by the King (non-partisan)": "none"
+    }
+  },
+  "Chad": {
+    "_coalition": "",
+    "_note": "Dominant-party system; only the MPS is labelled gov. Small parties' alignment with the government was not verified, so none. The Senate's 'Others / opposition' bloc is opp per its own label.",
+    "National Assembly": {
+      "Patriotic Salvation Movement": "gov",
+      "National Rally of Chadian Democrats": "none",
+      "Rally for Democracy and Progress": "none",
+      "National Union for Democracy and Renewal": "none",
+      "Party for Liberty and Development": "none",
+      "Union for Renewal and Democracy": "none",
+      "UDT": "none",
+      "VIVA": "none",
+      "CNDS": "none",
+      "Others": "none"
+    },
+    "Senate": {
+      "Patriotic Salvation Movement": "gov",
+      "Others / opposition": "opp"
+    }
+  },
+  "Bolivia": {
+    "_coalition": "",
+    "_note": "PDC government of President Rodrigo Paz. Libre (Tuto Quiroga's party) and MAS-IPSP labelled opp. Unity, Popular Alliance and APB Súmate could not be placed from the sources checked, so none.",
+    "Chamber of Deputies": {
+      "Christian Democratic Party": "gov",
+      "Unity": "none",
+      "Libre": "opp",
+      "APB Súmate": "none",
+      "Popular Alliance": "none",
+      "Movement for Socialism": "opp",
+      "Bia Yuqui": "none"
+    },
+    "Chamber of Senators": {
+      "Christian Democratic Party": "gov",
+      "Unity": "none",
+      "Libre": "opp",
+      "APB Súmate": "none"
+    }
+  },
+  "Finland": {
+    "_coalition": "Orpo cabinet (KOK-PS-RKP-KD)",
+    "_note": "Cabinet parties per the ruling field. Movement Now labelled opp as a non-cabinet party with no supporting arrangement known; the independent member is none.",
+    "Parliament of Finland (Eduskunta)": {
+      "National Coalition Party": "gov",
+      "Finns Party": "gov",
+      "Swedish People's Party": "gov",
+      "Christian Democrats": "gov",
+      "Social Democratic Party": "opp",
+      "Centre Party": "opp",
+      "Green League": "opp",
+      "Left Alliance": "opp",
+      "Movement Now": "opp",
+      "Independent": "none"
+    }
+  },
+  "Indonesia": {
+    "_coalition": "Advanced Indonesia Coalition Plus",
+    "_note": "Presidential system; per the ruling field all major parties except PDI-P are in the coalition. The DPD is non-partisan, so none.",
+    "House of Representatives (DPR)": {
+      "Indonesian Democratic Party of Struggle": "opp",
+      "Golkar Party": "gov",
+      "Great Indonesia Movement Party": "gov",
+      "NasDem Party": "gov",
+      "National Awakening Party": "gov",
+      "Prosperous Justice Party": "gov",
+      "National Mandate Party": "gov",
+      "Democratic Party": "gov"
+    },
+    "Regional Representative Council (DPD)": {
+      "Non-partisan regional representatives (4 per province, 38 provinces)": "none"
+    }
+  },
+  "Syria": {
+    "_coalition": "",
+    "_note": "No party structure in the People's Assembly per the source. The transitional government is not tied to any listed party, so every row is none. Independents are non-partisan, and the Muslim Brotherhood's position under the transitional government was not verified.",
+    "People's Assembly": {
+      "Independents": "none",
+      "Muslim Brotherhood (as listed)": "none",
+      "KDPS": "none",
+      "Syrian Turkmen Assembly": "none",
+      "KDUP": "none",
+      "KDEP": "none",
+      "MJDS": "none",
+      "ADO": "none",
+      "Vacant": "none"
+    }
+  },
+  "Yemen": {
+    "_coalition": "",
+    "_note": "Two rival governments (Presidential Leadership Council in Aden, Houthi administration in Sanaa). The ruling field does not settle which government the House belongs to, and the party alignments were not verified, so every row is none. The Shura Council is appointed and non-partisan, so none.",
+    "House of Representatives": {
+      "General People's Congress": "none",
+      "Yemeni Congregation for Reform (Islah)": "none",
+      "Independents": "none",
+      "Yemeni Socialist Party": "none",
+      "Nasserist Unionist People's Organisation": "none",
+      "Ba'ath Party": "none",
+      "Vacant": "none"
+    },
+    "Shura Council": {
+      "Appointed by the President (non-partisan)": "none"
+    }
+  },
+  "San Marino": {
+    "_coalition": "PDCS-Libera/PS-PSD-AR",
+    "_note": "Coalition per the ruling field. Domani Motus Liberi and RETE are not in it and are labelled opp.",
+    "Grand and General Council": {
+      "Sammarinese Christian Democratic Party": "gov",
+      "Libera/PS": "gov",
+      "Party of Socialists and Democrats": "gov",
+      "Reformist Alliance": "gov",
+      "Future Republic": "opp",
+      "Domani Motus Liberi": "opp",
+      "RETE Movement": "opp"
+    }
+  },
+  "Andorra": {
+    "_coalition": "DA-CC",
+    "_note": "Government per the ruling field (Democrats for Andorra with Committed Citizens). Concordia, Social Democratic Party and Andorra Endavant are opposition.",
+    "General Council": {
+      "Democrats for Andorra": "gov",
+      "Committed Citizens": "gov",
+      "Independent": "none",
+      "Concòrdia": "opp",
+      "Social Democratic Party": "opp",
+      "Andorra Endavant": "opp"
+    }
+  },
+  "Cayman Islands": {
+    "_coalition": "Government of National Unity",
+    "_note": "Government of National Unity per the ruling field (CCP, CINP and government independents). Ex officio members (Deputy Governor, Attorney General) are not party members, so none.",
+    "Parliament": {
+      "Caymanian Community Party": "gov",
+      "Cayman Islands National Party": "gov",
+      "Independents (government)": "gov",
+      "People's Progressive Movement": "opp",
+      "Independent (opposition)": "opp",
+      "Ex officio members (Deputy Governor, Attorney General)": "none"
+    }
+  },
+  "Trinidad and Tobago": {
+    "_coalition": "",
+    "_note": "UNC government per the ruling field. Tobago People's Party's alignment was not verified, so none. Independent senators are none.",
+    "House of Representatives": {
+      "United National Congress": "gov",
+      "People's National Movement": "opp",
+      "Tobago People's Party": "none"
+    },
+    "Senate": {
+      "United National Congress (government senators)": "gov",
+      "People's National Movement (opposition senators)": "opp",
+      "Independent senators": "none"
+    }
+  },
+  "Dominica": {
+    "_coalition": "",
+    "_note": "DLP government. Senators appointed on the PM's advice are labelled gov and those on the Opposition Leader's advice opp. Ex officio members (Speaker, Attorney General) are none.",
+    "House of Assembly": {
+      "Dominica Labour Party (elected members)": "gov",
+      "Independents (elected members)": "none",
+      "Appointed senators (on PM's advice)": "gov",
+      "Appointed senators (on Opposition Leader's advice)": "opp",
+      "Ex officio (Speaker, Attorney General)": "none"
+    }
+  },
+  "Kazakhstan": {
+    "_coalition": "",
+    "_note": "Adilet is the ruling party. The four other parties are parliamentary parties whose alignment with the government was not verified, so none.",
+    "Kurultai": {
+      "Adilet Party": "gov",
+      "Auyl People's Democratic Patriotic Party": "none",
+      "Respublica Party": "none",
+      "Ak Zhol Democratic Party": "none",
+      "Nationwide Social Democratic Party": "none"
+    }
+  },
+  "Burundi": {
+    "_coalition": "",
+    "_note": "Dominant-party state: CNDD-FDD is the ruling party. Twa reserved and co-opted seats are not party members, so none.",
+    "National Assembly": {
+      "National Council for the Defense of Democracy – Forces for the Defense of Democracy": "gov",
+      "Twa (reserved seats)": "none"
+    },
+    "Senate": {
+      "National Council for the Defense of Democracy – Forces for the Defense of Democracy": "gov",
+      "Twa (co-opted)": "none"
+    }
+  },
+  "Liechtenstein": {
+    "_coalition": "VU-FBP",
+    "_note": "VU-FBP coalition per the ruling field. Democrats for Liechtenstein and Free List are opposition.",
+    "Landtag": {
+      "Patriotic Union": "gov",
+      "Progressive Citizens' Party": "gov",
+      "Democrats for Liechtenstein": "opp",
+      "Free List": "opp"
+    }
+  },
+  "Turkmenistan": {
+    "_coalition": "",
+    "_note": "Authoritarian dominant-party state. The Democratic Party is the ruling party. The Agrarian Party and the Party of Industrialists and Entrepreneurs are permitted parties and labelled gov. Independents are none.",
+    "Assembly (Mejlis)": {
+      "Democratic Party of Turkmenistan": "gov",
+      "Agrarian Party of Turkmenistan": "gov",
+      "Party of Industrialists and Entrepreneurs": "gov",
+      "Independents": "none"
+    }
+  },
+  "Equatorial Guinea": {
+    "_coalition": "",
+    "_note": "Dominant-party state: PDGE holds the Chamber of Deputies and the elected Senate seats. The presidential appointees are not party members and the source does not say they are loyal, so none.",
+    "Chamber of Deputies": {
+      "Democratic Party of Equatorial Guinea": "gov"
+    },
+    "Senate": {
+      "Democratic Party of Equatorial Guinea (elected)": "gov",
+      "Appointed by the President": "none"
+    }
+  },
+  "Sierra Leone": {
+    "_coalition": "",
+    "_note": "SLPP is the ruling party. Paramount chiefs are indirectly elected and not party members, so none.",
+    "Parliament": {
+      "Sierra Leone People's Party": "gov",
+      "All People's Congress": "opp",
+      "Paramount chiefs (indirectly elected)": "none"
+    }
+  },
+  "Libya": {
+    "_coalition": "",
+    "_note": "Divided between rival governments: the Tripoli GNU (PM Abdulhamid Dbeibah) and the eastern government backed by the House of Representatives. The chamber has no party blocs in the source, so every row is none.",
+    "House of Representatives": {
+      "Independents (no party blocs)": "none",
+      "Vacant (unelected seats)": "none"
+    }
+  },
+  "St-Barthélemy": {
+    "_coalition": "Union-équilibre",
+    "_note": "Union-équilibre holds the Territorial Council majority per the ruling field. Saint Barth First! is labelled opp as the minority list; that is inferred from the minority position, not from a source on its alignment.",
+    "Territorial Council": {
+      "Union-équilibre": "gov",
+      "Saint Barth First! (Saint-Barth d'abord)": "opp"
+    }
+  },
+  "Falkland Islands": {
+    "_coalition": "",
+    "_note": "Non-partisan legislature with no government parties. All members are none.",
+    "Legislative Assembly": {
+      "Non-partisan elected members (5 Stanley, 3 Camp)": "none"
+    }
+  },
+  "Nauru": {
+    "_coalition": "",
+    "_note": "Non-partisan legislature; the ruling field says all MPs are aligned with the government, but none has a party, so none.",
+    "Parliament of Nauru": {
+      "Non-partisan members": "none"
+    }
+  }
+}
