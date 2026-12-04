@@ -2,16 +2,23 @@
  "Russia": {
   "State Duma": {
    "KPRF": "opp",
-   "LDPR": "opp",
+   "LDPR": "gov",
    "NP": "opp",
-   "SR": "opp"
+   "SR": "opp",
+   "UR": "gov",
+   "Rodina": "opp",
+   "Ind.": "none"
   },
-  "_note": "KPRF, LDPR, New People and SRZP are the Duma's systemic opposition.",
+  "_note": "Government/opposition split follows the State Duma infobox on Wikipedia: United Russia and LDPR are listed as Government (Second Mishustin Cabinet); KPRF, New People, SRZP and Rodina as other (non-government) parties. The Federation Council is formally non-partisan, so no government/opposition split is shown.",
   "Federation Council": {
-   "LDPR": "opp",
-   "KPRF": "opp",
-   "SR": "opp"
-  }
+   "LDPR": "none",
+   "KPRF": "none",
+   "SR": "none",
+   "UR": "none",
+   "Ind.": "none",
+   "Vacant": "none"
+  },
+  "_coalition": "United Russia and LDPR (Second Mishustin Cabinet)"
  },
  "Sweden": {
   "Riksdag": {
@@ -30,5 +37,18 @@
    "Republicanos": "none"
   },
   "_coalition": "PT-led coalition (Lula)"
+ },
+ "Egypt": {
+  "House of Representatives": {
+   "Wafd": "gov",
+   "RDP": "opp",
+   "Conservative": "opp"
+  },
+  "Senate": {
+   "Wafd": "gov",
+   "Others (7)": "gov",
+   "RDP": "opp"
+  },
+  "_note": "Government/opposition split follows the Wikipedia infoboxes of the House and Senate (New Wafd in government; Social Democratic, Reform and Development, Justice, Tagammu and Conservative in opposition)."
  }
 }
