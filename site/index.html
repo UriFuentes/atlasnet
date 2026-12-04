@@ -282,22 +282,46 @@ const px=(lng,lat)=>[(lng+180)/360*MAP.W,(90-lat)/180*MAP.H];
 function buildPaths(){for(const f of S.countries){const p=new Path2D(),g=f.geometry,polys=g.type==='Polygon'?[g.coordinates]:g.coordinates;let wrap=false;
  for(const poly of polys)for(const r of poly){r.forEach(([x,y],i)=>{if(x>180||x<-180)wrap=true;const [a,b]=px(x,y);i?p.lineTo(a,b):p.moveTo(a,b)});p.closePath()}
  f.path=p;f.wrap=wrap;f.polys=polys}}
-function each(x,f,fn){fn();if(f.wrap)for(const d of [MAP.W,-MAP.W]){x.save();x.translate(d,0);fn();x.restore()}}
+function each(x,f,fn){if(MAP.cull){for(const d of MAP.cull(f)){if(d){x.save();x.translate(d,0);fn();x.restore()}else fn()}return}fn();if(f.wrap)for(const d of [MAP.W,-MAP.W]){x.save();x.translate(d,0);fn();x.restore()}}
 /* the surface image comes from map tiles (see HI below); this canvas is a transparent layer on top that holds the colours,
    the polar caps the tiles don't reach (beyond ±85°) and, until the 1:10m border lines arrive, the 1:50m borders */
 function buildBase(img,strokes){MAP.img=img=img||MAP.img;const c=document.createElement('canvas');c.width=MAP.W;c.height=MAP.H;const x=c.getContext('2d');
  if(HI.on){const cap=Math.ceil((90-HI.LAT+.6)/180*MAP.H),sh=img.height*cap/MAP.H;x.drawImage(img,0,0,img.width,sh,0,0,MAP.W,cap);x.drawImage(img,0,img.height-sh,img.width,sh,0,MAP.H-cap,MAP.W,cap)}
  else x.drawImage(img,0,0,MAP.W,MAP.H);
  if(strokes!==false){x.strokeStyle='rgba(255,255,255,.3)';x.lineWidth=1.1*MAP.W/4096;x.lineJoin='round';for(const f of S.countries)each(x,f,()=>x.stroke(f.path))}MAP.base=c}
-function drawPolys(){const H=heat();S.heat=H;if(!MAP.base)return;const x=MAP.ctx,k=MAP.W/4096;x.clearRect(0,0,MAP.W,MAP.H);x.drawImage(MAP.base,0,0);x.lineJoin='round';
+function drawPolys(){S.heat=heat();if(!MAP.base)return;const x=MAP.ctx;x.clearRect(0,0,MAP.W,MAP.H);x.drawImage(MAP.base,0,0);paintPolys(x,MAP.W/4096);
+ if(MAP.tex)MAP.tex.needsUpdate=true;if(DET.on)detDraw()}
+/* fills and outlines, in colour-layer pixels; k scales the line widths (the detail canvas draws the same at a finer scale) */
+function paintPolys(x,k){const H=S.heat;x.lineJoin='round';
  if(S.mode==='econ'){if(ECO)for(const f of S.countries){const n=f.properties.n,e=ECO.countries[n],v=e?IND[S.ind].g(e):null,c=indColor(S.ind,v);
    each(x,f,()=>{if(c){x.fillStyle=rgba(c,.62);x.fill(f.path,'evenodd');x.strokeStyle=rgba(c,.95);x.lineWidth=1.2*k;x.stroke(f.path)}
     if(n===S.country){x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
-  drawEl(x,k);if(MAP.tex)MAP.tex.needsUpdate=true;return}
+  drawEl(x,k);return}
  for(const f of S.countries){const n=f.properties.n,h=H[n];if(!h&&n!==S.country)continue;const i=h?h.n/S.max:0;
   each(x,f,()=>{if(h){x.fillStyle=rgba(CATS[h.cat].c,.16+.36*i);x.fill(f.path,'evenodd');x.strokeStyle=rgba(CATS[h.cat].c,.6+.4*i);x.lineWidth=1.6*k;x.stroke(f.path)}
    if(n===S.country){x.fillStyle='rgba(255,255,255,.1)';x.fill(f.path,'evenodd');x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
- drawEl(x,k);if(MAP.tex)MAP.tex.needsUpdate=true}
+ drawEl(x,k)}
+/* zoomed in, the colour layer's 4096 px (about 10 km a pixel) turns outlines into a blur: a second canvas repaints just the
+   area around the view at about one screen pixel per pixel, with ground-square pixels (longitude scaled by cos(latitude)).
+   It is redrawn only when the view leaves it or the zoom changes a lot, and when the colours change. */
+const DET={cv:document.createElement('canvas'),on:false,since:0};DET.ctx=DET.cv.getContext('2d');
+function detWant(){if(!HI.U)return;const p=world.pointOfView(),c=DET.c;
+ if(p.altitude>=.9){if(DET.on){DET.on=false;HI.U.box.value=[0,0,0,0];clearTimeout(DET.t)}return}
+ if(DET.on&&c&&Math.abs(p.lat-c.lat)<c.h*.3&&Math.abs(((p.lng-c.lng+540)%360)-180)<c.w*.3&&p.altitude/c.alt>.75&&p.altitude/c.alt<1.33)return;
+ /* wait for the camera to settle, but don't let a slow drift (auto-rotate) postpone it for ever */
+ const now=performance.now();if(!DET.since)DET.since=now;clearTimeout(DET.t);if(now-DET.since>700)detDraw();else DET.t=setTimeout(detDraw,DET.on?160:40)}
+function detDraw(){DET.since=0;clearTimeout(DET.t);if(!HI.U||!MAP.base)return;const p=world.pointOfView(),a=p.altitude;if(a>=.9)return;
+ const asp=innerWidth/innerHeight,dpr=Math.min(devicePixelRatio||1,2),s=Math.max(1024,Math.min(2048,Math.round(Math.min(innerWidth,innerHeight)*dpr*1.6/256)*256)),
+  W=asp>=1?Math.round(s*Math.min(asp,2)):s,H=asp>=1?s:Math.round(s*Math.min(1/asp,2)),
+  hl=Math.min(40,1.6*a*Math.tan(world.camera().fov*Math.PI/360)*180/Math.PI),/* half the box height in degrees: the view (vertical field of view) plus a margin */
+  P=H/(2*hl),Px=P*Math.max(.2,Math.cos(p.lat*Math.PI/180)),ls=W/Px;if(ls>=360)return;
+ const L0=p.lng-ls/2,L1=p.lng+ls/2,B0=p.lat-hl,B1=p.lat+hl,g=MAP.W/360;
+ if(DET.cv.width!==W||DET.cv.height!==H){DET.cv.width=W;DET.cv.height=H;if(DET.tex){DET.tex.dispose();DET.tex=null}}
+ if(!DET.tex){const t=DET.tex=new HI.T.Texture(DET.cv);t.colorSpace=MAP.tex.colorSpace;t.generateMipmaps=false;t.minFilter=1006;HI.U.det.value=t}/* 1006 = LinearFilter */
+ const x=DET.ctx;x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,W,H);x.setTransform(Px/g,0,0,P/g,-(L0+180)*Px,(B1-90)*P);
+ MAP.cull=f=>{const b=f.bb,o=[];if(b[1]<B1&&b[3]>B0)for(const d of [-360,0,360])if(b[0]+d<L1&&b[2]+d>L0)o.push(d*g);return o};
+ try{paintPolys(x,1.2*g/P)}finally{MAP.cull=null}
+ DET.tex.needsUpdate=true;HI.U.box.value=[(L0+180)/360,(B0+90)/180,ls/360,2*hl/180];DET.on=true;DET.c={lat:p.lat,lng:p.lng,alt:a,h:2*hl,w:ls}}
 function attachTex(){let m;try{m=world.globeMaterial()}catch(e){}if(!m||!m.map||!m.map.image){setTimeout(attachTex,120);return}/* a new texture object: reusing the loaded one keeps its old mipmaps, which show through as black when zoomed out */
  const o=m.map,t=new o.constructor(MAP.cv);t.colorSpace=o.colorSpace;t.needsUpdate=true;m.map=t;m.needsUpdate=true;o.dispose();MAP.tex=t;hiStart()}
 
@@ -315,7 +339,7 @@ function hiStart(){if(!HI.on||HI.gl)return;const gm=world.globeMaterial();let gr
  world.scene().traverse(o=>{if(o.material===gm)gl=o;if(o.type==='LineSegments'&&o.geometry&&o.geometry.type==='GeoJsonGeometry')gr=o;if(!te&&o.type==='Group'&&'tileUrl' in o)te=o});
  if(!gl||!gr){HI.on=false;return}
  HI.T={Texture:gm.map.constructor,LineSegments:gr.constructor,LineMat:gr.material.constructor,
-  Geo:Object.getPrototypeOf(gr.geometry.constructor),Attr:gr.geometry.attributes.position.constructor};HI.gl=gl;
+  Geo:Object.getPrototypeOf(gr.geometry.constructor),Attr:gr.geometry.attributes.position.constructor};HI.gl=gl;HI.U={det:{value:null},box:{value:[0,0,0,0]}};
  world.globeTileEngineMaxLevel(HI.idx.maxLevel).globeTileEngineUrl((x,y,l)=>{HI.dirty=true;return HI.PH+'#'+l+'/'+x+'/'+y});
  /* the old sphere is hidden (the engine does that); only two small caps of it remain for the poles, which Mercator tiles don't reach */
  const G=gl.geometry.constructor;HI.cap=(t0,t1,mat)=>{const g=new G(HI.R*.9995,64,3,0,Math.PI*2,t0,t1-t0),uv=g.attributes.uv,n=uv.count;/* just under the tiles where they overlap */
@@ -323,29 +347,58 @@ function hiStart(){if(!HI.on||HI.gl)return;const gm=world.globeMaterial();let gr
  buildBase(null,true);drawPolys();requestAnimationFrame(hiTick);hiBorders()}
 /* tiles blend the colour layer (MAP.cv, equirectangular) into their own shading: one pass instead of a second transparent globe */
 function hiShader(sh){const u=this.userData.ov||[-180,360];sh.uniforms.ovMap={value:MAP.tex};sh.uniforms.ovL0={value:u[0]};sh.uniforms.ovLs={value:u[1]};
+ sh.uniforms.ovDet=HI.U.det;sh.uniforms.ovBox=HI.U.box;/* shared objects: one update reaches every tile */
  /* colour-layer coordinates per vertex: longitude from the tile's own span (tiles never straddle ±180), latitude from the position */
  sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nuniform float ovL0,ovLs;varying vec2 vOv;').replace('#include <begin_vertex>','#include <begin_vertex>\nvOv=vec2((ovL0+uv.x*ovLs+180.)/360.,asin(clamp(normalize(position).y,-1.,1.))/PI+.5);');
- sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\nuniform sampler2D ovMap;varying vec2 vOv;').replace('#include <map_fragment>',
-  '#include <map_fragment>\nvec4 ov=texture2D(ovMap,vOv);ov.a*=step(abs(vOv.y-.5),.466);diffuseColor.rgb=mix(diffuseColor.rgb,ov.rgb,ov.a);')}/* not the painted polar caps (beyond 84°) */
+ sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\nuniform sampler2D ovMap,ovDet;uniform vec4 ovBox;varying vec2 vOv;').replace('#include <map_fragment>',
+  '#include <map_fragment>\nvec4 ov=texture2D(ovMap,vOv);'+
+  /* inside the detail box (x wraps at ±180°) use the sharp canvas, clipped to land where the relief shows water (its flat near-black) */
+  'vec2 dq=vec2(fract(vOv.x-ovBox.x),vOv.y-ovBox.y)/max(ovBox.zw,1e-6);vec4 dv=texture2D(ovDet,clamp(dq,0.,1.));dv.a*=smoothstep(.006,.012,sampledDiffuseColor.g);'+
+  'ov=mix(ov,dv,step(1e-6,ovBox.z)*step(dq.x,1.)*step(0.,dq.y)*step(dq.y,1.));'+
+  'ov.a*=step(abs(vOv.y-.5),.466);diffuseColor.rgb=mix(diffuseColor.rgb,ov.rgb,ov.a);')}/* not the painted polar caps (beyond 84°) */
 function hiTick(){requestAnimationFrame(hiTick);/* tiles arrive asynchronously: look for unpainted ones a few times a second (a short loop over the visible tiles) */
  if(++HI.f%6&&!HI.dirty)return;if(!HI.caps&&HI.te){const t=HI.te.children.find(m=>m.material&&m.material.map&&m.material.map.__k);
   if(t){const M=new t.material.constructor({map:MAP.tex}),c=(90-HI.LAT+.1)*Math.PI/180;HI.caps=[HI.cap(0,c,M),HI.cap(Math.PI-c,Math.PI,M)]}}/* polar caps, shaded like the tiles */
  if(!HI.te){world.scene().traverse(o=>{if(!HI.te&&o.type==='Group'&&'tileUrl' in o&&o.tileUrl)HI.te=o});if(!HI.te)return;
   /* the engine's black backing sphere has 32k triangles; a coarser one does the same job */
   const bk=HI.te.children.find(m=>!m.material.map&&m.geometry.parameters&&m.geometry.parameters.radius<HI.R);if(bk){const G=bk.geometry.constructor,p=bk.geometry.parameters;bk.geometry.dispose();bk.geometry=new G(p.radius,48,24)}}HI.dirty=false;
- const L=HI.te.level;for(const m of HI.te.children){const mp=m.material&&m.material.map;if(!mp||!mp.image)continue;const k=mp.__k;
+ /* what the camera can see: a circle around the point below it (the camera always looks at the globe's centre) */
+ const pv=world.pointOfView(),D=Math.PI/180,asp=innerWidth/innerHeight,vr=Math.min(Math.acos(1/(1+pv.altitude)),1.3*pv.altitude*Math.tan(world.camera().fov*D/2)*Math.hypot(1,Math.max(asp,1/asp))),
+  cv=Math.cos(vr),sl=Math.sin(pv.lat*D),cl=Math.cos(pv.lat*D);
+ const seen=m=>{let b=m.__b;if(!b){const [l,x,y]=m.__key.split('/').map(Number),n=2**l,la=t=>Math.atan(Math.sinh(Math.PI*(1-2*t/n)))/D;b=m.__b=[x/n*360-180,(x+1)/n*360-180,la(y+1),la(y)]}
+  /* nearest point of the tile to the view centre, then its angular distance */
+  const c=(b[0]+b[1])/2,h=(b[1]-b[0])/2,lng=c+Math.max(-h,Math.min(h,(pv.lng-c+540)%360-180)),lat=Math.max(b[2],Math.min(b[3],pv.lat));
+  return sl*Math.sin(lat*D)+cl*Math.cos(lat*D)*Math.cos((lng-pv.lng)*D)>cv};
+ const L=HI.te.level,todo=[];for(const m of HI.te.children){const mp=m.material&&m.material.map;if(!mp||!mp.image)continue;const k=mp.__k,key=k?k.key:(mp.image.src||'').split('#')[1];if(!key)continue;m.__key=key;
   /* coarser tiles the engine keeps underneath: draw them after the current level and pushed back, so the depth test drops them wherever a sharp tile exists */
-  if(k){const d=L-+k.key.split('/')[0],mt=m.material;m.visible=d<2;/* only the next-coarser level is kept as gap filler */if(d>0){m.renderOrder=d;mt.polygonOffset=true;mt.polygonOffsetFactor=1;mt.polygonOffsetUnits=4*d}else if(m.renderOrder){m.renderOrder=0;mt.polygonOffset=false}}
-  if(k&&(!k.low||!(HI.packs[k.low]||{}).img))continue;const key=k?k.key:(mp.image.src||'').split('#')[1];if(!key)continue;hiPaint(m,key)}}
-function hiPaint(m,key){const [l,x,y]=key.split('/').map(Number),c=document.createElement('canvas'),T=HI.T;let img,sx,sy,sw,low=false;
- if(l>=3){const d=l-3,pk=(x>>d)+'-'+(y>>d);if(HI.has.has(pk)){const P=HI.packs[pk];
-   if(P&&P.img){img=P.img;sw=2048>>d;sx=(x-((x>>d)<<d))*sw;sy=(y-((y>>d)<<d))*sw}else{low=pk;hiPack(pk)}}}
- if(!img){img=HI.base;sw=2048/2**l;sx=x*sw;sy=y*sw}/* base.jpg is the whole world at zoom 2; deeper tiles use a blurry crop until their pack loads */
- const n=Math.max(16,Math.min(512,Math.round(sw)));c.width=c.height=n;const g=c.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(img,sx,sy,sw,sw,0,0,n,n);
+  const d=L-+key.split('/')[0],mt=m.material;m.visible=d<2;/* only the next-coarser level is kept as gap filler */if(d>0){m.renderOrder=d;mt.polygonOffset=true;mt.polygonOffsetFactor=1;mt.polygonOffsetUnits=4*d}else if(m.renderOrder){m.renderOrder=0;mt.polygonOffset=false}
+  /* the engine keeps every tile it ever made down to the current level (all 64 at zoom 3, most of the world at zoom 4): only tiles
+     in view ask for a sharper image; the rest get a cheap one, painted last, so they aren't blank if the view comes back to them */
+  const on=m.__on=m.visible&&seen(m);
+  if(k&&k.low&&on){if(k.low==='b3')hiB3();else{const P=HI.packs[k.low];if(P)P.t=HI.f;else hiPack(k.low)}}
+  if(!k)todo.push([on?d:9,m,key]);else if(on&&k.low&&(k.low==='b3'?HI.b3:(HI.packs[k.low]||{}).img))todo.push([d,m,key])}
+ /* a few tiles per frame (about 4 ms), the current level first, so a burst of arrivals never stalls a frame */
+ todo.sort((a,b)=>a[0]-b[0]);const t0=performance.now();for(const [,m,key] of todo){hiPaint(m,key);if(performance.now()-t0>4){HI.dirty=true;break}}}
+/* the sharpest image already in memory for tile l/x/y: base.jpg (zoom 0-2), base3.jpg (zoom 3) or the tile's zoom-3 pack (zoom 4-5);
+   low names what it is still waiting for */
+function hiSrc(l,x,y){let low=false;
+ if(l>=4){const d=l-3,pk=(x>>d)+'-'+(y>>d),P=HI.packs[pk];if(HI.has.has(pk)){if(P&&P.img){P.t=HI.f;const sw=2048>>d;return {img:P.img,sw,sx:(x&((1<<d)-1))*sw,sy:(y&((1<<d)-1))*sw}}low=pk}}
+ if(l>=3&&HI.b3){const sw=4096/2**l;return {img:HI.b3,sw,sx:x*sw,sy:y*sw,low}}
+ const sw=2048/2**l;return {img:HI.base,sw,sx:x*sw,sy:y*sw,low:low||(l>=3&&!HI.b3x?'b3':false)}}
+function hiPaint(m,key){const [l,x,y]=key.split('/').map(Number),c=document.createElement('canvas'),T=HI.T,{img,sw,sx,sy,low}=hiSrc(l,x,y);
+ const n=Math.max(16,Math.min(512,Math.round(sw)));c.width=c.height=n;const g=c.getContext('2d');g.imageSmoothingQuality=sw>n*2?'high':'medium';g.drawImage(img,sx,sy,sw,sw,0,0,n,n);
  const old=m.material.map,t=new T.Texture(c);t.colorSpace=old.colorSpace;t.needsUpdate=true;t.__k={key,low};
- m.material.map=t;if(!m.material.__ov){m.material.__ov=1;m.material.userData.ov=[x/2**l*360-180,360/2**l];m.material.onBeforeCompile=hiShader;m.material.customProgramCacheKey=()=>'atlas-ov'}m.material.needsUpdate=true;old.dispose()}
-function hiPack(pk){if(HI.packs[pk])return;const P=HI.packs[pk]={};const i=new Image();i.src='img/tiles/'+pk+'.jpg';
- i.decode().then(()=>{P.img=i;HI.dirty=true}).catch(()=>{HI.has.delete(pk);HI.dirty=true})}
+ m.material.map=t;if(!m.material.__ov){m.material.__ov=1;m.material.userData.ov=[x/2**l*360-180,360/2**l];m.material.onBeforeCompile=hiShader;m.material.customProgramCacheKey=()=>'atlas-ov'}m.material.needsUpdate=true;old.dispose();
+ if(low&&m.__on){if(low==='b3')hiB3();else hiPack(low)}}
+/* images are decoded off the main thread (createImageBitmap), so a 2048 px pack arriving doesn't freeze a frame */
+function hiImg(url){return fetch(url).then(r=>{if(!r.ok)throw new Error(url);return r.blob()})
+ .then(b=>self.createImageBitmap?createImageBitmap(b):new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=URL.createObjectURL(b)}))}
+function hiB3(){if(HI.b3p)return;HI.b3p=hiImg('img/tiles/base3.jpg').then(i=>{HI.b3=i;HI.dirty=true}).catch(()=>{HI.b3x=1;HI.dirty=true})}
+function hiPack(pk){if(HI.packs[pk])return;const P=HI.packs[pk]={t:HI.f};
+ hiImg('img/tiles/'+pk+'.jpg').then(i=>{P.img=i;HI.dirty=true;hiEvict()}).catch(()=>{delete HI.packs[pk];HI.has.delete(pk);HI.dirty=true})}
+/* a decoded pack is 16 MB: keep the 6 most recently used (painted tiles keep their own 512 px copies), never one in use this second */
+function hiEvict(){const ks=Object.keys(HI.packs).filter(k=>HI.packs[k].img).sort((a,b)=>HI.packs[a].t-HI.packs[b].t);
+ while(ks.length>6&&HI.packs[ks[0]].t<HI.f-60){const k=ks.shift(),i=HI.packs[k].img;delete HI.packs[k];if(i.close)i.close()}}
 async function hiBorders(){try{const r=await fetch('data/borders10.json');if(!r.ok)return;const B=await r.json(),q=B.q,R=HI.R*1.0025,D=Math.PI/180,T=HI.T;
   const xyz=(lng,lat)=>{const ph=(90-lat)*D,th=(90-lng)*D;return [R*Math.sin(ph)*Math.cos(th),R*Math.cos(ph),R*Math.sin(ph)*Math.sin(th)]};
   /* lines are split into 15° cells so the renderer skips the ones off screen */
@@ -384,7 +437,7 @@ function drawLayers(progressive){
 world.onPointClick(s=>openStory(s,true)).onArcClick(a=>openStory(a.s,true))
  .onGlobeClick(({lat,lng},ev)=>{if(S.el)hideTip();const f=countryAt(lat,lng);if(f)openCountry(f.properties.n,true);else if(S.country&&!S.story)closeSide()});
 
-world.onZoom(p=>{S.alt=p.altitude;hiLod()});
+world.onZoom(p=>{S.alt=p.altitude;hiLod();detWant()});
 /* city names: flat text on one 2D overlay, redrawn only when the camera actually moves */
 const LC=$('#labels'),LX=LC.getContext('2d'),LD=Math.min(devicePixelRatio||1,2);let lastCam='';
 function sizeLabels(){LC.width=innerWidth*LD;LC.height=innerHeight*LD;lastCam=''}

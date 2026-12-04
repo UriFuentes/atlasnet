@@ -25,7 +25,7 @@ site/                       exactly what the artifact serves
   data/economy.json         IMF/WB series 10y + forecasts, ranks, region/world aggregates, trade partners, FX, policy rates, ratings, wages
   data/countries.json       simplified country/territory shapes (237 entities; territories are separate)
   data/borders10.json       1:10m border lines (zoomed in) + a coarse copy (zoomed out), delta-encoded
-  img/tiles/                base.jpg (world, zoom 0-2) + <x>-<y>.jpg packs per zoom-3 tile (zoom 3-5), index.json; Natural Earth GRAY_HR_SR_W
+  img/tiles/                base.jpg (world, zoom 0-2) + base3.jpg (world, zoom 3) + <x>-<y>.jpg packs per zoom-3 tile (zoom 4-5), index.json; Natural Earth GRAY_HR_SR_W
   data/cities.json, country-names.json, img/earth-gray.jpg (boot image + polar caps)
   data/regions/<ISO3>.json  state/province shapes for the election overlay (only countries whose results have regions)
   data/elections/<ISO3>.json + index.json   certified results (187 countries/territories; regions {} = national only)
@@ -64,7 +64,8 @@ Use the claude-artifacts tools (`publish_files`, mode `"patch"`, only the change
 - Seat charts: **Party | Bloc | Alignment**, plus an **Overlay** switch shown under Bloc. Party and Alignment share left–right seating; Bloc and Overlay share government/opposition seating. Moving between seatings uses the **Orbit** animation (seats travel along the arc) drawn on a temporary canvas.
 - Election results map: Politics → Results map → Legislative / Presidential (Governor for Puerto Rico). Regions are globe.gl polygons for that one country, coloured by the leader, stronger with a bigger share; hover/tap shows every party's share and votes.
 - Sections without data show "No information".
-- Map tiles (HI in index.html): the artifact can't load images from other sites, so the tiles ship with the page. globe.gl's tile engine asks for a URL; we return a placeholder and paint each tile from `img/tiles` (base.jpg, or its zoom-3 pack once loaded). Only the next-coarser tile level is kept underneath as gap filler.
+- Map tiles (HI in index.html): the artifact can't load images from other sites, so the tiles ship with the page. globe.gl's tile engine asks for a URL; we return a placeholder and paint each tile from `img/tiles` (base.jpg, base3.jpg, or its zoom-3 pack once loaded). The engine keeps every tile it ever made (all 64 at zoom 3, most of the world at zoom 4), so only tiles in view ask for a pack; packs are decoded off the main thread (createImageBitmap), at most ~4 ms of tile painting runs per frame, and only the 6 most recently used packs stay decoded. Only the next-coarser tile level is kept underneath as gap filler.
+- Detail overlay (DET in index.html): below altitude 0.9 a second canvas repaints the fills/outlines for the area around the view at about one screen pixel per pixel (the 4096 px colour layer is ~10 km a pixel); the tile shader uses it inside its box and clips it to land using the relief's flat water colour. It redraws when the view leaves the box, the zoom changes a lot, or the colours change (drawPolys).
 - `window.__atlas = {S, world, HI}` is a test hook used by the Playwright scripts.
 
 ## Scheduled tasks (Claude scheduled tasks, run in the cloud, push notification when done)

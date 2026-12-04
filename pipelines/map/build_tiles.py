@@ -3,7 +3,8 @@
 Usage: python build_tiles.py <GRAY_HR_SR_W.tif> <site dir>
 Source: Natural Earth II/Gray Earth "GRAY_HR_SR_W" (21600x10800, public domain, naturalearthdata.com).
 Water (flat value) becomes near-black and land is toned to match img/earth-gray.jpg.
-Writes <site>/img/tiles/base.jpg (whole world, 2048x2048 = zoom levels 0-2 at 512 px tiles) and
+Writes <site>/img/tiles/base.jpg (whole world, 2048x2048 = zoom levels 0-2 at 512 px tiles), base3.jpg
+(whole world, 4096x4096 = zoom 3, so the app never decodes every pack just to draw zoom 3) and
 <site>/img/tiles/<x>-<y>.jpg for each zoom-3 tile that has land (2048x2048 = its zoom 3-5 tiles), plus index.json.
 """
 import sys, os, json, math
@@ -31,16 +32,18 @@ def rows(y0, y1):
     i = np.clip(np.floor(sy).astype(int), 0, H - 2); f = (sy - i)[:, None]
     return (E[i] * (1 - f) + E[i + 1] * f).round().astype(np.uint8)
 
-idx, base = {}, Image.new('L', (2048, 2048))
+idx, base, base3 = {}, Image.new('L', (2048, 2048)), Image.new('L', (4096, 4096))
 for ty in range(8):
     band = rows(ty * 2048, (ty + 1) * 2048)
     base.paste(Image.fromarray(band).resize((2048, 256), Image.LANCZOS), (0, ty * 256))
     for tx in range(8):
         tile = band[:, tx * 2048:(tx + 1) * 2048]
+        base3.paste(Image.fromarray(tile).resize((512, 512), Image.LANCZOS), (tx * 512, ty * 512))
         if (tile > 40).mean() < 0.0005: continue  # open ocean only: the app paints it flat
         Image.fromarray(tile).save(f'{OUT}/{tx}-{ty}.jpg', quality=80, optimize=True, progressive=True)
         idx[f'{tx}-{ty}'] = os.path.getsize(f'{OUT}/{tx}-{ty}.jpg')
     print('row', ty, 'done', flush=True)
 base.save(f'{OUT}/base.jpg', quality=82, optimize=True, progressive=True)
-json.dump({'tile': 512, 'maxLevel': 5, 'packLevel': 3, 'water': WATER_OUT, 'packs': sorted(idx)}, open(f'{OUT}/index.json', 'w'), separators=(',', ':'))
+base3.save(f'{OUT}/base3.jpg', quality=82, optimize=True, progressive=True)
+json.dump({'tile': 512, 'maxLevel': 5, 'packLevel': 3, 'water': WATER_OUT, 'packs': sorted(idx), 'base3': 1}, open(f'{OUT}/index.json', 'w'), separators=(',', ':'))
 print(len(idx), 'packs', sum(idx.values()) // 1024, 'KB; base', os.path.getsize(f'{OUT}/base.jpg') // 1024, 'KB')
