@@ -1,0 +1,83 @@
+# ATLAS — project guide for Claude
+
+ATLAS is a situation-room style world view on a 3D globe: daily geopolitical news, government composition, economic dashboards and election results for every country and territory. It is a single static page plus JSON data files, published as a Claude artifact.
+
+- Live page: https://claude.ai/artifact/AEvEuj1Fv8nqsFzjTyuwuX
+- Artifact slug: `4ad3ba26-732e-41f2-bd0a-56717301a65e`
+- Owner: Uriel (Puerto Rico, America/Puerto_Rico time; writes in English)
+
+## House rules
+
+- **"commit changes"** means: commit the file changes to this repo with a one-sentence commit message, then push. **Do not add Claude as co-author** (no `Co-Authored-By` or session trailer lines).
+- **Performance: at least 60 fps on phone and desktop.** Countries are painted in 2D onto a 4096×2048 canvas used as the globe texture (not 3D polygons). Only small, temporary sets of vector polygons are allowed (e.g. the election overlay for one country, ~100 shapes). Don't add per-frame work over thousands of DOM/SVG elements; use a canvas for animations (see the seat-chart Orbit animation).
+- **Data integrity:** never invent figures. Seats change only from certified/officially final results. Leave gaps as "No information" in the UI.
+- **Research and scraping go to Haiku sub-agents** (Agent tool, `model: haiku`, `effort: medium`, run in parallel in the background). The main session (Opus) orchestrates: writes instruction + job files, reviews outputs, builds, validates, publishes. Every helper output needs a source URL per claim. Tell helpers not to create reminders/scheduled tasks.
+- Ask clarifying questions before big features; Uriel likes being offered options (AskUserQuestion) and seeing previews.
+- Neutrality: no opinions on parties or candidates; describe facts.
+
+## Layout
+
+```
+site/                       exactly what the artifact serves
+  index.html                the whole app (HTML + CSS + one inline <script>); globe.gl 2.46.2 from jsDelivr
+  data/news.json            7 days of stories (≈20/day: ~15 geopolitics + ~5 other)
+  data/politics.json        leaders, chambers (seats, position, official colour, gov/opp side), cabinet, elections
+  data/economy.json         IMF/WB series 10y + forecasts, ranks, region/world aggregates, trade partners, FX, policy rates, ratings, wages
+  data/countries.json       simplified country/territory shapes (237 entities; territories are separate)
+  data/cities.json, country-names.json, img/earth-gray.jpg
+  data/regions/<ISO3>.json  state/province shapes for the election overlay (30 pilot countries)
+  data/elections/<ISO3>.json + index.json   certified results by region (29 countries)
+  data/election-calendar.json               election cycles for every country (see below)
+  tools/ (artifact only)    economy scripts + calendar_status.py copied here for scheduled runs
+pipelines/
+  politics/   build.py (merges helper outputs, official colours from Wikipedia Module:Political_party, side overrides)
+  economy/    econ_fetch.py → econ_build.py; make_rate_jobs.py + RATES.md (Haiku policy-rate helpers); comtrade.py
+  elections/  build_regions.py (Natural Earth admin-1 → regions), ELECTIONS.md (helper rules), validate.py, build.py
+  calendar/   CALENDAR.md (helper rules), merge.py, calendar_status.py, election-calendar.md
+  map/, news/ initial builders
+tests/        Playwright screenshot + frame-timing scripts (headless Chrome + SwiftShader)
+```
+
+The pipeline scripts use absolute paths under `/home/claude/...` (they were written in Claude's cloud workspace). Adjust paths if running elsewhere.
+
+## Running locally
+
+```
+cd site
+python -m http.server 8765      # then open http://localhost:8765
+```
+Tests in `tests/` expect that server and route globe.gl to a local copy; they print page errors and save screenshots.
+
+## Publishing to the artifact
+
+Use the claude-artifacts tools (`publish_files`, mode `"patch"`, only the changed files). The artifact is **shared publicly**, so every publish must pass `shared_live: "public"` and `artifact_title: "ATLAS"`, with `base_version` = the live version (get it with `get_artifact`/`list_files`). On a 409 conflict, re-read the changed files (scheduled tasks publish too) and redo the change on what's live — never overwrite their data. File paths in the artifact mirror `site/` (e.g. `site/data/news.json` → `data/news.json`). Keep the repo and the artifact in sync: commit what you publish.
+
+## App structure (index.html)
+
+- Globe modes (header select): **News** (stories as pulsing points/arcs, countries shaded by dominant category) and **Economy** (countries coloured by a chosen indicator, ranked list in the left panel).
+- Category colours: conflict `#ff4d4d`, diplomacy `#35d0e6`, trade `#ffb02e`, elections `#a98bff`, other white. Monospace UI (IBM Plex Mono), dark situation-room look.
+- Country panel tabs: **News**, **Economy** (tiles with world rank, gridded charts with green/red rise/fall shading, IMF forecasts dotted, Nominal/PPP and Region/World switches, trade partners, FX/policy rate/ratings, wages vs prices), **Politics** (leaders, Results map buttons, chamber seat charts).
+- Seat charts: **Party | Bloc | Alignment**, plus an **Overlay** switch shown under Bloc. Party and Alignment share left–right seating; Bloc and Overlay share government/opposition seating. Moving between seatings uses the **Orbit** animation (seats travel along the arc) drawn on a temporary canvas.
+- Election results map: Politics → Results map → Legislative / Presidential (Governor for Puerto Rico). Regions are globe.gl polygons for that one country, coloured by the leader, stronger with a bigger share; hover/tap shows every party's share and votes.
+- Sections without data show "No information".
+- `window.__atlas = {S, world}` is a test hook used by the Playwright scripts.
+
+## Scheduled tasks (Claude scheduled tasks, run in the cloud, push notification when done)
+
+| Task | When (America/Puerto_Rico) | Updates |
+| --- | --- | --- |
+| ATLAS nightly news update | daily 7:34 PM | `data/news.json` only |
+| ATLAS monthly politics refresh | 1st of month, 9:13 PM | `data/politics.json` only; Opus orchestrator + Haiku scrapers; seats only from certified results; recompute gov/opp sides after elections or coalition changes |
+
+Not yet set up (Uriel was asked, no answer yet): a monthly **economy** refresh (scripts are in `pipelines/economy` and the artifact's `tools/`), and wiring the **election calendar** into the monthly politics refresh.
+
+## Election calendar
+
+`site/data/election-calendar.json` lists, per country: system, each direct election (type, body, term, last date + certification date, next date or legal deadline, typical certification lag, results URL), notes and sources. `calendar_status.py <calendar> [elections/index.json]` sorts elections into UPDATE_MAP, REFRESH_POLITICS, AWAIT_CERT, CHECK_RESULT and SOON. A monthly run should use it to pick countries to refresh, then update the calendar (move held elections from next to last, add certification dates, fill the new next date). Readable copy: `pipelines/calendar/election-calendar.md` (also in the claude.ai Atlas project).
+
+## Known gaps
+
+- Results map: South Africa has no map (no provincial national-ballot data). Mexico, Peru and Kenya have presidential only. France legislative misses the overseas departments and shows coalitions only; Chile legislative has 11/16 regions; Italy lacks Valle d'Aosta; Russia presidential lacks Perm.
+- Results waiting on certification: Brazil 2026 (due Dec 18, 2026), Spain Nov 29, 2026, US House 2026. The map shows the previous certified elections for these.
+- Economy: trade partners cover ~127 countries (UN Comtrade is slow); some policy rates come from secondary sources; ILO wage figures can be several years old.
+- Planned phases still to build: Alliances and Economic organisations globe modes (members light up, overlap shown as angled stripes, group dashboard, membership timeline).
