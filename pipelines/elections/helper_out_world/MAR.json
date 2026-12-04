@@ -1,0 +1,87 @@
+{
+ "iso3": "MAR",
+ "country": "Morocco",
+ "legislative": {
+  "name": "2021 Moroccan general election",
+  "date": "2021-09-08",
+  "body": "House of Representatives",
+  "vote": "regional party-list vote, first round (regional lists, 12 regions); local-list second round not used",
+  "certified": "not stated in the sources used; results published by the Ministry of Interior (elections.ma)",
+  "national": [
+   {
+    "party": "National Rally of Independents",
+    "short": "RNI",
+    "pct": 27.58,
+    "votes": 2088548
+   },
+   {
+    "party": "Authenticity and Modernity Party",
+    "short": "PAM",
+    "pct": 18.3,
+    "votes": 1385230
+   },
+   {
+    "party": "Istiqlal Party",
+    "short": "Istiqlal",
+    "pct": 16.74,
+    "votes": 1267866
+   },
+   {
+    "party": "Socialist Union of Popular Forces",
+    "short": "USFP",
+    "pct": 7.8,
+    "votes": 590215
+   },
+   {
+    "party": "Popular Movement",
+    "short": "MP",
+    "pct": 6.98,
+    "votes": 528261
+   },
+   {
+    "party": "Constitutional Union",
+    "short": "UC",
+    "pct": 5.59,
+    "votes": 423067
+   },
+   {
+    "party": "Party of Progress and Socialism",
+    "short": "PPS",
+    "pct": 5.15,
+    "votes": 389802
+   },
+   {
+    "party": "Justice and Development Party",
+    "short": "PJD",
+    "pct": 4.3,
+    "votes": 325337
+   },
+   {
+    "party": "Democratic and Social Movement",
+    "short": "MP-DSM",
+    "pct": 1.83,
+    "votes": 138648
+   },
+   {
+    "party": "Federation of the Democratic Left",
+    "short": "FGD",
+    "pct": 1.1,
+    "votes": 83554
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 4.64,
+    "votes": 351095
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_Moroccan_general_election",
+   "https://www.elections.ma/elections/legislatives/resultats.aspx"
+  ],
+  "notes": "Election used because the 2026 House of Representatives election (held 23 Sept 2026, 97 PAM seats per Wikipedia) shows only provisional Interior Ministry figures in the sources; no certification (Constitutional Court or official final declaration) was found, so per the rules 2021 is used. Re-check the 2026 election when its certified results are published. Shares are of the total regional-list votes (7,571,623), with parties under 1% grouped as Others. Seats for 2021: RNI 102, PAM 87, Istiqlal 81, USFP 34, MP 28, UC 18, PPS 22, PJD 13 (totals incl. local lists). Regional results: the article has a map but no regional table; regional list totals per region were not retrieved, so regions are empty. Certification date not stated in source."
+ },
+ "presidential": null,
+ "presidential_reason": "no direct election: the head of state is the King, and the prime minister is appointed by the King from the party with the most seats"
+}

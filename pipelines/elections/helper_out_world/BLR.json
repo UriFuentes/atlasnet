@@ -1,0 +1,308 @@
+{
+ "iso3": "BLR",
+ "country": "Belarus",
+ "legislative": null,
+ "legislative_reason": "single-member constituencies (first past the post); the CEC published seats by party and total votes cast, not party vote totals, and per-constituency candidate figures were not compiled. Held in a non-free election (OSCE did not recognise it).",
+ "presidential": {
+  "name": "2025 Belarusian presidential election",
+  "date": "2025-01-26",
+  "round": "single round (winner over 50% of valid votes)",
+  "certified": "CEC of Belarus results table (rec.gov.by, 2025), date not stated in source",
+  "national": [
+   {
+    "party": "Liberal Democratic Party of Belarus",
+    "short": "Gaidukevich",
+    "pct": 2.0,
+    "votes": 119272,
+    "candidate": "Oleg Gaidukevich"
+   },
+   {
+    "party": "Independent",
+    "short": "Kanapatskaya",
+    "pct": 1.9,
+    "votes": 109760,
+    "candidate": "Hanna Kanapatskaya"
+   },
+   {
+    "party": "Independent",
+    "short": "Lukashenko",
+    "pct": 87.5,
+    "votes": 5136293,
+    "candidate": "Alexander Lukashenko"
+   },
+   {
+    "party": "Communist Party of Belarus",
+    "short": "Syrankov",
+    "pct": 3.2,
+    "votes": 189740,
+    "candidate": "Sergei Syrankov"
+   },
+   {
+    "party": "Republican Party of Labour and Justice",
+    "short": "Khizhnyak",
+    "pct": 1.8,
+    "votes": 102789,
+    "candidate": "Alexander Khizhnyak"
+   },
+   {
+    "party": "Against all (ballot option, not a candidate)",
+    "short": "Against all",
+    "pct": 3.6,
+    "votes": 213277
+   }
+  ],
+  "regions": {
+   "BY-BR": {
+    "total": 901626,
+    "results": [
+     {
+      "short": "Gaidukevich",
+      "pct": 2.5,
+      "votes": 22883
+     },
+     {
+      "short": "Kanapatskaya",
+      "pct": 1.9,
+      "votes": 17039
+     },
+     {
+      "short": "Lukashenko",
+      "pct": 88.7,
+      "votes": 799594
+     },
+     {
+      "short": "Syrankov",
+      "pct": 3.1,
+      "votes": 28251
+     },
+     {
+      "short": "Khizhnyak",
+      "pct": 1.5,
+      "votes": 13684
+     },
+     {
+      "short": "Against all",
+      "pct": 2.2,
+      "votes": 20175
+     }
+    ]
+   },
+   "BY-VI": {
+    "total": 731023,
+    "results": [
+     {
+      "short": "Gaidukevich",
+      "pct": 1.5,
+      "votes": 10953
+     },
+     {
+      "short": "Kanapatskaya",
+      "pct": 1.5,
+      "votes": 10808
+     },
+     {
+      "short": "Lukashenko",
+      "pct": 88.1,
+      "votes": 644052
+     },
+     {
+      "short": "Syrankov",
+      "pct": 3.7,
+      "votes": 27336
+     },
+     {
+      "short": "Khizhnyak",
+      "pct": 1.7,
+      "votes": 12645
+     },
+     {
+      "short": "Against all",
+      "pct": 3.5,
+      "votes": 25229
+     }
+    ]
+   },
+   "BY-HO": {
+    "total": 959071,
+    "results": [
+     {
+      "short": "Gaidukevich",
+      "pct": 1.3,
+      "votes": 12651
+     },
+     {
+      "short": "Kanapatskaya",
+      "pct": 1.2,
+      "votes": 11479
+     },
+     {
+      "short": "Lukashenko",
+      "pct": 91.2,
+      "votes": 874667
+     },
+     {
+      "short": "Syrankov",
+      "pct": 2.7,
+      "votes": 25880
+     },
+     {
+      "short": "Khizhnyak",
+      "pct": 1.4,
+      "votes": 13251
+     },
+     {
+      "short": "Against all",
+      "pct": 2.2,
+      "votes": 21143
+     }
+    ]
+   },
+   "BY-HR": {
+    "total": 665773,
+    "results": [
+     {
+      "short": "Gaidukevich",
+      "pct": 1.9,
+      "votes": 12505
+     },
+     {
+      "short": "Kanapatskaya",
+      "pct": 1.5,
+      "votes": 10270
+     },
+     {
+      "short": "Lukashenko",
+      "pct": 86.4,
+      "votes": 575486
+     },
+     {
+      "short": "Syrankov",
+      "pct": 3.4,
+      "votes": 22840
+     },
+     {
+      "short": "Khizhnyak",
+      "pct": 2.3,
+      "votes": 15169
+     },
+     {
+      "short": "Against all",
+      "pct": 4.4,
+      "votes": 29503
+     }
+    ]
+   },
+   "BY-MI": {
+    "total": 983296,
+    "results": [
+     {
+      "short": "Gaidukevich",
+      "pct": 2.4,
+      "votes": 23970
+     },
+     {
+      "short": "Kanapatskaya",
+      "pct": 2.0,
+      "votes": 19260
+     },
+     {
+      "short": "Lukashenko",
+      "pct": 85.6,
+      "votes": 841883
+     },
+     {
+      "short": "Syrankov",
+      "pct": 4.1,
+      "votes": 40804
+     },
+     {
+      "short": "Khizhnyak",
+      "pct": 1.7,
+      "votes": 16546
+     },
+     {
+      "short": "Against all",
+      "pct": 4.2,
+      "votes": 40833
+     }
+    ]
+   },
+   "BY-MA": {
+    "total": 726159,
+    "results": [
+     {
+      "short": "Gaidukevich",
+      "pct": 1.3,
+      "votes": 9420
+     },
+     {
+      "short": "Kanapatskaya",
+      "pct": 1.3,
+      "votes": 9712
+     },
+     {
+      "short": "Lukashenko",
+      "pct": 93.0,
+      "votes": 675114
+     },
+     {
+      "short": "Syrankov",
+      "pct": 1.5,
+      "votes": 11246
+     },
+     {
+      "short": "Khizhnyak",
+      "pct": 1.4,
+      "votes": 9932
+     },
+     {
+      "short": "Against all",
+      "pct": 1.5,
+      "votes": 10735
+     }
+    ]
+   },
+   "BY-HM": {
+    "total": 904183,
+    "results": [
+     {
+      "short": "Gaidukevich",
+      "pct": 3.0,
+      "votes": 26890
+     },
+     {
+      "short": "Kanapatskaya",
+      "pct": 3.4,
+      "votes": 31192
+     },
+     {
+      "short": "Lukashenko",
+      "pct": 80.2,
+      "votes": 725497
+     },
+     {
+      "short": "Syrankov",
+      "pct": 3.7,
+      "votes": 33383
+     },
+     {
+      "short": "Khizhnyak",
+      "pct": 2.4,
+      "votes": 21562
+     },
+     {
+      "short": "Against all",
+      "pct": 7.3,
+      "votes": 65659
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.rec.gov.by/uploads/files/Pdf/2024/stat22.pdf",
+   "https://en.wikipedia.org/wiki/2025_Belarusian_presidential_election"
+  ],
+  "notes": "Regional figures are the CEC's own table, region by region (oblasts plus Minsk city). Percentages recomputed by us from the CEC counts over valid votes (votes cast minus invalid ballots), so they differ from the CEC's percentages of votes cast (Lukashenko 86.82% there, 87.48% of valid votes, which matches Wikipedia). 'Against all' is a ballot option, not a candidate; it is kept as its own entry because it is over 1% nationally. Electorate and turnout by region are in the source but not stored here. Election not recognised as free and fair (OSCE, Tsikhanouskaya camp). Certification date not in source."
+ },
+ "presidential_reason": ""
+}

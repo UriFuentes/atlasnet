@@ -1,0 +1,8 @@
+{
+ "iso3": "VEN",
+ "country": "Venezuela",
+ "legislative": null,
+ "presidential": null,
+ "legislative_reason": "Most recent election (25 May 2025, National Assembly) has no usable percentages: the CNE-reported party-list totals (Great Patriotic Pole 5,024,475; Democratic Alliance 361,769; UNT-UNICA 304,425; Pencil Alliance 181,926; Neighborhood Force 141,588) come without a published valid-vote total or per-state tables, and the cited source could not be reached. Shares are withheld rather than estimated. Turnout was reported by the CNE as 42.66%.",
+ "presidential_reason": "Most recent presidential election (28 Jul 2024): the CNE declared Nicolas Maduro the winner (6,408,844 votes; Edmundo Gonzalez 5,326,104), but it has published no tally sheets or polling-station data, the opposition published scanned tally sheets that the CNE has not reconciled, and the result is disputed. It is not treated as a certified result. No regional breakdown is published. The CNE figures are recorded here for reference only."
+}

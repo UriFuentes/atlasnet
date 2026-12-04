@@ -1,0 +1,114 @@
+{
+ "iso3": "NIC",
+ "country": "Nicaragua",
+ "legislative": {
+  "name": "2021 Nicaraguan general election (National Assembly)",
+  "date": "2021-11-07",
+  "body": "National Assembly",
+  "vote": "closed party-list vote, national circumscription (90 seats: 70 departmental + 20 national; 1 reserved seat). Departmental constituency votes are not used for regions.",
+  "certified": "Consejo Supremo Electoral (CSE), 2021; certification date not stated in the sources used",
+  "national": [
+   {
+    "party": "Sandinista National Liberation Front",
+    "short": "FSLN",
+    "pct": 74.17,
+    "votes": 2039717
+   },
+   {
+    "party": "Constitutionalist Liberal Party",
+    "short": "PLC",
+    "pct": 9.45,
+    "votes": 259789
+   },
+   {
+    "party": "Nicaraguan Liberal Alliance",
+    "short": "ALN",
+    "pct": 5.1,
+    "votes": 140199
+   },
+   {
+    "party": "Independent Liberal Party",
+    "short": "PLI",
+    "pct": 4.67,
+    "votes": 128520
+   },
+   {
+    "party": "Alliance for the Republic",
+    "short": "APR",
+    "pct": 4.65,
+    "votes": 127997
+   },
+   {
+    "party": "Nicaraguan Party of the Christian Path",
+    "short": "CCN",
+    "pct": 1.96,
+    "votes": 53959
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_Nicaraguan_general_election",
+   "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Nicaragua_de_2021"
+  ],
+  "notes": "National circunscripcion figures (CSE, via es.wikipedia): valid votes 2,750,181. YATAMA (25,718 votes, 0.93%) contested only the departmental constituencies and has no national list, so it does not appear in the national array. Departmental constituency results (by department) are not given in the Wikipedia articles checked; regions is empty. The 2026 general election was not held (a constitutional amendment moved it to November 2027; on 20 July 2026 Ortega announced the abolition of the electoral system)."
+ },
+ "presidential": {
+  "name": "2021 Nicaraguan general election (presidential)",
+  "date": "2021-11-07",
+  "round": "single round",
+  "certified": "Consejo Supremo Electoral (CSE), 2021; certification date not stated in the sources used",
+  "national": [
+   {
+    "party": "Sandinista National Liberation Front",
+    "short": "FSLN",
+    "candidate": "Daniel Ortega",
+    "pct": 75.87,
+    "votes": 2093834
+   },
+   {
+    "party": "Constitutionalist Liberal Party",
+    "short": "PLC",
+    "candidate": "Walter Espinoza",
+    "pct": 14.33,
+    "votes": 395406
+   },
+   {
+    "party": "Nicaraguan Party of the Christian Path",
+    "short": "CCN",
+    "candidate": "Guillermo Osorno",
+    "pct": 3.26,
+    "votes": 89853
+   },
+   {
+    "party": "Nicaraguan Liberal Alliance",
+    "short": "ALN",
+    "candidate": "Marcelo Montiel",
+    "pct": 3.11,
+    "votes": 85711
+   },
+   {
+    "party": "Alliance for the Republic",
+    "short": "APR",
+    "candidate": "Gerson Gutiérrez",
+    "pct": 1.75,
+    "votes": 48429
+   },
+   {
+    "party": "Independent Liberal Party",
+    "short": "PLI",
+    "candidate": "Mauricio Orué",
+    "pct": 1.69,
+    "votes": 46510
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_Nicaraguan_general_election",
+   "https://es.wikipedia.org/wiki/Elecciones_generales_de_Nicaragua_de_2021",
+   "https://www.cse.gob.ni/es/elecciones/elecciones-generales-2021"
+  ],
+  "notes": "Figures from the en.wikipedia article's CSE table (candidate votes sum to valid votes 2,759,743; Ortega 75.87%). The es.wikipedia table gives different numbers for some candidates (Ortega 2,053,342, 75.92%) whose votes do not add to the same valid total; the en table was used. Regions: no department-level presidential table found, so regions is empty."
+ },
+ "presidential_reason": "",
+ "legislative_reason": ""
+}

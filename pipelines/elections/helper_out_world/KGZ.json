@@ -1,0 +1,179 @@
+{
+ "iso3": "KGZ",
+ "country": "Kyrgyzstan",
+ "legislative": {
+  "name": "2021 Kyrgyz parliamentary election",
+  "date": "2021-11-28",
+  "body": "Supreme Council (Jogorku Kenesh)",
+  "vote": "nationwide party-list vote (54 of 90 seats); the 36 single-seat district votes are not included",
+  "certified": "Central Election Commission (CEC), results published December 2021",
+  "national": [
+   {
+    "party": "Ata-Jurt Kyrgyzstan",
+    "short": "Ata-Jurt",
+    "pct": 19.07,
+    "votes": 223705
+   },
+   {
+    "party": "Ishenim",
+    "short": "Ishenim",
+    "pct": 15.03,
+    "votes": 176287
+   },
+   {
+    "party": "Yntymak",
+    "short": "Yntymak",
+    "pct": 12.13,
+    "votes": 142262
+   },
+   {
+    "party": "Alliance",
+    "short": "Alliance",
+    "pct": 9.19,
+    "votes": 107776
+   },
+   {
+    "party": "United Kyrgyzstan",
+    "short": "United Kyrgyzstan",
+    "pct": 7.77,
+    "votes": 91115
+   },
+   {
+    "party": "Light of Faith",
+    "short": "Light of Faith",
+    "pct": 6.78,
+    "votes": 79507
+   },
+   {
+    "party": "El Ümütü",
+    "short": "El Ümütü",
+    "pct": 4.96,
+    "votes": 58197
+   },
+   {
+    "party": "Azattyk Democratic Party",
+    "short": "Azattyk",
+    "pct": 4.49,
+    "votes": 52655
+   },
+   {
+    "party": "Ata Meken Socialist Party",
+    "short": "Ata-Meken",
+    "pct": 3.94,
+    "votes": 46200
+   },
+   {
+    "party": "Social Democrats",
+    "short": "Social Democrats",
+    "pct": 3.51,
+    "votes": 41200
+   },
+   {
+    "party": "Uluttar Birimdigi",
+    "short": "Uluttar Birimdigi",
+    "pct": 2.7,
+    "votes": 31663
+   },
+   {
+    "party": "Mekenchil El Democratic Party",
+    "short": "Mekenchil",
+    "pct": 1.76,
+    "votes": 20626
+   },
+   {
+    "party": "Liberal Democratic Party of Kyrgyzstan \"Bagyt\"",
+    "short": "Liberal Democratic Party of Kyrgyzstan \"Bagyt\"",
+    "pct": 1.08,
+    "votes": 12704
+   },
+   {
+    "party": "Patriotic Party of the Unity of Kyrgyzstan",
+    "short": "Patriotic Party of the Unity of Kyrgyzstan",
+    "pct": 1.06,
+    "votes": 12474
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 6.55,
+    "votes": 76825
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_Kyrgyz_parliamentary_election",
+   "https://shailoo.gov.kg/ru/news/5567/"
+  ],
+  "notes": "Newer election not used: the 30 Nov 2025 Supreme Council election is reported on Wikipedia only as preliminary results (its results page shows 3 seats cancelled and the 13th district annulled), and no CEC certification was found in the sources. Party-list percentages are computed by us: party votes / (all list party votes + 'against all' 28,202), so the shares are our calculation, not the published figures. 'Others' = parties under 1% plus 'against all' votes. Regional list totals (7 regions) are not published in the Wikipedia article, so regions is empty; the CEC regional ballot counts were not retrieved."
+ },
+ "presidential": {
+  "name": "2021 Kyrgyz presidential election",
+  "date": "2021-01-10",
+  "round": "single round",
+  "certified": "Central Election Commission (CEC); certification date not stated in the sources",
+  "national": [
+   {
+    "party": "Mekenchil",
+    "short": "Japarov",
+    "candidate": "Sadyr Japarov",
+    "pct": 79.83,
+    "votes": 1105248
+   },
+   {
+    "party": "United Kyrgyzstan",
+    "short": "Madumarov",
+    "candidate": "Adakhan Madumarov",
+    "pct": 6.84,
+    "votes": 94741
+   },
+   {
+    "party": "Independent",
+    "short": "Tolbayev",
+    "candidate": "Babur Tolbayev",
+    "pct": 2.38,
+    "votes": 32979
+   },
+   {
+    "party": "Bir Bol",
+    "short": "Arstanbek",
+    "candidate": "Myktybek Arstanbek",
+    "pct": 1.7,
+    "votes": 23583
+   },
+   {
+    "party": "Independent",
+    "short": "Segizbaev",
+    "candidate": "Abdil Segizbaev",
+    "pct": 1.47,
+    "votes": 20335
+   },
+   {
+    "party": "Independent",
+    "short": "Tashov",
+    "candidate": "Imamidin Tashov",
+    "pct": 1.18,
+    "votes": 16383
+   },
+   {
+    "party": "Reform",
+    "short": "Sooronkulova",
+    "candidate": "Klara Sooronkulova",
+    "pct": 1.01,
+    "votes": 14005
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 5.58,
+    "votes": 77192
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_Kyrgyz_presidential_election",
+   "https://newess.shailoo.gov.kg/en/election/11099/ballot-count?type=NW_ROOT"
+  ],
+  "notes": "Candidate votes from the Wikipedia results table. Percentages = votes / (all candidate votes + 'against all' 18,673), which reproduces the published 79.83% for Japarov. 'Others' = candidates under 1% plus 'against all' votes. Wikipedia gives regional results only as a map ('Results by district'); no regional table was found, so regions is empty."
+ },
+ "presidential_reason": ""
+}

@@ -1,0 +1,372 @@
+{
+ "iso3": "LKA",
+ "country": "Sri Lanka",
+ "legislative": {
+  "name": "2024 Sri Lankan parliamentary election",
+  "date": "2024-11-14",
+  "body": "Parliament of Sri Lanka",
+  "vote": "district list votes (open-list PR across 22 electoral districts), summed to provinces",
+  "certified": "2024-11-15, Election Commission of Sri Lanka",
+  "national": [
+   {
+    "party": "National People's Power",
+    "short": "NPP",
+    "pct": 61.56,
+    "votes": 6863186
+   },
+   {
+    "party": "Samagi Jana Balawegaya",
+    "short": "SJB",
+    "pct": 17.66,
+    "votes": 1968716
+   },
+   {
+    "party": "New Democratic Front (Sri Lanka)",
+    "short": "NDF",
+    "pct": 4.49,
+    "votes": 500835
+   },
+   {
+    "party": "Sri Lanka Podujana Peramuna",
+    "short": "SLPP",
+    "pct": 3.14,
+    "votes": 350429
+   },
+   {
+    "party": "Ilankai Tamil Arasu Kachchi",
+    "short": "ITAK",
+    "pct": 2.31,
+    "votes": 257813
+   },
+   {
+    "party": "Sarvajana Balaya",
+    "short": "Sarvajana Balaya",
+    "pct": 1.6,
+    "votes": 178006
+   },
+   {
+    "party": "Independents",
+    "short": "Independents",
+    "pct": 2.2,
+    "votes": 245458
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 7.03,
+    "votes": 783563
+   }
+  ],
+  "regions": {
+   "LKA-4": {
+    "total": 3068929,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 69.72,
+      "votes": 2139793
+     },
+     {
+      "short": "SJB",
+      "pct": 15.89,
+      "votes": 487626
+     },
+     {
+      "short": "NDF",
+      "pct": 4.33,
+      "votes": 132789
+     },
+     {
+      "short": "SLPP",
+      "pct": 3.63,
+      "votes": 111468
+     },
+     {
+      "short": "Others",
+      "pct": 6.43,
+      "votes": 197253
+     }
+    ]
+   },
+   "LKA-8": {
+    "total": 1437081,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 58.69,
+      "votes": 843441
+     },
+     {
+      "short": "SJB",
+      "pct": 20.93,
+      "votes": 300728
+     },
+     {
+      "short": "NDF",
+      "pct": 4.47,
+      "votes": 64242
+     },
+     {
+      "short": "SLPP",
+      "pct": 2.23,
+      "votes": 32035
+     },
+     {
+      "short": "Others",
+      "pct": 13.68,
+      "votes": 196635
+     }
+    ]
+   },
+   "LKA-5": {
+    "total": 1399682,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 68.45,
+      "votes": 958052
+     },
+     {
+      "short": "SJB",
+      "pct": 15.73,
+      "votes": 220131
+     },
+     {
+      "short": "NDF",
+      "pct": 5.7,
+      "votes": 79759
+     },
+     {
+      "short": "SLPP",
+      "pct": 4.78,
+      "votes": 66901
+     },
+     {
+      "short": "Others",
+      "pct": 5.35,
+      "votes": 74839
+     }
+    ]
+   },
+   "LKA-2": {
+    "total": 521198,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 23.16,
+      "votes": 120724
+     },
+     {
+      "short": "SJB",
+      "pct": 9.12,
+      "votes": 47508
+     },
+     {
+      "short": "ITAK",
+      "pct": 17.85,
+      "votes": 93038
+     },
+     {
+      "short": "SLPP",
+      "pct": 0.27,
+      "votes": 1387
+     },
+     {
+      "short": "Others",
+      "pct": 49.61,
+      "votes": 258541
+     }
+    ]
+   },
+   "LKA-1": {
+    "total": 854865,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 33.79,
+      "votes": 288842
+     },
+     {
+      "short": "SJB",
+      "pct": 12.63,
+      "votes": 107948
+     },
+     {
+      "short": "ITAK",
+      "pct": 19.27,
+      "votes": 164775
+     },
+     {
+      "short": "NDF",
+      "pct": 5.09,
+      "votes": 43490
+     },
+     {
+      "short": "SLPP",
+      "pct": 0.97,
+      "votes": 8316
+     },
+     {
+      "short": "Others",
+      "pct": 28.25,
+      "votes": 241494
+     }
+    ]
+   },
+   "LKA-3": {
+    "total": 1316296,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 67.69,
+      "votes": 891052
+     },
+     {
+      "short": "SJB",
+      "pct": 19.38,
+      "votes": 255073
+     },
+     {
+      "short": "NDF",
+      "pct": 3.48,
+      "votes": 45814
+     },
+     {
+      "short": "SLPP",
+      "pct": 3.79,
+      "votes": 49860
+     },
+     {
+      "short": "Others",
+      "pct": 5.66,
+      "votes": 74497
+     }
+    ]
+   },
+   "LKA-9": {
+    "total": 732751,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 66.97,
+      "votes": 490702
+     },
+     {
+      "short": "SJB",
+      "pct": 19.38,
+      "votes": 141998
+     },
+     {
+      "short": "NDF",
+      "pct": 4.79,
+      "votes": 35114
+     },
+     {
+      "short": "SLPP",
+      "pct": 2.17,
+      "votes": 15894
+     },
+     {
+      "short": "Others",
+      "pct": 6.69,
+      "votes": 49043
+     }
+    ]
+   },
+   "LKA-7": {
+    "total": 741562,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 60.67,
+      "votes": 449910
+     },
+     {
+      "short": "SJB",
+      "pct": 22.25,
+      "votes": 164972
+     },
+     {
+      "short": "NDF",
+      "pct": 6.36,
+      "votes": 47147
+     },
+     {
+      "short": "SLPP",
+      "pct": 3.09,
+      "votes": 22879
+     },
+     {
+      "short": "Others",
+      "pct": 7.64,
+      "votes": 56654
+     }
+    ]
+   },
+   "LKA-6": {
+    "total": 1078521,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 63.11,
+      "votes": 680670
+     },
+     {
+      "short": "SJB",
+      "pct": 22.51,
+      "votes": 242732
+     },
+     {
+      "short": "NDF",
+      "pct": 4.87,
+      "votes": 52480
+     },
+     {
+      "short": "SLPP",
+      "pct": 3.87,
+      "votes": 41689
+     },
+     {
+      "short": "Others",
+      "pct": 5.65,
+      "votes": 60950
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election",
+   "https://elections.gov.lk/Pages/2024/PE_2024_Results.html"
+  ],
+  "notes": "Regional figures: the 22 electoral-district rows of the 'District results' table were summed into the nine provinces (each district belongs to one province per the source's Province column; Vanni district = Northern province). Shares in each province are of the six columns shown in the source: NPP, SJB, ITAK, NDF, SLPP and Others. Others in the regions therefore includes all other parties and independents, which the source does not split by district. National figures come from the results infobox (51 entries, valid total 11,148,006 used for national shares). The district columns total 11,150,885, a difference of 2,879 votes that is in the source, not corrected. Party columns in the districts reconcile exactly to the national totals for NPP, SJB, NDF, SLPP and ITAK. Sarvajana Balaya (about 1.6% nationally) is in national Others only, because the district table does not break it out. Percentages are of valid votes."
+ },
+ "presidential": {
+  "name": "2024 Sri Lankan presidential election",
+  "date": "2024-09-21",
+  "round": "final count after second preferences (top two)",
+  "certified": "2024-09-22, Election Commission of Sri Lanka (declared; Gazette Extraordinary 2402/26)",
+  "national": [
+   {
+    "party": "National People's Power",
+    "short": "NPP",
+    "candidate": "Anura Kumara Dissanayake",
+    "pct": 55.89,
+    "votes": 5740179
+   },
+   {
+    "party": "Samagi Jana Balawegaya",
+    "short": "SJB",
+    "candidate": "Sajith Premadasa",
+    "pct": 44.11,
+    "votes": 4530902
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Sri_Lankan_presidential_election",
+   "https://elections.gov.lk/web/wp-content/uploads/2024/09/PRE_2024_Results/All_Island_Final_Votes.pdf"
+  ],
+  "notes": "Sri Lanka uses the contingent vote: after first preferences no candidate exceeded 50%, so second preferences were counted between the top two (Dissanayake 5,740,179; Premadasa 4,530,902 in the final count). The final-count totals are the 'Total votes' column of the source; percentages are of the two final-count totals (55.89% and 44.11%). Regional figures were not recorded: the source's by-district table gives first-preference votes only, not the final count, so it is not the final round. The 'final round' rule means these were left out. National figures are recorded only for the final count."
+ },
+ "presidential_reason": ""
+}

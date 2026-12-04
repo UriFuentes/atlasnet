@@ -1,0 +1,66 @@
+{
+ "iso3": "MNP",
+ "country": "Northern Mariana Islands",
+ "legislative": {
+  "name": "2026 Northern Mariana Islands general election (House of Representatives)",
+  "date": "2026-11-03",
+  "body": "House of Representatives (Commonwealth Legislature)",
+  "vote": "candidate votes in the seven House districts, summed by party label (multi-member block voting)",
+  "certified": "2026-11-06, Commonwealth Election Commission",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Independent",
+    "pct": 47.63,
+    "votes": 19469
+   },
+   {
+    "party": "Republican Party (Northern Mariana Islands)",
+    "short": "Republican",
+    "pct": 39.94,
+    "votes": 16326
+   },
+   {
+    "party": "Democratic Party (Northern Mariana Islands)",
+    "short": "Democratic",
+    "pct": 12.44,
+    "votes": 5084
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://www.votecnmi.gov.mp/general-election-2026.php",
+   "https://en.wikipedia.org/wiki/2026_Northern_Mariana_Islands_general_election"
+  ],
+  "notes": "Official CEC page (Certified November 6, 2026) lists 37 House candidates in 7 districts with party labels; 'Non-Partisan' rows are municipal council and not used. National pct = each party's share of total candidate votes (40,879), not of ballots, because each voter may vote for several candidates in block districts; EV and ABS votes are included. Regions filled only where a district equals the municipality: MNP-1 Rota = District 7 (one seat, unopposed, 962 votes); MNP-2 Tinian = District 6 'Tinian & Aguiguan' (one seat, unopposed, 909 votes), taking Aguiguan as part of Tinian Municipality. Saipan (MNP-3) and Northern Islands (MNP-4) are not filled: District 4 is 'Saipan & Northern Islands' and its early-vote column covers both islands, so Saipan and Northern Islands cannot be separated. Districts 1, 2, 3 and 5 are Saipan-only, but the Saipan total needs district 4 too. The 2026 governor runoff is not used because the CEC page still shows it as UNOFFICIAL with ballots being counted. Review: only Rota (unopposed) and Tinian could be filled, so the map shows national results only."
+ },
+ "presidential": {
+  "name": "2022 Northern Mariana Islands gubernatorial election",
+  "date": "2022-11-25",
+  "round": "runoff (second round)",
+  "certified": "2022-12-16, Commonwealth Election Commission",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Palacios",
+    "candidate": "Arnold Palacios",
+    "pct": 54.14,
+    "votes": 7394
+   },
+   {
+    "party": "Republican Party (Northern Mariana Islands)",
+    "short": "Torres",
+    "candidate": "Ralph Torres",
+    "pct": 45.86,
+    "votes": 6263
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://web.archive.org/web/20221227161334/https://www.votecnmi.gov.mp/2022-election-results",
+   "https://en.wikipedia.org/wiki/2022_Northern_Mariana_Islands_gubernatorial_election"
+  ],
+  "notes": "Most recent certified governor election (runoff certified 16 Dec 2022 by the CEC; live CEC page no longer exists, so the Wikipedia Archive snapshot is cited). The 2026 governor runoff (20 Nov 2026) is not certified (CEC page: UNOFFICIAL, absentee ballots due 4 Dec 2026); Wikipedia shows Torres 6,352 vs Attao 5,609 but those figures are not used. Regions left empty: the runoff table gives early (EV) and absentee (ABS) votes only as territory-wide totals, so the election-day ED1-ED7 columns cannot be turned into island totals without the EV/ABS votes."
+ },
+ "presidential_reason": ""
+}

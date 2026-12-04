@@ -1,0 +1,659 @@
+{
+ "iso3": "ECU",
+ "country": "Ecuador",
+ "legislative": {
+  "name": "2025 Ecuadorian general election (National Assembly)",
+  "date": "2025-02-09",
+  "body": "National Assembly",
+  "vote": "provincial-list (proportional) vote for the 130 provincial seats; national list (15) and overseas list (6) not used",
+  "certified": "2025-02-24, Consejo Nacional Electoral (CNE), plenary proclamation of numerical results",
+  "national": [
+   {
+    "party": "Revolución Ciudadana–RETO (alliance)",
+    "short": "RC-RETO",
+    "pct": 38.18,
+    "votes": 3522966
+   },
+   {
+    "party": "National Democratic Action",
+    "short": "ADN",
+    "pct": 37.36,
+    "votes": 3447784
+   },
+   {
+    "party": "Social Christian Party",
+    "short": "PSC",
+    "pct": 4.09,
+    "votes": 377126
+   },
+   {
+    "party": "Pachakutik",
+    "short": "Pachakutik",
+    "pct": 4.31,
+    "votes": 397618
+   },
+   {
+    "party": "Sociedad Patriótica Party",
+    "short": "PSP",
+    "pct": 1.77,
+    "votes": 163737
+   },
+   {
+    "party": "Popular Unity",
+    "short": "UP",
+    "pct": 1.7,
+    "votes": 156785
+   },
+   {
+    "party": "Movimiento Construye",
+    "short": "Construye",
+    "pct": 1.42,
+    "votes": 130804
+   },
+   {
+    "party": "SUMA Party",
+    "short": "SUMA",
+    "pct": 2.12,
+    "votes": 195789
+   },
+   {
+    "party": "Movimiento CREO",
+    "short": "CREO",
+    "pct": 1.18,
+    "votes": 108741
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 7.87,
+    "votes": 726048
+   }
+  ],
+  "regions": {
+   "EC-A": {
+    "results": [
+     {
+      "short": "RC-RETO",
+      "pct": 31.87
+     },
+     {
+      "short": "ADN",
+      "pct": 40.46
+     },
+     {
+      "short": "Pachakutik",
+      "pct": 5.13
+     },
+     {
+      "short": "PSC",
+      "pct": 1.99
+     },
+     {
+      "short": "PSP",
+      "pct": 1.96
+     },
+     {
+      "short": "UP",
+      "pct": 3.52
+     },
+     {
+      "short": "Construye",
+      "pct": 0.95
+     },
+     {
+      "short": "SUMA",
+      "pct": 5.09
+     },
+     {
+      "short": "CREO",
+      "pct": 3.08
+     },
+     {
+      "short": "Others",
+      "pct": 5.95
+     }
+    ]
+   },
+   "EC-O": {
+    "results": [
+     {
+      "short": "RC-RETO",
+      "pct": 36.46
+     },
+     {
+      "short": "ADN",
+      "pct": 33.6
+     },
+     {
+      "short": "PSC",
+      "pct": 2.81
+     },
+     {
+      "short": "PSP",
+      "pct": 0.9
+     },
+     {
+      "short": "UP",
+      "pct": 0.68
+     },
+     {
+      "short": "Construye",
+      "pct": 2.75
+     },
+     {
+      "short": "SUMA",
+      "pct": 4.41
+     },
+     {
+      "short": "CREO",
+      "pct": 0.43
+     },
+     {
+      "short": "Others",
+      "pct": 17.97
+     }
+    ]
+   },
+   "EC-G": {
+    "results": [
+     {
+      "short": "RC-RETO",
+      "pct": 40.3
+     },
+     {
+      "short": "ADN",
+      "pct": 46.29
+     },
+     {
+      "short": "Pachakutik",
+      "pct": 0.64
+     },
+     {
+      "short": "PSC",
+      "pct": 5.37
+     },
+     {
+      "short": "PSP",
+      "pct": 1.31
+     },
+     {
+      "short": "UP",
+      "pct": 1.11
+     },
+     {
+      "short": "Construye",
+      "pct": 0.42
+     },
+     {
+      "short": "SUMA",
+      "pct": 0.49
+     },
+     {
+      "short": "CREO",
+      "pct": 0.55
+     },
+     {
+      "short": "Others",
+      "pct": 3.52
+     }
+    ]
+   },
+   "EC-R": {
+    "results": [
+     {
+      "short": "RC-RETO",
+      "pct": 44.44
+     },
+     {
+      "short": "ADN",
+      "pct": 31.66
+     },
+     {
+      "short": "Pachakutik",
+      "pct": 0.53
+     },
+     {
+      "short": "PSC",
+      "pct": 13.32
+     },
+     {
+      "short": "PSP",
+      "pct": 2.83
+     },
+     {
+      "short": "UP",
+      "pct": 0.6
+     },
+     {
+      "short": "Construye",
+      "pct": 1.47
+     },
+     {
+      "short": "SUMA",
+      "pct": 1.95
+     },
+     {
+      "short": "CREO",
+      "pct": 0.78
+     },
+     {
+      "short": "Others",
+      "pct": 2.42
+     }
+    ]
+   },
+   "EC-P": {
+    "results": [
+     {
+      "short": "RC-RETO",
+      "pct": 29.12
+     },
+     {
+      "short": "ADN",
+      "pct": 53.66
+     },
+     {
+      "short": "Pachakutik",
+      "pct": 4.89
+     },
+     {
+      "short": "PSC",
+      "pct": 1.13
+     },
+     {
+      "short": "PSP",
+      "pct": 1.78
+     },
+     {
+      "short": "UP",
+      "pct": 1.43
+     },
+     {
+      "short": "Construye",
+      "pct": 0.79
+     },
+     {
+      "short": "SUMA",
+      "pct": 1.86
+     },
+     {
+      "short": "CREO",
+      "pct": 0.97
+     },
+     {
+      "short": "Others",
+      "pct": 4.38
+     }
+    ]
+   },
+   "EC-T": {
+    "results": [
+     {
+      "short": "RC-RETO",
+      "pct": 19.58
+     },
+     {
+      "short": "ADN",
+      "pct": 46.69
+     },
+     {
+      "short": "Pachakutik",
+      "pct": 9.1
+     },
+     {
+      "short": "PSC",
+      "pct": 2.33
+     },
+     {
+      "short": "PSP",
+      "pct": 1.27
+     },
+     {
+      "short": "UP",
+      "pct": 0.62
+     },
+     {
+      "short": "Construye",
+      "pct": 0.84
+     },
+     {
+      "short": "SUMA",
+      "pct": 2.93
+     },
+     {
+      "short": "CREO",
+      "pct": 0.78
+     },
+     {
+      "short": "Others",
+      "pct": 15.87
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Ecuadorian_general_election",
+   "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Ecuador_de_2025",
+   "https://es.wikipedia.org/wiki/Anexo:Resultados_de_las_elecciones_legislativas_de_Ecuador_de_2025_por_provincias"
+  ],
+  "notes": "National figures = provincial-list votes summed over all provinces (Spanish Wikipedia results table; 9,227,398 valid votes = total minus blank and null); percentages recomputed on valid votes; parties under 1% nationally are in Others. Revolución Ciudadana and RETO ran as one alliance and are one entry. Regions: CNE provincial percentages from the Spanish Wikipedia annex. Only 6 of 24 provinces are filled (Azuay, Guayas, El Oro, Pichincha, Los Ríos, Tungurahua). The other 18 are left out because their rows include coalition or footnoted lists (e.g. Revolución Ciudadana with other movements, SUMA-Avanza, PSC-led coalitions) whose shares cannot be assigned to one party in the national table; Cañar was also left out because its table row could not be aligned to party columns. Overseas (6 seats) is excluded from regions. Region percentages are of provincial valid votes as published; no region vote totals are given."
+ },
+ "presidential": {
+  "name": "2025 Ecuadorian presidential election",
+  "date": "2025-04-13",
+  "round": "second round",
+  "certified": "2025-04-13, Consejo Nacional Electoral declared winner (formal proclamation date not located in sources)",
+  "national": [
+   {
+    "party": "National Democratic Action",
+    "short": "ADN",
+    "candidate": "Daniel Noboa",
+    "pct": 55.63,
+    "votes": 5870618
+   },
+   {
+    "party": "Citizen Revolution Movement–RETO",
+    "short": "RC-RETO",
+    "candidate": "Luisa González",
+    "pct": 44.37,
+    "votes": 4683260
+   }
+  ],
+  "regions": {
+   "EC-A": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 62.71
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 37.29
+     }
+    ]
+   },
+   "EC-B": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 67.71
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 32.29
+     }
+    ]
+   },
+   "EC-F": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 63.58
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 36.42
+     }
+    ]
+   },
+   "EC-C": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 61.07
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 38.93
+     }
+    ]
+   },
+   "EC-H": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 70.43
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 29.57
+     }
+    ]
+   },
+   "EC-X": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 62.49
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 37.51
+     }
+    ]
+   },
+   "EC-O": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 52.38
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 47.62
+     }
+    ]
+   },
+   "EC-E": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 48.34
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 51.66
+     }
+    ]
+   },
+   "EC-W": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 65.02
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 34.98
+     }
+    ]
+   },
+   "EC-G": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 52.29
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 47.71
+     }
+    ]
+   },
+   "EC-I": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 52.81
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 47.19
+     }
+    ]
+   },
+   "EC-L": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 67.93
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 32.07
+     }
+    ]
+   },
+   "EC-R": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 43.51
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 56.49
+     }
+    ]
+   },
+   "EC-M": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 36.55
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 63.45
+     }
+    ]
+   },
+   "EC-S": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 71.35
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 28.65
+     }
+    ]
+   },
+   "EC-N": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 73.07
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 26.93
+     }
+    ]
+   },
+   "EC-D": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 51.75
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 48.25
+     }
+    ]
+   },
+   "EC-Y": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 75.4
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 24.6
+     }
+    ]
+   },
+   "EC-P": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 62.11
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 37.89
+     }
+    ]
+   },
+   "EC-SE": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 46.54
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 53.46
+     }
+    ]
+   },
+   "EC-SD": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 55.07
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 44.93
+     }
+    ]
+   },
+   "EC-U": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 41.47
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 58.53
+     }
+    ]
+   },
+   "EC-T": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 78.55
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 21.45
+     }
+    ]
+   },
+   "EC-Z": {
+    "results": [
+     {
+      "short": "ADN",
+      "pct": 71.22
+     },
+     {
+      "short": "RC-RETO",
+      "pct": 28.78
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Ecuadorian_general_election",
+   "https://es.wikipedia.org/wiki/Anexo:Resultados_de_las_elecciones_presidenciales_de_Ecuador_de_2025_por_nivel_seccional"
+  ],
+  "notes": "Final round (second round, 13 April 2025). National percentages computed from the two candidates' votes (10,553,878). Regional percentages are the two-candidate shares per province from the Spanish Wikipedia annex (CNE data; provinces with 100% of actas processed); no regional vote counts given. Certification date not confirmed from a source; the CNE declared the winner on 13 April."
+ },
+ "presidential_reason": ""
+}

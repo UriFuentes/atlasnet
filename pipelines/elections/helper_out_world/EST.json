@@ -1,0 +1,75 @@
+{
+ "iso3": "EST",
+ "country": "Estonia",
+ "legislative": {
+  "name": "2023 Estonian parliamentary election",
+  "date": "2023-03-05",
+  "body": "Riigikogu",
+  "vote": "open-list proportional vote, national list votes (party list total)",
+  "certified": "not confirmed in source (results published by the National Electoral Committee on valimised.ee; formal certification date not found)",
+  "national": [
+   {
+    "party": "Estonian Reform Party",
+    "short": "Reform",
+    "pct": 31.2,
+    "votes": 190632
+   },
+   {
+    "party": "Conservative People's Party of Estonia",
+    "short": "EKRE",
+    "pct": 16.1,
+    "votes": 97966
+   },
+   {
+    "party": "Estonian Centre Party",
+    "short": "Centre",
+    "pct": 15.3,
+    "votes": 93254
+   },
+   {
+    "party": "Estonia 200",
+    "short": "E200",
+    "pct": 13.3,
+    "votes": 81329
+   },
+   {
+    "party": "Social Democratic Party",
+    "short": "SDE",
+    "pct": 9.3,
+    "votes": 56584
+   },
+   {
+    "party": "Isamaa",
+    "short": "Isamaa",
+    "pct": 8.2,
+    "votes": 50118
+   },
+   {
+    "party": "Estonian United Left Party",
+    "short": "EÜVP",
+    "pct": 2.4,
+    "votes": 14605
+   },
+   {
+    "party": "Parempoolsed",
+    "short": "Parempoolsed",
+    "pct": 2.3,
+    "votes": 14037
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.9,
+    "votes": 11774
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Estonian_parliamentary_election",
+   "https://rk2023.valimised.ee/et/election-result/index.html"
+  ],
+  "notes": "Regions: only three of the 15 counties map exactly onto one electoral district: Pärnu = district 12, Ida-Viru = district 7, Lääne-Viru = district 6. These three are filled from the Wikipedia 'Results by constituency' table (percentages only, no vote counts). The other 12 counties are not filled: the 12 electoral districts combine several counties (e.g. Harju excl. Tallinn + Rapla; Hiiu+Lääne+Saare; Järva+Viljandi; Jõgeva+Tartu excl. city; Võru+Valga+Põlva; Tallinn and Tartu city are separate districts), and no county-level table was found. National figures are list votes (valid total 610,299; invalid 3,502). Parties below 1% nationally (Greens, Independents) are in Others. Regional Others = Greens and Independents combined. Seats are not recorded here. Review: only 3 of 15 counties matched electoral districts, so the map shows national results only."
+ },
+ "presidential": null,
+ "presidential_reason": "President elected by the Riigikogu or by an electoral college, not by direct popular vote (last election 2021)"
+}

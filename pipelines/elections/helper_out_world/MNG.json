@@ -1,0 +1,556 @@
+{
+ "iso3": "MNG",
+ "country": "Mongolia",
+ "legislative": {
+  "name": "2024 Mongolian parliamentary election",
+  "date": "2024-06-28",
+  "body": "State Great Khural",
+  "vote": "closed-list proportional vote, 48 seats elected nationally (the list vote of the mixed system); the other 78 seats are multi-member constituency (MNTV) and are not used here",
+  "certified": "2024-07-01, General Election Commission of Mongolia (full official results)",
+  "national": [
+   {
+    "party": "Mongolian People's Party",
+    "short": "MPP",
+    "pct": 35.0,
+    "votes": 509482
+   },
+   {
+    "party": "Democratic Party",
+    "short": "DP",
+    "pct": 30.1,
+    "votes": 438506
+   },
+   {
+    "party": "HUN Party",
+    "short": "HUN",
+    "pct": 10.4,
+    "votes": 151111
+   },
+   {
+    "party": "National Coalition",
+    "short": "NC",
+    "pct": 5.2,
+    "votes": 75196
+   },
+   {
+    "party": "Civil Will–Green Party",
+    "short": "CWG",
+    "pct": 5.0,
+    "votes": 73006
+   },
+   {
+    "party": "New United Coalition",
+    "short": "NUC",
+    "pct": 4.8,
+    "votes": 69682
+   },
+   {
+    "party": "Truth and Right Party",
+    "short": "TRP",
+    "pct": 2.8,
+    "votes": 40783
+   },
+   {
+    "party": "Civil Movement Party",
+    "short": "CMP",
+    "pct": 1.4,
+    "votes": 20443
+   },
+   {
+    "party": "Republican Party",
+    "short": "RP",
+    "pct": 1.3,
+    "votes": 19635
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.9,
+    "votes": 57344
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+   "https://m-election.mn/news/6860"
+  ],
+  "notes": "No regional list results in the sources: the list vote is counted nationally, and the by-constituency tables give the 78 MNTV candidate votes for 13 multi-member constituencies, which do not match the job's aimag regions, so regions is empty. National shares are of the sum of the 21 list-party vote totals in the source (1,455,188 votes). Parties under 1% (e.g. The Civic Unity Party 0.94%) are in Others."
+ },
+ "presidential": {
+  "name": "2021 Mongolian presidential election",
+  "date": "2021-06-09",
+  "round": "first round (won outright)",
+  "certified": "not dated in the sources; General Election Commission of Mongolia (official results, as cited)",
+  "national": [
+   {
+    "party": "Mongolian People's Party",
+    "short": "MPP",
+    "candidate": "Ukhnaagiin Khürelsükh",
+    "pct": 72.0,
+    "votes": 823326
+   },
+   {
+    "party": "Right Person Electorate Coalition",
+    "short": "RPEC",
+    "candidate": "Dangaasürengiin Enkhbat",
+    "pct": 21.6,
+    "votes": 246968
+   },
+   {
+    "party": "Democratic Party",
+    "short": "DP",
+    "candidate": "Sodnomzunduin Erdene",
+    "pct": 6.4,
+    "votes": 72832
+   }
+  ],
+  "regions": {
+   "MN-073": {
+    "total": 33102,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 72.1,
+      "votes": 23870
+     },
+     {
+      "short": "RPEC",
+      "pct": 9.2,
+      "votes": 3046
+     },
+     {
+      "short": "DP",
+      "pct": 18.7,
+      "votes": 6186
+     }
+    ]
+   },
+   "MN-071": {
+    "total": 33726,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 87.4,
+      "votes": 29474
+     },
+     {
+      "short": "RPEC",
+      "pct": 4.8,
+      "votes": 1616
+     },
+     {
+      "short": "DP",
+      "pct": 7.8,
+      "votes": 2636
+     }
+    ]
+   },
+   "MN-069": {
+    "total": 27927,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 84.2,
+      "votes": 23522
+     },
+     {
+      "short": "RPEC",
+      "pct": 9.0,
+      "votes": 2507
+     },
+     {
+      "short": "DP",
+      "pct": 6.8,
+      "votes": 1898
+     }
+    ]
+   },
+   "MN-067": {
+    "total": 21516,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 82.8,
+      "votes": 17825
+     },
+     {
+      "short": "RPEC",
+      "pct": 10.6,
+      "votes": 2290
+     },
+     {
+      "short": "DP",
+      "pct": 6.5,
+      "votes": 1401
+     }
+    ]
+   },
+   "MN-065": {
+    "total": 21075,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 87.0,
+      "votes": 18336
+     },
+     {
+      "short": "RPEC",
+      "pct": 7.8,
+      "votes": 1640
+     },
+     {
+      "short": "DP",
+      "pct": 5.2,
+      "votes": 1099
+     }
+    ]
+   },
+   "MN-064": {
+    "total": 6292,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 80.0,
+      "votes": 5032
+     },
+     {
+      "short": "RPEC",
+      "pct": 13.4,
+      "votes": 846
+     },
+     {
+      "short": "DP",
+      "pct": 6.6,
+      "votes": 414
+     }
+    ]
+   },
+   "MN-063": {
+    "total": 26246,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 77.9,
+      "votes": 20434
+     },
+     {
+      "short": "RPEC",
+      "pct": 16.5,
+      "votes": 4336
+     },
+     {
+      "short": "DP",
+      "pct": 5.6,
+      "votes": 1476
+     }
+    ]
+   },
+   "MN-061": {
+    "total": 27016,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 78.8,
+      "votes": 21291
+     },
+     {
+      "short": "RPEC",
+      "pct": 15.9,
+      "votes": 4292
+     },
+     {
+      "short": "DP",
+      "pct": 5.3,
+      "votes": 1433
+     }
+    ]
+   },
+   "MN-059": {
+    "total": 15368,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 83.2,
+      "votes": 12786
+     },
+     {
+      "short": "RPEC",
+      "pct": 11.2,
+      "votes": 1726
+     },
+     {
+      "short": "DP",
+      "pct": 5.6,
+      "votes": 856
+     }
+    ]
+   },
+   "MN-057": {
+    "total": 27193,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 81.1,
+      "votes": 22058
+     },
+     {
+      "short": "RPEC",
+      "pct": 11.8,
+      "votes": 3220
+     },
+     {
+      "short": "DP",
+      "pct": 7.0,
+      "votes": 1915
+     }
+    ]
+   },
+   "MN-055": {
+    "total": 39078,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 84.1,
+      "votes": 32879
+     },
+     {
+      "short": "RPEC",
+      "pct": 11.0,
+      "votes": 4284
+     },
+     {
+      "short": "DP",
+      "pct": 4.9,
+      "votes": 1915
+     }
+    ]
+   },
+   "MN-053": {
+    "total": 22665,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 78.8,
+      "votes": 17870
+     },
+     {
+      "short": "RPEC",
+      "pct": 14.0,
+      "votes": 3170
+     },
+     {
+      "short": "DP",
+      "pct": 7.2,
+      "votes": 1625
+     }
+    ]
+   },
+   "MN-051": {
+    "total": 25451,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 91.2,
+      "votes": 23215
+     },
+     {
+      "short": "RPEC",
+      "pct": 5.3,
+      "votes": 1356
+     },
+     {
+      "short": "DP",
+      "pct": 3.5,
+      "votes": 880
+     }
+    ]
+   },
+   "MN-049": {
+    "total": 33451,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 75.2,
+      "votes": 25149
+     },
+     {
+      "short": "RPEC",
+      "pct": 17.6,
+      "votes": 5901
+     },
+     {
+      "short": "DP",
+      "pct": 7.2,
+      "votes": 2401
+     }
+    ]
+   },
+   "MN-047": {
+    "total": 32114,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 82.5,
+      "votes": 26481
+     },
+     {
+      "short": "RPEC",
+      "pct": 12.7,
+      "votes": 4073
+     },
+     {
+      "short": "DP",
+      "pct": 4.9,
+      "votes": 1560
+     }
+    ]
+   },
+   "MN-046": {
+    "total": 27394,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 86.3,
+      "votes": 23642
+     },
+     {
+      "short": "RPEC",
+      "pct": 9.8,
+      "votes": 2689
+     },
+     {
+      "short": "DP",
+      "pct": 3.9,
+      "votes": 1063
+     }
+    ]
+   },
+   "MN-043": {
+    "total": 31891,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 76.4,
+      "votes": 24366
+     },
+     {
+      "short": "RPEC",
+      "pct": 13.1,
+      "votes": 4176
+     },
+     {
+      "short": "DP",
+      "pct": 10.5,
+      "votes": 3349
+     }
+    ]
+   },
+   "MN-041": {
+    "total": 45769,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 72.0,
+      "votes": 32931
+     },
+     {
+      "short": "RPEC",
+      "pct": 17.3,
+      "votes": 7937
+     },
+     {
+      "short": "DP",
+      "pct": 10.7,
+      "votes": 4901
+     }
+    ]
+   },
+   "MN-039": {
+    "total": 31110,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 84.7,
+      "votes": 26356
+     },
+     {
+      "short": "RPEC",
+      "pct": 7.7,
+      "votes": 2393
+     },
+     {
+      "short": "DP",
+      "pct": 7.6,
+      "votes": 2361
+     }
+    ]
+   },
+   "MN-037": {
+    "total": 34106,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 72.5,
+      "votes": 24714
+     },
+     {
+      "short": "RPEC",
+      "pct": 22.8,
+      "votes": 7764
+     },
+     {
+      "short": "DP",
+      "pct": 4.8,
+      "votes": 1628
+     }
+    ]
+   },
+   "MN-035": {
+    "total": 36900,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 74.3,
+      "votes": 27408
+     },
+     {
+      "short": "RPEC",
+      "pct": 21.6,
+      "votes": 7962
+     },
+     {
+      "short": "DP",
+      "pct": 4.1,
+      "votes": 1530
+     }
+    ]
+   },
+   "MN-1": {
+    "total": 538317,
+    "results": [
+     {
+      "short": "MPP",
+      "pct": 63.6,
+      "votes": 342512
+     },
+     {
+      "short": "RPEC",
+      "pct": 30.8,
+      "votes": 165660
+     },
+     {
+      "short": "DP",
+      "pct": 5.6,
+      "votes": 30145
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_Mongolian_presidential_election",
+   "https://e-election.mn/storage/uploads/process/file_1737532782860351_172831324709551.pdf"
+  ],
+  "notes": "Regions = 21 aimags plus Ulaanbaatar, where Ulaanbaatar is the sum of its 9 districts (düüregs), as listed in the 'By area' table. Overseas votes (1,175 / 4,084 / 160) are in the national totals but are not in any region. Percentages are of the three candidates' votes (blank votes excluded); the source's own percentages are of all votes including blank, e.g. Khürelsükh 67.76% in the source."
+ },
+ "presidential_reason": ""
+}

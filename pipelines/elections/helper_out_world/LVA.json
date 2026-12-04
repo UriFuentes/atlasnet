@@ -1,0 +1,420 @@
+{
+ "iso3": "LVA",
+ "country": "Latvia",
+ "legislative": {
+  "name": "2026 Latvian parliamentary election",
+  "date": "2026-10-03",
+  "body": "Saeima",
+  "vote": "open-list proportional representation, list vote (five multi-member constituencies)",
+  "certified": "2026-10-16, Central Electoral Commission (CVK): final results confirmed at CEC session",
+  "national": [
+   {
+    "party": "United List",
+    "short": "AS",
+    "pct": 35.29,
+    "votes": 283892
+   },
+   {
+    "party": "Latvia First",
+    "short": "LPV",
+    "pct": 13.08,
+    "votes": 105198
+   },
+   {
+    "party": "Sovereign Power-Alliance of Young Latvians",
+    "short": "SV-AJ",
+    "pct": 11.71,
+    "votes": 94211
+   },
+   {
+    "party": "National Alliance",
+    "short": "NA",
+    "pct": 8.9,
+    "votes": 71579
+   },
+   {
+    "party": "The Progressives",
+    "short": "PRO",
+    "pct": 7.88,
+    "votes": 63382
+   },
+   {
+    "party": "New Unity",
+    "short": "JV",
+    "pct": 6.36,
+    "votes": 51183
+   },
+   {
+    "party": "Union of Greens and Farmers",
+    "short": "ZZS",
+    "pct": 4.4,
+    "votes": 35405
+   },
+   {
+    "party": "We Change the Rules",
+    "short": "MMN",
+    "pct": 3.43,
+    "votes": 27579
+   },
+   {
+    "party": "For Latvia's Development",
+    "short": "LA",
+    "pct": 2.18,
+    "votes": 17533
+   },
+   {
+    "party": "For Stability!",
+    "short": "ST",
+    "pct": 2.0,
+    "votes": 16062
+   },
+   {
+    "party": "Rising Sun for Latvia",
+    "short": "AUS",
+    "pct": 1.33,
+    "votes": 10696
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.13,
+    "votes": 17126
+   }
+  ],
+  "regions": {
+   "LVA-2": {
+    "total": 276464,
+    "results": [
+     {
+      "short": "AS",
+      "pct": 30.44,
+      "votes": 84160
+     },
+     {
+      "short": "SV-AJ",
+      "pct": 16.26,
+      "votes": 44959
+     },
+     {
+      "short": "LPV",
+      "pct": 13.47,
+      "votes": 37245
+     },
+     {
+      "short": "PRO",
+      "pct": 12.4,
+      "votes": 34294
+     },
+     {
+      "short": "JV",
+      "pct": 7.63,
+      "votes": 21087
+     },
+     {
+      "short": "NA",
+      "pct": 6.62,
+      "votes": 18309
+     },
+     {
+      "short": "MMN",
+      "pct": 2.74,
+      "votes": 7576
+     },
+     {
+      "short": "ST",
+      "pct": 2.28,
+      "votes": 6303
+     },
+     {
+      "short": "LA",
+      "pct": 2.15,
+      "votes": 5957
+     },
+     {
+      "short": "ZZS",
+      "pct": 1.86,
+      "votes": 5146
+     },
+     {
+      "short": "AUS",
+      "pct": 1.1,
+      "votes": 3034
+     },
+     {
+      "short": "Others",
+      "pct": 1.85,
+      "votes": 5119
+     }
+    ]
+   },
+   "LVA-1": {
+    "total": 236615,
+    "results": [
+     {
+      "short": "AS",
+      "pct": 39.91,
+      "votes": 94440
+     },
+     {
+      "short": "NA",
+      "pct": 10.91,
+      "votes": 25813
+     },
+     {
+      "short": "LPV",
+      "pct": 9.82,
+      "votes": 23243
+     },
+     {
+      "short": "SV-AJ",
+      "pct": 7.88,
+      "votes": 18642
+     },
+     {
+      "short": "JV",
+      "pct": 7.14,
+      "votes": 16904
+     },
+     {
+      "short": "PRO",
+      "pct": 6.51,
+      "votes": 15401
+     },
+     {
+      "short": "ZZS",
+      "pct": 4.8,
+      "votes": 11353
+     },
+     {
+      "short": "MMN",
+      "pct": 4.52,
+      "votes": 10693
+     },
+     {
+      "short": "LA",
+      "pct": 2.63,
+      "votes": 6226
+     },
+     {
+      "short": "AUS",
+      "pct": 1.69,
+      "votes": 3995
+     },
+     {
+      "short": "ST",
+      "pct": 0.91,
+      "votes": 2151
+     },
+     {
+      "short": "Others",
+      "pct": 2.05,
+      "votes": 4846
+     }
+    ]
+   },
+   "LVA-3": {
+    "total": 86607,
+    "results": [
+     {
+      "short": "LPV",
+      "pct": 29.07,
+      "votes": 25174
+     },
+     {
+      "short": "AS",
+      "pct": 18.86,
+      "votes": 16332
+     },
+     {
+      "short": "SV-AJ",
+      "pct": 17.27,
+      "votes": 14953
+     },
+     {
+      "short": "NA",
+      "pct": 6.73,
+      "votes": 5832
+     },
+     {
+      "short": "ZZS",
+      "pct": 6.68,
+      "votes": 5786
+     },
+     {
+      "short": "ST",
+      "pct": 6.37,
+      "votes": 5515
+     },
+     {
+      "short": "PRO",
+      "pct": 3.17,
+      "votes": 2748
+     },
+     {
+      "short": "JV",
+      "pct": 3.02,
+      "votes": 2615
+     },
+     {
+      "short": "MMN",
+      "pct": 1.99,
+      "votes": 1721
+     },
+     {
+      "short": "LA",
+      "pct": 1.45,
+      "votes": 1252
+     },
+     {
+      "short": "AUS",
+      "pct": 0.54,
+      "votes": 468
+     },
+     {
+      "short": "Others",
+      "pct": 2.85,
+      "votes": 2466
+     }
+    ]
+   },
+   "LVA-5": {
+    "total": 96195,
+    "results": [
+     {
+      "short": "AS",
+      "pct": 47.23,
+      "votes": 45435
+     },
+     {
+      "short": "NA",
+      "pct": 9.12,
+      "votes": 8771
+     },
+     {
+      "short": "LPV",
+      "pct": 8.42,
+      "votes": 8096
+     },
+     {
+      "short": "ZZS",
+      "pct": 6.74,
+      "votes": 6482
+     },
+     {
+      "short": "SV-AJ",
+      "pct": 5.78,
+      "votes": 5564
+     },
+     {
+      "short": "PRO",
+      "pct": 5.62,
+      "votes": 5404
+     },
+     {
+      "short": "JV",
+      "pct": 4.88,
+      "votes": 4692
+     },
+     {
+      "short": "MMN",
+      "pct": 3.98,
+      "votes": 3830
+     },
+     {
+      "short": "LA",
+      "pct": 2.02,
+      "votes": 1941
+     },
+     {
+      "short": "AUS",
+      "pct": 1.47,
+      "votes": 1414
+     },
+     {
+      "short": "ST",
+      "pct": 1.11,
+      "votes": 1065
+     },
+     {
+      "short": "Others",
+      "pct": 2.27,
+      "votes": 2185
+     }
+    ]
+   },
+   "LVA-4": {
+    "total": 108609,
+    "results": [
+     {
+      "short": "AS",
+      "pct": 40.07,
+      "votes": 43525
+     },
+     {
+      "short": "NA",
+      "pct": 11.84,
+      "votes": 12854
+     },
+     {
+      "short": "LPV",
+      "pct": 10.53,
+      "votes": 11440
+     },
+     {
+      "short": "SV-AJ",
+      "pct": 9.29,
+      "votes": 10093
+     },
+     {
+      "short": "ZZS",
+      "pct": 6.11,
+      "votes": 6638
+     },
+     {
+      "short": "JV",
+      "pct": 5.42,
+      "votes": 5885
+     },
+     {
+      "short": "PRO",
+      "pct": 5.1,
+      "votes": 5535
+     },
+     {
+      "short": "MMN",
+      "pct": 3.46,
+      "votes": 3759
+     },
+     {
+      "short": "LA",
+      "pct": 1.99,
+      "votes": 2157
+     },
+     {
+      "short": "AUS",
+      "pct": 1.64,
+      "votes": 1785
+     },
+     {
+      "short": "ST",
+      "pct": 0.95,
+      "votes": 1028
+     },
+     {
+      "short": "Others",
+      "pct": 2.31,
+      "votes": 2510
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.cvk.lv/saeima-2026-rezultati",
+   "https://www.cvk.lv/data/rezultati/latest.json",
+   "https://en.wikipedia.org/wiki/2026_Latvian_parliamentary_election"
+  ],
+  "notes": "Regions are the five Saeima constituencies (Riga, Vidzeme, Latgale, Zemgale, Kurzeme), which match the job regions. Vote counts and percentages are from the CEC results file (status 'galigi' = final, 1,059/1,059 precincts). Percentages are of valid envelopes (804,490 nationally), so they sum to about 98.7%; the rest is invalid ballots. Regional 'total' = valid envelopes in that constituency. 'Others' nationally = Gobzems' List (GS), Saskana/Harmony Centre (PP, 'Politisko partiju apvieniba Saskanas Centrs'), and New Conservative Party (JJ), each under 1%. Short codes are the party's Wikipedia abbreviations; CEC codes differ."
+ },
+ "presidential": null,
+ "presidential_reason": "President is elected by the Saeima (parliament), not by direct popular vote"
+}

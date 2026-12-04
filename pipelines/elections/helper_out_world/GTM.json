@@ -1,0 +1,35 @@
+{
+ "iso3": "GTM",
+ "country": "Guatemala",
+ "legislative": null,
+ "legislative_reason": "certified TSE results are only published as scanned PDFs; the machine-readable figures are the unofficial TREP count",
+ "presidential": {
+  "name": "2023 Guatemalan presidential election",
+  "date": "2023-08-20",
+  "round": "second round",
+  "certified": "2023-08-28, Tribunal Supremo Electoral (Acuerdo 1659-2023)",
+  "national": [
+   {
+    "party": "Movimiento Semilla",
+    "short": "Semilla",
+    "candidate": "Bernardo Arévalo",
+    "pct": 60.91,
+    "votes": 2442718
+   },
+   {
+    "party": "Unidad Nacional de la Esperanza",
+    "short": "UNE",
+    "candidate": "Sandra Torres",
+    "pct": 39.1,
+    "votes": 1567664
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://es.wikipedia.org/wiki/Elecciones_generales_de_Guatemala_de_2023",
+   "https://www.tse.org.gt/images/Acuerdos2023/1659-2023.pdf"
+  ],
+  "notes": "Final round only. National figures from TSE Acuerdo 1659-2023 as reproduced in the Spanish Wikipedia article (Segunda Vuelta table): 58.01% and 37.24% of emitted votes, 60.91% and 39.10% of valid votes. No runoff figures by department were found in a machine-readable form, so regions is empty."
+ },
+ "presidential_reason": ""
+}

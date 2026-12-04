@@ -1,0 +1,55 @@
+{
+ "iso3": "HTI",
+ "country": "Haiti",
+ "legislative": null,
+ "presidential": {
+  "name": "2016 Haitian presidential election (first round, re-run)",
+  "date": "2016-11-20",
+  "round": "single round (first-round winner with more than 50%; no runoff needed)",
+  "certified": "2017-01-03, Provisional Electoral Council (CEP) final results",
+  "national": [
+   {
+    "party": "Haitian Tèt Kale Party (PHTK)",
+    "short": "Moïse",
+    "candidate": "Jovenel Moïse",
+    "pct": 55.6,
+    "votes": 590927
+   },
+   {
+    "party": "Alternative League for Haitian Progress and Emancipation (LAPEH)",
+    "short": "Célestin",
+    "candidate": "Jude Célestin",
+    "pct": 19.57,
+    "votes": 207988
+   },
+   {
+    "party": "Platfòm Pitit Desalin",
+    "short": "J-C Moïse",
+    "candidate": "Jean-Charles Moïse",
+    "pct": 11.04,
+    "votes": 117349
+   },
+   {
+    "party": "Fanmi Lavalas",
+    "short": "Narcisse",
+    "candidate": "Maryse Narcisse",
+    "pct": 9.01,
+    "votes": 95765
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 4.78,
+    "votes": 50810
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/November_2016_Haitian_presidential_election",
+   "https://www.haitilibre.com/en/news-19698-haiti-presidential-2016-final-results-jovenel-moise-58th-president.html"
+  ],
+  "notes": "Final results published by the CEP on 3 Jan 2017 after removing 70 tally sheets and adding 8 (HaitiLibre). Winner was Moïse at 55.60%, so no second round was held (the 29 Jan 2017 date was not used). Percentages are of all valid votes, including 7,203 'none of the above'; they are computed from the vote counts (the published 55.60% matches). Others = the 23 other candidates plus none of the above (their names and votes are in the Wikipedia table). Department results are not published in the sources reached: the Wikipedia map has no figures, and the EU mission final report's department chart (annex 5.6) is an image with no extractable numbers. So regions is empty. Previous election: the 2015 first round was annulled, so the 2016 indirect presidential vote (Feb 2016, by parliament) is not a direct election and is not used."
+ },
+ "presidential_reason": "",
+ "legislative_reason": "No certified national result for the newest Chamber of Deputies election (2015–16): the second-round reruns in many constituencies were postponed indefinitely on 21 Dec 2015, 22 constituencies were cancelled, and only partial definitive results were published. The previous Chamber vote (2010–11) has seat totals but no party vote totals in the sources reached, so no national vote shares can be given."
+}

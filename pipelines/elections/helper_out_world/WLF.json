@@ -1,0 +1,8 @@
+{
+ "iso3": "WLF",
+ "country": "Wallis and Futuna",
+ "legislative": null,
+ "legislative_reason": "Territorial Assembly (last election 20 March 2022, constituencies Hihifo, Hahake, Mua, Alo and Sigave) was contested by local list names with no party mapping in the sources. Per-list votes exist by constituency (e.g. Hihifo, Hahake, Mua, Alo in the 2022 election article), but the list names differ between constituencies so they cannot be combined into national or Uvea/Sigave/Alo totals without guessing, and the sources give only party seat totals (DVG 10, DVC 2, PS 1, DVD 1, LR 1, Independents 5) with no vote totals. The Sigave result was annulled and re-run on 5 February 2023. Sources: https://en.wikipedia.org/wiki/Territorial_Assembly_of_Wallis_and_Futuna , https://en.wikipedia.org/wiki/2022_Wallis_and_Futuna_Territorial_Assembly_election (constituency data cites https://www.wallis-et-futuna.gouv.fr/Publications/Resultats-d-elections/2022/Elections-territoriales-2022). The Uvea region (WF-UV) is 'Uvea' in the page's terms and covers Hihifo, Hahake and Mua. Certification not confirmed.",
+ "presidential": null,
+ "presidential_reason": "no direct election of a head of government: the territory is headed by a prefect appointed by the French government; no directly elected governor exists"
+}

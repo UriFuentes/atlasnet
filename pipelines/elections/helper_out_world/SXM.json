@@ -1,0 +1,75 @@
+{
+ "iso3": "SXM",
+ "country": "Sint Maarten",
+ "legislative": {
+  "name": "August 2024 Sint Maarten general election",
+  "date": "2024-08-19",
+  "body": "Parliament of Sint Maarten",
+  "vote": "open-list proportional representation, party list votes summed across the electoral district",
+  "certified": "date not stated in source; Government of Sint Maarten final results (cited on Wikipedia)",
+  "national": [
+   {
+    "party": "National Alliance",
+    "short": "NA",
+    "pct": 16.52,
+    "votes": 2262
+   },
+   {
+    "party": "Unified Resilient St. Maarten Movement",
+    "short": "URSM",
+    "pct": 16.24,
+    "votes": 2224
+   },
+   {
+    "party": "Democratic Party Sint Maarten",
+    "short": "DP",
+    "pct": 15.12,
+    "votes": 2071
+   },
+   {
+    "party": "United People's Party",
+    "short": "UPP",
+    "pct": 14.92,
+    "votes": 2043
+   },
+   {
+    "party": "Party for Progress",
+    "short": "PFP",
+    "pct": 14.21,
+    "votes": 1946
+   },
+   {
+    "party": "Soualiga Action Movement",
+    "short": "SAM",
+    "pct": 9.13,
+    "votes": 1250
+   },
+   {
+    "party": "Nation Opportunity Wealth",
+    "short": "NOW",
+    "pct": 9.08,
+    "votes": 1243
+   },
+   {
+    "party": "Oualichi Movement for Change",
+    "short": "Oualichi",
+    "pct": 3.8,
+    "votes": 521
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.99,
+    "votes": 136
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/August_2024_Sint_Maarten_general_election",
+   "https://www.sintmaartengov.org/Election/Documents/Final%20Results%20District%20per%20List%20+%20Seat%20Calc%20-%20Sint%20Maarten%20Parliamentary%20Snap%20Elections%20-%2019%20Aug%2024.pdf"
+  ],
+  "notes": "Snap election after the January 2024 parliament was dissolved; no later parliamentary election found. Valid list votes 13696 (invalid 190, electorate 22,750). Empire Culture Empowerment Association (0.99%) is grouped as Others."
+ },
+ "presidential": null,
+ "presidential_reason": "No direct election: Prime Minister is elected by Parliament"
+}

@@ -1,0 +1,76 @@
+{
+ "iso3": "ZAF",
+ "country": "South Africa",
+ "legislative": {
+  "name": "2024 South African general election",
+  "date": "2024-05-29",
+  "body": "National Assembly",
+  "vote": "national ballot (party list) for the national table; regional ballot (provincial list) for the regional table",
+  "certified": "2024-06 (declared by the Electoral Commission of South Africa; exact declaration day not stated in the sources used)",
+  "national": [
+   {
+    "party": "African National Congress",
+    "short": "ANC",
+    "pct": 40.18,
+    "votes": 6459692
+   },
+   {
+    "party": "Democratic Alliance",
+    "short": "DA",
+    "pct": 21.81,
+    "votes": 3506864
+   },
+   {
+    "party": "uMkhonto weSizwe",
+    "short": "MK",
+    "pct": 14.58,
+    "votes": 2344311
+   },
+   {
+    "party": "Economic Freedom Fighters",
+    "short": "EFF",
+    "pct": 9.52,
+    "votes": 1529963
+   },
+   {
+    "party": "Inkatha Freedom Party",
+    "short": "IFP",
+    "pct": 3.85,
+    "votes": 618209
+   },
+   {
+    "party": "Patriotic Alliance",
+    "short": "PA",
+    "pct": 2.06,
+    "votes": 330425
+   },
+   {
+    "party": "Freedom Front Plus",
+    "short": "FF+",
+    "pct": 1.36,
+    "votes": 219053
+   },
+   {
+    "party": "ActionSA",
+    "short": "ActionSA",
+    "pct": 1.2,
+    "votes": 192372
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 5.46,
+    "votes": 877204
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/Results_of_the_2024_South_African_general_election",
+   "https://results.elections.org.za/home/NPEPublicReports/1334/National%20Ballot/Results%20Report/National.pdf",
+   "https://results.elections.org.za/home/NPEPublicReports/1334/Regional%20Ballot/Results%20Report/EC/EC.pdf"
+  ],
+  "notes": "National figures: national ballot (national list), percentages of valid national-ballot votes (total 16078093), Wikipedia results table which cites the IEC report. Regional figures: the regional ballot (provincial list vote) per province from the same Wikipedia article, which cites the IEC regional-ballot reports. The two ballots are different votes, so regional shares are not a breakdown of the national table; the regional ballot is used because no per-province national-ballot totals were found. Regional percentages are of valid regional-ballot votes; parties below 1 percent nationally are in Others. The declaration date is not stated in the sources used, so certified shows the month only. Not verified against the IEC site directly (only the Wikipedia copy of its figures was parsed). Regional breakdown removed in review: only regional-ballot (provincial list) figures were found, which are a different ballot from the national figures shown."
+ },
+ "presidential": null,
+ "presidential_reason": "President is elected by the National Assembly, not directly by voters"
+}

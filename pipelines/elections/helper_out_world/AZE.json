@@ -1,0 +1,98 @@
+{
+ "iso3": "AZE",
+ "country": "Azerbaijan",
+ "legislative": {
+  "name": "2024 Azerbaijani parliamentary election",
+  "date": "2024-09-01",
+  "body": "National Assembly (Milli Majlis)",
+  "vote": "first-past-the-post single-member constituency votes, summed nationally (125 constituencies)",
+  "certified": "Not stated in the sources. Figures are the Central Election Commission (MSK) results as tabulated on Wikipedia; certification date to be confirmed",
+  "national": [
+   {
+    "party": "New Azerbaijan Party",
+    "short": "YAP",
+    "pct": 50.42,
+    "votes": 1200314
+   },
+   {
+    "party": "Civic Solidarity Party",
+    "short": "Civic Solidarity",
+    "pct": 1.42,
+    "votes": 33722
+   },
+   {
+    "party": "Justice, Law, Democracy Party",
+    "short": "Justice-Law-Democracy",
+    "pct": 1.35,
+    "votes": 32220
+   },
+   {
+    "party": "Independents",
+    "short": "Independents",
+    "pct": 39.35,
+    "votes": 936915
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 7.46,
+    "votes": 177624
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Azerbaijani_parliamentary_election",
+   "https://www.infocenter.gov.az/archive/MilliMeclis2024.aspx?i=5&dsk=1"
+  ],
+  "notes": "Party totals are the constituency votes in the Wikipedia infobox (MSK source); 'Independents' is the sum of all independent candidates. Percentages are computed from the sum of the listed party and independent votes (2,380,795; invalid 10,743 excluded). Parties under 1% are grouped as Others (177,624 votes). Certification date not stated in the sources, so it is left unconfirmed. regions: {} because the source gives results by constituency (District Nº1 to Nº125, with candidate and votes) and does not map constituencies to the job's 10 economic regions; the mapping was not found in the sources, so no regional figures were added."
+ },
+ "presidential": {
+  "name": "2024 Azerbaijani presidential election",
+  "date": "2024-02-07",
+  "round": "single round (no runoff)",
+  "certified": "Not stated in the sources. Preliminary results announced by the CEC on 7 February 2024; CEC protocol cited by Wikipedia (final certification date not stated)",
+  "national": [
+   {
+    "party": "New Azerbaijan Party",
+    "short": "YAP",
+    "candidate": "Ilham Aliyev",
+    "pct": 92.12,
+    "votes": 4567458
+   },
+   {
+    "party": "Independent",
+    "short": "Oruj",
+    "candidate": "Zahid Oruj",
+    "pct": 2.17,
+    "votes": 107632
+   },
+   {
+    "party": "Great Order Party",
+    "short": "Great Order",
+    "candidate": "Fazil Mustafa",
+    "pct": 1.99,
+    "votes": 98421
+   },
+   {
+    "party": "Whole Azerbaijan Popular Front Party",
+    "short": "WAPF",
+    "candidate": "Qüdrat Hasanquliyev",
+    "pct": 1.72,
+    "votes": 85411
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.0,
+    "votes": 99045
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Azerbaijani_presidential_election",
+   "https://msk.gov.az/uploads/Prezident2024/CEC_protocol-2024.pdf"
+  ],
+  "notes": "Results from the CEC figures in the Wikipedia infobox. Valid votes 4,957,967; invalid 9,828. Percentages computed from valid votes. Candidates under 1% (Razi Nurullayev, Elshad Musayev, Fuad Aliyev) are grouped as Others (99,045 votes). Certification date not stated in the sources. regions: {} because the sources give no regional breakdown."
+ },
+ "presidential_reason": ""
+}

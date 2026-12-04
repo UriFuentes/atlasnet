@@ -1,0 +1,115 @@
+{
+ "iso3": "SVN",
+ "country": "Slovenia",
+ "legislative": {
+  "name": "2026 Slovenian parliamentary election",
+  "date": "2026-03-22",
+  "body": "National Assembly",
+  "vote": "closed-list proportional representation (88 seats across electoral districts and 2 minority seats); party list votes summed nationally",
+  "certified": "not confirmed in sources: DVK official results as cited (IFES ElectionGuide shows results revised 2026-04-08)",
+  "national": [
+   {
+    "party": "Freedom Movement",
+    "short": "GS",
+    "pct": 28.66,
+    "votes": 338102
+   },
+   {
+    "party": "Slovenian Democratic Party",
+    "short": "SDS",
+    "pct": 27.88,
+    "votes": 328923
+   },
+   {
+    "party": "Skupaj v Akcijo (NSi, SLS and FOKUS coalition)",
+    "short": "SA",
+    "pct": 9.26,
+    "votes": 109201
+   },
+   {
+    "party": "Social Democrats",
+    "short": "SD",
+    "pct": 6.71,
+    "votes": 79175
+   },
+   {
+    "party": "Democrats (Anže Logar)",
+    "short": "Democrats",
+    "pct": 6.69,
+    "votes": 78902
+   },
+   {
+    "party": "The Left and Vesna (Levica and Vesna)",
+    "short": "Levica-Vesna",
+    "pct": 5.69,
+    "votes": 67183
+   },
+   {
+    "party": "Resni.ca",
+    "short": "Resni.ca",
+    "pct": 5.49,
+    "votes": 64799
+   },
+   {
+    "party": "Prerod – Party of Vladimir Prebilič",
+    "short": "Prerod",
+    "pct": 3.05,
+    "votes": 35976
+   },
+   {
+    "party": "Pirate Party of Slovenia",
+    "short": "Pirates",
+    "pct": 2.36,
+    "votes": 27811
+   },
+   {
+    "party": "Slovenian National Party",
+    "short": "SNS",
+    "pct": 2.24,
+    "votes": 26375
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.98,
+    "votes": 23322
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election",
+   "https://volitve.dvk-rs.si/dz2026/#/rezultati",
+   "https://www.electionguide.org/elections/id/5063"
+  ],
+  "notes": "Newest election, used because the 2026 results are the official DVK count as cited by Wikipedia. Exact DVK certification date was not found in the sources; check before publishing. Regional results: the source gives results by the 8 national electoral constituencies (and by electoral district turnout); these do not nest in the 12 job statistical regions, and no municipality-to-region table was used, so regions is empty. Seats are not stored here. Percentages are party votes over the sum of party votes (1,179,769), which reproduces the published 28.66% and 27.88%. Others includes parties under 1% and the minority lists."
+ },
+ "presidential": {
+  "name": "2022 Slovenian presidential election",
+  "date": "2022-11-13",
+  "round": "second round (runoff; first round 2022-10-23)",
+  "certified": "not confirmed in sources: DVK official results as cited (exact certification date not found)",
+  "national": [
+   {
+    "party": "Independent (endorsed by Pirates and SMS-Z)",
+    "short": "Pirc Musar",
+    "candidate": "Nataša Pirc Musar",
+    "pct": 53.89,
+    "votes": 483812
+   },
+   {
+    "party": "Independent (endorsed by SDS and SLS)",
+    "short": "Logar",
+    "candidate": "Anže Logar",
+    "pct": 46.11,
+    "votes": 414029
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Slovenian_presidential_election",
+   "https://volitve.dvk-rs.si/vp2022/en/#/rezultati"
+  ],
+  "notes": "Second-round figures from the Wikipedia results table (DVK source). No regional breakdown in the source, so regions is empty."
+ },
+ "presidential_reason": ""
+}

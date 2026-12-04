@@ -1,0 +1,1486 @@
+{
+ "iso3": "MDA",
+ "country": "Moldova",
+ "legislative": {
+  "name": "2025 Moldovan parliamentary election",
+  "date": "2025-09-28",
+  "body": "Parliament of Moldova",
+  "vote": "party-list (nationwide closed list, 101 seats); regional figures are the CEC-published district/municipality shares",
+  "certified": "2025-10-16, Constitutional Court of Moldova (validated the results)",
+  "national": [
+   {
+    "party": "Party of Action and Solidarity",
+    "short": "PAS",
+    "pct": 50.2,
+    "votes": 792557
+   },
+   {
+    "party": "Patriotic Electoral Bloc",
+    "short": "BEP",
+    "pct": 24.2,
+    "votes": 381984
+   },
+   {
+    "party": "Alternative (political bloc)",
+    "short": "BEA",
+    "pct": 7.96,
+    "votes": 125706
+   },
+   {
+    "party": "Our Party",
+    "short": "PN",
+    "pct": 6.2,
+    "votes": 97852
+   },
+   {
+    "party": "Democracy at Home Party",
+    "short": "PPDA",
+    "pct": 5.62,
+    "votes": 88679
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 5.82
+   }
+  ],
+  "regions": {
+   "MD-BR": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 27.01
+     },
+     {
+      "short": "BEP",
+      "pct": 48.48
+     },
+     {
+      "short": "BEA",
+      "pct": 6.79
+     },
+     {
+      "short": "PN",
+      "pct": 6.18
+     },
+     {
+      "short": "PPDA",
+      "pct": 5.36
+     },
+     {
+      "short": "Others",
+      "pct": 6.28
+     }
+    ]
+   },
+   "MD-ED": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 27.51
+     },
+     {
+      "short": "BEP",
+      "pct": 42.51
+     },
+     {
+      "short": "BEA",
+      "pct": 8.89
+     },
+     {
+      "short": "PN",
+      "pct": 5.43
+     },
+     {
+      "short": "PPDA",
+      "pct": 6.28
+     },
+     {
+      "short": "Others",
+      "pct": 9.38
+     }
+    ]
+   },
+   "MD-RI": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 29.95
+     },
+     {
+      "short": "BEP",
+      "pct": 40.46
+     },
+     {
+      "short": "BEA",
+      "pct": 6.8
+     },
+     {
+      "short": "PN",
+      "pct": 11.29
+     },
+     {
+      "short": "PPDA",
+      "pct": 4.95
+     },
+     {
+      "short": "Others",
+      "pct": 6.55
+     }
+    ]
+   },
+   "MD-GL": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 31.37
+     },
+     {
+      "short": "BEP",
+      "pct": 31.09
+     },
+     {
+      "short": "BEA",
+      "pct": 14.66
+     },
+     {
+      "short": "PN",
+      "pct": 13.0
+     },
+     {
+      "short": "PPDA",
+      "pct": 5.19
+     },
+     {
+      "short": "Others",
+      "pct": 4.69
+     }
+    ]
+   },
+   "MD-FA": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 30.53
+     },
+     {
+      "short": "BEP",
+      "pct": 27.58
+     },
+     {
+      "short": "BEA",
+      "pct": 5.36
+     },
+     {
+      "short": "PN",
+      "pct": 23.43
+     },
+     {
+      "short": "PPDA",
+      "pct": 4.54
+     },
+     {
+      "short": "Others",
+      "pct": 8.56
+     }
+    ]
+   },
+   "MD-UN": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 42.83
+     },
+     {
+      "short": "BEP",
+      "pct": 24.35
+     },
+     {
+      "short": "BEA",
+      "pct": 5.17
+     },
+     {
+      "short": "PN",
+      "pct": 9.4
+     },
+     {
+      "short": "PPDA",
+      "pct": 8.65
+     },
+     {
+      "short": "Others",
+      "pct": 9.6
+     }
+    ]
+   },
+   "MD-NI": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 57.56
+     },
+     {
+      "short": "BEP",
+      "pct": 11.07
+     },
+     {
+      "short": "BEA",
+      "pct": 4.7
+     },
+     {
+      "short": "PN",
+      "pct": 7.25
+     },
+     {
+      "short": "PPDA",
+      "pct": 8.79
+     },
+     {
+      "short": "Others",
+      "pct": 10.63
+     }
+    ]
+   },
+   "MD-HI": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 58.02
+     },
+     {
+      "short": "BEP",
+      "pct": 13.85
+     },
+     {
+      "short": "BEA",
+      "pct": 5.92
+     },
+     {
+      "short": "PN",
+      "pct": 5.04
+     },
+     {
+      "short": "PPDA",
+      "pct": 9.89
+     },
+     {
+      "short": "Others",
+      "pct": 7.28
+     }
+    ]
+   },
+   "MD-LE": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 47.32
+     },
+     {
+      "short": "BEP",
+      "pct": 20.72
+     },
+     {
+      "short": "BEA",
+      "pct": 4.55
+     },
+     {
+      "short": "PN",
+      "pct": 4.09
+     },
+     {
+      "short": "PPDA",
+      "pct": 10.02
+     },
+     {
+      "short": "Others",
+      "pct": 13.3
+     }
+    ]
+   },
+   "MD-CT": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 52.81
+     },
+     {
+      "short": "BEP",
+      "pct": 20.17
+     },
+     {
+      "short": "BEA",
+      "pct": 5.91
+     },
+     {
+      "short": "PN",
+      "pct": 6.04
+     },
+     {
+      "short": "PPDA",
+      "pct": 9.73
+     },
+     {
+      "short": "Others",
+      "pct": 5.34
+     }
+    ]
+   },
+   "MD-CA": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 44.35
+     },
+     {
+      "short": "BEP",
+      "pct": 28.3
+     },
+     {
+      "short": "BEA",
+      "pct": 8.44
+     },
+     {
+      "short": "PN",
+      "pct": 3.86
+     },
+     {
+      "short": "PPDA",
+      "pct": 9.78
+     },
+     {
+      "short": "Others",
+      "pct": 5.27
+     }
+    ]
+   },
+   "MD-OC": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 20.67
+     },
+     {
+      "short": "BEP",
+      "pct": 52.22
+     },
+     {
+      "short": "BEA",
+      "pct": 8.59
+     },
+     {
+      "short": "PN",
+      "pct": 4.96
+     },
+     {
+      "short": "PPDA",
+      "pct": 5.8
+     },
+     {
+      "short": "Others",
+      "pct": 7.76
+     }
+    ]
+   },
+   "MD-DO": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 25.25
+     },
+     {
+      "short": "BEP",
+      "pct": 48.12
+     },
+     {
+      "short": "BEA",
+      "pct": 7.24
+     },
+     {
+      "short": "PN",
+      "pct": 7.17
+     },
+     {
+      "short": "PPDA",
+      "pct": 5.89
+     },
+     {
+      "short": "Others",
+      "pct": 6.33
+     }
+    ]
+   },
+   "MD-SO": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 37.79
+     },
+     {
+      "short": "BEP",
+      "pct": 35.49
+     },
+     {
+      "short": "BEA",
+      "pct": 5.27
+     },
+     {
+      "short": "PN",
+      "pct": 8.52
+     },
+     {
+      "short": "PPDA",
+      "pct": 6.93
+     },
+     {
+      "short": "Others",
+      "pct": 6.0
+     }
+    ]
+   },
+   "MDA-16": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 47.01
+     },
+     {
+      "short": "BEP",
+      "pct": 23.1
+     },
+     {
+      "short": "BEA",
+      "pct": 6.19
+     },
+     {
+      "short": "PN",
+      "pct": 5.45
+     },
+     {
+      "short": "PPDA",
+      "pct": 9.79
+     },
+     {
+      "short": "Others",
+      "pct": 8.47
+     }
+    ]
+   },
+   "MD-SN": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 29.89
+     },
+     {
+      "short": "BEP",
+      "pct": 51.02
+     },
+     {
+      "short": "BEA",
+      "pct": 8.91
+     },
+     {
+      "short": "PN",
+      "pct": 2.92
+     },
+     {
+      "short": "PPDA",
+      "pct": 2.36
+     },
+     {
+      "short": "Others",
+      "pct": 4.9
+     }
+    ]
+   },
+   "MD-GA": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 3.19
+     },
+     {
+      "short": "BEP",
+      "pct": 82.35
+     },
+     {
+      "short": "BEA",
+      "pct": 11.47
+     },
+     {
+      "short": "PN",
+      "pct": 0.7
+     },
+     {
+      "short": "PPDA",
+      "pct": 0.31
+     },
+     {
+      "short": "Others",
+      "pct": 1.98
+     }
+    ]
+   },
+   "MD-CR": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 58.62
+     },
+     {
+      "short": "BEP",
+      "pct": 14.35
+     },
+     {
+      "short": "BEA",
+      "pct": 5.59
+     },
+     {
+      "short": "PN",
+      "pct": 5.58
+     },
+     {
+      "short": "PPDA",
+      "pct": 7.48
+     },
+     {
+      "short": "Others",
+      "pct": 8.38
+     }
+    ]
+   },
+   "MD-ST": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 63.12
+     },
+     {
+      "short": "BEP",
+      "pct": 12.97
+     },
+     {
+      "short": "BEA",
+      "pct": 4.58
+     },
+     {
+      "short": "PN",
+      "pct": 6.4
+     },
+     {
+      "short": "PPDA",
+      "pct": 6.7
+     },
+     {
+      "short": "Others",
+      "pct": 6.23
+     }
+    ]
+   },
+   "MD-AN": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 47.27
+     },
+     {
+      "short": "BEP",
+      "pct": 25.72
+     },
+     {
+      "short": "BEA",
+      "pct": 7.93
+     },
+     {
+      "short": "PN",
+      "pct": 5.56
+     },
+     {
+      "short": "PPDA",
+      "pct": 8.02
+     },
+     {
+      "short": "Others",
+      "pct": 5.5
+     }
+    ]
+   },
+   "MD-OR": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 47.43
+     },
+     {
+      "short": "BEP",
+      "pct": 23.87
+     },
+     {
+      "short": "BEA",
+      "pct": 7.04
+     },
+     {
+      "short": "PN",
+      "pct": 4.02
+     },
+     {
+      "short": "PPDA",
+      "pct": 9.5
+     },
+     {
+      "short": "Others",
+      "pct": 8.14
+     }
+    ]
+   },
+   "MD-CU": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 52.68
+     },
+     {
+      "short": "BEP",
+      "pct": 21.26
+     },
+     {
+      "short": "BEA",
+      "pct": 14.48
+     },
+     {
+      "short": "PN",
+      "pct": 4.12
+     },
+     {
+      "short": "PPDA",
+      "pct": 2.49
+     },
+     {
+      "short": "Others",
+      "pct": 4.97
+     }
+    ]
+   },
+   "MD-TE": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 56.93
+     },
+     {
+      "short": "BEP",
+      "pct": 14.25
+     },
+     {
+      "short": "BEA",
+      "pct": 4.08
+     },
+     {
+      "short": "PN",
+      "pct": 4.56
+     },
+     {
+      "short": "PPDA",
+      "pct": 9.93
+     },
+     {
+      "short": "Others",
+      "pct": 10.25
+     }
+    ]
+   },
+   "MD-SD": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 39.79
+     },
+     {
+      "short": "BEP",
+      "pct": 25.57
+     },
+     {
+      "short": "BEA",
+      "pct": 4.17
+     },
+     {
+      "short": "PN",
+      "pct": 7.73
+     },
+     {
+      "short": "PPDA",
+      "pct": 12.13
+     },
+     {
+      "short": "Others",
+      "pct": 10.61
+     }
+    ]
+   },
+   "MD-FL": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 37.68
+     },
+     {
+      "short": "BEP",
+      "pct": 28.6
+     },
+     {
+      "short": "BEA",
+      "pct": 8.07
+     },
+     {
+      "short": "PN",
+      "pct": 9.74
+     },
+     {
+      "short": "PPDA",
+      "pct": 6.89
+     },
+     {
+      "short": "Others",
+      "pct": 9.02
+     }
+    ]
+   },
+   "MD-IA": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 65.57
+     },
+     {
+      "short": "BEP",
+      "pct": 8.62
+     },
+     {
+      "short": "BEA",
+      "pct": 5.88
+     },
+     {
+      "short": "PN",
+      "pct": 4.4
+     },
+     {
+      "short": "PPDA",
+      "pct": 8.17
+     },
+     {
+      "short": "Others",
+      "pct": 7.36
+     }
+    ]
+   },
+   "MD-CL": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 59.36
+     },
+     {
+      "short": "BEP",
+      "pct": 16.19
+     },
+     {
+      "short": "BEA",
+      "pct": 4.72
+     },
+     {
+      "short": "PN",
+      "pct": 5.64
+     },
+     {
+      "short": "PPDA",
+      "pct": 7.33
+     },
+     {
+      "short": "Others",
+      "pct": 6.77
+     }
+    ]
+   },
+   "MD-DR": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 31.74
+     },
+     {
+      "short": "BEP",
+      "pct": 29.85
+     },
+     {
+      "short": "BEA",
+      "pct": 8.39
+     },
+     {
+      "short": "PN",
+      "pct": 17.4
+     },
+     {
+      "short": "PPDA",
+      "pct": 5.96
+     },
+     {
+      "short": "Others",
+      "pct": 6.66
+     }
+    ]
+   },
+   "MD-SI": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 43.05
+     },
+     {
+      "short": "BEP",
+      "pct": 27.3
+     },
+     {
+      "short": "BEA",
+      "pct": 5.49
+     },
+     {
+      "short": "PN",
+      "pct": 10.71
+     },
+     {
+      "short": "PPDA",
+      "pct": 7.4
+     },
+     {
+      "short": "Others",
+      "pct": 6.05
+     }
+    ]
+   },
+   "MD-BA": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 26.57
+     },
+     {
+      "short": "BEP",
+      "pct": 41.51
+     },
+     {
+      "short": "BEA",
+      "pct": 10.98
+     },
+     {
+      "short": "PN",
+      "pct": 14.53
+     },
+     {
+      "short": "PPDA",
+      "pct": 1.87
+     },
+     {
+      "short": "Others",
+      "pct": 4.54
+     }
+    ]
+   },
+   "MD-SV": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 47.02
+     },
+     {
+      "short": "BEP",
+      "pct": 23.71
+     },
+     {
+      "short": "BEA",
+      "pct": 4.55
+     },
+     {
+      "short": "PN",
+      "pct": 4.83
+     },
+     {
+      "short": "PPDA",
+      "pct": 10.1
+     },
+     {
+      "short": "Others",
+      "pct": 9.77
+     }
+    ]
+   },
+   "MD-CS": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 49.54
+     },
+     {
+      "short": "BEP",
+      "pct": 22.99
+     },
+     {
+      "short": "BEA",
+      "pct": 4.29
+     },
+     {
+      "short": "PN",
+      "pct": 4.59
+     },
+     {
+      "short": "PPDA",
+      "pct": 12.25
+     },
+     {
+      "short": "Others",
+      "pct": 6.34
+     }
+    ]
+   },
+   "MD-CM": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 51.05
+     },
+     {
+      "short": "BEP",
+      "pct": 20.79
+     },
+     {
+      "short": "BEA",
+      "pct": 8.04
+     },
+     {
+      "short": "PN",
+      "pct": 4.48
+     },
+     {
+      "short": "PPDA",
+      "pct": 9.94
+     },
+     {
+      "short": "Others",
+      "pct": 5.7
+     }
+    ]
+   },
+   "MD-BS": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 35.75
+     },
+     {
+      "short": "BEP",
+      "pct": 42.24
+     },
+     {
+      "short": "BEA",
+      "pct": 6.72
+     },
+     {
+      "short": "PN",
+      "pct": 4.32
+     },
+     {
+      "short": "PPDA",
+      "pct": 7.05
+     },
+     {
+      "short": "Others",
+      "pct": 3.2
+     }
+    ]
+   },
+   "MD-TA": {
+    "results": [
+     {
+      "short": "PAS",
+      "pct": 6.1
+     },
+     {
+      "short": "BEP",
+      "pct": 79.51
+     },
+     {
+      "short": "BEA",
+      "pct": 10.51
+     },
+     {
+      "short": "PN",
+      "pct": 0.69
+     },
+     {
+      "short": "PPDA",
+      "pct": 0.72
+     },
+     {
+      "short": "Others",
+      "pct": 2.47
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Moldovan_parliamentary_election",
+   "https://tv8.md/2025/10/16/ultima-ora-curtea-constitutionala-confirma-rezultatele-alegerilor-parlamentare-mandatele-de-deputat-validate/290642"
+  ],
+  "notes": "Results by territorial unit from the Wikipedia table citing CEC data (votes and percentages of valid votes). Filled 35 of 39 job regions. Left Bank of the Dniester (Transnistria-held units, 12,017 votes in the table) is used for MD-SN; Dubasari District is listed separately in the source and is not added to MD-SN. Camenca, Grigoriopol, Bender and Transnistria (MDA-30) have no separate figures in the source and are left out. Diaspora (277,964 votes, abroad) is not a job region and is not included in regions. National percentages are those published in the source (PAS 50.20, BEP 24.20, BEA 7.96, PN 6.20, PPDA 5.62); Others is the remainder. Source: CEC via Wikipedia. Constitutional Court validated the election on 16 Oct 2025; the PPDA's six mandates were later annulled by the CEC (seat changes not reflected here)."
+ },
+ "presidential": {
+  "name": "2024 Moldovan presidential election",
+  "date": "2024-11-03",
+  "round": "second round (runoff; first round 2024-10-20)",
+  "certified": "2024-11-28, Constitutional Court of Moldova (confirmed the result and validated the mandate)",
+  "national": [
+   {
+    "party": "Party of Action and Solidarity",
+    "short": "Sandu",
+    "candidate": "Maia Sandu",
+    "pct": 55.35,
+    "votes": 930139
+   },
+   {
+    "party": "Independent (endorsed by Party of Socialists)",
+    "short": "Stoianoglo",
+    "candidate": "Alexandr Stoianoglo",
+    "pct": 44.65,
+    "votes": 750430
+   }
+  ],
+  "regions": {
+   "MD-BR": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 29.06
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 70.94
+     }
+    ]
+   },
+   "MD-ED": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 32.16
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 67.84
+     }
+    ]
+   },
+   "MD-RI": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 33.17
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 66.83
+     }
+    ]
+   },
+   "MD-GL": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 37.26
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 62.74
+     }
+    ]
+   },
+   "MD-FA": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 38.16
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 61.84
+     }
+    ]
+   },
+   "MD-UN": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 50.6
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 49.4
+     }
+    ]
+   },
+   "MD-NI": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 69.27
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 30.73
+     }
+    ]
+   },
+   "MD-HI": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 67.48
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 32.52
+     }
+    ]
+   },
+   "MD-LE": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 55.9
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 44.1
+     }
+    ]
+   },
+   "MD-CT": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 59.57
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 40.43
+     }
+    ]
+   },
+   "MD-CA": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 48.98
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 51.02
+     }
+    ]
+   },
+   "MD-OC": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 20.23
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 79.77
+     }
+    ]
+   },
+   "MD-DO": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 27.9
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 72.1
+     }
+    ]
+   },
+   "MD-SO": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 41.81
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 58.19
+     }
+    ]
+   },
+   "MDA-16": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 52.5
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 47.5
+     }
+    ]
+   },
+   "MD-SN": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 20.6
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 79.4
+     }
+    ]
+   },
+   "MD-GA": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 2.96
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 97.04
+     }
+    ]
+   },
+   "MD-CR": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 67.82
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 32.18
+     }
+    ]
+   },
+   "MD-ST": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 71.41
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 28.59
+     }
+    ]
+   },
+   "MD-AN": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 53.47
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 46.53
+     }
+    ]
+   },
+   "MD-OR": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 52.24
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 47.76
+     }
+    ]
+   },
+   "MD-CU": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 57.38
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 42.62
+     }
+    ]
+   },
+   "MD-TE": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 67.84
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 32.16
+     }
+    ]
+   },
+   "MD-SD": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 47.51
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 52.49
+     }
+    ]
+   },
+   "MD-FL": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 40.97
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 59.03
+     }
+    ]
+   },
+   "MD-IA": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 75.5
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 24.5
+     }
+    ]
+   },
+   "MD-CL": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 67.3
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 32.7
+     }
+    ]
+   },
+   "MD-DR": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 37.46
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 62.54
+     }
+    ]
+   },
+   "MD-SI": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 46.74
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 53.26
+     }
+    ]
+   },
+   "MD-BA": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 30.02
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 69.98
+     }
+    ]
+   },
+   "MD-SV": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 54.29
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 45.71
+     }
+    ]
+   },
+   "MD-CS": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 56.29
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 43.71
+     }
+    ]
+   },
+   "MD-CM": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 57.94
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 42.06
+     }
+    ]
+   },
+   "MD-BS": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 39.8
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 60.2
+     }
+    ]
+   },
+   "MD-TA": {
+    "results": [
+     {
+      "short": "Sandu",
+      "pct": 5.71
+     },
+     {
+      "short": "Stoianoglo",
+      "pct": 94.29
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Moldovan_presidential_election",
+   "https://ro.wikipedia.org/wiki/Alegeri_prezidențiale_în_Republica_Moldova,_2024",
+   "https://www.moldpres.md/eng/politics/moldovas-constitutional-court-validates-presidential-elections-mandate-got-by-maia-sandu-"
+  ],
+  "notes": "Regional figures from the Romanian Wikipedia runoff table citing CEC (Sandu and Stoianoglo shares of valid votes). Filled 35 of 39 job regions; Dubasari District is reported separately in the source and is not added to MD-SN (MD-SN uses UTA Stânga Nistrului). Camenca, Grigoriopol, Bender and Transnistria (MDA-30) are not broken out in the source. Diaspora figures (abroad) are not a job region and are not included."
+ },
+ "presidential_reason": ""
+}

@@ -1,0 +1,46 @@
+{
+ "iso3": "ATG",
+ "country": "Antigua and Barbuda",
+ "legislative": {
+  "name": "2026 Antiguan general election",
+  "date": "2026-04-30",
+  "body": "House of Representatives",
+  "vote": "first-past-the-post constituency votes, summed",
+  "certified": "2026-05-01, Antigua and Barbuda Electoral Commission (official declaration)",
+  "national": [
+   {
+    "party": "Antigua and Barbuda Labour Party",
+    "short": "ABLP",
+    "pct": 60.79,
+    "votes": 23818
+   },
+   {
+    "party": "United Progressive Party",
+    "short": "UPP",
+    "pct": 37.3,
+    "votes": 14614
+   },
+   {
+    "party": "Barbuda People's Movement",
+    "short": "BPM",
+    "pct": 1.57,
+    "votes": 616
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.34,
+    "votes": 135
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Antiguan_general_election",
+   "https://antigua.news/2026/05/01/abec-officially-declares-2026-general-election-results-as-ablp-secures-dominant-victory/",
+   "https://abec.gov.ag/elections_2026/"
+  ],
+  "notes": "Official declaration of results by the Electoral Commission (ABEC) reported 1 May 2026; turnout 62.41%; 332 invalid votes. National totals are the party totals in the Wikipedia results table (ABEC source), which equal the sum of its constituency table (39,183 valid votes). Regions: only AG-10 Barbuda is filled (the Barbuda constituency is the whole island; ABLP 391, BPM 616). Not filled: Saint George, Saint John, Saint Mary, Saint Paul, Saint Peter, Saint Philip. The constituencies do not nest in these parishes: All Saints East & St. Luke (Saint John and Saint Mary), All Saints West (Saint John, Saint Mary, Saint Peter), St. George (Saint John and Saint George), St. John's Rural North (Saint John and Saint George), St. Peter (Saint Peter, Saint George and others), St. Philip's South (Saint Philip and Saint Paul). Redonda (AG-11) has no electorate and no results. Constituency-level results by parish would need the ABEC polling-division data, which was not available. Wikipedia's own 'Results' prose cites 'preliminary official data' from Reuters on 1 May; the ABEC declaration is the figure used here. Review: only 1 region could be filled, so the map shows national results only."
+ },
+ "presidential": null,
+ "presidential_reason": "no direct election: head of state is the monarch represented by a Governor-General; the prime minister is the leader of the majority party in the House, not directly elected"
+}

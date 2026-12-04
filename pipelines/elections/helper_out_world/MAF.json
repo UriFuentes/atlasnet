@@ -1,0 +1,56 @@
+{
+ "iso3": "MAF",
+ "country": "St-Martin",
+ "legislative": {
+  "name": "2022 Saint-Martin territorial election",
+  "date": "2022-03-20",
+  "body": "Territorial Council of Saint-Martin",
+  "vote": "list proportional with majority bonus; first-round list votes used",
+  "certified": "date not stated in source; Prefecture of Saint-Barthelemy and Saint-Martin results (cited on fr.wikipedia)",
+  "national": [
+   {
+    "party": "Rassemblement saint-martinois",
+    "short": "RSM",
+    "pct": 25.38,
+    "votes": 2126
+   },
+   {
+    "party": "Alternative",
+    "short": "Alternative",
+    "pct": 11.15,
+    "votes": 934
+   },
+   {
+    "party": "Union pour la démocratie",
+    "short": "UPD",
+    "pct": 24.72,
+    "votes": 2071
+   },
+   {
+    "party": "Generation Hope",
+    "short": "GH",
+    "pct": 17.49,
+    "votes": 1465
+   },
+   {
+    "party": "Saint-Martin avec vous",
+    "short": "SMAV",
+    "pct": 13.79,
+    "votes": 1155
+   },
+   {
+    "party": "Avenir Saint-Martin",
+    "short": "Avenir",
+    "pct": 7.47,
+    "votes": 626
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://fr.wikipedia.org/wiki/%C3%89lections_territoriales_de_2022_%C3%A0_Saint-Martin"
+  ],
+  "notes": "First-round figures are used (valid votes 8377). The second round (27 March 2022, per fr.wikipedia) is shown in the source table with lists merged into one line for three lists, so it cannot be split per party without guessing; seats were allocated after the second round, where the table gives RSM 16 seats, UPD 5 seats and 2 seats for lists it merges on that round. Round 1 held 20 March 2022, round 2 on 27 March 2022 (fr.wikipedia)."
+ },
+ "presidential": null,
+ "presidential_reason": "No direct election: the President of the territorial council is elected by the councillors"
+}

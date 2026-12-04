@@ -1,0 +1,109 @@
+{
+ "iso3": "UGA",
+ "country": "Uganda",
+ "legislative": {
+  "name": "2026 Ugandan general election (Parliament)",
+  "date": "2026-01-15",
+  "body": "Parliament of Uganda (12th Parliament)",
+  "vote": "first-past-the-post constituency votes, summed",
+  "certified": "Declared by Electoral District Returning Officers; ECU 2025/2026 General Elections Report (exact declaration date not stated in source)",
+  "national": [
+   {
+    "party": "National Resistance Movement",
+    "short": "NRM",
+    "pct": 47.98,
+    "votes": 5000564
+   },
+   {
+    "party": "National Unity Platform",
+    "short": "NUP",
+    "pct": 12.95,
+    "votes": 1349645
+   },
+   {
+    "party": "Uganda People's Congress",
+    "short": "UPC",
+    "pct": 2.41,
+    "votes": 250864
+   },
+   {
+    "party": "Forum for Democratic Change",
+    "short": "FDC",
+    "pct": 2.36,
+    "votes": 245988
+   },
+   {
+    "party": "People's Front for Freedom",
+    "short": "PFF",
+    "pct": 1.26,
+    "votes": 131055
+   },
+   {
+    "party": "Democratic Party",
+    "short": "DP",
+    "pct": 1.02,
+    "votes": 106583
+   },
+   {
+    "party": "Independent candidates",
+    "short": "Ind",
+    "pct": 30.63,
+    "votes": 3192557
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.39,
+    "votes": 144691
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Ugandan_general_election",
+   "https://www.ec.or.ug/sites/default/files/docs/EC%20_General_Elections_Report_2025_2026.pdf"
+  ],
+  "notes": "Constituency (first-round) votes from the party totals in the Wikipedia Parliament table, citing the Electoral Commission. Special-interest and district woman seats are not included in the vote totals. Percentages are of constituency votes summed across all constituencies. Regions: no regional split was added. The ECU publishes constituency results in its schedule PDF (not parsed here), so the 4 job regions are left empty; add up constituency results by district and then region if wanted."
+ },
+ "presidential": {
+  "name": "2026 Ugandan presidential election",
+  "date": "2026-01-15",
+  "round": "single round",
+  "certified": "Declared by the Electoral Commission on 17 January 2026 (National Tally Centre), published in the Gazette",
+  "national": [
+   {
+    "party": "National Resistance Movement",
+    "short": "NRM",
+    "candidate": "Yoweri Museveni",
+    "pct": 71.65,
+    "votes": 7946772
+   },
+   {
+    "party": "National Unity Platform",
+    "short": "NUP",
+    "candidate": "Robert Kyagulanyi Ssentamu (Bobi Wine)",
+    "pct": 24.72,
+    "votes": 2741238
+   },
+   {
+    "party": "Forum for Democratic Change",
+    "short": "FDC",
+    "candidate": "Nandala Mafabi",
+    "pct": 1.88,
+    "votes": 209039
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.75,
+    "votes": 193799
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Ugandan_general_election",
+   "https://www.ec.or.ug/sites/default/files/docs/EC%20_General_Elections_Report_2025_2026.pdf"
+  ],
+  "notes": "Declared figures: Museveni 71.65% (confirmed against the ECU Table 28 valid-vote total of 11,090,848). Regions: the ECU report and Wikipedia give national totals only, with no district or regional presidential table, so no regional figures are filled. Eight candidates; the Wikipedia box lists the candidate votes."
+ },
+ "presidential_reason": ""
+}

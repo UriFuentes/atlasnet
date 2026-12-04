@@ -1,0 +1,278 @@
+{
+ "iso3": "WSM",
+ "country": "Samoa",
+ "legislative": {
+  "name": "2025 Samoan general election",
+  "date": "2025-08-29",
+  "body": "Legislative Assembly (Fono)",
+  "vote": "first-past-the-post constituency votes, summed across the 51 constituencies",
+  "certified": "2025-09-04, Office of the Electoral Commissioner (OEC): official vote count completed (as reported by Wikipedia)",
+  "national": [
+   {
+    "party": "Faʻatuatua i le Atua Samoa ua Tasi",
+    "short": "FAST",
+    "pct": 40.86,
+    "votes": 36708
+   },
+   {
+    "party": "Human Rights Protection Party",
+    "short": "HRPP",
+    "pct": 36.78,
+    "votes": 33040
+   },
+   {
+    "party": "Samoa Uniting Party",
+    "short": "SUP",
+    "pct": 8.62,
+    "votes": 7746
+   },
+   {
+    "party": "Independent candidates",
+    "short": "Independents",
+    "pct": 12.5,
+    "votes": 11232
+   },
+   {
+    "party": "Samoa Labour Party",
+    "short": "SLP",
+    "pct": 1.16,
+    "votes": 1042
+   },
+   {
+    "party": "Others (Tumua ma Pule Reform Republican Party, Constitution Democracy Republic Party)",
+    "short": "Others",
+    "pct": 0.07,
+    "votes": 67
+   }
+  ],
+  "regions": {
+   "WS-AA": {
+    "total": 11037,
+    "results": [
+     {
+      "short": "FAST",
+      "pct": 44.31,
+      "votes": 4890
+     },
+     {
+      "short": "HRPP",
+      "pct": 31.9,
+      "votes": 3521
+     },
+     {
+      "short": "SUP",
+      "pct": 8.55,
+      "votes": 944
+     },
+     {
+      "short": "Independents",
+      "pct": 13.12,
+      "votes": 1448
+     },
+     {
+      "short": "SLP",
+      "pct": 2.12,
+      "votes": 234
+     }
+    ]
+   },
+   "WS-AL": {
+    "total": 2827,
+    "results": [
+     {
+      "short": "FAST",
+      "pct": 41.35,
+      "votes": 1169
+     },
+     {
+      "short": "HRPP",
+      "pct": 39.02,
+      "votes": 1103
+     },
+     {
+      "short": "Independents",
+      "pct": 19.63,
+      "votes": 555
+     }
+    ]
+   },
+   "WS-AT": {
+    "total": 12129,
+    "results": [
+     {
+      "short": "FAST",
+      "pct": 41.25,
+      "votes": 5003
+     },
+     {
+      "short": "HRPP",
+      "pct": 39.48,
+      "votes": 4788
+     },
+     {
+      "short": "SUP",
+      "pct": 11.63,
+      "votes": 1410
+     },
+     {
+      "short": "Independents",
+      "pct": 7.29,
+      "votes": 884
+     },
+     {
+      "short": "SLP",
+      "pct": 0.02,
+      "votes": 2
+     },
+     {
+      "short": "Others",
+      "pct": 0.35,
+      "votes": 42
+     }
+    ]
+   },
+   "WS-FA": {
+    "total": 8024,
+    "results": [
+     {
+      "short": "FAST",
+      "pct": 46.88,
+      "votes": 3762
+     },
+     {
+      "short": "HRPP",
+      "pct": 41.69,
+      "votes": 3345
+     },
+     {
+      "short": "SUP",
+      "pct": 1.79,
+      "votes": 144
+     },
+     {
+      "short": "Independents",
+      "pct": 9.63,
+      "votes": 773
+     }
+    ]
+   },
+   "WS-GI": {
+    "total": 3374,
+    "results": [
+     {
+      "short": "FAST",
+      "pct": 47.01,
+      "votes": 1586
+     },
+     {
+      "short": "HRPP",
+      "pct": 25.82,
+      "votes": 871
+     },
+     {
+      "short": "SUP",
+      "pct": 5.07,
+      "votes": 171
+     },
+     {
+      "short": "Independents",
+      "pct": 15.53,
+      "votes": 524
+     },
+     {
+      "short": "SLP",
+      "pct": 6.58,
+      "votes": 222
+     }
+    ]
+   },
+   "WS-TU": {
+    "total": 37492,
+    "results": [
+     {
+      "short": "FAST",
+      "pct": 36.6,
+      "votes": 13721
+     },
+     {
+      "short": "HRPP",
+      "pct": 43.65,
+      "votes": 16365
+     },
+     {
+      "short": "SUP",
+      "pct": 11.04,
+      "votes": 4139
+     },
+     {
+      "short": "Independents",
+      "pct": 7.16,
+      "votes": 2683
+     },
+     {
+      "short": "SLP",
+      "pct": 1.56,
+      "votes": 584
+     }
+    ]
+   },
+   "WS-VF": {
+    "total": 960,
+    "results": [
+     {
+      "short": "FAST",
+      "pct": 27.81,
+      "votes": 267
+     },
+     {
+      "short": "HRPP",
+      "pct": 12.6,
+      "votes": 121
+     },
+     {
+      "short": "Independents",
+      "pct": 56.98,
+      "votes": 547
+     },
+     {
+      "short": "Others",
+      "pct": 2.6,
+      "votes": 25
+     }
+    ]
+   },
+   "WS-VS": {
+    "total": 3927,
+    "results": [
+     {
+      "short": "FAST",
+      "pct": 47.7,
+      "votes": 1873
+     },
+     {
+      "short": "HRPP",
+      "pct": 23.73,
+      "votes": 932
+     },
+     {
+      "short": "SUP",
+      "pct": 7.46,
+      "votes": 293
+     },
+     {
+      "short": "Independents",
+      "pct": 21.11,
+      "votes": 829
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Samoan_general_election",
+   "https://en.wikipedia.org/wiki/Electoral_constituencies_of_Samoa"
+  ],
+  "notes": "Figures: national party totals as published in the 2025 results table (OEC, via Wikipedia); the 2025 valid vote total is 89,835 and the national shares use it. Region totals are the sum of the constituency rows of the 'By constituency' table, grouped into the 11 itumalo (districts) using the constituency-to-itumalo table on the Electoral constituencies of Samoa article. Regions NOT filled because the source table is internally inconsistent: Gagaemauga (WS-GE; Gagaemauga No. 2 HRPP figure 240 vs 204 implied by the printed percentage), Palauli (WS-PA; Palauli No. 2 rows sum to 1,744 vs printed turnout 1,740), Satupa'itea (WS-SA; Salega No. 1 rows sum to 1,056 vs turnout 1,037). Faleata No. 2 (Tuamasaga) was uncontested with no vote count, so Tuamasaga totals exclude it. Tumua ma Pule Reform Republican Party (42) and Constitution Democracy Republic Party (25) are grouped as Others. Eight election petitions were filed after the count; results are treated as the official count. Single-member FPTP, so the party totals are summed constituency votes."
+ },
+ "presidential": null,
+ "presidential_reason": "No direct election: the head of state (O le Ao o le Malo) is chosen by the Legislative Assembly (Wikipedia)"
+}

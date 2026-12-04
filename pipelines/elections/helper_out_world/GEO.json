@@ -1,0 +1,95 @@
+{
+ "iso3": "GEO",
+ "country": "Georgia",
+ "legislative": {
+  "name": "2024 Georgian parliamentary election",
+  "date": "2024-10-26",
+  "body": "Parliament of Georgia",
+  "vote": "single national closed-list proportional vote (5% threshold), 150 seats",
+  "certified": "2024-11-16, Central Election Commission of Georgia",
+  "national": [
+   {
+    "party": "Georgian Dream",
+    "short": "GD",
+    "pct": 53.93,
+    "votes": 1120053
+   },
+   {
+    "party": "Coalition for Change",
+    "short": "CfC",
+    "pct": 11.03,
+    "votes": 229161
+   },
+   {
+    "party": "Unity – National Movement",
+    "short": "UNM",
+    "pct": 10.17,
+    "votes": 211216
+   },
+   {
+    "party": "Strong Georgia",
+    "short": "Strong Georgia",
+    "pct": 8.81,
+    "votes": 182922
+   },
+   {
+    "party": "For Georgia (Gakharia)",
+    "short": "For Georgia",
+    "pct": 7.78,
+    "votes": 161521
+   },
+   {
+    "party": "New Political Centre – Girchi",
+    "short": "Girchi",
+    "pct": 3.0,
+    "votes": 62223
+   },
+   {
+    "party": "Alliance of Patriots of Georgia",
+    "short": "APG",
+    "pct": 2.44,
+    "votes": 50599
+   },
+   {
+    "party": "Others (Georgian Labour Party and 11 smaller lists, each below threshold)",
+    "short": "Others",
+    "pct": 2.84,
+    "votes": 59084
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Georgian_parliamentary_election",
+   "https://ru.wikipedia.org/wiki/Парламентские_выборы_в_Грузии_(2024)"
+  ],
+  "notes": "National list vote only. Georgia elects by a single national list, so the job's regions cannot be filled from the list vote. The Central Election Commission results site (results.cec.gov.ge, cesko.ge) returned HTTP 403 to automated requests, so no regional breakdown was taken; the Wikipedia articles (English and Russian) have only majoritarian constituency results, which are not the list vote. Shares are of 2,076,779 list votes (en table). The Russian article gives GD 1,120,140 (53.94%) and totals 2,076,791; the small differences are noted, en figures used. Girchi is shown as its own list (New Political Centre – Girchi), as in the table's party rows. Others = all lists under 1% (incl. Georgian Labour Party 0.73%)."
+ },
+ "presidential": {
+  "name": "2018 Georgian presidential election",
+  "date": "2018-11-28",
+  "round": "second round",
+  "certified": "Central Election Commission of Georgia (exact certification date not stated in the Wikipedia article)",
+  "national": [
+   {
+    "party": "Independent (supported by Georgian Dream)",
+    "short": "Zourabichvili",
+    "candidate": "Salomé Zourabichvili",
+    "pct": 59.52,
+    "votes": 1147701
+   },
+   {
+    "party": "United National Movement",
+    "short": "UNM",
+    "candidate": "Grigol Vashadze",
+    "pct": 40.48,
+    "votes": 780680
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_Georgian_presidential_election"
+  ],
+  "notes": "Direct election, second round (runoff) only. The first round (28 Oct 2018) is not used. Percentages of valid runoff votes (1,928,381). The 2024 Georgian presidential election was held by an electoral college, not by direct vote, so it is not used here. Regional data: the Wikipedia 'By territory' table gives only percentages per Tbilisi district or municipality with no valid-vote counts, so it cannot be added into the job's regions; CEC site unreachable (HTTP 403)."
+ },
+ "presidential_reason": ""
+}

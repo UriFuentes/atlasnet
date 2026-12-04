@@ -1,0 +1,241 @@
+{
+ "iso3": "COM",
+ "country": "Comoros",
+ "legislative": {
+  "name": "2025 Comorian parliamentary election",
+  "date": "2025-01-12",
+  "body": "Assembly of the Union of the Comoros",
+  "vote": "first-past-the-post single-member constituencies (two-round system), first-round votes summed across the 33 constituencies",
+  "certified": "Supreme Court of the Comoros, Décision N°25-006/CS (definitive first-round results; date not stated in source); re-run decision N°25-023/CS of 6 Feb 2025",
+  "national": [
+   {
+    "party": "Convention for the Renewal of the Comoros",
+    "short": "CRC",
+    "pct": 69.6,
+    "votes": 114261
+   },
+   {
+    "party": "Orange Party",
+    "short": "Orange",
+    "pct": 4.94,
+    "votes": 8104
+   },
+   {
+    "party": "Party for the Reform of Institutions",
+    "short": "PARI",
+    "pct": 4.07,
+    "votes": 6674
+   },
+   {
+    "party": "Democratic Rally of the Comoros for Equality",
+    "short": "RDCE",
+    "pct": 1.53,
+    "votes": 2513
+   },
+   {
+    "party": "Twamaya (Espoir des Comores)",
+    "short": "TWAMAYA",
+    "pct": 1.52,
+    "votes": 2496
+   },
+   {
+    "party": "Independents",
+    "short": "Independents",
+    "pct": 17.91,
+    "votes": 29404
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.43,
+    "votes": 711
+   }
+  ],
+  "regions": {
+   "KM-M": {
+    "total": 18670,
+    "results": [
+     {
+      "short": "CRC",
+      "pct": 97.75,
+      "votes": 18250
+     },
+     {
+      "short": "Orange",
+      "pct": 2.25,
+      "votes": 420
+     },
+     {
+      "short": "PARI",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "RDCE",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "TWAMAYA",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Independents",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "KM-A": {
+    "total": 58200,
+    "results": [
+     {
+      "short": "CRC",
+      "pct": 66.0,
+      "votes": 38411
+     },
+     {
+      "short": "Orange",
+      "pct": 6.05,
+      "votes": 3522
+     },
+     {
+      "short": "PARI",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "RDCE",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "TWAMAYA",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "Independents",
+      "pct": 27.95,
+      "votes": 16267
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "KM-G": {
+    "total": 87293,
+    "results": [
+     {
+      "short": "CRC",
+      "pct": 65.98,
+      "votes": 57600
+     },
+     {
+      "short": "Orange",
+      "pct": 4.77,
+      "votes": 4162
+     },
+     {
+      "short": "PARI",
+      "pct": 7.65,
+      "votes": 6674
+     },
+     {
+      "short": "RDCE",
+      "pct": 2.86,
+      "votes": 2493
+     },
+     {
+      "short": "TWAMAYA",
+      "pct": 2.86,
+      "votes": 2496
+     },
+     {
+      "short": "Independents",
+      "pct": 15.05,
+      "votes": 13137
+     },
+     {
+      "short": "Others",
+      "pct": 0.81,
+      "votes": 711
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Comorian_parliamentary_election",
+   "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_comoriennes_de_2025",
+   "https://cenivotecomores.com/images/textes/decision-n-25-006-cs-proclamation-des-resultats-definitifs-000194-6793af233246c311003070.pdf"
+  ],
+  "notes": "National votes = Supreme Court definitive first-round totals (valid 164,163). Regions = sums of the 33 constituency tables by island, grouped per the French Wikipedia article (Mohéli 3, Anjouan and Grande Comore sections). Percentages are of valid votes; 'total' is the sum of each island's valid votes. Source gap: the constituency tables for Dimani (N°23, Grande Comore) add up to 3,356 candidate votes against 3,376 valid, and RDCE's national figure is 20 votes higher than its constituency sum (2,493 vs 2,513); the 20 votes are left unallocated, so Grande Comore percentages sum to about 99.9. Only first-round votes are used; constituencies that went to a second round or the 30 Jan 2025 re-run are represented by their first-round figures here. Swauti (711 votes) is grouped under Others nationally. Diaspora seats are not elected by constituency and are excluded."
+ },
+ "presidential": {
+  "name": "2024 Comorian presidential election",
+  "date": "2024-01-14",
+  "round": "first round (outright, no runoff)",
+  "certified": "Supreme Court of the Comoros, Décision N°24-002, 24 Jan 2024",
+  "national": [
+   {
+    "party": "Convention for the Renewal of the Comoros",
+    "short": "Azali",
+    "candidate": "Azali Assoumani",
+    "pct": 57.02,
+    "votes": 99541
+   },
+   {
+    "party": "Juwa Party",
+    "short": "Abdillah",
+    "candidate": "Salim Issa Abdillah",
+    "pct": 11.07,
+    "votes": 19325
+   },
+   {
+    "party": "Orange Party",
+    "short": "Daoudou",
+    "candidate": "Mohamed Daoudou",
+    "pct": 10.23,
+    "votes": 17854
+   },
+   {
+    "party": "Independent",
+    "short": "Hamidou",
+    "candidate": "Bourhane Hamidou",
+    "pct": 10.06,
+    "votes": 17569
+   },
+   {
+    "party": "Democratic Rally of the Comoros for Equality",
+    "short": "Baraka",
+    "candidate": "Mouigni Baraka Saïd Soilihi",
+    "pct": 10.02,
+    "votes": 17497
+   },
+   {
+    "party": "TSASI (Travail, sacrifices et actions salutaires contre les injustices)",
+    "short": "Soefou",
+    "candidate": "Aboudou Soefou",
+    "pct": 1.6,
+    "votes": 2796
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Comorian_presidential_election",
+   "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_comorienne_de_2024",
+   "https://ceni-comores.org/dists/documents/20240125135901.pdf"
+  ],
+  "notes": "Figures are the Supreme Court's decision N°24-002 table (valid votes 174,582), as reproduced on Wikipedia; the 63% announced by the electoral commission on 16 Jan 2024 was provisional and was superseded. Each candidate is shown with party and surname short; all candidates above 1% are listed. The source gives national results only (the gubernatorial elections held the same day are not included), so regions is empty."
+ },
+ "presidential_reason": ""
+}

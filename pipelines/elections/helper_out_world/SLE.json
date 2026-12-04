@@ -1,0 +1,80 @@
+{
+ "iso3": "SLE",
+ "country": "Sierra Leone",
+ "legislative": {
+  "name": "2023 Sierra Leonean parliamentary election",
+  "date": "2023-06-24",
+  "body": "Parliament of Sierra Leone",
+  "vote": "proportional (party/candidate votes) in 16 district constituencies, summed nationally; 149 seats incl. 14 Paramount Chiefs (not elected by popular vote)",
+  "certified": "2023-07-01, Electoral Commission for Sierra Leone (results for MPs published)",
+  "national": [
+   {
+    "party": "Sierra Leone People's Party",
+    "short": "SLPP",
+    "pct": 56.68,
+    "votes": 1578259
+   },
+   {
+    "party": "All People's Congress",
+    "short": "APC",
+    "pct": 40.0,
+    "votes": 1113882
+   },
+   {
+    "party": "Independents",
+    "short": "Ind.",
+    "pct": 1.74,
+    "votes": 48464
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.58,
+    "votes": 44087
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Sierra_Leonean_general_election",
+   "https://de.wikipedia.org/w/index.php?title=Parlamentswahl_in_Sierra_Leone_2023&action=raw",
+   "https://ec.gov.sl/results-for-mp-june-24-2023-elections/"
+  ],
+  "notes": "Regions empty: the official results are published per district (16 districts, which add up into the job regions Northern, Eastern, Southern and Western Area), but the district vote totals could not be retrieved from the sources available here (the Electoral Commission site blocked automated access; Wikipedia gives district seat numbers and a map only). National figures are the sum of the party/independent votes listed in the Wikipedia infobox (total used as denominator, 2,784,692, the same total the German article prints). Election held with the 2023 results; 2028 not yet held. Paramount Chiefs have seats but no popular vote."
+ },
+ "presidential": {
+  "name": "2023 Sierra Leonean presidential election",
+  "date": "2023-06-24",
+  "round": "first round (outright win)",
+  "certified": "2023-06-27, Electoral Commission for Sierra Leone (declared result, statement of the Chief Electoral Commissioner)",
+  "national": [
+   {
+    "party": "Sierra Leone People's Party",
+    "short": "SLPP",
+    "candidate": "Julius Maada Bio",
+    "pct": 56.17,
+    "votes": 1566932
+   },
+   {
+    "party": "All People's Congress",
+    "short": "APC",
+    "candidate": "Samura Kamara",
+    "pct": 41.16,
+    "votes": 1148262
+   },
+   {
+    "party": "Others (11 candidates)",
+    "short": "Others",
+    "pct": 2.67,
+    "votes": 74614
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Sierra_Leonean_general_election",
+   "https://de.wikipedia.org/w/index.php?title=Pr%C3%A4sidentschaftswahl_in_Sierra_Leone_2023&action=raw",
+   "https://ec.gov.sl/2023-presidential-election-result/"
+  ],
+  "notes": "Bio won 56.17% in the first round, so no runoff. Regions empty: district-level presidential totals were not retrievable (same access limit as above). Opposition APC disputed the result; EU observers noted inconsistencies. Other 11 candidates grouped as Others (each under 1%)."
+ },
+ "presidential_reason": ""
+}

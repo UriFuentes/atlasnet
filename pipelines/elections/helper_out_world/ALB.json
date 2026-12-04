@@ -1,0 +1,515 @@
+{
+ "iso3": "ALB",
+ "country": "Albania",
+ "legislative": {
+  "name": "2025 Albanian parliamentary election",
+  "date": "2025-05-11",
+  "body": "Assembly of Albania (Kuvendi)",
+  "vote": "regional party-list proportional vote (12 counties); national totals are sums of county lists",
+  "certified": "2025-05-22, Central Election Commission (KQZ)",
+  "national": [
+   {
+    "party": "Socialist Party of Albania",
+    "short": "PS",
+    "pct": 53.27,
+    "votes": 856177
+   },
+   {
+    "party": "Democratic Party – Alliance for a Magnificent Albania",
+    "short": "PD-ASHM",
+    "pct": 32.93,
+    "votes": 529354
+   },
+   {
+    "party": "Albania Becomes Initiative (LSHB–NTH–LDPSH)",
+    "short": "NISMA-SHB",
+    "pct": 4.0,
+    "votes": 64264
+   },
+   {
+    "party": "Social Democratic Party of Albania",
+    "short": "PSD",
+    "pct": 3.1,
+    "votes": 49890
+   },
+   {
+    "party": "Opportunity Party",
+    "short": "PM",
+    "pct": 3.05,
+    "votes": 48995
+   },
+   {
+    "party": "Lëvizja Bashkë",
+    "short": "LB",
+    "pct": 1.53,
+    "votes": 24616
+   },
+   {
+    "party": "Euroatlantic Democrats",
+    "short": "KEA",
+    "pct": 1.3,
+    "votes": 20863
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.82,
+    "votes": 13188
+   }
+  ],
+  "regions": {
+   "AL-01": {
+    "total": null,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 60.68
+     },
+     {
+      "short": "PD-ASHM",
+      "pct": 27.25
+     },
+     {
+      "short": "PSD",
+      "pct": 0.35
+     },
+     {
+      "short": "NISMA-SHB",
+      "pct": 7.22
+     },
+     {
+      "short": "PM",
+      "pct": 2.14
+     },
+     {
+      "short": "LB",
+      "pct": 1.22
+     },
+     {
+      "short": "KEA",
+      "pct": 0.56
+     },
+     {
+      "short": "Others",
+      "pct": 0.66
+     }
+    ]
+   },
+   "AL-09": {
+    "total": null,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 56.67
+     },
+     {
+      "short": "PD-ASHM",
+      "pct": 37.11
+     },
+     {
+      "short": "PSD",
+      "pct": 2.13
+     },
+     {
+      "short": "NISMA-SHB",
+      "pct": 1.6
+     },
+     {
+      "short": "PM",
+      "pct": 0.67
+     },
+     {
+      "short": "LB",
+      "pct": 0.5
+     },
+     {
+      "short": "KEA",
+      "pct": 1.06
+     },
+     {
+      "short": "Others",
+      "pct": 0.25
+     }
+    ]
+   },
+   "AL-02": {
+    "total": null,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 53.41
+     },
+     {
+      "short": "PD-ASHM",
+      "pct": 37.48
+     },
+     {
+      "short": "PSD",
+      "pct": 0.26
+     },
+     {
+      "short": "NISMA-SHB",
+      "pct": 2.96
+     },
+     {
+      "short": "PM",
+      "pct": 2.61
+     },
+     {
+      "short": "LB",
+      "pct": 1.27
+     },
+     {
+      "short": "KEA",
+      "pct": 0.87
+     },
+     {
+      "short": "Others",
+      "pct": 1.14
+     }
+    ]
+   },
+   "AL-03": {
+    "total": null,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 61.42
+     },
+     {
+      "short": "PD-ASHM",
+      "pct": 27.83
+     },
+     {
+      "short": "PSD",
+      "pct": 2.14
+     },
+     {
+      "short": "NISMA-SHB",
+      "pct": 4.12
+     },
+     {
+      "short": "PM",
+      "pct": 2.14
+     },
+     {
+      "short": "LB",
+      "pct": 1.01
+     },
+     {
+      "short": "KEA",
+      "pct": 1.59
+     },
+     {
+      "short": "Others",
+      "pct": 0.66
+     }
+    ]
+   },
+   "AL-04": {
+    "total": null,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 64.35
+     },
+     {
+      "short": "PD-ASHM",
+      "pct": 23.53
+     },
+     {
+      "short": "PSD",
+      "pct": 1.39
+     },
+     {
+      "short": "NISMA-SHB",
+      "pct": 5.08
+     },
+     {
+      "short": "PM",
+      "pct": 2.54
+     },
+     {
+      "short": "LB",
+      "pct": 1.17
+     },
+     {
+      "short": "KEA",
+      "pct": 0.67
+     },
+     {
+      "short": "Others",
+      "pct": 1.26
+     }
+    ]
+   },
+   "AL-05": {
+    "total": null,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 64.3
+     },
+     {
+      "short": "PD-ASHM",
+      "pct": 27.08
+     },
+     {
+      "short": "PSD",
+      "pct": 0.91
+     },
+     {
+      "short": "NISMA-SHB",
+      "pct": 3.62
+     },
+     {
+      "short": "PM",
+      "pct": 1.48
+     },
+     {
+      "short": "LB",
+      "pct": 1.36
+     },
+     {
+      "short": "KEA",
+      "pct": 0.46
+     },
+     {
+      "short": "Others",
+      "pct": 0.8
+     }
+    ]
+   },
+   "AL-06": {
+    "total": null,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 55.87
+     },
+     {
+      "short": "PD-ASHM",
+      "pct": 32.63
+     },
+     {
+      "short": "PSD",
+      "pct": 2.2
+     },
+     {
+      "short": "NISMA-SHB",
+      "pct": 4.77
+     },
+     {
+      "short": "PM",
+      "pct": 2.15
+     },
+     {
+      "short": "LB",
+      "pct": 0.91
+     },
+     {
+      "short": "KEA",
+      "pct": 0.89
+     },
+     {
+      "short": "Others",
+      "pct": 0.57
+     }
+    ]
+   },
+   "AL-07": {
+    "total": null,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 30.39
+     },
+     {
+      "short": "PD-ASHM",
+      "pct": 53.63
+     },
+     {
+      "short": "PSD",
+      "pct": 13.34
+     },
+     {
+      "short": "NISMA-SHB",
+      "pct": 0.88
+     },
+     {
+      "short": "PM",
+      "pct": 0.76
+     },
+     {
+      "short": "LB",
+      "pct": 0.38
+     },
+     {
+      "short": "KEA",
+      "pct": 0.24
+     },
+     {
+      "short": "Others",
+      "pct": 0.38
+     }
+    ]
+   },
+   "AL-08": {
+    "total": null,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 43.32
+     },
+     {
+      "short": "PD-ASHM",
+      "pct": 43.41
+     },
+     {
+      "short": "PSD",
+      "pct": 2.71
+     },
+     {
+      "short": "NISMA-SHB",
+      "pct": 6.16
+     },
+     {
+      "short": "PM",
+      "pct": 1.21
+     },
+     {
+      "short": "LB",
+      "pct": 0.55
+     },
+     {
+      "short": "KEA",
+      "pct": 2.3
+     },
+     {
+      "short": "Others",
+      "pct": 0.33
+     }
+    ]
+   },
+   "AL-10": {
+    "total": null,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 37.92
+     },
+     {
+      "short": "PD-ASHM",
+      "pct": 40.36
+     },
+     {
+      "short": "PSD",
+      "pct": 15.77
+     },
+     {
+      "short": "NISMA-SHB",
+      "pct": 2.0
+     },
+     {
+      "short": "PM",
+      "pct": 1.31
+     },
+     {
+      "short": "LB",
+      "pct": 0.62
+     },
+     {
+      "short": "KEA",
+      "pct": 1.71
+     },
+     {
+      "short": "Others",
+      "pct": 0.31
+     }
+    ]
+   },
+   "AL-11": {
+    "total": null,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 48.29
+     },
+     {
+      "short": "PD-ASHM",
+      "pct": 34.48
+     },
+     {
+      "short": "PSD",
+      "pct": 3.1
+     },
+     {
+      "short": "NISMA-SHB",
+      "pct": 3.47
+     },
+     {
+      "short": "PM",
+      "pct": 4.96
+     },
+     {
+      "short": "LB",
+      "pct": 2.81
+     },
+     {
+      "short": "KEA",
+      "pct": 1.89
+     },
+     {
+      "short": "Others",
+      "pct": 1.01
+     }
+    ]
+   },
+   "AL-12": {
+    "total": null,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 60.44
+     },
+     {
+      "short": "PD-ASHM",
+      "pct": 24.49
+     },
+     {
+      "short": "PSD",
+      "pct": 1.4
+     },
+     {
+      "short": "NISMA-SHB",
+      "pct": 5.87
+     },
+     {
+      "short": "PM",
+      "pct": 5.01
+     },
+     {
+      "short": "LB",
+      "pct": 1.24
+     },
+     {
+      "short": "KEA",
+      "pct": 0.69
+     },
+     {
+      "short": "Others",
+      "pct": 0.84
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Albanian_parliamentary_election",
+   "https://iemis.kqz.gov.al/results2025/?lang=EN&v1=ALL"
+  ],
+  "notes": "National votes are the KQZ party-list totals as shown in the en.wikipedia results table (1,607,347 valid list votes); shares are computed from those votes (Socialist Party shows 53.27%, Wikipedia prints 53.26%). Parties under 1% (Djathtas per Zhvillim, Albanian National Alliance, Homeland Movement, New Democracy Alliance) are grouped as Others nationally. Regions: the county vote-share table (sourced to KQZ) gives shares only, so no county vote totals are shown and 'total' is null. In each county, Djathtas per Zhvillim is folded into Others. County shares sum to 99.98 to 100.91 because of rounding in the source. Coalitions are shown as published: PD (in alliance with ASHM) and NISMA-SHB (Albania Becomes). Certification date is the KQZ certification given in the article status box for the 2025 campaign."
+ },
+ "legislative_reason": "",
+ "presidential": null,
+ "presidential_reason": "No direct election: the President of Albania is elected by the Assembly (Kuvendi), not by popular vote."
+}

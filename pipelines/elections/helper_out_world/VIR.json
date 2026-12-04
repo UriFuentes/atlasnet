@@ -1,0 +1,85 @@
+{
+ "iso3": "VIR",
+ "country": "U.S. Virgin Islands",
+ "legislative": {
+  "name": "2024 United States Virgin Islands legislative election",
+  "date": "2024-11-05",
+  "body": "Legislature of the Virgin Islands (unicameral, 15 seats)",
+  "vote": "Block/multi-member: candidate votes summed across the at-large senator seat, the St. Thomas/St. John district and the St. Croix district; party = label given for each candidate in the results tables",
+  "certified": null,
+  "national": [
+   {
+    "party": "Democratic Party",
+    "short": "D",
+    "pct": 59.68,
+    "votes": 53429
+   },
+   {
+    "party": "Independent (non-party candidates)",
+    "short": "Ind",
+    "pct": 34.89,
+    "votes": 31233
+   },
+   {
+    "party": "Republican Party",
+    "short": "R",
+    "pct": 2.52,
+    "votes": 2253
+   },
+   {
+    "party": "Independent Citizens Movement",
+    "short": "ICM",
+    "pct": 1.05,
+    "votes": 943
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_United_States_Virgin_Islands_general_election",
+   "https://vivote.gov/election/2024-general-election/"
+  ],
+  "notes": "Percentages are shares of all votes cast for candidates (89,522 incl. 1,664 write-ins), not of ballots, because voters cast several votes each; write-ins are not listed. Saint Croix = the St. Croix district general election table (total 43,312 incl. write-ins). Saint Thomas and Saint John are one combined district in the results, so VIR-2 and VIR-3 are left out. Wikipedia does not give a certification date; vivote.gov could not be verified from here. Note: the Wikipedia tables have no 'Total' row for the districts, so totals are sums of the candidate rows. The Democratic primary results were excluded. Review: too few regions had figures, so the map shows national results only."
+ },
+ "presidential": {
+  "name": "2022 United States Virgin Islands gubernatorial election",
+  "date": "2022-11-08",
+  "round": "single round",
+  "certified": null,
+  "national": [
+   {
+    "party": "Democratic Party",
+    "short": "Bryan (D)",
+    "candidate": "Albert Bryan Jr.",
+    "pct": 56.14,
+    "votes": 12157
+   },
+   {
+    "party": "Independent",
+    "short": "Vialet (I)",
+    "candidate": "Kurt Vialet",
+    "pct": 38.07,
+    "votes": 8244
+   },
+   {
+    "party": "Independent Citizens Movement",
+    "short": "Frett (ICM)",
+    "candidate": "Stephen \"Smokey\" Frett",
+    "pct": 3.42,
+    "votes": 740
+   },
+   {
+    "party": "Independent",
+    "short": "Pickard (I)",
+    "candidate": "Ronald Pickard",
+    "pct": 1.12,
+    "votes": 243
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_United_States_Virgin_Islands_gubernatorial_election"
+  ],
+  "notes": "Percentages are of 21,656 votes for the four candidates plus write-ins (the basis of the 56.14% published in the article); the infobox total is 22,557, which does not match the candidate sum, so the basis is uncertain. Write-ins excluded. Saint Croix figures are from the 'By district' table; that table totals 20,669 across both districts, versus 22,557 in the infobox, and the St. Thomas/St. John district is combined, so VIR-2 and VIR-3 are left out. Certification date not in source. The 2026 gubernatorial election (results in Wikipedia, Nov 2026) is not yet certified as of 3 Dec 2026 and was not used. Review: too few regions had figures, so the map shows national results only."
+ },
+ "presidential_reason": ""
+}

@@ -1,0 +1,103 @@
+{
+ "iso3": "CPV",
+ "country": "Cabo Verde",
+ "legislative": {
+  "name": "2026 Cape Verdean parliamentary election",
+  "date": "2026-05-17",
+  "body": "National Assembly",
+  "vote": "closed-list proportional (d'Hondt) across 13 multi-member constituencies, summed nationally",
+  "certified": "2026-05-29, Comissão Nacional de Eleições (CNE), Edital n.º 3/Eleição/2026",
+  "national": [
+   {
+    "party": "African Party for the Independence of Cape Verde",
+    "short": "PAICV",
+    "pct": 48.04,
+    "votes": 90660
+   },
+   {
+    "party": "Movement for Democracy",
+    "short": "MpD",
+    "pct": 44.75,
+    "votes": 84458
+   },
+   {
+    "party": "Democratic and Independent Cape Verdean Union",
+    "short": "UCID",
+    "pct": 5.2,
+    "votes": 9812
+   },
+   {
+    "party": "People Work and Solidarity",
+    "short": "PTS",
+    "pct": 1.73,
+    "votes": 3268
+   },
+   {
+    "party": "Others (People's Party)",
+    "short": "Others",
+    "pct": 0.28,
+    "votes": 529
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election"
+  ],
+  "notes": "Figures from the Wikipedia results box, which cites the CNE edital dated 29 May 2026. Valid votes 188,727; blank 2,709; invalid 1,893; electorate 416,096. Shares recomputed from votes and match the infobox (PAICV 48.04%, MpD 44.75%, UCID 5.20%). Others = People's Party 529. Regions: left empty. No concelho-level or constituency vote table is in the sources; the map is image-only and the CNE results site returns only provisional results. Whether a later Supreme Court or CNE step changed these figures was not checked."
+ },
+ "presidential": {
+  "name": "2021 Cape Verdean presidential election",
+  "date": "2021-10-17",
+  "round": "first round",
+  "certified": "2021-10-30, Boletim Oficial da República de Cabo Verde, Série I, No. 108",
+  "national": [
+   {
+    "party": "African Party for the Independence of Cape Verde",
+    "short": "PAICV",
+    "candidate": "José Maria Neves",
+    "pct": 51.79,
+    "votes": 96035
+   },
+   {
+    "party": "Movement for Democracy",
+    "short": "MpD",
+    "candidate": "Carlos Veiga",
+    "pct": 42.39,
+    "votes": 78603
+   },
+   {
+    "party": "Independent",
+    "short": "Pina",
+    "candidate": "Casimiro de Pina",
+    "pct": 1.8,
+    "votes": 3345
+   },
+   {
+    "party": "Independent",
+    "short": "Delgado",
+    "candidate": "Fernando Rocha Delgado",
+    "pct": 1.36,
+    "votes": 2518
+   },
+   {
+    "party": "Independent",
+    "short": "Sanches",
+    "candidate": "Hélio Sanches",
+    "pct": 1.15,
+    "votes": 2134
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.52,
+    "votes": 2813
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_Cape_Verdean_presidential_election"
+  ],
+  "notes": "Neves won outright in the first round, so no runoff. Figures from the Wikipedia results box, which cites the Boletim Oficial. Valid votes 185,448 (blank 4,295, invalid 1,592). Other candidates under 1% (Gilson dos Santos Alves 1,410, Joaquim Monteiro 1,403) are grouped as Others. Regions: left empty; the article has a constituency/municipality map only. The 2026 presidential election (15 Nov 2026) is not used: the CNE results page is labelled provisional (\"Resultados Provisórios\") and no certified figures were found. The Wikipedia 2026 page shows Neves 82,602 (63.98%) and Rosa 40,530 (31.39%) in round one, provisional."
+ },
+ "presidential_reason": ""
+}

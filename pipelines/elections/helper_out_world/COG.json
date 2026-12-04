@@ -1,0 +1,49 @@
+{
+ "iso3": "COG",
+ "country": "Congo",
+ "legislative": null,
+ "legislative_reason": "Latest completed legislative election is 2022 (single-member constituencies, two rounds). Only seat totals were found in the sources checked (en/fr Wikipedia, which cite Africa Elects for seats only). No official vote totals by party were found, so no national vote shares are given rather than estimating them.",
+ "presidential": {
+  "name": "2026 Republic of the Congo presidential election",
+  "date": "2026-03-15",
+  "body": "President of the Republic",
+  "round": "first round (only round; absolute majority reached)",
+  "certified": "2026-03-28, Constitutional Court (Cour constitutionnelle), decision No. 003/DCC/EL/PR/26 proclaiming final results",
+  "national": [
+   {
+    "party": "Congolese Party of Labour",
+    "short": "PCT",
+    "candidate": "Denis Sassou Nguesso",
+    "pct": 94.9,
+    "votes": 2509456
+   },
+   {
+    "party": "Alliance for Democratic Alternation in 2026",
+    "short": "2AD2026",
+    "candidate": "Mavoungou Zinga Mabio",
+    "pct": 1.4,
+    "votes": 37141
+   },
+   {
+    "party": "Independent",
+    "short": "Mafoula",
+    "candidate": "Uphrem Dave Mafoula",
+    "pct": 1.03,
+    "votes": 27254
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.67,
+    "votes": 70492
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://cour-constitutionnelle.cg/uploads/documents/autres/1775123347322-kzrt6.pdf",
+   "https://en.wikipedia.org/wiki/2026_Republic_of_the_Congo_presidential_election"
+  ],
+  "notes": "Figures from the Constitutional Court final decision (28 March 2026): valid votes 2,644,343, turnout 84.99%, Sassou Nguesso 2,509,456 (94.90%). Percentages are computed from the candidate votes. Mafoula (1.03%) is shown separately; Gavet Elengo, Kignoumbi Kia Mboungou, Manangou and Nganguia (each under 1%) are grouped in Others. The main opposition alliance boycotted the vote; provisional results (17 March) gave 94.82%. The decision publishes national totals only, so regions is empty (no department breakdown found)."
+ },
+ "presidential_reason": ""
+}

@@ -1,0 +1,530 @@
+{
+ "iso3": "GHA",
+ "country": "Ghana",
+ "legislative": {
+  "name": "2024 Ghanaian general election",
+  "date": "2024-12-07",
+  "body": "Parliament of Ghana",
+  "vote": "first-past-the-post constituency votes, summed across all 276 constituencies (party totals match the published national table)",
+  "certified": "2024-12-09, Electoral Commission of Ghana",
+  "national": [
+   {
+    "party": "National Democratic Congress",
+    "short": "NDC",
+    "pct": 52.95,
+    "votes": 6258144
+   },
+   {
+    "party": "New Patriotic Party",
+    "short": "NPP",
+    "pct": 44.48,
+    "votes": 5257506
+   },
+   {
+    "party": "Independents",
+    "short": "IND",
+    "pct": 2.28,
+    "votes": 269465
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.29,
+    "votes": 34742
+   }
+  ],
+  "regions": {
+   "GH-BA": {
+    "total": 1121386,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 54.05,
+      "votes": 606097
+     },
+     {
+      "short": "NPP",
+      "pct": 44.15,
+      "votes": 495042
+     },
+     {
+      "short": "IND",
+      "pct": 1.63,
+      "votes": 18330
+     },
+     {
+      "short": "Others",
+      "pct": 0.17,
+      "votes": 1917
+     }
+    ]
+   },
+   "GH-AH": {
+    "total": 2154292,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 63.16,
+      "votes": 1360689
+     },
+     {
+      "short": "NDC",
+      "pct": 32.94,
+      "votes": 709654
+     },
+     {
+      "short": "IND",
+      "pct": 3.65,
+      "votes": 78638
+     },
+     {
+      "short": "Others",
+      "pct": 0.25,
+      "votes": 5311
+     }
+    ]
+   },
+   "GH-CP": {
+    "total": 1070088,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 53.21,
+      "votes": 569357
+     },
+     {
+      "short": "NPP",
+      "pct": 43.33,
+      "votes": 463638
+     },
+     {
+      "short": "IND",
+      "pct": 3.19,
+      "votes": 34185
+     },
+     {
+      "short": "Others",
+      "pct": 0.27,
+      "votes": 2908
+     }
+    ]
+   },
+   "GH-EP": {
+    "total": 1115694,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 52.59,
+      "votes": 586755
+     },
+     {
+      "short": "NDC",
+      "pct": 43.58,
+      "votes": 486198
+     },
+     {
+      "short": "IND",
+      "pct": 3.69,
+      "votes": 41158
+     },
+     {
+      "short": "Others",
+      "pct": 0.14,
+      "votes": 1583
+     }
+    ]
+   },
+   "GH-AA": {
+    "total": 2155405,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 59.3,
+      "votes": 1278148
+     },
+     {
+      "short": "NPP",
+      "pct": 39.61,
+      "votes": 853785
+     },
+     {
+      "short": "IND",
+      "pct": 0.83,
+      "votes": 17937
+     },
+     {
+      "short": "Others",
+      "pct": 0.26,
+      "votes": 5535
+     }
+    ]
+   },
+   "GH-NP": {
+    "total": 1403291,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 54.13,
+      "votes": 759594
+     },
+     {
+      "short": "NPP",
+      "pct": 42.76,
+      "votes": 600000
+     },
+     {
+      "short": "IND",
+      "pct": 2.79,
+      "votes": 39085
+     },
+     {
+      "short": "Others",
+      "pct": 0.33,
+      "votes": 4612
+     }
+    ]
+   },
+   "GH-TV": {
+    "total": 928348,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 77.83,
+      "votes": 722518
+     },
+     {
+      "short": "NPP",
+      "pct": 20.15,
+      "votes": 187107
+     },
+     {
+      "short": "IND",
+      "pct": 1.34,
+      "votes": 12477
+     },
+     {
+      "short": "Others",
+      "pct": 0.67,
+      "votes": 6246
+     }
+    ]
+   },
+   "GH-UE": {
+    "total": 475538,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 67.24,
+      "votes": 319757
+     },
+     {
+      "short": "NPP",
+      "pct": 31.5,
+      "votes": 149815
+     },
+     {
+      "short": "IND",
+      "pct": 0.3,
+      "votes": 1413
+     },
+     {
+      "short": "Others",
+      "pct": 0.96,
+      "votes": 4553
+     }
+    ]
+   },
+   "GH-UW": {
+    "total": 344584,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 64.26,
+      "votes": 221435
+     },
+     {
+      "short": "NPP",
+      "pct": 34.96,
+      "votes": 120455
+     },
+     {
+      "short": "IND",
+      "pct": 0.37,
+      "votes": 1263
+     },
+     {
+      "short": "Others",
+      "pct": 0.42,
+      "votes": 1431
+     }
+    ]
+   },
+   "GH-WP": {
+    "total": 1051231,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 55.69,
+      "votes": 585386
+     },
+     {
+      "short": "NPP",
+      "pct": 41.88,
+      "votes": 440220
+     },
+     {
+      "short": "IND",
+      "pct": 2.38,
+      "votes": 24979
+     },
+     {
+      "short": "Others",
+      "pct": 0.06,
+      "votes": 646
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Ghanaian_general_election",
+   "https://ec.gov.gh/greater-accra-region/"
+  ],
+  "notes": "Votes summed from the constituency table (276 constituencies, 16 current regions) and mapped into the job regions: Brong Ahafo = Ahafo+Bono+Bono East; Northern = Northern+Savannah+North East; Volta = Volta+Oti; Western = Western+Western North. Seats: NDC 184, NPP 88, Independents 4. Wikipedia notes Ablekuma North (Greater Accra) collation was still pending before the 9th Parliament; its published figures are included as in the table. Rejected ballots excluded from valid votes. Percentages of valid votes (party totals, national and per region); parties under 1% nationally grouped as Others. Certification date is the EC declaration; verify the exact parliamentary declaration date."
+ },
+ "presidential": {
+  "name": "2024 Ghanaian presidential election",
+  "date": "2024-12-07",
+  "round": "first round (no runoff)",
+  "certified": "2024-12-09, Electoral Commission of Ghana",
+  "national": [
+   {
+    "party": "National Democratic Congress",
+    "short": "NDC",
+    "candidate": "John Mahama",
+    "pct": 56.55,
+    "votes": 6328397
+   },
+   {
+    "party": "New Patriotic Party",
+    "short": "NPP",
+    "candidate": "Mahamudu Bawumia",
+    "pct": 41.61,
+    "votes": 4657304
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.84,
+    "votes": 205721
+   }
+  ],
+  "regions": {
+   "GH-BA": {
+    "total": 1033141,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 56.38,
+      "votes": 582478
+     },
+     {
+      "short": "NPP",
+      "pct": 41.76,
+      "votes": 431435
+     },
+     {
+      "short": "Others",
+      "pct": 1.86,
+      "votes": 19228
+     }
+    ]
+   },
+   "GH-AH": {
+    "total": 2106108,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 33.1,
+      "votes": 697076
+     },
+     {
+      "short": "NPP",
+      "pct": 64.9,
+      "votes": 1366800
+     },
+     {
+      "short": "Others",
+      "pct": 2.01,
+      "votes": 42232
+     }
+    ]
+   },
+   "GH-CP": {
+    "total": 965551,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 58.27,
+      "votes": 562620
+     },
+     {
+      "short": "NPP",
+      "pct": 39.64,
+      "votes": 382749
+     },
+     {
+      "short": "Others",
+      "pct": 2.09,
+      "votes": 20182
+     }
+    ]
+   },
+   "GH-EP": {
+    "total": 961885,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 47.12,
+      "votes": 453234
+     },
+     {
+      "short": "NPP",
+      "pct": 51.28,
+      "votes": 493234
+     },
+     {
+      "short": "Others",
+      "pct": 1.6,
+      "votes": 15417
+     }
+    ]
+   },
+   "GH-AA": {
+    "total": 1977079,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 63.77,
+      "votes": 1260832
+     },
+     {
+      "short": "NPP",
+      "pct": 34.47,
+      "votes": 681535
+     },
+     {
+      "short": "Others",
+      "pct": 1.76,
+      "votes": 34712
+     }
+    ]
+   },
+   "GH-NP": {
+    "total": 1359182,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 57.02,
+      "votes": 775070
+     },
+     {
+      "short": "NPP",
+      "pct": 41.39,
+      "votes": 562502
+     },
+     {
+      "short": "Others",
+      "pct": 1.59,
+      "votes": 21610
+     }
+    ]
+   },
+   "GH-TV": {
+    "total": 921324,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 83.22,
+      "votes": 766704
+     },
+     {
+      "short": "NPP",
+      "pct": 15.54,
+      "votes": 143188
+     },
+     {
+      "short": "Others",
+      "pct": 1.24,
+      "votes": 11432
+     }
+    ]
+   },
+   "GH-UE": {
+    "total": 477526,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 75.72,
+      "votes": 361597
+     },
+     {
+      "short": "NPP",
+      "pct": 22.34,
+      "votes": 106700
+     },
+     {
+      "short": "Others",
+      "pct": 1.93,
+      "votes": 9229
+     }
+    ]
+   },
+   "GH-UW": {
+    "total": 339548,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 71.52,
+      "votes": 242852
+     },
+     {
+      "short": "NPP",
+      "pct": 26.48,
+      "votes": 89906
+     },
+     {
+      "short": "Others",
+      "pct": 2.0,
+      "votes": 6790
+     }
+    ]
+   },
+   "GH-WP": {
+    "total": 1050078,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 59.61,
+      "votes": 625934
+     },
+     {
+      "short": "NPP",
+      "pct": 38.02,
+      "votes": 399255
+     },
+     {
+      "short": "Others",
+      "pct": 2.37,
+      "votes": 24889
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Ghanaian_general_election",
+   "https://ec.gov.gh/2024-election-results/"
+  ],
+  "notes": "Regional figures from the 16-region table in the Wikipedia article (EC source), summed into the job regions as for the legislative election. Others = the 10 minor candidates (nationally under 1%). Percentages of valid votes (rejected ballots excluded)."
+ },
+ "presidential_reason": ""
+}

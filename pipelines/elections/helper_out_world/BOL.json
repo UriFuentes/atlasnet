@@ -1,0 +1,172 @@
+{
+ "iso3": "BOL",
+ "country": "Bolivia",
+ "legislative": null,
+ "presidential": {
+  "name": "2025 Bolivian presidential election (runoff)",
+  "date": "2025-10-19",
+  "round": "second round (runoff)",
+  "certified": "2025-10-27, Tribunal Supremo Electoral (TSE) proclamation of Rodrigo Paz and Edmand Lara",
+  "national": [
+   {
+    "party": "Christian Democratic Party (Bolivia)",
+    "short": "Paz",
+    "candidate": "Rodrigo Paz",
+    "pct": 54.96,
+    "votes": 3519534
+   },
+   {
+    "party": "Libre (Bolivia)",
+    "short": "Quiroga",
+    "candidate": "Jorge Quiroga",
+    "pct": 45.04,
+    "votes": 2884661
+   }
+  ],
+  "regions": {
+   "BO-B": {
+    "total": 234269,
+    "results": [
+     {
+      "short": "Paz",
+      "pct": 45.97,
+      "votes": 107685
+     },
+     {
+      "short": "Quiroga",
+      "pct": 54.03,
+      "votes": 126584
+     }
+    ]
+   },
+   "BO-H": {
+    "total": 302387,
+    "results": [
+     {
+      "short": "Paz",
+      "pct": 53.72,
+      "votes": 162429
+     },
+     {
+      "short": "Quiroga",
+      "pct": 46.28,
+      "votes": 139958
+     }
+    ]
+   },
+   "BO-C": {
+    "total": 1177690,
+    "results": [
+     {
+      "short": "Paz",
+      "pct": 61.29,
+      "votes": 721794
+     },
+     {
+      "short": "Quiroga",
+      "pct": 38.71,
+      "votes": 455896
+     }
+    ]
+   },
+   "BO-L": {
+    "total": 1746134,
+    "results": [
+     {
+      "short": "Paz",
+      "pct": 66.03,
+      "votes": 1153026
+     },
+     {
+      "short": "Quiroga",
+      "pct": 33.97,
+      "votes": 593108
+     }
+    ]
+   },
+   "BO-O": {
+    "total": 307234,
+    "results": [
+     {
+      "short": "Paz",
+      "pct": 60.36,
+      "votes": 185452
+     },
+     {
+      "short": "Quiroga",
+      "pct": 39.64,
+      "votes": 121782
+     }
+    ]
+   },
+   "BO-N": {
+    "total": 61532,
+    "results": [
+     {
+      "short": "Paz",
+      "pct": 54.83,
+      "votes": 33736
+     },
+     {
+      "short": "Quiroga",
+      "pct": 45.17,
+      "votes": 27796
+     }
+    ]
+   },
+   "BO-P": {
+    "total": 393524,
+    "results": [
+     {
+      "short": "Paz",
+      "pct": 63.38,
+      "votes": 249402
+     },
+     {
+      "short": "Quiroga",
+      "pct": 36.62,
+      "votes": 144122
+     }
+    ]
+   },
+   "BO-S": {
+    "total": 1713448,
+    "results": [
+     {
+      "short": "Paz",
+      "pct": 38.5,
+      "votes": 659737
+     },
+     {
+      "short": "Quiroga",
+      "pct": 61.5,
+      "votes": 1053711
+     }
+    ]
+   },
+   "BO-T": {
+    "total": 316432,
+    "results": [
+     {
+      "short": "Paz",
+      "pct": 49.69,
+      "votes": 157237
+     },
+     {
+      "short": "Quiroga",
+      "pct": 50.31,
+      "votes": 159195
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_2025",
+   "https://en.wikipedia.org/wiki/2025_Bolivian_general_election",
+   "https://eju.tv/2025/10/tse-proclama-oficialmente-a-rodrigo-paz-como-el-presidente-electo-y-a-edman-lara-como-el-vicepresidente-de-bolivia/"
+  ],
+  "notes": "Runoff of 19 October 2025 (final round). Department results from the Spanish Wikipedia OEP table (Paz/Quiroga votes; percentages computed from the two candidates). National totals include votes from Bolivians abroad (Paz 89,036; Quiroga 62,509), which are not in any department. Valid runoff votes 6,404,195 of 6,771,811 cast. First-round results (17 Aug 2025: Paz 32.06%, Quiroga 26.70%) are not included."
+ },
+ "presidential_reason": "",
+ "legislative_reason": "2025 Chamber of Deputies list vote: the available tables disagree (party labels appear swapped in one, list totals differ in the other) and the OEP site could not be read; left out rather than guessed."
+}

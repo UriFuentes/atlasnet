@@ -1,0 +1,49 @@
+{
+ "iso3": "EGY",
+ "country": "Egypt",
+ "legislative": null,
+ "legislative_reason": "2025 House of Representatives election (first round 10-11 Nov 2025, runoffs into Dec 2025 and Jan 2026, final results after court-ordered annulments): final seat totals published by NEA and parliament convened 12 Jan 2026. Party-list and constituency vote totals and percentages are not published in any text source reachable here (Wikipedia gives seats only; NEA result PDFs are scanned images). Left as a gap rather than estimated. The mixed system has 284 closed-list seats, 284 individual seats and 28 presidential appointments.",
+ "presidential": {
+  "name": "2023 Egyptian presidential election",
+  "date": "2023-12-10",
+  "round": "single round (10-12 Dec 2023 voting)",
+  "certified": "2023-12-18, National Elections Authority (results announced; date as given in Wikipedia)",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Sisi",
+    "candidate": "Abdel Fattah el-Sisi",
+    "pct": 89.65,
+    "votes": 39702451
+   },
+   {
+    "party": "Republican People's Party",
+    "short": "Omar",
+    "candidate": "Hazem Omar",
+    "pct": 4.49,
+    "votes": 1986352
+   },
+   {
+    "party": "Egyptian Social Democratic Party",
+    "short": "Zahran",
+    "candidate": "Farid Zahran",
+    "pct": 4.01,
+    "votes": 1776952
+   },
+   {
+    "party": "Egyptian Wafd Party",
+    "short": "Yamama",
+    "candidate": "Abdel-Sanad Yamama",
+    "pct": 1.86,
+    "votes": 822606
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Egyptian_presidential_election",
+   "https://www.elections.eg/images/pdfs/qarar%202024/39%20%202023.pdf"
+  ],
+  "notes": "National figures from the Wikipedia results box (citing the NEA, Arab News and Paudal). Valid votes 44,288,361; percentages recomputed from votes and match Wikipedia's 89.65 / 4.49. Invalid votes 489,307; turnout 66.8%. Regions left empty: the Wikipedia article has only a governorate map and no governorate table; the NEA PDF is a scanned image without a text layer. Governorate results are a gap."
+ },
+ "presidential_reason": ""
+}

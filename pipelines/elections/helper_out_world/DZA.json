@@ -1,0 +1,1101 @@
+{
+ "iso3": "DZA",
+ "country": "Algeria",
+ "legislative": {
+  "name": "2026 Algerian legislative election",
+  "date": "2026-07-02",
+  "body": "People's National Assembly",
+  "vote": "party-list proportional votes (national totals by list)",
+  "certified": "Official Journal no. 54 (final results published 25 July 2026)",
+  "national": [
+   {
+    "party": "National Liberation Front",
+    "short": "FLN",
+    "pct": 17.57,
+    "votes": 736395
+   },
+   {
+    "party": "Democratic National Rally",
+    "short": "RND",
+    "pct": 15.31,
+    "votes": 641623
+   },
+   {
+    "party": "Future Front",
+    "short": "FF",
+    "pct": 12.5,
+    "votes": 523915
+   },
+   {
+    "party": "Movement of Society for Peace",
+    "short": "MSP",
+    "pct": 10.3,
+    "votes": 431743
+   },
+   {
+    "party": "National Construction Movement",
+    "short": "NCM",
+    "pct": 8.98,
+    "votes": 376283
+   },
+   {
+    "party": "Voice of the People",
+    "short": "VotP",
+    "pct": 5.29,
+    "votes": 221726
+   },
+   {
+    "party": "Socialist Forces Front",
+    "short": "FFS",
+    "pct": 2.29,
+    "votes": 96111
+   },
+   {
+    "party": "Dignity Party",
+    "short": "Dignity",
+    "pct": 2.19,
+    "votes": 91890
+   },
+   {
+    "party": "New Dawn",
+    "short": "NewDawn",
+    "pct": 1.93,
+    "votes": 80871
+   },
+   {
+    "party": "Rally for Hope for Algeria",
+    "short": "RHA",
+    "pct": 1.86,
+    "votes": 78026
+   },
+   {
+    "party": "Freedom and Justice Party",
+    "short": "FJP",
+    "pct": 1.66,
+    "votes": 69699
+   },
+   {
+    "party": "Workers' Party",
+    "short": "WP",
+    "pct": 1.43,
+    "votes": 59991
+   },
+   {
+    "party": "Minor independent lists that won seats",
+    "short": "Independents",
+    "pct": 5.69,
+    "votes": 238293
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 12.98,
+    "votes": 543945
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Algerian_parliamentary_election",
+   "https://www.joradp.dz/FTP/jo-arabe/2026/A2026054.pdf"
+  ],
+  "notes": "National list votes are from the Official Journal results table as tabulated on Wikipedia (valid votes 4,190,511). Wikipedia shows seats and candidates by constituency but not party votes by constituency, so no regional results are filled. Turnout was a record low (about 21%). The Wikipedia table has 22 party lists plus independent groups, shown here as Independents and Others. Shorts for the smaller parties are abbreviations by this pipeline."
+ },
+ "presidential": {
+  "name": "2024 Algerian presidential election",
+  "date": "2024-09-07",
+  "round": "single round",
+  "certified": "Constitutional Court proclamation of Abdelmadjid Tebboune (APS report; proclamation date not stated in the source article)",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Tebboune",
+    "candidate": "Abdelmadjid Tebboune",
+    "pct": 84.3,
+    "votes": 7976291
+   },
+   {
+    "party": "Movement of Society for Peace",
+    "short": "MSP",
+    "candidate": "Abdelaali Hassani Cherif",
+    "pct": 9.56,
+    "votes": 904642
+   },
+   {
+    "party": "Socialist Forces Front",
+    "short": "FFS",
+    "candidate": "Youcef Aouchiche",
+    "pct": 6.14,
+    "votes": 580495
+   }
+  ],
+  "regions": {
+   "DZ-01": {
+    "total": 159785,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 86.27,
+      "votes": 137840
+     },
+     {
+      "short": "MSP",
+      "pct": 10.18,
+      "votes": 16262
+     },
+     {
+      "short": "FFS",
+      "pct": 3.56,
+      "votes": 5683
+     }
+    ]
+   },
+   "DZ-44": {
+    "total": 189383,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 87.92,
+      "votes": 166498
+     },
+     {
+      "short": "MSP",
+      "pct": 6.81,
+      "votes": 12894
+     },
+     {
+      "short": "FFS",
+      "pct": 5.28,
+      "votes": 9991
+     }
+    ]
+   },
+   "DZ-46": {
+    "total": 114033,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 87.59,
+      "votes": 99877
+     },
+     {
+      "short": "MSP",
+      "pct": 8.31,
+      "votes": 9480
+     },
+     {
+      "short": "FFS",
+      "pct": 4.1,
+      "votes": 4676
+     }
+    ]
+   },
+   "DZ-16": {
+    "total": 554136,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 86.49,
+      "votes": 479272
+     },
+     {
+      "short": "MSP",
+      "pct": 7.6,
+      "votes": 42099
+     },
+     {
+      "short": "FFS",
+      "pct": 5.91,
+      "votes": 32765
+     }
+    ]
+   },
+   "DZ-23": {
+    "total": 147880,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 85.04,
+      "votes": 125760
+     },
+     {
+      "short": "MSP",
+      "pct": 9.93,
+      "votes": 14686
+     },
+     {
+      "short": "FFS",
+      "pct": 5.03,
+      "votes": 7434
+     }
+    ]
+   },
+   "DZ-05": {
+    "total": 291038,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 90.47,
+      "votes": 263315
+     },
+     {
+      "short": "MSP",
+      "pct": 6.26,
+      "votes": 18227
+     },
+     {
+      "short": "FFS",
+      "pct": 3.26,
+      "votes": 9496
+     }
+    ]
+   },
+   "DZ-08": {
+    "total": 82319,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 77.15,
+      "votes": 63506
+     },
+     {
+      "short": "MSP",
+      "pct": 15.03,
+      "votes": 12369
+     },
+     {
+      "short": "FFS",
+      "pct": 7.83,
+      "votes": 6444
+     }
+    ]
+   },
+   "DZ-06": {
+    "total": 84082,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 53.89,
+      "votes": 45312
+     },
+     {
+      "short": "MSP",
+      "pct": 4.89,
+      "votes": 4108
+     },
+     {
+      "short": "FFS",
+      "pct": 41.22,
+      "votes": 34662
+     }
+    ]
+   },
+   "DZ-07": {
+    "total": 206742,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 85.58,
+      "votes": 176927
+     },
+     {
+      "short": "MSP",
+      "pct": 10.34,
+      "votes": 21374
+     },
+     {
+      "short": "FFS",
+      "pct": 4.08,
+      "votes": 8441
+     }
+    ]
+   },
+   "DZ-09": {
+    "total": 224402,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 88.34,
+      "votes": 198230
+     },
+     {
+      "short": "MSP",
+      "pct": 7.65,
+      "votes": 17176
+     },
+     {
+      "short": "FFS",
+      "pct": 4.01,
+      "votes": 8996
+     }
+    ]
+   },
+   "DZ-34": {
+    "total": 179723,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 85.76,
+      "votes": 154126
+     },
+     {
+      "short": "MSP",
+      "pct": 8.11,
+      "votes": 14574
+     },
+     {
+      "short": "FFS",
+      "pct": 6.13,
+      "votes": 11023
+     }
+    ]
+   },
+   "DZ-10": {
+    "total": 251603,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 77.48,
+      "votes": 194942
+     },
+     {
+      "short": "MSP",
+      "pct": 12.38,
+      "votes": 31143
+     },
+     {
+      "short": "FFS",
+      "pct": 10.14,
+      "votes": 25518
+     }
+    ]
+   },
+   "DZ-35": {
+    "total": 158301,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 76.08,
+      "votes": 120440
+     },
+     {
+      "short": "MSP",
+      "pct": 13.17,
+      "votes": 20851
+     },
+     {
+      "short": "FFS",
+      "pct": 10.75,
+      "votes": 17010
+     }
+    ]
+   },
+   "DZ-02": {
+    "total": 252919,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 83.67,
+      "votes": 211623
+     },
+     {
+      "short": "MSP",
+      "pct": 10.08,
+      "votes": 25499
+     },
+     {
+      "short": "FFS",
+      "pct": 6.25,
+      "votes": 15797
+     }
+    ]
+   },
+   "DZ-25": {
+    "total": 160510,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 80.29,
+      "votes": 128875
+     },
+     {
+      "short": "MSP",
+      "pct": 12.29,
+      "votes": 19726
+     },
+     {
+      "short": "FFS",
+      "pct": 7.42,
+      "votes": 11909
+     }
+    ]
+   },
+   "DZ-33": {
+    "total": 40618,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 70.39,
+      "votes": 28589
+     },
+     {
+      "short": "MSP",
+      "pct": 17.7,
+      "votes": 7191
+     },
+     {
+      "short": "FFS",
+      "pct": 11.91,
+      "votes": 4838
+     }
+    ]
+   },
+   "DZ-17": {
+    "total": 326067,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 84.38,
+      "votes": 275129
+     },
+     {
+      "short": "MSP",
+      "pct": 10.87,
+      "votes": 35459
+     },
+     {
+      "short": "FFS",
+      "pct": 4.75,
+      "votes": 15479
+     }
+    ]
+   },
+   "DZ-32": {
+    "total": 102966,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 84.67,
+      "votes": 87180
+     },
+     {
+      "short": "MSP",
+      "pct": 12.1,
+      "votes": 12464
+     },
+     {
+      "short": "FFS",
+      "pct": 3.23,
+      "votes": 3322
+     }
+    ]
+   },
+   "DZ-47": {
+    "total": 96136,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 90.19,
+      "votes": 86704
+     },
+     {
+      "short": "MSP",
+      "pct": 7.19,
+      "votes": 6911
+     },
+     {
+      "short": "FFS",
+      "pct": 2.62,
+      "votes": 2521
+     }
+    ]
+   },
+   "DZ-39": {
+    "total": 168031,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 85.3,
+      "votes": 143338
+     },
+     {
+      "short": "MSP",
+      "pct": 10.68,
+      "votes": 17938
+     },
+     {
+      "short": "FFS",
+      "pct": 4.02,
+      "votes": 6755
+     }
+    ]
+   },
+   "DZ-36": {
+    "total": 152441,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 84.95,
+      "votes": 129501
+     },
+     {
+      "short": "MSP",
+      "pct": 9.71,
+      "votes": 14808
+     },
+     {
+      "short": "FFS",
+      "pct": 5.33,
+      "votes": 8132
+     }
+    ]
+   },
+   "DZ-24": {
+    "total": 127399,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 87.09,
+      "votes": 110952
+     },
+     {
+      "short": "MSP",
+      "pct": 9.12,
+      "votes": 11625
+     },
+     {
+      "short": "FFS",
+      "pct": 3.78,
+      "votes": 4822
+     }
+    ]
+   },
+   "DZ-11": {
+    "total": 102523,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 79.84,
+      "votes": 81852
+     },
+     {
+      "short": "MSP",
+      "pct": 15.77,
+      "votes": 16167
+     },
+     {
+      "short": "FFS",
+      "pct": 4.39,
+      "votes": 4504
+     }
+    ]
+   },
+   "DZ-18": {
+    "total": 168837,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 85.47,
+      "votes": 144313
+     },
+     {
+      "short": "MSP",
+      "pct": 9.35,
+      "votes": 15792
+     },
+     {
+      "short": "FFS",
+      "pct": 5.17,
+      "votes": 8732
+     }
+    ]
+   },
+   "DZ-40": {
+    "total": 117531,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 90.37,
+      "votes": 106217
+     },
+     {
+      "short": "MSP",
+      "pct": 8.07,
+      "votes": 9481
+     },
+     {
+      "short": "FFS",
+      "pct": 1.56,
+      "votes": 1833
+     }
+    ]
+   },
+   "DZ-03": {
+    "total": 143108,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 85.3,
+      "votes": 122067
+     },
+     {
+      "short": "MSP",
+      "pct": 10.1,
+      "votes": 14460
+     },
+     {
+      "short": "FFS",
+      "pct": 4.6,
+      "votes": 6581
+     }
+    ]
+   },
+   "DZ-29": {
+    "total": 316420,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 85.04,
+      "votes": 269096
+     },
+     {
+      "short": "MSP",
+      "pct": 10.88,
+      "votes": 34428
+     },
+     {
+      "short": "FFS",
+      "pct": 4.08,
+      "votes": 12896
+     }
+    ]
+   },
+   "DZ-26": {
+    "total": 216916,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 84.83,
+      "votes": 184014
+     },
+     {
+      "short": "MSP",
+      "pct": 8.53,
+      "votes": 18511
+     },
+     {
+      "short": "FFS",
+      "pct": 6.63,
+      "votes": 14391
+     }
+    ]
+   },
+   "DZ-43": {
+    "total": 174753,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 87.78,
+      "votes": 153398
+     },
+     {
+      "short": "MSP",
+      "pct": 7.61,
+      "votes": 13290
+     },
+     {
+      "short": "FFS",
+      "pct": 4.62,
+      "votes": 8065
+     }
+    ]
+   },
+   "DZ-27": {
+    "total": 239977,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 85.61,
+      "votes": 205443
+     },
+     {
+      "short": "MSP",
+      "pct": 8.2,
+      "votes": 19681
+     },
+     {
+      "short": "FFS",
+      "pct": 6.19,
+      "votes": 14853
+     }
+    ]
+   },
+   "DZ-28": {
+    "total": 330608,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 87.85,
+      "votes": 290449
+     },
+     {
+      "short": "MSP",
+      "pct": 8.68,
+      "votes": 28699
+     },
+     {
+      "short": "FFS",
+      "pct": 3.47,
+      "votes": 11460
+     }
+    ]
+   },
+   "DZ-45": {
+    "total": 81895,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 81.21,
+      "votes": 66507
+     },
+     {
+      "short": "MSP",
+      "pct": 12.85,
+      "votes": 10526
+     },
+     {
+      "short": "FFS",
+      "pct": 5.94,
+      "votes": 4862
+     }
+    ]
+   },
+   "DZ-31": {
+    "total": 580042,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 86.78,
+      "votes": 503358
+     },
+     {
+      "short": "MSP",
+      "pct": 8.14,
+      "votes": 47214
+     },
+     {
+      "short": "FFS",
+      "pct": 5.08,
+      "votes": 29470
+     }
+    ]
+   },
+   "DZ-30": {
+    "total": 161647,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 86.61,
+      "votes": 140005
+     },
+     {
+      "short": "MSP",
+      "pct": 9.91,
+      "votes": 16025
+     },
+     {
+      "short": "FFS",
+      "pct": 3.47,
+      "votes": 5617
+     }
+    ]
+   },
+   "DZ-04": {
+    "total": 152827,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 88.12,
+      "votes": 134672
+     },
+     {
+      "short": "MSP",
+      "pct": 7.54,
+      "votes": 11522
+     },
+     {
+      "short": "FFS",
+      "pct": 4.34,
+      "votes": 6633
+     }
+    ]
+   },
+   "DZ-48": {
+    "total": 175580,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 79.79,
+      "votes": 140097
+     },
+     {
+      "short": "MSP",
+      "pct": 13.78,
+      "votes": 24192
+     },
+     {
+      "short": "FFS",
+      "pct": 6.43,
+      "votes": 11291
+     }
+    ]
+   },
+   "DZ-20": {
+    "total": 121059,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 87.18,
+      "votes": 105541
+     },
+     {
+      "short": "MSP",
+      "pct": 8.72,
+      "votes": 10556
+     },
+     {
+      "short": "FFS",
+      "pct": 4.1,
+      "votes": 4962
+     }
+    ]
+   },
+   "DZ-19": {
+    "total": 338474,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 81.24,
+      "votes": 274976
+     },
+     {
+      "short": "MSP",
+      "pct": 10.15,
+      "votes": 34351
+     },
+     {
+      "short": "FFS",
+      "pct": 8.61,
+      "votes": 29147
+     }
+    ]
+   },
+   "DZ-22": {
+    "total": 173092,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 85.58,
+      "votes": 148131
+     },
+     {
+      "short": "MSP",
+      "pct": 8.07,
+      "votes": 13969
+     },
+     {
+      "short": "FFS",
+      "pct": 6.35,
+      "votes": 10992
+     }
+    ]
+   },
+   "DZ-21": {
+    "total": 234715,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 83.37,
+      "votes": 195677
+     },
+     {
+      "short": "MSP",
+      "pct": 9.75,
+      "votes": 22877
+     },
+     {
+      "short": "FFS",
+      "pct": 6.89,
+      "votes": 16161
+     }
+    ]
+   },
+   "DZ-41": {
+    "total": 138860,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 90.71,
+      "votes": 125960
+     },
+     {
+      "short": "MSP",
+      "pct": 5.65,
+      "votes": 7846
+     },
+     {
+      "short": "FFS",
+      "pct": 3.64,
+      "votes": 5054
+     }
+    ]
+   },
+   "DZ-12": {
+    "total": 269883,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 85.44,
+      "votes": 230590
+     },
+     {
+      "short": "MSP",
+      "pct": 9.3,
+      "votes": 25096
+     },
+     {
+      "short": "FFS",
+      "pct": 5.26,
+      "votes": 14197
+     }
+    ]
+   },
+   "DZ-14": {
+    "total": 261102,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 72.1,
+      "votes": 188260
+     },
+     {
+      "short": "MSP",
+      "pct": 17.17,
+      "votes": 44844
+     },
+     {
+      "short": "FFS",
+      "pct": 10.72,
+      "votes": 27998
+     }
+    ]
+   },
+   "DZ-37": {
+    "total": 54330,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 73.3,
+      "votes": 39823
+     },
+     {
+      "short": "MSP",
+      "pct": 14.93,
+      "votes": 8110
+     },
+     {
+      "short": "FFS",
+      "pct": 11.77,
+      "votes": 6397
+     }
+    ]
+   },
+   "DZ-42": {
+    "total": 153367,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 85.02,
+      "votes": 130397
+     },
+     {
+      "short": "MSP",
+      "pct": 9.58,
+      "votes": 14697
+     },
+     {
+      "short": "FFS",
+      "pct": 5.39,
+      "votes": 8273
+     }
+    ]
+   },
+   "DZ-38": {
+    "total": 73757,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 84.75,
+      "votes": 62509
+     },
+     {
+      "short": "MSP",
+      "pct": 10.8,
+      "votes": 7966
+     },
+     {
+      "short": "FFS",
+      "pct": 4.45,
+      "votes": 3282
+     }
+    ]
+   },
+   "DZ-15": {
+    "total": 111873,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 59.4,
+      "votes": 66452
+     },
+     {
+      "short": "MSP",
+      "pct": 8.4,
+      "votes": 9394
+     },
+     {
+      "short": "FFS",
+      "pct": 32.2,
+      "votes": 36027
+     }
+    ]
+   },
+   "DZ-13": {
+    "total": 336055,
+    "results": [
+     {
+      "short": "Tebboune",
+      "pct": 86.87,
+      "votes": 291947
+     },
+     {
+      "short": "MSP",
+      "pct": 9.82,
+      "votes": 32997
+     },
+     {
+      "short": "FFS",
+      "pct": 3.31,
+      "votes": 11111
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Algerian_presidential_election",
+   "https://www.aps.dz/algerie/176075-la-cour-constitutionnelle-proclame-m-abdelmadjid-tebboune-president-de-la-republique",
+   "https://www.joradp.dz/FTP/jo-arabe/2024/A2024063.pdf"
+  ],
+  "notes": "Regional figures: the Wikipedia by-province table (Official Journal) for 48 wilayas. The 2019 new provinces are added into their parent wilayas: Timimoun, Bordj Badji Mokhtar and Adrar; In Salah, In Guezzam and Tamanghasset; Djanet and Illizi; El Menia and Ghardaia; Touggourt and Ouargla; Ouled Djellal and Biskra; El M'Ghair and El Oued; Beni Abbes and Bechar. Parent mapping is from the 2019 reform, not from the source table, so check it. Algerian diaspora (overseas voting, 169,954 valid votes) is excluded from regions but included in national figures. Candidate Tebboune is listed as Independent in the source. Two opposition candidates (Cherif, Aouchiche) appealed to the Constitutional Court."
+ },
+ "presidential_reason": ""
+}

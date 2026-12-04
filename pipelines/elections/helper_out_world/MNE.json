@@ -1,0 +1,441 @@
+{
+ "iso3": "MNE",
+ "country": "Montenegro",
+ "legislative": {
+  "name": "2023 Montenegrin parliamentary election",
+  "date": "2023-06-11",
+  "body": "Parliament of Montenegro",
+  "vote": "closed-list proportional, single nationwide constituency (81 seats, d'Hondt, 3% threshold)",
+  "certified": "2023 (exact date not stated on Wikipedia), State Election Commission (DIK) final results",
+  "national": [
+   {
+    "party": "Europe Now!",
+    "short": "Europe Now",
+    "pct": 25.53,
+    "votes": 77203
+   },
+   {
+    "party": "Together! (DPS-SD-LP-UDSh list)",
+    "short": "DPS",
+    "pct": 23.22,
+    "votes": 70228
+   },
+   {
+    "party": "For the Future of Montenegro (NSD-DNP-RP list)",
+    "short": "For the Future",
+    "pct": 14.74,
+    "votes": 44565
+   },
+   {
+    "party": "Aleksa and Dritan - Count Bravely! (Democrats-URA)",
+    "short": "A&D",
+    "pct": 12.48,
+    "votes": 37730
+   },
+   {
+    "party": "Bosniak Party",
+    "short": "Bosniak Party",
+    "pct": 7.08,
+    "votes": 21423
+   },
+   {
+    "party": "Socialist People's Party-DEMOS",
+    "short": "SNP-Demos",
+    "pct": 3.13,
+    "votes": 9472
+   },
+   {
+    "party": "Social Democratic Party of Montenegro",
+    "short": "SDP",
+    "pct": 2.98,
+    "votes": 9010
+   },
+   {
+    "party": "Justice for All",
+    "short": "Justice for All",
+    "pct": 2.77,
+    "votes": 8380
+   },
+   {
+    "party": "Albanian Forum (ASh-LDSh-UNSh)",
+    "short": "Albanian Forum",
+    "pct": 1.91,
+    "votes": 5767
+   },
+   {
+    "party": "Turnaround for a Safe Montenegro",
+    "short": "Turnaround",
+    "pct": 1.6,
+    "votes": 4833
+   },
+   {
+    "party": "Albanian Alliance (FORCA-PD-LSMZ)",
+    "short": "Albanian Alliance",
+    "pct": 1.49,
+    "votes": 4512
+   },
+   {
+    "party": "People's Coalition (DHP-PCG-SCG-DSS-PZPV)",
+    "short": "People's Coalition",
+    "pct": 1.2,
+    "votes": 3630
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.87,
+    "votes": 5663
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Montenegrin_parliamentary_election",
+   "https://www.dik.co.me/images/DIK-media/izbori/parlamentarni/2023/Konacni-rezultati-po-birackim-mjestima.pdf"
+  ],
+  "notes": "National figures: the results table on the English Wikipedia article (cites RTCG \"final results\"). Valid votes 302,416; invalid 2,890; turnout 56.28% matches the infobox. Others = Croatian Civic Initiative 2,226, Movement for Changes 1,993, Yes We Can! 1,444. Regions: left empty. The DIK final results by polling station (dik.co.me, PDF listed above) exist, but the PDF text layer has rotated, garbled headers and missing blank cells, so no reliable per-municipality party totals could be extracted; Wikipedia has no municipal table for the parliamentary vote. Certification date not stated in the sources."
+ },
+ "presidential": {
+  "name": "2023 Montenegrin presidential election",
+  "date": "2023-04-02",
+  "round": "second round",
+  "certified": "2023-04-06, State Election Commission (DIK) final results (date as given on Wikipedia)",
+  "national": [
+   {
+    "party": "Europe Now!",
+    "short": "Europe Now",
+    "candidate": "Jakov Milatović",
+    "pct": 58.88,
+    "votes": 221592
+   },
+   {
+    "party": "Democratic Party of Socialists of Montenegro",
+    "short": "DPS",
+    "candidate": "Milo Đukanović",
+    "pct": 41.12,
+    "votes": 154769
+   }
+  ],
+  "regions": {
+   "ME-16": {
+    "total": 107560,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 65.49,
+      "votes": 70438
+     },
+     {
+      "short": "DPS",
+      "pct": 34.51,
+      "votes": 37122
+     }
+    ]
+   },
+   "ME-12": {
+    "total": 44360,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 61.81,
+      "votes": 27419
+     },
+     {
+      "short": "DPS",
+      "pct": 38.19,
+      "votes": 16941
+     }
+    ]
+   },
+   "ME-06": {
+    "total": 8909,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 28.69,
+      "votes": 2556
+     },
+     {
+      "short": "DPS",
+      "pct": 71.31,
+      "votes": 6353
+     }
+    ]
+   },
+   "ME-07": {
+    "total": 10410,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 68.01,
+      "votes": 7080
+     },
+     {
+      "short": "DPS",
+      "pct": 31.99,
+      "votes": 3330
+     }
+    ]
+   },
+   "ME-04": {
+    "total": 27429,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 52.36,
+      "votes": 14362
+     },
+     {
+      "short": "DPS",
+      "pct": 47.64,
+      "votes": 13067
+     }
+    ]
+   },
+   "ME-14": {
+    "total": 18601,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 71.67,
+      "votes": 13332
+     },
+     {
+      "short": "DPS",
+      "pct": 28.33,
+      "votes": 5269
+     }
+    ]
+   },
+   "ME-03": {
+    "total": 16096,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 73.34,
+      "votes": 11805
+     },
+     {
+      "short": "DPS",
+      "pct": 26.66,
+      "votes": 4291
+     }
+    ]
+   },
+   "ME-17": {
+    "total": 13217,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 16.74,
+      "votes": 2213
+     },
+     {
+      "short": "DPS",
+      "pct": 83.26,
+      "votes": 11004
+     }
+    ]
+   },
+   "ME-13": {
+    "total": 5141,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 27.62,
+      "votes": 1420
+     },
+     {
+      "short": "DPS",
+      "pct": 72.38,
+      "votes": 3721
+     }
+    ]
+   },
+   "ME-11": {
+    "total": 5054,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 64.5,
+      "votes": 3260
+     },
+     {
+      "short": "DPS",
+      "pct": 35.5,
+      "votes": 1794
+     }
+    ]
+   },
+   "ME-09": {
+    "total": 4752,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 72.83,
+      "votes": 3461
+     },
+     {
+      "short": "DPS",
+      "pct": 27.17,
+      "votes": 1291
+     }
+    ]
+   },
+   "ME-01": {
+    "total": 2830,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 67.31,
+      "votes": 1905
+     },
+     {
+      "short": "DPS",
+      "pct": 32.69,
+      "votes": 925
+     }
+    ]
+   },
+   "ME-21": {
+    "total": 2268,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 68.74,
+      "votes": 1559
+     },
+     {
+      "short": "DPS",
+      "pct": 31.26,
+      "votes": 709
+     }
+    ]
+   },
+   "ME-15": {
+    "total": 1890,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 87.46,
+      "votes": 1653
+     },
+     {
+      "short": "DPS",
+      "pct": 12.54,
+      "votes": 237
+     }
+    ]
+   },
+   "ME-18": {
+    "total": 1533,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 52.05,
+      "votes": 798
+     },
+     {
+      "short": "DPS",
+      "pct": 47.95,
+      "votes": 735
+     }
+    ]
+   },
+   "ME-02": {
+    "total": 24616,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 49.91,
+      "votes": 12286
+     },
+     {
+      "short": "DPS",
+      "pct": 50.09,
+      "votes": 12330
+     }
+    ]
+   },
+   "ME-08": {
+    "total": 16627,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 74.68,
+      "votes": 12417
+     },
+     {
+      "short": "DPS",
+      "pct": 25.32,
+      "votes": 4210
+     }
+    ]
+   },
+   "ME-20": {
+    "total": 9470,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 31.2,
+      "votes": 2955
+     },
+     {
+      "short": "DPS",
+      "pct": 68.8,
+      "votes": 6515
+     }
+    ]
+   },
+   "ME-05": {
+    "total": 12808,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 68.47,
+      "votes": 8770
+     },
+     {
+      "short": "DPS",
+      "pct": 31.53,
+      "votes": 4038
+     }
+    ]
+   },
+   "ME-10": {
+    "total": 12260,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 58.25,
+      "votes": 7141
+     },
+     {
+      "short": "DPS",
+      "pct": 41.75,
+      "votes": 5119
+     }
+    ]
+   },
+   "ME-19": {
+    "total": 8201,
+    "results": [
+     {
+      "short": "Europe Now",
+      "pct": 57.69,
+      "votes": 4731
+     },
+     {
+      "short": "DPS",
+      "pct": 42.31,
+      "votes": 3470
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Montenegrin_presidential_election"
+  ],
+  "notes": "Final round (runoff, 2 April 2023) only; first round 19 March 2023 not used. National and municipal figures from the Wikipedia second-round table; valid votes 376,361 (invalid 3,920). Regions use the 21 municipalities in the job file. Not added to any region: Golubovci (12,542 electorate), Tuzi, Petnjica and Gusinje. These are separate municipalities on the Wikipedia table that have no region id in the job, and I did not assign them to a parent municipality. Podgorica region = Podgorica municipality row only. The 25 municipal rows add up to DPS 154,616 and Europe Now 221,256, which is 153 and 336 votes short of the infobox round totals used for the national figures (154,769 and 221,592); the gap is in the source and was not adjusted. Figures from Wikipedia, which cites DIK; the DIK PDF linked from Wikipedia was not retrievable."
+ },
+ "presidential_reason": ""
+}

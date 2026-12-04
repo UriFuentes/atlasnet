@@ -1,0 +1,104 @@
+{
+ "iso3": "SEN",
+ "country": "Senegal",
+ "legislative": {
+  "name": "2024 Senegalese parliamentary election",
+  "date": "2024-11-17",
+  "body": "National Assembly",
+  "vote": "proportional list vote, national list (all lists summed)",
+  "certified": "CENA decision 20/E/2024 (results as published in the English Wikipedia article; Constitutional Council validation not confirmed in sources)",
+  "national": [
+   {
+    "party": "Patriots of Senegal",
+    "short": "PASTEF",
+    "pct": 54.97,
+    "votes": 1991770
+   },
+   {
+    "party": "Takku Wallu Sénégal",
+    "short": "Takku Wallu",
+    "pct": 14.67,
+    "votes": 531466
+   },
+   {
+    "party": "Jàmm ak Njariñ",
+    "short": "JAN",
+    "pct": 9.13,
+    "votes": 330865
+   },
+   {
+    "party": "Sàmm Sa Kàddu",
+    "short": "SSK",
+    "pct": 6.13,
+    "votes": 222060
+   },
+   {
+    "party": "The March of the Territories / Andu Nawlé",
+    "short": "Andu Nawlé",
+    "pct": 1.31,
+    "votes": 47636
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 13.79,
+    "votes": 499836
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Senegalese_parliamentary_election",
+   "https://www.cena.sn/rapports/decision/Decision-20.E.2024.pdf"
+  ],
+  "notes": "Results are national-list votes from the CENA decision as tabulated on Wikipedia. The departmental breakdown in the source gives seats per department only, with no vote totals by department or region, so regions is empty. The source does not state the date of final certification; verify before relying on it. Percentages are of valid list votes (all lists summed). Lists under 1% are grouped as Others."
+ },
+ "presidential": {
+  "name": "2024 Senegalese presidential election",
+  "date": "2024-03-24",
+  "round": "first round (outright winner, no runoff)",
+  "certified": "2024-03-29, Constitutional Council validated results (per France 24 report; proclamation by Conseil constitutionnel)",
+  "national": [
+   {
+    "party": "PASTEF",
+    "short": "Faye",
+    "pct": 54.28,
+    "votes": 2434751,
+    "candidate": "Bassirou Diomaye Faye"
+   },
+   {
+    "party": "Alliance for the Republic",
+    "short": "Ba",
+    "pct": 35.79,
+    "votes": 1605086,
+    "candidate": "Amadou Ba"
+   },
+   {
+    "party": "Patriotic Union for Renewal (PUR)",
+    "short": "Dia",
+    "pct": 2.8,
+    "votes": 125690,
+    "candidate": "Aliou Mamadou Dia"
+   },
+   {
+    "party": "Manko Taxawu Sénégal",
+    "short": "Sall",
+    "pct": 1.56,
+    "votes": 69760,
+    "candidate": "Khalifa Sall"
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 5.57,
+    "votes": 249841
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Senegalese_presidential_election",
+   "https://www.france24.com/en/africa/20240329-senegal-top-court-confirms-bassirou-diomaye-faye-s-election-victory"
+  ],
+  "notes": "Single round won outright by Faye. Vote figures as published in the Wikipedia results table. Percentages computed from valid candidate votes. Candidates under 1% are grouped as Others. No regional breakdown was found in the sources, so regions is empty."
+ },
+ "presidential_reason": ""
+}

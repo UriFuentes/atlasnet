@@ -1,0 +1,95 @@
+{
+ "iso3": "CIV",
+ "country": "Côte d'Ivoire",
+ "legislative": {
+  "name": "2025 Ivorian parliamentary election",
+  "date": "2025-12-27",
+  "body": "National Assembly",
+  "vote": "Single-member and plurality-at-large constituencies, national totals of constituency votes",
+  "certified": "2026-01-09, Commission Electorale Indépendante (CEI), definitive results for all constituencies except Toumodi (021) and Dualla-Massala (204), which were re-run on 2026-02-21",
+  "national": [
+   {
+    "party": "Rally of Houphouëtists for Democracy and Peace",
+    "short": "RHDP",
+    "votes": 1823861,
+    "pct": 61.96
+   },
+   {
+    "party": "Democratic Party of Ivory Coast – African Democratic Rally",
+    "short": "PDCI-RDA",
+    "votes": 352066,
+    "pct": 11.96
+   },
+   {
+    "party": "Independents",
+    "short": "Independents",
+    "votes": 656466,
+    "pct": 22.3
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "votes": 111176,
+    "pct": 3.78
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://cei.ci/communique-relatif-a-la-proclamation-des-resultats-definitifs-de-lelection-des-deputes-a-lassemblee-nationale-du-27-decembre-2025/",
+   "https://cei.ci/wp-content/uploads/2025/12/EDAN_2025_RESULTAT_NATIONAL_DETAILS.pdf",
+   "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_ivoiriennes_de_2025"
+  ],
+  "notes": "National party totals and shares are the CEI provisional figures of 29 Dec 2025 (Décision 003/CEI/EDAN/CC), which the CEI declared definitive on 9 Jan 2026 for every constituency except Toumodi and Dualla-Massala; those two were re-run on 21 Feb 2026 and their re-run results are not included here. Shares are of suffrages exprimés (2,943,569) as published by the CEI. Independents aggregated across constituencies; Others = all other lists. English Wikipedia gives slightly different party totals (e.g. RHDP 1,825,244); the CEI-based French figures were used because they reconcile to the CEI header total. Regions: the CEI publishes results by constituency in a PDF whose layout did not parse reliably into the 19 job regions in this pass, so regions is left empty; the 2011 region reform (31 regions) also does not map one-to-one to the job's 19 ids."
+ },
+ "presidential": {
+  "name": "2025 Ivorian presidential election",
+  "date": "2025-10-25",
+  "round": "first round (absolute majority, no runoff)",
+  "certified": "2025-11-04, Conseil constitutionnel (Décision CI-2025-EP-007/04-11/CC/SG), definitive results; unchanged from CEI",
+  "national": [
+   {
+    "party": "Rally of Houphouëtists for Democracy and Peace",
+    "short": "RHDP",
+    "candidate": "Alassane Ouattara",
+    "pct": 89.77,
+    "votes": 3759030
+   },
+   {
+    "party": "Democratic Congress (CODE)",
+    "short": "CODE",
+    "candidate": "Jean-Louis Billon",
+    "pct": 3.09,
+    "votes": 129493
+   },
+   {
+    "party": "Movement of Capable Generations (MGC)",
+    "short": "MGC",
+    "candidate": "Simone Ehivet Gbagbo",
+    "pct": 2.42,
+    "votes": 101238
+   },
+   {
+    "party": "Independent",
+    "short": "Don-Mello",
+    "candidate": "Ahoua Don-Mello",
+    "pct": 1.97,
+    "votes": 82508
+   },
+   {
+    "party": "Independent",
+    "short": "Lagou",
+    "candidate": "Henriette Lagou Adjoua",
+    "pct": 1.15,
+    "votes": 48261
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_ivoirienne_de_2025",
+   "https://www.cei.ci/wp-content/uploads/2025/10/EPR_2025_RESULTAT_NATIONAL.pdf",
+   "https://en.wikipedia.org/wiki/2025_Ivorian_presidential_election"
+  ],
+  "notes": "Shares are the CEI/Conseil constitutionnel percentages, whose base includes 66,788 blank ballots (Ouattara 89.77% = 3,759,030 / 4,187,318); the five candidates shown are all candidates. Regions: the CEI PDF lists results by region/department but the layout did not parse reliably into the job's 19 region ids in this pass, so regions is left empty."
+ },
+ "presidential_reason": ""
+}

@@ -11,7 +11,7 @@ ATLAS is a situation-room style world view on a 3D globe: daily geopolitical new
 - **"commit changes"** means: commit the file changes to this repo with a one-sentence commit message, then push. **Do not add Claude as co-author** (no `Co-Authored-By` or session trailer lines).
 - **Performance: at least 60 fps on phone and desktop.** Countries are painted in 2D onto a 4096×2048 canvas used as the globe texture (not 3D polygons). Only small, temporary sets of vector polygons are allowed (e.g. the election overlay for one country, ~100 shapes). Don't add per-frame work over thousands of DOM/SVG elements; use a canvas for animations (see the seat-chart Orbit animation).
 - **Data integrity:** never invent figures. Seats change only from certified/officially final results. Leave gaps as "No information" in the UI.
-- **Research and scraping go to Haiku sub-agents** (Agent tool, `model: haiku`, `effort: medium`, run in parallel in the background). The main session (Opus) orchestrates: writes instruction + job files, reviews outputs, builds, validates, publishes. Every helper output needs a source URL per claim. Tell helpers not to create reminders/scheduled tasks.
+- **Research and scraping go to Haiku sub-agents** (Agent tool, `model: haiku`, `effort: low`, run in parallel in the background). The main session (Opus) orchestrates: writes instruction + job files, reviews outputs, builds, validates, publishes. Every helper output needs a source URL per claim. Tell helpers not to create reminders/scheduled tasks.
 - Ask clarifying questions before big features; Uriel likes being offered options (AskUserQuestion) and seeing previews.
 - Neutrality: no opinions on parties or candidates; describe facts.
 
@@ -25,14 +25,15 @@ site/                       exactly what the artifact serves
   data/economy.json         IMF/WB series 10y + forecasts, ranks, region/world aggregates, trade partners, FX, policy rates, ratings, wages
   data/countries.json       simplified country/territory shapes (237 entities; territories are separate)
   data/cities.json, country-names.json, img/earth-gray.jpg
-  data/regions/<ISO3>.json  state/province shapes for the election overlay (30 pilot countries)
-  data/elections/<ISO3>.json + index.json   certified results by region (29 countries)
+  data/regions/<ISO3>.json  state/province shapes for the election overlay (only countries whose results have regions)
+  data/elections/<ISO3>.json + index.json   certified results (187 countries/territories; regions {} = national only)
   data/election-calendar.json               election cycles for every country (see below)
   tools/ (artifact only)    economy scripts + calendar_status.py copied here for scheduled runs
 pipelines/
   politics/   build.py (merges helper outputs, official colours from Wikipedia Module:Political_party, side overrides)
   economy/    econ_fetch.py → econ_build.py; make_rate_jobs.py + RATES.md (Haiku policy-rate helpers); comtrade.py
-  elections/  build_regions.py (Natural Earth admin-1 → regions), ELECTIONS.md (helper rules), validate.py, build.py
+  elections/  build_regions.py (Natural Earth admin-1 → regions), ELECTIONS.md (helper rules), validate.py, build.py  [pilot, 29 countries]
+              build_regions_world.py, ELECTIONS_WORLD.md, validate_world.py, build_world.py, helper_out_world/  [all other countries, Dec 2026]
   calendar/   CALENDAR.md (helper rules), merge.py, calendar_status.py, election-calendar.md
   map/, news/ initial builders
 tests/        Playwright screenshot + frame-timing scripts (headless Chrome + SwiftShader)
@@ -77,7 +78,8 @@ Not yet set up (Uriel was asked, no answer yet): a monthly **economy** refresh (
 
 ## Known gaps
 
-- Results map: South Africa has no map (no provincial national-ballot data). Mexico, Peru and Kenya have presidential only. France legislative misses the overseas departments and shows coalitions only; Chile legislative has 11/16 regions; Italy lacks Valle d'Aosta; Russia presidential lacks Perm.
+- Results map: about half the elections are national only (whole country coloured by the winner, hover shows national shares) because no official regional figures could be sourced or the constituencies don't nest in admin-1 regions. No data (left as gaps on purpose): Venezuela (2024 result disputed, no tally sheets), Ethiopia/Egypt/Pakistan-style seat-only legislatures, provisional-only counts (DR Congo legislative, Chad legislative, Aruba, Cayman, St-Barthélemy, Zambia 2026 presidential), non-partisan legislatures (Gulf states, Pacific islands, Channel Islands). Each helper file's notes/sources explain its gaps.
+- Results map: South Africa is national only (no provincial national-ballot data). Mexico, Peru and Kenya have presidential only. France legislative misses the overseas departments and shows coalitions only; Chile legislative has 11/16 regions; Italy lacks Valle d'Aosta; Russia presidential lacks Perm.
 - Results waiting on certification: Brazil 2026 (due Dec 18, 2026), Spain Nov 29, 2026, US House 2026. The map shows the previous certified elections for these.
 - Economy: trade partners cover ~127 countries (UN Comtrade is slow); some policy rates come from secondary sources; ILO wage figures can be several years old.
 - Planned phases still to build: Alliances and Economic organisations globe modes (members light up, overlap shown as angled stripes, group dashboard, membership timeline).

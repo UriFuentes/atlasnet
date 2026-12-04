@@ -1,0 +1,42 @@
+{
+ "iso3": "KIR",
+ "country": "Kiribati",
+ "legislative": null,
+ "legislative_reason": "non-partisan in practice: Wikipedia (Politics of Kiribati; 2024 parliamentary election) says parties are informal factions and results are reported by candidate, with no party breakdown in the official figures, so party totals would require guessing affiliations",
+ "presidential": {
+  "name": "2024 Kiribati presidential election",
+  "date": "2024-10-25",
+  "round": "single round (plurality)",
+  "certified": "Maneaba ni Maungatabu compiled presidential election results, 2024 (no separate certification date found in sources)",
+  "national": [
+   {
+    "party": "Tobwaan Kiribati Party",
+    "short": "Maamau",
+    "candidate": "Taneti Maamau",
+    "pct": 55.05,
+    "votes": 20676
+   },
+   {
+    "party": "Independent",
+    "short": "Kokoria",
+    "candidate": "Kaotitaake Kokoria",
+    "pct": 42.03,
+    "votes": 15787
+   },
+   {
+    "party": "Tobwaan Kiribati Party",
+    "short": "Beia",
+    "candidate": "Bautaake Beia",
+    "pct": 2.91,
+    "votes": 1094
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Kiribati_presidential_election",
+   "https://archive.org/details/compiled-presidential-election-result-2024"
+  ],
+  "notes": "Head of state is chosen by popular plurality vote among three or four candidates nominated by the House of Assembly, so it is treated as a direct election. Valid votes 37,557 (invalid 114; registered 54,776). Candidate shares are recomputed from votes (55.05 / 42.03 / 2.91 match Wikipedia). Regions left empty: the official results are published for 23 electoral districts, which cannot be added into the two job regions (KIR-1 and KIR-2, with KIR-2 unnamed) without a documented mapping."
+ },
+ "presidential_reason": ""
+}

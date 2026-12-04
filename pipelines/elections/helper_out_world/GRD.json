@@ -1,0 +1,176 @@
+{
+ "iso3": "GRD",
+ "country": "Grenada",
+ "legislative": {
+  "name": "2022 Grenadian general election",
+  "date": "2022-06-23",
+  "body": "House of Representatives",
+  "vote": "first-past-the-post constituency votes, summed",
+  "certified": "not dated in sources, Parliamentary Elections Office (official results)",
+  "national": [
+   {
+    "party": "National Democratic Congress",
+    "short": "NDC",
+    "pct": 51.84,
+    "votes": 31430
+   },
+   {
+    "party": "New National Party",
+    "short": "NNP",
+    "pct": 47.76,
+    "votes": 28959
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.4,
+    "votes": 241
+   }
+  ],
+  "regions": {
+   "GD-01": {
+    "total": 15115,
+    "results": [
+     {
+      "short": "NNP",
+      "pct": 50.84,
+      "votes": 7685
+     },
+     {
+      "short": "NDC",
+      "pct": 49.09,
+      "votes": 7420
+     },
+     {
+      "short": "Others",
+      "pct": 0.07,
+      "votes": 10
+     }
+    ]
+   },
+   "GD-02": {
+    "total": 7174,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 61.53,
+      "votes": 4414
+     },
+     {
+      "short": "NNP",
+      "pct": 38.22,
+      "votes": 2742
+     },
+     {
+      "short": "Others",
+      "pct": 0.25,
+      "votes": 18
+     }
+    ]
+   },
+   "GD-03": {
+    "total": 21593,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 52.16,
+      "votes": 11262
+     },
+     {
+      "short": "NNP",
+      "pct": 47.55,
+      "votes": 10268
+     },
+     {
+      "short": "Others",
+      "pct": 0.29,
+      "votes": 63
+     }
+    ]
+   },
+   "GD-04": {
+    "total": 4444,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 49.86,
+      "votes": 2216
+     },
+     {
+      "short": "NNP",
+      "pct": 49.71,
+      "votes": 2209
+     },
+     {
+      "short": "Others",
+      "pct": 0.43,
+      "votes": 19
+     }
+    ]
+   },
+   "GD-05": {
+    "total": 2483,
+    "results": [
+     {
+      "short": "NNP",
+      "pct": 59.2,
+      "votes": 1470
+     },
+     {
+      "short": "NDC",
+      "pct": 40.07,
+      "votes": 995
+     },
+     {
+      "short": "Others",
+      "pct": 0.72,
+      "votes": 18
+     }
+    ]
+   },
+   "GD-06": {
+    "total": 6062,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 52.28,
+      "votes": 3169
+     },
+     {
+      "short": "NNP",
+      "pct": 45.86,
+      "votes": 2780
+     },
+     {
+      "short": "Others",
+      "pct": 1.86,
+      "votes": 113
+     }
+    ]
+   },
+   "GD-10": {
+    "total": 3759,
+    "results": [
+     {
+      "short": "NDC",
+      "pct": 51.98,
+      "votes": 1954
+     },
+     {
+      "short": "NNP",
+      "pct": 48.02,
+      "votes": 1805
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Grenadian_general_election",
+   "http://elections2022.gd/",
+   "https://elections.gd/2022/"
+  ],
+  "notes": "Regions summed from the 15 single-member constituency results (Wikipedia 'By constituency' table, citing Grenada Elections 2022). Every constituency lies inside one parish: Saint Andrew 4, Saint George 5 (incl. Town of St. George), Saint Patrick 2, Saint David 1, Saint John 1, Saint Mark 1, Carriacou and Petite Martinique 1. Summed party totals equal the published national totals exactly (NDC 31,430; NNP 28,959). Others = Independent Freedom Party 60, Grenada Renaissance Party 31, Grenada United Labour Party 64, Independents 86. NOT USED: the 5 November 2026 snap election (Wikipedia: NDC 37,373, NNP 22,618). The Parliamentary Elections Office results page for 2026 states its data is 'provisional until officially certified', and no certification was found as of 4 December 2026, so the previous election is used. Certification date of the 2022 election is not stated in the sources, and the PEO pages carry the same provisional footer for 2022, so its certified status should be confirmed. The PEO 2022 page shows 60,635 valid votes against 60,630 in the party totals (5-vote difference, not reconciled)."
+ },
+ "presidential": null,
+ "presidential_reason": "no direct election: head of state is the monarch represented by a Governor-General; the prime minister is the leader of the majority party in the House, not directly elected"
+}

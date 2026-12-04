@@ -1,0 +1,51 @@
+{
+ "iso3": "MSR",
+ "country": "Montserrat",
+ "legislative": {
+  "name": "2024 Montserratian general election",
+  "date": "2024-10-24",
+  "body": "Legislative Assembly of Montserrat",
+  "vote": "plurality-at-large (single nine-member constituency, block vote), candidate votes summed by party",
+  "certified": "not stated in sources; final count (all 2,338 ballots counted) published by the Government of Montserrat elections site",
+  "national": [
+   {
+    "party": "United Alliance",
+    "short": "UA",
+    "pct": 38.7,
+    "votes": 7676
+   },
+   {
+    "party": "People's Democratic Movement",
+    "short": "PDM",
+    "pct": 28.9,
+    "votes": 5739
+   },
+   {
+    "party": "Movement for Change and Prosperity",
+    "short": "MCAP",
+    "pct": 27.7,
+    "votes": 5487
+   },
+   {
+    "party": "Independent candidates",
+    "short": "Ind.",
+    "pct": 4.5,
+    "votes": 887
+   },
+   {
+    "party": "Others (Positive Progression for People, 37 votes)",
+    "short": "Others",
+    "pct": 0.2,
+    "votes": 37
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Montserratian_general_election",
+   "https://elections.gov.ms/"
+  ],
+  "notes": "Nine elected seats out of 11 (the Attorney General and Financial Secretary are ex officio). Party totals are the sums of the 34 candidates' votes on the official results page (UA 7,676; PDM 5,739; MCAP 5,487; Independents 887; Positive Progression for People 37), matching the Wikipedia results box. Results are published only by polling division (Division 1 Salem, 2 St. Peter, 3 Cudjoe Head, 4 Davy Hill, 5 St. John, 6 Look Out, Mobile Polling Station). The sources checked do not state which parish each division falls in, and the divisions do not map cleanly onto the three parishes, so regions are left empty. The Wikipedia percentages show the division shares; the official site has no certification date. Wikipedia fetches for the parish articles failed, so the parish mapping could not be checked."
+ },
+ "presidential": null,
+ "presidential_reason": "No direct election: the Premier is chosen by the Legislative Assembly and the Governor is appointed."
+}

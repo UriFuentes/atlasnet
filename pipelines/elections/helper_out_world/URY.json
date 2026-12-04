@@ -1,0 +1,1139 @@
+{
+ "iso3": "URY",
+ "country": "Uruguay",
+ "legislative": {
+  "name": "2024 Uruguayan general election (Chamber of Representatives)",
+  "date": "2024-10-27",
+  "body": "Chamber of Representatives",
+  "vote": "party-list (lema) votes for the 99-seat Chamber, summed across the 19 departments",
+  "certified": "not dated in the sources; official counts published by the Corte Electoral (Electoral Court) of Uruguay",
+  "national": [
+   {
+    "party": "Frente Amplio (Broad Front)",
+    "short": "FA",
+    "pct": 46.1,
+    "votes": 1071709
+   },
+   {
+    "party": "Partido Nacional (National Party)",
+    "short": "PN",
+    "pct": 28.2,
+    "votes": 655374
+   },
+   {
+    "party": "Partido Colorado (Colorado Party)",
+    "short": "PC",
+    "pct": 16.9,
+    "votes": 392514
+   },
+   {
+    "party": "Identidad Soberana (Sovereign Identity)",
+    "short": "IS",
+    "pct": 2.8,
+    "votes": 65790
+   },
+   {
+    "party": "Cabildo Abierto (Open Cabildo)",
+    "short": "CA",
+    "pct": 2.6,
+    "votes": 60537
+   },
+   {
+    "party": "Partido Independiente (Independent Party)",
+    "short": "PI",
+    "pct": 1.8,
+    "votes": 41615
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.6,
+    "votes": 36803
+   }
+  ],
+  "regions": {
+   "UY-AR": {
+    "total": 53685,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 32.8,
+      "votes": 17630
+     },
+     {
+      "short": "PN",
+      "pct": 40.2,
+      "votes": 21615
+     },
+     {
+      "short": "PC",
+      "pct": 18.2,
+      "votes": 9768
+     },
+     {
+      "short": "IS",
+      "pct": 1.5,
+      "votes": 804
+     },
+     {
+      "short": "CA",
+      "pct": 6.0,
+      "votes": 3226
+     },
+     {
+      "short": "PI",
+      "pct": 0.5,
+      "votes": 275
+     },
+     {
+      "short": "Others",
+      "pct": 0.7,
+      "votes": 367
+     }
+    ]
+   },
+   "UY-CA": {
+    "total": 366170,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 52.1,
+      "votes": 190715
+     },
+     {
+      "short": "PN",
+      "pct": 24.7,
+      "votes": 90464
+     },
+     {
+      "short": "PC",
+      "pct": 15.3,
+      "votes": 55981
+     },
+     {
+      "short": "IS",
+      "pct": 2.9,
+      "votes": 10502
+     },
+     {
+      "short": "CA",
+      "pct": 2.2,
+      "votes": 7874
+     },
+     {
+      "short": "PI",
+      "pct": 1.3,
+      "votes": 4756
+     },
+     {
+      "short": "Others",
+      "pct": 1.6,
+      "votes": 5878
+     }
+    ]
+   },
+   "UY-CL": {
+    "total": 64508,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 33.9,
+      "votes": 21875
+     },
+     {
+      "short": "PN",
+      "pct": 46.0,
+      "votes": 29645
+     },
+     {
+      "short": "PC",
+      "pct": 13.0,
+      "votes": 8357
+     },
+     {
+      "short": "IS",
+      "pct": 2.2,
+      "votes": 1417
+     },
+     {
+      "short": "CA",
+      "pct": 3.2,
+      "votes": 2094
+     },
+     {
+      "short": "PI",
+      "pct": 0.7,
+      "votes": 445
+     },
+     {
+      "short": "Others",
+      "pct": 1.0,
+      "votes": 675
+     }
+    ]
+   },
+   "UY-CO": {
+    "total": 92909,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 40.0,
+      "votes": 37157
+     },
+     {
+      "short": "PN",
+      "pct": 35.9,
+      "votes": 33339
+     },
+     {
+      "short": "PC",
+      "pct": 17.4,
+      "votes": 16195
+     },
+     {
+      "short": "IS",
+      "pct": 2.2,
+      "votes": 2072
+     },
+     {
+      "short": "CA",
+      "pct": 1.6,
+      "votes": 1455
+     },
+     {
+      "short": "PI",
+      "pct": 1.4,
+      "votes": 1296
+     },
+     {
+      "short": "Others",
+      "pct": 1.5,
+      "votes": 1395
+     }
+    ]
+   },
+   "UY-DU": {
+    "total": 44726,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 36.6,
+      "votes": 16353
+     },
+     {
+      "short": "PN",
+      "pct": 35.2,
+      "votes": 15774
+     },
+     {
+      "short": "PC",
+      "pct": 21.4,
+      "votes": 9553
+     },
+     {
+      "short": "IS",
+      "pct": 2.2,
+      "votes": 976
+     },
+     {
+      "short": "CA",
+      "pct": 2.4,
+      "votes": 1076
+     },
+     {
+      "short": "PI",
+      "pct": 0.9,
+      "votes": 421
+     },
+     {
+      "short": "Others",
+      "pct": 1.3,
+      "votes": 573
+     }
+    ]
+   },
+   "UY-FS": {
+    "total": 19848,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 28.4,
+      "votes": 5643
+     },
+     {
+      "short": "PN",
+      "pct": 44.6,
+      "votes": 8843
+     },
+     {
+      "short": "PC",
+      "pct": 21.7,
+      "votes": 4303
+     },
+     {
+      "short": "IS",
+      "pct": 1.8,
+      "votes": 353
+     },
+     {
+      "short": "CA",
+      "pct": 1.6,
+      "votes": 311
+     },
+     {
+      "short": "PI",
+      "pct": 1.0,
+      "votes": 190
+     },
+     {
+      "short": "Others",
+      "pct": 0.9,
+      "votes": 206
+     }
+    ]
+   },
+   "UY-FD": {
+    "total": 50802,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 38.9,
+      "votes": 19782
+     },
+     {
+      "short": "PN",
+      "pct": 36.0,
+      "votes": 18265
+     },
+     {
+      "short": "PC",
+      "pct": 18.6,
+      "votes": 9427
+     },
+     {
+      "short": "IS",
+      "pct": 2.5,
+      "votes": 1272
+     },
+     {
+      "short": "CA",
+      "pct": 1.4,
+      "votes": 731
+     },
+     {
+      "short": "PI",
+      "pct": 1.3,
+      "votes": 650
+     },
+     {
+      "short": "Others",
+      "pct": 1.3,
+      "votes": 675
+     }
+    ]
+   },
+   "UY-LA": {
+    "total": 43791,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 32.5,
+      "votes": 14245
+     },
+     {
+      "short": "PN",
+      "pct": 34.2,
+      "votes": 14958
+     },
+     {
+      "short": "PC",
+      "pct": 25.4,
+      "votes": 11127
+     },
+     {
+      "short": "IS",
+      "pct": 2.9,
+      "votes": 1259
+     },
+     {
+      "short": "CA",
+      "pct": 2.4,
+      "votes": 1072
+     },
+     {
+      "short": "PI",
+      "pct": 1.1,
+      "votes": 468
+     },
+     {
+      "short": "Others",
+      "pct": 2.6,
+      "votes": 1130
+     }
+    ]
+   },
+   "UY-MA": {
+    "total": 130597,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 35.0,
+      "votes": 45719
+     },
+     {
+      "short": "PN",
+      "pct": 37.5,
+      "votes": 49038
+     },
+     {
+      "short": "PC",
+      "pct": 18.0,
+      "votes": 23559
+     },
+     {
+      "short": "IS",
+      "pct": 3.6,
+      "votes": 4687
+     },
+     {
+      "short": "CA",
+      "pct": 2.4,
+      "votes": 3108
+     },
+     {
+      "short": "PI",
+      "pct": 1.7,
+      "votes": 2175
+     },
+     {
+      "short": "Others",
+      "pct": 1.8,
+      "votes": 2311
+     }
+    ]
+   },
+   "UY-MO": {
+    "total": 866841,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 54.3,
+      "votes": 470349
+     },
+     {
+      "short": "PN",
+      "pct": 20.5,
+      "votes": 186075
+     },
+     {
+      "short": "PC",
+      "pct": 13.2,
+      "votes": 119305
+     },
+     {
+      "short": "IS",
+      "pct": 3.2,
+      "votes": 27354
+     },
+     {
+      "short": "CA",
+      "pct": 2.5,
+      "votes": 21455
+     },
+     {
+      "short": "PI",
+      "pct": 3.0,
+      "votes": 26389
+     },
+     {
+      "short": "Others",
+      "pct": 1.8,
+      "votes": 15914
+     }
+    ]
+   },
+   "UY-PA": {
+    "total": 83062,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 41.7,
+      "votes": 34641
+     },
+     {
+      "short": "PN",
+      "pct": 36.7,
+      "votes": 30512
+     },
+     {
+      "short": "PC",
+      "pct": 14.9,
+      "votes": 12386
+     },
+     {
+      "short": "IS",
+      "pct": 2.7,
+      "votes": 2234
+     },
+     {
+      "short": "CA",
+      "pct": 1.7,
+      "votes": 1408
+     },
+     {
+      "short": "PI",
+      "pct": 0.6,
+      "votes": 477
+     },
+     {
+      "short": "Others",
+      "pct": 1.7,
+      "votes": 1404
+     }
+    ]
+   },
+   "UY-RN": {
+    "total": 39878,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 43.5,
+      "votes": 17346
+     },
+     {
+      "short": "PN",
+      "pct": 28.4,
+      "votes": 11333
+     },
+     {
+      "short": "PC",
+      "pct": 21.2,
+      "votes": 8446
+     },
+     {
+      "short": "IS",
+      "pct": 2.7,
+      "votes": 1090
+     },
+     {
+      "short": "CA",
+      "pct": 2.6,
+      "votes": 1052
+     },
+     {
+      "short": "PI",
+      "pct": 0.7,
+      "votes": 270
+     },
+     {
+      "short": "Others",
+      "pct": 0.8,
+      "votes": 341
+     }
+    ]
+   },
+   "UY-RV": {
+    "total": 75605,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 27.2,
+      "votes": 20572
+     },
+     {
+      "short": "PN",
+      "pct": 26.8,
+      "votes": 20298
+     },
+     {
+      "short": "PC",
+      "pct": 36.4,
+      "votes": 27524
+     },
+     {
+      "short": "IS",
+      "pct": 2.0,
+      "votes": 1537
+     },
+     {
+      "short": "CA",
+      "pct": 6.0,
+      "votes": 4556
+     },
+     {
+      "short": "PI",
+      "pct": 0.6,
+      "votes": 453
+     },
+     {
+      "short": "Others",
+      "pct": 0.9,
+      "votes": 665
+     }
+    ]
+   },
+   "UY-RO": {
+    "total": 55927,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 41.5,
+      "votes": 23232
+     },
+     {
+      "short": "PN",
+      "pct": 32.2,
+      "votes": 17995
+     },
+     {
+      "short": "PC",
+      "pct": 18.1,
+      "votes": 10150
+     },
+     {
+      "short": "IS",
+      "pct": 3.4,
+      "votes": 1915
+     },
+     {
+      "short": "CA",
+      "pct": 2.2,
+      "votes": 1244
+     },
+     {
+      "short": "PI",
+      "pct": 0.8,
+      "votes": 429
+     },
+     {
+      "short": "Others",
+      "pct": 1.7,
+      "votes": 962
+     }
+    ]
+   },
+   "UY-SA": {
+    "total": 91330,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 43.6,
+      "votes": 39893
+     },
+     {
+      "short": "PN",
+      "pct": 27.1,
+      "votes": 24785
+     },
+     {
+      "short": "PC",
+      "pct": 20.8,
+      "votes": 19042
+     },
+     {
+      "short": "IS",
+      "pct": 2.0,
+      "votes": 1859
+     },
+     {
+      "short": "CA",
+      "pct": 4.3,
+      "votes": 3966
+     },
+     {
+      "short": "PI",
+      "pct": 0.9,
+      "votes": 818
+     },
+     {
+      "short": "Others",
+      "pct": 1.1,
+      "votes": 967
+     }
+    ]
+   },
+   "UY-SJ": {
+    "total": 75217,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 44.5,
+      "votes": 33841
+     },
+     {
+      "short": "PN",
+      "pct": 31.2,
+      "votes": 23440
+     },
+     {
+      "short": "PC",
+      "pct": 17.0,
+      "votes": 12782
+     },
+     {
+      "short": "IS",
+      "pct": 2.3,
+      "votes": 1745
+     },
+     {
+      "short": "CA",
+      "pct": 1.9,
+      "votes": 1426
+     },
+     {
+      "short": "PI",
+      "pct": 1.1,
+      "votes": 847
+     },
+     {
+      "short": "Others",
+      "pct": 1.5,
+      "votes": 1136
+     }
+    ]
+   },
+   "UY-SO": {
+    "total": 63593,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 40.5,
+      "votes": 25738
+     },
+     {
+      "short": "PN",
+      "pct": 33.4,
+      "votes": 21231
+     },
+     {
+      "short": "PC",
+      "pct": 18.3,
+      "votes": 11656
+     },
+     {
+      "short": "IS",
+      "pct": 3.1,
+      "votes": 2001
+     },
+     {
+      "short": "CA",
+      "pct": 2.4,
+      "votes": 1506
+     },
+     {
+      "short": "PI",
+      "pct": 0.7,
+      "votes": 459
+     },
+     {
+      "short": "Others",
+      "pct": 1.6,
+      "votes": 1002
+     }
+    ]
+   },
+   "UY-TA": {
+    "total": 68974,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 35.5,
+      "votes": 24500
+     },
+     {
+      "short": "PN",
+      "pct": 32.1,
+      "votes": 22134
+     },
+     {
+      "short": "PC",
+      "pct": 24.5,
+      "votes": 17165
+     },
+     {
+      "short": "IS",
+      "pct": 2.3,
+      "votes": 1615
+     },
+     {
+      "short": "CA",
+      "pct": 3.1,
+      "votes": 2158
+     },
+     {
+      "short": "PI",
+      "pct": 0.9,
+      "votes": 599
+     },
+     {
+      "short": "Others",
+      "pct": 1.2,
+      "votes": 803
+     }
+    ]
+   },
+   "UY-TT": {
+    "total": 36410,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 34.3,
+      "votes": 12478
+     },
+     {
+      "short": "PN",
+      "pct": 43.0,
+      "votes": 15630
+     },
+     {
+      "short": "PC",
+      "pct": 15.9,
+      "votes": 5788
+     },
+     {
+      "short": "IS",
+      "pct": 3.0,
+      "votes": 1098
+     },
+     {
+      "short": "CA",
+      "pct": 2.2,
+      "votes": 819
+     },
+     {
+      "short": "PI",
+      "pct": 0.5,
+      "votes": 198
+     },
+     {
+      "short": "Others",
+      "pct": 1.1,
+      "votes": 399
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election",
+   "https://eleccionesnacionales2024.corteelectoral.gub.uy/resumenresultados.htm",
+   "https://es.wikipedia.org/wiki/Elecciones_generales_de_Uruguay_de_2024"
+  ],
+  "notes": "Regions = the 19 departments; figures from the 'First round & parliamentary election' by-department table of the English article (Corte Electoral source). National shares are of the sum of party votes. Chamber party-list totals differ slightly from the presidential votes on the same ballot (e.g. Frente Amplio 1,071,709 Chamber vs 1,071,826 presidential), so Chamber figures are used here. Lavalleja row does not add up: party cells sum to 44,259 while the stated valid total is 43,791 (difference 468 votes); figures kept as published. Flores: party cells sum to 19,849 vs stated valid 19,848. The certification date is not stated in the sources, so it is not given; the Corte Electoral results are the official figures."
+ },
+ "presidential": {
+  "name": "2024 Uruguayan presidential election",
+  "date": "2024-11-24",
+  "round": "second round (runoff)",
+  "certified": "2024-11-28, Corte Electoral (final count, per es.wikipedia.org)",
+  "national": [
+   {
+    "party": "Frente Amplio",
+    "short": "FA",
+    "candidate": "Yamandú Orsi",
+    "pct": 52.0,
+    "votes": 1212833
+   },
+   {
+    "party": "Partido Nacional",
+    "short": "PN",
+    "candidate": "Álvaro Delgado",
+    "pct": 48.0,
+    "votes": 1119537
+   }
+  ],
+  "regions": {
+   "UY-AR": {
+    "total": 53589,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 43.0,
+      "votes": 23041
+     },
+     {
+      "short": "PN",
+      "pct": 57.0,
+      "votes": 30548
+     }
+    ]
+   },
+   "UY-CA": {
+    "total": 371093,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 56.4,
+      "votes": 209462
+     },
+     {
+      "short": "PN",
+      "pct": 43.6,
+      "votes": 161631
+     }
+    ]
+   },
+   "UY-CL": {
+    "total": 64291,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 45.0,
+      "votes": 28914
+     },
+     {
+      "short": "PN",
+      "pct": 55.0,
+      "votes": 35377
+     }
+    ]
+   },
+   "UY-CO": {
+    "total": 93684,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 45.3,
+      "votes": 42414
+     },
+     {
+      "short": "PN",
+      "pct": 54.7,
+      "votes": 51270
+     }
+    ]
+   },
+   "UY-DU": {
+    "total": 44977,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 45.6,
+      "votes": 20532
+     },
+     {
+      "short": "PN",
+      "pct": 54.3,
+      "votes": 24445
+     }
+    ]
+   },
+   "UY-FS": {
+    "total": 19743,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 38.3,
+      "votes": 7570
+     },
+     {
+      "short": "PN",
+      "pct": 61.7,
+      "votes": 12173
+     }
+    ]
+   },
+   "UY-FD": {
+    "total": 50808,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 46.6,
+      "votes": 23698
+     },
+     {
+      "short": "PN",
+      "pct": 53.4,
+      "votes": 27110
+     }
+    ]
+   },
+   "UY-LA": {
+    "total": 43951,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 39.8,
+      "votes": 17502
+     },
+     {
+      "short": "PN",
+      "pct": 60.2,
+      "votes": 26449
+     }
+    ]
+   },
+   "UY-MA": {
+    "total": 131003,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 41.3,
+      "votes": 54105
+     },
+     {
+      "short": "PN",
+      "pct": 58.7,
+      "votes": 76898
+     }
+    ]
+   },
+   "UY-MO": {
+    "total": 869085,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 58.5,
+      "votes": 508730
+     },
+     {
+      "short": "PN",
+      "pct": 41.5,
+      "votes": 360355
+     }
+    ]
+   },
+   "UY-PA": {
+    "total": 82741,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 50.8,
+      "votes": 42060
+     },
+     {
+      "short": "PN",
+      "pct": 49.2,
+      "votes": 40681
+     }
+    ]
+   },
+   "UY-RN": {
+    "total": 39887,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 49.2,
+      "votes": 19621
+     },
+     {
+      "short": "PN",
+      "pct": 50.8,
+      "votes": 20266
+     }
+    ]
+   },
+   "UY-RV": {
+    "total": 75257,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 36.9,
+      "votes": 27782
+     },
+     {
+      "short": "PN",
+      "pct": 63.1,
+      "votes": 47475
+     }
+    ]
+   },
+   "UY-RO": {
+    "total": 56196,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 47.3,
+      "votes": 26570
+     },
+     {
+      "short": "PN",
+      "pct": 52.7,
+      "votes": 29626
+     }
+    ]
+   },
+   "UY-SA": {
+    "total": 91176,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 50.4,
+      "votes": 45991
+     },
+     {
+      "short": "PN",
+      "pct": 49.6,
+      "votes": 45185
+     }
+    ]
+   },
+   "UY-SJ": {
+    "total": 75887,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 50.5,
+      "votes": 38303
+     },
+     {
+      "short": "PN",
+      "pct": 49.5,
+      "votes": 37584
+     }
+    ]
+   },
+   "UY-SO": {
+    "total": 63683,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 48.6,
+      "votes": 30949
+     },
+     {
+      "short": "PN",
+      "pct": 51.4,
+      "votes": 32734
+     }
+    ]
+   },
+   "UY-TA": {
+    "total": 69076,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 43.3,
+      "votes": 29886
+     },
+     {
+      "short": "PN",
+      "pct": 56.7,
+      "votes": 39190
+     }
+    ]
+   },
+   "UY-TT": {
+    "total": 36243,
+    "results": [
+     {
+      "short": "FA",
+      "pct": 43.3,
+      "votes": 15703
+     },
+     {
+      "short": "PN",
+      "pct": 56.7,
+      "votes": 20540
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election",
+   "https://segundaeleccion2024.corteelectoral.gub.uy/ResumenResultados.htm",
+   "https://es.wikipedia.org/wiki/Elecciones_generales_de_Uruguay_de_2024"
+  ],
+  "notes": "Runoff results by department from the 'Second round' table (Corte Electoral source). National totals match the Corte figures in the article (52.00% / 48.00%). Region shares are of valid votes in each department."
+ },
+ "presidential_reason": ""
+}

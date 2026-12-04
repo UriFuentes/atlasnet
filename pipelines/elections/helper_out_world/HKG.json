@@ -1,0 +1,187 @@
+{
+ "iso3": "HKG",
+ "country": "Hong Kong",
+ "legislative": {
+  "name": "2025 Hong Kong legislative election",
+  "date": "2025-12-07",
+  "body": "Legislative Council",
+  "vote": "candidate votes in the 10 geographical constituencies (direct vote for 20 of 90 seats; two seats per constituency), summed across constituencies; regions = sums of the constituencies in each region",
+  "certified": "Returning Officers' declared results, published 8 Dec 2025 (RTHK report)",
+  "national": [
+   {
+    "party": "Democratic Alliance for the Betterment and Progress of Hong Kong",
+    "short": "DAB",
+    "pct": 33.88,
+    "votes": 432473
+   },
+   {
+    "party": "Hong Kong Federation of Trade Unions",
+    "short": "FTU",
+    "pct": 20.39,
+    "votes": 260303
+   },
+   {
+    "party": "Independent",
+    "short": "Independent",
+    "pct": 16.04,
+    "votes": 204738
+   },
+   {
+    "party": "New People's Party",
+    "short": "NPP",
+    "pct": 11.52,
+    "votes": 147113
+   },
+   {
+    "party": "Professional Power",
+    "short": "Professional Power",
+    "pct": 4.61,
+    "votes": 58828
+   },
+   {
+    "party": "New Territories Association of Societies",
+    "short": "NTAS",
+    "pct": 3.26,
+    "votes": 41657
+   },
+   {
+    "party": "Business and Professionals Alliance for Hong Kong",
+    "short": "BPA",
+    "pct": 3.02,
+    "votes": 38602
+   },
+   {
+    "party": "Roundtable (Hong Kong)",
+    "short": "Roundtable",
+    "pct": 2.72,
+    "votes": 34756
+   },
+   {
+    "party": "Liberal Party",
+    "short": "Liberal Party",
+    "pct": 2.54,
+    "votes": 32371
+   },
+   {
+    "party": "Kowloon West New Dynamic",
+    "short": "Kowloon West New Dynamic",
+    "pct": 2.01,
+    "votes": 25692
+   }
+  ],
+  "regions": {
+   "HKG-1": {
+    "total": 681169,
+    "results": [
+     {
+      "short": "DAB",
+      "pct": 31.53,
+      "votes": 214756
+     },
+     {
+      "short": "FTU",
+      "pct": 18.9,
+      "votes": 128751
+     },
+     {
+      "short": "Independent",
+      "pct": 11.6,
+      "votes": 78983
+     },
+     {
+      "short": "NPP",
+      "pct": 14.64,
+      "votes": 99736
+     },
+     {
+      "short": "Professional Power",
+      "pct": 8.64,
+      "votes": 58828
+     },
+     {
+      "short": "NTAS",
+      "pct": 6.12,
+      "votes": 41657
+     },
+     {
+      "short": "BPA",
+      "pct": 3.48,
+      "votes": 23702
+     },
+     {
+      "short": "Roundtable",
+      "pct": 5.1,
+      "votes": 34756
+     }
+    ]
+   },
+   "HKG-2": {
+    "total": 221537,
+    "results": [
+     {
+      "short": "DAB",
+      "pct": 31.17,
+      "votes": 69055
+     },
+     {
+      "short": "FTU",
+      "pct": 29.5,
+      "votes": 65350
+     },
+     {
+      "short": "Independent",
+      "pct": 3.33,
+      "votes": 7384
+     },
+     {
+      "short": "NPP",
+      "pct": 21.39,
+      "votes": 47377
+     },
+     {
+      "short": "Liberal Party",
+      "pct": 14.61,
+      "votes": 32371
+     }
+    ]
+   },
+   "HKG-3": {
+    "total": 373827,
+    "results": [
+     {
+      "short": "DAB",
+      "pct": 39.77,
+      "votes": 148662
+     },
+     {
+      "short": "FTU",
+      "pct": 17.71,
+      "votes": 66202
+     },
+     {
+      "short": "Independent",
+      "pct": 31.66,
+      "votes": 118371
+     },
+     {
+      "short": "BPA",
+      "pct": 3.99,
+      "votes": 14900
+     },
+     {
+      "short": "Kowloon West New Dynamic",
+      "pct": 6.87,
+      "votes": 25692
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Hong_Kong_legislative_election",
+   "https://news.rthk.hk/rthk/en/component/k2/1835148-20251208.htm"
+  ],
+  "notes": "Only the 20 geographical-constituency seats are direct popular votes; the 40 Election Committee and 30 functional seats are not included. Figures are candidate votes (valid votes), so percentages are of candidate votes, not of all ballots. Regions: New Territories = 5 constituencies (NT North, NT North West, NT North East, NT South East, NT South West); Hong Kong Island = 2 (HK Island East, HK Island West); Kowloon = 3 (Kowloon East, Kowloon West, Kowloon Central). Party names: 'Independent' covers independent politicians. Parties under 1% nationally are grouped as Others in the national and regional tables. The declaration date comes from the RTHK report; the Wikipedia article gives no separate certification date."
+ },
+ "presidential": null,
+ "presidential_reason": "Chief Executive is chosen by the Election Committee (indirect); there is no direct election of a head of government"
+}

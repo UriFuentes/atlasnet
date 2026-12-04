@@ -1,0 +1,69 @@
+{
+ "iso3": "FJI",
+ "country": "Fiji",
+ "legislative": {
+  "name": "2022 Fijian general election",
+  "date": "2022-12-14",
+  "body": "House of Representatives",
+  "vote": "party-list-style national vote as published by the Fijian Elections Office (multi-member divisional constituencies; party votes summed nationally)",
+  "certified": "2022-12-18 final results released, Fijian Elections Office",
+  "national": [
+   {
+    "party": "FijiFirst",
+    "short": "FijiFirst",
+    "pct": 42.55,
+    "votes": 200246
+   },
+   {
+    "party": "People's Alliance",
+    "short": "People's Alliance",
+    "pct": 35.82,
+    "votes": 168581
+   },
+   {
+    "party": "National Federation Party",
+    "short": "NFP",
+    "pct": 8.89,
+    "votes": 41830
+   },
+   {
+    "party": "Social Democratic Liberal Party",
+    "short": "SODELPA",
+    "pct": 5.14,
+    "votes": 24172
+   },
+   {
+    "party": "Unity Fiji",
+    "short": "Unity Fiji",
+    "pct": 2.78,
+    "votes": 13100
+   },
+   {
+    "party": "Fiji Labour Party",
+    "short": "FLP",
+    "pct": 2.7,
+    "votes": 12704
+   },
+   {
+    "party": "We Unite Fiji Party",
+    "short": "We Unite",
+    "pct": 1.29,
+    "votes": 6070
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.82,
+    "votes": 3881
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Fijian_general_election",
+   "https://web.archive.org/web/20230319025308/https://2022results.feo.org.fj/"
+  ],
+  "notes": "National figures: Wikipedia results template, source Fijian Elections Office final results (valid 470,584). Others = All Peoples Party (2,638), New Generation Party (964) and Independents (279). Regions: no regional figures added. The article's by-division table is an empty, commented-out template; the FEO site root (2022results.feo.org.fj) returns 404 and the archived copy's division data endpoints are not in the archive. The next general election (due by 6 Feb 2027) had not been held as of the sources, so this is the latest certified election."
+ },
+ "presidential": null,
+ "presidential_reason": "President is elected by Parliament, not by direct popular vote"
+}

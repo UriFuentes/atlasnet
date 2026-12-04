@@ -1,0 +1,45 @@
+{
+ "iso3": "BHS",
+ "country": "Bahamas",
+ "legislative": {
+  "name": "2026 Bahamian general election",
+  "date": "2026-05-12",
+  "body": "House of Assembly",
+  "vote": "first-past-the-post, single-member constituencies: votes summed across all 41 constituencies",
+  "certified": "2026-06-23, Parliamentary Registration Department (official results file)",
+  "national": [
+   {
+    "party": "Progressive Liberal Party",
+    "short": "PLP",
+    "pct": 51.21,
+    "votes": 71908
+   },
+   {
+    "party": "Free National Movement",
+    "short": "FNM",
+    "pct": 35.28,
+    "votes": 49538
+   },
+   {
+    "party": "Coalition of Independents",
+    "short": "CoI",
+    "pct": 12.21,
+    "votes": 17151
+   },
+   {
+    "party": "Independents",
+    "short": "Ind.",
+    "pct": 1.3,
+    "votes": 1828
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Bahamian_general_election",
+   "https://cdn.bahamas.gov.bs/tenant/tenantelection/documents/General%20Elections/2026/2026-Election-Results-20260623165407.pdf"
+  ],
+  "notes": "National_only. Votes and seats (PLP 33, FNM 8 = 41) are from the results table of the Wikipedia article, which cites the Parliamentary Registration Department PDF dated 23 June 2026. Conflict: the article's infobox also lists PLP 30 and FNM 3 seats (with a -3 change), which do not sum to 41 and match no other figure in the article; these were not used. Percentages = votes / 140,425 total (matches the infobox to 0.01 pt). The PDF itself was not parsed (scanned-size file); figures are from the Wikipedia table."
+ },
+ "presidential": null,
+ "presidential_reason": "No direct election: the Bahamas is a parliamentary monarchy; the King is head of state and the Prime Minister is chosen from the House of Assembly."
+}

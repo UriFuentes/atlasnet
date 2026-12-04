@@ -1,0 +1,69 @@
+{
+ "iso3": "CAF",
+ "country": "Central African Republic",
+ "legislative": null,
+ "legislative_reason": "Newest vote (28 Dec 2025 first round, 26 Apr 2026 runoff) is not fully certified: the Constitutional Court proclaimed first-round results on 27 Feb 2026 (Decision N°002/CC), the second round was delayed in 70 constituencies by an ANE staff strike (Africanews, 6 May 2026), and no final second-round proclamation was found. No usable national vote totals by party were found: the ANE results PDFs are scanned images, and the French Wikipedia tables give seat counts only. The previous election (2020-21) is also seat-only on Wikipedia (no vote counts), so no legislative figures are recorded. Seat totals alone (e.g. MCU 84 of 144 in the French Wikipedia table) are not recorded because they are not vote data.",
+ "presidential": {
+  "name": "2025 Central African presidential election",
+  "date": "2025-12-28",
+  "round": "first round (outright win, no runoff)",
+  "certified": "2026-01-19, Constitutional Court (Decision n°001 proclaiming final first-round results; provisional results by the ANE on 5-6 Jan 2026)",
+  "national": [
+   {
+    "party": "United Hearts Movement",
+    "short": "Touadéra",
+    "candidate": "Faustin-Archange Touadéra",
+    "pct": 76.15,
+    "votes": 894556
+   },
+   {
+    "party": "Union for Central African Renewal",
+    "short": "Dologuélé",
+    "candidate": "Anicet-Georges Dologuélé",
+    "pct": 14.66,
+    "votes": 172209
+   },
+   {
+    "party": "Republican Unity (UNIR)",
+    "short": "Dondra",
+    "candidate": "Henri-Marie Dondra",
+    "pct": 3.19,
+    "votes": 37525
+   },
+   {
+    "party": "Independent",
+    "short": "Yalemendé",
+    "candidate": "Marcelin Yalemendé",
+    "pct": 2.13,
+    "votes": 25068
+   },
+   {
+    "party": "Collective for Political Change for a New Central Africa (CAPNCA)",
+    "short": "Djorie",
+    "candidate": "Serge Ghislain Djorie",
+    "pct": 1.87,
+    "votes": 21989
+   },
+   {
+    "party": "Party of Unity and Reconstruction (PUR)",
+    "short": "Kparekouti",
+    "candidate": "Eddy Symphorien Kparekouti",
+    "pct": 1.04,
+    "votes": 12227
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.95,
+    "votes": 11185
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_centrafricaine_de_2025",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Central_African_general_election"
+  ],
+  "notes": "Percentages and votes are of valid votes (1,174,759; the French article gives 93.65% of registered for valid votes). Final first-round results proclaimed by the Constitutional Court (cited in the French article). Others = Aristide Briand Reboas (Christian Democratic Party), 11,185 votes, 0.95%, under the 1% threshold. No regional breakdown was found in the sources (the ANE PDFs are scanned images), so regions is empty. Parties for the independent candidates: Marcelin Yalemendé stands as Independent; Djorie for CAPNCA, Kparekouti for PUR as listed in the article."
+ },
+ "presidential_reason": ""
+}

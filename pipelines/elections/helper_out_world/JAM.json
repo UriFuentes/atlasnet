@@ -1,0 +1,39 @@
+{
+ "iso3": "JAM",
+ "country": "Jamaica",
+ "legislative": {
+  "name": "2025 Jamaican general election",
+  "date": "2025-09-03",
+  "body": "House of Representatives",
+  "vote": "first-past-the-post constituency votes, summed (63 constituencies)",
+  "certified": "not confirmed in the sources used; results published by the Electoral Commission of Jamaica",
+  "national": [
+   {
+    "party": "Jamaica Labour Party",
+    "short": "JLP",
+    "pct": 50.54,
+    "votes": 412705
+   },
+   {
+    "party": "People's National Party",
+    "short": "PNP",
+    "pct": 49.16,
+    "votes": 401398
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.3,
+    "votes": 2490
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Jamaican_general_election",
+   "https://www.ecj.com.jm/election-results/general-election-2025/"
+  ],
+  "notes": "National totals are the Electoral Commission of Jamaica figures as given in the Wikipedia results box: JLP 412,705; PNP 401,398; Jamaica Progressive Party 2,040, United Independents' Congress 181 and Independents 269 grouped as Others. Percentages are of valid votes (13,705 invalid excluded). Parish (region) results left empty: the only constituency-level table found is cited to jamaica-elections.com, an unofficial tracker, and its totals do not match the official national totals (valid votes 819,749 against 816,593), so it was not used. The official Electoral Commission site refused automated access. Certification date not found in the sources."
+ },
+ "presidential": null,
+ "presidential_reason": "no direct election: the head of state is the monarch (King Charles III), represented by an appointed Governor-General; the Prime Minister is chosen by parliament"
+}

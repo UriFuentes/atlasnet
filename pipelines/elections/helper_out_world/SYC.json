@@ -1,0 +1,815 @@
+{
+ "iso3": "SYC",
+ "country": "Seychelles",
+ "legislative": {
+  "name": "2025 Seychellois general election (National Assembly)",
+  "date": "2025-09-27",
+  "body": "National Assembly",
+  "vote": "Constituency (first-past-the-post) votes summed by party across the 26 constituencies, as published in the ECS party-by-area table; the up-to-10 proportional seats are not separately recorded here",
+  "certified": "Electoral Commission Seychelles (ECS) results, 2025 (no separate certification date found in sources)",
+  "national": [
+   {
+    "party": "United Seychelles",
+    "short": "US",
+    "pct": 49.14,
+    "votes": 30880
+   },
+   {
+    "party": "Linyon Demokratik Seselwa",
+    "short": "LDS",
+    "pct": 44.81,
+    "votes": 28159
+   },
+   {
+    "party": "Seychelles United Movement",
+    "short": "SUM",
+    "pct": 2.09,
+    "votes": 1316
+   },
+   {
+    "party": "Lalyans Nouvo Sesel",
+    "short": "LNS",
+    "pct": 1.36,
+    "votes": 852
+   },
+   {
+    "party": "Mouvman Lavwa Seselwa",
+    "short": "MLS",
+    "pct": 1.11,
+    "votes": 700
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.48,
+    "votes": 930
+   }
+  ],
+  "regions": {
+   "SC-01": {
+    "total": 2754,
+    "results": [
+     {
+      "short": "US",
+      "pct": 50.47,
+      "votes": 1390
+     },
+     {
+      "short": "LDS",
+      "pct": 43.17,
+      "votes": 1189
+     },
+     {
+      "short": "SUM",
+      "pct": 3.67,
+      "votes": 101
+     },
+     {
+      "short": "LNS",
+      "pct": 2.69,
+      "votes": 74
+     }
+    ]
+   },
+   "SC-02": {
+    "total": 2859,
+    "results": [
+     {
+      "short": "US",
+      "pct": 50.05,
+      "votes": 1431
+     },
+     {
+      "short": "LDS",
+      "pct": 47.08,
+      "votes": 1346
+     },
+     {
+      "short": "SUM",
+      "pct": 0.84,
+      "votes": 24
+     },
+     {
+      "short": "LNS",
+      "pct": 0.45,
+      "votes": 13
+     },
+     {
+      "short": "Others",
+      "pct": 1.57,
+      "votes": 45
+     }
+    ]
+   },
+   "SC-03": {
+    "total": 3372,
+    "results": [
+     {
+      "short": "US",
+      "pct": 40.42,
+      "votes": 1363
+     },
+     {
+      "short": "LDS",
+      "pct": 51.22,
+      "votes": 1727
+     },
+     {
+      "short": "SUM",
+      "pct": 3.56,
+      "votes": 120
+     },
+     {
+      "short": "LNS",
+      "pct": 1.93,
+      "votes": 65
+     },
+     {
+      "short": "MLS",
+      "pct": 2.22,
+      "votes": 75
+     },
+     {
+      "short": "Others",
+      "pct": 0.65,
+      "votes": 22
+     }
+    ]
+   },
+   "SC-05": {
+    "total": 2827,
+    "results": [
+     {
+      "short": "US",
+      "pct": 58.79,
+      "votes": 1662
+     },
+     {
+      "short": "LDS",
+      "pct": 38.34,
+      "votes": 1084
+     },
+     {
+      "short": "SUM",
+      "pct": 1.45,
+      "votes": 41
+     },
+     {
+      "short": "LNS",
+      "pct": 0.57,
+      "votes": 16
+     },
+     {
+      "short": "MLS",
+      "pct": 0.85,
+      "votes": 24
+     }
+    ]
+   },
+   "SC-04": {
+    "total": 3061,
+    "results": [
+     {
+      "short": "US",
+      "pct": 45.34,
+      "votes": 1388
+     },
+     {
+      "short": "LDS",
+      "pct": 45.21,
+      "votes": 1384
+     },
+     {
+      "short": "SUM",
+      "pct": 1.83,
+      "votes": 56
+     },
+     {
+      "short": "LNS",
+      "pct": 1.37,
+      "votes": 42
+     },
+     {
+      "short": "Others",
+      "pct": 6.24,
+      "votes": 191
+     }
+    ]
+   },
+   "SC-06": {
+    "total": 2431,
+    "results": [
+     {
+      "short": "US",
+      "pct": 46.85,
+      "votes": 1139
+     },
+     {
+      "short": "LDS",
+      "pct": 49.65,
+      "votes": 1207
+     },
+     {
+      "short": "SUM",
+      "pct": 2.06,
+      "votes": 50
+     },
+     {
+      "short": "LNS",
+      "pct": 1.44,
+      "votes": 35
+     }
+    ]
+   },
+   "SC-07": {
+    "total": 2925,
+    "results": [
+     {
+      "short": "US",
+      "pct": 53.4,
+      "votes": 1562
+     },
+     {
+      "short": "LDS",
+      "pct": 37.5,
+      "votes": 1097
+     },
+     {
+      "short": "SUM",
+      "pct": 1.13,
+      "votes": 33
+     },
+     {
+      "short": "MLS",
+      "pct": 6.74,
+      "votes": 197
+     },
+     {
+      "short": "Others",
+      "pct": 1.23,
+      "votes": 36
+     }
+    ]
+   },
+   "SC-08": {
+    "total": 2754,
+    "results": [
+     {
+      "short": "US",
+      "pct": 39.91,
+      "votes": 1099
+     },
+     {
+      "short": "LDS",
+      "pct": 49.75,
+      "votes": 1370
+     },
+     {
+      "short": "SUM",
+      "pct": 1.63,
+      "votes": 45
+     },
+     {
+      "short": "LNS",
+      "pct": 1.74,
+      "votes": 48
+     },
+     {
+      "short": "MLS",
+      "pct": 6.21,
+      "votes": 171
+     },
+     {
+      "short": "Others",
+      "pct": 0.76,
+      "votes": 21
+     }
+    ]
+   },
+   "SC-09": {
+    "total": 1822,
+    "results": [
+     {
+      "short": "US",
+      "pct": 52.36,
+      "votes": 954
+     },
+     {
+      "short": "LDS",
+      "pct": 43.08,
+      "votes": 785
+     },
+     {
+      "short": "SUM",
+      "pct": 2.25,
+      "votes": 41
+     },
+     {
+      "short": "LNS",
+      "pct": 2.31,
+      "votes": 42
+     }
+    ]
+   },
+   "SC-10": {
+    "total": 2642,
+    "results": [
+     {
+      "short": "US",
+      "pct": 43.6,
+      "votes": 1152
+     },
+     {
+      "short": "LDS",
+      "pct": 50.83,
+      "votes": 1343
+     },
+     {
+      "short": "SUM",
+      "pct": 2.01,
+      "votes": 53
+     },
+     {
+      "short": "LNS",
+      "pct": 1.63,
+      "votes": 43
+     },
+     {
+      "short": "Others",
+      "pct": 1.93,
+      "votes": 51
+     }
+    ]
+   },
+   "SC-11": {
+    "total": 2335,
+    "results": [
+     {
+      "short": "US",
+      "pct": 46.64,
+      "votes": 1089
+     },
+     {
+      "short": "LDS",
+      "pct": 48.44,
+      "votes": 1131
+     },
+     {
+      "short": "SUM",
+      "pct": 4.63,
+      "votes": 108
+     },
+     {
+      "short": "LNS",
+      "pct": 0.3,
+      "votes": 7
+     }
+    ]
+   },
+   "SC-16": {
+    "total": 2388,
+    "results": [
+     {
+      "short": "US",
+      "pct": 46.82,
+      "votes": 1118
+     },
+     {
+      "short": "LDS",
+      "pct": 47.7,
+      "votes": 1139
+     },
+     {
+      "short": "SUM",
+      "pct": 1.84,
+      "votes": 44
+     },
+     {
+      "short": "LNS",
+      "pct": 1.34,
+      "votes": 32
+     },
+     {
+      "short": "MLS",
+      "pct": 2.3,
+      "votes": 55
+     }
+    ]
+   },
+   "SC-12": {
+    "total": 2660,
+    "results": [
+     {
+      "short": "US",
+      "pct": 42.48,
+      "votes": 1130
+     },
+     {
+      "short": "LDS",
+      "pct": 49.51,
+      "votes": 1317
+     },
+     {
+      "short": "SUM",
+      "pct": 0.6,
+      "votes": 16
+     },
+     {
+      "short": "LNS",
+      "pct": 1.02,
+      "votes": 27
+     },
+     {
+      "short": "Others",
+      "pct": 6.39,
+      "votes": 170
+     }
+    ]
+   },
+   "SC-13": {
+    "total": 2229,
+    "results": [
+     {
+      "short": "US",
+      "pct": 52.04,
+      "votes": 1160
+     },
+     {
+      "short": "LDS",
+      "pct": 43.7,
+      "votes": 974
+     },
+     {
+      "short": "SUM",
+      "pct": 2.06,
+      "votes": 46
+     },
+     {
+      "short": "LNS",
+      "pct": 1.12,
+      "votes": 25
+     },
+     {
+      "short": "MLS",
+      "pct": 1.08,
+      "votes": 24
+     }
+    ]
+   },
+   "SC-14": {
+    "total": 2439,
+    "results": [
+     {
+      "short": "US",
+      "pct": 54.98,
+      "votes": 1341
+     },
+     {
+      "short": "LDS",
+      "pct": 38.7,
+      "votes": 944
+     },
+     {
+      "short": "SUM",
+      "pct": 0.41,
+      "votes": 10
+     },
+     {
+      "short": "Others",
+      "pct": 5.9,
+      "votes": 144
+     }
+    ]
+   },
+   "SYC-1": {
+    "total": 2889,
+    "results": [
+     {
+      "short": "US",
+      "pct": 52.09,
+      "votes": 1505
+     },
+     {
+      "short": "LDS",
+      "pct": 31.67,
+      "votes": 915
+     },
+     {
+      "short": "SUM",
+      "pct": 1.97,
+      "votes": 57
+     },
+     {
+      "short": "LNS",
+      "pct": 8.62,
+      "votes": 249
+     },
+     {
+      "short": "Others",
+      "pct": 5.64,
+      "votes": 163
+     }
+    ]
+   },
+   "SC-15": {
+    "total": 1773,
+    "results": [
+     {
+      "short": "US",
+      "pct": 62.15,
+      "votes": 1102
+     },
+     {
+      "short": "LDS",
+      "pct": 31.02,
+      "votes": 550
+     },
+     {
+      "short": "SUM",
+      "pct": 5.64,
+      "votes": 100
+     },
+     {
+      "short": "Others",
+      "pct": 1.18,
+      "votes": 21
+     }
+    ]
+   },
+   "SC-24": {
+    "total": 1883,
+    "results": [
+     {
+      "short": "US",
+      "pct": 44.56,
+      "votes": 839
+     },
+     {
+      "short": "LDS",
+      "pct": 47.21,
+      "votes": 889
+     },
+     {
+      "short": "SUM",
+      "pct": 6.64,
+      "votes": 125
+     },
+     {
+      "short": "LNS",
+      "pct": 1.01,
+      "votes": 19
+     },
+     {
+      "short": "Others",
+      "pct": 0.58,
+      "votes": 11
+     }
+    ]
+   },
+   "SC-17": {
+    "total": 2350,
+    "results": [
+     {
+      "short": "US",
+      "pct": 46.51,
+      "votes": 1093
+     },
+     {
+      "short": "LDS",
+      "pct": 44.85,
+      "votes": 1054
+     },
+     {
+      "short": "SUM",
+      "pct": 1.79,
+      "votes": 42
+     },
+     {
+      "short": "LNS",
+      "pct": 0.3,
+      "votes": 7
+     },
+     {
+      "short": "MLS",
+      "pct": 6.55,
+      "votes": 154
+     }
+    ]
+   },
+   "SC-18": {
+    "total": 2147,
+    "results": [
+     {
+      "short": "US",
+      "pct": 40.66,
+      "votes": 873
+     },
+     {
+      "short": "LDS",
+      "pct": 58.08,
+      "votes": 1247
+     },
+     {
+      "short": "SUM",
+      "pct": 1.26,
+      "votes": 27
+     }
+    ]
+   },
+   "SC-19": {
+    "total": 2611,
+    "results": [
+     {
+      "short": "US",
+      "pct": 52.36,
+      "votes": 1367
+     },
+     {
+      "short": "LDS",
+      "pct": 44.08,
+      "votes": 1151
+     },
+     {
+      "short": "SUM",
+      "pct": 1.23,
+      "votes": 32
+     },
+     {
+      "short": "LNS",
+      "pct": 0.88,
+      "votes": 23
+     },
+     {
+      "short": "Others",
+      "pct": 1.46,
+      "votes": 38
+     }
+    ]
+   },
+   "SC-20": {
+    "total": 2126,
+    "results": [
+     {
+      "short": "US",
+      "pct": 57.38,
+      "votes": 1220
+     },
+     {
+      "short": "LDS",
+      "pct": 39.37,
+      "votes": 837
+     },
+     {
+      "short": "SUM",
+      "pct": 2.12,
+      "votes": 45
+     },
+     {
+      "short": "LNS",
+      "pct": 1.13,
+      "votes": 24
+     }
+    ]
+   },
+   "SC-21": {
+    "total": 1762,
+    "results": [
+     {
+      "short": "US",
+      "pct": 58.0,
+      "votes": 1022
+     },
+     {
+      "short": "LDS",
+      "pct": 39.67,
+      "votes": 699
+     },
+     {
+      "short": "SUM",
+      "pct": 1.02,
+      "votes": 18
+     },
+     {
+      "short": "LNS",
+      "pct": 1.31,
+      "votes": 23
+     }
+    ]
+   },
+   "SC-25": {
+    "total": 1748,
+    "results": [
+     {
+      "short": "US",
+      "pct": 60.81,
+      "votes": 1063
+     },
+     {
+      "short": "LDS",
+      "pct": 36.96,
+      "votes": 646
+     },
+     {
+      "short": "SUM",
+      "pct": 1.49,
+      "votes": 26
+     },
+     {
+      "short": "LNS",
+      "pct": 0.74,
+      "votes": 13
+     }
+    ]
+   },
+   "SC-22": {
+    "total": 2058,
+    "results": [
+     {
+      "short": "US",
+      "pct": 44.41,
+      "votes": 914
+     },
+     {
+      "short": "LDS",
+      "pct": 52.87,
+      "votes": 1088
+     },
+     {
+      "short": "SUM",
+      "pct": 1.07,
+      "votes": 22
+     },
+     {
+      "short": "LNS",
+      "pct": 0.83,
+      "votes": 17
+     },
+     {
+      "short": "Others",
+      "pct": 0.83,
+      "votes": 17
+     }
+    ]
+   },
+   "SC-23": {
+    "total": 1992,
+    "results": [
+     {
+      "short": "US",
+      "pct": 45.38,
+      "votes": 904
+     },
+     {
+      "short": "LDS",
+      "pct": 52.51,
+      "votes": 1046
+     },
+     {
+      "short": "SUM",
+      "pct": 1.71,
+      "votes": 34
+     },
+     {
+      "short": "LNS",
+      "pct": 0.4,
+      "votes": 8
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://ecs.sc/2025-election-results/",
+   "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+  ],
+  "notes": "Regional figures are the ECS 'National Assembly election results by political party and electoral area' table, summed per party. ECS area 'Ile Perseverance' is assigned to job region SYC-1 Outer Islands by elimination (the only ECS area not matching another job region); ECS 'Inner Islands' is assigned to SC-15 La Digue and Inner Islands. Party shares are of total valid votes (62,837). Independents (414), SPNM (326) and Laliberte (190) are grouped as Others nationally; within regions IC, SPNM and IBT are grouped as Others. Shares recomputed from the vote counts; they match the Wikipedia infobox (49.14% USP, 44.81% LDS).."
+ },
+ "presidential": {
+  "name": "2025 Seychellois presidential election",
+  "date": "2025-09-27",
+  "round": "second round (run-off 2025-10-11)",
+  "certified": "Electoral Commission Seychelles (ECS) second-round results, 2025 (no separate certification date found in sources)",
+  "national": [
+   {
+    "party": "United Seychelles",
+    "short": "US",
+    "candidate": "Patrick Herminie",
+    "pct": 52.73,
+    "votes": 34389
+   },
+   {
+    "party": "Linyon Demokratik Seselwa",
+    "short": "LDS",
+    "candidate": "Wavel Ramkalawan",
+    "pct": 47.27,
+    "votes": 30823
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://ecs.sc/2025-presidential-2nd-round-results/",
+   "https://en.wikipedia.org/wiki/2025_Seychelles_presidential_election"
+  ],
+  "notes": "Second-round figures: 34,389 vs 30,823 valid votes (65,212 valid; 1,607 invalid), 9-11 Oct 2025 run-off. Regions left empty: ECS publishes second-round results by district only as slide images, not as a table. First round (25-27 Sept 2025, 8 candidates) had Herminie 30,736 (48.8%) and Ramkalawan 29,230 (46.4%), not used because the run-off is final. Percentages recomputed from votes (52.73 / 47.27 match the official figures)."
+ },
+ "presidential_reason": ""
+}

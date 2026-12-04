@@ -1,0 +1,133 @@
+{
+ "iso3": "MDG",
+ "country": "Madagascar",
+ "legislative": {
+  "name": "2024 Malagasy parliamentary election",
+  "date": "2024-05-29",
+  "body": "National Assembly",
+  "vote": "First-past-the-post constituency votes, summed by party across constituencies",
+  "certified": "2024-06-27, High Constitutional Court (HCC), Arrêt n°31-HCC/AR (official results)",
+  "national": [
+   {
+    "party": "Together with President Andry Rajoelina (IRMAR)",
+    "short": "IRMAR",
+    "votes": 2184887,
+    "pct": 41.75
+   },
+   {
+    "party": "Firaisankina (Ravalomanana coalition)",
+    "short": "Firaisankina",
+    "votes": 779500,
+    "pct": 14.9
+   },
+   {
+    "party": "Fiovana Ivoaran'ny eny Ifotony",
+    "short": "FIVOI",
+    "votes": 125431,
+    "pct": 2.4
+   },
+   {
+    "party": "Kôlektifa an'ny Malagasy",
+    "short": "Kôlektifa",
+    "votes": 103144,
+    "pct": 1.97
+   },
+   {
+    "party": "Independents",
+    "short": "Independents",
+    "votes": 1965687,
+    "pct": 37.56
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "votes": 74642,
+    "pct": 1.43
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://www.hcc.gov.mg/?p=9194",
+   "https://en.wikipedia.org/wiki/2024_Malagasy_parliamentary_election"
+  ],
+  "notes": "The HCC decision of 27 June 2024 fixes the final seat totals and names the elected deputies but does not publish party vote totals. The party vote figures here are the CENI provisional results of 11 June 2024 as reproduced by Wikipedia (CENI, Résultats provisoires 29 Mai 2024), so the votes are provisional, not certified; shares are computed from the sum of listed votes (invalid ballots excluded, 176,206 per source). The HCC changed some seats after appeals. Later challenges to the HCC results were filed in 2025-2026 (Arrêts 08/12-2025, 01/29-01-2026, 02/03-03-2026, 03/03-03-2026); their outcomes were not checked in this pass. Regions: no constituency-level certified results were found in a parseable form, so regions is left empty."
+ },
+ "presidential": {
+  "name": "2023 Malagasy presidential election",
+  "date": "2023-11-16",
+  "round": "first round (won outright, no runoff)",
+  "certified": "2023-12-01, High Constitutional Court (HCC), Arrêt n°08-HCC/AR (official results of the first round)",
+  "national": [
+   {
+    "party": "Young Malagasies Determined (TGV)",
+    "short": "TGV",
+    "candidate": "Andry Rajoelina",
+    "pct": 58.96,
+    "votes": 2858947
+   },
+   {
+    "party": "Fitambolagnela IAD–PSD–RPSD Vaovao–ABA",
+    "short": "IAD-PSD",
+    "candidate": "Siteny Randrianasoloniaiko",
+    "pct": 14.39,
+    "votes": 697691
+   },
+   {
+    "party": "Tiako i Madagasikara",
+    "short": "TIM",
+    "candidate": "Marc Ravalomanana",
+    "pct": 12.09,
+    "votes": 586282
+   },
+   {
+    "party": "New Force for Madagascar",
+    "short": "FNM",
+    "candidate": "Hery Rajaonarimampianina",
+    "pct": 5.18,
+    "votes": 251144
+   },
+   {
+    "party": "Malagasy Miara-Miainga",
+    "short": "Miara-Miainga",
+    "candidate": "Hajo Andrianainarivelo",
+    "pct": 1.89,
+    "votes": 91832
+   },
+   {
+    "party": "Malagasy Tonga Saina",
+    "short": "Tonga Saina",
+    "candidate": "Roland Ratsiraka",
+    "pct": 1.59,
+    "votes": 76858
+   },
+   {
+    "party": "Firaisankinan'ny Tia Tanindrazana",
+    "short": "Tia Tanindrazana",
+    "candidate": "Tahina Razafinjoelina",
+    "pct": 1.58,
+    "votes": 76553
+   },
+   {
+    "party": "Antoko Politika Madio",
+    "short": "Madio",
+    "candidate": "Jean Brunelle Razafintsiandraofa",
+    "pct": 1.31,
+    "votes": 63474
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "candidate": "Five other candidates",
+    "pct": 3.01,
+    "votes": 146114
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://www.hcc.gov.mg/?p=8619",
+   "https://en.wikipedia.org/wiki/2023_Malagasy_presidential_election"
+  ],
+  "notes": "Official HCC first-round results (Article 14): 5,119,018 voters, 270,123 blank and null, 4,848,895 valid votes, turnout 46.35%. Candidate shares are as published by the HCC. 'Others' = Raderanirina 0.80%, Ratsirahonana 0.67%, Raobelina 0.62%, Paraina 0.62%, Ratsietison 0.30%. The HCC annexes list polling stations corrected by the court, not regional totals, so regions is left empty. The 2025 political changes (Oct 2025) did not produce a later certified direct presidential election in this pass."
+ },
+ "presidential_reason": ""
+}

@@ -1,0 +1,45 @@
+{
+ "iso3": "AIA",
+ "country": "Anguilla",
+ "legislative": {
+  "name": "2025 Anguillian general election",
+  "date": "2025-02-26",
+  "body": "House of Assembly",
+  "vote": "first-past-the-post constituency votes, summed across the 7 constituencies; the 4 at-large seats (block vote) are not included",
+  "certified": "date not stated in source; Supervisor of Elections report 2025 (cited on Wikipedia)",
+  "national": [
+   {
+    "party": "Anguilla United Front",
+    "short": "AUF",
+    "pct": 48.92,
+    "votes": 3654
+   },
+   {
+    "party": "Anguilla Progressive Movement",
+    "short": "APM",
+    "pct": 47.44,
+    "votes": 3543
+   },
+   {
+    "party": "Anguilla Reliable Team",
+    "short": "ART",
+    "pct": 1.57,
+    "votes": 117
+   },
+   {
+    "party": "Independents",
+    "short": "Independents",
+    "pct": 2.08,
+    "votes": 155
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Anguillian_general_election",
+   "https://electoraloffice.gov.ai/documents/Supervisor%20of%20Elections%20Report%202025.pdf"
+  ],
+  "notes": "Constituency votes total 7469; the Wikipedia infobox reports 7,258 valid votes and 48.92% for AUF, which matches the constituency-vote share. Seats: AUF 8 (4 constituency + 4 at-large), APM 3, others 0 per Wikipedia."
+ },
+ "presidential": null,
+ "presidential_reason": "No direct election: the Premier is appointed by the Governor from the House of Assembly"
+}

@@ -1,0 +1,592 @@
+{
+ "iso3": "GMB",
+ "country": "Gambia",
+ "legislative": {
+  "name": "2022 Gambian parliamentary election",
+  "date": "2022-04-09",
+  "body": "National Assembly",
+  "vote": "first-past-the-post constituency votes (53 elected seats), summed; 5 appointed members are not voters",
+  "certified": "IEC official results, published by the Independent Electoral Commission (IEC) (source PDF undated; declaration date not stated in the sources used)",
+  "national": [
+   {
+    "party": "National People's Party (The Gambia)",
+    "short": "NPP",
+    "pct": 29.19,
+    "votes": 143826
+   },
+   {
+    "party": "United Democratic Party (Gambia)",
+    "short": "UDP",
+    "pct": 28.04,
+    "votes": 138176
+   },
+   {
+    "party": "Gambia Democratic Congress",
+    "short": "GDC",
+    "pct": 6.88,
+    "votes": 33882
+   },
+   {
+    "party": "People's Democratic Organisation for Independence and Socialism",
+    "short": "PDOIS",
+    "pct": 5.01,
+    "votes": 24683
+   },
+   {
+    "party": "Alliance for Patriotic Reorientation and Construction",
+    "short": "APRC",
+    "pct": 3.19,
+    "votes": 15710
+   },
+   {
+    "party": "National Reconciliation Party",
+    "short": "NRP",
+    "pct": 2.87,
+    "votes": 14153
+   },
+   {
+    "party": "Citizens' Alliance",
+    "short": "CA",
+    "pct": 1.76,
+    "votes": 8682
+   },
+   {
+    "party": "Independents",
+    "short": "IND",
+    "pct": 21.76,
+    "votes": 107232
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.3,
+    "votes": 6401
+   }
+  ],
+  "regions": {
+   "GM-B": {
+    "total": 93835,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 19.2,
+      "votes": 18044
+     },
+     {
+      "short": "UDP",
+      "pct": 36.6,
+      "votes": 34340
+     },
+     {
+      "short": "GDC",
+      "pct": 4.4,
+      "votes": 4172
+     },
+     {
+      "short": "PDOIS",
+      "pct": 9.4,
+      "votes": 8857
+     },
+     {
+      "short": "APRC",
+      "pct": 11.2,
+      "votes": 10553
+     },
+     {
+      "short": "CA",
+      "pct": 3.3,
+      "votes": 3113
+     },
+     {
+      "short": "IND",
+      "pct": 14.4,
+      "votes": 13471
+     },
+     {
+      "short": "Others",
+      "pct": 1.4,
+      "votes": 1285
+     }
+    ]
+   },
+   "GM-L": {
+    "total": 34484,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 37.2,
+      "votes": 12829
+     },
+     {
+      "short": "UDP",
+      "pct": 41.4,
+      "votes": 14286
+     },
+     {
+      "short": "GDC",
+      "pct": 3.8,
+      "votes": 1311
+     },
+     {
+      "short": "CA",
+      "pct": 0.5,
+      "votes": 186
+     },
+     {
+      "short": "IND",
+      "pct": 15.4,
+      "votes": 5317
+     },
+     {
+      "short": "Others",
+      "pct": 1.6,
+      "votes": 555
+     }
+    ]
+   },
+   "GM-M": {
+    "total": 77166,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 26.2,
+      "votes": 20196
+     },
+     {
+      "short": "UDP",
+      "pct": 18.9,
+      "votes": 14549
+     },
+     {
+      "short": "GDC",
+      "pct": 12.9,
+      "votes": 9930
+     },
+     {
+      "short": "PDOIS",
+      "pct": 3.3,
+      "votes": 2508
+     },
+     {
+      "short": "NRP",
+      "pct": 13.8,
+      "votes": 10658
+     },
+     {
+      "short": "CA",
+      "pct": 0.8,
+      "votes": 590
+     },
+     {
+      "short": "IND",
+      "pct": 23.2,
+      "votes": 17896
+     },
+     {
+      "short": "Others",
+      "pct": 1.1,
+      "votes": 839
+     }
+    ]
+   },
+   "GM-N": {
+    "total": 67658,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 34.2,
+      "votes": 23159
+     },
+     {
+      "short": "UDP",
+      "pct": 26.5,
+      "votes": 17916
+     },
+     {
+      "short": "GDC",
+      "pct": 8.0,
+      "votes": 5426
+     },
+     {
+      "short": "PDOIS",
+      "pct": 3.6,
+      "votes": 2429
+     },
+     {
+      "short": "NRP",
+      "pct": 5.2,
+      "votes": 3495
+     },
+     {
+      "short": "CA",
+      "pct": 5.4,
+      "votes": 3665
+     },
+     {
+      "short": "IND",
+      "pct": 15.6,
+      "votes": 10563
+     },
+     {
+      "short": "Others",
+      "pct": 1.5,
+      "votes": 1005
+     }
+    ]
+   },
+   "GM-U": {
+    "total": 63979,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 51.5,
+      "votes": 32968
+     },
+     {
+      "short": "UDP",
+      "pct": 14.8,
+      "votes": 9457
+     },
+     {
+      "short": "GDC",
+      "pct": 9.9,
+      "votes": 6307
+     },
+     {
+      "short": "PDOIS",
+      "pct": 11.5,
+      "votes": 7348
+     },
+     {
+      "short": "IND",
+      "pct": 9.6,
+      "votes": 6158
+     },
+     {
+      "short": "Others",
+      "pct": 2.7,
+      "votes": 1741
+     }
+    ]
+   },
+   "GM-W": {
+    "total": 155623,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 23.5,
+      "votes": 36630
+     },
+     {
+      "short": "UDP",
+      "pct": 30.6,
+      "votes": 47628
+     },
+     {
+      "short": "GDC",
+      "pct": 4.3,
+      "votes": 6736
+     },
+     {
+      "short": "PDOIS",
+      "pct": 2.3,
+      "votes": 3541
+     },
+     {
+      "short": "APRC",
+      "pct": 3.3,
+      "votes": 5157
+     },
+     {
+      "short": "CA",
+      "pct": 0.7,
+      "votes": 1128
+     },
+     {
+      "short": "IND",
+      "pct": 34.6,
+      "votes": 53827
+     },
+     {
+      "short": "Others",
+      "pct": 0.6,
+      "votes": 976
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+   "https://en.wikipedia.org/wiki/2022_Gambian_parliamentary_election"
+  ],
+  "notes": "Regional sums are from the IEC candidate-by-constituency results PDF (organised by administrative area), with each candidate vote assigned to the party on the list. The national party totals were checked against the Wikipedia results table and match exactly (total valid votes 492,745). Mapping of IEC administrative areas to job regions: Banjul and Kanifing (Greater Banjul) = GM-B Banjul (Wikipedia: the former Banjul Region is now Banjul City plus Kanifing); Brikama = GM-W West Coast; Kerewan = GM-N North Bank; Mansakonko = GM-L Lower River; Janjanbureh = GM-M Central River; Basse = GM-U Upper River. Shares: IND = independents; \"Others\" in the regions includes parties with no national share above 1% (GMC, NUP, PPP, GFA, APP). The 5 appointed seats were not elected and carry no votes. The IEC document does not show a declaration date, so the certified field gives the publisher only."
+ },
+ "presidential": {
+  "name": "2021 Gambian presidential election",
+  "date": "2021-12-04",
+  "round": "single round (first and final)",
+  "certified": "2021-12-05, Independent Electoral Commission (IEC) declared Adama Barrow the winner (Wikipedia / IEC presidential results PDF)",
+  "national": [
+   {
+    "party": "National People's Party (The Gambia)",
+    "short": "NPP",
+    "candidate": "Adama Barrow",
+    "pct": 53.23,
+    "votes": 457519
+   },
+   {
+    "party": "United Democratic Party (Gambia)",
+    "short": "UDP",
+    "candidate": "Ousainou Darboe",
+    "pct": 27.72,
+    "votes": 238253
+   },
+   {
+    "party": "Gambia Democratic Congress",
+    "short": "GDC",
+    "candidate": "Mama Kandeh",
+    "pct": 12.32,
+    "votes": 105902
+   },
+   {
+    "party": "People's Democratic Organisation for Independence and Socialism",
+    "short": "PDOIS",
+    "candidate": "Halifa Sallah",
+    "pct": 3.77,
+    "votes": 32435
+   },
+   {
+    "party": "Independent",
+    "short": "IND",
+    "candidate": "Essa M. Faal",
+    "pct": 2.0,
+    "votes": 17206
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "candidate": "Abdoulie Ebrima Jammeh and other (combined)",
+    "pct": 0.96,
+    "votes": 8252
+   }
+  ],
+  "regions": {
+   "GM-B": {
+    "total": 180649,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 51.0,
+      "votes": 92115
+     },
+     {
+      "short": "UDP",
+      "pct": 29.0,
+      "votes": 52346
+     },
+     {
+      "short": "GDC",
+      "pct": 9.7,
+      "votes": 17493
+     },
+     {
+      "short": "PDOIS",
+      "pct": 7.6,
+      "votes": 13721
+     },
+     {
+      "short": "IND",
+      "pct": 2.4,
+      "votes": 4255
+     },
+     {
+      "short": "Others",
+      "pct": 0.4,
+      "votes": 719
+     }
+    ]
+   },
+   "GM-W": {
+    "total": 324249,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 43.8,
+      "votes": 141972
+     },
+     {
+      "short": "UDP",
+      "pct": 32.4,
+      "votes": 105076
+     },
+     {
+      "short": "GDC",
+      "pct": 17.6,
+      "votes": 56936
+     },
+     {
+      "short": "PDOIS",
+      "pct": 3.3,
+      "votes": 10727
+     },
+     {
+      "short": "IND",
+      "pct": 2.1,
+      "votes": 6964
+     },
+     {
+      "short": "Others",
+      "pct": 0.8,
+      "votes": 2574
+     }
+    ]
+   },
+   "GM-N": {
+    "total": 98398,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 57.8,
+      "votes": 56861
+     },
+     {
+      "short": "UDP",
+      "pct": 26.6,
+      "votes": 26191
+     },
+     {
+      "short": "GDC",
+      "pct": 9.6,
+      "votes": 9453
+     },
+     {
+      "short": "PDOIS",
+      "pct": 2.6,
+      "votes": 2606
+     },
+     {
+      "short": "IND",
+      "pct": 2.0,
+      "votes": 1996
+     },
+     {
+      "short": "Others",
+      "pct": 1.3,
+      "votes": 1291
+     }
+    ]
+   },
+   "GM-L": {
+    "total": 49069,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 46.2,
+      "votes": 22693
+     },
+     {
+      "short": "UDP",
+      "pct": 46.0,
+      "votes": 22553
+     },
+     {
+      "short": "GDC",
+      "pct": 4.5,
+      "votes": 2199
+     },
+     {
+      "short": "PDOIS",
+      "pct": 0.9,
+      "votes": 434
+     },
+     {
+      "short": "IND",
+      "pct": 1.2,
+      "votes": 567
+     },
+     {
+      "short": "Others",
+      "pct": 1.3,
+      "votes": 623
+     }
+    ]
+   },
+   "GM-M": {
+    "total": 106451,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 64.3,
+      "votes": 68500
+     },
+     {
+      "short": "UDP",
+      "pct": 20.8,
+      "votes": 22185
+     },
+     {
+      "short": "GDC",
+      "pct": 9.4,
+      "votes": 10016
+     },
+     {
+      "short": "PDOIS",
+      "pct": 2.0,
+      "votes": 2092
+     },
+     {
+      "short": "IND",
+      "pct": 2.0,
+      "votes": 2117
+     },
+     {
+      "short": "Others",
+      "pct": 1.4,
+      "votes": 1541
+     }
+    ]
+   },
+   "GM-U": {
+    "total": 100751,
+    "results": [
+     {
+      "short": "NPP",
+      "pct": 74.8,
+      "votes": 75378
+     },
+     {
+      "short": "UDP",
+      "pct": 9.8,
+      "votes": 9902
+     },
+     {
+      "short": "GDC",
+      "pct": 9.7,
+      "votes": 9805
+     },
+     {
+      "short": "PDOIS",
+      "pct": 2.8,
+      "votes": 2855
+     },
+     {
+      "short": "IND",
+      "pct": 1.3,
+      "votes": 1307
+     },
+     {
+      "short": "Others",
+      "pct": 1.5,
+      "votes": 1504
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://iec.gm/wp-content/uploads/2025/07/Presidential-Election-Results-4th-December-2021.pdf",
+   "https://en.wikipedia.org/wiki/2021_Gambian_presidential_election"
+  ],
+  "notes": "Regional results are the IEC administrative-area subtotals from the presidential results PDF (Banjul, Kanifing, Brikama, Kerewan, Mansakonko, Janjanbureh, Basse); each area total was checked against the national totals. Mapping: Banjul + Kanifing = GM-B; Brikama = GM-W; Kerewan = GM-N; Mansakonko = GM-L; Janjanbureh = GM-M; Basse = GM-U. Abdoulie Ebrima Jammeh (National Union Party, 0.96%) is shown in Others. The 2026 Gambian presidential election is scheduled for 5 December 2026 and is not yet held, so 2021 is the latest."
+ },
+ "presidential_reason": ""
+}

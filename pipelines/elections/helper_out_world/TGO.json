@@ -1,0 +1,62 @@
+{
+ "iso3": "TGO",
+ "country": "Togo",
+ "legislative": null,
+ "legislative_reason": "2024 legislative election (29 Apr 2024; Constitutional Court confirmed the results 14 May 2024) is the newest, but party vote totals were not retrievable from the accessible sources: English and French Wikipedia give seats only (UNIR 108 of 113, provisional). The official vote table is in Journal Officiel of 13 May 2024 (not downloaded). Left empty rather than using the 2018 election.",
+ "presidential": {
+  "name": "2020 Togolese presidential election",
+  "date": "2020-02-22",
+  "round": "first round (outright win)",
+  "certified": "Constitutional Court results table (rectified), published March 2020 (exact proclamation date not confirmed in sources)",
+  "national": [
+   {
+    "party": "Union for the Republic",
+    "short": "UNIR",
+    "candidate": "Faure Gnassingbé",
+    "pct": 70.78,
+    "votes": 1760309
+   },
+   {
+    "party": "Patriotic Movement for Democracy and Development",
+    "short": "MPDD",
+    "candidate": "Agbéyomé Kodjo",
+    "pct": 19.46,
+    "votes": 483926
+   },
+   {
+    "party": "National Alliance for Change",
+    "short": "ANC",
+    "candidate": "Jean-Pierre Fabre",
+    "pct": 4.68,
+    "votes": 116336
+   },
+   {
+    "party": "Alliance of Democrats for Integral Development",
+    "short": "ADDI",
+    "candidate": "Aimé Gogué",
+    "pct": 2.4,
+    "votes": 59777
+   },
+   {
+    "party": "Socialist Pact for Renewal",
+    "short": "PSR",
+    "candidate": "Wolou Komi",
+    "pct": 1.2,
+    "votes": 29791
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.48,
+    "votes": 36737
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020_Togolese_presidential_election",
+   "https://courconstitutionnelle.tg/wp-content/uploads/2020/03/TABLEAU-PRESIDENTIELLE-2020-Rectifi%C3%A9.pdf"
+  ],
+  "notes": "Direct election of the president (before the 2024 constitution). Gnassingbe won in the first round with the vote shares computed from the candidate totals listed (total = sum of the seven candidates; invalid ballots excluded). Under the 2024 constitution the head of state is elected indirectly by parliament and an electoral college (2025, unopposed), so no later direct presidential election exists. Regions empty: no regional breakdown in the sources retrieved. Opposition candidate Kodjo petitioned the Constitutional Court and protests followed."
+ },
+ "presidential_reason": ""
+}

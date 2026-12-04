@@ -1,0 +1,58 @@
+{
+ "iso3": "BWA",
+ "country": "Botswana",
+ "legislative": {
+  "name": "2024 Botswana general election",
+  "date": "2024-10-30",
+  "body": "National Assembly",
+  "vote": "first-past-the-post constituency votes, summed (61 constituencies)",
+  "certified": "not dated in the sources used; Independent Electoral Commission report to the Minister (cited on Wikipedia)",
+  "national": [
+   {
+    "party": "Umbrella for Democratic Change",
+    "short": "UDC",
+    "pct": 37.21,
+    "votes": 310869
+   },
+   {
+    "party": "Botswana Democratic Party",
+    "short": "BDP",
+    "pct": 30.47,
+    "votes": 254583
+   },
+   {
+    "party": "Botswana Congress Party",
+    "short": "BCP",
+    "pct": 21.06,
+    "votes": 175972
+   },
+   {
+    "party": "Botswana Patriotic Front",
+    "short": "BPF",
+    "pct": 8.26,
+    "votes": 68978
+   },
+   {
+    "party": "Independents",
+    "short": "Independents",
+    "pct": 2.36,
+    "votes": 19690
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.64,
+    "votes": 5321
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Botswana_general_election",
+   "https://en.wikipedia.org/wiki/Districts_of_Botswana",
+   "https://en.wikipedia.org/wiki/Kanye_West_(Botswana_constituency)"
+  ],
+  "notes": "Constituency-level figures from the Wikipedia \"Results by constituency\" table; its 61 constituency totals add to the official national totals (valid votes 835,413). Region totals add the constituencies whose Wikipedia constituency article names that district (or city, for Gaborone, Lobatse, Selebi-Phikwe). UDC national total is the alliance total in the results box and includes 39,261 votes for UDC-backed independents. Others = Botswana Republican Party, Botswana Movement for Democracy and Real Alternative Party. Regions left out: Central, Kweneng and Kgalagadi (one constituency each, Takatokwane, Letlhakeng and Kgalagadi North, whose articles could not be retrieved, so their district could not be confirmed). Chobe District (one constituency) has no region in the job list and is omitted. Francistown constituencies are described in their articles as North-East District, so they are counted in North-East and the Francistown region is empty. Jwaneng constituency (Jwaneng-Mabutsane) is described as Southern District, so Jwaneng region is empty. Sowa and Orapa have no separate constituency in the sources, so those regions are empty. Percentages are shares of valid votes. Review: constituency-to-district mapping was incomplete (Francistown counted in North-East, three districts missing), so the map shows national results only."
+ },
+ "presidential": null,
+ "presidential_reason": "President elected by the National Assembly after the general election, not by direct popular vote"
+}

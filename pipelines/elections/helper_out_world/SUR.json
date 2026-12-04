@@ -1,0 +1,69 @@
+{
+ "iso3": "SUR",
+ "country": "Suriname",
+ "legislative": {
+  "name": "2025 Surinamese general election",
+  "date": "2025-05-25",
+  "body": "National Assembly",
+  "vote": "party-list proportional vote, single nationwide list (no constituencies since 2023 change)",
+  "certified": "2025 (exact date not stated on Wikipedia), Centraal Hoofdstembureau (CHS) seat allocation",
+  "national": [
+   {
+    "party": "National Democratic Party",
+    "short": "NDP",
+    "pct": 34.18,
+    "votes": 93459
+   },
+   {
+    "party": "Progressive Reform Party",
+    "short": "VHP",
+    "pct": 31.78,
+    "votes": 86912
+   },
+   {
+    "party": "General Liberation and Development Party",
+    "short": "ABOP",
+    "pct": 11.63,
+    "votes": 31798
+   },
+   {
+    "party": "National Party of Suriname",
+    "short": "NPS",
+    "pct": 11.42,
+    "votes": 31215
+   },
+   {
+    "party": "Pertjajah Luhur",
+    "short": "PL",
+    "pct": 3.77,
+    "votes": 10300
+   },
+   {
+    "party": "Alternative 2020",
+    "short": "A20",
+    "pct": 2.73,
+    "votes": 7461
+   },
+   {
+    "party": "Brotherhood and Unity in Politics",
+    "short": "BEP",
+    "pct": 2.61,
+    "votes": 7128
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.89,
+    "votes": 5171
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Surinamese_general_election",
+   "https://chs.gov.sr/wp-content/uploads/2025/06/Zetel-toekenning-DNA-25-mei-2025-1.pdf"
+  ],
+  "notes": "National figures: the results table on the English Wikipedia article, which cites the Centraal Hoofdstembureau (CHS) seat-allocation document. Valid votes 273,444 (invalid 3,961; turnout 69.36%) match the infobox. Others = OPTSU 1,634, Democratic Alternative 91 1,537, De Nieuwe Leeuw 649, Arena 517, Volkspartij Leefbaar Suriname 339, Democratische Unie Suriname 335, Partij Van Communicatie 160. Regions: left empty. The only district breakdown on Wikipedia is labelled \"preliminary\" and its district sums do not match the certified national totals (e.g. NDP 93,278 district sum vs 93,459 national). The CHS seat-allocation PDF (chs.gov.sr) is a scanned image with no text layer, so it could not be parsed. Districts are not used. Certification date not given in the sources."
+ },
+ "presidential": null,
+ "presidential_reason": "President is elected by the National Assembly (Suriname), not by direct popular vote; the 2025 vote elected the Assembly only."
+}

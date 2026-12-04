@@ -1,0 +1,98 @@
+{
+ "iso3": "GNB",
+ "country": "Guinea-Bissau",
+ "legislative": {
+  "name": "2023 Guinea-Bissau parliamentary election",
+  "date": "2023-06-04",
+  "body": "National People's Assembly",
+  "vote": "closed-list proportional representation (100 seats, 27 constituencies) plus 2 expatriate single-member seats; national party votes summed",
+  "certified": "2023-06-08, National Elections Commission (CNE), official results",
+  "national": [
+   {
+    "party": "PAI–Terra Ranka",
+    "short": "PAI-TR",
+    "pct": 39.42,
+    "votes": 264240
+   },
+   {
+    "party": "Madem G15",
+    "short": "Madem",
+    "pct": 24.39,
+    "votes": 163509
+   },
+   {
+    "party": "Party for Social Renewal",
+    "short": "PRS",
+    "pct": 14.98,
+    "votes": 100429
+   },
+   {
+    "party": "Guinean Workers' Party",
+    "short": "GWP",
+    "pct": 8.17,
+    "votes": 54784
+   },
+   {
+    "party": "Assembly of the People United",
+    "short": "APU",
+    "pct": 4.44,
+    "votes": 29787
+   },
+   {
+    "party": "Resistance of Guinea-Bissau-Bafatá Movement",
+    "short": "RGB-MB",
+    "pct": 1.64,
+    "votes": 10989
+   },
+   {
+    "party": "New Democracy Party",
+    "short": "New Democracy",
+    "pct": 1.06,
+    "votes": 7111
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 5.9,
+    "votes": 39408
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Guinea-Bissau_parliamentary_election",
+   "http://www.cne.gw/noticias/306-boletim-oficial-eleicao-legislativa-4-junho-2023",
+   "https://www.odemocratagb.com/?p=44844"
+  ],
+  "notes": "Elected 4 June 2023 (102 seats; 54 PAI-Terra Ranka). Used because the 2025 general election (23 Nov 2025) was annulled after the 26 Nov 2025 coup. Regional results: none found. The source gives results only by the 27 multi-member constituencies (map only, no table), which do not map onto the 9 job regions, so regions is empty. National vote counts are from the Wikipedia results table (valid votes 670,257); the top five percentages are the published values. Others includes parties under 1%. Seat counts are not stored here."
+ },
+ "presidential": {
+  "name": "2019 Guinea-Bissau presidential election",
+  "date": "2019-12-29",
+  "round": "second round (first round 2019-11-24)",
+  "certified": "2020-09-04, Supreme Court of Guinea-Bissau (final ruling rejecting the PAIGC challenge); CNE proclamation Jan 2020, reconfirmed 4 Feb 2020",
+  "national": [
+   {
+    "party": "Madem G15",
+    "short": "Embaló",
+    "candidate": "Umaro Sissoco Embaló",
+    "pct": 53.55,
+    "votes": 293359
+   },
+   {
+    "party": "African Party for the Independence of Guinea and Cape Verde",
+    "short": "Pereira",
+    "candidate": "Domingos Simões Pereira",
+    "pct": 46.45,
+    "votes": 254468
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019_Guinea-Bissau_presidential_election",
+   "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_bissau-guin%C3%A9enne_de_2019",
+   "http://www.cne.gw/noticias/225-cne-resultados-provisorios-presidenciais-2019"
+  ],
+  "notes": "Used because the 2025 presidential election (23 Nov 2025) was annulled after the coup. The result was contested by the PAIGC; the CNE confirmed it and the Supreme Court dismissed the challenge on 4 Sep 2020. Regional results: none found in text sources (only regional maps), so regions is empty."
+ },
+ "presidential_reason": ""
+}

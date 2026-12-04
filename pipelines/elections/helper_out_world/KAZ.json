@@ -1,0 +1,1494 @@
+{
+ "iso3": "KAZ",
+ "country": "Kazakhstan",
+ "legislative": {
+  "name": "2026 Kazakh legislative election (Kurultai)",
+  "date": "2026-08-23",
+  "body": "Kurultai (unicameral; first election under the 2026 constitution)",
+  "vote": "party list (closed lists, 5% threshold); party-list vote shown",
+  "certified": "2026-08-25, Central Election Commission of Kazakhstan (resolution \"On establishing the results of the elections\", 25.08.2026)",
+  "national": [
+   {
+    "party": "Ädilet",
+    "short": "Ädilet",
+    "pct": 71.17,
+    "votes": 6528948
+   },
+   {
+    "party": "Auyl",
+    "short": "Auyl",
+    "pct": 6.26,
+    "votes": 574621
+   },
+   {
+    "party": "Respublica",
+    "short": "Respublica",
+    "pct": 5.56,
+    "votes": 509631
+   },
+   {
+    "party": "Aq Jol",
+    "short": "Aq Jol",
+    "pct": 5.21,
+    "votes": 478083
+   },
+   {
+    "party": "Nationwide Social Democratic Party",
+    "short": "JSDP",
+    "pct": 5.11,
+    "votes": 469058
+   },
+   {
+    "party": "People's Party of Kazakhstan",
+    "short": "QHP",
+    "pct": 3.11,
+    "votes": 285395
+   },
+   {
+    "party": "Baytaq",
+    "short": "Baytaq",
+    "pct": 1.07,
+    "votes": 97751
+   },
+   {
+    "party": "Others (Against all, 2.51%)",
+    "short": "Others",
+    "pct": 2.51,
+    "votes": 230446
+   }
+  ],
+  "regions": {
+   "KZ-VOS": {
+    "total": 736738,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 73.86,
+      "votes": 544148
+     },
+     {
+      "short": "Auyl",
+      "pct": 5.91,
+      "votes": 43523
+     },
+     {
+      "short": "Respublica",
+      "pct": 3.51,
+      "votes": 25832
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 4.65,
+      "votes": 34290
+     },
+     {
+      "short": "JSDP",
+      "pct": 5.22,
+      "votes": 38423
+     },
+     {
+      "short": "QHP",
+      "pct": 2.84,
+      "votes": 20905
+     },
+     {
+      "short": "Baytaq",
+      "pct": 1.41,
+      "votes": 10395
+     },
+     {
+      "short": "Others",
+      "pct": 2.61,
+      "votes": 19222
+     }
+    ]
+   },
+   "KZ-ALA": {
+    "total": 1119847,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 74.38,
+      "votes": 832964
+     },
+     {
+      "short": "Auyl",
+      "pct": 6.6,
+      "votes": 73916
+     },
+     {
+      "short": "Respublica",
+      "pct": 3.93,
+      "votes": 44056
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 4.84,
+      "votes": 54161
+     },
+     {
+      "short": "JSDP",
+      "pct": 4.25,
+      "votes": 47649
+     },
+     {
+      "short": "QHP",
+      "pct": 2.31,
+      "votes": 25914
+     },
+     {
+      "short": "Baytaq",
+      "pct": 0.87,
+      "votes": 9712
+     },
+     {
+      "short": "Others",
+      "pct": 2.81,
+      "votes": 31475
+     }
+    ]
+   },
+   "KZ-ZHA": {
+    "total": 612481,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 70.89,
+      "votes": 434207
+     },
+     {
+      "short": "Auyl",
+      "pct": 8.03,
+      "votes": 49203
+     },
+     {
+      "short": "Respublica",
+      "pct": 5.93,
+      "votes": 36311
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 4.05,
+      "votes": 24784
+     },
+     {
+      "short": "JSDP",
+      "pct": 5.15,
+      "votes": 31562
+     },
+     {
+      "short": "QHP",
+      "pct": 2.78,
+      "votes": 17039
+     },
+     {
+      "short": "Baytaq",
+      "pct": 0.86,
+      "votes": 5240
+     },
+     {
+      "short": "Others",
+      "pct": 2.31,
+      "votes": 14135
+     }
+    ]
+   },
+   "KZ-YUZ": {
+    "total": 1098673,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 80.82,
+      "votes": 887905
+     },
+     {
+      "short": "Auyl",
+      "pct": 7.84,
+      "votes": 86181
+     },
+     {
+      "short": "Respublica",
+      "pct": 1.51,
+      "votes": 16631
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 1.95,
+      "votes": 21429
+     },
+     {
+      "short": "JSDP",
+      "pct": 5.01,
+      "votes": 54997
+     },
+     {
+      "short": "QHP",
+      "pct": 1.13,
+      "votes": 12371
+     },
+     {
+      "short": "Baytaq",
+      "pct": 0.57,
+      "votes": 6285
+     },
+     {
+      "short": "Others",
+      "pct": 1.17,
+      "votes": 12874
+     }
+    ]
+   },
+   "KZ-MAN": {
+    "total": 317895,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 70.28,
+      "votes": 223412
+     },
+     {
+      "short": "Auyl",
+      "pct": 4.2,
+      "votes": 13357
+     },
+     {
+      "short": "Respublica",
+      "pct": 5.47,
+      "votes": 17385
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 6.41,
+      "votes": 20370
+     },
+     {
+      "short": "JSDP",
+      "pct": 6.92,
+      "votes": 21989
+     },
+     {
+      "short": "QHP",
+      "pct": 1.59,
+      "votes": 5062
+     },
+     {
+      "short": "Baytaq",
+      "pct": 1.43,
+      "votes": 4559
+     },
+     {
+      "short": "Others",
+      "pct": 3.7,
+      "votes": 11761
+     }
+    ]
+   },
+   "KZ-KZY": {
+    "total": 446054,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 75.09,
+      "votes": 334937
+     },
+     {
+      "short": "Auyl",
+      "pct": 5.47,
+      "votes": 24385
+     },
+     {
+      "short": "Respublica",
+      "pct": 4.71,
+      "votes": 21009
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 2.63,
+      "votes": 11745
+     },
+     {
+      "short": "JSDP",
+      "pct": 5.62,
+      "votes": 25074
+     },
+     {
+      "short": "QHP",
+      "pct": 3.4,
+      "votes": 15176
+     },
+     {
+      "short": "Baytaq",
+      "pct": 1.34,
+      "votes": 5986
+     },
+     {
+      "short": "Others",
+      "pct": 1.74,
+      "votes": 7742
+     }
+    ]
+   },
+   "KZ-AKT": {
+    "total": 497870,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 68.23,
+      "votes": 339719
+     },
+     {
+      "short": "Auyl",
+      "pct": 6.91,
+      "votes": 34418
+     },
+     {
+      "short": "Respublica",
+      "pct": 4.52,
+      "votes": 22501
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 8.27,
+      "votes": 41163
+     },
+     {
+      "short": "JSDP",
+      "pct": 5.05,
+      "votes": 25135
+     },
+     {
+      "short": "QHP",
+      "pct": 2.95,
+      "votes": 14672
+     },
+     {
+      "short": "Baytaq",
+      "pct": 1.43,
+      "votes": 7112
+     },
+     {
+      "short": "Others",
+      "pct": 2.64,
+      "votes": 13150
+     }
+    ]
+   },
+   "KZ-SEV": {
+    "total": 276997,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 65.93,
+      "votes": 182623
+     },
+     {
+      "short": "Auyl",
+      "pct": 5.18,
+      "votes": 14336
+     },
+     {
+      "short": "Respublica",
+      "pct": 7.47,
+      "votes": 20678
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 6.32,
+      "votes": 17506
+     },
+     {
+      "short": "JSDP",
+      "pct": 6.14,
+      "votes": 17019
+     },
+     {
+      "short": "QHP",
+      "pct": 4.35,
+      "votes": 12056
+     },
+     {
+      "short": "Baytaq",
+      "pct": 1.67,
+      "votes": 4630
+     },
+     {
+      "short": "Others",
+      "pct": 2.94,
+      "votes": 8149
+     }
+    ]
+   },
+   "KZ-KUS": {
+    "total": 405602,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 65.87,
+      "votes": 267190
+     },
+     {
+      "short": "Auyl",
+      "pct": 4.07,
+      "votes": 16521
+     },
+     {
+      "short": "Respublica",
+      "pct": 9.28,
+      "votes": 37648
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 7.27,
+      "votes": 29486
+     },
+     {
+      "short": "JSDP",
+      "pct": 5.24,
+      "votes": 21240
+     },
+     {
+      "short": "QHP",
+      "pct": 4.36,
+      "votes": 17682
+     },
+     {
+      "short": "Baytaq",
+      "pct": 0.63,
+      "votes": 2537
+     },
+     {
+      "short": "Others",
+      "pct": 3.28,
+      "votes": 13298
+     }
+    ]
+   },
+   "KZ-PAV": {
+    "total": 351638,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 73.47,
+      "votes": 258354
+     },
+     {
+      "short": "Auyl",
+      "pct": 6.19,
+      "votes": 21782
+     },
+     {
+      "short": "Respublica",
+      "pct": 3.73,
+      "votes": 13107
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 6.3,
+      "votes": 22145
+     },
+     {
+      "short": "JSDP",
+      "pct": 4.13,
+      "votes": 14537
+     },
+     {
+      "short": "QHP",
+      "pct": 3.56,
+      "votes": 12507
+     },
+     {
+      "short": "Baytaq",
+      "pct": 1.07,
+      "votes": 3752
+     },
+     {
+      "short": "Others",
+      "pct": 1.55,
+      "votes": 5454
+     }
+    ]
+   },
+   "KZ-ZAP": {
+    "total": 321057,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 64.52,
+      "votes": 207153
+     },
+     {
+      "short": "Auyl",
+      "pct": 5.84,
+      "votes": 18736
+     },
+     {
+      "short": "Respublica",
+      "pct": 8.23,
+      "votes": 26417
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 6.91,
+      "votes": 22184
+     },
+     {
+      "short": "JSDP",
+      "pct": 4.48,
+      "votes": 14398
+     },
+     {
+      "short": "QHP",
+      "pct": 5.79,
+      "votes": 18597
+     },
+     {
+      "short": "Baytaq",
+      "pct": 0.95,
+      "votes": 3042
+     },
+     {
+      "short": "Others",
+      "pct": 3.28,
+      "votes": 10530
+     }
+    ]
+   },
+   "KZ-ATY": {
+    "total": 296570,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 67.39,
+      "votes": 199873
+     },
+     {
+      "short": "Auyl",
+      "pct": 8.16,
+      "votes": 24186
+     },
+     {
+      "short": "Respublica",
+      "pct": 4.81,
+      "votes": 14252
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 5.48,
+      "votes": 16238
+     },
+     {
+      "short": "JSDP",
+      "pct": 5.16,
+      "votes": 15310
+     },
+     {
+      "short": "QHP",
+      "pct": 5.17,
+      "votes": 15341
+     },
+     {
+      "short": "Baytaq",
+      "pct": 1.52,
+      "votes": 4521
+     },
+     {
+      "short": "Others",
+      "pct": 2.31,
+      "votes": 6849
+     }
+    ]
+   },
+   "KZ-AKM": {
+    "total": 422069,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 72.52,
+      "votes": 306074
+     },
+     {
+      "short": "Auyl",
+      "pct": 5.13,
+      "votes": 21673
+     },
+     {
+      "short": "Respublica",
+      "pct": 5.92,
+      "votes": 24997
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 5.12,
+      "votes": 21627
+     },
+     {
+      "short": "JSDP",
+      "pct": 3.96,
+      "votes": 16698
+     },
+     {
+      "short": "QHP",
+      "pct": 3.57,
+      "votes": 15064
+     },
+     {
+      "short": "Baytaq",
+      "pct": 0.68,
+      "votes": 2854
+     },
+     {
+      "short": "Others",
+      "pct": 3.1,
+      "votes": 13082
+     }
+    ]
+   },
+   "KZ-KAR": {
+    "total": 662523,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 64.47,
+      "votes": 427122
+     },
+     {
+      "short": "Auyl",
+      "pct": 5.9,
+      "votes": 39071
+     },
+     {
+      "short": "Respublica",
+      "pct": 7.8,
+      "votes": 51662
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 9.01,
+      "votes": 59702
+     },
+     {
+      "short": "JSDP",
+      "pct": 4.71,
+      "votes": 31182
+     },
+     {
+      "short": "QHP",
+      "pct": 3.43,
+      "votes": 22738
+     },
+     {
+      "short": "Baytaq",
+      "pct": 1.6,
+      "votes": 10628
+     },
+     {
+      "short": "Others",
+      "pct": 3.08,
+      "votes": 20418
+     }
+    ]
+   },
+   "KAZ-15": {
+    "total": 554856,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 57.23,
+      "votes": 317529
+     },
+     {
+      "short": "Auyl",
+      "pct": 7.53,
+      "votes": 41761
+     },
+     {
+      "short": "Respublica",
+      "pct": 11.93,
+      "votes": 66214
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 5.54,
+      "votes": 30764
+     },
+     {
+      "short": "JSDP",
+      "pct": 6.35,
+      "votes": 35230
+     },
+     {
+      "short": "QHP",
+      "pct": 5.13,
+      "votes": 28478
+     },
+     {
+      "short": "Baytaq",
+      "pct": 1.57,
+      "votes": 8694
+     },
+     {
+      "short": "Others",
+      "pct": 4.72,
+      "votes": 26186
+     }
+    ]
+   },
+   "KZ-AST": {
+    "total": 522238,
+    "results": [
+     {
+      "short": "Ädilet",
+      "pct": 65.7,
+      "votes": 343095
+     },
+     {
+      "short": "Auyl",
+      "pct": 5.6,
+      "votes": 29265
+     },
+     {
+      "short": "Respublica",
+      "pct": 8.72,
+      "votes": 45560
+     },
+     {
+      "short": "Aq Jol",
+      "pct": 6.47,
+      "votes": 33791
+     },
+     {
+      "short": "JSDP",
+      "pct": 6.73,
+      "votes": 35167
+     },
+     {
+      "short": "QHP",
+      "pct": 3.91,
+      "votes": 20401
+     },
+     {
+      "short": "Baytaq",
+      "pct": 1.35,
+      "votes": 7035
+     },
+     {
+      "short": "Others",
+      "pct": 1.52,
+      "votes": 7924
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election",
+   "https://www.election.gov.kz/rus/news/releases/index.php?ID=10586",
+   "https://kazpravda.kz/n/soobshchenie-ob-itogah-vyborov-deputatov-kurultaya-respubliki-kazahstan/"
+  ],
+  "notes": "National figures checked against the CEC release of 25.08.2026 (turnout 74.08%, Adilet 6,528,948 = 71.17%, Ak Jol 478,083 = 5.21%). Regions: the 2022 new oblasts are added into the job regions: Abai into KZ-VOS (East Kazakhstan), Jetisu into KZ-ALA (Almaty Region), Ulytau into KZ-KAR (Qaraghandy). KAZ-15 = 'Almaty' row (city), KZ-ALA = 'Almaty Region' row (oblast). Shymkent (city of republican significance, 714,754 registered) is not a job region and is left out of regions. Others = 'Against all' votes (2.51% of valid votes); no other parties are below the 1% threshold for listing. Percentages are of valid votes (party votes plus Against all), as the CEC does. The Wikipedia national party-table row gives Aq Jol 548,272, which does not match the CEC figure (478,083) or the sum of its regions; CEC/regional sums are used. Regional pcts recomputed from the summed votes."
+ },
+ "presidential": {
+  "name": "2022 Kazakh presidential election (early election)",
+  "date": "2022-11-20",
+  "round": "single round (first and only)",
+  "certified": "2022-11-22, Central Election Commission of Kazakhstan (final results and protocols approved)",
+  "national": [
+   {
+    "party": "People's Coalition (independent)",
+    "short": "Tokayev",
+    "candidate": "Kassym-Jomart Tokayev",
+    "pct": 81.31,
+    "votes": 6456392
+   },
+   {
+    "party": "Auyl People's Democratic Patriotic Party (independent)",
+    "short": "Dairabaev",
+    "candidate": "Jiguli Dairabaev",
+    "pct": 3.42,
+    "votes": 271641
+   },
+   {
+    "party": "National Alliance of Professional Social Workers (Amanat)",
+    "short": "Äbden",
+    "candidate": "Qaraqat Äbden",
+    "pct": 2.6,
+    "votes": 206206
+   },
+   {
+    "party": "\"Amanat\" Commonwealth of Trade Unions (independent)",
+    "short": "Qajyken",
+    "candidate": "Meiram Qajyken",
+    "pct": 2.53,
+    "votes": 200907
+   },
+   {
+    "party": "Nationwide Social Democratic Party (JSDP)",
+    "short": "Äuesbaev",
+    "candidate": "Nurlan Äuesbaev",
+    "pct": 2.22,
+    "votes": 176116
+   },
+   {
+    "party": "Qazaq analary – dästürge jol (Amanat)",
+    "short": "Tursynbekova",
+    "candidate": "Saltanat Tursynbekova",
+    "pct": 2.12,
+    "votes": 168731
+   },
+   {
+    "party": "Against all",
+    "short": "Others",
+    "candidate": "Others (Against all)",
+    "pct": 5.8,
+    "votes": 460484
+   }
+  ],
+  "regions": {
+   "KZ-VOS": {
+    "total": 673023,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 81.67,
+      "votes": 549668
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 3.27,
+      "votes": 21983
+     },
+     {
+      "short": "Äbden",
+      "pct": 2.62,
+      "votes": 17659
+     },
+     {
+      "short": "Qajyken",
+      "pct": 2.53,
+      "votes": 17058
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 2.31,
+      "votes": 15547
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 2.22,
+      "votes": 14952
+     },
+     {
+      "short": "Others",
+      "pct": 5.37,
+      "votes": 36156
+     }
+    ]
+   },
+   "KZ-ALA": {
+    "total": 1004199,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 80.91,
+      "votes": 812456
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 3.81,
+      "votes": 38219
+     },
+     {
+      "short": "Äbden",
+      "pct": 2.66,
+      "votes": 26674
+     },
+     {
+      "short": "Qajyken",
+      "pct": 3.46,
+      "votes": 34792
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 3.35,
+      "votes": 33685
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 2.15,
+      "votes": 21550
+     },
+     {
+      "short": "Others",
+      "pct": 3.67,
+      "votes": 36823
+     }
+    ]
+   },
+   "KZ-ZHA": {
+    "total": 567759,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 86.07,
+      "votes": 488693
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 2.18,
+      "votes": 12353
+     },
+     {
+      "short": "Äbden",
+      "pct": 2.29,
+      "votes": 12979
+     },
+     {
+      "short": "Qajyken",
+      "pct": 2.91,
+      "votes": 16524
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 1.74,
+      "votes": 9856
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 1.9,
+      "votes": 10781
+     },
+     {
+      "short": "Others",
+      "pct": 2.92,
+      "votes": 16573
+     }
+    ]
+   },
+   "KZ-YUZ": {
+    "total": 923880,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 86.63,
+      "votes": 800353
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 3.06,
+      "votes": 28314
+     },
+     {
+      "short": "Äbden",
+      "pct": 3.48,
+      "votes": 32129
+     },
+     {
+      "short": "Qajyken",
+      "pct": 1.94,
+      "votes": 17964
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 1.42,
+      "votes": 13152
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 0.9,
+      "votes": 8313
+     },
+     {
+      "short": "Others",
+      "pct": 2.56,
+      "votes": 23655
+     }
+    ]
+   },
+   "KZ-MAN": {
+    "total": 249183,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 76.15,
+      "votes": 189753
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 5.71,
+      "votes": 14231
+     },
+     {
+      "short": "Äbden",
+      "pct": 2.93,
+      "votes": 7306
+     },
+     {
+      "short": "Qajyken",
+      "pct": 1.08,
+      "votes": 2679
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 1.47,
+      "votes": 3672
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 2.33,
+      "votes": 5803
+     },
+     {
+      "short": "Others",
+      "pct": 10.33,
+      "votes": 25739
+     }
+    ]
+   },
+   "KZ-KZY": {
+    "total": 376758,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 76.89,
+      "votes": 289699
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 5.3,
+      "votes": 19953
+     },
+     {
+      "short": "Äbden",
+      "pct": 2.83,
+      "votes": 10651
+     },
+     {
+      "short": "Qajyken",
+      "pct": 1.92,
+      "votes": 7245
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 2.09,
+      "votes": 7871
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 2.37,
+      "votes": 8915
+     },
+     {
+      "short": "Others",
+      "pct": 8.61,
+      "votes": 32424
+     }
+    ]
+   },
+   "KZ-AKT": {
+    "total": 392584,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 84.32,
+      "votes": 331041
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 4.82,
+      "votes": 18908
+     },
+     {
+      "short": "Äbden",
+      "pct": 2.17,
+      "votes": 8536
+     },
+     {
+      "short": "Qajyken",
+      "pct": 1.05,
+      "votes": 4125
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 2.42,
+      "votes": 9517
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 2.37,
+      "votes": 9312
+     },
+     {
+      "short": "Others",
+      "pct": 2.84,
+      "votes": 11145
+     }
+    ]
+   },
+   "KZ-SEV": {
+    "total": 287170,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 80.52,
+      "votes": 231223
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 2.34,
+      "votes": 6727
+     },
+     {
+      "short": "Äbden",
+      "pct": 1.18,
+      "votes": 3380
+     },
+     {
+      "short": "Qajyken",
+      "pct": 3.12,
+      "votes": 8961
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 1.77,
+      "votes": 5086
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 1.88,
+      "votes": 5409
+     },
+     {
+      "short": "Others",
+      "pct": 9.19,
+      "votes": 26384
+     }
+    ]
+   },
+   "KZ-KUS": {
+    "total": 420016,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 82.21,
+      "votes": 345316
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 3.09,
+      "votes": 12961
+     },
+     {
+      "short": "Äbden",
+      "pct": 1.29,
+      "votes": 5409
+     },
+     {
+      "short": "Qajyken",
+      "pct": 1.47,
+      "votes": 6156
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 2.23,
+      "votes": 9366
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 2.19,
+      "votes": 9192
+     },
+     {
+      "short": "Others",
+      "pct": 7.53,
+      "votes": 31616
+     }
+    ]
+   },
+   "KZ-PAV": {
+    "total": 371703,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 78.51,
+      "votes": 291807
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 2.88,
+      "votes": 10722
+     },
+     {
+      "short": "Äbden",
+      "pct": 1.89,
+      "votes": 7017
+     },
+     {
+      "short": "Qajyken",
+      "pct": 3.8,
+      "votes": 14136
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 2.15,
+      "votes": 7982
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 2.67,
+      "votes": 9911
+     },
+     {
+      "short": "Others",
+      "pct": 8.11,
+      "votes": 30128
+     }
+    ]
+   },
+   "KZ-ZAP": {
+    "total": 291407,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 82.07,
+      "votes": 239148
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 3.8,
+      "votes": 11087
+     },
+     {
+      "short": "Äbden",
+      "pct": 2.95,
+      "votes": 8611
+     },
+     {
+      "short": "Qajyken",
+      "pct": 4.55,
+      "votes": 13251
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 1.28,
+      "votes": 3726
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 2.26,
+      "votes": 6575
+     },
+     {
+      "short": "Others",
+      "pct": 3.09,
+      "votes": 9009
+     }
+    ]
+   },
+   "KZ-ATY": {
+    "total": 270646,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 78.23,
+      "votes": 211720
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 2.65,
+      "votes": 7165
+     },
+     {
+      "short": "Äbden",
+      "pct": 3.19,
+      "votes": 8624
+     },
+     {
+      "short": "Qajyken",
+      "pct": 2.1,
+      "votes": 5676
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 1.96,
+      "votes": 5312
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 2.57,
+      "votes": 6955
+     },
+     {
+      "short": "Others",
+      "pct": 9.31,
+      "votes": 25194
+     }
+    ]
+   },
+   "KZ-AKM": {
+    "total": 399564,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 79.75,
+      "votes": 318652
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 2.91,
+      "votes": 11624
+     },
+     {
+      "short": "Äbden",
+      "pct": 1.55,
+      "votes": 6194
+     },
+     {
+      "short": "Qajyken",
+      "pct": 2.23,
+      "votes": 8899
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 2.71,
+      "votes": 10820
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 2.7,
+      "votes": 10800
+     },
+     {
+      "short": "Others",
+      "pct": 8.15,
+      "votes": 32575
+     }
+    ]
+   },
+   "KZ-KAR": {
+    "total": 699588,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 80.74,
+      "votes": 564870
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 2.56,
+      "votes": 17934
+     },
+     {
+      "short": "Äbden",
+      "pct": 3.05,
+      "votes": 21318
+     },
+     {
+      "short": "Qajyken",
+      "pct": 2.43,
+      "votes": 16997
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 1.95,
+      "votes": 13654
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 1.86,
+      "votes": 13043
+     },
+     {
+      "short": "Others",
+      "pct": 7.4,
+      "votes": 51772
+     }
+    ]
+   },
+   "KAZ-15": {
+    "total": 291476,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 67.31,
+      "votes": 196178
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 4.79,
+      "votes": 13959
+     },
+     {
+      "short": "Äbden",
+      "pct": 3.56,
+      "votes": 10375
+     },
+     {
+      "short": "Qajyken",
+      "pct": 2.14,
+      "votes": 6243
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 4.08,
+      "votes": 11902
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 3.76,
+      "votes": 10945
+     },
+     {
+      "short": "Others",
+      "pct": 14.37,
+      "votes": 41874
+     }
+    ]
+   },
+   "KZ-AST": {
+    "total": 358705,
+    "results": [
+     {
+      "short": "Tokayev",
+      "pct": 80.31,
+      "votes": 288093
+     },
+     {
+      "short": "Dairabaev",
+      "pct": 3.77,
+      "votes": 13516
+     },
+     {
+      "short": "Äbden",
+      "pct": 2.51,
+      "votes": 9017
+     },
+     {
+      "short": "Qajyken",
+      "pct": 3.02,
+      "votes": 10850
+     },
+     {
+      "short": "Äuesbaev",
+      "pct": 1.98,
+      "votes": 7109
+     },
+     {
+      "short": "Tursynbekova",
+      "pct": 2.9,
+      "votes": 10404
+     },
+     {
+      "short": "Others",
+      "pct": 5.5,
+      "votes": 19716
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Kazakh_presidential_election",
+   "https://www.election.gov.kz/eng/news/releases/index.php?ID=8014"
+  ],
+  "notes": "Early election. Regional figures from the Wikipedia 'Results by region' table, summed into job regions: Abai into KZ-VOS, Jetisu into KZ-ALA, Ulytau into KZ-KAR. KAZ-15 = 'Almaty' row (city), KZ-ALA = 'Almaty Region' row (oblast). Shymkent is not a job region and is left out. Others = 'Against all' (5.80% of valid votes). Percentages are of valid votes (candidates plus Against all). Most recent direct presidential election; no later one held as of 3 Dec 2026."
+ },
+ "presidential_reason": ""
+}

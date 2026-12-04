@@ -1,0 +1,758 @@
+{
+ "iso3": "ROU",
+ "country": "Romania",
+ "legislative": {
+  "name": "2024 Romanian parliamentary election",
+  "date": "2024-12-01",
+  "body": "Chamber of Deputies",
+  "vote": "proportional list vote, Chamber of Deputies (national list totals as published)",
+  "certified": "Permanent Electoral Authority (AEP), results of the Chamber of Deputies election, 1 Dec 2024 (certification date not confirmed in sources)",
+  "national": [
+   {
+    "party": "Social Democratic Party",
+    "short": "PSD",
+    "pct": 21.96,
+    "votes": 2030144
+   },
+   {
+    "party": "Alliance for the Union of Romanians",
+    "short": "AUR",
+    "pct": 18.01,
+    "votes": 1665143
+   },
+   {
+    "party": "National Liberal Party",
+    "short": "PNL",
+    "pct": 13.2,
+    "votes": 1219810
+   },
+   {
+    "party": "Save Romania Union",
+    "short": "USR",
+    "pct": 12.4,
+    "votes": 1146357
+   },
+   {
+    "party": "S.O.S. Romania",
+    "short": "SOS",
+    "pct": 7.36,
+    "votes": 679967
+   },
+   {
+    "party": "Party of Young People",
+    "short": "POT",
+    "pct": 6.46,
+    "votes": 596745
+   },
+   {
+    "party": "Democratic Union of Hungarians in Romania",
+    "short": "UDMR",
+    "pct": 6.33,
+    "votes": 585397
+   },
+   {
+    "party": "Health Education Nature Sustainability Party",
+    "short": "Health Education Nature Sustainability Party",
+    "pct": 2.99,
+    "votes": 276494
+   },
+   {
+    "party": "Force of the Right",
+    "short": "Force of the Right",
+    "pct": 2.05,
+    "votes": 189678
+   },
+   {
+    "party": "United Social Democratic Party",
+    "short": "United Social Democratic Party",
+    "pct": 1.92,
+    "votes": 177137
+   },
+   {
+    "party": "Renewing Romania's European Project",
+    "short": "Renewing Romania's European Project",
+    "pct": 1.24,
+    "votes": 114223
+   },
+   {
+    "party": "Justice and Respect in Europe for All Party",
+    "short": "Justice and Respect in Europe for All Party",
+    "pct": 1.16,
+    "votes": 107474
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 4.92,
+    "votes": 455072
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Romanian_parliamentary_election",
+   "https://prezenta.roaep.ro/parlamentare01122024/pv/romania/results/"
+  ],
+  "notes": "Chamber of Deputies list vote, figures from the English Wikipedia results table (source: AEP). County breakdown was not obtained: the English article has no county table and the Romanian Wikipedia page was unreachable, so regions is empty. Percentages are of valid party-list votes; parties under 1% are grouped as Others. National minority seats are included in the Chamber figures as published."
+ },
+ "legislative_reason": "",
+ "presidential": {
+  "name": "2025 Romanian presidential election",
+  "date": "2025-05-18",
+  "round": "second round",
+  "certified": "Permanent Electoral Authority (AEP) final results, 18 May 2025 (certification date not confirmed in the sources used)",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Dan",
+    "candidate": "Nicușor Dan",
+    "pct": 53.6,
+    "votes": 6168642
+   },
+   {
+    "party": "Alliance for the Union of Romanians",
+    "short": "Simion",
+    "candidate": "George Simion",
+    "pct": 46.4,
+    "votes": 5339053
+   }
+  ],
+  "regions": {
+   "RO-AB": {
+    "total": 174555,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 51.7,
+      "votes": 90248
+     },
+     {
+      "short": "Simion",
+      "pct": 48.3,
+      "votes": 84307
+     }
+    ]
+   },
+   "RO-AR": {
+    "total": 202645,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 47.74,
+      "votes": 96744
+     },
+     {
+      "short": "Simion",
+      "pct": 52.26,
+      "votes": 105901
+     }
+    ]
+   },
+   "RO-AG": {
+    "total": 306950,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 47.06,
+      "votes": 144461
+     },
+     {
+      "short": "Simion",
+      "pct": 52.94,
+      "votes": 162489
+     }
+    ]
+   },
+   "RO-BC": {
+    "total": 271661,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 48.87,
+      "votes": 132761
+     },
+     {
+      "short": "Simion",
+      "pct": 51.13,
+      "votes": 138900
+     }
+    ]
+   },
+   "RO-BH": {
+    "total": 286024,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 63.64,
+      "votes": 182029
+     },
+     {
+      "short": "Simion",
+      "pct": 36.36,
+      "votes": 103995
+     }
+    ]
+   },
+   "RO-BN": {
+    "total": 132263,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 49.64,
+      "votes": 65653
+     },
+     {
+      "short": "Simion",
+      "pct": 50.36,
+      "votes": 66610
+     }
+    ]
+   },
+   "RO-BT": {
+    "total": 160413,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 45.61,
+      "votes": 73170
+     },
+     {
+      "short": "Simion",
+      "pct": 54.39,
+      "votes": 87243
+     }
+    ]
+   },
+   "RO-BR": {
+    "total": 137987,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 45.64,
+      "votes": 62978
+     },
+     {
+      "short": "Simion",
+      "pct": 54.36,
+      "votes": 75009
+     }
+    ]
+   },
+   "RO-BV": {
+    "total": 317497,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 62.69,
+      "votes": 199023
+     },
+     {
+      "short": "Simion",
+      "pct": 37.31,
+      "votes": 118474
+     }
+    ]
+   },
+   "RO-BZ": {
+    "total": 200627,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 49.58,
+      "votes": 99466
+     },
+     {
+      "short": "Simion",
+      "pct": 50.42,
+      "votes": 101161
+     }
+    ]
+   },
+   "RO-CL": {
+    "total": 131475,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 41.88,
+      "votes": 55059
+     },
+     {
+      "short": "Simion",
+      "pct": 58.12,
+      "votes": 76416
+     }
+    ]
+   },
+   "RO-CS": {
+    "total": 115022,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 42.41,
+      "votes": 48785
+     },
+     {
+      "short": "Simion",
+      "pct": 57.59,
+      "votes": 66237
+     }
+    ]
+   },
+   "RO-CJ": {
+    "total": 425198,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 70.16,
+      "votes": 298313
+     },
+     {
+      "short": "Simion",
+      "pct": 29.84,
+      "votes": 126885
+     }
+    ]
+   },
+   "RO-CT": {
+    "total": 358311,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 50.47,
+      "votes": 180853
+     },
+     {
+      "short": "Simion",
+      "pct": 49.53,
+      "votes": 177458
+     }
+    ]
+   },
+   "RO-CV": {
+    "total": 100874,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 84.42,
+      "votes": 85153
+     },
+     {
+      "short": "Simion",
+      "pct": 15.58,
+      "votes": 15721
+     }
+    ]
+   },
+   "RO-DB": {
+    "total": 235152,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 45.7,
+      "votes": 107476
+     },
+     {
+      "short": "Simion",
+      "pct": 54.3,
+      "votes": 127676
+     }
+    ]
+   },
+   "RO-DJ": {
+    "total": 292439,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 51.01,
+      "votes": 149161
+     },
+     {
+      "short": "Simion",
+      "pct": 48.99,
+      "votes": 143278
+     }
+    ]
+   },
+   "RO-GL": {
+    "total": 242558,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 51.96,
+      "votes": 126042
+     },
+     {
+      "short": "Simion",
+      "pct": 48.04,
+      "votes": 116516
+     }
+    ]
+   },
+   "RO-GR": {
+    "total": 135752,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 43.99,
+      "votes": 59717
+     },
+     {
+      "short": "Simion",
+      "pct": 56.01,
+      "votes": 76035
+     }
+    ]
+   },
+   "RO-GJ": {
+    "total": 155243,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 38.52,
+      "votes": 59804
+     },
+     {
+      "short": "Simion",
+      "pct": 61.48,
+      "votes": 95439
+     }
+    ]
+   },
+   "RO-HR": {
+    "total": 156687,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 90.78,
+      "votes": 142248
+     },
+     {
+      "short": "Simion",
+      "pct": 9.22,
+      "votes": 14439
+     }
+    ]
+   },
+   "RO-HD": {
+    "total": 188034,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 46.43,
+      "votes": 87301
+     },
+     {
+      "short": "Simion",
+      "pct": 53.57,
+      "votes": 100733
+     }
+    ]
+   },
+   "RO-IL": {
+    "total": 112372,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 44.43,
+      "votes": 49924
+     },
+     {
+      "short": "Simion",
+      "pct": 55.57,
+      "votes": 62448
+     }
+    ]
+   },
+   "RO-IS": {
+    "total": 395694,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 58.75,
+      "votes": 232461
+     },
+     {
+      "short": "Simion",
+      "pct": 41.25,
+      "votes": 163233
+     }
+    ]
+   },
+   "RO-IF": {
+    "total": 346725,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 56.96,
+      "votes": 197499
+     },
+     {
+      "short": "Simion",
+      "pct": 43.04,
+      "votes": 149226
+     }
+    ]
+   },
+   "RO-MM": {
+    "total": 200470,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 51.21,
+      "votes": 102658
+     },
+     {
+      "short": "Simion",
+      "pct": 48.79,
+      "votes": 97812
+     }
+    ]
+   },
+   "RO-MH": {
+    "total": 115119,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 44.0,
+      "votes": 50656
+     },
+     {
+      "short": "Simion",
+      "pct": 56.0,
+      "votes": 64463
+     }
+    ]
+   },
+   "RO-MS": {
+    "total": 256982,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 67.02,
+      "votes": 172218
+     },
+     {
+      "short": "Simion",
+      "pct": 32.98,
+      "votes": 84764
+     }
+    ]
+   },
+   "RO-NT": {
+    "total": 215165,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 47.53,
+      "votes": 102270
+     },
+     {
+      "short": "Simion",
+      "pct": 52.47,
+      "votes": 112895
+     }
+    ]
+   },
+   "RO-OT": {
+    "total": 187962,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 43.0,
+      "votes": 80832
+     },
+     {
+      "short": "Simion",
+      "pct": 57.0,
+      "votes": 107130
+     }
+    ]
+   },
+   "RO-PH": {
+    "total": 376950,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 52.24,
+      "votes": 196928
+     },
+     {
+      "short": "Simion",
+      "pct": 47.76,
+      "votes": 180022
+     }
+    ]
+   },
+   "RO-SJ": {
+    "total": 108476,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 62.19,
+      "votes": 67460
+     },
+     {
+      "short": "Simion",
+      "pct": 37.81,
+      "votes": 41016
+     }
+    ]
+   },
+   "RO-SM": {
+    "total": 140655,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 63.51,
+      "votes": 89328
+     },
+     {
+      "short": "Simion",
+      "pct": 36.49,
+      "votes": 51327
+     }
+    ]
+   },
+   "RO-SB": {
+    "total": 216882,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 58.55,
+      "votes": 126977
+     },
+     {
+      "short": "Simion",
+      "pct": 41.45,
+      "votes": 89905
+     }
+    ]
+   },
+   "RO-SV": {
+    "total": 291929,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 42.37,
+      "votes": 123695
+     },
+     {
+      "short": "Simion",
+      "pct": 57.63,
+      "votes": 168234
+     }
+    ]
+   },
+   "RO-TR": {
+    "total": 149667,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 46.48,
+      "votes": 69572
+     },
+     {
+      "short": "Simion",
+      "pct": 53.52,
+      "votes": 80095
+     }
+    ]
+   },
+   "RO-TM": {
+    "total": 371211,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 58.37,
+      "votes": 216694
+     },
+     {
+      "short": "Simion",
+      "pct": 41.63,
+      "votes": 154517
+     }
+    ]
+   },
+   "RO-TL": {
+    "total": 96112,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 41.67,
+      "votes": 40054
+     },
+     {
+      "short": "Simion",
+      "pct": 58.33,
+      "votes": 56058
+     }
+    ]
+   },
+   "RO-VL": {
+    "total": 175338,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 46.32,
+      "votes": 81224
+     },
+     {
+      "short": "Simion",
+      "pct": 53.68,
+      "votes": 94114
+     }
+    ]
+   },
+   "RO-VS": {
+    "total": 158116,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 48.68,
+      "votes": 76977
+     },
+     {
+      "short": "Simion",
+      "pct": 51.32,
+      "votes": 81139
+     }
+    ]
+   },
+   "RO-VN": {
+    "total": 152365,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 47.18,
+      "votes": 71889
+     },
+     {
+      "short": "Simion",
+      "pct": 52.82,
+      "votes": 80476
+     }
+    ]
+   },
+   "RO-B": {
+    "total": 1075742,
+    "results": [
+     {
+      "short": "Dan",
+      "pct": 69.65,
+      "votes": 749291
+     },
+     {
+      "short": "Simion",
+      "pct": 30.35,
+      "votes": 326451
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Romanian_presidential_election",
+   "https://prezenta.roaep.ro/prezidentiale18052025/pv/map?region=romania&pv-map-highlight=winner&pv-map-scope=county&pv-map-position-romania=1"
+  ],
+  "notes": "Final round (runoff) of the rerun, held after the 2024 first round was annulled. Figures are AEP county results as tabulated in the English Wikipedia article (Second round, By county). Diaspora votes are included in the national total (6,168,642 vs 5,339,053) but are not a region, so region totals sum to slightly less than national. Percentages are of valid votes per the source. Certification date not confirmed in sources."
+ },
+ "presidential_reason": ""
+}

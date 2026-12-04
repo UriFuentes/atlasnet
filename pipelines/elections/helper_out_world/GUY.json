@@ -1,0 +1,306 @@
+{
+ "iso3": "GUY",
+ "country": "Guyana",
+ "legislative": {
+  "name": "2025 Guyanese general election",
+  "date": "2025-09-01",
+  "body": "National Assembly",
+  "vote": "closed-list proportional representation; list votes summed nationally (regional lists for the 25 sub-national seats, national list for the 40 national seats)",
+  "certified": "2025-09-06, Guyana Elections Commission (GECOM) final declaration; gazetted 2025-09-16",
+  "national": [
+   {
+    "party": "People's Progressive Party/Civic",
+    "short": "PPP/C",
+    "pct": 55.31,
+    "votes": 242498
+   },
+   {
+    "party": "We Invest in Nationhood",
+    "short": "WIN",
+    "pct": 24.87,
+    "votes": 109066
+   },
+   {
+    "party": "A Partnership for National Unity",
+    "short": "APNU",
+    "pct": 17.79,
+    "votes": 77998
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.03,
+    "votes": 8905
+   }
+  ],
+  "regions": {
+   "GY-BA": {
+    "total": 15325,
+    "results": [
+     {
+      "short": "PPP/C",
+      "pct": 58.92,
+      "votes": 9030
+     },
+     {
+      "short": "WIN",
+      "pct": 37.3,
+      "votes": 5716
+     },
+     {
+      "short": "APNU",
+      "pct": 3.06,
+      "votes": 469
+     },
+     {
+      "short": "Others",
+      "pct": 0.72,
+      "votes": 110
+     }
+    ]
+   },
+   "GY-CU": {
+    "total": 10132,
+    "results": [
+     {
+      "short": "WIN",
+      "pct": 50.32,
+      "votes": 5098
+     },
+     {
+      "short": "PPP/C",
+      "pct": 35.3,
+      "votes": 3577
+     },
+     {
+      "short": "APNU",
+      "pct": 9.7,
+      "votes": 983
+     },
+     {
+      "short": "Others",
+      "pct": 4.68,
+      "votes": 474
+     }
+    ]
+   },
+   "GY-DE": {
+    "total": 180792,
+    "results": [
+     {
+      "short": "PPP/C",
+      "pct": 48.42,
+      "votes": 87536
+     },
+     {
+      "short": "APNU",
+      "pct": 25.97,
+      "votes": 46956
+     },
+     {
+      "short": "WIN",
+      "pct": 23.01,
+      "votes": 41607
+     },
+     {
+      "short": "Others",
+      "pct": 2.6,
+      "votes": 4693
+     }
+    ]
+   },
+   "GY-EB": {
+    "total": 60974,
+    "results": [
+     {
+      "short": "PPP/C",
+      "pct": 67.77,
+      "votes": 41320
+     },
+     {
+      "short": "WIN",
+      "pct": 20.7,
+      "votes": 12623
+     },
+     {
+      "short": "APNU",
+      "pct": 10.21,
+      "votes": 6223
+     },
+     {
+      "short": "Others",
+      "pct": 1.33,
+      "votes": 808
+     }
+    ]
+   },
+   "GY-ES": {
+    "total": 70998,
+    "results": [
+     {
+      "short": "PPP/C",
+      "pct": 67.69,
+      "votes": 48055
+     },
+     {
+      "short": "WIN",
+      "pct": 18.27,
+      "votes": 12969
+     },
+     {
+      "short": "APNU",
+      "pct": 12.67,
+      "votes": 8992
+     },
+     {
+      "short": "Others",
+      "pct": 1.38,
+      "votes": 982
+     }
+    ]
+   },
+   "GY-MA": {
+    "total": 31122,
+    "results": [
+     {
+      "short": "PPP/C",
+      "pct": 59.22,
+      "votes": 18432
+     },
+     {
+      "short": "APNU",
+      "pct": 20.82,
+      "votes": 6480
+     },
+     {
+      "short": "WIN",
+      "pct": 18.69,
+      "votes": 5816
+     },
+     {
+      "short": "Others",
+      "pct": 1.27,
+      "votes": 394
+     }
+    ]
+   },
+   "GY-PM": {
+    "total": 26951,
+    "results": [
+     {
+      "short": "PPP/C",
+      "pct": 64.85,
+      "votes": 17478
+     },
+     {
+      "short": "WIN",
+      "pct": 27.46,
+      "votes": 7400
+     },
+     {
+      "short": "APNU",
+      "pct": 6.81,
+      "votes": 1835
+     },
+     {
+      "short": "Others",
+      "pct": 0.88,
+      "votes": 238
+     }
+    ]
+   },
+   "GY-PT": {
+    "total": 5767,
+    "results": [
+     {
+      "short": "PPP/C",
+      "pct": 49.8,
+      "votes": 2872
+     },
+     {
+      "short": "WIN",
+      "pct": 44.43,
+      "votes": 2562
+     },
+     {
+      "short": "APNU",
+      "pct": 4.79,
+      "votes": 276
+     },
+     {
+      "short": "Others",
+      "pct": 0.99,
+      "votes": 57
+     }
+    ]
+   },
+   "GY-UD": {
+    "total": 21009,
+    "results": [
+     {
+      "short": "WIN",
+      "pct": 49.78,
+      "votes": 10458
+     },
+     {
+      "short": "APNU",
+      "pct": 25.39,
+      "votes": 5334
+     },
+     {
+      "short": "PPP/C",
+      "pct": 20.28,
+      "votes": 4260
+     },
+     {
+      "short": "Others",
+      "pct": 4.56,
+      "votes": 957
+     }
+    ]
+   },
+   "GY-UT": {
+    "total": 15397,
+    "results": [
+     {
+      "short": "PPP/C",
+      "pct": 64.55,
+      "votes": 9938
+     },
+     {
+      "short": "WIN",
+      "pct": 31.29,
+      "votes": 4817
+     },
+     {
+      "short": "APNU",
+      "pct": 2.92,
+      "votes": 450
+     },
+     {
+      "short": "Others",
+      "pct": 1.25,
+      "votes": 192
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Guyanese_general_election",
+   "https://gecom.org.gy/public/home/post/189",
+   "https://gecom.org.gy/public/home/post/190",
+   "https://gecom.org.gy/public/home/post/191",
+   "https://gecom.org.gy/public/home/post/192",
+   "https://gecom.org.gy/public/home/post/193",
+   "https://gecom.org.gy/public/home/post/194",
+   "https://gecom.org.gy/public/home/post/195",
+   "https://gecom.org.gy/public/home/post/196",
+   "https://gecom.org.gy/public/home/post/197",
+   "https://gecom.org.gy/public/home/post/198",
+   "https://www.stabroeknews.com/2025/09/03/news/guyana/guyana-elections-results-2025-gecom-declarations/"
+  ],
+  "notes": "Regional figures are the GECOM district list votes tabulated on Wikipedia (region 1 to 10 mapped to ISO GY-BA..GY-UT by name). Wikipedia region table lists 'Upper Takutu-Upper Essequibo' and 'Upper Demerara-Berbice' in the order used by the job file names. FGM (Forward Guyana Movement 4,326), AFC (Alliance for Change 3,610) and ALP (Assembly for Liberty and Prosperity 969) are grouped as Others nationally and per region. Seats are not recorded here. Percentages are of valid list votes (total 438,467)."
+ },
+ "presidential": null,
+ "presidential_reason": "No separate presidential ballot: the president is the candidate heading the list with the most votes in the National Assembly election (shown under Legislative)."
+}

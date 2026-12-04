@@ -1,0 +1,109 @@
+{
+ "iso3": "SGP",
+ "country": "Singapore",
+ "legislative": {
+  "name": "2025 Singaporean general election",
+  "date": "2025-05-03",
+  "body": "Parliament of Singapore",
+  "vote": "Party vote by constituency (GRC and SMC results summed nationally); 'Others' includes SUP, PPP, NSP and independents",
+  "certified": "2025-05-03, Elections Department Singapore (final results, eld.gov.sg/finalresults2025.html)",
+  "national": [
+   {
+    "party": "People's Action Party",
+    "short": "PAP",
+    "pct": 65.57,
+    "votes": 1570803
+   },
+   {
+    "party": "Workers' Party",
+    "short": "WP",
+    "pct": 14.99,
+    "votes": 359161
+   },
+   {
+    "party": "Progress Singapore Party",
+    "short": "PSP",
+    "pct": 4.88,
+    "votes": 117005
+   },
+   {
+    "party": "Red Dot United",
+    "short": "RDU",
+    "pct": 3.96,
+    "votes": 94955
+   },
+   {
+    "party": "Singapore Democratic Party",
+    "short": "SDP",
+    "pct": 3.72,
+    "votes": 89053
+   },
+   {
+    "party": "People's Alliance for Reform",
+    "short": "PAR",
+    "pct": 2.51,
+    "votes": 60207
+   },
+   {
+    "party": "Singapore Democratic Alliance",
+    "short": "SDA",
+    "pct": 1.22,
+    "votes": 29213
+   },
+   {
+    "party": "Singapore People's Party",
+    "short": "SPP",
+    "pct": 1.18,
+    "votes": 28205
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.96,
+    "votes": 47063
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://www.eld.gov.sg/finalresults2025.html",
+   "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+  ],
+  "notes": "Totals were summed from the ELD final results page per constituency and match the Wikipedia results table (valid votes 2,395,665; PAP 1,570,803). Regions left empty: ELD publishes results by electoral division (GRC/SMC), and the division-to-Community Development Council mapping was not found in the sources, so no CDC totals were computed. Seats are not stored here."
+ },
+ "presidential": {
+  "name": "2023 Singaporean presidential election",
+  "date": "2023-09-01",
+  "round": "single round",
+  "certified": "2023-09-01, Elections Department Singapore (total votes press release 2023-09-12)",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Tharman",
+    "candidate": "Tharman Shanmugaratnam",
+    "pct": 70.41,
+    "votes": 1749261
+   },
+   {
+    "party": "Independent",
+    "short": "Ng",
+    "candidate": "Ng Kok Song",
+    "pct": 15.72,
+    "votes": 390636
+   },
+   {
+    "party": "Independent",
+    "short": "Tan",
+    "candidate": "Tan Kin Lian",
+    "pct": 13.87,
+    "votes": 344584
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Singaporean_presidential_election",
+   "https://www.eld.gov.sg/press/2023/PR%20on%20Total%20Votes%20Cast%20for%20PE2023.pdf"
+  ],
+  "notes": "Presidency is non-partisan by constitution; candidates shown by name. Percentages of valid votes (2,484,481). No regional breakdown in the sources; regions empty."
+ },
+ "presidential_reason": ""
+}

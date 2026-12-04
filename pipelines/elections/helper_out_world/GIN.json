@@ -1,0 +1,56 @@
+{
+ "iso3": "GIN",
+ "country": "Guinea",
+ "legislative": null,
+ "presidential": {
+  "name": "2025 Guinean presidential election",
+  "date": "2025-12-28",
+  "round": "single round",
+  "certified": "2026-01-04, Supreme Court of Guinea (validated DGE final proclamation of 30 Dec 2025)",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Doumbouya",
+    "candidate": "Mamady Doumbouya",
+    "votes": 4594262,
+    "pct": 86.72
+   },
+   {
+    "party": "Democratic Front of Guinea",
+    "short": "Baldé",
+    "candidate": "Abdoulaye Yéro Baldé",
+    "votes": 349129,
+    "pct": 6.59
+   },
+   {
+    "party": "Liberal Bloc",
+    "short": "Millimono",
+    "candidate": "Faya Millimono",
+    "votes": 108177,
+    "pct": 2.04
+   },
+   {
+    "party": "Front for the National Alliance",
+    "short": "Camara",
+    "candidate": "Makalé Camara",
+    "votes": 84175,
+    "pct": 1.59
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.06,
+    "votes": 162188
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Guinean_presidential_election",
+   "https://apnews.com/article/guinea-doumbouya-president-election-supreme-court-conakry-b3cf4eb1e045a525542f59347b08fe1a",
+   "https://www.africanews.com/2026/01/05/guinea-supreme-court-confirms-doumbouyas-presidential-election-victory/"
+  ],
+  "notes": "Single-round result (Doumbouya 86.72%, no runoff). Shares are of valid votes; 310,589 invalid ballots excluded. No regional breakdown found in the sources, so regions is empty. Opposition candidate Yéro Baldé filed a petition and withdrew it on 3 January 2026."
+ },
+ "presidential_reason": "",
+ "legislative_reason": "2026 National Assembly: the governing GMD coalition (93 of 147 seats) ran no national list, so the published list vote leaves out the winning bloc, and the source table mis-keys two parties; not shown to avoid a misleading picture."
+}

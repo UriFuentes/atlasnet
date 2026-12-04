@@ -1,0 +1,87 @@
+{
+ "iso3": "MOZ",
+ "country": "Mozambique",
+ "legislative": {
+  "name": "2024 Mozambican general election (Assembly of the Republic)",
+  "date": "2024-10-09",
+  "body": "Assembly of the Republic",
+  "vote": "party-list vote, proportional across 11 multi-member constituencies (provinces plus two single-member constituencies abroad)",
+  "certified": "2024-12-23, Constitutional Council (Acórdão 24/CC/2024)",
+  "national": [
+   {
+    "party": "FRELIMO",
+    "short": "FRELIMO",
+    "pct": 71.43
+   },
+   {
+    "party": "Optimist Party for the Development of Mozambique (PODEMOS)",
+    "short": "PODEMOS",
+    "pct": 12.94
+   },
+   {
+    "party": "RENAMO",
+    "short": "RENAMO",
+    "pct": 8.11
+   },
+   {
+    "party": "Democratic Movement of Mozambique (MDM)",
+    "short": "MDM",
+    "pct": 3.5
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 4.02
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Mozambican_general_election",
+   "https://pt.wikipedia.org/wiki/Eleições_gerais_em_Moçambique_em_2024"
+  ],
+  "notes": "National shares taken from the infobox of the English Wikipedia article (CC-validated results: FRELIMO 171, PODEMOS 43, RENAMO 28, MDM 8 seats). Vote totals NOT used: the article's party vote table is the preliminary CNE count and does not reconcile with these shares, so no certified vote counts were recorded. Regional (province) results not found; regions left empty. Doubtful: verify the four shares against the CC Acórdão 50/2024 or 24/CC/2024 before use. The Constitutional Council PDF is scanned and could not be read."
+ },
+ "presidential": {
+  "name": "2024 Mozambican presidential election",
+  "date": "2024-10-09",
+  "round": "single round",
+  "certified": "2024-12-23, Constitutional Council (Acórdão 24/CC/2024)",
+  "national": [
+   {
+    "party": "FRELIMO",
+    "short": "FRELIMO",
+    "candidate": "Daniel Chapo",
+    "pct": 65.17,
+    "votes": 4416306
+   },
+   {
+    "party": "Optimist Party for the Development of Mozambique (PODEMOS)",
+    "short": "PODEMOS",
+    "candidate": "Venâncio Mondlane",
+    "pct": 24.19,
+    "votes": 1639333
+   },
+   {
+    "party": "RENAMO",
+    "short": "RENAMO",
+    "candidate": "Ossufo Momade",
+    "pct": 6.62,
+    "votes": 448738
+   },
+   {
+    "party": "Democratic Movement of Mozambique (MDM)",
+    "short": "MDM",
+    "candidate": "Lutero Simango",
+    "pct": 4.02,
+    "votes": 272736
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Mozambican_general_election",
+   "https://pt.wikipedia.org/wiki/Eleições_gerais_em_Moçambique_em_2024"
+  ],
+  "notes": "Vote counts from the English Wikipedia article's presidential table, citing the Constitutional Council proclamation. Chapo 65.17% matches the certified share reported in the Portuguese article. Percentages recomputed from valid votes (4 candidates, total 6,777,113). Province-level presidential results not found; regions left empty. Candidate-only entries use the party as name: all four are party-backed, so no candidate-as-party substitution was needed."
+ },
+ "presidential_reason": ""
+}

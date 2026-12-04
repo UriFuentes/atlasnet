@@ -1,0 +1,56 @@
+{
+ "iso3": "KNA",
+ "country": "Saint Kitts and Nevis",
+ "legislative": {
+  "name": "2022 Saint Kitts and Nevis general election",
+  "date": "2022-08-05",
+  "body": "National Assembly",
+  "vote": "first-past-the-post constituency votes (11 elected seats), summed across constituencies by party",
+  "certified": null,
+  "national": [
+   {
+    "party": "Saint Kitts and Nevis Labour Party",
+    "short": "SKNLP",
+    "pct": 45.86,
+    "votes": 13438
+   },
+   {
+    "party": "People's Labour Party (Saint Kitts and Nevis)",
+    "short": "PLP",
+    "pct": 17.19,
+    "votes": 5036
+   },
+   {
+    "party": "People's Action Movement",
+    "short": "PAM",
+    "pct": 16.17,
+    "votes": 4737
+   },
+   {
+    "party": "Concerned Citizens' Movement",
+    "short": "CCM",
+    "pct": 11.85,
+    "votes": 3473
+   },
+   {
+    "party": "Nevis Reformation Party",
+    "short": "NRP",
+    "pct": 8.93,
+    "votes": 2616
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.26,
+    "votes": 75
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Saint_Kitts_and_Nevis_general_election"
+  ],
+  "notes": "Party vote totals from the Wikipedia results table (SKN Times source); valid votes 29300 (invalid 179, electorate 50,973, turnout 57.98 percent). Others = Moral Restoration Movement 67 + Unity Labour Party 5 + Independents 3. Results by island/constituency counts are not in the sources (the article only has a constituency map), so regions is {} and Nevis (KNA-1) and Saint Kitts (KNA-2) are left out. Certification date not found in the sources. The article lists the 2022 election as the latest; no later national election was found. Seats: 11 elected; 4 appointed or ex-officio members are not part of the vote."
+ },
+ "presidential": null,
+ "presidential_reason": "no direct election: the Prime Minister is head of government chosen by the National Assembly; the head of state is the monarch, represented by an appointed Governor-General"
+}

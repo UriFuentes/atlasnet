@@ -1,0 +1,1059 @@
+{
+ "iso3": "IRQ",
+ "country": "Iraq",
+ "legislative": {
+  "name": "2025 Iraqi parliamentary election",
+  "date": "2025-11-11",
+  "body": "Council of Representatives",
+  "vote": "open-list votes (party and candidate-list votes as published by IHEC)",
+  "certified": "2025-12-14, Federal Supreme Court of Iraq (ratified; IHEC final results announced 2025-11-17)",
+  "national": [
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 17.1,
+    "votes": 1919852
+   },
+   {
+    "party": "Reconstruction and Development Coalition",
+    "short": "Reconstruction",
+    "pct": 11.74,
+    "votes": 1318687
+   },
+   {
+    "party": "Kurdistan Democratic Party",
+    "short": "KDP",
+    "pct": 9.81,
+    "votes": 1101357
+   },
+   {
+    "party": "Progress Party (Taqaddum)",
+    "short": "Progress",
+    "pct": 8.37,
+    "votes": 939810
+   },
+   {
+    "party": "State of Law Coalition",
+    "short": "State of Law",
+    "pct": 6.49,
+    "votes": 728446
+   },
+   {
+    "party": "Al-Sadiqoun Bloc",
+    "short": "Al-Sadiqoun",
+    "pct": 6.12,
+    "votes": 686902
+   },
+   {
+    "party": "Badr Organization",
+    "short": "Badr",
+    "pct": 4.96,
+    "votes": 556850
+   },
+   {
+    "party": "Patriotic Union of Kurdistan",
+    "short": "PUK",
+    "pct": 4.89,
+    "votes": 548928
+   },
+   {
+    "party": "Alliance of Nation State Forces",
+    "short": "Nation State Forces",
+    "pct": 4.57,
+    "votes": 513715
+   },
+   {
+    "party": "Azem Alliance",
+    "short": "Azem",
+    "pct": 4.31,
+    "votes": 483737
+   },
+   {
+    "party": "National Sovereignty Alliance",
+    "short": "National Sovereignty",
+    "pct": 2.82,
+    "votes": 316415
+   },
+   {
+    "party": "Iraqi Fundamental Coalition",
+    "short": "Fundamental",
+    "pct": 2.59,
+    "votes": 291128
+   },
+   {
+    "party": "Rights Movement",
+    "short": "Rights Movement",
+    "pct": 2.06,
+    "votes": 231013
+   },
+   {
+    "party": "National Determination Alliance",
+    "short": "National Determination",
+    "pct": 2.02,
+    "votes": 226469
+   },
+   {
+    "party": "Good News, Iraq",
+    "short": "Good News",
+    "pct": 1.88,
+    "votes": 211276
+   },
+   {
+    "party": "Ishraqat Kanoon",
+    "short": "Ishraqat Kanoon",
+    "pct": 1.78,
+    "votes": 199335
+   },
+   {
+    "party": "Services Alliance",
+    "short": "Services Alliance",
+    "pct": 1.7,
+    "votes": 190707
+   },
+   {
+    "party": "Tasmim Alliance",
+    "short": "Tasmim",
+    "pct": 1.55,
+    "votes": 173761
+   },
+   {
+    "party": "Kurdistan Islamic Union",
+    "short": "KIU",
+    "pct": 1.49,
+    "votes": 166954
+   },
+   {
+    "party": "National Stance Movement",
+    "short": "National Stance",
+    "pct": 1.4,
+    "votes": 156995
+   },
+   {
+    "party": "New Generation Movement",
+    "short": "New Generation",
+    "pct": 1.24,
+    "votes": 139247
+   },
+   {
+    "party": "Al-Anbar Is Our Identity Alliance",
+    "short": "Anbar Identity",
+    "pct": 1.14,
+    "votes": 128325
+   }
+  ],
+  "regions": {
+   "IQ-AN": {
+    "total": 668811,
+    "results": [
+     {
+      "short": "Progress",
+      "pct": 33.64,
+      "votes": 212838
+     },
+     {
+      "short": "Others",
+      "pct": 24.39,
+      "votes": 154313
+     },
+     {
+      "short": "Anbar Identity",
+      "pct": 20.28,
+      "votes": 128325
+     },
+     {
+      "short": "Azem",
+      "pct": 12.4,
+      "votes": 78446
+     },
+     {
+      "short": "National Sovereignty",
+      "pct": 6.45,
+      "votes": 40820
+     },
+     {
+      "short": "National Determination",
+      "pct": 2.85,
+      "votes": 18013
+     }
+    ]
+   },
+   "IQ-BB": {
+    "total": 538701,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 17.0,
+      "votes": 94334
+     },
+     {
+      "short": "Reconstruction",
+      "pct": 16.47,
+      "votes": 91424
+     },
+     {
+      "short": "Al-Sadiqoun",
+      "pct": 14.34,
+      "votes": 79566
+     },
+     {
+      "short": "State of Law",
+      "pct": 12.36,
+      "votes": 68584
+     },
+     {
+      "short": "Ishraqat Kanoon",
+      "pct": 10.12,
+      "votes": 56174
+     },
+     {
+      "short": "Nation State Forces",
+      "pct": 9.36,
+      "votes": 51916
+     },
+     {
+      "short": "Services Alliance",
+      "pct": 6.95,
+      "votes": 38547
+     },
+     {
+      "short": "Badr",
+      "pct": 4.54,
+      "votes": 25192
+     },
+     {
+      "short": "Good News",
+      "pct": 3.56,
+      "votes": 19738
+     },
+     {
+      "short": "Rights Movement",
+      "pct": 2.96,
+      "votes": 16416
+     },
+     {
+      "short": "Fundamental",
+      "pct": 2.35,
+      "votes": 13043
+     }
+    ]
+   },
+   "IQ-BG": {
+    "total": 2024499,
+    "results": [
+     {
+      "short": "Reconstruction",
+      "pct": 20.72,
+      "votes": 411300
+     },
+     {
+      "short": "Progress",
+      "pct": 13.98,
+      "votes": 277416
+     },
+     {
+      "short": "State of Law",
+      "pct": 11.5,
+      "votes": 228300
+     },
+     {
+      "short": "Nation State Forces",
+      "pct": 7.0,
+      "votes": 138904
+     },
+     {
+      "short": "Al-Sadiqoun",
+      "pct": 6.46,
+      "votes": 128249
+     },
+     {
+      "short": "Azem",
+      "pct": 6.46,
+      "votes": 128122
+     },
+     {
+      "short": "Badr",
+      "pct": 5.88,
+      "votes": 116704
+     },
+     {
+      "short": "Others",
+      "pct": 5.58,
+      "votes": 110716
+     },
+     {
+      "short": "National Sovereignty",
+      "pct": 5.54,
+      "votes": 110037
+     },
+     {
+      "short": "Fundamental",
+      "pct": 5.25,
+      "votes": 104164
+     },
+     {
+      "short": "Rights Movement",
+      "pct": 3.92,
+      "votes": 77763
+     },
+     {
+      "short": "National Determination",
+      "pct": 2.68,
+      "votes": 53143
+     },
+     {
+      "short": "Good News",
+      "pct": 1.95,
+      "votes": 38762
+     },
+     {
+      "short": "Services Alliance",
+      "pct": 1.91,
+      "votes": 37933
+     },
+     {
+      "short": "Ishraqat Kanoon",
+      "pct": 1.17,
+      "votes": 23288
+     }
+    ]
+   },
+   "IQ-BA": {
+    "total": 798233,
+    "results": [
+     {
+      "short": "Tasmim",
+      "pct": 21.84,
+      "votes": 173761
+     },
+     {
+      "short": "Al-Sadiqoun",
+      "pct": 19.02,
+      "votes": 151274
+     },
+     {
+      "short": "Reconstruction",
+      "pct": 15.85,
+      "votes": 126077
+     },
+     {
+      "short": "State of Law",
+      "pct": 8.73,
+      "votes": 69445
+     },
+     {
+      "short": "Nation State Forces",
+      "pct": 6.87,
+      "votes": 54652
+     },
+     {
+      "short": "Rights Movement",
+      "pct": 6.23,
+      "votes": 49545
+     },
+     {
+      "short": "Badr",
+      "pct": 5.95,
+      "votes": 47327
+     },
+     {
+      "short": "Good News",
+      "pct": 5.6,
+      "votes": 44584
+     },
+     {
+      "short": "Others",
+      "pct": 4.52,
+      "votes": 35961
+     },
+     {
+      "short": "Fundamental",
+      "pct": 3.99,
+      "votes": 31718
+     },
+     {
+      "short": "Services Alliance",
+      "pct": 1.4,
+      "votes": 11158
+     }
+    ]
+   },
+   "IQ-DQ": {
+    "total": 513087,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 20.62,
+      "votes": 109717
+     },
+     {
+      "short": "Reconstruction",
+      "pct": 15.2,
+      "votes": 80892
+     },
+     {
+      "short": "State of Law",
+      "pct": 14.01,
+      "votes": 74563
+     },
+     {
+      "short": "Al-Sadiqoun",
+      "pct": 11.59,
+      "votes": 61696
+     },
+     {
+      "short": "Nation State Forces",
+      "pct": 8.76,
+      "votes": 46607
+     },
+     {
+      "short": "Badr",
+      "pct": 8.35,
+      "votes": 44421
+     },
+     {
+      "short": "Services Alliance",
+      "pct": 5.86,
+      "votes": 31171
+     },
+     {
+      "short": "Good News",
+      "pct": 4.36,
+      "votes": 23214
+     },
+     {
+      "short": "Ishraqat Kanoon",
+      "pct": 4.23,
+      "votes": 22521
+     },
+     {
+      "short": "Rights Movement",
+      "pct": 3.98,
+      "votes": 21184
+     },
+     {
+      "short": "Fundamental",
+      "pct": 3.04,
+      "votes": 16171
+     }
+    ]
+   },
+   "IQ-DI": {
+    "total": 565557,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 19.29,
+      "votes": 108464
+     },
+     {
+      "short": "Badr",
+      "pct": 18.73,
+      "votes": 105346
+     },
+     {
+      "short": "Progress",
+      "pct": 18.08,
+      "votes": 101691
+     },
+     {
+      "short": "National Sovereignty",
+      "pct": 13.78,
+      "votes": 77496
+     },
+     {
+      "short": "Al-Sadiqoun",
+      "pct": 9.85,
+      "votes": 55409
+     },
+     {
+      "short": "Azem",
+      "pct": 9.77,
+      "votes": 54939
+     },
+     {
+      "short": "PUK",
+      "pct": 5.18,
+      "votes": 29103
+     },
+     {
+      "short": "Nation State Forces",
+      "pct": 3.69,
+      "votes": 20749
+     },
+     {
+      "short": "Ishraqat Kanoon",
+      "pct": 1.35,
+      "votes": 7613
+     },
+     {
+      "short": "New Generation",
+      "pct": 0.28,
+      "votes": 1559
+     }
+    ]
+   },
+   "IQ-DA": {
+    "total": 590277,
+    "results": [
+     {
+      "short": "KDP",
+      "pct": 72.07,
+      "votes": 413890
+     },
+     {
+      "short": "KIU",
+      "pct": 12.71,
+      "votes": 72986
+     },
+     {
+      "short": "Others",
+      "pct": 9.06,
+      "votes": 52008
+     },
+     {
+      "short": "National Stance",
+      "pct": 3.19,
+      "votes": 18322
+     },
+     {
+      "short": "New Generation",
+      "pct": 2.56,
+      "votes": 14674
+     },
+     {
+      "short": "PUK",
+      "pct": 0.42,
+      "votes": 2426
+     }
+    ]
+   },
+   "IQ-AR": {
+    "total": 683989,
+    "results": [
+     {
+      "short": "KDP",
+      "pct": 55.57,
+      "votes": 369724
+     },
+     {
+      "short": "PUK",
+      "pct": 14.64,
+      "votes": 97411
+     },
+     {
+      "short": "Others",
+      "pct": 10.12,
+      "votes": 67312
+     },
+     {
+      "short": "National Stance",
+      "pct": 9.51,
+      "votes": 63298
+     },
+     {
+      "short": "New Generation",
+      "pct": 5.85,
+      "votes": 38921
+     },
+     {
+      "short": "KIU",
+      "pct": 4.31,
+      "votes": 28656
+     }
+    ]
+   },
+   "IQ-KA": {
+    "total": 298692,
+    "results": [
+     {
+      "short": "Reconstruction",
+      "pct": 25.89,
+      "votes": 78388
+     },
+     {
+      "short": "State of Law",
+      "pct": 19.59,
+      "votes": 59314
+     },
+     {
+      "short": "Ishraqat Kanoon",
+      "pct": 14.14,
+      "votes": 42814
+     },
+     {
+      "short": "Fundamental",
+      "pct": 9.15,
+      "votes": 27715
+     },
+     {
+      "short": "Al-Sadiqoun",
+      "pct": 8.86,
+      "votes": 26816
+     },
+     {
+      "short": "Nation State Forces",
+      "pct": 7.35,
+      "votes": 22262
+     },
+     {
+      "short": "Badr",
+      "pct": 6.7,
+      "votes": 20299
+     },
+     {
+      "short": "Others",
+      "pct": 3.65,
+      "votes": 11042
+     },
+     {
+      "short": "Good News",
+      "pct": 3.06,
+      "votes": 9270
+     },
+     {
+      "short": "Rights Movement",
+      "pct": 1.61,
+      "votes": 4887
+     }
+    ]
+   },
+   "IQ-TS": {
+    "total": 592283,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 31.75,
+      "votes": 200674
+     },
+     {
+      "short": "PUK",
+      "pct": 28.3,
+      "votes": 178845
+     },
+     {
+      "short": "Progress",
+      "pct": 16.94,
+      "votes": 107037
+     },
+     {
+      "short": "KDP",
+      "pct": 9.4,
+      "votes": 59374
+     },
+     {
+      "short": "Azem",
+      "pct": 7.34,
+      "votes": 46412
+     },
+     {
+      "short": "National Determination",
+      "pct": 4.32,
+      "votes": 27279
+     },
+     {
+      "short": "New Generation",
+      "pct": 1.95,
+      "votes": 12332
+     }
+    ]
+   },
+   "IQ-MA": {
+    "total": 241489,
+    "results": [
+     {
+      "short": "Reconstruction",
+      "pct": 28.01,
+      "votes": 67122
+     },
+     {
+      "short": "Badr",
+      "pct": 17.12,
+      "votes": 41029
+     },
+     {
+      "short": "State of Law",
+      "pct": 14.48,
+      "votes": 34706
+     },
+     {
+      "short": "Al-Sadiqoun",
+      "pct": 14.43,
+      "votes": 34590
+     },
+     {
+      "short": "Nation State Forces",
+      "pct": 13.24,
+      "votes": 31744
+     },
+     {
+      "short": "Rights Movement",
+      "pct": 5.42,
+      "votes": 12993
+     },
+     {
+      "short": "Others",
+      "pct": 5.17,
+      "votes": 12401
+     },
+     {
+      "short": "Good News",
+      "pct": 2.12,
+      "votes": 5084
+     }
+    ]
+   },
+   "IQ-MU": {
+    "total": 241572,
+    "results": [
+     {
+      "short": "Reconstruction",
+      "pct": 23.04,
+      "votes": 57411
+     },
+     {
+      "short": "State of Law",
+      "pct": 16.62,
+      "votes": 41408
+     },
+     {
+      "short": "Al-Sadiqoun",
+      "pct": 14.93,
+      "votes": 37183
+     },
+     {
+      "short": "Nation State Forces",
+      "pct": 13.94,
+      "votes": 34740
+     },
+     {
+      "short": "Fundamental",
+      "pct": 13.17,
+      "votes": 32817
+     },
+     {
+      "short": "Badr",
+      "pct": 5.67,
+      "votes": 14123
+     },
+     {
+      "short": "Good News",
+      "pct": 5.1,
+      "votes": 12702
+     },
+     {
+      "short": "Rights Movement",
+      "pct": 4.33,
+      "votes": 10784
+     },
+     {
+      "short": "Services Alliance",
+      "pct": 3.2,
+      "votes": 7961
+     }
+    ]
+   },
+   "IQ-NA": {
+    "total": 342485,
+    "results": [
+     {
+      "short": "Reconstruction",
+      "pct": 16.25,
+      "votes": 56464
+     },
+     {
+      "short": "Nation State Forces",
+      "pct": 13.02,
+      "votes": 45224
+     },
+     {
+      "short": "State of Law",
+      "pct": 11.85,
+      "votes": 41173
+     },
+     {
+      "short": "Al-Sadiqoun",
+      "pct": 11.61,
+      "votes": 40338
+     },
+     {
+      "short": "Services Alliance",
+      "pct": 9.5,
+      "votes": 33000
+     },
+     {
+      "short": "Good News",
+      "pct": 9.41,
+      "votes": 32706
+     },
+     {
+      "short": "Fundamental",
+      "pct": 7.96,
+      "votes": 27657
+     },
+     {
+      "short": "Ishraqat Kanoon",
+      "pct": 7.15,
+      "votes": 24823
+     },
+     {
+      "short": "Others",
+      "pct": 6.16,
+      "votes": 21391
+     },
+     {
+      "short": "Badr",
+      "pct": 3.77,
+      "votes": 13103
+     },
+     {
+      "short": "Rights Movement",
+      "pct": 3.32,
+      "votes": 11538
+     }
+    ]
+   },
+   "IQ-NI": {
+    "total": 1308021,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 36.61,
+      "votes": 478804
+     },
+     {
+      "short": "KDP",
+      "pct": 14.49,
+      "votes": 189535
+     },
+     {
+      "short": "Progress",
+      "pct": 12.08,
+      "votes": 157958
+     },
+     {
+      "short": "Reconstruction",
+      "pct": 11.23,
+      "votes": 146859
+     },
+     {
+      "short": "Azem",
+      "pct": 7.73,
+      "votes": 101035
+     },
+     {
+      "short": "National Determination",
+      "pct": 6.63,
+      "votes": 86656
+     },
+     {
+      "short": "Badr",
+      "pct": 5.89,
+      "votes": 77046
+     },
+     {
+      "short": "National Sovereignty",
+      "pct": 4.94,
+      "votes": 64545
+     },
+     {
+      "short": "Fundamental",
+      "pct": 0.27,
+      "votes": 3472
+     },
+     {
+      "short": "New Generation",
+      "pct": 0.15,
+      "votes": 1980
+     }
+    ]
+   },
+   "IQ-QA": {
+    "total": 327703,
+    "results": [
+     {
+      "short": "Reconstruction",
+      "pct": 20.79,
+      "votes": 70953
+     },
+     {
+      "short": "State of Law",
+      "pct": 15.4,
+      "votes": 52568
+     },
+     {
+      "short": "Badr",
+      "pct": 10.28,
+      "votes": 35073
+     },
+     {
+      "short": "Al-Sadiqoun",
+      "pct": 10.11,
+      "votes": 34490
+     },
+     {
+      "short": "Nation State Forces",
+      "pct": 9.12,
+      "votes": 31123
+     },
+     {
+      "short": "Services Alliance",
+      "pct": 9.06,
+      "votes": 30937
+     },
+     {
+      "short": "Ishraqat Kanoon",
+      "pct": 6.48,
+      "votes": 22102
+     },
+     {
+      "short": "Good News",
+      "pct": 5.74,
+      "votes": 19585
+     },
+     {
+      "short": "Fundamental",
+      "pct": 5.43,
+      "votes": 18519
+     },
+     {
+      "short": "Rights Movement",
+      "pct": 3.99,
+      "votes": 13616
+     },
+     {
+      "short": "Others",
+      "pct": 3.61,
+      "votes": 12332
+     }
+    ]
+   },
+   "IQ-SD": {
+    "total": 573497,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 44.48,
+      "votes": 242851
+     },
+     {
+      "short": "Progress",
+      "pct": 15.18,
+      "votes": 82870
+     },
+     {
+      "short": "Reconstruction",
+      "pct": 14.75,
+      "votes": 80528
+     },
+     {
+      "short": "Azem",
+      "pct": 13.7,
+      "votes": 74783
+     },
+     {
+      "short": "National Determination",
+      "pct": 7.58,
+      "votes": 41378
+     },
+     {
+      "short": "National Sovereignty",
+      "pct": 4.31,
+      "votes": 23517
+     }
+    ]
+   },
+   "IQ-SU": {
+    "total": 604645,
+    "results": [
+     {
+      "short": "PUK",
+      "pct": 42.13,
+      "votes": 241143
+     },
+     {
+      "short": "National Stance",
+      "pct": 13.17,
+      "votes": 75375
+     },
+     {
+      "short": "New Generation",
+      "pct": 12.19,
+      "votes": 69781
+     },
+     {
+      "short": "KDP",
+      "pct": 12.03,
+      "votes": 68834
+     },
+     {
+      "short": "KIU",
+      "pct": 11.41,
+      "votes": 65312
+     },
+     {
+      "short": "Others",
+      "pct": 9.08,
+      "votes": 51969
+     }
+    ]
+   },
+   "IQ-WA": {
+    "total": 353620,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 39.96,
+      "votes": 155563
+     },
+     {
+      "short": "State of Law",
+      "pct": 15.0,
+      "votes": 58385
+     },
+     {
+      "short": "Reconstruction",
+      "pct": 13.17,
+      "votes": 51269
+     },
+     {
+      "short": "Al-Sadiqoun",
+      "pct": 9.58,
+      "votes": 37291
+     },
+     {
+      "short": "Nation State Forces",
+      "pct": 9.2,
+      "votes": 35794
+     },
+     {
+      "short": "Badr",
+      "pct": 4.42,
+      "votes": 17187
+     },
+     {
+      "short": "Fundamental",
+      "pct": 4.07,
+      "votes": 15852
+     },
+     {
+      "short": "Rights Movement",
+      "pct": 3.16,
+      "votes": 12287
+     },
+     {
+      "short": "Good News",
+      "pct": 1.45,
+      "votes": 5631
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election",
+   "https://apnews.com/article/iraq-elections-result-ratified-supreme-court-d3eb69b48df6580e66a5f77f1f88a7ba"
+  ],
+  "notes": "Results from the 2025 article: national table (75 lists/groups, 329 seats) and 18 'Results by governorate' tables, which match the job's 18 governorate ids one for one. Vote shares are computed on the sum of the table rows, not on the published valid-vote figure, because the row sums differ slightly from the published valid totals (nationally 11,229,909 vs 11,267,161; Babylon, Baghdad, Kirkuk and others also differ). Minority-quota candidate rows and independents are grouped under Others. Parties not itemised nationally (below 1%) appear as Others in every governorate. Seats are not stored; the published total is 329 seats."
+ },
+ "presidential": null,
+ "presidential_reason": "President is elected by the Council of Representatives (indirect election), not by direct popular vote"
+}

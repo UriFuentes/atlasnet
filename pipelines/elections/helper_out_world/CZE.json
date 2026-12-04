@@ -1,0 +1,899 @@
+{
+ "iso3": "CZE",
+ "country": "Czechia",
+ "legislative": {
+  "name": "2025 Czech legislative election",
+  "date": "2025-10-03",
+  "body": "Chamber of Deputies",
+  "vote": "party-list vote (proportional, nationwide 5% threshold for parties, 8% coalitions); regions = the 14 kraje",
+  "certified": "2025-10-05, Czech Statistical Office (results at 100% of precincts, published on volby.cz; no separate certification date found)",
+  "national": [
+   {
+    "party": "ANO 2011",
+    "short": "ANO",
+    "pct": 34.52,
+    "votes": 1940507
+   },
+   {
+    "party": "Spolu (ODS, KDU-ČSL, TOP 09)",
+    "short": "Spolu",
+    "pct": 23.36,
+    "votes": 1313346
+   },
+   {
+    "party": "Mayors and Independents (STAN)",
+    "short": "STAN",
+    "pct": 11.23,
+    "votes": 631512
+   },
+   {
+    "party": "Czech Pirate Party",
+    "short": "Pirates",
+    "pct": 8.97,
+    "votes": 504537
+   },
+   {
+    "party": "Freedom and Direct Democracy (SPD)",
+    "short": "SPD",
+    "pct": 7.78,
+    "votes": 437611
+   },
+   {
+    "party": "Motorists for Themselves",
+    "short": "Motorists",
+    "pct": 6.77,
+    "votes": 380601
+   },
+   {
+    "party": "Stačilo!",
+    "short": "Stačilo!",
+    "pct": 4.31,
+    "votes": 242031
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.05,
+    "votes": 171572
+   }
+  ],
+  "regions": {
+   "CZ-PR": {
+    "total": 636042,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 19.8,
+      "votes": 126170
+     },
+     {
+      "short": "Spolu",
+      "pct": 34.0,
+      "votes": 216098
+     },
+     {
+      "short": "STAN",
+      "pct": 13.4,
+      "votes": 85260
+     },
+     {
+      "short": "Pirates",
+      "pct": 16.9,
+      "votes": 107442
+     },
+     {
+      "short": "SPD",
+      "pct": 5.2,
+      "votes": 33292
+     },
+     {
+      "short": "Motorists",
+      "pct": 5.2,
+      "votes": 32791
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 2.7,
+      "votes": 17461
+     },
+     {
+      "short": "Others",
+      "pct": 2.8,
+      "votes": 17528
+     }
+    ]
+   },
+   "CZ-ST": {
+    "total": 754016,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 31.1,
+      "votes": 234681
+     },
+     {
+      "short": "Spolu",
+      "pct": 24.3,
+      "votes": 183391
+     },
+     {
+      "short": "STAN",
+      "pct": 13.7,
+      "votes": 103451
+     },
+     {
+      "short": "Pirates",
+      "pct": 9.1,
+      "votes": 68571
+     },
+     {
+      "short": "SPD",
+      "pct": 7.1,
+      "votes": 53242
+     },
+     {
+      "short": "Motorists",
+      "pct": 7.8,
+      "votes": 58574
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 3.6,
+      "votes": 27385
+     },
+     {
+      "short": "Others",
+      "pct": 3.3,
+      "votes": 24721
+     }
+    ]
+   },
+   "CZ-JC": {
+    "total": 348347,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 34.9,
+      "votes": 121501
+     },
+     {
+      "short": "Spolu",
+      "pct": 23.6,
+      "votes": 82278
+     },
+     {
+      "short": "STAN",
+      "pct": 10.8,
+      "votes": 37512
+     },
+     {
+      "short": "Pirates",
+      "pct": 7.6,
+      "votes": 26467
+     },
+     {
+      "short": "SPD",
+      "pct": 7.9,
+      "votes": 27650
+     },
+     {
+      "short": "Motorists",
+      "pct": 7.0,
+      "votes": 24535
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 4.8,
+      "votes": 16717
+     },
+     {
+      "short": "Others",
+      "pct": 3.4,
+      "votes": 11687
+     }
+    ]
+   },
+   "CZ-PL": {
+    "total": 302986,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 37.3,
+      "votes": 113063
+     },
+     {
+      "short": "Spolu",
+      "pct": 21.0,
+      "votes": 63598
+     },
+     {
+      "short": "STAN",
+      "pct": 10.6,
+      "votes": 32179
+     },
+     {
+      "short": "Pirates",
+      "pct": 7.8,
+      "votes": 23582
+     },
+     {
+      "short": "SPD",
+      "pct": 8.9,
+      "votes": 26908
+     },
+     {
+      "short": "Motorists",
+      "pct": 7.2,
+      "votes": 21701
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 4.3,
+      "votes": 12932
+     },
+     {
+      "short": "Others",
+      "pct": 3.0,
+      "votes": 9023
+     }
+    ]
+   },
+   "CZ-KA": {
+    "total": 135439,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 42.5,
+      "votes": 57555
+     },
+     {
+      "short": "Spolu",
+      "pct": 15.4,
+      "votes": 20871
+     },
+     {
+      "short": "STAN",
+      "pct": 10.9,
+      "votes": 14828
+     },
+     {
+      "short": "Pirates",
+      "pct": 6.5,
+      "votes": 8801
+     },
+     {
+      "short": "SPD",
+      "pct": 10.2,
+      "votes": 13837
+     },
+     {
+      "short": "Motorists",
+      "pct": 7.3,
+      "votes": 9868
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 4.1,
+      "votes": 5548
+     },
+     {
+      "short": "Others",
+      "pct": 3.1,
+      "votes": 4131
+     }
+    ]
+   },
+   "CZ-US": {
+    "total": 387602,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 44.9,
+      "votes": 173864
+     },
+     {
+      "short": "Spolu",
+      "pct": 15.4,
+      "votes": 59706
+     },
+     {
+      "short": "STAN",
+      "pct": 9.6,
+      "votes": 37252
+     },
+     {
+      "short": "Pirates",
+      "pct": 7.0,
+      "votes": 27012
+     },
+     {
+      "short": "SPD",
+      "pct": 9.1,
+      "votes": 35408
+     },
+     {
+      "short": "Motorists",
+      "pct": 6.8,
+      "votes": 26324
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 4.3,
+      "votes": 16748
+     },
+     {
+      "short": "Others",
+      "pct": 2.9,
+      "votes": 11288
+     }
+    ]
+   },
+   "CZ-LI": {
+    "total": 230132,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 34.4,
+      "votes": 79181
+     },
+     {
+      "short": "Spolu",
+      "pct": 18.1,
+      "votes": 41567
+     },
+     {
+      "short": "STAN",
+      "pct": 16.3,
+      "votes": 37609
+     },
+     {
+      "short": "Pirates",
+      "pct": 8.2,
+      "votes": 18891
+     },
+     {
+      "short": "SPD",
+      "pct": 8.7,
+      "votes": 19914
+     },
+     {
+      "short": "Motorists",
+      "pct": 7.4,
+      "votes": 16933
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 4.2,
+      "votes": 9620
+     },
+     {
+      "short": "Others",
+      "pct": 2.8,
+      "votes": 6417
+     }
+    ]
+   },
+   "CZ-KR": {
+    "total": 301924,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 33.6,
+      "votes": 101557
+     },
+     {
+      "short": "Spolu",
+      "pct": 23.6,
+      "votes": 71268
+     },
+     {
+      "short": "STAN",
+      "pct": 12.2,
+      "votes": 36872
+     },
+     {
+      "short": "Pirates",
+      "pct": 8.1,
+      "votes": 24333
+     },
+     {
+      "short": "SPD",
+      "pct": 7.8,
+      "votes": 23404
+     },
+     {
+      "short": "Motorists",
+      "pct": 7.6,
+      "votes": 22981
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 4.2,
+      "votes": 12724
+     },
+     {
+      "short": "Others",
+      "pct": 2.9,
+      "votes": 8785
+     }
+    ]
+   },
+   "CZ-PA": {
+    "total": 285378,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 34.6,
+      "votes": 98797
+     },
+     {
+      "short": "Spolu",
+      "pct": 23.6,
+      "votes": 67422
+     },
+     {
+      "short": "STAN",
+      "pct": 11.1,
+      "votes": 31535
+     },
+     {
+      "short": "Pirates",
+      "pct": 7.7,
+      "votes": 22015
+     },
+     {
+      "short": "SPD",
+      "pct": 7.7,
+      "votes": 21938
+     },
+     {
+      "short": "Motorists",
+      "pct": 7.8,
+      "votes": 22155
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 4.5,
+      "votes": 12885
+     },
+     {
+      "short": "Others",
+      "pct": 3.0,
+      "votes": 8631
+     }
+    ]
+   },
+   "CZ-VY": {
+    "total": 287922,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 36.1,
+      "votes": 103972
+     },
+     {
+      "short": "Spolu",
+      "pct": 23.3,
+      "votes": 67037
+     },
+     {
+      "short": "STAN",
+      "pct": 11.8,
+      "votes": 33976
+     },
+     {
+      "short": "Pirates",
+      "pct": 7.1,
+      "votes": 20373
+     },
+     {
+      "short": "SPD",
+      "pct": 7.3,
+      "votes": 21099
+     },
+     {
+      "short": "Motorists",
+      "pct": 6.8,
+      "votes": 19588
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 4.7,
+      "votes": 13537
+     },
+     {
+      "short": "Others",
+      "pct": 2.9,
+      "votes": 8340
+     }
+    ]
+   },
+   "CZ-JM": {
+    "total": 667622,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 32.3,
+      "votes": 215596
+     },
+     {
+      "short": "Spolu",
+      "pct": 27.2,
+      "votes": 181892
+     },
+     {
+      "short": "STAN",
+      "pct": 9.6,
+      "votes": 64307
+     },
+     {
+      "short": "Pirates",
+      "pct": 9.5,
+      "votes": 63119
+     },
+     {
+      "short": "SPD",
+      "pct": 7.5,
+      "votes": 50344
+     },
+     {
+      "short": "Motorists",
+      "pct": 6.1,
+      "votes": 40952
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 4.4,
+      "votes": 29513
+     },
+     {
+      "short": "Others",
+      "pct": 3.3,
+      "votes": 21899
+     }
+    ]
+   },
+   "CZ-OL": {
+    "total": 340059,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 38.7,
+      "votes": 131683
+     },
+     {
+      "short": "Spolu",
+      "pct": 20.1,
+      "votes": 68520
+     },
+     {
+      "short": "STAN",
+      "pct": 9.4,
+      "votes": 31830
+     },
+     {
+      "short": "Pirates",
+      "pct": 7.3,
+      "votes": 24942
+     },
+     {
+      "short": "SPD",
+      "pct": 9.4,
+      "votes": 32084
+     },
+     {
+      "short": "Motorists",
+      "pct": 6.6,
+      "votes": 22586
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 5.2,
+      "votes": 17575
+     },
+     {
+      "short": "Others",
+      "pct": 3.2,
+      "votes": 10839
+     }
+    ]
+   },
+   "CZ-ZL": {
+    "total": 317779,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 34.9,
+      "votes": 110814
+     },
+     {
+      "short": "Spolu",
+      "pct": 24.2,
+      "votes": 77049
+     },
+     {
+      "short": "STAN",
+      "pct": 10.2,
+      "votes": 32444
+     },
+     {
+      "short": "Pirates",
+      "pct": 7.5,
+      "votes": 23967
+     },
+     {
+      "short": "SPD",
+      "pct": 8.7,
+      "votes": 27784
+     },
+     {
+      "short": "Motorists",
+      "pct": 6.7,
+      "votes": 21352
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 4.7,
+      "votes": 14789
+     },
+     {
+      "short": "Others",
+      "pct": 3.0,
+      "votes": 9580
+     }
+    ]
+   },
+   "CZ-MO": {
+    "total": 626469,
+    "results": [
+     {
+      "short": "ANO",
+      "pct": 43.4,
+      "votes": 272073
+     },
+     {
+      "short": "Spolu",
+      "pct": 18.0,
+      "votes": 112649
+     },
+     {
+      "short": "STAN",
+      "pct": 8.4,
+      "votes": 52457
+     },
+     {
+      "short": "Pirates",
+      "pct": 7.2,
+      "votes": 45022
+     },
+     {
+      "short": "SPD",
+      "pct": 8.1,
+      "votes": 50707
+     },
+     {
+      "short": "Motorists",
+      "pct": 6.4,
+      "votes": 40261
+     },
+     {
+      "short": "Stačilo!",
+      "pct": 5.5,
+      "votes": 34597
+     },
+     {
+      "short": "Others",
+      "pct": 3.0,
+      "votes": 18703
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.volby.cz/app/ps2025/cs/vysledky",
+   "https://www.volby.cz/appdata/ps2025/vysled/celkem.json",
+   "https://www.volby.cz/appdata/ps2025/vysled/kraj/1.json (kraje 1-14 at the same path)",
+   "https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election"
+  ],
+  "notes": "Party-list votes from the official volby.cz results (JSON behind the 2025 results page), summed by kraj; percentages of valid votes. Regional totals are the valid-vote totals per kraj as published there. Parties under 1% nationally are grouped as Others (nationally and within each region, where only shares matching the national shorts are shown). Coalition SPOLU is shown as one list (ODS, KDU-ČSL, TOP 09) and STAN as its own list. Certification date is not stated on the site; the 2025 results were 100% processed on 5 Oct 2025."
+ },
+ "presidential": {
+  "name": "2023 Czech presidential election",
+  "date": "2023-01-27",
+  "round": "second round (final round; first round 2023-01-13/14)",
+  "certified": "2023-01-28, Czech Statistical Office (results published on volby.cz; no separate certification date found)",
+  "national": [
+   {
+    "party": "Independent (Petr Pavel)",
+    "short": "Pavel",
+    "candidate": "Petr Pavel",
+    "pct": 58.33,
+    "votes": 3359151
+   },
+   {
+    "party": "ANO",
+    "short": "Babiš",
+    "candidate": "Andrej Babiš",
+    "pct": 41.67,
+    "votes": 2400046
+   }
+  ],
+  "regions": {
+   "CZ-PR": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 76.37
+     },
+     {
+      "short": "Babiš",
+      "pct": 23.63
+     }
+    ]
+   },
+   "CZ-ST": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 63.34
+     },
+     {
+      "short": "Babiš",
+      "pct": 36.66
+     }
+    ]
+   },
+   "CZ-JC": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 58.58
+     },
+     {
+      "short": "Babiš",
+      "pct": 41.42
+     }
+    ]
+   },
+   "CZ-PL": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 55.71
+     },
+     {
+      "short": "Babiš",
+      "pct": 44.29
+     }
+    ]
+   },
+   "CZ-KA": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 49.01
+     },
+     {
+      "short": "Babiš",
+      "pct": 50.99
+     }
+    ]
+   },
+   "CZ-US": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 45.53
+     },
+     {
+      "short": "Babiš",
+      "pct": 54.47
+     }
+    ]
+   },
+   "CZ-LI": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 58.81
+     },
+     {
+      "short": "Babiš",
+      "pct": 41.19
+     }
+    ]
+   },
+   "CZ-KR": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 60.21
+     },
+     {
+      "short": "Babiš",
+      "pct": 39.79
+     }
+    ]
+   },
+   "CZ-PA": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 58.09
+     },
+     {
+      "short": "Babiš",
+      "pct": 41.91
+     }
+    ]
+   },
+   "CZ-VY": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 57.39
+     },
+     {
+      "short": "Babiš",
+      "pct": 42.61
+     }
+    ]
+   },
+   "CZ-JM": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 58.99
+     },
+     {
+      "short": "Babiš",
+      "pct": 41.01
+     }
+    ]
+   },
+   "CZ-OL": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 51.79
+     },
+     {
+      "short": "Babiš",
+      "pct": 48.21
+     }
+    ]
+   },
+   "CZ-ZL": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 56.54
+     },
+     {
+      "short": "Babiš",
+      "pct": 43.46
+     }
+    ]
+   },
+   "CZ-MO": {
+    "results": [
+     {
+      "short": "Pavel",
+      "pct": 46.93
+     },
+     {
+      "short": "Babiš",
+      "pct": 53.07
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.volby.cz/pls/prez2023/pe2?xjazyk=CZ&xkolo=2",
+   "https://www.volby.cz/pls/prez2023/pe3?xjazyk=CZ",
+   "https://en.wikipedia.org/wiki/2023_Czech_presidential_election"
+  ],
+  "notes": "National second-round votes from the volby.cz presidential results page (valid votes 5,759,197; percentages computed from votes). Regional second-round shares are those in the Wikipedia \"Results by region\" table (second round), not recomputed from volby.cz raw votes; regional vote counts are left out. Pavel stood without a party (nominated by citizens); the party field shows that. Babiš was nominated by ANO. Only the two runoff candidates are listed. Party shares shown are candidate shares of valid votes."
+ },
+ "presidential_reason": ""
+}

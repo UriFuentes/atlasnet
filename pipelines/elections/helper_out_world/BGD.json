@@ -1,0 +1,173 @@
+{
+ "iso3": "BGD",
+ "country": "Bangladesh",
+ "legislative": {
+  "name": "2026 Bangladeshi general election",
+  "date": "2026-02-12",
+  "body": "Jatiya Sangsad",
+  "vote": "first-past-the-post constituency votes, summed",
+  "certified": "2026-02-13, Election Commission (gazette list of elected members, per Wikipedia external link)",
+  "national": [
+   {
+    "party": "Bangladesh Nationalist Party",
+    "short": "BNP",
+    "pct": 49.97,
+    "votes": 37468994
+   },
+   {
+    "party": "Bangladesh Jamaat-e-Islami",
+    "short": "Jamaat",
+    "pct": 31.77,
+    "votes": 23825259
+   },
+   {
+    "party": "National Citizen Party",
+    "short": "NCP",
+    "pct": 3.05,
+    "votes": 2286795
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 15.21
+   }
+  ],
+  "regions": {
+   "BD-F": {
+    "results": [
+     {
+      "short": "BNP",
+      "pct": 41.95
+     },
+     {
+      "short": "Jamaat",
+      "pct": 39.78
+     },
+     {
+      "short": "NCP",
+      "pct": 6.44
+     },
+     {
+      "short": "Others",
+      "pct": 11.84
+     }
+    ]
+   },
+   "BD-E": {
+    "results": [
+     {
+      "short": "BNP",
+      "pct": 53.88
+     },
+     {
+      "short": "Jamaat",
+      "pct": 39.71
+     },
+     {
+      "short": "NCP",
+      "pct": 0.92
+     },
+     {
+      "short": "Others",
+      "pct": 5.49
+     }
+    ]
+   },
+   "BD-D": {
+    "results": [
+     {
+      "short": "BNP",
+      "pct": 43.55
+     },
+     {
+      "short": "Jamaat",
+      "pct": 48.26
+     },
+     {
+      "short": "Others",
+      "pct": 8.2
+     }
+    ]
+   },
+   "BD-A": {
+    "results": [
+     {
+      "short": "BNP",
+      "pct": 47.64
+     },
+     {
+      "short": "Jamaat",
+      "pct": 23.46
+     },
+     {
+      "short": "Others",
+      "pct": 28.89
+     }
+    ]
+   },
+   "BD-C": {
+    "results": [
+     {
+      "short": "BNP",
+      "pct": 51.41
+     },
+     {
+      "short": "Jamaat",
+      "pct": 22.38
+     },
+     {
+      "short": "NCP",
+      "pct": 5.75
+     },
+     {
+      "short": "Others",
+      "pct": 20.47
+     }
+    ]
+   },
+   "BD-G": {
+    "results": [
+     {
+      "short": "BNP",
+      "pct": 59.54
+     },
+     {
+      "short": "Jamaat",
+      "pct": 22.62
+     },
+     {
+      "short": "Others",
+      "pct": 17.84
+     }
+    ]
+   },
+   "BD-B": {
+    "results": [
+     {
+      "short": "BNP",
+      "pct": 51.88
+     },
+     {
+      "short": "Jamaat",
+      "pct": 28.01
+     },
+     {
+      "short": "NCP",
+      "pct": 3.79
+     },
+     {
+      "short": "Others",
+      "pct": 16.32
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Bangladeshi_general_election",
+   "https://www.tbsnews.net/bangladesh-election-2026/bnp-leads-nationally-jamaat-dominates-khulna-division-1361866"
+  ],
+  "notes": "National: BNP, Jamaat and NCP figures from the Wikipedia infobox (votes and % of valid votes); Others = remainder of the published shares (no total vote count was found in the sources). Regions: division vote-share table (TBS, cited on Wikipedia), which gives shares only, so no region votes. That table's national total (BNP 49.63, Jamaat 31.97, NCP 3.07) differs slightly from the infobox. Mymensingh division (created 2015) is not in the job's region list and is left out. Seats were 209 BNP+ / 68 Jamaat / 6 NCP from the gazette; 297 of 300 seats were published at that date (Sherpur-3 postponed to 9 April 2026; Bogra-6 by-election held the same day), so the seat total may have changed since. NCP had no figure in Khulna, Sylhet and Barishal."
+ },
+ "presidential": null,
+ "presidential_reason": "President is elected by the Jatiya Sangsad (parliament), not by direct popular vote."
+}

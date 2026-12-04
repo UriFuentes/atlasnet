@@ -1,0 +1,46 @@
+{
+ "iso3": "TTO",
+ "country": "Trinidad and Tobago",
+ "legislative": {
+  "name": "2020 Trinidad and Tobago general election",
+  "date": "2020-08-10",
+  "body": "House of Representatives",
+  "vote": "first-past-the-post constituency votes, summed",
+  "certified": "2020-08-18, Elections and Boundaries Commission (recount results published; formal certification date not found)",
+  "national": [
+   {
+    "party": "People's National Movement",
+    "short": "PNM",
+    "pct": 49.0,
+    "votes": 322180
+   },
+   {
+    "party": "United National Congress",
+    "short": "UNC",
+    "pct": 47.1,
+    "votes": 309654
+   },
+   {
+    "party": "Progressive Democratic Patriots",
+    "short": "PDP",
+    "pct": 1.6,
+    "votes": 10368
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.2,
+    "votes": 14690
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2020_Trinidad_and_Tobago_general_election",
+   "https://www.ebctt.com/wp-content/uploads/Report-of-the-Elections-Boundaries-Commission-on-the-Parliamentary-Elections-held-on-Monday-10th-August-2020.pdf",
+   "https://newsday.co.tt/2020/08/18/ebc-recounts-show-minor-changes/"
+  ],
+  "notes": "Used the 10 August 2020 election, not the 28 April 2025 election: the Wikipedia results table for 2025 cites the EBC 'Detailed Preliminary Results' PDF and recount press releases, and no certified or final EBC report was found, so the 2025 election is not yet confirmed as certified. Re-check when EBC publishes final 2025 results. Shares are of valid votes (656,892 counted; 1,785 invalid). Others = all parties below 1% nationally. Regions: left empty. The 41 constituencies do not nest within the 16 regions and no official constituency-to-region mapping was found."
+ },
+ "presidential": null,
+ "presidential_reason": "President elected by an electoral college of parliament, not by direct popular vote"
+}

@@ -1,0 +1,265 @@
+{
+ "iso3": "PYF",
+ "country": "French Polynesia",
+ "legislative": {
+  "name": "2023 French Polynesian legislative election",
+  "date": "2023-04-16",
+  "body": "Assembly of French Polynesia (territorial assembly, the territory's only legislature)",
+  "vote": "list vote, first round (all lists), summed across the 8 sections; 2-round majority-bonus list system",
+  "certified": "2023-04-17, Haut-commissariat de la République en Polynésie française (final first-round results)",
+  "national": [
+   {
+    "party": "Tāvini Huiraʻatira",
+    "short": "Tavini",
+    "pct": 34.9,
+    "votes": 43401
+   },
+   {
+    "party": "Tāpura Huiraʻatira",
+    "short": "Tapura",
+    "pct": 30.46,
+    "votes": 37880
+   },
+   {
+    "party": "A here ia Porinetia",
+    "short": "A here ia",
+    "pct": 14.53,
+    "votes": 18067
+   },
+   {
+    "party": "ʻĀmuitahiraʻa o te Nūnaʻa Māʻohi",
+    "short": "Amuitahiraa",
+    "pct": 11.88,
+    "votes": 14773
+   },
+   {
+    "party": "Ia Ora te Nuna'a",
+    "short": "Ia Ora",
+    "pct": 4.36,
+    "votes": 5423
+   },
+   {
+    "party": "Hau Māʻohi",
+    "short": "Hau Maohi",
+    "pct": 1.98,
+    "votes": 2458
+   },
+   {
+    "party": "Heiura-Les Verts",
+    "short": "Heiura",
+    "pct": 1.91,
+    "votes": 2373
+   }
+  ],
+  "regions": {
+   "PYF-1": {
+    "total": 10124,
+    "results": [
+     {
+      "short": "Tavini",
+      "pct": 29.31,
+      "votes": 2967
+     },
+     {
+      "short": "Tapura",
+      "pct": 36.98,
+      "votes": 3744
+     },
+     {
+      "short": "A here ia",
+      "pct": 19.09,
+      "votes": 1933
+     },
+     {
+      "short": "Amuitahiraa",
+      "pct": 8.01,
+      "votes": 811
+     },
+     {
+      "short": "Ia Ora",
+      "pct": 1.52,
+      "votes": 154
+     },
+     {
+      "short": "Hau Maohi",
+      "pct": 3.69,
+      "votes": 374
+     },
+     {
+      "short": "Heiura",
+      "pct": 1.39,
+      "votes": 141
+     }
+    ]
+   },
+   "PYF-2": {
+    "total": 85318,
+    "results": [
+     {
+      "short": "Tavini",
+      "pct": 36.82,
+      "votes": 31418
+     },
+     {
+      "short": "Tapura",
+      "pct": 26.19,
+      "votes": 22341
+     },
+     {
+      "short": "A here ia",
+      "pct": 15.38,
+      "votes": 13125
+     },
+     {
+      "short": "Amuitahiraa",
+      "pct": 12.4,
+      "votes": 10581
+     },
+     {
+      "short": "Ia Ora",
+      "pct": 5.21,
+      "votes": 4442
+     },
+     {
+      "short": "Hau Maohi",
+      "pct": 1.83,
+      "votes": 1564
+     },
+     {
+      "short": "Heiura",
+      "pct": 2.16,
+      "votes": 1847
+     }
+    ]
+   },
+   "PYF-3": {
+    "total": 18991,
+    "results": [
+     {
+      "short": "Tavini",
+      "pct": 35.29,
+      "votes": 6702
+     },
+     {
+      "short": "Tapura",
+      "pct": 36.4,
+      "votes": 6913
+     },
+     {
+      "short": "A here ia",
+      "pct": 9.03,
+      "votes": 1714
+     },
+     {
+      "short": "Amuitahiraa",
+      "pct": 12.39,
+      "votes": 2353
+     },
+     {
+      "short": "Ia Ora",
+      "pct": 3.49,
+      "votes": 662
+     },
+     {
+      "short": "Hau Maohi",
+      "pct": 2.09,
+      "votes": 396
+     },
+     {
+      "short": "Heiura",
+      "pct": 1.32,
+      "votes": 251
+     }
+    ]
+   },
+   "PYF-4": {
+    "total": 4151,
+    "results": [
+     {
+      "short": "Tavini",
+      "pct": 27.66,
+      "votes": 1148
+     },
+     {
+      "short": "Tapura",
+      "pct": 46.49,
+      "votes": 1930
+     },
+     {
+      "short": "A here ia",
+      "pct": 7.81,
+      "votes": 324
+     },
+     {
+      "short": "Amuitahiraa",
+      "pct": 13.06,
+      "votes": 542
+     },
+     {
+      "short": "Ia Ora",
+      "pct": 1.71,
+      "votes": 71
+     },
+     {
+      "short": "Hau Maohi",
+      "pct": 1.83,
+      "votes": 76
+     },
+     {
+      "short": "Heiura",
+      "pct": 1.45,
+      "votes": 60
+     }
+    ]
+   },
+   "PYF-5": {
+    "total": 5791,
+    "results": [
+     {
+      "short": "Tavini",
+      "pct": 20.13,
+      "votes": 1166
+     },
+     {
+      "short": "Tapura",
+      "pct": 50.98,
+      "votes": 2952
+     },
+     {
+      "short": "A here ia",
+      "pct": 16.77,
+      "votes": 971
+     },
+     {
+      "short": "Amuitahiraa",
+      "pct": 8.39,
+      "votes": 486
+     },
+     {
+      "short": "Ia Ora",
+      "pct": 1.62,
+      "votes": 94
+     },
+     {
+      "short": "Hau Maohi",
+      "pct": 0.83,
+      "votes": 48
+     },
+     {
+      "short": "Heiura",
+      "pct": 1.28,
+      "votes": 74
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.polynesie-francaise.pref.gouv.fr/Actions-de-l-Etat/Elections/APF/2023/Resultats-de-l-election/Resultats-definitifs-du-1er-tour-des-elections-des-representants-a-l-Assemblee-de-la-Polynesie-francaise",
+   "https://www.polynesie-francaise.pref.gouv.fr/contenu/telechargement/50520/321793/file/T1%20R%C3%A9sultats%20d%C3%A9finitifs%20de%20l%27%C3%A9lection%20des%20repr%C3%A9sentants%20%C3%A0%20l%27Assembl%C3%A9e%20de%20la%20Polyn%C3%A9sie%20fran%C3%A7aise.xlsx",
+   "https://en.wikipedia.org/wiki/2023_French_Polynesian_legislative_election"
+  ],
+  "notes": "Legislature is the territorial Assembly of French Polynesia (57 seats), used as the territory's legislative election. National and regional figures are the official final FIRST-ROUND results (17 Apr 2023), all lists, summed from the Haut-commissariat XLSX of polling-station results (sections mapped to the job's regions: Tuamotu-Gambier = Section des Tuamotu Ouest + Section des Tuamotu Est et Gambier; Windward = 1st-3rd Sections des Iles du Vent; Leeward = Section des Iles Sous-le-Vent; Austral; Marquesas). Sum of region totals equals the national total of 124,375 valid votes. Second round (30 Apr 2023) lists still standing: Tavini 64,551, Tapura 56,118, A here ia Porinetia 24,989 (Wikipedia, citing the Haut-commissariat); not used in these tables. Seats were decided after round 2 (Tavini 38 of 57). The job's Leeward alias 'Iles du Vent' is a typo for Iles Sous-le-Vent; Leeward was matched to Sous-le-Vent. Region figures are votes by section and include Moorea-Maiao, Taiarapu, Punaauia, etc. as part of the Iles du Vent sections."
+ },
+ "presidential": null,
+ "presidential_reason": "No direct election: the President of French Polynesia is elected by the Assembly of French Polynesia (Moetai Brotherson elected by the Assembly 38 votes to 19 in May 2023; Wikipedia)"
+}

@@ -1,0 +1,453 @@
+{
+ "iso3": "VUT",
+ "country": "Vanuatu",
+ "legislative": {
+  "name": "2025 Vanuatuan general election",
+  "date": "2025-01-16",
+  "body": "Parliament of Vanuatu",
+  "vote": "Candidate votes summed by party across 18 constituencies (8 single-member FPTP, 10 multi-member SNTV); regions = provinces, built by adding constituencies",
+  "certified": "2025-01-29, Vanuatu Electoral Office (Official Gazette No. 8)",
+  "national": [
+   {
+    "party": "Union of Moderate Parties",
+    "short": "UMP",
+    "pct": 15.51,
+    "votes": 22663
+   },
+   {
+    "party": "Vanua'aku Pati",
+    "short": "VP",
+    "pct": 14.7,
+    "votes": 21473
+   },
+   {
+    "party": "Reunification Movement for Change",
+    "short": "RMC",
+    "pct": 11.72,
+    "votes": 17119
+   },
+   {
+    "party": "Leaders Party of Vanuatu",
+    "short": "LPV",
+    "pct": 11.07,
+    "votes": 16183
+   },
+   {
+    "party": "Independents",
+    "short": "Ind.",
+    "pct": 9.2,
+    "votes": 13445
+   },
+   {
+    "party": "Land and Justice Party",
+    "short": "LJP",
+    "pct": 6.61,
+    "votes": 9666
+   },
+   {
+    "party": "Iauko Group",
+    "short": "Iauko",
+    "pct": 6.42,
+    "votes": 9383
+   },
+   {
+    "party": "Rural Development Party",
+    "short": "RDP",
+    "pct": 5.52,
+    "votes": 8069
+   },
+   {
+    "party": "National United Party",
+    "short": "NUP",
+    "pct": 2.45,
+    "votes": 3578
+   },
+   {
+    "party": "Laverwo Party",
+    "short": "Laverwo",
+    "pct": 2.39,
+    "votes": 3499
+   },
+   {
+    "party": "Nagriamel",
+    "short": "Nagriamel",
+    "pct": 2.12,
+    "votes": 3102
+   },
+   {
+    "party": "Green Confederation",
+    "short": "Green",
+    "pct": 1.78,
+    "votes": 2606
+   },
+   {
+    "party": "Traditional Governance Party",
+    "short": "TGP",
+    "pct": 1.62,
+    "votes": 2373
+   },
+   {
+    "party": "Vanuatu Progressive Development Party",
+    "short": "VPDP",
+    "pct": 1.56,
+    "votes": 2281
+   },
+   {
+    "party": "Vanuatu National Development Party",
+    "short": "VNDP",
+    "pct": 1.27,
+    "votes": 1849
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 6.05,
+    "votes": 8834
+   }
+  ],
+  "regions": {
+   "VU-TAE": {
+    "total": 23512,
+    "results": [
+     {
+      "short": "UMP",
+      "pct": 26.1,
+      "votes": 6137
+     },
+     {
+      "short": "VP",
+      "pct": 26.05,
+      "votes": 6126
+     },
+     {
+      "short": "LPV",
+      "pct": 21.13,
+      "votes": 4967
+     },
+     {
+      "short": "Iauko",
+      "pct": 7.18,
+      "votes": 1687
+     },
+     {
+      "short": "RMC",
+      "pct": 6.55,
+      "votes": 1540
+     },
+     {
+      "short": "LJP",
+      "pct": 5.46,
+      "votes": 1283
+     },
+     {
+      "short": "Ind.",
+      "pct": 4.61,
+      "votes": 1085
+     },
+     {
+      "short": "Others",
+      "pct": 2.92,
+      "votes": 687
+     }
+    ]
+   },
+   "VU-SEE": {
+    "total": 47021,
+    "results": [
+     {
+      "short": "UMP",
+      "pct": 23.29,
+      "votes": 10951
+     },
+     {
+      "short": "RMC",
+      "pct": 10.78,
+      "votes": 5067
+     },
+     {
+      "short": "Ind.",
+      "pct": 10.09,
+      "votes": 4744
+     },
+     {
+      "short": "VP",
+      "pct": 9.88,
+      "votes": 4644
+     },
+     {
+      "short": "LPV",
+      "pct": 8.48,
+      "votes": 3988
+     },
+     {
+      "short": "LJP",
+      "pct": 6.86,
+      "votes": 3226
+     },
+     {
+      "short": "Green",
+      "pct": 4.99,
+      "votes": 2345
+     },
+     {
+      "short": "VPDP",
+      "pct": 4.62,
+      "votes": 2173
+     },
+     {
+      "short": "TGP",
+      "pct": 4.25,
+      "votes": 1999
+     },
+     {
+      "short": "Iauko",
+      "pct": 3.59,
+      "votes": 1689
+     },
+     {
+      "short": "Laverwo",
+      "pct": 3.26,
+      "votes": 1531
+     },
+     {
+      "short": "NUP",
+      "pct": 2.05,
+      "votes": 965
+     },
+     {
+      "short": "Others",
+      "pct": 7.87,
+      "votes": 3699
+     }
+    ]
+   },
+   "VU-MAP": {
+    "total": 20538,
+    "results": [
+     {
+      "short": "RMC",
+      "pct": 14.98,
+      "votes": 3076
+     },
+     {
+      "short": "Ind.",
+      "pct": 13.99,
+      "votes": 2873
+     },
+     {
+      "short": "VP",
+      "pct": 13.32,
+      "votes": 2736
+     },
+     {
+      "short": "RDP",
+      "pct": 12.97,
+      "votes": 2663
+     },
+     {
+      "short": "LJP",
+      "pct": 11.48,
+      "votes": 2358
+     },
+     {
+      "short": "UMP",
+      "pct": 8.03,
+      "votes": 1650
+     },
+     {
+      "short": "LPV",
+      "pct": 6.74,
+      "votes": 1385
+     },
+     {
+      "short": "NUP",
+      "pct": 3.71,
+      "votes": 762
+     },
+     {
+      "short": "VNDP",
+      "pct": 2.45,
+      "votes": 504
+     },
+     {
+      "short": "TGP",
+      "pct": 1.82,
+      "votes": 374
+     },
+     {
+      "short": "Green",
+      "pct": 1.27,
+      "votes": 261
+     },
+     {
+      "short": "Others",
+      "pct": 9.23,
+      "votes": 1896
+     }
+    ]
+   },
+   "VU-SAM": {
+    "total": 33537,
+    "results": [
+     {
+      "short": "VP",
+      "pct": 16.76,
+      "votes": 5620
+     },
+     {
+      "short": "RMC",
+      "pct": 13.85,
+      "votes": 4644
+     },
+     {
+      "short": "Iauko",
+      "pct": 11.88,
+      "votes": 3985
+     },
+     {
+      "short": "Ind.",
+      "pct": 11.85,
+      "votes": 3973
+     },
+     {
+      "short": "LPV",
+      "pct": 11.55,
+      "votes": 3872
+     },
+     {
+      "short": "UMP",
+      "pct": 11.42,
+      "votes": 3831
+     },
+     {
+      "short": "Nagriamel",
+      "pct": 9.25,
+      "votes": 3102
+     },
+     {
+      "short": "LJP",
+      "pct": 4.65,
+      "votes": 1560
+     },
+     {
+      "short": "RDP",
+      "pct": 2.62,
+      "votes": 878
+     },
+     {
+      "short": "Laverwo",
+      "pct": 2.11,
+      "votes": 708
+     },
+     {
+      "short": "Others",
+      "pct": 4.07,
+      "votes": 1364
+     }
+    ]
+   },
+   "VU-PAM": {
+    "total": 16064,
+    "results": [
+     {
+      "short": "RDP",
+      "pct": 21.53,
+      "votes": 3459
+     },
+     {
+      "short": "RMC",
+      "pct": 13.52,
+      "votes": 2172
+     },
+     {
+      "short": "Iauko",
+      "pct": 11.67,
+      "votes": 1875
+     },
+     {
+      "short": "NUP",
+      "pct": 10.13,
+      "votes": 1628
+     },
+     {
+      "short": "VP",
+      "pct": 7.15,
+      "votes": 1149
+     },
+     {
+      "short": "Laverwo",
+      "pct": 6.57,
+      "votes": 1056
+     },
+     {
+      "short": "LPV",
+      "pct": 5.45,
+      "votes": 875
+     },
+     {
+      "short": "Ind.",
+      "pct": 4.79,
+      "votes": 770
+     },
+     {
+      "short": "LJP",
+      "pct": 3.37,
+      "votes": 542
+     },
+     {
+      "short": "Others",
+      "pct": 15.8,
+      "votes": 2538
+     }
+    ]
+   },
+   "VU-TOB": {
+    "total": 5451,
+    "results": [
+     {
+      "short": "VP",
+      "pct": 21.98,
+      "votes": 1198
+     },
+     {
+      "short": "LPV",
+      "pct": 20.11,
+      "votes": 1096
+     },
+     {
+      "short": "VNDP",
+      "pct": 16.75,
+      "votes": 913
+     },
+     {
+      "short": "LJP",
+      "pct": 12.79,
+      "votes": 697
+     },
+     {
+      "short": "RDP",
+      "pct": 11.87,
+      "votes": 647
+     },
+     {
+      "short": "RMC",
+      "pct": 11.37,
+      "votes": 620
+     },
+     {
+      "short": "Others",
+      "pct": 5.14,
+      "votes": 280
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+   "https://electoral.gov.vu/images/PDFs/Official%20Gazette%202025%20Snap%20Election%20Results.pdf"
+  ],
+  "notes": "Official Gazette No. 8 (29 Jan 2025) figures as printed in the Wikipedia article: party totals and the 18 constituency tables. The 18 constituency sums equal the national party totals exactly (146,123 valid votes). Province mapping is by island: Tafea = Tanna + Southern Islands constituency; Shefa = Efate, Port Vila, Epi, Shepherds, Tongoa; Malampa = Ambrym, Malekula, Paama; Sanma = Luganville, Santo, Malo-Aore; Penama = Ambae, Maewo, Pentecost; Torba = Banks, Torres. Island membership taken from the Wikipedia province articles. The 'Southern Islands' constituency is assumed to be the four non-Tanna Tafea islands (Aneityum, Aniwa, Futuna, Erromango); the article gives no island list for it, so treat that one mapping as the least certain. Independent candidates are grouped as 'Independents' (a candidate category, not a party). Parties under 1% nationally, and the Wikipedia party rows below 1%, are grouped as Others. The Official Gazette PDF was downloaded but could not be text-extracted in this environment, so figures are checked against the Wikipedia tables only."
+ },
+ "presidential": null,
+ "presidential_reason": "President elected by an electoral college of MPs and provincial council presidents, not by direct popular vote"
+}

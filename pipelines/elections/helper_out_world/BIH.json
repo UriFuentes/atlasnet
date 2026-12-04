@@ -1,0 +1,211 @@
+{
+ "iso3": "BIH",
+ "country": "Bosnia and Herzegovina",
+ "legislative": {
+  "name": "2026 Bosnian general election (House of Representatives)",
+  "date": "2026-10-04",
+  "body": "House of Representatives",
+  "vote": "proportional list vote; 42 seats elected by entity (Federation and Republika Srpska)",
+  "certified": "2026-11-03, Central Election Commission of BiH (date from a news report, CIK confirmed on the last day of the legal deadline)",
+  "national": [
+   {
+    "party": "Party of Democratic Action",
+    "short": "SDA",
+    "pct": 19.7,
+    "votes": 266930
+   },
+   {
+    "party": "Alliance of Independent Social Democrats",
+    "short": "SNSD",
+    "pct": 17.0,
+    "votes": 229513
+   },
+   {
+    "party": "Social Democratic Party",
+    "short": "SDP",
+    "pct": 9.1,
+    "votes": 122764
+   },
+   {
+    "party": "Croatian Democratic Union",
+    "short": "HDZ BiH",
+    "pct": 8.1,
+    "votes": 110255
+   },
+   {
+    "party": "Safe Srpska Movement",
+    "short": "PSS",
+    "pct": 6.0,
+    "votes": 81851
+   },
+   {
+    "party": "Party for Bosnia and Herzegovina",
+    "short": "SBiH",
+    "pct": 5.5,
+    "votes": 74573
+   },
+   {
+    "party": "Serb Democratic Party",
+    "short": "SDS",
+    "pct": 5.3,
+    "votes": 71489
+   },
+   {
+    "party": "People and Justice–Social Democrats",
+    "short": "NiP-SD",
+    "pct": 4.3,
+    "votes": 58837
+   },
+   {
+    "party": "Democratic Front–Civic Alliance",
+    "short": "DF-GS",
+    "pct": 3.8,
+    "votes": 51088
+   },
+   {
+    "party": "Croatian Five",
+    "short": "C5",
+    "pct": 2.7,
+    "votes": 36637
+   },
+   {
+    "party": "People's European Union–Movement of Democratic Action–Forward!",
+    "short": "NES-PDA-NPD",
+    "pct": 2.5,
+    "votes": 33324
+   },
+   {
+    "party": "Our Party",
+    "short": "NS",
+    "pct": 2.4,
+    "votes": 32310
+   },
+   {
+    "party": "For Justice and Order",
+    "short": "ZPR",
+    "pct": 2.3,
+    "votes": 31582
+   },
+   {
+    "party": "Democratic People's Alliance–People's Party of Srpska",
+    "short": "DNS",
+    "pct": 2.2,
+    "votes": 29416
+   },
+   {
+    "party": "Socialist Party–Democratic Union",
+    "short": "PS-DEMOS",
+    "pct": 1.9,
+    "votes": 25769
+   },
+   {
+    "party": "United Srpska",
+    "short": "US",
+    "pct": 1.8,
+    "votes": 23747
+   },
+   {
+    "party": "Socialist Party of Srpska–Goran Selak",
+    "short": "SPS-GS",
+    "pct": 1.3,
+    "votes": 17441
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 4.1,
+    "votes": 55840
+   }
+  ],
+  "regions": {
+   "BIH-1": {
+    "results": [
+     {
+      "short": "SDA",
+      "pct": 31.38
+     },
+     {
+      "short": "SDP",
+      "pct": 15.3
+     },
+     {
+      "short": "HDZ BiH",
+      "pct": 13.55
+     },
+     {
+      "short": "SBiH",
+      "pct": 8.73
+     },
+     {
+      "short": "NiP-SD",
+      "pct": 6.9
+     },
+     {
+      "short": "DF-GS",
+      "pct": 6.37
+     },
+     {
+      "short": "C5",
+      "pct": 4.57
+     },
+     {
+      "short": "NES-PDA-NPD",
+      "pct": 4.15
+     },
+     {
+      "short": "NS",
+      "pct": 4.03
+     },
+     {
+      "short": "Others",
+      "pct": 5.02
+     }
+    ]
+   },
+   "BIH-2": {
+    "results": [
+     {
+      "short": "SNSD",
+      "pct": 41.03
+     },
+     {
+      "short": "PSS",
+      "pct": 14.85
+     },
+     {
+      "short": "SDS",
+      "pct": 12.97
+     },
+     {
+      "short": "ZPR",
+      "pct": 5.68
+     },
+     {
+      "short": "DNS",
+      "pct": 5.34
+     },
+     {
+      "short": "PS-DEMOS",
+      "pct": 4.67
+     },
+     {
+      "short": "US",
+      "pct": 4.31
+     },
+     {
+      "short": "Others",
+      "pct": 11.15
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Bosnian_general_election",
+   "https://rezultati.izbori.ba/#/",
+   "https://www.novosti.rs/planeta/region/1667580/izbori-bih-republika-srpska-cik"
+  ],
+  "notes": "Regions = the two entities (Federation of BiH = BIH-1, Republika Srpska = BIH-2). Entity shares are the 'Total' rows of the 'By electoral unit' tables, published as percentages only (no entity vote counts), so no votes or totals are given there. 'Others' in each entity = 100 minus the listed parties (the source lists only the main parties). National shares are of the sum of the 25 party vote totals in the source (1,353,366); the source gives no valid-vote total for the House. Certification: the Novosti report is dated 3 Nov 2026 and says CIK confirmed results on the last day of the legal deadline; the exact day is not stated in the sources. The 2026 results are used because they are certified."
+ },
+ "presidential": null,
+ "presidential_reason": "Collective three-member Presidency (Bosniak, Croat and Serb members), each elected directly in a separate race (2026 results exist for all three). There is no single directly elected head of state, so no single election is recorded here; the three races are not merged."
+}

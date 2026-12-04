@@ -1,0 +1,99 @@
+{
+ "iso3": "MUS",
+ "country": "Mauritius",
+ "legislative": {
+  "name": "2024 Mauritian general election",
+  "date": "2024-11-10",
+  "body": "National Assembly",
+  "vote": "first-past-the-post 3-seat block vote in 20 constituencies plus Rodrigues; candidate votes summed nationally by party (each voter may cast up to three votes)",
+  "certified": "",
+  "national": [
+   {
+    "party": "Labour Party",
+    "short": "Labour",
+    "pct": 36.16,
+    "votes": 847353
+   },
+   {
+    "party": "Militant Socialist Movement",
+    "short": "MSM",
+    "pct": 20.74,
+    "votes": 486065
+   },
+   {
+    "party": "Mauritian Militant Movement",
+    "short": "MMM",
+    "pct": 18.88,
+    "votes": 442290
+   },
+   {
+    "party": "New Democrats",
+    "short": "ND",
+    "pct": 3.63,
+    "votes": 84960
+   },
+   {
+    "party": "Parti Mauricien Social Démocrate",
+    "short": "PMSD",
+    "pct": 3.21,
+    "votes": 75243
+   },
+   {
+    "party": "Rezistans ek Alternativ",
+    "short": "ReA",
+    "pct": 2.72,
+    "votes": 63730
+   },
+   {
+    "party": "Reform Party",
+    "short": "Reform",
+    "pct": 2.59,
+    "votes": 60773
+   },
+   {
+    "party": "Linion Moris",
+    "short": "Linion Moris",
+    "pct": 2.4,
+    "votes": 56131
+   },
+   {
+    "party": "Independents",
+    "short": "Independents",
+    "pct": 2.07,
+    "votes": 48431
+   },
+   {
+    "party": "Muvman Liberater",
+    "short": "ML",
+    "pct": 1.53,
+    "votes": 35963
+   },
+   {
+    "party": "Mouvman Bruneau Laurette",
+    "short": "Bruneau Laurette",
+    "pct": 1.47,
+    "votes": 34431
+   },
+   {
+    "party": "Muvman Patriot Morisien",
+    "short": "MPM",
+    "pct": 1.26,
+    "votes": 29631
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.34,
+    "votes": 78244
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Mauritian_general_election",
+   "https://electoral.govmu.org/oec/?page_id=1641"
+  ],
+  "notes": "Certification date not stated in the source. Results were declared by the Office of the Electoral Commissioner in November 2024 (counting 11 Nov 2024); certified field left blank for the owner to fill in. Percentages are of total candidate votes (2,343,245) as in the Wikipedia infobox; valid voter count 787,971. The infobox gives 847,253 for Labour but the results table gives 847,353, which matches the party total, so the table value is used. Regional units are the 20 constituencies plus the Rodrigues constituency, which do not map onto the job's 15 district regions, so regions is empty. Independents (48,431) are shown as their own entry. Best-loser seats are not included here."
+ },
+ "presidential": null,
+ "presidential_reason": "President is elected by the National Assembly, not by direct popular vote"
+}

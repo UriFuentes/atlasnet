@@ -1,0 +1,50 @@
+{
+ "iso3": "IMN",
+ "country": "Isle of Man",
+ "legislative": {
+  "name": "2026 Manx general election",
+  "date": "2026-09-24",
+  "body": "House of Keys",
+  "vote": "Multiple non-transferable vote in 12 two-seat constituencies (two votes per voter); candidate votes summed across constituencies",
+  "certified": null,
+  "national": [
+   {
+    "party": "Independents",
+    "short": "Ind.",
+    "pct": 89.41,
+    "votes": 52455
+   },
+   {
+    "party": "Manx Labour Party",
+    "short": "Labour",
+    "pct": 4.86,
+    "votes": 2849
+   },
+   {
+    "party": "Liberal Vannin Party",
+    "short": "LV",
+    "pct": 2.81,
+    "votes": 1649
+   },
+   {
+    "party": "The Change Movement",
+    "short": "Change",
+    "pct": 2.62,
+    "votes": 1539
+   },
+   {
+    "party": "Transform Isle of Man",
+    "short": "Others",
+    "pct": 0.3,
+    "votes": 177
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Manx_general_election"
+  ],
+  "notes": "National table as on Wikipedia (sourced to Isle of Man Today), percentages of 58,669 candidate votes; they match the infobox (Independents 89.41%). Cross-check: summing the twelve official constituency notices of result in the Wikipedia tables gives 52,534 for independents (including one 'Independent politician' candidate) instead of 52,455, a gap of 79 votes; every other party total matches exactly. The Wikipedia figure is used here; check the notices (elections.gov.im) before publication. Transform Isle of Man (177) grouped as Others. Non-partisan legislature in principle (most candidates are independents), but party labels are published, so the election is included. Certification date not stated; constituency results were declared by Notice of Result. Regions: national-only."
+ },
+ "presidential": null,
+ "presidential_reason": "No direct election: the Chief Minister is nominated by the House of Keys, and the Lieutenant Governor is appointed by the Crown."
+}

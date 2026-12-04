@@ -1,0 +1,93 @@
+{
+ "iso3": "PAK",
+ "country": "Pakistan",
+ "legislative": {
+  "name": "2024 Pakistani general election",
+  "date": "2024-02-08",
+  "body": "National Assembly",
+  "vote": "first-past-the-post constituency votes, summed",
+  "certified": "ECP official NA results (date of final notification not stated in source)",
+  "national": [
+   {
+    "party": "Pakistan Tehreek-e-Insaf (PTI-backed independents)",
+    "short": "PTI-ind",
+    "pct": 31.17,
+    "votes": 18457567
+   },
+   {
+    "party": "Pakistan Muslim League (N)",
+    "short": "PML(N)",
+    "pct": 23.64,
+    "votes": 13999656
+   },
+   {
+    "party": "Pakistan Peoples Party",
+    "short": "PPP",
+    "pct": 13.92,
+    "votes": 8244944
+   },
+   {
+    "party": "Tehreek-e-Labbaik Pakistan",
+    "short": "TLP",
+    "pct": 4.88,
+    "votes": 2888619
+   },
+   {
+    "party": "Jamiat Ulema-e-Islam (F)",
+    "short": "JUI(F)",
+    "pct": 3.65,
+    "votes": 2163160
+   },
+   {
+    "party": "Jamaat-e-Islami Pakistan",
+    "short": "JI",
+    "pct": 2.26,
+    "votes": 1336698
+   },
+   {
+    "party": "Grand Democratic Alliance",
+    "short": "GDA",
+    "pct": 1.99,
+    "votes": 1180866
+   },
+   {
+    "party": "Muttahida Qaumi Movement – Pakistan",
+    "short": "MQM-P",
+    "pct": 1.89,
+    "votes": 1119962
+   },
+   {
+    "party": "Istehkam-e-Pakistan Party",
+    "short": "IPP",
+    "pct": 1.1,
+    "votes": 648827
+   },
+   {
+    "party": "Awami National Party",
+    "short": "ANP",
+    "pct": 1.05,
+    "votes": 622115
+   },
+   {
+    "party": "Independents",
+    "short": "Independents",
+    "pct": 11.08,
+    "votes": 6564486
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.37,
+    "votes": 1994177
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+   "https://www.ecp.gov.pk/general-elections-2024"
+  ],
+  "notes": "National vote totals as tabulated on Wikipedia (ECP figures, constituency votes summed); pct = share of the sum of all listed NA votes. PTI candidates ran as independents, shown as PTI-backed independents. Regions left empty: the sources give province-level SEAT counts and, per constituency, only the winner and runner-up votes, not summable provincial vote totals. Gilgit-Baltistan (PK-GB) and Azad Kashmir (PK-JK) have no National Assembly seats, and F.A.T.A. (PK-TA) was merged into Khyber Pakhtunkhwa in 2018. NA-8 Bajaur and two KP provincial seats were postponed (candidate deaths); reserved seats are not in the vote totals. Certification date is not in the source: verify before relying on 'certified'."
+ },
+ "presidential": null,
+ "presidential_reason": "President is elected by the National and Provincial Assemblies (electoral college), not by direct popular vote; last election 9 March 2024 (Asif Ali Zardari re-elected 411 to 181)."
+}

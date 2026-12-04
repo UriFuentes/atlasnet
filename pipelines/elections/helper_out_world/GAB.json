@@ -1,0 +1,44 @@
+{
+ "iso3": "GAB",
+ "country": "Gabon",
+ "legislative": null,
+ "legislative_reason": "Most recent legislative election (27 Sep / 11 Oct 2025) was finally decided by the Constitutional Court on 31 Oct 2025 (seats only), but no certified national vote totals were found. Wikipedia (en and fr) cites only the provisional CNOCER tables, and the two tables disagree (round-1 valid votes 374,223 vs 370,072; UDB 163,410 vs 173,801). Left as a gap rather than guessing. Previous certified election: 2018 (not collected in this job).",
+ "presidential": {
+  "name": "2025 Gabonese presidential election",
+  "date": "2025-04-12",
+  "body": "President",
+  "round": "first round (decisive; absolute majority reached)",
+  "vote": "single-round, direct popular vote",
+  "certified": "2025-04-25, Constitutional Court of Gabon",
+  "national": [
+   {
+    "party": "Independent (Rally of Builders)",
+    "short": "Oligui Nguema",
+    "candidate": "Brice Clotaire Oligui Nguema",
+    "pct": 94.85,
+    "votes": 588074
+   },
+   {
+    "party": "Ensemble pour le Gabon",
+    "short": "Bilie By Nze",
+    "candidate": "Alain Claude Bilie By Nze",
+    "pct": 3.11,
+    "votes": 19265
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.04,
+    "votes": 12661
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Gabonese_presidential_election",
+   "https://www.alwihdainfo.com/presidentielle-au-gabon-la-cour-constitutionnelle-proclame-les-resultats-definitifs-ce-vendredi-25-avril-a140524/",
+   "https://apnews.com/article/gabon-presidential-election-results-nguema-aef3218ae12bd07b037b722afa9622ca"
+  ],
+  "notes": "National figures are the Constitutional Court final results as shown in the en.wikipedia results table (588,074 / 19,265 / 12,661 other valid votes, 620,000 valid in total; percentages computed from these and match the published 94.85% and 3.11%). Candidates with under 1% (Lapensee Essigone, Gninga Chaning Zenaba, Gombre, Iloko, Ibinga, N'Goma and others) are grouped as Others. Oligui ran as an independent endorsed by the Rally of Builders (UDB). Regions: {} because no provincial breakdown was found in the en/fr Wikipedia articles or in searches of the press; the Constitutional Court procès-verbaux would be the place to look."
+ },
+ "presidential_reason": ""
+}

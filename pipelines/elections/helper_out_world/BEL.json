@@ -1,0 +1,560 @@
+{
+ "iso3": "BEL",
+ "country": "Belgium",
+ "legislative": {
+  "name": "2024 Belgian federal election",
+  "date": "2024-06-09",
+  "body": "Chamber of Representatives",
+  "vote": "list votes (party lists summed across the 11 constituencies)",
+  "certified": "2024-07-10, Chamber of Representatives (constitutive session; official IBZ figures)",
+  "national": [
+   {
+    "party": "New Flemish Alliance",
+    "short": "N-VA",
+    "pct": 16.71,
+    "votes": 1167061
+   },
+   {
+    "party": "Vlaams Belang",
+    "short": "VB",
+    "pct": 13.77,
+    "votes": 961601
+   },
+   {
+    "party": "Reformist Movement",
+    "short": "MR",
+    "pct": 10.26,
+    "votes": 716934
+   },
+   {
+    "party": "Workers' Party of Belgium (PVDA/PTB)",
+    "short": "PVDA-PTB",
+    "pct": 9.86,
+    "votes": 688369
+   },
+   {
+    "party": "Vooruit",
+    "short": "Vooruit",
+    "pct": 8.11,
+    "votes": 566436
+   },
+   {
+    "party": "Socialist Party (PS)",
+    "short": "PS",
+    "pct": 8.04,
+    "votes": 561602
+   },
+   {
+    "party": "Christian Democratic and Flemish",
+    "short": "CD&V",
+    "pct": 7.98,
+    "votes": 557392
+   },
+   {
+    "party": "Les Engagés",
+    "short": "Les Engagés",
+    "pct": 6.77,
+    "votes": 472755
+   },
+   {
+    "party": "Open Flemish Liberals and Democrats",
+    "short": "Open Vld",
+    "pct": 5.45,
+    "votes": 380659
+   },
+   {
+    "party": "Groen",
+    "short": "Groen",
+    "pct": 4.65,
+    "votes": 324608
+   },
+   {
+    "party": "Ecolo",
+    "short": "Ecolo",
+    "pct": 2.93,
+    "votes": 204438
+   },
+   {
+    "party": "DéFI",
+    "short": "DéFI",
+    "pct": 1.2,
+    "votes": 84024
+   },
+   {
+    "party": "Blanco Party",
+    "short": "Blanco",
+    "pct": 1.08,
+    "votes": 75683
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.2,
+    "votes": 223344
+   }
+  ],
+  "regions": {
+   "BE-VAN": {
+    "total": 1191187,
+    "results": [
+     {
+      "short": "N-VA",
+      "pct": 31.0,
+      "votes": 368877
+     },
+     {
+      "short": "VB",
+      "pct": 21.0,
+      "votes": 249826
+     },
+     {
+      "short": "Vooruit",
+      "pct": 10.7,
+      "votes": 127973
+     },
+     {
+      "short": "CD&V",
+      "pct": 10.6,
+      "votes": 125894
+     },
+     {
+      "short": "PVDA-PTB",
+      "pct": 10.5,
+      "votes": 125257
+     },
+     {
+      "short": "Groen",
+      "pct": 7.6,
+      "votes": 90370
+     },
+     {
+      "short": "Open Vld",
+      "pct": 6.0,
+      "votes": 70890
+     },
+     {
+      "short": "Others",
+      "pct": 2.1,
+      "votes": 24879
+     },
+     {
+      "short": "Blanco",
+      "pct": 0.6,
+      "votes": 7221
+     }
+    ]
+   },
+   "BE-VOV": {
+    "total": 1038657,
+    "results": [
+     {
+      "short": "VB",
+      "pct": 22.6,
+      "votes": 234888
+     },
+     {
+      "short": "N-VA",
+      "pct": 22.3,
+      "votes": 231470
+     },
+     {
+      "short": "Vooruit",
+      "pct": 12.3,
+      "votes": 127758
+     },
+     {
+      "short": "CD&V",
+      "pct": 12.1,
+      "votes": 125871
+     },
+     {
+      "short": "Open Vld",
+      "pct": 11.5,
+      "votes": 119200
+     },
+     {
+      "short": "Groen",
+      "pct": 10.0,
+      "votes": 103722
+     },
+     {
+      "short": "PVDA-PTB",
+      "pct": 7.3,
+      "votes": 75942
+     },
+     {
+      "short": "Others",
+      "pct": 1.1,
+      "votes": 11749
+     },
+     {
+      "short": "Blanco",
+      "pct": 0.8,
+      "votes": 8057
+     }
+    ]
+   },
+   "BE-VBR": {
+    "total": 716685,
+    "results": [
+     {
+      "short": "N-VA",
+      "pct": 25.5,
+      "votes": 182883
+     },
+     {
+      "short": "VB",
+      "pct": 16.7,
+      "votes": 119345
+     },
+     {
+      "short": "Vooruit",
+      "pct": 13.7,
+      "votes": 98092
+     },
+     {
+      "short": "CD&V",
+      "pct": 13.0,
+      "votes": 93465
+     },
+     {
+      "short": "Open Vld",
+      "pct": 11.7,
+      "votes": 83744
+     },
+     {
+      "short": "PVDA-PTB",
+      "pct": 8.0,
+      "votes": 57600
+     },
+     {
+      "short": "Groen",
+      "pct": 8.0,
+      "votes": 57395
+     },
+     {
+      "short": "Others",
+      "pct": 2.4,
+      "votes": 17302
+     },
+     {
+      "short": "Blanco",
+      "pct": 1.0,
+      "votes": 6859
+     }
+    ]
+   },
+   "BE-VWV": {
+    "total": 827055,
+    "results": [
+     {
+      "short": "VB",
+      "pct": 24.5,
+      "votes": 202800
+     },
+     {
+      "short": "N-VA",
+      "pct": 23.2,
+      "votes": 192037
+     },
+     {
+      "short": "Vooruit",
+      "pct": 16.6,
+      "votes": 137422
+     },
+     {
+      "short": "CD&V",
+      "pct": 14.7,
+      "votes": 121447
+     },
+     {
+      "short": "Open Vld",
+      "pct": 8.0,
+      "votes": 65840
+     },
+     {
+      "short": "Groen",
+      "pct": 5.5,
+      "votes": 45502
+     },
+     {
+      "short": "PVDA-PTB",
+      "pct": 5.3,
+      "votes": 44129
+     },
+     {
+      "short": "Others",
+      "pct": 1.2,
+      "votes": 9700
+     },
+     {
+      "short": "Blanco",
+      "pct": 1.0,
+      "votes": 8178
+     }
+    ]
+   },
+   "BE-VLI": {
+    "total": 576774,
+    "results": [
+     {
+      "short": "VB",
+      "pct": 24.6,
+      "votes": 141988
+     },
+     {
+      "short": "N-VA",
+      "pct": 23.7,
+      "votes": 136606
+     },
+     {
+      "short": "CD&V",
+      "pct": 15.7,
+      "votes": 90715
+     },
+     {
+      "short": "Vooruit",
+      "pct": 13.0,
+      "votes": 75191
+     },
+     {
+      "short": "PVDA-PTB",
+      "pct": 9.1,
+      "votes": 52303
+     },
+     {
+      "short": "Open Vld",
+      "pct": 7.1,
+      "votes": 40985
+     },
+     {
+      "short": "Groen",
+      "pct": 4.8,
+      "votes": 27619
+     },
+     {
+      "short": "Others",
+      "pct": 1.2,
+      "votes": 6707
+     },
+     {
+      "short": "Blanco",
+      "pct": 0.8,
+      "votes": 4660
+     }
+    ]
+   },
+   "BE-WHT": {
+    "total": 739851,
+    "results": [
+     {
+      "short": "PS",
+      "pct": 28.9,
+      "votes": 213501
+     },
+     {
+      "short": "MR",
+      "pct": 26.1,
+      "votes": 192759
+     },
+     {
+      "short": "Les Engagés",
+      "pct": 15.5,
+      "votes": 114559
+     },
+     {
+      "short": "PVDA-PTB",
+      "pct": 14.0,
+      "votes": 103339
+     },
+     {
+      "short": "Ecolo",
+      "pct": 5.0,
+      "votes": 36750
+     },
+     {
+      "short": "Others",
+      "pct": 4.9,
+      "votes": 36346
+     },
+     {
+      "short": "DéFI",
+      "pct": 2.1,
+      "votes": 15189
+     },
+     {
+      "short": "N-VA",
+      "pct": 1.9,
+      "votes": 14184
+     },
+     {
+      "short": "Blanco",
+      "pct": 1.8,
+      "votes": 13224
+     }
+    ]
+   },
+   "BE-WLG": {
+    "total": 631915,
+    "results": [
+     {
+      "short": "MR",
+      "pct": 28.4,
+      "votes": 179296
+     },
+     {
+      "short": "PS",
+      "pct": 21.8,
+      "votes": 137443
+     },
+     {
+      "short": "Les Engagés",
+      "pct": 16.4,
+      "votes": 103711
+     },
+     {
+      "short": "PVDA-PTB",
+      "pct": 14.4,
+      "votes": 91188
+     },
+     {
+      "short": "Ecolo",
+      "pct": 7.9,
+      "votes": 49936
+     },
+     {
+      "short": "Others",
+      "pct": 5.5,
+      "votes": 35029
+     },
+     {
+      "short": "DéFI",
+      "pct": 2.2,
+      "votes": 13816
+     },
+     {
+      "short": "N-VA",
+      "pct": 1.7,
+      "votes": 10840
+     },
+     {
+      "short": "Blanco",
+      "pct": 1.7,
+      "votes": 10656
+     }
+    ]
+   },
+   "BE-WNA": {
+    "total": 312175,
+    "results": [
+     {
+      "short": "Les Engagés",
+      "pct": 29.1,
+      "votes": 90694
+     },
+     {
+      "short": "MR",
+      "pct": 25.6,
+      "votes": 80042
+     },
+     {
+      "short": "PS",
+      "pct": 16.9,
+      "votes": 52913
+     },
+     {
+      "short": "PVDA-PTB",
+      "pct": 10.1,
+      "votes": 31463
+     },
+     {
+      "short": "Ecolo",
+      "pct": 7.1,
+      "votes": 22014
+     },
+     {
+      "short": "Others",
+      "pct": 5.1,
+      "votes": 16015
+     },
+     {
+      "short": "DéFI",
+      "pct": 2.6,
+      "votes": 8151
+     },
+     {
+      "short": "N-VA",
+      "pct": 1.8,
+      "votes": 5526
+     },
+     {
+      "short": "Blanco",
+      "pct": 1.7,
+      "votes": 5357
+     }
+    ]
+   },
+   "BE-WLX": {
+    "total": 175409,
+    "results": [
+     {
+      "short": "Les Engagés",
+      "pct": 32.1,
+      "votes": 56289
+     },
+     {
+      "short": "MR",
+      "pct": 30.9,
+      "votes": 54196
+     },
+     {
+      "short": "PS",
+      "pct": 16.8,
+      "votes": 29488
+     },
+     {
+      "short": "Ecolo",
+      "pct": 7.7,
+      "votes": 13506
+     },
+     {
+      "short": "Others",
+      "pct": 5.8,
+      "votes": 10188
+     },
+     {
+      "short": "N-VA",
+      "pct": 2.5,
+      "votes": 4413
+     },
+     {
+      "short": "DéFI",
+      "pct": 2.3,
+      "votes": 3975
+     },
+     {
+      "short": "Blanco",
+      "pct": 1.9,
+      "votes": 3354
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=2024_Belgian_federal_election&action=raw",
+   "https://resultatselection.belgium.be/fr/election-results/chambre-des-repr%C3%A9sentants/2024/royaume/251712",
+   "https://en.wikipedia.org/w/index.php?title=Antwerp_(Chamber_of_Representatives_constituency)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=East_Flanders_(Chamber_of_Representatives_constituency)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Flemish_Brabant_(Chamber_of_Representatives_constituency)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=West_Flanders_(Chamber_of_Representatives_constituency)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Limburg_(Chamber_of_Representatives_constituency)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Hainaut_(Chamber_of_Representatives_constituency)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Li%C3%A8ge_(Chamber_of_Representatives_constituency)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Namur_(Chamber_of_Representatives_constituency)&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=Luxembourg_(Chamber_of_Representatives_constituency)&action=raw"
+  ],
+  "notes": "National figures: party list votes from the IBZ results as shown in the 2024 Wikipedia infobox; percentages are of valid list votes (parties under 1% nationally grouped as Others). Regions: the 9 constituencies with a 2024 results table (provinces), the sum of party list votes in each. Brussels (BE-BRU) is omitted: in Brussels several parties ran joint lists (MR-Open Vld, PS-Vooruit, LE-CD&V, Ecolo-Groen) whose votes are not split by party in the source. Walloon Brabant (BE-WBR) is omitted: the English constituency page has no 2024 table and the Dutch page gives only percentages for 2024 in a multi-election table. Parties outside the national list are grouped as Others per region. The certification date is the constitutive session (Wikipedia timetable); the source does not give a separate validation date."
+ },
+ "presidential": null,
+ "presidential_reason": "No direct election of a head of state: Belgium is a constitutional monarchy; the prime minister is chosen through parliament."
+}

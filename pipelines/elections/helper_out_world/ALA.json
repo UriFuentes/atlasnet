@@ -1,0 +1,72 @@
+{
+ "iso3": "ALA",
+ "country": "Åland",
+ "legislative": {
+  "name": "2023 Ålandic legislative election",
+  "date": "2023-10-15",
+  "body": "Lagting (Parliament of Åland)",
+  "vote": "Proportional list vote, d'Hondt seat allocation; Åland is a single constituency, so regional figures are valid votes by municipality",
+  "certified": "2023-10-18, Central Election Board for the Lagting (Centralnämnden för lagtingsval)",
+  "national": [
+   {
+    "party": "Liberals for Åland",
+    "short": "L",
+    "pct": 29.93,
+    "votes": 4204
+   },
+   {
+    "party": "Åland Centre",
+    "short": "C",
+    "pct": 21.24,
+    "votes": 2983
+   },
+   {
+    "party": "Non-aligned Coalition",
+    "short": "ObS",
+    "pct": 15.31,
+    "votes": 2150
+   },
+   {
+    "party": "Åland Social Democrats",
+    "short": "S",
+    "pct": 12.82,
+    "votes": 1801
+   },
+   {
+    "party": "Moderate Coalition for Åland",
+    "short": "M",
+    "pct": 12.54,
+    "votes": 1761
+   },
+   {
+    "party": "Sustainable Initiative",
+    "short": "HI",
+    "pct": 5.13,
+    "votes": 720
+   },
+   {
+    "party": "Future of Åland",
+    "short": "ÅF",
+    "pct": 2.87,
+    "votes": 403
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.16,
+    "votes": 22
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://www.val.ax/nyheter/valresultatet-lagtingsvalet-2023-har-faststallts",
+   "https://www.val.ax/sites/default/files/attachments/article/Meddelande%20om%20valresultat%202023%20PUBL.pdf",
+   "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf",
+   "https://www.valresultat.ax/2023/lagtingsval",
+   "https://en.wikipedia.org/wiki/2023_%C3%85landic_legislative_election"
+  ],
+  "notes": "Certified by the Central Election Board for the Lagting (Centralnämnden för lagtingsval) on 18 Oct 2023 after recount, per the val.ax notice. National figures: official valid-vote counts (14,044), the same as valresultat.ax. Regions = municipalities from ÅSUB Statistik 2023:7, Table 8 (valid votes by municipality and party), which sums exactly to the national totals. Caveats from that table's footnote: Sottunga's advance votes are counted in Föglö, and Geta's in Saltvik; so the Föglö figures include Sottunga's advance votes and the Sottunga figures do not. Percentages are computed by us from the official vote counts (rounded to 2 decimals). Others = independent Jannik Svensson (22 votes). Regions not in this job (Finström, Hammarland, Saltvik, Sund, Geta) are not included. valresultat.ax still labels its 2023 page PRELIMINARY; the certification is from val.ax. Review: the map shapes lack 5 of the 16 municipalities (about 20% of votes), so the map shows national results only."
+ },
+ "presidential": null,
+ "presidential_reason": "No direct election of a head of government: the Lantråd is chosen by the Lagting, and the Governor (landshövding) is appointed by the President of Finland."
+}

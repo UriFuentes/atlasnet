@@ -1,0 +1,35 @@
+{
+ "iso3": "ASM",
+ "country": "American Samoa",
+ "legislative": null,
+ "legislative_reason": "non-partisan legislature: Fono (House of Representatives) candidates run as independents; Wikipedia lists the seats as 'Nonpartisans' (16), Republican (4) and Swains Island delegate (1) for 2024, and the Fono has no party-list vote",
+ "presidential": {
+  "name": "2024 American Samoan gubernatorial election",
+  "date": "2024-11-19",
+  "round": "runoff (first round 2024-11-05)",
+  "certified": null,
+  "national": [
+   {
+    "party": "Pula Nikolao Pula",
+    "short": "Pula",
+    "candidate": "Pula Nikolao Pula",
+    "pct": 59.83,
+    "votes": 5846
+   },
+   {
+    "party": "Lemanu Peleti Mauga",
+    "short": "Mauga",
+    "candidate": "Lemanu Peleti Mauga",
+    "pct": 40.17,
+    "votes": 3925
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_American_Samoan_general_election",
+   "https://www.facebook.com/americansamoaelectionoffice/posts/pfbid02wsJY7GYXv9qwctzMgau4oX1zzzwe8VPNTsemnvxeFdumk9S5LnmPBntfAYqZvvkEl"
+  ],
+  "notes": "Governor elected directly; the final round was the runoff of 19 November 2024 (Pula 5,846 = 59.83 percent, Mauga 3,925 = 40.17 percent, total 9,771). First round 5 November 2024: Pula 4,284 (42.4 percent), Mauga 3,660, Vaitautolu Talia Iaulualo 2,169; no majority so a runoff was held. Candidates are listed by name as they ran as independents (Wikipedia infobox: party 'Independent'; alliances Republican for Pula, Democratic for Mauga). Certified date not found in the sources. Results by district are not in the article (only a results map), so regions is {}. The results figures are from the Election Office official results as cited by Wikipedia."
+ },
+ "presidential_reason": ""
+}

@@ -1,0 +1,62 @@
+{
+ "iso3": "ZMB",
+ "country": "Zambia",
+ "legislative": {
+  "name": "2021 Zambian general election (National Assembly)",
+  "date": "2021-08-12",
+  "body": "National Assembly",
+  "vote": "first-past-the-post constituency votes, summed",
+  "certified": "2021-08-24, Electoral Commission of Zambia (public notice of parliamentary results)",
+  "national": [
+   {
+    "party": "United Party for National Development",
+    "short": "UPND",
+    "candidate": "",
+    "pct": 46.22,
+    "votes": 2230324
+   },
+   {
+    "party": "Patriotic Front (Zambia)",
+    "short": "PF",
+    "candidate": "",
+    "pct": 35.7,
+    "votes": 1722718
+   },
+   {
+    "party": "Socialist Party (Zambia)",
+    "short": "SP",
+    "candidate": "",
+    "pct": 1.27,
+    "votes": 61325
+   },
+   {
+    "party": "Democratic Party (Zambia)",
+    "short": "DP",
+    "candidate": "",
+    "pct": 1.05,
+    "votes": 50886
+   },
+   {
+    "party": "Independent",
+    "short": "IND",
+    "candidate": "",
+    "pct": 14.31,
+    "votes": 690418
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.45,
+    "votes": 69969
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2021_Zambian_general_election",
+   "https://www.elections.org.zm/wp-content/uploads/2022/09/2021-ParliamentaryResults.pdf"
+  ],
+  "notes": "Fallback: the 2026 National Assembly election is not final. Wikipedia reports 264 of 266 elected seats filled (99.29%) and gives no national vote totals for it, so the newest certified National Assembly election is 2021. National votes are the Wikipedia party totals (ECZ source); 'Independent' = all independent candidates. Regional figures were not recorded: the ECZ PDF is a text layout where party votes do not line up reliably by column, so province sums could not be verified. Constituency totals are present in the PDF if a later run wants to add them. Percentages are of valid votes."
+ },
+ "presidential": null,
+ "presidential_reason": "13 Aug 2026 presidential election: figures found only on an unofficial results tracker; the ECZ results portal could not be reached to check them."
+}

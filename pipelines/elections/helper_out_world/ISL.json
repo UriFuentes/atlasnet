@@ -1,0 +1,151 @@
+{
+ "iso3": "ISL",
+ "country": "Iceland",
+ "legislative": {
+  "name": "2024 Icelandic parliamentary election",
+  "date": "2024-11-30",
+  "body": "Althing",
+  "vote": "open-list proportional representation; party-list votes (national totals from the Wikipedia results box, from Statistics Iceland)",
+  "certified": "National Electoral Commission (Landskjörstjórn); certification date not stated in the sources used",
+  "national": [
+   {
+    "party": "Social Democratic Alliance",
+    "short": "SDA",
+    "pct": 20.75,
+    "votes": 44091
+   },
+   {
+    "party": "Independence Party",
+    "short": "IP",
+    "pct": 19.36,
+    "votes": 41143
+   },
+   {
+    "party": "Viðreisn",
+    "short": "Viðreisn",
+    "pct": 15.82,
+    "votes": 33606
+   },
+   {
+    "party": "People's Party",
+    "short": "PP",
+    "pct": 13.78,
+    "votes": 29288
+   },
+   {
+    "party": "Centre Party",
+    "short": "CP",
+    "pct": 12.1,
+    "votes": 25700
+   },
+   {
+    "party": "Progressive Party",
+    "short": "PrP",
+    "pct": 7.8,
+    "votes": 16578
+   },
+   {
+    "party": "Socialist Party of Iceland",
+    "short": "SP",
+    "pct": 3.96,
+    "votes": 8422
+   },
+   {
+    "party": "Pirate Party",
+    "short": "PirP",
+    "pct": 3.02,
+    "votes": 6411
+   },
+   {
+    "party": "Left-Green Movement",
+    "short": "LGM",
+    "pct": 2.34,
+    "votes": 4974
+   },
+   {
+    "party": "Democratic Party",
+    "short": "DP",
+    "pct": 1.04,
+    "votes": 2215
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.02,
+    "votes": 42
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Icelandic_parliamentary_election",
+   "https://en.wikipedia.org/wiki/Reykjavík_North_(Althing_constituency)",
+   "https://en.wikipedia.org/wiki/Reykjavík_South_(Althing_constituency)",
+   "https://en.wikipedia.org/wiki/Southwest_(Althing_constituency)",
+   "https://island.is/s/landskjorstjorn/althingiskosningar-fra-2024"
+  ],
+  "notes": "Valid votes 212,470; blank 2,438; invalid 308. Percentages are of valid votes. Responsible Future (42 votes) is grouped as Others. Short codes: SDA Social Democratic Alliance, IP Independence Party, PP People's Party, CP Centre Party, PrP Progressive Party, SP Socialist Party of Iceland, PirP Pirate Party, LGM Left-Green Movement, DP Democratic Party. Regions: only Reykjavík (IS-0 = Reykjavík North + Reykjavík South, votes added) and Höfuðborgarsvæði (IS-1 = Southwest constituency, which the Wikipedia constituency article describes as the Capital Region excluding Reykjavík; its municipality list omits Álftanes, so this is the one assumption) are filled. The other six regions are left out because the constituencies do not match them: Northwest covers Vesturland, Vestfirðir and Norðurland vestra together; Northeast covers Norðurland eystra and Austurland except Hornafjörður; South covers Suðurland plus the Suðurnes municipalities (Reykjanesbær, Grindavík, Suðurnesjabær, Vogar) and Hornafjörður. Constituency tables give votes per party, but not a split for these areas. Check: the six constituency tables add up to the national totals for every party except Centre Party (constituency sum 25,699 vs 25,700 in the national box) and Progressive Party (16,579 vs 16,578); the national box figures are used. Review: only 2 of 9 regions matched constituencies, so the map shows national results only."
+ },
+ "presidential": {
+  "name": "2024 Icelandic presidential election",
+  "date": "2024-06-01",
+  "round": "single round (plurality, no runoff)",
+  "certified": "2024-06-25, National Electoral Commission (Landskjörstjórn) declaration of the result",
+  "national": [
+   {
+    "party": "Halla Tómasdóttir",
+    "short": "Tómasdóttir",
+    "candidate": "Halla Tómasdóttir",
+    "pct": 34.15,
+    "votes": 73184
+   },
+   {
+    "party": "Katrín Jakobsdóttir",
+    "short": "Jakobsdóttir",
+    "candidate": "Katrín Jakobsdóttir",
+    "pct": 25.19,
+    "votes": 53980
+   },
+   {
+    "party": "Halla Hrund Logadóttir",
+    "short": "Logadóttir",
+    "candidate": "Halla Hrund Logadóttir",
+    "pct": 15.68,
+    "votes": 33601
+   },
+   {
+    "party": "Jón Gnarr",
+    "short": "Gnarr",
+    "candidate": "Jón Gnarr",
+    "pct": 10.09,
+    "votes": 21634
+   },
+   {
+    "party": "Baldur Þórhallsson",
+    "short": "Þórhallsson",
+    "candidate": "Baldur Þórhallsson",
+    "pct": 8.41,
+    "votes": 18030
+   },
+   {
+    "party": "Arnar Þór Jónsson",
+    "short": "Jónsson",
+    "candidate": "Arnar Þór Jónsson",
+    "pct": 5.08,
+    "votes": 10881
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.4,
+    "votes": 3010
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://island.is/s/landskjorstjorn/frett/kjoeri-forseta-islands-lyst",
+   "https://en.wikipedia.org/wiki/2024_Icelandic_presidential_election"
+  ],
+  "notes": "Candidates without a party are listed under their own names; short names are surnames. Valid votes 214,320 (computed from the candidate totals); invalid 512. Percentages are of valid votes. Candidates under 1% are grouped as Others. Regions: left empty. The National Electoral Commission's election report is a scanned PDF with no text layer, which could not be read here, and the Wikipedia articles give national totals only."
+ },
+ "presidential_reason": ""
+}

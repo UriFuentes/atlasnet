@@ -1,0 +1,411 @@
+{
+ "iso3": "MDV",
+ "country": "Maldives",
+ "legislative": {
+  "name": "2024 Maldivian parliamentary election",
+  "date": "2024-04-21",
+  "body": "People's Majlis",
+  "vote": "first-past-the-post single-member constituencies; party totals as published (candidate votes summed by party)",
+  "certified": "Elections Commission of the Maldives; certification date not stated in the sources used",
+  "national": [
+   {
+    "party": "People's National Congress",
+    "short": "PNC",
+    "pct": 47.48,
+    "votes": 101128
+   },
+   {
+    "party": "Maldivian Democratic Party",
+    "short": "MDP",
+    "pct": 30.74,
+    "votes": 65476
+   },
+   {
+    "party": "Independents",
+    "short": "IND",
+    "pct": 14.52,
+    "votes": 30931
+   },
+   {
+    "party": "The Democrats",
+    "short": "Democrats",
+    "pct": 2.18,
+    "votes": 4634
+   },
+   {
+    "party": "Maldives Development Alliance",
+    "short": "MDA",
+    "pct": 1.91,
+    "votes": 4071
+   },
+   {
+    "party": "Jumhooree Party",
+    "short": "JP",
+    "pct": 1.47,
+    "votes": 3141
+   },
+   {
+    "party": "Adhaalath Party",
+    "short": "Adhaalath",
+    "pct": 1.19,
+    "votes": 2538
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.5,
+    "votes": 1060
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Maldivian_parliamentary_election"
+  ],
+  "notes": "Valid votes 212,979; invalid 4,120. Percentages are of valid votes. Others = Maldives National Party (1,060 votes, under 1% nationally). Party totals are the figures in the Wikipedia results box, which cites the Elections Commission (ECM) results site. ECM's own site (results.elections.gov.mv) refused automated access, so the figures were not checked against it directly. Regional results: no constituency-level vote totals were available from the sources reachable here (Wikipedia lists the 93 constituencies with voters only), so regions is empty. Seats: PNC 66 at election (73 after independents and others joined the PNC); MDP 12; Independents 11."
+ },
+ "presidential": {
+  "name": "2023 Maldivian presidential election",
+  "date": "2023-09-30",
+  "round": "second round",
+  "certified": "2023-10-04, Elections Commission official results notice (gazette IUL 38-AC/38/2023/26)",
+  "national": [
+   {
+    "party": "People's National Congress",
+    "short": "PNC",
+    "candidate": "Mohamed Muizzu",
+    "pct": 54.04,
+    "votes": 129159
+   },
+   {
+    "party": "Maldivian Democratic Party",
+    "short": "MDP",
+    "candidate": "Ibrahim Mohamed Solih",
+    "pct": 45.96,
+    "votes": 109868
+   }
+  ],
+  "regions": {
+   "MV-07": {
+    "total": 12665,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 44.79,
+      "votes": 5673
+     },
+     {
+      "short": "PNC",
+      "pct": 55.21,
+      "votes": 6992
+     }
+    ]
+   },
+   "MV-23": {
+    "total": 13875,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 47.81,
+      "votes": 6634
+     },
+     {
+      "short": "PNC",
+      "pct": 52.19,
+      "votes": 7241
+     }
+    ]
+   },
+   "MV-24": {
+    "total": 10256,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 46.73,
+      "votes": 4793
+     },
+     {
+      "short": "PNC",
+      "pct": 53.27,
+      "votes": 5463
+     }
+    ]
+   },
+   "MV-25": {
+    "total": 9585,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 46.78,
+      "votes": 4484
+     },
+     {
+      "short": "PNC",
+      "pct": 53.22,
+      "votes": 5101
+     }
+    ]
+   },
+   "MV-13": {
+    "total": 13649,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 43.42,
+      "votes": 5927
+     },
+     {
+      "short": "PNC",
+      "pct": 56.58,
+      "votes": 7722
+     }
+    ]
+   },
+   "MV-20": {
+    "total": 8904,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 45.44,
+      "votes": 4046
+     },
+     {
+      "short": "PNC",
+      "pct": 54.56,
+      "votes": 4858
+     }
+    ]
+   },
+   "MV-03": {
+    "total": 7859,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 48.78,
+      "votes": 3834
+     },
+     {
+      "short": "PNC",
+      "pct": 51.22,
+      "votes": 4025
+     }
+    ]
+   },
+   "MV-26": {
+    "total": 9038,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 42.24,
+      "votes": 3818
+     },
+     {
+      "short": "PNC",
+      "pct": 57.76,
+      "votes": 5220
+     }
+    ]
+   },
+   "MV-02": {
+    "total": 5453,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 51.0,
+      "votes": 2781
+     },
+     {
+      "short": "PNC",
+      "pct": 49.0,
+      "votes": 2672
+     }
+    ]
+   },
+   "MV-00": {
+    "total": 6690,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 48.85,
+      "votes": 3268
+     },
+     {
+      "short": "PNC",
+      "pct": 51.15,
+      "votes": 3422
+     }
+    ]
+   },
+   "MV-04": {
+    "total": 1630,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 49.14,
+      "votes": 801
+     },
+     {
+      "short": "PNC",
+      "pct": 50.86,
+      "votes": 829
+     }
+    ]
+   },
+   "MV-12": {
+    "total": 4276,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 45.3,
+      "votes": 1937
+     },
+     {
+      "short": "PNC",
+      "pct": 54.7,
+      "votes": 2339
+     }
+    ]
+   },
+   "MV-14": {
+    "total": 3640,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 42.83,
+      "votes": 1559
+     },
+     {
+      "short": "PNC",
+      "pct": 57.17,
+      "votes": 2081
+     }
+    ]
+   },
+   "MV-17": {
+    "total": 5137,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 40.51,
+      "votes": 2081
+     },
+     {
+      "short": "PNC",
+      "pct": 59.49,
+      "votes": 3056
+     }
+    ]
+   },
+   "MV-08": {
+    "total": 8768,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 45.4,
+      "votes": 3981
+     },
+     {
+      "short": "PNC",
+      "pct": 54.6,
+      "votes": 4787
+     }
+    ]
+   },
+   "MV-05": {
+    "total": 10684,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 42.27,
+      "votes": 4516
+     },
+     {
+      "short": "PNC",
+      "pct": 57.73,
+      "votes": 6168
+     }
+    ]
+   },
+   "MV-27": {
+    "total": 8497,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 43.91,
+      "votes": 3731
+     },
+     {
+      "short": "PNC",
+      "pct": 56.09,
+      "votes": 4766
+     }
+    ]
+   },
+   "MV-28": {
+    "total": 11332,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 44.66,
+      "votes": 5061
+     },
+     {
+      "short": "PNC",
+      "pct": 55.34,
+      "votes": 6271
+     }
+    ]
+   },
+   "MV-29": {
+    "total": 7007,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 43.76,
+      "votes": 3066
+     },
+     {
+      "short": "PNC",
+      "pct": 56.24,
+      "votes": 3941
+     }
+    ]
+   },
+   "MV-01": {
+    "total": 18080,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 54.81,
+      "votes": 9909
+     },
+     {
+      "short": "PNC",
+      "pct": 45.19,
+      "votes": 8171
+     }
+    ]
+   },
+   "MDV-18": {
+    "total": 50345,
+    "results": [
+     {
+      "short": "MDP",
+      "pct": 44.32,
+      "votes": 22312
+     },
+     {
+      "short": "PNC",
+      "pct": 55.68,
+      "votes": 28033
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.gazette.gov.mv/iulaan/259779",
+   "https://en.wikipedia.org/wiki/2023_Maldivian_presidential_election"
+  ],
+  "notes": "Second round (runoff) of 30 September 2023; first round was 9 September 2023 (Muizzu 101,635; Solih 86,161), not used. Official gazette notice: valid votes 239,027, invalid 7,888, total 246,915; Muizzu 129,159 (54.04%), Solih 109,868 (45.96%). Regions are the atoll/area figures from the second-round table on Wikipedia, which gives the Elections Commission figures by atoll: Fuvahmulah City mapped to Gnaviyani; Addu City to Addu; Malé City to Malé; Haa Alifu, Haa Dhaalu, Shaviyani, Noonu, Raa, Baa, Lhaviyani, Kaafu, Alifu Alifu, Alifu Dhaalu, Vaavu, Meemu, Faafu, Dhaalu, Thaa, Laamu, Gaafu Alifu, Gaafu Dhaalu map one-to-one. Not in any region and therefore excluded from regions: Industrial areas (184 valid), Jails (1,454), Overseas (4,697), Resorts (5,322). Regional sums plus those four categories equal the national totals."
+ },
+ "presidential_reason": ""
+}

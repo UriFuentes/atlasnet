@@ -601,22 +601,24 @@ try{const i=localStorage.getItem('atlas-ind');if(i&&IND[i]){S.ind=i;$('#ind').va
 let ELX=null;const ELC={};S.el=null;
 async function loadElIndex(){if(ELX)return ELX;try{const r=await fetch('data/elections/index.json');ELX=r.ok?await r.json():{}}catch(e){ELX={}}
  if(S.country&&S.ctab==='politics')openCountry(S.country,false);return ELX}
-async function loadEl(iso){if(ELC[iso])return ELC[iso];const [g,d]=await Promise.all([fetch(`data/regions/${iso}.json`).then(r=>r.json()),fetch(`data/elections/${iso}.json`).then(r=>r.json())]);
- for(const f of g.features){const p=new Path2D(),gm=f.geometry,polys=gm.type==='Polygon'?[gm.coordinates]:gm.coordinates;const bb=[1e9,1e9,-1e9,-1e9];
-  for(const poly of polys)for(const r of poly)r.forEach(([x,y],i)=>{const [a,b]=px(x,y);i?p.lineTo(a,b):p.moveTo(a,b);bb[0]=Math.min(bb[0],x);bb[1]=Math.min(bb[1],y);bb[2]=Math.max(bb[2],x);bb[3]=Math.max(bb[3],y)});
-  f.path=p;f.polys=polys;f.bb=bb}
+function elFeat(f){const p=new Path2D(),gm=f.geometry,polys=gm.type==='Polygon'?[gm.coordinates]:gm.coordinates;const bb=[1e9,1e9,-1e9,-1e9];
+ for(const poly of polys)for(const r of poly)r.forEach(([x,y],i)=>{const [a,b]=px(x,y);i?p.lineTo(a,b):p.moveTo(a,b);bb[0]=Math.min(bb[0],x);bb[1]=Math.min(bb[1],y);bb[2]=Math.max(bb[2],x);bb[3]=Math.max(bb[3],y)});
+ f.path=p;f.polys=polys;f.bb=bb;return f}
+async function loadEl(iso,country){if(ELC[iso])return ELC[iso];const [g,d]=await Promise.all([fetch(`data/regions/${iso}.json`).then(r=>r.ok?r.json():{features:[]}).catch(()=>({features:[]})),fetch(`data/elections/${iso}.json`).then(r=>r.json())]);
+ g.features.forEach(elFeat);const cf=S.byName[country];g.nat=cf?elFeat({type:'Feature',properties:{id:'_nat',n:country,c:cf.properties.c},geometry:cf.geometry}):null;
  return ELC[iso]={g,d}}
 const elLabel=(iso,k)=>k==='legislative'?'Legislative':iso==='PRI'?'Governor':'Presidential';
 function elPrep(){const E=S.el,el=E.d[E.kind],nat={};for(const p of el.national)nat[p.short]=p;E.nat=nat;E.el=el;
- E.regs=E.g.features.map(f=>{const r=el.regions[f.properties.id];if(!r||!r.results||!r.results.length)return{f,path:f.path,col:null};
+ E.natOnly=!Object.keys(el.regions||{}).length;const regs=E.natOnly?{_nat:{results:el.national,total:el.national.reduce((s,p)=>s+(p.votes||0),0)||null}}:el.regions;
+ E.regs=(E.natOnly?(E.g.nat?[E.g.nat]:[]):E.g.features).map(f=>{const r=regs[f.properties.id];if(!r||!r.results||!r.results.length)return{f,path:f.path,col:null};
   const w=[...r.results].sort((a,b)=>b.pct-a.pct)[0],base=(nat[w.short]||{}).color||'#8b939c',t=Math.max(0,Math.min(1,(w.pct-30)/40));
   return{f,path:f.path,r,w,col:mix('#1b2128',base,.45+.55*t),t}});
  const won={};for(const g of E.regs)if(g.w)won[g.w.short]=(won[g.w.short]||0)+1;E.won=Object.entries(won).sort((a,b)=>b[1]-a[1])}
 async function startEl(country,kind){const ix=ELX&&ELX[country];if(!ix)return;
  if(S.el&&S.el.country===country&&S.el.kind===kind){stopEl();return}
- let c;try{c=await loadEl(ix.iso3)}catch(e){return}
+ let c;try{c=await loadEl(ix.iso3,country)}catch(e){return}
  S.el={country,kind,iso:ix.iso3,g:c.g,d:c.d,hover:null};elPrep();
- {const B=[1e9,1e9,-1e9,-1e9],F=S.byName[country],C=F?F.properties.c:null;for(const g of S.el.g.features){const b=g.bb;if(b[2]-b[0]>180)continue;if(C&&Math.hypot((b[0]+b[2])/2-C[0],(b[1]+b[3])/2-C[1])>28)continue;B[0]=Math.min(B[0],b[0]);B[1]=Math.min(B[1],b[1]);B[2]=Math.max(B[2],b[2]);B[3]=Math.max(B[3],b[3])}
+ {const B=[1e9,1e9,-1e9,-1e9],F=S.byName[country],C=F?F.properties.c:null;for(const g of S.el.regs.map(r=>r.f)){const b=g.bb;if(b[2]-b[0]>180)continue;if(C&&Math.hypot((b[0]+b[2])/2-C[0],(b[1]+b[3])/2-C[1])>28)continue;B[0]=Math.min(B[0],b[0]);B[1]=Math.min(B[1],b[1]);B[2]=Math.max(B[2],b[2]);B[3]=Math.max(B[3],b[3])}
   if(B[0]<1e9){const span=Math.max(B[2]-B[0],(B[3]-B[1])*1.6);fly((B[1]+B[3])/2,(B[0]+B[2])/2,Math.max(.35,Math.min(2.2,span/30)))}}
  drawPolys();elLayer();renderFilters();document.body.classList.add('elon');refreshElButtons();blip(760,.05)}
 function elLayer(){const E=S.el;world.polygonsData(E?E.regs:[])}
@@ -636,9 +638,9 @@ function regionAt(lat,lng){const E=S.el;if(!E||!E.regs)return null;
 function elLegend(){const E=S.el;if(!E)return '';const el=E.el;
  return `<div class="elg ell"><div class="ellh"><b>${esc(el.name)}</b><button class="elx" data-elexit aria-label="Close results map">✕</button></div>
   <span>${esc(elLabel(E.iso,E.kind))}${el.vote?' · '+esc(el.vote.replace(/\s*\(.*$/,'').slice(0,48)):''}${el.round?' · '+esc(el.round):''}</span>
-  <div class="ellw">${E.won.slice(0,6).map(([s,n])=>`<span><i style="background:${esc((E.nat[s]||{}).color||'#8b939c')}"></i>${esc(s)} <em>${n}</em></span>`).join('')}</div>
+  <div class="ellw">${(E.natOnly?E.el.national.filter(p=>p.short!=='Others').slice(0,6).map(p=>[p.short,nf(p.pct,1)+'%']):E.won.slice(0,6)).map(([s,n])=>`<span><i style="background:${esc((E.nat[s]||{}).color||'#8b939c')}"></i>${esc(s)} <em>${n}</em></span>`).join('')}</div>
   <div class="eramp" style="background:linear-gradient(90deg,#3a4149,#8b939c)"></div><div class="elr"><span>Lead share 30%</span><span>70%+</span></div>
-  <span class="end">${mobile()?'Tap':'Hover'} a region for full results</span></div>`}
+  <span class="end">${E.natOnly?'National results only (no regional breakdown) · '+(mobile()?'Tap':'Hover')+' the country':(mobile()?'Tap':'Hover')+' a region for full results'}</span></div>`}
 /* tooltip */
 const tip=document.createElement('div');tip.id='eltip';tip.hidden=true;document.body.appendChild(tip);
 function hideTip(){tip.hidden=true}

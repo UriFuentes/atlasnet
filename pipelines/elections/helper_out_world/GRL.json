@@ -1,0 +1,57 @@
+{
+ "iso3": "GRL",
+ "country": "Greenland",
+ "legislative": {
+  "name": "2025 Greenlandic general election",
+  "date": "2025-03-11",
+  "body": "Inatsisartut",
+  "vote": "party-list votes, single nationwide constituency (31 seats)",
+  "certified": null,
+  "national": [
+   {
+    "party": "Democrats (Greenland)",
+    "short": "Democrats",
+    "pct": 30.26,
+    "votes": 8563
+   },
+   {
+    "party": "Naleraq",
+    "short": "Naleraq",
+    "pct": 24.77,
+    "votes": 7009
+   },
+   {
+    "party": "Inuit Ataqatigiit",
+    "short": "IA",
+    "pct": 21.62,
+    "votes": 6119
+   },
+   {
+    "party": "Siumut",
+    "short": "Siumut",
+    "pct": 14.88,
+    "votes": 4210
+   },
+   {
+    "party": "Atassut",
+    "short": "Atassut",
+    "pct": 7.39,
+    "votes": 2092
+   },
+   {
+    "party": "Qulleq",
+    "short": "Qulleq",
+    "pct": 1.08,
+    "votes": 305
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Greenlandic_general_election",
+   "https://qinersineq.gl/resultater"
+  ],
+  "notes": "National votes and seats from the official Greenland election tracker (Qinersineq.gl, run by the Greenland government) as cited on the Wikipedia article; valid votes 28298, invalid 322, electorate 40369, turnout 70.90%. Certification date not found in the sources, so certified is null. Regional figures are the Wikipedia 'By municipality' percentages (no vote counts published there), for Sermersooq (GL-SM), Qeqqata (GL-QE) and Kujalleq (GL-KU). GL-QA Qaasuitsup Kommunia is not filled: it is the old name of Avannaata plus Qeqertalik, which were separate municipalities in 2025 and their vote counts were not found, so the two percentages cannot be combined. GL-UO Nationalparken and GRL-4 Pituffik have no municipal results in the sources. Party 'short' names: IA = Inuit Ataqatigiit. Review: too few regions had figures, so the map shows national results only."
+ },
+ "presidential": null,
+ "presidential_reason": "no direct election: the Premier (head of government) is chosen by the Inatsisartut, not by popular vote"
+}

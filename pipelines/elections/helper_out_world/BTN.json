@@ -1,0 +1,34 @@
+{
+ "iso3": "BTN",
+ "country": "Bhutan",
+ "legislative": {
+  "name": "2023-24 Bhutanese National Assembly election",
+  "date": "2024-01-09",
+  "body": "National Assembly",
+  "vote": "first-past-the-post constituency votes, summed (final second round; 47 single-member constituencies)",
+  "certified": "2024-01-10, Election Commission of Bhutan (declaration of general-election results, date as cited by Wikipedia; the ECB page itself could not be retrieved)",
+  "national": [
+   {
+    "party": "People's Democratic Party (Bhutan)",
+    "short": "PDP",
+    "pct": 54.98,
+    "votes": 179652
+   },
+   {
+    "party": "Bhutan Tendrel Party",
+    "short": "BTP",
+    "pct": 45.02,
+    "votes": 147123
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bhutanese_National_Assembly_election",
+   "https://www.ecb.bt/declaration-of-results-of-the-4th-national-assembly-elections-2023-2024-general-election/",
+   "https://ecb.bt/national-assembly-constituencies/"
+  ],
+  "notes": "Final round (second round, 9 Jan 2024) only; the two parties that reached the final round. Results summed from the 47 constituency second-round tables. Region = dzongkhag: each constituency was assigned to its dzongkhag using the ECB constituency maps (ecb.bt/national-assembly-constituencies/). Primary round (30 Nov 2023, national): PDP 133,217, BTP 61,331, DPT 46,694 (Druk Phuensum Tshogpa), DNT 41,106 (Druk Nyamrup Tshogpa), DTP 30,814 (Druk Thuendrel Tshogpa), total 313,162 valid. Regional figures are final-round votes only; no primary-round regional breakdown was used. Review: the constituency-to-dzongkhag mapping was read from map images, not a table, so the map shows national results only."
+ },
+ "presidential": null,
+ "presidential_reason": "no direct election: head of state is a hereditary monarch (Druk Gyalpo); the prime minister is chosen by the National Assembly"
+}

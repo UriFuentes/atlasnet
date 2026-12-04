@@ -1,0 +1,463 @@
+{
+ "iso3": "ZWE",
+ "country": "Zimbabwe",
+ "legislative": {
+  "name": "2023 Zimbabwean general election (National Assembly)",
+  "date": "2023-08-23",
+  "body": "National Assembly",
+  "vote": "first-past-the-post constituency votes (210 seats), summed across constituencies. The 60 women, 10 youth and 1-seat-per-province PR seats are not counted in the shares",
+  "certified": "2023-09-06, Zimbabwe Electoral Commission (final constituency results publication date as cited on Wikipedia; certification date not confirmed separately)",
+  "national": [
+   {
+    "party": "ZANU–PF",
+    "short": "ZANU-PF",
+    "pct": 56.18,
+    "votes": 2515607
+   },
+   {
+    "party": "Citizens Coalition for Change",
+    "short": "CCC",
+    "pct": 41.46,
+    "votes": 1856393
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.35,
+    "votes": 105386
+   }
+  ],
+  "regions": {
+   "ZW-BU": {
+    "total": 166646,
+    "results": [
+     {
+      "short": "ZANU-PF",
+      "pct": 22.4
+     },
+     {
+      "short": "CCC",
+      "pct": 73.0
+     },
+     {
+      "short": "Others",
+      "pct": 4.6
+     }
+    ]
+   },
+   "ZW-HA": {
+    "total": 726898,
+    "results": [
+     {
+      "short": "ZANU-PF",
+      "pct": 31.53
+     },
+     {
+      "short": "CCC",
+      "pct": 67.33
+     },
+     {
+      "short": "Others",
+      "pct": 1.15
+     }
+    ]
+   },
+   "ZW-MA": {
+    "total": 555073,
+    "results": [
+     {
+      "short": "ZANU-PF",
+      "pct": 55.1
+     },
+     {
+      "short": "CCC",
+      "pct": 43.26
+     },
+     {
+      "short": "Others",
+      "pct": 1.64
+     }
+    ]
+   },
+   "ZW-MC": {
+    "total": 478646,
+    "results": [
+     {
+      "short": "ZANU-PF",
+      "pct": 81.34
+     },
+     {
+      "short": "CCC",
+      "pct": 18.16
+     },
+     {
+      "short": "Others",
+      "pct": 0.51
+     }
+    ]
+   },
+   "ZW-ME": {
+    "total": 552111,
+    "results": [
+     {
+      "short": "ZANU-PF",
+      "pct": 68.88
+     },
+     {
+      "short": "CCC",
+      "pct": 29.92
+     },
+     {
+      "short": "Others",
+      "pct": 1.2
+     }
+    ]
+   },
+   "ZW-MW": {
+    "total": 552306,
+    "results": [
+     {
+      "short": "ZANU-PF",
+      "pct": 61.97
+     },
+     {
+      "short": "CCC",
+      "pct": 34.89
+     },
+     {
+      "short": "Others",
+      "pct": 3.14
+     }
+    ]
+   },
+   "ZW-MV": {
+    "total": 477577,
+    "results": [
+     {
+      "short": "ZANU-PF",
+      "pct": 63.58
+     },
+     {
+      "short": "CCC",
+      "pct": 33.35
+     },
+     {
+      "short": "Others",
+      "pct": 3.07
+     }
+    ]
+   },
+   "ZW-MN": {
+    "total": 220123,
+    "results": [
+     {
+      "short": "ZANU-PF",
+      "pct": 44.78
+     },
+     {
+      "short": "CCC",
+      "pct": 46.57
+     },
+     {
+      "short": "Others",
+      "pct": 8.65
+     }
+    ]
+   },
+   "ZW-MS": {
+    "total": 176314,
+    "results": [
+     {
+      "short": "ZANU-PF",
+      "pct": 51.58
+     },
+     {
+      "short": "CCC",
+      "pct": 44.38
+     },
+     {
+      "short": "Others",
+      "pct": 4.05
+     }
+    ]
+   },
+   "ZW-MI": {
+    "total": 556464,
+    "results": [
+     {
+      "short": "ZANU-PF",
+      "pct": 58.6
+     },
+     {
+      "short": "CCC",
+      "pct": 39.38
+     },
+     {
+      "short": "Others",
+      "pct": 2.02
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Results_of_the_2023_Zimbabwean_general_election",
+   "https://en.wikipedia.org/wiki/2023_Zimbabwean_general_election",
+   "https://www.zec.org.zw/download-category/national_assembly/"
+  ],
+  "notes": "Regional figures are the sum of constituency seat votes by province (Wikipedia \"Constituency seat votes and share by Province\" table, from ZEC data). Gutu West (Masvingo) was postponed to 11 November 2023 and is not in the provincial totals; the national figures are from the national summary table. MDC-T and other parties are grouped as Others. Bulawayo: the reported total (166,556) is 90 votes less than the sum of its party columns; the percentages use the party sum. National summary totals are party votes summed (ZEC national assembly figures)."
+ },
+ "presidential": {
+  "name": "2023 Zimbabwean presidential election",
+  "date": "2023-08-23",
+  "round": "first round (outright winner, no runoff)",
+  "certified": "2023-08-26, Zimbabwe Electoral Commission (declaration as reported by AP on 26 Aug 2023; exact declaration date not confirmed in sources)",
+  "national": [
+   {
+    "party": "ZANU–PF",
+    "short": "ZANU-PF",
+    "candidate": "Emmerson Mnangagwa",
+    "pct": 52.6,
+    "votes": 2350711
+   },
+   {
+    "party": "Citizens Coalition for Change",
+    "short": "CCC",
+    "candidate": "Nelson Chamisa",
+    "pct": 44.03,
+    "votes": 1967343
+   },
+   {
+    "party": "National People’s Congress",
+    "short": "NPC",
+    "candidate": "Wilbert Mubaiwa",
+    "pct": 1.2,
+    "votes": 53517
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.17,
+    "votes": 97097
+   }
+  ],
+  "regions": {
+   "ZW-BU": {
+    "total": 166892,
+    "results": [
+     {
+      "short": "CCC",
+      "pct": 78.52
+     },
+     {
+      "short": "ZANU-PF",
+      "pct": 18.61
+     },
+     {
+      "short": "NPC",
+      "pct": 0.83
+     },
+     {
+      "short": "Others",
+      "pct": 2.05
+     }
+    ]
+   },
+   "ZW-HA": {
+    "total": 724191,
+    "results": [
+     {
+      "short": "CCC",
+      "pct": 71.46
+     },
+     {
+      "short": "ZANU-PF",
+      "pct": 26.77
+     },
+     {
+      "short": "NPC",
+      "pct": 0.68
+     },
+     {
+      "short": "Others",
+      "pct": 1.09
+     }
+    ]
+   },
+   "ZW-MA": {
+    "total": 553625,
+    "results": [
+     {
+      "short": "CCC",
+      "pct": 43.47
+     },
+     {
+      "short": "ZANU-PF",
+      "pct": 52.56
+     },
+     {
+      "short": "NPC",
+      "pct": 1.55
+     },
+     {
+      "short": "Others",
+      "pct": 2.42
+     }
+    ]
+   },
+   "ZW-MC": {
+    "total": 478231,
+    "results": [
+     {
+      "short": "CCC",
+      "pct": 19.97
+     },
+     {
+      "short": "ZANU-PF",
+      "pct": 77.41
+     },
+     {
+      "short": "NPC",
+      "pct": 0.85
+     },
+     {
+      "short": "Others",
+      "pct": 1.78
+     }
+    ]
+   },
+   "ZW-ME": {
+    "total": 551512,
+    "results": [
+     {
+      "short": "CCC",
+      "pct": 33.51
+     },
+     {
+      "short": "ZANU-PF",
+      "pct": 64.2
+     },
+     {
+      "short": "NPC",
+      "pct": 0.92
+     },
+     {
+      "short": "Others",
+      "pct": 1.36
+     }
+    ]
+   },
+   "ZW-MW": {
+    "total": 550497,
+    "results": [
+     {
+      "short": "CCC",
+      "pct": 38.1
+     },
+     {
+      "short": "ZANU-PF",
+      "pct": 58.77
+     },
+     {
+      "short": "NPC",
+      "pct": 1.03
+     },
+     {
+      "short": "Others",
+      "pct": 2.1
+     }
+    ]
+   },
+   "ZW-MV": {
+    "total": 494128,
+    "results": [
+     {
+      "short": "CCC",
+      "pct": 33.96
+     },
+     {
+      "short": "ZANU-PF",
+      "pct": 62.21
+     },
+     {
+      "short": "NPC",
+      "pct": 1.38
+     },
+     {
+      "short": "Others",
+      "pct": 2.46
+     }
+    ]
+   },
+   "ZW-MN": {
+    "total": 218729,
+    "results": [
+     {
+      "short": "CCC",
+      "pct": 51.03
+     },
+     {
+      "short": "ZANU-PF",
+      "pct": 41.74
+     },
+     {
+      "short": "NPC",
+      "pct": 2.45
+     },
+     {
+      "short": "Others",
+      "pct": 4.78
+     }
+    ]
+   },
+   "ZW-MS": {
+    "total": 175115,
+    "results": [
+     {
+      "short": "CCC",
+      "pct": 45.89
+     },
+     {
+      "short": "ZANU-PF",
+      "pct": 47.12
+     },
+     {
+      "short": "NPC",
+      "pct": 2.28
+     },
+     {
+      "short": "Others",
+      "pct": 4.71
+     }
+    ]
+   },
+   "ZW-MI": {
+    "total": 555748,
+    "results": [
+     {
+      "short": "CCC",
+      "pct": 41.08
+     },
+     {
+      "short": "ZANU-PF",
+      "pct": 55.03
+     },
+     {
+      "short": "NPC",
+      "pct": 1.37
+     },
+     {
+      "short": "Others",
+      "pct": 2.52
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Zimbabwean_general_election",
+   "https://en.wikipedia.org/wiki/Results_of_the_2023_Zimbabwean_general_election",
+   "https://www.zec.org.zw/download-category/2023-presidential-elections-results/"
+  ],
+  "notes": "Voting took place 23 and 24 August 2023 (ZEC declared 24 August a second voting day in some Harare areas). Shares computed on valid votes (4,468,668). Rejected ballots excluded. Regional totals are valid votes per province from the ZEC table as reproduced on Wikipedia. Parties under 1% nationally (Busha/FreeZim, Chikohora/ZCPD, Madhuku/NCA, Muzorewa/UANC, Mwonzora/MDC-T, Valerio/UZA, Wilson/DOP) are in Others. Mubaiwa (NPC) is above 1% and shown separately, though the NPC figure is about 1.2 per cent."
+ },
+ "presidential_reason": ""
+}

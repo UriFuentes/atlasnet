@@ -1,0 +1,89 @@
+{
+ "iso3": "YEM",
+ "country": "Yemen",
+ "legislative": {
+  "name": "2003 Yemeni parliamentary election",
+  "date": "2003-04-27",
+  "body": "House of Representatives",
+  "vote": "first-past-the-post single-member constituencies (national totals of votes per party)",
+  "certified": "not stated in the source (results from Yemen National Information Center; certification date not confirmed)",
+  "national": [
+   {
+    "party": "General People's Congress",
+    "short": "GPC",
+    "pct": 57.79,
+    "votes": 3465117
+   },
+   {
+    "party": "Al-Islah",
+    "short": "Islah",
+    "pct": 22.51,
+    "votes": 1349485
+   },
+   {
+    "party": "Yemeni Socialist Party",
+    "short": "YSP",
+    "pct": 4.86,
+    "votes": 291541
+   },
+   {
+    "party": "Independents (non-party candidates)",
+    "short": "Independents",
+    "pct": 10.35,
+    "votes": 620615
+   },
+   {
+    "party": "Nasserist Unionist People's Organisation",
+    "short": "Nasserist Unionist",
+    "pct": 1.83,
+    "votes": 109714
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.66,
+    "votes": 159577
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003_Yemeni_parliamentary_election"
+  ],
+  "notes": "Party totals from the Wikipedia results box (source: Yemen NIC, archived). The article has no governorate or constituency breakdown, so regions is empty. Votes above are candidate/party votes in constituencies; Others includes Ba'ath 40,872, GPC-Islah joint list 25,352 and smaller parties. Certification date and body not confirmed; needs checking against the Supreme Commission for Elections and Referendum record before publishing. Treated as the latest national parliamentary election in this pass; the Wikipedia article does not mention a later one, which should be confirmed."
+ },
+ "presidential": {
+  "name": "2006 Yemeni presidential election",
+  "date": "2006-09-20",
+  "round": "single round",
+  "certified": "2006-09-23, final results announced (per Al Jazeera, cited in Wikipedia); election commission body not named in source",
+  "national": [
+   {
+    "party": "General People's Congress",
+    "short": "Saleh",
+    "candidate": "Ali Abdullah Saleh",
+    "pct": 77.17,
+    "votes": 4149673
+   },
+   {
+    "party": "Joint Meeting Parties",
+    "short": "Bin Shamlan",
+    "candidate": "Faisal Bin Shamlan",
+    "pct": 21.82,
+    "votes": 1173075
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "candidate": "Other candidates (3)",
+    "pct": 1.01,
+    "votes": 54490
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_Yemeni_presidential_election"
+  ],
+  "notes": "National results from the Wikipedia results box (final results 23 Sept 2006 as reported by Al Jazeera). The article gives no governorate-level table (only a map image), so regions is empty. Others = three minor candidates (Al-Azab 24,524; No'aman 21,642; Al-Majeedi 8,324). Opposition disputed the count; the article notes this."
+ },
+ "presidential_reason": ""
+}

@@ -1,0 +1,81 @@
+{
+ "iso3": "LUX",
+ "country": "Luxembourg",
+ "legislative": {
+  "name": "2023 Luxembourg general election",
+  "date": "2023-10-08",
+  "body": "Chamber of Deputies",
+  "vote": "list vote (proportional, 4 multi-member constituencies), weighted per constituency as reported by the government; percentages of valid ballots",
+  "certified": "not verified: official results published by the Government of Luxembourg (elections.public.lu); no proclamation date found in the sources used",
+  "national": [
+   {
+    "party": "Christian Social People's Party",
+    "short": "CSV",
+    "pct": 29.8,
+    "votes": 68948
+   },
+   {
+    "party": "Luxembourg Socialist Workers' Party",
+    "short": "LSAP",
+    "pct": 18.18,
+    "votes": 42068
+   },
+   {
+    "party": "Democratic Party",
+    "short": "DP",
+    "pct": 19.13,
+    "votes": 44262
+   },
+   {
+    "party": "Alternative Democratic Reform Party",
+    "short": "ADR",
+    "pct": 9.54,
+    "votes": 22078
+   },
+   {
+    "party": "The Greens",
+    "short": "Greens",
+    "pct": 8.32,
+    "votes": 19239
+   },
+   {
+    "party": "Pirate Party Luxembourg",
+    "short": "PPL",
+    "pct": 6.66,
+    "votes": 15408
+   },
+   {
+    "party": "The Left",
+    "short": "Left",
+    "pct": 3.64,
+    "votes": 8414
+   },
+   {
+    "party": "Fokus",
+    "short": "Fokus",
+    "pct": 2.57,
+    "votes": 5955
+   },
+   {
+    "party": "Liberté - Fräiheet!",
+    "short": "LF",
+    "pct": 1.23,
+    "votes": 2834
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.92,
+    "votes": 2138
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Luxembourg_general_election",
+   "https://elections.public.lu/en/elections-legislatives/2023/resultats-officiels.html"
+  ],
+  "notes": "Regions left empty: the official results are published for the four Chamber constituencies (Centre, East, North, South), which do not nest in the three job districts (Diekirch, Grevenmacher, Luxembourg). The constituency reports (procès-verbaux) on elections.public.lu are scanned PDFs with no text layer, so commune figures could not be parsed without OCR. National figures are the weighted (per-constituency) totals, which sum to the 231,344 valid ballots; raw party vote totals are about 3.76 million, not used. Parties under 1% (Communist Party of Luxembourg, The Conservatives, Volt) are grouped as Others. Wikipedia is the source of the figures; the infobox cites the government site."
+ },
+ "presidential": null,
+ "presidential_reason": "no direct election: the Grand Duke is hereditary head of state, and the prime minister is appointed by the Grand Duke after parliamentary consultation"
+}

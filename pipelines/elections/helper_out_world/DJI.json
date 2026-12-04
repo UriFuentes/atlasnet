@@ -1,0 +1,61 @@
+{
+ "iso3": "DJI",
+ "country": "Djibouti",
+ "legislative": {
+  "name": "2023 Djiboutian parliamentary election",
+  "date": "2023-02-24",
+  "body": "National Assembly",
+  "vote": "closed-list party vote (80% majority-list bonus, remainder by D'Hondt)",
+  "certified": "2023-03-02, Constitutional Council of Djibouti (Decision No. 03/2023/CC)",
+  "national": [
+   {
+    "party": "Union for the Presidential Majority",
+    "short": "UMP",
+    "pct": 93.68,
+    "votes": 159658
+   },
+   {
+    "party": "Djibouti Union for Democracy and Justice",
+    "short": "UDJ",
+    "pct": 6.32,
+    "votes": 10772
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Djiboutian_parliamentary_election",
+   "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_djiboutiennes_de_2023",
+   "https://www.conseil-constitutionnel.dj/wp-content/uploads/2025/08/DECISION-N%C2%B03-2023-CC-Portant-proclamation-des-resultats-definitifs-des-elections-legislatives-du-24-fevrier-2023-2.pdf"
+  ],
+  "notes": "Valid votes 170,430; both parties shown at national level. Wikipedia (en and fr) gives no results by region, only a regional map image, so regions is empty. The official Constitutional Council decision PDF is a scanned image with no text layer and was not read. Opposition boycott noted in Wikipedia: only two lists contested."
+ },
+ "presidential": {
+  "name": "2026 Djiboutian presidential election",
+  "date": "2026-04-10",
+  "round": "first round (won outright)",
+  "certified": "2026-04-21, Constitutional Council of Djibouti (Decision No. 03/2026/CC, final results)",
+  "national": [
+   {
+    "party": "People's Rally for Progress",
+    "short": "RPP",
+    "candidate": "Ismaïl Omar Guelleh",
+    "pct": 97.01,
+    "votes": 204874
+   },
+   {
+    "party": "Unified Democratic Centre",
+    "short": "CDU",
+    "candidate": "Mohamed Farah Samatar",
+    "pct": 2.99,
+    "votes": 6318
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Djiboutian_presidential_election",
+   "https://www.journalofficiel.dj/texte-juridique/decision-n03-2026-cc-du-21-avril-2026-portant-proclamation-des-resultats-definitifs-de-lelection-presidentielle-du-10-avril-2026/"
+  ],
+  "notes": "Final results from the Constitutional Council decision of 21 April 2026 as cited on Wikipedia (valid votes 211,192; 4,201 blank/invalid; preliminary figures were 97.81/2.19). Figures and percentages are the final ones. No regional breakdown found on Wikipedia (en or fr), so regions is empty."
+ },
+ "presidential_reason": ""
+}

@@ -1,0 +1,1857 @@
+{
+ "iso3": "MRT",
+ "country": "Mauritania",
+ "legislative": {
+  "name": "2023 Mauritanian parliamentary election",
+  "date": "2023-05-13",
+  "body": "National Assembly",
+  "vote": "national mixed list (party-list) vote; district and diaspora votes not used",
+  "certified": "National Independent Election Commission (CENI) results as reproduced on Wikipedia; no certification date in the source",
+  "national": [
+   {
+    "party": "Equity Party (El Insaf)",
+    "short": "El Insaf",
+    "pct": 35.26,
+    "votes": 342153
+   },
+   {
+    "party": "National Rally for Reform and Development",
+    "short": "Tewassoul",
+    "pct": 10.25,
+    "votes": 99431
+   },
+   {
+    "party": "Union for Democracy and Progress",
+    "short": "UDP",
+    "pct": 6.06,
+    "votes": 58823
+   },
+   {
+    "party": "Democratic Alternation Pole (Sawab–RAG)",
+    "short": "Sawab-RAG",
+    "pct": 4.1,
+    "votes": 39807
+   },
+   {
+    "party": "Republican Front for Unity and Democracy (Hope Mauritania)",
+    "short": "Hope MR",
+    "pct": 3.33,
+    "votes": 32296
+   },
+   {
+    "party": "National Democratic Alliance",
+    "short": "AND",
+    "pct": 3.3,
+    "votes": 32027
+   },
+   {
+    "party": "El Islah",
+    "short": "El Islah",
+    "pct": 3.28,
+    "votes": 31877
+   },
+   {
+    "party": "Mauritanian Party of Union and Change",
+    "short": "HATEM",
+    "pct": 2.9,
+    "votes": 28124
+   },
+   {
+    "party": "El Karama",
+    "short": "El Karama",
+    "pct": 2.62,
+    "votes": 25437
+   },
+   {
+    "party": "Nida El Watan",
+    "short": "NW",
+    "pct": 2.5,
+    "votes": 24268
+   },
+   {
+    "party": "Alliance for Justice and Democracy/Movement for Renewal",
+    "short": "AJD/MR",
+    "pct": 2.18,
+    "votes": 21163
+   },
+   {
+    "party": "Party of Conciliation and Prosperity",
+    "short": "HIWAR",
+    "pct": 2.08,
+    "votes": 20208
+   },
+   {
+    "party": "Party of the Mauritanian Masses",
+    "short": "PMM",
+    "pct": 2.08,
+    "votes": 20206
+   },
+   {
+    "party": "Republican Party for Democracy and Renewal",
+    "short": "PRDR",
+    "pct": 1.97,
+    "votes": 19110
+   },
+   {
+    "party": "Union of the Forces of Progress",
+    "short": "UFP",
+    "pct": 1.79,
+    "votes": 17387
+   },
+   {
+    "party": "El Vadila",
+    "short": "El Vadila",
+    "pct": 1.78,
+    "votes": 17303
+   },
+   {
+    "party": "Party of Unity and Development",
+    "short": "PUD",
+    "pct": 1.66,
+    "votes": 16134
+   },
+   {
+    "party": "Union for Planning and Building (State of Justice Coalition)",
+    "short": "CED",
+    "pct": 1.55,
+    "votes": 15028
+   },
+   {
+    "party": "Rally of Democratic Forces",
+    "short": "RFD",
+    "pct": 1.51,
+    "votes": 14648
+   },
+   {
+    "party": "Burst of Youth for the Nation",
+    "short": "PSJN",
+    "pct": 1.48,
+    "votes": 14345
+   },
+   {
+    "party": "El Ravah",
+    "short": "El Ravah",
+    "pct": 1.43,
+    "votes": 13858
+   },
+   {
+    "party": "People's Progressive Alliance",
+    "short": "APP",
+    "pct": 1.25,
+    "votes": 12115
+   },
+   {
+    "party": "National Cohesion for Rights and the Construction of Generations",
+    "short": "Ribat",
+    "pct": 1.07,
+    "votes": 10420
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.87,
+    "votes": 18094
+   }
+  ],
+  "regions": {
+   "MR-07": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 37.42
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 7.61
+     },
+     {
+      "short": "UDP",
+      "pct": 2.32
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 1.96
+     },
+     {
+      "short": "Hope MR",
+      "pct": 1.03
+     },
+     {
+      "short": "AND",
+      "pct": 2.22
+     },
+     {
+      "short": "El Islah",
+      "pct": 13.26
+     },
+     {
+      "short": "HATEM",
+      "pct": 1.76
+     },
+     {
+      "short": "El Karama",
+      "pct": 0.62
+     },
+     {
+      "short": "NW",
+      "pct": 0.69
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 0.37
+     },
+     {
+      "short": "HIWAR",
+      "pct": 6.48
+     },
+     {
+      "short": "PMM",
+      "pct": 3.87
+     },
+     {
+      "short": "PRDR",
+      "pct": 1.06
+     },
+     {
+      "short": "UFP",
+      "pct": 1.79
+     },
+     {
+      "short": "El Vadila",
+      "pct": 1.08
+     },
+     {
+      "short": "PUD",
+      "pct": 1.32
+     },
+     {
+      "short": "CED",
+      "pct": 2.47
+     },
+     {
+      "short": "RFD",
+      "pct": 0.83
+     },
+     {
+      "short": "PSJN",
+      "pct": 1.89
+     },
+     {
+      "short": "El Ravah",
+      "pct": 2.94
+     },
+     {
+      "short": "APP",
+      "pct": 1.27
+     },
+     {
+      "short": "Ribat",
+      "pct": 1.45
+     },
+     {
+      "short": "Others",
+      "pct": 1.05
+     }
+    ]
+   },
+   "MR-03": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 33.59
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 17.13
+     },
+     {
+      "short": "UDP",
+      "pct": 2.19
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 2.86
+     },
+     {
+      "short": "Hope MR",
+      "pct": 0.79
+     },
+     {
+      "short": "AND",
+      "pct": 2.79
+     },
+     {
+      "short": "El Islah",
+      "pct": 3.34
+     },
+     {
+      "short": "HATEM",
+      "pct": 3.37
+     },
+     {
+      "short": "El Karama",
+      "pct": 0.46
+     },
+     {
+      "short": "NW",
+      "pct": 8.03
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 0.23
+     },
+     {
+      "short": "HIWAR",
+      "pct": 3.87
+     },
+     {
+      "short": "PMM",
+      "pct": 1.54
+     },
+     {
+      "short": "PRDR",
+      "pct": 5.7
+     },
+     {
+      "short": "UFP",
+      "pct": 2.97
+     },
+     {
+      "short": "El Vadila",
+      "pct": 2.13
+     },
+     {
+      "short": "PUD",
+      "pct": 0.65
+     },
+     {
+      "short": "CED",
+      "pct": 0.73
+     },
+     {
+      "short": "RFD",
+      "pct": 0.61
+     },
+     {
+      "short": "PSJN",
+      "pct": 1.39
+     },
+     {
+      "short": "El Ravah",
+      "pct": 0.66
+     },
+     {
+      "short": "APP",
+      "pct": 0.56
+     },
+     {
+      "short": "Ribat",
+      "pct": 0.25
+     },
+     {
+      "short": "Others",
+      "pct": 1.63
+     }
+    ]
+   },
+   "MR-05": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 37.54
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 6.34
+     },
+     {
+      "short": "UDP",
+      "pct": 4.08
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 1.88
+     },
+     {
+      "short": "Hope MR",
+      "pct": 4.93
+     },
+     {
+      "short": "AND",
+      "pct": 1.01
+     },
+     {
+      "short": "El Islah",
+      "pct": 1.71
+     },
+     {
+      "short": "HATEM",
+      "pct": 0.98
+     },
+     {
+      "short": "El Karama",
+      "pct": 5.55
+     },
+     {
+      "short": "NW",
+      "pct": 0.59
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 6.5
+     },
+     {
+      "short": "HIWAR",
+      "pct": 3.44
+     },
+     {
+      "short": "PMM",
+      "pct": 0.66
+     },
+     {
+      "short": "PRDR",
+      "pct": 1.38
+     },
+     {
+      "short": "UFP",
+      "pct": 1.76
+     },
+     {
+      "short": "El Vadila",
+      "pct": 4.44
+     },
+     {
+      "short": "PUD",
+      "pct": 4.26
+     },
+     {
+      "short": "CED",
+      "pct": 0.54
+     },
+     {
+      "short": "RFD",
+      "pct": 1.23
+     },
+     {
+      "short": "PSJN",
+      "pct": 3.64
+     },
+     {
+      "short": "El Ravah",
+      "pct": 0.98
+     },
+     {
+      "short": "APP",
+      "pct": 1.95
+     },
+     {
+      "short": "Ribat",
+      "pct": 0.41
+     },
+     {
+      "short": "Others",
+      "pct": 1.36
+     }
+    ]
+   },
+   "MR-08": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 23.41
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 7.93
+     },
+     {
+      "short": "UDP",
+      "pct": 4.07
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 5.59
+     },
+     {
+      "short": "Hope MR",
+      "pct": 4.77
+     },
+     {
+      "short": "AND",
+      "pct": 2.91
+     },
+     {
+      "short": "El Islah",
+      "pct": 2.17
+     },
+     {
+      "short": "HATEM",
+      "pct": 3.03
+     },
+     {
+      "short": "El Karama",
+      "pct": 13.07
+     },
+     {
+      "short": "NW",
+      "pct": 0.73
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 5.71
+     },
+     {
+      "short": "HIWAR",
+      "pct": 2.2
+     },
+     {
+      "short": "PMM",
+      "pct": 1.29
+     },
+     {
+      "short": "PRDR",
+      "pct": 2.38
+     },
+     {
+      "short": "UFP",
+      "pct": 1.69
+     },
+     {
+      "short": "El Vadila",
+      "pct": 0.81
+     },
+     {
+      "short": "PUD",
+      "pct": 0.99
+     },
+     {
+      "short": "CED",
+      "pct": 1.95
+     },
+     {
+      "short": "RFD",
+      "pct": 3.68
+     },
+     {
+      "short": "PSJN",
+      "pct": 1.31
+     },
+     {
+      "short": "El Ravah",
+      "pct": 1.25
+     },
+     {
+      "short": "APP",
+      "pct": 1.47
+     },
+     {
+      "short": "Ribat",
+      "pct": 3.39
+     },
+     {
+      "short": "Others",
+      "pct": 1.44
+     }
+    ]
+   },
+   "MR-04": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 28.49
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 4.02
+     },
+     {
+      "short": "UDP",
+      "pct": 15.54
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 3.75
+     },
+     {
+      "short": "Hope MR",
+      "pct": 3.04
+     },
+     {
+      "short": "AND",
+      "pct": 6.26
+     },
+     {
+      "short": "El Islah",
+      "pct": 1.54
+     },
+     {
+      "short": "HATEM",
+      "pct": 0.38
+     },
+     {
+      "short": "El Karama",
+      "pct": 8.99
+     },
+     {
+      "short": "NW",
+      "pct": 0.75
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 4.42
+     },
+     {
+      "short": "HIWAR",
+      "pct": 1.76
+     },
+     {
+      "short": "PMM",
+      "pct": 0.46
+     },
+     {
+      "short": "PRDR",
+      "pct": 4.74
+     },
+     {
+      "short": "UFP",
+      "pct": 3.18
+     },
+     {
+      "short": "El Vadila",
+      "pct": 1.29
+     },
+     {
+      "short": "PUD",
+      "pct": 1.15
+     },
+     {
+      "short": "CED",
+      "pct": 0.3
+     },
+     {
+      "short": "RFD",
+      "pct": 0.67
+     },
+     {
+      "short": "PSJN",
+      "pct": 4.61
+     },
+     {
+      "short": "El Ravah",
+      "pct": 0.36
+     },
+     {
+      "short": "APP",
+      "pct": 0.85
+     },
+     {
+      "short": "Ribat",
+      "pct": 0.31
+     },
+     {
+      "short": "Others",
+      "pct": 1.05
+     }
+    ]
+   },
+   "MR-10": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 29.25
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 6.18
+     },
+     {
+      "short": "UDP",
+      "pct": 25.5
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 13.39
+     },
+     {
+      "short": "Hope MR",
+      "pct": 1.55
+     },
+     {
+      "short": "AND",
+      "pct": 6.51
+     },
+     {
+      "short": "El Islah",
+      "pct": 0.48
+     },
+     {
+      "short": "HATEM",
+      "pct": 0.35
+     },
+     {
+      "short": "El Karama",
+      "pct": 0.96
+     },
+     {
+      "short": "NW",
+      "pct": 0.24
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 0.61
+     },
+     {
+      "short": "HIWAR",
+      "pct": 1.62
+     },
+     {
+      "short": "PMM",
+      "pct": 0.56
+     },
+     {
+      "short": "PRDR",
+      "pct": 0.18
+     },
+     {
+      "short": "UFP",
+      "pct": 1.41
+     },
+     {
+      "short": "El Vadila",
+      "pct": 2.37
+     },
+     {
+      "short": "PUD",
+      "pct": 0.42
+     },
+     {
+      "short": "CED",
+      "pct": 0.27
+     },
+     {
+      "short": "RFD",
+      "pct": 0.14
+     },
+     {
+      "short": "PSJN",
+      "pct": 0.43
+     },
+     {
+      "short": "El Ravah",
+      "pct": 1.14
+     },
+     {
+      "short": "APP",
+      "pct": 1.77
+     },
+     {
+      "short": "Ribat",
+      "pct": 0.52
+     },
+     {
+      "short": "Others",
+      "pct": 0.54
+     }
+    ]
+   },
+   "MR-01": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 40.13
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 9.16
+     },
+     {
+      "short": "UDP",
+      "pct": 10.35
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 1.55
+     },
+     {
+      "short": "Hope MR",
+      "pct": 0.47
+     },
+     {
+      "short": "AND",
+      "pct": 2.59
+     },
+     {
+      "short": "El Islah",
+      "pct": 4.7
+     },
+     {
+      "short": "HATEM",
+      "pct": 5.74
+     },
+     {
+      "short": "El Karama",
+      "pct": 1.22
+     },
+     {
+      "short": "NW",
+      "pct": 2.64
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 0.15
+     },
+     {
+      "short": "HIWAR",
+      "pct": 3.1
+     },
+     {
+      "short": "PMM",
+      "pct": 1.97
+     },
+     {
+      "short": "PRDR",
+      "pct": 0.63
+     },
+     {
+      "short": "UFP",
+      "pct": 0.93
+     },
+     {
+      "short": "El Vadila",
+      "pct": 1.08
+     },
+     {
+      "short": "PUD",
+      "pct": 0.79
+     },
+     {
+      "short": "CED",
+      "pct": 0.96
+     },
+     {
+      "short": "RFD",
+      "pct": 1.48
+     },
+     {
+      "short": "PSJN",
+      "pct": 0.94
+     },
+     {
+      "short": "El Ravah",
+      "pct": 1.28
+     },
+     {
+      "short": "APP",
+      "pct": 1.01
+     },
+     {
+      "short": "Ribat",
+      "pct": 0.91
+     },
+     {
+      "short": "Others",
+      "pct": 1.44
+     }
+    ]
+   },
+   "MR-02": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 30.02
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 13.33
+     },
+     {
+      "short": "UDP",
+      "pct": 6.6
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 1.15
+     },
+     {
+      "short": "Hope MR",
+      "pct": 0.77
+     },
+     {
+      "short": "AND",
+      "pct": 0.87
+     },
+     {
+      "short": "El Islah",
+      "pct": 5.34
+     },
+     {
+      "short": "HATEM",
+      "pct": 11.79
+     },
+     {
+      "short": "El Karama",
+      "pct": 1.35
+     },
+     {
+      "short": "NW",
+      "pct": 7.0
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 0.15
+     },
+     {
+      "short": "HIWAR",
+      "pct": 1.71
+     },
+     {
+      "short": "PMM",
+      "pct": 3.65
+     },
+     {
+      "short": "PRDR",
+      "pct": 1.93
+     },
+     {
+      "short": "UFP",
+      "pct": 1.04
+     },
+     {
+      "short": "El Vadila",
+      "pct": 2.27
+     },
+     {
+      "short": "PUD",
+      "pct": 3.4
+     },
+     {
+      "short": "CED",
+      "pct": 0.81
+     },
+     {
+      "short": "RFD",
+      "pct": 0.9
+     },
+     {
+      "short": "PSJN",
+      "pct": 0.46
+     },
+     {
+      "short": "El Ravah",
+      "pct": 0.75
+     },
+     {
+      "short": "APP",
+      "pct": 0.55
+     },
+     {
+      "short": "Ribat",
+      "pct": 0.3
+     },
+     {
+      "short": "Others",
+      "pct": 1.61
+     }
+    ]
+   },
+   "MR-12": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 46.3
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 6.3
+     },
+     {
+      "short": "UDP",
+      "pct": 8.02
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 2.72
+     },
+     {
+      "short": "Hope MR",
+      "pct": 1.2
+     },
+     {
+      "short": "AND",
+      "pct": 2.76
+     },
+     {
+      "short": "El Islah",
+      "pct": 2.08
+     },
+     {
+      "short": "HATEM",
+      "pct": 1.54
+     },
+     {
+      "short": "El Karama",
+      "pct": 0.51
+     },
+     {
+      "short": "NW",
+      "pct": 1.29
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 1.46
+     },
+     {
+      "short": "HIWAR",
+      "pct": 1.85
+     },
+     {
+      "short": "PMM",
+      "pct": 1.26
+     },
+     {
+      "short": "PRDR",
+      "pct": 1.12
+     },
+     {
+      "short": "UFP",
+      "pct": 1.38
+     },
+     {
+      "short": "El Vadila",
+      "pct": 0.6
+     },
+     {
+      "short": "PUD",
+      "pct": 0.62
+     },
+     {
+      "short": "CED",
+      "pct": 1.55
+     },
+     {
+      "short": "RFD",
+      "pct": 1.47
+     },
+     {
+      "short": "PSJN",
+      "pct": 0.46
+     },
+     {
+      "short": "El Ravah",
+      "pct": 1.0
+     },
+     {
+      "short": "APP",
+      "pct": 0.46
+     },
+     {
+      "short": "Ribat",
+      "pct": 10.62
+     },
+     {
+      "short": "Others",
+      "pct": 0.87
+     }
+    ]
+   },
+   "MR-09": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 49.67
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 6.42
+     },
+     {
+      "short": "UDP",
+      "pct": 3.6
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 0.88
+     },
+     {
+      "short": "Hope MR",
+      "pct": 0.59
+     },
+     {
+      "short": "AND",
+      "pct": 1.99
+     },
+     {
+      "short": "El Islah",
+      "pct": 3.11
+     },
+     {
+      "short": "HATEM",
+      "pct": 1.43
+     },
+     {
+      "short": "El Karama",
+      "pct": 0.45
+     },
+     {
+      "short": "NW",
+      "pct": 0.63
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 0.09
+     },
+     {
+      "short": "HIWAR",
+      "pct": 0.88
+     },
+     {
+      "short": "PMM",
+      "pct": 1.43
+     },
+     {
+      "short": "PRDR",
+      "pct": 1.51
+     },
+     {
+      "short": "UFP",
+      "pct": 2.9
+     },
+     {
+      "short": "El Vadila",
+      "pct": 2.13
+     },
+     {
+      "short": "PUD",
+      "pct": 2.37
+     },
+     {
+      "short": "CED",
+      "pct": 2.05
+     },
+     {
+      "short": "RFD",
+      "pct": 2.76
+     },
+     {
+      "short": "PSJN",
+      "pct": 1.55
+     },
+     {
+      "short": "El Ravah",
+      "pct": 10.04
+     },
+     {
+      "short": "APP",
+      "pct": 1.07
+     },
+     {
+      "short": "Ribat",
+      "pct": 0.57
+     },
+     {
+      "short": "Others",
+      "pct": 0.61
+     }
+    ]
+   },
+   "MR-11": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 30.17
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 10.71
+     },
+     {
+      "short": "UDP",
+      "pct": 4.87
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 3.3
+     },
+     {
+      "short": "Hope MR",
+      "pct": 8.73
+     },
+     {
+      "short": "AND",
+      "pct": 1.63
+     },
+     {
+      "short": "El Islah",
+      "pct": 10.71
+     },
+     {
+      "short": "HATEM",
+      "pct": 3.01
+     },
+     {
+      "short": "El Karama",
+      "pct": 0.37
+     },
+     {
+      "short": "NW",
+      "pct": 1.12
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 2.0
+     },
+     {
+      "short": "HIWAR",
+      "pct": 2.08
+     },
+     {
+      "short": "PMM",
+      "pct": 3.43
+     },
+     {
+      "short": "PRDR",
+      "pct": 0.94
+     },
+     {
+      "short": "UFP",
+      "pct": 1.58
+     },
+     {
+      "short": "El Vadila",
+      "pct": 1.53
+     },
+     {
+      "short": "PUD",
+      "pct": 0.7
+     },
+     {
+      "short": "CED",
+      "pct": 2.24
+     },
+     {
+      "short": "RFD",
+      "pct": 1.09
+     },
+     {
+      "short": "PSJN",
+      "pct": 0.82
+     },
+     {
+      "short": "El Ravah",
+      "pct": 0.53
+     },
+     {
+      "short": "APP",
+      "pct": 2.52
+     },
+     {
+      "short": "Ribat",
+      "pct": 2.3
+     },
+     {
+      "short": "Others",
+      "pct": 0.88
+     }
+    ]
+   },
+   "MR-06": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 48.7
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 10.07
+     },
+     {
+      "short": "UDP",
+      "pct": 0.9
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 4.86
+     },
+     {
+      "short": "Hope MR",
+      "pct": 3.14
+     },
+     {
+      "short": "AND",
+      "pct": 3.55
+     },
+     {
+      "short": "El Islah",
+      "pct": 2.35
+     },
+     {
+      "short": "HATEM",
+      "pct": 1.32
+     },
+     {
+      "short": "El Karama",
+      "pct": 0.56
+     },
+     {
+      "short": "NW",
+      "pct": 2.79
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 0.35
+     },
+     {
+      "short": "HIWAR",
+      "pct": 1.41
+     },
+     {
+      "short": "PMM",
+      "pct": 3.35
+     },
+     {
+      "short": "PRDR",
+      "pct": 1.53
+     },
+     {
+      "short": "UFP",
+      "pct": 0.86
+     },
+     {
+      "short": "El Vadila",
+      "pct": 0.87
+     },
+     {
+      "short": "PUD",
+      "pct": 0.51
+     },
+     {
+      "short": "CED",
+      "pct": 1.71
+     },
+     {
+      "short": "RFD",
+      "pct": 1.86
+     },
+     {
+      "short": "PSJN",
+      "pct": 0.32
+     },
+     {
+      "short": "El Ravah",
+      "pct": 1.54
+     },
+     {
+      "short": "APP",
+      "pct": 0.72
+     },
+     {
+      "short": "Ribat",
+      "pct": 0.45
+     },
+     {
+      "short": "Others",
+      "pct": 4.36
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Mauritanian_parliamentary_election",
+   "https://res-myceni.org"
+  ],
+  "notes": "National list vote (first round, 13 May 2023); the 27 May 2023 second round applied to district seats only and is not used. Percentages are the CENI shares as published in the Wikipedia tables (the denominator includes blank votes, so the listed shares sum to about 97%). Vote counts are from the infobox. Shares below 1% grouped as Others (PCP, CAP). Regions: 12 of 13 filled from the 'National list results by wilaya' table (percentages only, no wilaya vote counts). MR-NKC (Nouakchott) is left out: the source splits it into Nouakchott-Nord, -Ouest and -Sud with shares but no vote counts to add them up. Diaspora column (XM) is not a job region and is not included."
+ },
+ "presidential": {
+  "name": "2024 Mauritanian presidential election",
+  "date": "2024-06-29",
+  "round": "single round (won outright in the first round)",
+  "certified": "National Independent Election Commission (CENI) results as reproduced on Wikipedia; no certification date in the source",
+  "national": [
+   {
+    "party": "Equity Party (El Insaf)",
+    "short": "El Insaf",
+    "candidate": "Mohamed Ould Ghazouani",
+    "pct": 56.12,
+    "votes": 554956
+   },
+   {
+    "party": "Democratic Alternation Pole (Sawab–RAG)",
+    "short": "Sawab-RAG",
+    "candidate": "Biram Dah Abeid",
+    "pct": 22.1,
+    "votes": 218546
+   },
+   {
+    "party": "National Rally for Reform and Development",
+    "short": "Tewassoul",
+    "candidate": "Hamadi Ould Sid'El Moctar",
+    "pct": 12.78,
+    "votes": 126340
+   },
+   {
+    "party": "Republican Front for Unity and Democracy (Hope Mauritania)",
+    "short": "Hope MR",
+    "candidate": "El Id Ould Mohameden",
+    "pct": 3.57,
+    "votes": 35288
+   },
+   {
+    "party": "Alliance for Justice and Democracy/Movement for Renewal",
+    "short": "AJD/MR",
+    "candidate": "Mamadou Bocar Ba",
+    "pct": 2.39,
+    "votes": 23617
+   },
+   {
+    "party": "Outouma Soumaré",
+    "short": "Soumaré",
+    "candidate": "Outouma Soumaré",
+    "pct": 2.06,
+    "votes": 20360
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.98,
+    "votes": 9722
+   }
+  ],
+  "regions": {
+   "MR-07": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 73.97
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 8.69
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 12.8
+     },
+     {
+      "short": "Hope MR",
+      "pct": 2.16
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 0.49
+     },
+     {
+      "short": "Soumaré",
+      "pct": 0.96
+     },
+     {
+      "short": "Others",
+      "pct": 0.92
+     }
+    ],
+    "total": 27299
+   },
+   "MR-03": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 64.58
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 17.6
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 13.58
+     },
+     {
+      "short": "Hope MR",
+      "pct": 2.21
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 0.5
+     },
+     {
+      "short": "Soumaré",
+      "pct": 0.36
+     },
+     {
+      "short": "Others",
+      "pct": 1.16
+     }
+    ],
+    "total": 83371
+   },
+   "MR-05": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 58.0
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 18.74
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 9.04
+     },
+     {
+      "short": "Hope MR",
+      "pct": 6.8
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 5.55
+     },
+     {
+      "short": "Soumaré",
+      "pct": 1.0
+     },
+     {
+      "short": "Others",
+      "pct": 0.89
+     }
+    ],
+    "total": 103200
+   },
+   "MR-08": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 35.89
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 41.09
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 12.76
+     },
+     {
+      "short": "Hope MR",
+      "pct": 4.8
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 3.13
+     },
+     {
+      "short": "Soumaré",
+      "pct": 1.75
+     },
+     {
+      "short": "Others",
+      "pct": 0.58
+     }
+    ],
+    "total": 45852
+   },
+   "MR-04": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 48.17
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 29.96
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 4.17
+     },
+     {
+      "short": "Hope MR",
+      "pct": 7.31
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 7.69
+     },
+     {
+      "short": "Soumaré",
+      "pct": 1.76
+     },
+     {
+      "short": "Others",
+      "pct": 0.95
+     }
+    ],
+    "total": 79008
+   },
+   "MR-10": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 41.16
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 34.78
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 7.38
+     },
+     {
+      "short": "Hope MR",
+      "pct": 2.39
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 3.59
+     },
+     {
+      "short": "Soumaré",
+      "pct": 9.76
+     },
+     {
+      "short": "Others",
+      "pct": 0.94
+     }
+    ],
+    "total": 53538
+   },
+   "MR-01": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 78.5
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 6.47
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 11.34
+     },
+     {
+      "short": "Hope MR",
+      "pct": 1.04
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 0.28
+     },
+     {
+      "short": "Soumaré",
+      "pct": 0.39
+     },
+     {
+      "short": "Others",
+      "pct": 2.0
+     }
+    ],
+    "total": 100194
+   },
+   "MR-02": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 70.6
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 7.62
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 18.1
+     },
+     {
+      "short": "Hope MR",
+      "pct": 1.5
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 0.44
+     },
+     {
+      "short": "Soumaré",
+      "pct": 0.35
+     },
+     {
+      "short": "Others",
+      "pct": 1.4
+     }
+    ],
+    "total": 75627
+   },
+   "MR-12": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 60.57
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 18.02
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 12.9
+     },
+     {
+      "short": "Hope MR",
+      "pct": 3.74
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 2.39
+     },
+     {
+      "short": "Soumaré",
+      "pct": 1.49
+     },
+     {
+      "short": "Others",
+      "pct": 0.88
+     }
+    ],
+    "total": 7401
+   },
+   "MR-NKC": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 36.55
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 35.78
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 17.31
+     },
+     {
+      "short": "Hope MR",
+      "pct": 3.85
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 2.59
+     },
+     {
+      "short": "Soumaré",
+      "pct": 3.14
+     },
+     {
+      "short": "Others",
+      "pct": 0.78
+     }
+    ],
+    "total": 212669
+   },
+   "MR-09": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 78.33
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 5.88
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 10.64
+     },
+     {
+      "short": "Hope MR",
+      "pct": 3.44
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 0.2
+     },
+     {
+      "short": "Soumaré",
+      "pct": 0.41
+     },
+     {
+      "short": "Others",
+      "pct": 1.11
+     }
+    ],
+    "total": 29693
+   },
+   "MR-11": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 45.34
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 26.58
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 19.45
+     },
+     {
+      "short": "Hope MR",
+      "pct": 4.63
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 2.28
+     },
+     {
+      "short": "Soumaré",
+      "pct": 0.84
+     },
+     {
+      "short": "Others",
+      "pct": 0.87
+     }
+    ],
+    "total": 17162
+   },
+   "MR-06": {
+    "results": [
+     {
+      "short": "El Insaf",
+      "pct": 67.82
+     },
+     {
+      "short": "Sawab-RAG",
+      "pct": 14.92
+     },
+     {
+      "short": "Tewassoul",
+      "pct": 12.01
+     },
+     {
+      "short": "Hope MR",
+      "pct": 2.6
+     },
+     {
+      "short": "AJD/MR",
+      "pct": 0.45
+     },
+     {
+      "short": "Soumaré",
+      "pct": 1.53
+     },
+     {
+      "short": "Others",
+      "pct": 0.66
+     }
+    ],
+    "total": 139605
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Mauritanian_presidential_election",
+   "https://res-myceni.org"
+  ],
+  "notes": "Results table: Ghazouani 554,956 votes (56.12%) of 988,829 candidate votes; the infobox shows 554,959 (56.12%) and the printed wilaya-table Total row shows 554,494 (56.11%); the sum of the wilaya rows (incl. Diaspora) is 554,968. The results-table counts are used. Regions from the 'Results by wilaya' table: Nouakchott-Nord, -Ouest and -Sud are added up into MR-NKC from their vote counts; the Diaspora row is not a job region and is excluded from regions (it is in the national figures). Percentages computed from candidate votes (they match the published wilaya percentages). Candidate parties per the results table; Soumaré and El Wavi are shown as in the table (El Wavi grouped as Others nationally and in regions)."
+ },
+ "presidential_reason": ""
+}
