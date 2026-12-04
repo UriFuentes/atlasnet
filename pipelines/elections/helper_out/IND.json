@@ -1,0 +1,1140 @@
+{
+ "iso3": "IND",
+ "country": "India",
+ "legislative": {
+  "name": "2024 Indian general election (18th Lok Sabha)",
+  "date": "2024-04-19",
+  "body": "Lok Sabha",
+  "vote": "first-past-the-post constituency vote (votes summed across each region's constituencies)",
+  "certified": "2024-06-04, Election Commission of India",
+  "national": [
+   {
+    "party": "Bharatiya Janata Party",
+    "short": "BJP",
+    "pct": 36.62,
+    "votes": 235094443
+   },
+   {
+    "party": "Indian National Congress",
+    "short": "INC",
+    "pct": 21.23,
+    "votes": 136258706
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 13.24,
+    "votes": 84998419
+   },
+   {
+    "party": "Samajwadi Party",
+    "short": "SP",
+    "pct": 4.59,
+    "votes": 29451786
+   },
+   {
+    "party": "All India Trinamool Congress",
+    "short": "AITC",
+    "pct": 4.39,
+    "votes": 28162905
+   },
+   {
+    "party": "YSR Congress Party",
+    "short": "YSRCP",
+    "pct": 2.05,
+    "votes": 13174874
+   },
+   {
+    "party": "Telugu Desam Party",
+    "short": "TDP",
+    "pct": 1.96,
+    "votes": 12569179
+   },
+   {
+    "party": "Dravida Munnetra Kazhagam",
+    "short": "DMK",
+    "pct": 1.83,
+    "votes": 11754710
+   },
+   {
+    "party": "Communist Party of India (Marxist)",
+    "short": "CPI(M)",
+    "pct": 1.75,
+    "votes": 11221816
+   },
+   {
+    "party": "Rashtriya Janata Dal",
+    "short": "RJD",
+    "pct": 1.57,
+    "votes": 10069920
+   },
+   {
+    "party": "Bahujan Samaj Party",
+    "short": "BSP",
+    "pct": 1.54,
+    "votes": 9907586
+   },
+   {
+    "party": "Shiv Sena (Uddhav Balasaheb Thackeray)",
+    "short": "SS(UBT)",
+    "pct": 1.48,
+    "votes": 9522797
+   },
+   {
+    "party": "Biju Janata Dal",
+    "short": "BJD",
+    "pct": 1.46,
+    "votes": 9382711
+   },
+   {
+    "party": "Independents",
+    "short": "IND",
+    "pct": 1.39,
+    "votes": 8944686
+   },
+   {
+    "party": "All India Anna Dravida Munnetra Kazhagam",
+    "short": "AIADMK",
+    "pct": 1.39,
+    "votes": 8926508
+   },
+   {
+    "party": "Janata Dal (United)",
+    "short": "JD(U)",
+    "pct": 1.25,
+    "votes": 8020732
+   },
+   {
+    "party": "Shiv Sena (Shinde)",
+    "short": "SHS",
+    "pct": 1.15,
+    "votes": 7377674
+   },
+   {
+    "party": "Aam Aadmi Party",
+    "short": "AAP",
+    "pct": 1.11,
+    "votes": 7120327
+   }
+  ],
+  "regions": {
+   "IN-AP": {
+    "total": 33261484,
+    "results": [
+     {
+      "short": "YSRCP",
+      "pct": 39.61,
+      "votes": 13174874
+     },
+     {
+      "short": "TDP",
+      "pct": 37.79,
+      "votes": 12569179
+     },
+     {
+      "short": "BJP",
+      "pct": 11.28,
+      "votes": 3750687
+     },
+     {
+      "short": "Others",
+      "pct": 8.3,
+      "votes": 2761563
+     },
+     {
+      "short": "INC",
+      "pct": 2.66,
+      "votes": 886165
+     },
+     {
+      "short": "CPI(M)",
+      "pct": 0.36,
+      "votes": 119016
+     }
+    ]
+   },
+   "IN-AR": {
+    "total": 693535,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 50.61,
+      "votes": 350998
+     },
+     {
+      "short": "INC",
+      "pct": 31.7,
+      "votes": 219839
+     },
+     {
+      "short": "IND",
+      "pct": 10.25,
+      "votes": 71070
+     },
+     {
+      "short": "Others",
+      "pct": 7.44,
+      "votes": 51628
+     }
+    ]
+   },
+   "IN-AS": {
+    "total": 20119917,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 37.37,
+      "votes": 7518104
+     },
+     {
+      "short": "INC",
+      "pct": 37.33,
+      "votes": 7510363
+     },
+     {
+      "short": "Others",
+      "pct": 21.17,
+      "votes": 4259374
+     },
+     {
+      "short": "IND",
+      "pct": 2.44,
+      "votes": 490385
+     },
+     {
+      "short": "AAP",
+      "pct": 0.85,
+      "votes": 170912
+     },
+     {
+      "short": "CPI(M)",
+      "pct": 0.48,
+      "votes": 96138
+     },
+     {
+      "short": "AITC",
+      "pct": 0.37,
+      "votes": 74641
+     }
+    ]
+   },
+   "IN-BR": {
+    "total": 43307882,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 28.75,
+      "votes": 12453097
+     },
+     {
+      "short": "RJD",
+      "pct": 22.14,
+      "votes": 9588365
+     },
+     {
+      "short": "BJP",
+      "pct": 20.52,
+      "votes": 8885818
+     },
+     {
+      "short": "JD(U)",
+      "pct": 18.52,
+      "votes": 8020732
+     },
+     {
+      "short": "INC",
+      "pct": 9.2,
+      "votes": 3983882
+     },
+     {
+      "short": "CPI(M)",
+      "pct": 0.87,
+      "votes": 375988
+     }
+    ]
+   },
+   "IN-CT": {
+    "total": 15023356,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 52.65,
+      "votes": 7909797
+     },
+     {
+      "short": "INC",
+      "pct": 41.06,
+      "votes": 6168408
+     },
+     {
+      "short": "IND",
+      "pct": 3.99,
+      "votes": 599244
+     },
+     {
+      "short": "Others",
+      "pct": 2.3,
+      "votes": 345907
+     }
+    ]
+   },
+   "IN-GA": {
+    "total": 897062,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 50.79,
+      "votes": 455618
+     },
+     {
+      "short": "INC",
+      "pct": 39.71,
+      "votes": 356213
+     },
+     {
+      "short": "Others",
+      "pct": 8.96,
+      "votes": 80334
+     },
+     {
+      "short": "IND",
+      "pct": 0.55,
+      "votes": 4897
+     }
+    ]
+   },
+   "IN-GJ": {
+    "total": 28839171,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 61.86,
+      "votes": 17839911
+     },
+     {
+      "short": "INC",
+      "pct": 31.24,
+      "votes": 9008278
+     },
+     {
+      "short": "Others",
+      "pct": 4.22,
+      "votes": 1215661
+     },
+     {
+      "short": "AAP",
+      "pct": 2.69,
+      "votes": 775321
+     }
+    ]
+   },
+   "IN-HR": {
+    "total": 13056757,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 46.1,
+      "votes": 6019165
+     },
+     {
+      "short": "INC",
+      "pct": 43.68,
+      "votes": 5702938
+     },
+     {
+      "short": "Others",
+      "pct": 3.94,
+      "votes": 514548
+     },
+     {
+      "short": "AAP",
+      "pct": 3.93,
+      "votes": 513154
+     },
+     {
+      "short": "BSP",
+      "pct": 1.28,
+      "votes": 166511
+     },
+     {
+      "short": "IND",
+      "pct": 1.08,
+      "votes": 140441
+     }
+    ]
+   },
+   "IN-HP": {
+    "total": 3998824,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 56.44,
+      "votes": 2256936
+     },
+     {
+      "short": "INC",
+      "pct": 41.67,
+      "votes": 1666322
+     },
+     {
+      "short": "Others",
+      "pct": 1.89,
+      "votes": 75566
+     }
+    ]
+   },
+   "IN-JH": {
+    "total": 17224193,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 44.6,
+      "votes": 7681990
+     },
+     {
+      "short": "Others",
+      "pct": 24.32,
+      "votes": 4189540
+     },
+     {
+      "short": "INC",
+      "pct": 19.27,
+      "votes": 3319345
+     },
+     {
+      "short": "IND",
+      "pct": 9.01,
+      "votes": 1551763
+     },
+     {
+      "short": "RJD",
+      "pct": 2.8,
+      "votes": 481555
+     }
+    ]
+   },
+   "IN-KA": {
+    "total": 38640250,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 46.06,
+      "votes": 17797699
+     },
+     {
+      "short": "INC",
+      "pct": 45.43,
+      "votes": 17554381
+     },
+     {
+      "short": "Others",
+      "pct": 6.16,
+      "votes": 2381786
+     },
+     {
+      "short": "IND",
+      "pct": 2.35,
+      "votes": 906384
+     }
+    ]
+   },
+   "IN-KL": {
+    "total": 19977099,
+    "results": [
+     {
+      "short": "INC",
+      "pct": 35.06,
+      "votes": 7003971
+     },
+     {
+      "short": "CPI(M)",
+      "pct": 25.83,
+      "votes": 5161034
+     },
+     {
+      "short": "Others",
+      "pct": 22.6,
+      "votes": 4515740
+     },
+     {
+      "short": "BJP",
+      "pct": 16.5,
+      "votes": 3296354
+     }
+    ]
+   },
+   "IN-MP": {
+    "total": 37403710,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 60.13,
+      "votes": 22490851
+     },
+     {
+      "short": "INC",
+      "pct": 32.91,
+      "votes": 12308049
+     },
+     {
+      "short": "BSP",
+      "pct": 2.9,
+      "votes": 1085346
+     },
+     {
+      "short": "Others",
+      "pct": 2.44,
+      "votes": 911357
+     },
+     {
+      "short": "IND",
+      "pct": 1.63,
+      "votes": 608107
+     }
+    ]
+   },
+   "IN-MH": {
+    "total": 56966822,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 27.23,
+      "votes": 15510581
+     },
+     {
+      "short": "BJP",
+      "pct": 26.18,
+      "votes": 14913914
+     },
+     {
+      "short": "INC",
+      "pct": 16.93,
+      "votes": 9641856
+     },
+     {
+      "short": "SS(UBT)",
+      "pct": 16.72,
+      "votes": 9522797
+     },
+     {
+      "short": "SHS",
+      "pct": 12.95,
+      "votes": 7377674
+     }
+    ]
+   },
+   "IN-MN": {
+    "total": 1582333,
+    "results": [
+     {
+      "short": "INC",
+      "pct": 47.56,
+      "votes": 752491
+     },
+     {
+      "short": "Others",
+      "pct": 28.15,
+      "votes": 445413
+     },
+     {
+      "short": "BJP",
+      "pct": 16.57,
+      "votes": 262217
+     },
+     {
+      "short": "IND",
+      "pct": 7.72,
+      "votes": 122212
+     }
+    ]
+   },
+   "IN-ML": {
+    "total": 1703680,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 65.95,
+      "votes": 1123577
+     },
+     {
+      "short": "INC",
+      "pct": 34.05,
+      "votes": 580103
+     }
+    ]
+   },
+   "IN-MZ": {
+    "total": 491336,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 72.15,
+      "votes": 354502
+     },
+     {
+      "short": "INC",
+      "pct": 20.07,
+      "votes": 98595
+     },
+     {
+      "short": "BJP",
+      "pct": 6.82,
+      "votes": 33533
+     },
+     {
+      "short": "IND",
+      "pct": 0.96,
+      "votes": 4706
+     }
+    ]
+   },
+   "IN-NL": {
+    "total": 760839,
+    "results": [
+     {
+      "short": "INC",
+      "pct": 52.83,
+      "votes": 401951
+     },
+     {
+      "short": "Others",
+      "pct": 46.35,
+      "votes": 352656
+     },
+     {
+      "short": "IND",
+      "pct": 0.82,
+      "votes": 6232
+     }
+    ]
+   },
+   "IN-OR": {
+    "total": 25001211,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 45.34,
+      "votes": 11335549
+     },
+     {
+      "short": "BJD",
+      "pct": 37.53,
+      "votes": 9382711
+     },
+     {
+      "short": "INC",
+      "pct": 12.52,
+      "votes": 3130056
+     },
+     {
+      "short": "Others",
+      "pct": 4.61,
+      "votes": 1152895
+     }
+    ]
+   },
+   "IN-PB": {
+    "total": 13474616,
+    "results": [
+     {
+      "short": "INC",
+      "pct": 26.3,
+      "votes": 3543824
+     },
+     {
+      "short": "AAP",
+      "pct": 26.03,
+      "votes": 3506939
+     },
+     {
+      "short": "Others",
+      "pct": 18.77,
+      "votes": 2528814
+     },
+     {
+      "short": "BJP",
+      "pct": 18.56,
+      "votes": 2500877
+     },
+     {
+      "short": "IND",
+      "pct": 7.85,
+      "votes": 1058241
+     },
+     {
+      "short": "BSP",
+      "pct": 2.49,
+      "votes": 335921
+     }
+    ]
+   },
+   "IN-RJ": {
+    "total": 32830745,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 49.24,
+      "votes": 16165859
+     },
+     {
+      "short": "INC",
+      "pct": 37.91,
+      "votes": 12445396
+     },
+     {
+      "short": "Others",
+      "pct": 7.24,
+      "votes": 2375859
+     },
+     {
+      "short": "IND",
+      "pct": 3.65,
+      "votes": 1198072
+     },
+     {
+      "short": "CPI(M)",
+      "pct": 1.97,
+      "votes": 645559
+     }
+    ]
+   },
+   "IN-SK": {
+    "total": 384912,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 86.38,
+      "votes": 332478
+     },
+     {
+      "short": "IND",
+      "pct": 8.09,
+      "votes": 31158
+     },
+     {
+      "short": "BJP",
+      "pct": 4.95,
+      "votes": 19035
+     },
+     {
+      "short": "INC",
+      "pct": 0.58,
+      "votes": 2241
+     }
+    ]
+   },
+   "IN-TN": {
+    "total": 43681568,
+    "results": [
+     {
+      "short": "DMK",
+      "pct": 26.91,
+      "votes": 11754710
+     },
+     {
+      "short": "Others",
+      "pct": 25.57,
+      "votes": 11169339
+     },
+     {
+      "short": "AIADMK",
+      "pct": 20.44,
+      "votes": 8926508
+     },
+     {
+      "short": "BJP",
+      "pct": 11.26,
+      "votes": 4918293
+     },
+     {
+      "short": "INC",
+      "pct": 10.67,
+      "votes": 4659734
+     },
+     {
+      "short": "IND",
+      "pct": 2.64,
+      "votes": 1152512
+     },
+     {
+      "short": "CPI(M)",
+      "pct": 2.52,
+      "votes": 1100472
+     }
+    ]
+   },
+   "IN-TG": {
+    "total": 22007384,
+    "results": [
+     {
+      "short": "INC",
+      "pct": 40.1,
+      "votes": 8824961
+     },
+     {
+      "short": "BJP",
+      "pct": 35.19,
+      "votes": 7743947
+     },
+     {
+      "short": "Others",
+      "pct": 22.47,
+      "votes": 4944130
+     },
+     {
+      "short": "IND",
+      "pct": 2.25,
+      "votes": 494346
+     }
+    ]
+   },
+   "IN-TR": {
+    "total": 2343252,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 70.79,
+      "votes": 1658788
+     },
+     {
+      "short": "CPI(M)",
+      "pct": 12.4,
+      "votes": 290628
+     },
+     {
+      "short": "INC",
+      "pct": 11.51,
+      "votes": 269763
+     },
+     {
+      "short": "IND",
+      "pct": 3.37,
+      "votes": 79001
+     },
+     {
+      "short": "Others",
+      "pct": 1.92,
+      "votes": 45072
+     }
+    ]
+   },
+   "IN-UP": {
+    "total": 87665149,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 41.37,
+      "votes": 36267072
+     },
+     {
+      "short": "SP",
+      "pct": 33.6,
+      "votes": 29451786
+     },
+     {
+      "short": "INC",
+      "pct": 9.46,
+      "votes": 8294318
+     },
+     {
+      "short": "BSP",
+      "pct": 9.39,
+      "votes": 8233562
+     },
+     {
+      "short": "Others",
+      "pct": 5.71,
+      "votes": 5004280
+     },
+     {
+      "short": "AITC",
+      "pct": 0.47,
+      "votes": 414131
+     }
+    ]
+   },
+   "IN-UT": {
+    "total": 4764848,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 56.81,
+      "votes": 2706910
+     },
+     {
+      "short": "INC",
+      "pct": 32.83,
+      "votes": 1564258
+     },
+     {
+      "short": "IND",
+      "pct": 6.25,
+      "votes": 297572
+     },
+     {
+      "short": "Others",
+      "pct": 2.31,
+      "votes": 109862
+     },
+     {
+      "short": "BSP",
+      "pct": 1.81,
+      "votes": 86246
+     }
+    ]
+   },
+   "IN-WB": {
+    "total": 59900721,
+    "results": [
+     {
+      "short": "AITC",
+      "pct": 46.2,
+      "votes": 27674133
+     },
+     {
+      "short": "BJP",
+      "pct": 39.12,
+      "votes": 23431081
+     },
+     {
+      "short": "CPI(M)",
+      "pct": 5.73,
+      "votes": 3432981
+     },
+     {
+      "short": "INC",
+      "pct": 4.72,
+      "votes": 2827055
+     },
+     {
+      "short": "Others",
+      "pct": 4.23,
+      "votes": 2535471
+     }
+    ]
+   },
+   "IN-AN": {
+    "total": 195864,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 52.17,
+      "votes": 102182
+     },
+     {
+      "short": "INC",
+      "pct": 39.74,
+      "votes": 77829
+     },
+     {
+      "short": "Others",
+      "pct": 6.06,
+      "votes": 11879
+     },
+     {
+      "short": "IND",
+      "pct": 2.03,
+      "votes": 3974
+     }
+    ]
+   },
+   "IN-CH": {
+    "total": 449216,
+    "results": [
+     {
+      "short": "INC",
+      "pct": 48.23,
+      "votes": 216657
+     },
+     {
+      "short": "BJP",
+      "pct": 47.67,
+      "votes": 214153
+     },
+     {
+      "short": "Others",
+      "pct": 4.1,
+      "votes": 18406
+     }
+    ]
+   },
+   "IN-DH": {
+    "total": 297549,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 52.79,
+      "votes": 157076
+     },
+     {
+      "short": "INC",
+      "pct": 25.09,
+      "votes": 74660
+     },
+     {
+      "short": "IND",
+      "pct": 15.39,
+      "votes": 45790
+     },
+     {
+      "short": "Others",
+      "pct": 6.73,
+      "votes": 20023
+     }
+    ]
+   },
+   "IN-DL": {
+    "total": 8912935,
+    "results": [
+     {
+      "short": "BJP",
+      "pct": 54.35,
+      "votes": 4844180
+     },
+     {
+      "short": "AAP",
+      "pct": 24.17,
+      "votes": 2154001
+     },
+     {
+      "short": "INC",
+      "pct": 18.91,
+      "votes": 1685494
+     },
+     {
+      "short": "Others",
+      "pct": 2.57,
+      "votes": 229260
+     }
+    ]
+   },
+   "IN-JK": {
+    "total": 5108391,
+    "results": [
+     {
+      "short": "Others",
+      "pct": 56.26,
+      "votes": 2873805
+     },
+     {
+      "short": "BJP",
+      "pct": 24.36,
+      "votes": 1244404
+     },
+     {
+      "short": "INC",
+      "pct": 19.38,
+      "votes": 990182
+     }
+    ]
+   },
+   "IN-LA": {
+    "total": 136070,
+    "results": [
+     {
+      "short": "IND",
+      "pct": 47.96,
+      "votes": 65259
+     },
+     {
+      "short": "INC",
+      "pct": 27.48,
+      "votes": 37397
+     },
+     {
+      "short": "BJP",
+      "pct": 23.48,
+      "votes": 31956
+     },
+     {
+      "short": "Others",
+      "pct": 1.07,
+      "votes": 1458
+     }
+    ]
+   },
+   "IN-LD": {
+    "total": 49199,
+    "results": [
+     {
+      "short": "INC",
+      "pct": 52.29,
+      "votes": 25726
+     },
+     {
+      "short": "Others",
+      "pct": 47.71,
+      "votes": 23473
+     }
+    ]
+   },
+   "IN-PY": {
+    "total": 807899,
+    "results": [
+     {
+      "short": "INC",
+      "pct": 52.73,
+      "votes": 426005
+     },
+     {
+      "short": "BJP",
+      "pct": 35.83,
+      "votes": 289489
+     },
+     {
+      "short": "Others",
+      "pct": 9.79,
+      "votes": 79085
+     },
+     {
+      "short": "IND",
+      "pct": 1.65,
+      "votes": 13320
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Andhra_Pradesh",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Arunachal_Pradesh",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Assam",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Bihar",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Chhattisgarh",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Goa",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Gujarat",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Haryana",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Himachal_Pradesh",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Jharkhand",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Karnataka",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Kerala",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Madhya_Pradesh",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Maharashtra",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Manipur",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Meghalaya",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Mizoram",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Nagaland",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Odisha",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Punjab",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Rajasthan",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Sikkim",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Tamil_Nadu",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Telangana",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Tripura",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Uttar_Pradesh",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Uttarakhand",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_West_Bengal",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_the_Andaman_and_Nicobar_Islands",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Chandigarh",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Dadra_and_Nagar_Haveli_and_Daman_and_Diu",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Delhi",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Jammu_and_Kashmir",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Ladakh",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Lakshadweep",
+   "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Puducherry"
+  ],
+  "notes": "Compiled from Wikipedia: the national article '2024 Indian general election' and its 36 state/UT articles, using each state's 'Results by alliance or party' table (all-candidate vote counts). Party votes per region are the sum of constituency results as published in that table; national party votes are the sum of the 36 regions. Parties under 1% nationally, NOTA, and votes not listed in a state table (chiefly independents and minor parties in some states) are grouped as Others. Percentages are computed from votes, using total valid votes including NOTA. Where a state table omits some votes, the region total is taken from the largest party's published percentage and the unlisted remainder goes to Others; remainders above 5% of the total: Andaman and Nicobar Islands 5.5%, Bihar 11.4%, Goa 7.7%, Jammu and Kashmir 24.8%, Maharashtra 11.8%, Meghalaya 7.3%, Puducherry 8.6%. Assam: published percentages do not reconcile with the published vote counts, so the listed vote counts are used as the total. Date is the first polling day (polling ran in phases from 19 April to 1 June 2024); results were declared by the Election Commission of India on 4 June 2024, which is the certification date given. The national sum of the 36 regions is 641,959,779 valid votes; the BJP sum is 235,094,443 against 235,974,144 in the national table (about 0.4% lower). The ECI results portal was not accessed; all figures come from Wikipedia."
+ },
+ "presidential": null,
+ "presidential_reason": "India has a parliamentary system; the President is elected indirectly by an electoral college, not by direct popular vote."
+}

@@ -1,0 +1,911 @@
+{
+ "iso3": "MEX",
+ "country": "Mexico",
+ "legislative": {
+  "name": "2024 Mexican Chamber of Deputies election",
+  "date": "2024-06-02",
+  "body": "Chamber of Deputies",
+  "vote": "party-list (PR) vote, national totals only",
+  "certified": "August 2024, INE (exact certification date not stated in the source; Wikipedia records the PR seat-assignment draft on 21 August 2024)",
+  "national": [
+   {
+    "party": "National Regeneration Movement",
+    "short": "Morena",
+    "pct": 42.4,
+    "votes": 24286317
+   },
+   {
+    "party": "Ecologist Green Party of Mexico",
+    "short": "PVEM",
+    "pct": 8.72,
+    "votes": 4993988
+   },
+   {
+    "party": "Labor Party",
+    "short": "PT",
+    "pct": 5.68,
+    "votes": 3254718
+   },
+   {
+    "party": "National Action Party",
+    "short": "PAN",
+    "pct": 17.55,
+    "votes": 10049375
+   },
+   {
+    "party": "Institutional Revolutionary Party",
+    "short": "PRI",
+    "pct": 11.56,
+    "votes": 6623796
+   },
+   {
+    "party": "Party of the Democratic Revolution",
+    "short": "PRD",
+    "pct": 2.53,
+    "votes": 1449660
+   },
+   {
+    "party": "Citizens' Movement",
+    "short": "MC",
+    "pct": 11.34,
+    "votes": 6497404
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.21,
+    "votes": 121341
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Mexican_Chamber_of_Deputies_election",
+   "https://en.wikipedia.org/wiki/2024_Mexican_general_election",
+   "https://centralelectoral.ine.mx/2024/06/09/concluye-ine-computos-del-proceso-electoral-federal-2023-2024/"
+  ],
+  "notes": "National figures are the party-list (PR) vote column from Wikipedia, citing INE; percentages are of the sum of listed party-list votes (valid PR votes), not the 57,274,362 figure as printed, and the Wikipedia tables are not internally consistent across page versions. NO REGIONAL DATA: the Wikipedia articles list the 300 single-member winners by district and the PR seats by electoral region, but do not publish constituency or PR vote totals by state. The job rule asks for district vote sums per region; I did not obtain them, so no legislative regions are filled. The validator therefore reports legislative.regions as missing. I did not fill them from the presidential figures. An attempt to read INE computos data directly was not completed."
+ },
+ "presidential": {
+  "name": "2024 Mexican presidential election",
+  "date": "2024-06-02",
+  "round": "single round (no runoff)",
+  "certified": "2024-08-15, official certification of Claudia Sheinbaum's victory after all challenges (per Wikipedia)",
+  "national": [
+   {
+    "party": "Sigamos Haciendo Historia (Morena, PVEM, PT)",
+    "short": "SHH",
+    "candidate": "Claudia Sheinbaum",
+    "pct": 61.18,
+    "votes": 35924519
+   },
+   {
+    "party": "Fuerza y Corazón por México (PAN, PRI, PRD)",
+    "short": "FCM",
+    "candidate": "Xóchitl Gálvez",
+    "pct": 28.11,
+    "votes": 16502697
+   },
+   {
+    "party": "Citizens' Movement",
+    "short": "MC",
+    "candidate": "Jorge Álvarez Máynez",
+    "pct": 10.57,
+    "votes": 6204710
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.14,
+    "votes": 83114
+   }
+  ],
+  "regions": {
+   "MX-AGU": {
+    "total": 652037,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 43.66,
+      "votes": 284706
+     },
+     {
+      "short": "FCM",
+      "pct": 46.97,
+      "votes": 306262
+     },
+     {
+      "short": "MC",
+      "pct": 9.12,
+      "votes": 59498
+     },
+     {
+      "short": "Others",
+      "pct": 0.24,
+      "votes": 1571
+     }
+    ]
+   },
+   "MX-BCN": {
+    "total": 1528821,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 68.02,
+      "votes": 1039973
+     },
+     {
+      "short": "FCM",
+      "pct": 21.63,
+      "votes": 330657
+     },
+     {
+      "short": "MC",
+      "pct": 10.16,
+      "votes": 155262
+     },
+     {
+      "short": "Others",
+      "pct": 0.19,
+      "votes": 2929
+     }
+    ]
+   },
+   "MX-BCS": {
+    "total": 332550,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 60.48,
+      "votes": 201126
+     },
+     {
+      "short": "FCM",
+      "pct": 30.41,
+      "votes": 101136
+     },
+     {
+      "short": "MC",
+      "pct": 8.97,
+      "votes": 29825
+     },
+     {
+      "short": "Others",
+      "pct": 0.14,
+      "votes": 463
+     }
+    ]
+   },
+   "MX-CAM": {
+    "total": 439573,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 62.63,
+      "votes": 275315
+     },
+     {
+      "short": "FCM",
+      "pct": 15.82,
+      "votes": 69546
+     },
+     {
+      "short": "MC",
+      "pct": 21.45,
+      "votes": 94280
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 432
+     }
+    ]
+   },
+   "MX-COA": {
+    "total": 1557705,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 54.79,
+      "votes": 853437
+     },
+     {
+      "short": "FCM",
+      "pct": 39.62,
+      "votes": 617208
+     },
+     {
+      "short": "MC",
+      "pct": 5.51,
+      "votes": 85857
+     },
+     {
+      "short": "Others",
+      "pct": 0.08,
+      "votes": 1203
+     }
+    ]
+   },
+   "MX-COL": {
+    "total": 338463,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 55.57,
+      "votes": 188093
+     },
+     {
+      "short": "FCM",
+      "pct": 30.6,
+      "votes": 103580
+     },
+     {
+      "short": "MC",
+      "pct": 13.62,
+      "votes": 46092
+     },
+     {
+      "short": "Others",
+      "pct": 0.21,
+      "votes": 698
+     }
+    ]
+   },
+   "MX-CHP": {
+    "total": 2367660,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 74.73,
+      "votes": 1769444
+     },
+     {
+      "short": "FCM",
+      "pct": 17.44,
+      "votes": 412846
+     },
+     {
+      "short": "MC",
+      "pct": 7.73,
+      "votes": 183101
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 2269
+     }
+    ]
+   },
+   "MX-CHH": {
+    "total": 1604916,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 55.2,
+      "votes": 885869
+     },
+     {
+      "short": "FCM",
+      "pct": 34.87,
+      "votes": 559690
+     },
+     {
+      "short": "MC",
+      "pct": 9.79,
+      "votes": 157077
+     },
+     {
+      "short": "Others",
+      "pct": 0.14,
+      "votes": 2280
+     }
+    ]
+   },
+   "MX-DIF": {
+    "total": 5510248,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 56.18,
+      "votes": 3095413
+     },
+     {
+      "short": "FCM",
+      "pct": 35.16,
+      "votes": 1937152
+     },
+     {
+      "short": "MC",
+      "pct": 8.49,
+      "votes": 467960
+     },
+     {
+      "short": "Others",
+      "pct": 0.18,
+      "votes": 9723
+     }
+    ]
+   },
+   "MX-DUR": {
+    "total": 762347,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 59.72,
+      "votes": 455237
+     },
+     {
+      "short": "FCM",
+      "pct": 32.83,
+      "votes": 250283
+     },
+     {
+      "short": "MC",
+      "pct": 7.36,
+      "votes": 56129
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 698
+     }
+    ]
+   },
+   "MX-GUA": {
+    "total": 2702024,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 48.21,
+      "votes": 1302706
+     },
+     {
+      "short": "FCM",
+      "pct": 40.83,
+      "votes": 1103326
+     },
+     {
+      "short": "MC",
+      "pct": 10.78,
+      "votes": 291379
+     },
+     {
+      "short": "Others",
+      "pct": 0.17,
+      "votes": 4613
+     }
+    ]
+   },
+   "MX-GRO": {
+    "total": 1502231,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 73.95,
+      "votes": 1110844
+     },
+     {
+      "short": "FCM",
+      "pct": 19.38,
+      "votes": 291130
+     },
+     {
+      "short": "MC",
+      "pct": 6.58,
+      "votes": 98827
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 1430
+     }
+    ]
+   },
+   "MX-HID": {
+    "total": 1512414,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 69.02,
+      "votes": 1043873
+     },
+     {
+      "short": "FCM",
+      "pct": 20.3,
+      "votes": 307056
+     },
+     {
+      "short": "MC",
+      "pct": 10.57,
+      "votes": 159899
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 1586
+     }
+    ]
+   },
+   "MX-JAL": {
+    "total": 3784856,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 45.47,
+      "votes": 1720921
+     },
+     {
+      "short": "FCM",
+      "pct": 36.59,
+      "votes": 1384825
+     },
+     {
+      "short": "MC",
+      "pct": 17.71,
+      "votes": 670462
+     },
+     {
+      "short": "Others",
+      "pct": 0.23,
+      "votes": 8648
+     }
+    ]
+   },
+   "MX-MEX": {
+    "total": 8282718,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 61.88,
+      "votes": 5125040
+     },
+     {
+      "short": "FCM",
+      "pct": 27.06,
+      "votes": 2241267
+     },
+     {
+      "short": "MC",
+      "pct": 10.93,
+      "votes": 905529
+     },
+     {
+      "short": "Others",
+      "pct": 0.13,
+      "votes": 10882
+     }
+    ]
+   },
+   "MX-MIC": {
+    "total": 2002130,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 56.97,
+      "votes": 1140630
+     },
+     {
+      "short": "FCM",
+      "pct": 30.33,
+      "votes": 607301
+     },
+     {
+      "short": "MC",
+      "pct": 12.51,
+      "votes": 250391
+     },
+     {
+      "short": "Others",
+      "pct": 0.19,
+      "votes": 3808
+     }
+    ]
+   },
+   "MX-MOR": {
+    "total": 970064,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 65.1,
+      "votes": 631526
+     },
+     {
+      "short": "FCM",
+      "pct": 21.77,
+      "votes": 211169
+     },
+     {
+      "short": "MC",
+      "pct": 13.02,
+      "votes": 126294
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 1075
+     }
+    ]
+   },
+   "MX-NAY": {
+    "total": 527581,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 64.97,
+      "votes": 342762
+     },
+     {
+      "short": "FCM",
+      "pct": 20.75,
+      "votes": 109487
+     },
+     {
+      "short": "MC",
+      "pct": 14.14,
+      "votes": 74621
+     },
+     {
+      "short": "Others",
+      "pct": 0.13,
+      "votes": 711
+     }
+    ]
+   },
+   "MX-NLE": {
+    "total": 2513623,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 46.12,
+      "votes": 1159159
+     },
+     {
+      "short": "FCM",
+      "pct": 35.33,
+      "votes": 888064
+     },
+     {
+      "short": "MC",
+      "pct": 18.42,
+      "votes": 463002
+     },
+     {
+      "short": "Others",
+      "pct": 0.14,
+      "votes": 3398
+     }
+    ]
+   },
+   "MX-OAX": {
+    "total": 1839446,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 78.35,
+      "votes": 1441211
+     },
+     {
+      "short": "FCM",
+      "pct": 14.79,
+      "votes": 271981
+     },
+     {
+      "short": "MC",
+      "pct": 6.77,
+      "votes": 124621
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 1633
+     }
+    ]
+   },
+   "MX-PUE": {
+    "total": 3199062,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 67.11,
+      "votes": 2146741
+     },
+     {
+      "short": "FCM",
+      "pct": 22.39,
+      "votes": 716148
+     },
+     {
+      "short": "MC",
+      "pct": 10.38,
+      "votes": 332071
+     },
+     {
+      "short": "Others",
+      "pct": 0.13,
+      "votes": 4102
+     }
+    ]
+   },
+   "MX-QUE": {
+    "total": 1190910,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 52.26,
+      "votes": 622335
+     },
+     {
+      "short": "FCM",
+      "pct": 37.74,
+      "votes": 449501
+     },
+     {
+      "short": "MC",
+      "pct": 9.75,
+      "votes": 116117
+     },
+     {
+      "short": "Others",
+      "pct": 0.25,
+      "votes": 2957
+     }
+    ]
+   },
+   "MX-ROO": {
+    "total": 809582,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 74.77,
+      "votes": 605361
+     },
+     {
+      "short": "FCM",
+      "pct": 17.17,
+      "votes": 138992
+     },
+     {
+      "short": "MC",
+      "pct": 7.89,
+      "votes": 63890
+     },
+     {
+      "short": "Others",
+      "pct": 0.17,
+      "votes": 1339
+     }
+    ]
+   },
+   "MX-SLP": {
+    "total": 1323516,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 62.47,
+      "votes": 826746
+     },
+     {
+      "short": "FCM",
+      "pct": 26.29,
+      "votes": 347948
+     },
+     {
+      "short": "MC",
+      "pct": 11.09,
+      "votes": 146802
+     },
+     {
+      "short": "Others",
+      "pct": 0.15,
+      "votes": 2020
+     }
+    ]
+   },
+   "MX-SIN": {
+    "total": 1302938,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 66.94,
+      "votes": 872249
+     },
+     {
+      "short": "FCM",
+      "pct": 25.05,
+      "votes": 326368
+     },
+     {
+      "short": "MC",
+      "pct": 7.92,
+      "votes": 103193
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 1128
+     }
+    ]
+   },
+   "MX-SON": {
+    "total": 1150318,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 65.22,
+      "votes": 750219
+     },
+     {
+      "short": "FCM",
+      "pct": 25.29,
+      "votes": 290917
+     },
+     {
+      "short": "MC",
+      "pct": 9.37,
+      "votes": 107759
+     },
+     {
+      "short": "Others",
+      "pct": 0.12,
+      "votes": 1423
+     }
+    ]
+   },
+   "MX-TAB": {
+    "total": 1088305,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 82.43,
+      "votes": 897143
+     },
+     {
+      "short": "FCM",
+      "pct": 11.4,
+      "votes": 124037
+     },
+     {
+      "short": "MC",
+      "pct": 6.07,
+      "votes": 66018
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 1107
+     }
+    ]
+   },
+   "MX-TAM": {
+    "total": 1595336,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 63.54,
+      "votes": 1013715
+     },
+     {
+      "short": "FCM",
+      "pct": 26.78,
+      "votes": 427228
+     },
+     {
+      "short": "MC",
+      "pct": 9.56,
+      "votes": 152528
+     },
+     {
+      "short": "Others",
+      "pct": 0.12,
+      "votes": 1865
+     }
+    ]
+   },
+   "MX-TLA": {
+    "total": 725922,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 70.64,
+      "votes": 512774
+     },
+     {
+      "short": "FCM",
+      "pct": 15.03,
+      "votes": 109112
+     },
+     {
+      "short": "MC",
+      "pct": 14.22,
+      "votes": 103236
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 800
+     }
+    ]
+   },
+   "MX-VER": {
+    "total": 3586634,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 68.07,
+      "votes": 2441410
+     },
+     {
+      "short": "FCM",
+      "pct": 23.61,
+      "votes": 846842
+     },
+     {
+      "short": "MC",
+      "pct": 8.21,
+      "votes": 294613
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 3769
+     }
+    ]
+   },
+   "MX-YUC": {
+    "total": 1259674,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 61.91,
+      "votes": 779851
+     },
+     {
+      "short": "FCM",
+      "pct": 31.01,
+      "votes": 390645
+     },
+     {
+      "short": "MC",
+      "pct": 6.99,
+      "votes": 88001
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 1177
+     }
+    ]
+   },
+   "MX-ZAC": {
+    "total": 751432,
+    "results": [
+     {
+      "short": "SHH",
+      "pct": 51.73,
+      "votes": 388690
+     },
+     {
+      "short": "FCM",
+      "pct": 30.74,
+      "votes": 230993
+     },
+     {
+      "short": "MC",
+      "pct": 17.35,
+      "votes": 130376
+     },
+     {
+      "short": "Others",
+      "pct": 0.18,
+      "votes": 1373
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Mexican_general_election",
+   "https://computos2024.ine.mx/presidencia/nacional/candidatura"
+  ],
+  "notes": "Presidential data is in the 2024 Mexican general election article (the 2024 Mexican presidential election title redirects there). Regional figures are the By state table (INE), 31 states plus Mexico City (MX-DIF). Percentages and totals are recomputed as shares of valid votes (candidate votes plus write-ins); the Wikipedia percentages are of all votes including invalid ballots. Coalition labels: SHH (Sheinbaum: Morena, PVEM, PT), FCM (Gálvez: PAN, PRI, PRD), MC (Máynez). Write-ins are shown as Others. Jalisco: the Wikipedia valid-plus-invalid total is 4 votes off the printed total (3,872,335 vs 3,872,339); the figure used is the sum of the parts. Job-file id MX-X01~ has no name and matches no state in the source, so it is left out. Mexico City is mapped to MX-DIF (Distrito Federal) and the state of México to MX-MEX."
+ },
+ "presidential_reason": ""
+}

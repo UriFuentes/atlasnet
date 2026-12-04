@@ -1,0 +1,1127 @@
+{
+ "iso3": "SWE",
+ "country": "Sweden",
+ "legislative": {
+  "name": "2026 Swedish general election",
+  "date": "2026-09-13",
+  "body": "Riksdag",
+  "vote": "party-list vote (proportional; summed across the 29 constituencies, grouped into the 21 counties)",
+  "certified": "2026-10-06, Swedish Election Authority (Valmyndigheten), decision on Riksdag election results",
+  "national": [
+   {
+    "party": "Swedish Social Democratic Party",
+    "short": "S",
+    "pct": 28.02,
+    "votes": 1895989
+   },
+   {
+    "party": "Moderate Party",
+    "short": "M",
+    "pct": 19.85,
+    "votes": 1343448
+   },
+   {
+    "party": "Sweden Democrats",
+    "short": "SD",
+    "pct": 17.48,
+    "votes": 1183248
+   },
+   {
+    "party": "Left Party",
+    "short": "V",
+    "pct": 8.4,
+    "votes": 568781
+   },
+   {
+    "party": "Centre Party",
+    "short": "C",
+    "pct": 7.03,
+    "votes": 475780
+   },
+   {
+    "party": "Christian Democrats",
+    "short": "KD",
+    "pct": 6.17,
+    "votes": 417490
+   },
+   {
+    "party": "Green Party",
+    "short": "MP",
+    "pct": 6.12,
+    "votes": 414307
+   },
+   {
+    "party": "Liberal Party",
+    "short": "L",
+    "pct": 5.34,
+    "votes": 361187
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.58,
+    "votes": 107199
+   }
+  ],
+  "regions": {
+   "SE-K": {
+    "total": 104309,
+    "results": [
+     {
+      "short": "S",
+      "pct": 28.66,
+      "votes": 29892
+     },
+     {
+      "short": "M",
+      "pct": 18.3,
+      "votes": 19092
+     },
+     {
+      "short": "SD",
+      "pct": 24.41,
+      "votes": 25467
+     },
+     {
+      "short": "V",
+      "pct": 5.86,
+      "votes": 6113
+     },
+     {
+      "short": "C",
+      "pct": 5.44,
+      "votes": 5672
+     },
+     {
+      "short": "KD",
+      "pct": 7.29,
+      "votes": 7601
+     },
+     {
+      "short": "MP",
+      "pct": 3.82,
+      "votes": 3985
+     },
+     {
+      "short": "L",
+      "pct": 4.86,
+      "votes": 5066
+     },
+     {
+      "short": "Others",
+      "pct": 1.36,
+      "votes": 1421
+     }
+    ]
+   },
+   "SE-W": {
+    "total": 187850,
+    "results": [
+     {
+      "short": "S",
+      "pct": 29.52,
+      "votes": 55451
+     },
+     {
+      "short": "M",
+      "pct": 18.35,
+      "votes": 34477
+     },
+     {
+      "short": "SD",
+      "pct": 22.29,
+      "votes": 41863
+     },
+     {
+      "short": "V",
+      "pct": 5.76,
+      "votes": 10814
+     },
+     {
+      "short": "C",
+      "pct": 6.49,
+      "votes": 12200
+     },
+     {
+      "short": "KD",
+      "pct": 7.08,
+      "votes": 13294
+     },
+     {
+      "short": "MP",
+      "pct": 4.74,
+      "votes": 8913
+     },
+     {
+      "short": "L",
+      "pct": 4.03,
+      "votes": 7579
+     },
+     {
+      "short": "Others",
+      "pct": 1.73,
+      "votes": 3259
+     }
+    ]
+   },
+   "SE-O": {
+    "total": 1141023,
+    "results": [
+     {
+      "short": "S",
+      "pct": 27.11,
+      "votes": 309348
+     },
+     {
+      "short": "M",
+      "pct": 19.52,
+      "votes": 222755
+     },
+     {
+      "short": "SD",
+      "pct": 17.43,
+      "votes": 198902
+     },
+     {
+      "short": "V",
+      "pct": 9.4,
+      "votes": 107205
+     },
+     {
+      "short": "C",
+      "pct": 6.62,
+      "votes": 75494
+     },
+     {
+      "short": "KD",
+      "pct": 6.6,
+      "votes": 75266
+     },
+     {
+      "short": "MP",
+      "pct": 6.34,
+      "votes": 72310
+     },
+     {
+      "short": "L",
+      "pct": 5.47,
+      "votes": 62361
+     },
+     {
+      "short": "Others",
+      "pct": 1.52,
+      "votes": 17382
+     }
+    ]
+   },
+   "SE-I": {
+    "total": 41526,
+    "results": [
+     {
+      "short": "S",
+      "pct": 31.11,
+      "votes": 12920
+     },
+     {
+      "short": "M",
+      "pct": 18.3,
+      "votes": 7599
+     },
+     {
+      "short": "SD",
+      "pct": 13.49,
+      "votes": 5601
+     },
+     {
+      "short": "V",
+      "pct": 6.74,
+      "votes": 2799
+     },
+     {
+      "short": "C",
+      "pct": 10.73,
+      "votes": 4457
+     },
+     {
+      "short": "KD",
+      "pct": 5.24,
+      "votes": 2175
+     },
+     {
+      "short": "MP",
+      "pct": 7.88,
+      "votes": 3274
+     },
+     {
+      "short": "L",
+      "pct": 5.28,
+      "votes": 2193
+     },
+     {
+      "short": "Others",
+      "pct": 1.22,
+      "votes": 508
+     }
+    ]
+   },
+   "SE-X": {
+    "total": 184537,
+    "results": [
+     {
+      "short": "S",
+      "pct": 31.82,
+      "votes": 58720
+     },
+     {
+      "short": "M",
+      "pct": 17.73,
+      "votes": 32717
+     },
+     {
+      "short": "SD",
+      "pct": 21.53,
+      "votes": 39727
+     },
+     {
+      "short": "V",
+      "pct": 6.76,
+      "votes": 12469
+     },
+     {
+      "short": "C",
+      "pct": 6.06,
+      "votes": 11180
+     },
+     {
+      "short": "KD",
+      "pct": 6.18,
+      "votes": 11411
+     },
+     {
+      "short": "MP",
+      "pct": 4.22,
+      "votes": 7780
+     },
+     {
+      "short": "L",
+      "pct": 4.03,
+      "votes": 7434
+     },
+     {
+      "short": "Others",
+      "pct": 1.68,
+      "votes": 3099
+     }
+    ]
+   },
+   "SE-N": {
+    "total": 230235,
+    "results": [
+     {
+      "short": "S",
+      "pct": 25.58,
+      "votes": 58887
+     },
+     {
+      "short": "M",
+      "pct": 23.33,
+      "votes": 53723
+     },
+     {
+      "short": "SD",
+      "pct": 19.57,
+      "votes": 45064
+     },
+     {
+      "short": "V",
+      "pct": 5.25,
+      "votes": 12095
+     },
+     {
+      "short": "C",
+      "pct": 7.54,
+      "votes": 17369
+     },
+     {
+      "short": "KD",
+      "pct": 7.05,
+      "votes": 16228
+     },
+     {
+      "short": "MP",
+      "pct": 4.4,
+      "votes": 10124
+     },
+     {
+      "short": "L",
+      "pct": 5.95,
+      "votes": 13695
+     },
+     {
+      "short": "Others",
+      "pct": 1.32,
+      "votes": 3050
+     }
+    ]
+   },
+   "SE-Z": {
+    "total": 86814,
+    "results": [
+     {
+      "short": "S",
+      "pct": 31.5,
+      "votes": 27343
+     },
+     {
+      "short": "M",
+      "pct": 17.45,
+      "votes": 15148
+     },
+     {
+      "short": "SD",
+      "pct": 17.59,
+      "votes": 15272
+     },
+     {
+      "short": "V",
+      "pct": 6.02,
+      "votes": 5227
+     },
+     {
+      "short": "C",
+      "pct": 10.07,
+      "votes": 8745
+     },
+     {
+      "short": "KD",
+      "pct": 5.46,
+      "votes": 4736
+     },
+     {
+      "short": "MP",
+      "pct": 6.64,
+      "votes": 5762
+     },
+     {
+      "short": "L",
+      "pct": 3.54,
+      "votes": 3072
+     },
+     {
+      "short": "Others",
+      "pct": 1.74,
+      "votes": 1509
+     }
+    ]
+   },
+   "SE-F": {
+    "total": 236678,
+    "results": [
+     {
+      "short": "S",
+      "pct": 26.58,
+      "votes": 62904
+     },
+     {
+      "short": "M",
+      "pct": 19.75,
+      "votes": 46733
+     },
+     {
+      "short": "SD",
+      "pct": 20.58,
+      "votes": 48704
+     },
+     {
+      "short": "V",
+      "pct": 5.96,
+      "votes": 14106
+     },
+     {
+      "short": "C",
+      "pct": 7.0,
+      "votes": 16567
+     },
+     {
+      "short": "KD",
+      "pct": 10.24,
+      "votes": 24225
+     },
+     {
+      "short": "MP",
+      "pct": 3.82,
+      "votes": 9032
+     },
+     {
+      "short": "L",
+      "pct": 4.59,
+      "votes": 10874
+     },
+     {
+      "short": "Others",
+      "pct": 1.49,
+      "votes": 3533
+     }
+    ]
+   },
+   "SE-H": {
+    "total": 161796,
+    "results": [
+     {
+      "short": "S",
+      "pct": 29.03,
+      "votes": 46974
+     },
+     {
+      "short": "M",
+      "pct": 18.74,
+      "votes": 30324
+     },
+     {
+      "short": "SD",
+      "pct": 21.36,
+      "votes": 34565
+     },
+     {
+      "short": "V",
+      "pct": 6.14,
+      "votes": 9930
+     },
+     {
+      "short": "C",
+      "pct": 6.41,
+      "votes": 10365
+     },
+     {
+      "short": "KD",
+      "pct": 8.39,
+      "votes": 13575
+     },
+     {
+      "short": "MP",
+      "pct": 4.13,
+      "votes": 6686
+     },
+     {
+      "short": "L",
+      "pct": 4.26,
+      "votes": 6888
+     },
+     {
+      "short": "Others",
+      "pct": 1.54,
+      "votes": 2489
+     }
+    ]
+   },
+   "SE-G": {
+    "total": 128547,
+    "results": [
+     {
+      "short": "S",
+      "pct": 27.67,
+      "votes": 35565
+     },
+     {
+      "short": "M",
+      "pct": 19.96,
+      "votes": 25662
+     },
+     {
+      "short": "SD",
+      "pct": 20.34,
+      "votes": 26144
+     },
+     {
+      "short": "V",
+      "pct": 7.62,
+      "votes": 9798
+     },
+     {
+      "short": "C",
+      "pct": 6.23,
+      "votes": 8008
+     },
+     {
+      "short": "KD",
+      "pct": 7.98,
+      "votes": 10256
+     },
+     {
+      "short": "MP",
+      "pct": 4.45,
+      "votes": 5714
+     },
+     {
+      "short": "L",
+      "pct": 4.38,
+      "votes": 5626
+     },
+     {
+      "short": "Others",
+      "pct": 1.38,
+      "votes": 1774
+     }
+    ]
+   },
+   "SE-M": {
+    "total": 891511,
+    "results": [
+     {
+      "short": "S",
+      "pct": 25.1,
+      "votes": 223791
+     },
+     {
+      "short": "M",
+      "pct": 20.37,
+      "votes": 181587
+     },
+     {
+      "short": "SD",
+      "pct": 20.91,
+      "votes": 186410
+     },
+     {
+      "short": "V",
+      "pct": 9.07,
+      "votes": 80904
+     },
+     {
+      "short": "C",
+      "pct": 6.25,
+      "votes": 55728
+     },
+     {
+      "short": "KD",
+      "pct": 5.17,
+      "votes": 46088
+     },
+     {
+      "short": "MP",
+      "pct": 6.25,
+      "votes": 55724
+     },
+     {
+      "short": "L",
+      "pct": 5.64,
+      "votes": 50320
+     },
+     {
+      "short": "Others",
+      "pct": 1.23,
+      "votes": 10959
+     }
+    ]
+   },
+   "SE-BD": {
+    "total": 160359,
+    "results": [
+     {
+      "short": "S",
+      "pct": 37.52,
+      "votes": 60172
+     },
+     {
+      "short": "M",
+      "pct": 16.37,
+      "votes": 26250
+     },
+     {
+      "short": "SD",
+      "pct": 18.11,
+      "votes": 29040
+     },
+     {
+      "short": "V",
+      "pct": 6.86,
+      "votes": 10996
+     },
+     {
+      "short": "C",
+      "pct": 5.14,
+      "votes": 8238
+     },
+     {
+      "short": "KD",
+      "pct": 6.45,
+      "votes": 10342
+     },
+     {
+      "short": "MP",
+      "pct": 4.55,
+      "votes": 7289
+     },
+     {
+      "short": "L",
+      "pct": 3.35,
+      "votes": 5380
+     },
+     {
+      "short": "Others",
+      "pct": 1.65,
+      "votes": 2652
+     }
+    ]
+   },
+   "SE-AB": {
+    "total": 1539621,
+    "results": [
+     {
+      "short": "S",
+      "pct": 26.05,
+      "votes": 401071
+     },
+     {
+      "short": "M",
+      "pct": 21.81,
+      "votes": 335750
+     },
+     {
+      "short": "SD",
+      "pct": 12.14,
+      "votes": 186898
+     },
+     {
+      "short": "V",
+      "pct": 10.19,
+      "votes": 156902
+     },
+     {
+      "short": "C",
+      "pct": 8.65,
+      "votes": 133169
+     },
+     {
+      "short": "KD",
+      "pct": 4.94,
+      "votes": 76101
+     },
+     {
+      "short": "MP",
+      "pct": 8.01,
+      "votes": 123319
+     },
+     {
+      "short": "L",
+      "pct": 6.83,
+      "votes": 105185
+     },
+     {
+      "short": "Others",
+      "pct": 1.38,
+      "votes": 21226
+     }
+    ]
+   },
+   "SE-D": {
+    "total": 190962,
+    "results": [
+     {
+      "short": "S",
+      "pct": 30.54,
+      "votes": 58319
+     },
+     {
+      "short": "M",
+      "pct": 19.57,
+      "votes": 37380
+     },
+     {
+      "short": "SD",
+      "pct": 20.18,
+      "votes": 38535
+     },
+     {
+      "short": "V",
+      "pct": 7.33,
+      "votes": 14005
+     },
+     {
+      "short": "C",
+      "pct": 5.58,
+      "votes": 10664
+     },
+     {
+      "short": "KD",
+      "pct": 5.75,
+      "votes": 10977
+     },
+     {
+      "short": "MP",
+      "pct": 4.85,
+      "votes": 9254
+     },
+     {
+      "short": "L",
+      "pct": 4.53,
+      "votes": 8654
+     },
+     {
+      "short": "Others",
+      "pct": 1.66,
+      "votes": 3174
+     }
+    ]
+   },
+   "SE-C": {
+    "total": 265992,
+    "results": [
+     {
+      "short": "S",
+      "pct": 27.07,
+      "votes": 72015
+     },
+     {
+      "short": "M",
+      "pct": 18.36,
+      "votes": 48826
+     },
+     {
+      "short": "SD",
+      "pct": 15.61,
+      "votes": 41523
+     },
+     {
+      "short": "V",
+      "pct": 9.69,
+      "votes": 25773
+     },
+     {
+      "short": "C",
+      "pct": 7.73,
+      "votes": 20548
+     },
+     {
+      "short": "KD",
+      "pct": 6.64,
+      "votes": 17672
+     },
+     {
+      "short": "MP",
+      "pct": 8.35,
+      "votes": 22199
+     },
+     {
+      "short": "L",
+      "pct": 4.98,
+      "votes": 13246
+     },
+     {
+      "short": "Others",
+      "pct": 1.58,
+      "votes": 4190
+     }
+    ]
+   },
+   "SE-S": {
+    "total": 184781,
+    "results": [
+     {
+      "short": "S",
+      "pct": 31.06,
+      "votes": 57395
+     },
+     {
+      "short": "M",
+      "pct": 20.1,
+      "votes": 37149
+     },
+     {
+      "short": "SD",
+      "pct": 19.71,
+      "votes": 36422
+     },
+     {
+      "short": "V",
+      "pct": 5.81,
+      "votes": 10740
+     },
+     {
+      "short": "C",
+      "pct": 6.05,
+      "votes": 11185
+     },
+     {
+      "short": "KD",
+      "pct": 6.86,
+      "votes": 12668
+     },
+     {
+      "short": "MP",
+      "pct": 4.36,
+      "votes": 8064
+     },
+     {
+      "short": "L",
+      "pct": 4.44,
+      "votes": 8208
+     },
+     {
+      "short": "Others",
+      "pct": 1.6,
+      "votes": 2950
+     }
+    ]
+   },
+   "SE-AC": {
+    "total": 181055,
+    "results": [
+     {
+      "short": "S",
+      "pct": 36.94,
+      "votes": 66875
+     },
+     {
+      "short": "M",
+      "pct": 15.39,
+      "votes": 27859
+     },
+     {
+      "short": "SD",
+      "pct": 12.75,
+      "votes": 23081
+     },
+     {
+      "short": "V",
+      "pct": 9.34,
+      "votes": 16915
+     },
+     {
+      "short": "C",
+      "pct": 7.19,
+      "votes": 13025
+     },
+     {
+      "short": "KD",
+      "pct": 5.91,
+      "votes": 10697
+     },
+     {
+      "short": "MP",
+      "pct": 7.49,
+      "votes": 13552
+     },
+     {
+      "short": "L",
+      "pct": 3.5,
+      "votes": 6337
+     },
+     {
+      "short": "Others",
+      "pct": 1.5,
+      "votes": 2714
+     }
+    ]
+   },
+   "SE-Y": {
+    "total": 158985,
+    "results": [
+     {
+      "short": "S",
+      "pct": 34.38,
+      "votes": 54658
+     },
+     {
+      "short": "M",
+      "pct": 16.24,
+      "votes": 25812
+     },
+     {
+      "short": "SD",
+      "pct": 19.17,
+      "votes": 30481
+     },
+     {
+      "short": "V",
+      "pct": 6.34,
+      "votes": 10072
+     },
+     {
+      "short": "C",
+      "pct": 6.91,
+      "votes": 10988
+     },
+     {
+      "short": "KD",
+      "pct": 7.02,
+      "votes": 11156
+     },
+     {
+      "short": "MP",
+      "pct": 4.6,
+      "votes": 7315
+     },
+     {
+      "short": "L",
+      "pct": 3.69,
+      "votes": 5868
+     },
+     {
+      "short": "Others",
+      "pct": 1.66,
+      "votes": 2635
+     }
+    ]
+   },
+   "SE-U": {
+    "total": 176628,
+    "results": [
+     {
+      "short": "S",
+      "pct": 30.47,
+      "votes": 53813
+     },
+     {
+      "short": "M",
+      "pct": 19.73,
+      "votes": 34854
+     },
+     {
+      "short": "SD",
+      "pct": 20.38,
+      "votes": 35997
+     },
+     {
+      "short": "V",
+      "pct": 7.98,
+      "votes": 14087
+     },
+     {
+      "short": "C",
+      "pct": 5.3,
+      "votes": 9360
+     },
+     {
+      "short": "KD",
+      "pct": 5.6,
+      "votes": 9894
+     },
+     {
+      "short": "MP",
+      "pct": 3.74,
+      "votes": 6600
+     },
+     {
+      "short": "L",
+      "pct": 5.03,
+      "votes": 8893
+     },
+     {
+      "short": "Others",
+      "pct": 1.77,
+      "votes": 3130
+     }
+    ]
+   },
+   "SE-T": {
+    "total": 203013,
+    "results": [
+     {
+      "short": "S",
+      "pct": 30.35,
+      "votes": 61609
+     },
+     {
+      "short": "M",
+      "pct": 17.63,
+      "votes": 35795
+     },
+     {
+      "short": "SD",
+      "pct": 17.76,
+      "votes": 36056
+     },
+     {
+      "short": "V",
+      "pct": 7.82,
+      "votes": 15874
+     },
+     {
+      "short": "C",
+      "pct": 5.72,
+      "votes": 11605
+     },
+     {
+      "short": "KD",
+      "pct": 6.2,
+      "votes": 12589
+     },
+     {
+      "short": "MP",
+      "pct": 4.88,
+      "votes": 9901
+     },
+     {
+      "short": "L",
+      "pct": 4.43,
+      "votes": 9000
+     },
+     {
+      "short": "Others",
+      "pct": 5.21,
+      "votes": 10584
+     }
+    ]
+   },
+   "SE-E": {
+    "total": 311207,
+    "results": [
+     {
+      "short": "S",
+      "pct": 28.36,
+      "votes": 88267
+     },
+     {
+      "short": "M",
+      "pct": 20.55,
+      "votes": 63956
+     },
+     {
+      "short": "SD",
+      "pct": 18.48,
+      "votes": 57496
+     },
+     {
+      "short": "V",
+      "pct": 7.06,
+      "votes": 21957
+     },
+     {
+      "short": "C",
+      "pct": 6.82,
+      "votes": 21213
+     },
+     {
+      "short": "KD",
+      "pct": 6.6,
+      "votes": 20539
+     },
+     {
+      "short": "MP",
+      "pct": 5.63,
+      "votes": 17510
+     },
+     {
+      "short": "L",
+      "pct": 4.92,
+      "votes": 15308
+     },
+     {
+      "short": "Others",
+      "pct": 1.59,
+      "votes": 4961
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.val.se/english/election-results/elections-to-the-riksdag-and-regional-and-municipal-councils/election-results-2026",
+   "https://en.wikipedia.org/w/index.php?title=Results_of_the_2026_Swedish_general_election&action=raw",
+   "https://resultat.val.se/val2026/RD?r=S"
+  ],
+  "notes": "Election Authority decision published 6 October 2026 (val.se). Regional figures are sums of the 29 Riksdag constituency results from Wikipedia's 'By votes' table, which are tallied in the 21 counties as follows: Skane = Malmo + Skane NE + Skane S + Skane W; Stockholm = Stockholm Municipality + Stockholm County; Vastra Gotaland = Gothenburg + VG E + VG N + VG S + VG W. Percentages are of valid votes (party votes; the Votes column). 'Others' groups all parties outside the eight Riksdag parties (including Orebro Party, which is largest in Orebro county at about 5 percent). National pct is computed from the official vote counts (valid votes 6,767,429); the Election Authority reports 28.02% for S, matching this calculation. Seat counts are not included. Regional totals are valid votes, not turnout."
+ },
+ "presidential": null,
+ "presidential_reason": "Sweden is a parliamentary system; the head of government (Prime Minister) is chosen by the Riksdag, not by direct election."
+}

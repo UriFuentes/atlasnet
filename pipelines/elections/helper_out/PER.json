@@ -1,0 +1,540 @@
+{
+ "iso3": "PER",
+ "country": "Peru",
+ "legislative": {
+  "name": "2026 Peruvian general election (Chamber of Deputies)",
+  "date": "2026-04-12",
+  "body": "Chamber of Deputies (Cámara de Diputados)",
+  "vote": "party list vote",
+  "certified": "2026-06-19, Jurado Nacional de Elecciones (Resolución 1411-2026-JNE)",
+  "national": [
+   {
+    "party": "Popular Force",
+    "short": "FP",
+    "pct": 14.66,
+    "votes": 2114389
+   },
+   {
+    "party": "Popular Renewal",
+    "short": "RP",
+    "pct": 11.04,
+    "votes": 1593041
+   },
+   {
+    "party": "Together for Peru",
+    "short": "JP",
+    "pct": 10.77,
+    "votes": 1553154
+   },
+   {
+    "party": "Party of Good Government",
+    "short": "PBG",
+    "pct": 10.47,
+    "votes": 1509987
+   },
+   {
+    "party": "Ahora Nación",
+    "short": "AN",
+    "pct": 8.49,
+    "votes": 1224556
+   },
+   {
+    "party": "Civic Party OBRAS",
+    "short": "OBRAS",
+    "pct": 8.32,
+    "votes": 1199888
+   },
+   {
+    "party": "Country for All",
+    "short": "PPT",
+    "pct": 5.82,
+    "votes": 838901
+   },
+   {
+    "party": "First the People",
+    "short": "PLG",
+    "pct": 3.01,
+    "votes": 434740
+   },
+   {
+    "party": "Alliance for Progress",
+    "short": "APP",
+    "pct": 2.78,
+    "votes": 401468
+   },
+   {
+    "party": "Podemos Perú",
+    "short": "PODEMOS",
+    "pct": 2.63,
+    "votes": 379812
+   },
+   {
+    "party": "We Are Peru",
+    "short": "SP",
+    "pct": 2.14,
+    "votes": 308218
+   },
+   {
+    "party": "Agricultural People's Front of Peru",
+    "short": "FREPAP",
+    "pct": 1.89,
+    "votes": 272759
+   },
+   {
+    "party": "Peruvian Aprista Party",
+    "short": "APRA",
+    "pct": 1.86,
+    "votes": 268803
+   },
+   {
+    "party": "SíCreo",
+    "short": "SICREO",
+    "pct": 1.7,
+    "votes": 244781
+   },
+   {
+    "party": "Front of Hope 2021",
+    "short": "FE",
+    "pct": 1.67,
+    "votes": 241274
+   },
+   {
+    "party": "Peru First",
+    "short": "PP",
+    "pct": 1.37,
+    "votes": 197520
+   },
+   {
+    "party": "Popular Cooperation",
+    "short": "CP",
+    "pct": 1.13,
+    "votes": 163734
+   },
+   {
+    "party": "Venceremos (Peru)",
+    "short": "VENCEREMOS",
+    "pct": 1.13,
+    "votes": 162492
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 9.13,
+    "votes": 1316941
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Peruvian_general_election",
+   "https://busquedas.elperuano.pe/dispositivo/NL/2528729-1",
+   "https://es.wikipedia.org/wiki/Elecciones_generales_de_Per%C3%BA_de_2026"
+  ],
+  "notes": "National party totals are from the en.wikipedia Chamber table (ONPE), with the parties under 1 percent grouped as Others. The es.wikipedia table gives slightly different totals (for example Fuerza Popular 2,114,421 against 2,114,389), so the figures may differ by a few dozen votes. REGIONAL FIGURES NOT FILLED: the 130 deputies are elected in 27 circunscripciones (departments; Lima split into Lima Metropolitana and Lima Provincias; Callao separate; abroad). Party vote totals by circunscripción were not obtainable: ONPE results pages return HTTP 403 from this environment, Wikipedia has only national totals for the Chamber, and JNE Resolution 1411-2026-JNE lists the winning candidates and their preference votes, not party totals. Left empty for that reason; the validator will flag an empty regions block."
+ },
+ "presidential": {
+  "name": "2026 Peruvian presidential election (runoff)",
+  "date": "2026-06-07",
+  "round": "second round",
+  "certified": "2026-07-03, Jurado Nacional de Elecciones (Resolución 1625-2026-JNE)",
+  "national": [
+   {
+    "party": "Popular Force",
+    "short": "FP",
+    "candidate": "Keiko Fujimori",
+    "pct": 50.135,
+    "votes": 9223396
+   },
+   {
+    "party": "Together for Peru",
+    "short": "JP",
+    "candidate": "Roberto Sánchez",
+    "pct": 49.865,
+    "votes": 9173755
+   }
+  ],
+  "regions": {
+   "PE-AMA": {
+    "total": 194775,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 35.54,
+      "votes": 69220
+     },
+     {
+      "short": "JP",
+      "pct": 64.46,
+      "votes": 125555
+     }
+    ]
+   },
+   "PE-ANC": {
+    "total": 624382,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 43.37,
+      "votes": 270818
+     },
+     {
+      "short": "JP",
+      "pct": 56.63,
+      "votes": 353564
+     }
+    ]
+   },
+   "PE-APU": {
+    "total": 230698,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 18.82,
+      "votes": 43413
+     },
+     {
+      "short": "JP",
+      "pct": 81.18,
+      "votes": 187285
+     }
+    ]
+   },
+   "PE-ARE": {
+    "total": 918264,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 36.4,
+      "votes": 334264
+     },
+     {
+      "short": "JP",
+      "pct": 63.6,
+      "votes": 584000
+     }
+    ]
+   },
+   "PE-AYA": {
+    "total": 326007,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 20.71,
+      "votes": 67502
+     },
+     {
+      "short": "JP",
+      "pct": 79.29,
+      "votes": 258505
+     }
+    ]
+   },
+   "PE-CAJ": {
+    "total": 740136,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 33.24,
+      "votes": 246039
+     },
+     {
+      "short": "JP",
+      "pct": 66.76,
+      "votes": 494097
+     }
+    ]
+   },
+   "PE-CAL": {
+    "total": 615648,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 65.6,
+      "votes": 403845
+     },
+     {
+      "short": "JP",
+      "pct": 34.4,
+      "votes": 211803
+     }
+    ]
+   },
+   "PE-CUS": {
+    "total": 763839,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 21.89,
+      "votes": 167218
+     },
+     {
+      "short": "JP",
+      "pct": 78.11,
+      "votes": 596621
+     }
+    ]
+   },
+   "PE-HUC": {
+    "total": 393129,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 35.84,
+      "votes": 140904
+     },
+     {
+      "short": "JP",
+      "pct": 64.16,
+      "votes": 252225
+     }
+    ]
+   },
+   "PE-HUV": {
+    "total": 198995,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 18.6,
+      "votes": 37004
+     },
+     {
+      "short": "JP",
+      "pct": 81.4,
+      "votes": 161991
+     }
+    ]
+   },
+   "PE-ICA": {
+    "total": 543851,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 51.94,
+      "votes": 282464
+     },
+     {
+      "short": "JP",
+      "pct": 48.06,
+      "votes": 261387
+     }
+    ]
+   },
+   "PE-JUN": {
+    "total": 718542,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 45.07,
+      "votes": 323824
+     },
+     {
+      "short": "JP",
+      "pct": 54.93,
+      "votes": 394718
+     }
+    ]
+   },
+   "PE-LAL": {
+    "total": 1050005,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 57.57,
+      "votes": 604436
+     },
+     {
+      "short": "JP",
+      "pct": 42.43,
+      "votes": 445569
+     }
+    ]
+   },
+   "PE-LAM": {
+    "total": 743221,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 58.85,
+      "votes": 437358
+     },
+     {
+      "short": "JP",
+      "pct": 41.15,
+      "votes": 305863
+     }
+    ]
+   },
+   "PE-LIM": {
+    "total": 6412904,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 63.51,
+      "votes": 4072836
+     },
+     {
+      "short": "JP",
+      "pct": 36.49,
+      "votes": 2340068
+     }
+    ]
+   },
+   "PE-LOR": {
+    "total": 404158,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 53.0,
+      "votes": 214215
+     },
+     {
+      "short": "JP",
+      "pct": 47.0,
+      "votes": 189943
+     }
+    ]
+   },
+   "PE-MDD": {
+    "total": 95459,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 30.8,
+      "votes": 29401
+     },
+     {
+      "short": "JP",
+      "pct": 69.2,
+      "votes": 66058
+     }
+    ]
+   },
+   "PE-MOQ": {
+    "total": 122053,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 27.44,
+      "votes": 33495
+     },
+     {
+      "short": "JP",
+      "pct": 72.56,
+      "votes": 88558
+     }
+    ]
+   },
+   "PE-PAS": {
+    "total": 131677,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 39.3,
+      "votes": 51747
+     },
+     {
+      "short": "JP",
+      "pct": 60.7,
+      "votes": 79930
+     }
+    ]
+   },
+   "PE-PIU": {
+    "total": 1035589,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 57.02,
+      "votes": 590489
+     },
+     {
+      "short": "JP",
+      "pct": 42.98,
+      "votes": 445100
+     }
+    ]
+   },
+   "PE-PUN": {
+    "total": 709767,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 13.59,
+      "votes": 96486
+     },
+     {
+      "short": "JP",
+      "pct": 86.41,
+      "votes": 613281
+     }
+    ]
+   },
+   "PE-SAM": {
+    "total": 483420,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 45.36,
+      "votes": 219293
+     },
+     {
+      "short": "JP",
+      "pct": 54.64,
+      "votes": 264127
+     }
+    ]
+   },
+   "PE-TAC": {
+    "total": 231398,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 28.67,
+      "votes": 66335
+     },
+     {
+      "short": "JP",
+      "pct": 71.33,
+      "votes": 165063
+     }
+    ]
+   },
+   "PE-TUM": {
+    "total": 127810,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 64.38,
+      "votes": 82280
+     },
+     {
+      "short": "JP",
+      "pct": 35.62,
+      "votes": 45530
+     }
+    ]
+   },
+   "PE-UCA": {
+    "total": 272303,
+    "results": [
+     {
+      "short": "FP",
+      "pct": 52.56,
+      "votes": 143122
+     },
+     {
+      "short": "JP",
+      "pct": 47.44,
+      "votes": 129181
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Peruvian_general_election",
+   "https://www.gob.pe/institucion/jne/noticias/1414770-jne-proclama-a-keiko-fujimori-higuchi-como-presidenta-electa-de-la-republica",
+   "https://elperuano.pe/noticia/299509-elecciones-2026-jne-oficializa-proclamacion-de-keiko-fujimori-como-presidenta-electa"
+  ],
+  "notes": "Department results from the second-round table (ONPE figures as reproduced on en.wikipedia). Region totals and percentages use the two candidates only; the Peruvians-abroad row is excluded. \"Lima\" in the job file has two entries (Lima and Lima Province) with the same id PE-LIM; the department table reports Lima as one unit, so PE-LIM uses the whole department (Lima Metropolitana plus the provinces). Callao is its own unit (PE-CAL). Proclamation by the JNE on 3 July 2026 reported 50.135 percent for Fujimori (9,223,396 votes)."
+ },
+ "presidential_reason": ""
+}

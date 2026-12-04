@@ -1,0 +1,2937 @@
+{
+ "iso3": "IDN",
+ "country": "Indonesia",
+ "legislative": {
+  "name": "2024 Indonesian legislative election",
+  "date": "2024-02-14",
+  "body": "House of Representatives (DPR)",
+  "vote": "party-list vote (DPR, per electoral district, summed to provinces)",
+  "certified": "2024-03-20, General Elections Commission (KPU), Decision 360/2024; district table from Decision 1050/2024 Lampiran II",
+  "national": [
+   {
+    "party": "Indonesian Democratic Party of Struggle",
+    "short": "PDI-P",
+    "pct": 16.72,
+    "votes": 25384673
+   },
+   {
+    "party": "Golkar",
+    "short": "Golkar",
+    "pct": 15.29,
+    "votes": 23208488
+   },
+   {
+    "party": "Gerindra Party",
+    "short": "Gerindra",
+    "pct": 13.22,
+    "votes": 20071345
+   },
+   {
+    "party": "National Awakening Party",
+    "short": "PKB",
+    "pct": 10.62,
+    "votes": 16115358
+   },
+   {
+    "party": "NasDem Party",
+    "short": "NasDem",
+    "pct": 9.66,
+    "votes": 14660328
+   },
+   {
+    "party": "Prosperous Justice Party",
+    "short": "PKS",
+    "pct": 8.42,
+    "votes": 12781241
+   },
+   {
+    "party": "National Mandate Party",
+    "short": "PAN",
+    "pct": 7.24,
+    "votes": 10984639
+   },
+   {
+    "party": "Democratic Party",
+    "short": "Demokrat",
+    "pct": 7.43,
+    "votes": 11283053
+   },
+   {
+    "party": "United Development Party",
+    "short": "PPP",
+    "pct": 3.87,
+    "votes": 5878708
+   },
+   {
+    "party": "Indonesian Solidarity Party",
+    "short": "PSI",
+    "pct": 2.81,
+    "votes": 4260108
+   },
+   {
+    "party": "Perindo Party",
+    "short": "Perindo",
+    "pct": 1.29,
+    "votes": 1955131
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.43,
+    "votes": 5210221
+   }
+  ],
+  "regions": {
+   "ID-AC": {
+    "total": 3047729,
+    "results": [
+     {
+      "short": "Golkar",
+      "pct": 19.5,
+      "votes": 594213
+     },
+     {
+      "short": "PKB",
+      "pct": 19.29,
+      "votes": 587783
+     },
+     {
+      "short": "NasDem",
+      "pct": 10.77,
+      "votes": 328147
+     },
+     {
+      "short": "PAN",
+      "pct": 8.82,
+      "votes": 268710
+     },
+     {
+      "short": "Gerindra",
+      "pct": 8.65,
+      "votes": 263602
+     },
+     {
+      "short": "PPP",
+      "pct": 7.57,
+      "votes": 230749
+     },
+     {
+      "short": "Demokrat",
+      "pct": 7.36,
+      "votes": 224351
+     },
+     {
+      "short": "PKS",
+      "pct": 7.34,
+      "votes": 223721
+     },
+     {
+      "short": "PDI-P",
+      "pct": 5.03,
+      "votes": 153336
+     },
+     {
+      "short": "Others",
+      "pct": 4.66,
+      "votes": 141959
+     },
+     {
+      "short": "PSI",
+      "pct": 0.75,
+      "votes": 22809
+     },
+     {
+      "short": "Perindo",
+      "pct": 0.27,
+      "votes": 8349
+     }
+    ]
+   },
+   "ID-SU": {
+    "total": 7408581,
+    "results": [
+     {
+      "short": "Golkar",
+      "pct": 23.11,
+      "votes": 1712074
+     },
+     {
+      "short": "PDI-P",
+      "pct": 18.67,
+      "votes": 1383049
+     },
+     {
+      "short": "Gerindra",
+      "pct": 12.36,
+      "votes": 915612
+     },
+     {
+      "short": "NasDem",
+      "pct": 11.44,
+      "votes": 847835
+     },
+     {
+      "short": "PKS",
+      "pct": 8.14,
+      "votes": 602832
+     },
+     {
+      "short": "Demokrat",
+      "pct": 7.45,
+      "votes": 551861
+     },
+     {
+      "short": "PKB",
+      "pct": 5.86,
+      "votes": 434162
+     },
+     {
+      "short": "PAN",
+      "pct": 4.85,
+      "votes": 359489
+     },
+     {
+      "short": "Others",
+      "pct": 3.08,
+      "votes": 227850
+     },
+     {
+      "short": "Perindo",
+      "pct": 2.38,
+      "votes": 176044
+     },
+     {
+      "short": "PSI",
+      "pct": 1.41,
+      "votes": 104735
+     },
+     {
+      "short": "PPP",
+      "pct": 1.26,
+      "votes": 93038
+     }
+    ]
+   },
+   "ID-SB": {
+    "total": 2920240,
+    "results": [
+     {
+      "short": "NasDem",
+      "pct": 16.29,
+      "votes": 475586
+     },
+     {
+      "short": "Gerindra",
+      "pct": 13.65,
+      "votes": 398477
+     },
+     {
+      "short": "PAN",
+      "pct": 13.11,
+      "votes": 382856
+     },
+     {
+      "short": "PKS",
+      "pct": 13.08,
+      "votes": 381879
+     },
+     {
+      "short": "Golkar",
+      "pct": 12.14,
+      "votes": 354500
+     },
+     {
+      "short": "Demokrat",
+      "pct": 8.84,
+      "votes": 258149
+     },
+     {
+      "short": "PDI-P",
+      "pct": 8.4,
+      "votes": 245407
+     },
+     {
+      "short": "PKB",
+      "pct": 5.17,
+      "votes": 150872
+     },
+     {
+      "short": "PPP",
+      "pct": 4.27,
+      "votes": 124748
+     },
+     {
+      "short": "Others",
+      "pct": 4.15,
+      "votes": 121130
+     },
+     {
+      "short": "PSI",
+      "pct": 0.53,
+      "votes": 15385
+     },
+     {
+      "short": "Perindo",
+      "pct": 0.39,
+      "votes": 11251
+     }
+    ]
+   },
+   "ID-RI": {
+    "total": 3392259,
+    "results": [
+     {
+      "short": "Golkar",
+      "pct": 22.73,
+      "votes": 770977
+     },
+     {
+      "short": "PDI-P",
+      "pct": 12.71,
+      "votes": 431177
+     },
+     {
+      "short": "PKS",
+      "pct": 11.32,
+      "votes": 384023
+     },
+     {
+      "short": "PKB",
+      "pct": 10.37,
+      "votes": 351942
+     },
+     {
+      "short": "Gerindra",
+      "pct": 8.88,
+      "votes": 301207
+     },
+     {
+      "short": "Demokrat",
+      "pct": 8.43,
+      "votes": 285992
+     },
+     {
+      "short": "PAN",
+      "pct": 7.84,
+      "votes": 266112
+     },
+     {
+      "short": "NasDem",
+      "pct": 7.43,
+      "votes": 252177
+     },
+     {
+      "short": "Others",
+      "pct": 3.21,
+      "votes": 108812
+     },
+     {
+      "short": "PPP",
+      "pct": 2.91,
+      "votes": 98679
+     },
+     {
+      "short": "PSI",
+      "pct": 2.28,
+      "votes": 77468
+     },
+     {
+      "short": "Perindo",
+      "pct": 1.88,
+      "votes": 63693
+     }
+    ]
+   },
+   "ID-JA": {
+    "total": 1951724,
+    "results": [
+     {
+      "short": "Golkar",
+      "pct": 17.47,
+      "votes": 341039
+     },
+     {
+      "short": "PDI-P",
+      "pct": 16.3,
+      "votes": 318124
+     },
+     {
+      "short": "Gerindra",
+      "pct": 12.37,
+      "votes": 241351
+     },
+     {
+      "short": "PKB",
+      "pct": 10.91,
+      "votes": 212847
+     },
+     {
+      "short": "Demokrat",
+      "pct": 10.14,
+      "votes": 197962
+     },
+     {
+      "short": "NasDem",
+      "pct": 9.04,
+      "votes": 176441
+     },
+     {
+      "short": "PAN",
+      "pct": 8.52,
+      "votes": 166290
+     },
+     {
+      "short": "PKS",
+      "pct": 5.5,
+      "votes": 107298
+     },
+     {
+      "short": "Others",
+      "pct": 3.52,
+      "votes": 68620
+     },
+     {
+      "short": "PPP",
+      "pct": 2.98,
+      "votes": 58114
+     },
+     {
+      "short": "PSI",
+      "pct": 1.78,
+      "votes": 34649
+     },
+     {
+      "short": "Perindo",
+      "pct": 1.49,
+      "votes": 28989
+     }
+    ]
+   },
+   "ID-SS": {
+    "total": 4874788,
+    "results": [
+     {
+      "short": "Golkar",
+      "pct": 17.59,
+      "votes": 857642
+     },
+     {
+      "short": "NasDem",
+      "pct": 17.12,
+      "votes": 834680
+     },
+     {
+      "short": "Gerindra",
+      "pct": 15.73,
+      "votes": 766894
+     },
+     {
+      "short": "Demokrat",
+      "pct": 9.86,
+      "votes": 480801
+     },
+     {
+      "short": "PDI-P",
+      "pct": 9.68,
+      "votes": 471907
+     },
+     {
+      "short": "PKB",
+      "pct": 9.06,
+      "votes": 441748
+     },
+     {
+      "short": "PAN",
+      "pct": 6.77,
+      "votes": 329836
+     },
+     {
+      "short": "PKS",
+      "pct": 6.04,
+      "votes": 294282
+     },
+     {
+      "short": "Others",
+      "pct": 4.13,
+      "votes": 201267
+     },
+     {
+      "short": "PSI",
+      "pct": 1.9,
+      "votes": 92503
+     },
+     {
+      "short": "PPP",
+      "pct": 1.13,
+      "votes": 55280
+     },
+     {
+      "short": "Perindo",
+      "pct": 0.98,
+      "votes": 47948
+     }
+    ]
+   },
+   "ID-BE": {
+    "total": 1151620,
+    "results": [
+     {
+      "short": "Golkar",
+      "pct": 28.18,
+      "votes": 324563
+     },
+     {
+      "short": "PAN",
+      "pct": 16.35,
+      "votes": 188346
+     },
+     {
+      "short": "PDI-P",
+      "pct": 15.71,
+      "votes": 180917
+     },
+     {
+      "short": "NasDem",
+      "pct": 12.26,
+      "votes": 141236
+     },
+     {
+      "short": "Gerindra",
+      "pct": 7.65,
+      "votes": 88087
+     },
+     {
+      "short": "PKS",
+      "pct": 6.11,
+      "votes": 70344
+     },
+     {
+      "short": "Others",
+      "pct": 3.76,
+      "votes": 43331
+     },
+     {
+      "short": "PKB",
+      "pct": 2.69,
+      "votes": 30979
+     },
+     {
+      "short": "Perindo",
+      "pct": 2.59,
+      "votes": 29775
+     },
+     {
+      "short": "Demokrat",
+      "pct": 2.38,
+      "votes": 27368
+     },
+     {
+      "short": "PSI",
+      "pct": 1.49,
+      "votes": 17214
+     },
+     {
+      "short": "PPP",
+      "pct": 0.82,
+      "votes": 9460
+     }
+    ]
+   },
+   "ID-LA": {
+    "total": 4651843,
+    "results": [
+     {
+      "short": "Gerindra",
+      "pct": 17.34,
+      "votes": 806836
+     },
+     {
+      "short": "PDI-P",
+      "pct": 15.57,
+      "votes": 724522
+     },
+     {
+      "short": "Golkar",
+      "pct": 14.41,
+      "votes": 670414
+     },
+     {
+      "short": "PKB",
+      "pct": 12.45,
+      "votes": 579246
+     },
+     {
+      "short": "NasDem",
+      "pct": 9.53,
+      "votes": 443412
+     },
+     {
+      "short": "Demokrat",
+      "pct": 9.22,
+      "votes": 428727
+     },
+     {
+      "short": "PAN",
+      "pct": 7.83,
+      "votes": 364060
+     },
+     {
+      "short": "PKS",
+      "pct": 6.52,
+      "votes": 303074
+     },
+     {
+      "short": "Others",
+      "pct": 2.6,
+      "votes": 120730
+     },
+     {
+      "short": "PSI",
+      "pct": 2.01,
+      "votes": 93721
+     },
+     {
+      "short": "PPP",
+      "pct": 1.48,
+      "votes": 69049
+     },
+     {
+      "short": "Perindo",
+      "pct": 1.03,
+      "votes": 48052
+     }
+    ]
+   },
+   "ID-BB": {
+    "total": 771812,
+    "results": [
+     {
+      "short": "Gerindra",
+      "pct": 22.41,
+      "votes": 172949
+     },
+     {
+      "short": "PDI-P",
+      "pct": 21.82,
+      "votes": 168406
+     },
+     {
+      "short": "Golkar",
+      "pct": 14.97,
+      "votes": 115549
+     },
+     {
+      "short": "NasDem",
+      "pct": 10.43,
+      "votes": 80472
+     },
+     {
+      "short": "PPP",
+      "pct": 9.42,
+      "votes": 72724
+     },
+     {
+      "short": "Others",
+      "pct": 6.17,
+      "votes": 47628
+     },
+     {
+      "short": "PKB",
+      "pct": 4.72,
+      "votes": 36444
+     },
+     {
+      "short": "PKS",
+      "pct": 4.3,
+      "votes": 33169
+     },
+     {
+      "short": "Demokrat",
+      "pct": 2.19,
+      "votes": 16873
+     },
+     {
+      "short": "PAN",
+      "pct": 1.59,
+      "votes": 12288
+     },
+     {
+      "short": "Perindo",
+      "pct": 1.05,
+      "votes": 8091
+     },
+     {
+      "short": "PSI",
+      "pct": 0.94,
+      "votes": 7219
+     }
+    ]
+   },
+   "ID-KR": {
+    "total": 1053995,
+    "results": [
+     {
+      "short": "Golkar",
+      "pct": 15.76,
+      "votes": 166147
+     },
+     {
+      "short": "Gerindra",
+      "pct": 15.59,
+      "votes": 164310
+     },
+     {
+      "short": "NasDem",
+      "pct": 14.4,
+      "votes": 151776
+     },
+     {
+      "short": "PDI-P",
+      "pct": 14.16,
+      "votes": 149222
+     },
+     {
+      "short": "PKS",
+      "pct": 10.32,
+      "votes": 108797
+     },
+     {
+      "short": "PKB",
+      "pct": 8.37,
+      "votes": 88253
+     },
+     {
+      "short": "PAN",
+      "pct": 5.45,
+      "votes": 57472
+     },
+     {
+      "short": "Demokrat",
+      "pct": 5.14,
+      "votes": 54173
+     },
+     {
+      "short": "PSI",
+      "pct": 4.35,
+      "votes": 45857
+     },
+     {
+      "short": "Others",
+      "pct": 4.18,
+      "votes": 44057
+     },
+     {
+      "short": "Perindo",
+      "pct": 1.33,
+      "votes": 14004
+     },
+     {
+      "short": "PPP",
+      "pct": 0.94,
+      "votes": 9927
+     }
+    ]
+   },
+   "ID-JK": {
+    "total": 6643110,
+    "results": [
+     {
+      "short": "PKS",
+      "pct": 18.0,
+      "votes": 1195699
+     },
+     {
+      "short": "PDI-P",
+      "pct": 15.72,
+      "votes": 1044203
+     },
+     {
+      "short": "Gerindra",
+      "pct": 11.34,
+      "votes": 753569
+     },
+     {
+      "short": "Golkar",
+      "pct": 10.3,
+      "votes": 684464
+     },
+     {
+      "short": "PSI",
+      "pct": 9.21,
+      "votes": 611570
+     },
+     {
+      "short": "PAN",
+      "pct": 7.47,
+      "votes": 496407
+     },
+     {
+      "short": "NasDem",
+      "pct": 7.16,
+      "votes": 475924
+     },
+     {
+      "short": "PKB",
+      "pct": 6.64,
+      "votes": 440873
+     },
+     {
+      "short": "Demokrat",
+      "pct": 5.74,
+      "votes": 381130
+     },
+     {
+      "short": "Others",
+      "pct": 3.43,
+      "votes": 227979
+     },
+     {
+      "short": "PPP",
+      "pct": 2.8,
+      "votes": 186289
+     },
+     {
+      "short": "Perindo",
+      "pct": 2.18,
+      "votes": 145003
+     }
+    ]
+   },
+   "ID-JB": {
+    "total": 26291451,
+    "results": [
+     {
+      "short": "Golkar",
+      "pct": 16.33,
+      "votes": 4292082
+     },
+     {
+      "short": "Gerindra",
+      "pct": 15.96,
+      "votes": 4197376
+     },
+     {
+      "short": "PKS",
+      "pct": 13.33,
+      "votes": 3505195
+     },
+     {
+      "short": "PDI-P",
+      "pct": 11.35,
+      "votes": 2983432
+     },
+     {
+      "short": "PKB",
+      "pct": 10.94,
+      "votes": 2876990
+     },
+     {
+      "short": "PAN",
+      "pct": 7.17,
+      "votes": 1885165
+     },
+     {
+      "short": "Demokrat",
+      "pct": 6.77,
+      "votes": 1779410
+     },
+     {
+      "short": "NasDem",
+      "pct": 6.42,
+      "votes": 1689044
+     },
+     {
+      "short": "PPP",
+      "pct": 4.56,
+      "votes": 1197820
+     },
+     {
+      "short": "Others",
+      "pct": 3.43,
+      "votes": 900975
+     },
+     {
+      "short": "PSI",
+      "pct": 2.83,
+      "votes": 744452
+     },
+     {
+      "short": "Perindo",
+      "pct": 0.91,
+      "votes": 239510
+     }
+    ]
+   },
+   "ID-JT": {
+    "total": 20944956,
+    "results": [
+     {
+      "short": "PDI-P",
+      "pct": 27.91,
+      "votes": 5846493
+     },
+     {
+      "short": "PKB",
+      "pct": 12.76,
+      "votes": 2672345
+     },
+     {
+      "short": "Golkar",
+      "pct": 12.65,
+      "votes": 2648583
+     },
+     {
+      "short": "Gerindra",
+      "pct": 10.88,
+      "votes": 2279011
+     },
+     {
+      "short": "PKS",
+      "pct": 7.13,
+      "votes": 1492537
+     },
+     {
+      "short": "Demokrat",
+      "pct": 6.55,
+      "votes": 1372784
+     },
+     {
+      "short": "NasDem",
+      "pct": 6.31,
+      "votes": 1321849
+     },
+     {
+      "short": "PAN",
+      "pct": 5.43,
+      "votes": 1137194
+     },
+     {
+      "short": "PPP",
+      "pct": 4.18,
+      "votes": 874749
+     },
+     {
+      "short": "PSI",
+      "pct": 2.77,
+      "votes": 580751
+     },
+     {
+      "short": "Others",
+      "pct": 2.66,
+      "votes": 556625
+     },
+     {
+      "short": "Perindo",
+      "pct": 0.77,
+      "votes": 162035
+     }
+    ]
+   },
+   "ID-YO": {
+    "total": 2294779,
+    "results": [
+     {
+      "short": "PDI-P",
+      "pct": 25.88,
+      "votes": 593969
+     },
+     {
+      "short": "Golkar",
+      "pct": 13.2,
+      "votes": 302845
+     },
+     {
+      "short": "Gerindra",
+      "pct": 11.86,
+      "votes": 272165
+     },
+     {
+      "short": "PKS",
+      "pct": 11.86,
+      "votes": 272061
+     },
+     {
+      "short": "PKB",
+      "pct": 10.7,
+      "votes": 245627
+     },
+     {
+      "short": "PAN",
+      "pct": 8.66,
+      "votes": 198662
+     },
+     {
+      "short": "NasDem",
+      "pct": 5.7,
+      "votes": 130830
+     },
+     {
+      "short": "Others",
+      "pct": 4.33,
+      "votes": 99312
+     },
+     {
+      "short": "PSI",
+      "pct": 3.14,
+      "votes": 71998
+     },
+     {
+      "short": "Demokrat",
+      "pct": 2.14,
+      "votes": 49203
+     },
+     {
+      "short": "PPP",
+      "pct": 2.09,
+      "votes": 47873
+     },
+     {
+      "short": "Perindo",
+      "pct": 0.45,
+      "votes": 10234
+     }
+    ]
+   },
+   "ID-JI": {
+    "total": 23543816,
+    "results": [
+     {
+      "short": "PKB",
+      "pct": 17.65,
+      "votes": 4155974
+     },
+     {
+      "short": "PDI-P",
+      "pct": 17.25,
+      "votes": 4061311
+     },
+     {
+      "short": "Gerindra",
+      "pct": 13.83,
+      "votes": 3257120
+     },
+     {
+      "short": "Golkar",
+      "pct": 13.73,
+      "votes": 3232091
+     },
+     {
+      "short": "NasDem",
+      "pct": 8.01,
+      "votes": 1885622
+     },
+     {
+      "short": "Demokrat",
+      "pct": 6.89,
+      "votes": 1621938
+     },
+     {
+      "short": "PAN",
+      "pct": 6.31,
+      "votes": 1485591
+     },
+     {
+      "short": "PPP",
+      "pct": 5.11,
+      "votes": 1203974
+     },
+     {
+      "short": "PKS",
+      "pct": 4.8,
+      "votes": 1129864
+     },
+     {
+      "short": "PSI",
+      "pct": 3.03,
+      "votes": 712594
+     },
+     {
+      "short": "Others",
+      "pct": 2.25,
+      "votes": 530001
+     },
+     {
+      "short": "Perindo",
+      "pct": 1.14,
+      "votes": 267736
+     }
+    ]
+   },
+   "ID-BT": {
+    "total": 6483737,
+    "results": [
+     {
+      "short": "Golkar",
+      "pct": 14.36,
+      "votes": 931287
+     },
+     {
+      "short": "PDI-P",
+      "pct": 12.63,
+      "votes": 818889
+     },
+     {
+      "short": "Gerindra",
+      "pct": 10.9,
+      "votes": 706910
+     },
+     {
+      "short": "PKB",
+      "pct": 10.67,
+      "votes": 691680
+     },
+     {
+      "short": "PKS",
+      "pct": 10.59,
+      "votes": 686633
+     },
+     {
+      "short": "Demokrat",
+      "pct": 9.68,
+      "votes": 627669
+     },
+     {
+      "short": "PAN",
+      "pct": 8.96,
+      "votes": 581136
+     },
+     {
+      "short": "NasDem",
+      "pct": 8.8,
+      "votes": 570544
+     },
+     {
+      "short": "PPP",
+      "pct": 4.47,
+      "votes": 290034
+     },
+     {
+      "short": "PSI",
+      "pct": 3.8,
+      "votes": 246571
+     },
+     {
+      "short": "Others",
+      "pct": 3.58,
+      "votes": 231847
+     },
+     {
+      "short": "Perindo",
+      "pct": 1.55,
+      "votes": 100537
+     }
+    ]
+   },
+   "ID-BA": {
+    "total": 2460686,
+    "results": [
+     {
+      "short": "PDI-P",
+      "pct": 52.46,
+      "votes": 1290884
+     },
+     {
+      "short": "Golkar",
+      "pct": 13.55,
+      "votes": 333521
+     },
+     {
+      "short": "Gerindra",
+      "pct": 12.0,
+      "votes": 295313
+     },
+     {
+      "short": "Demokrat",
+      "pct": 7.09,
+      "votes": 174476
+     },
+     {
+      "short": "NasDem",
+      "pct": 6.0,
+      "votes": 147678
+     },
+     {
+      "short": "Others",
+      "pct": 3.04,
+      "votes": 74873
+     },
+     {
+      "short": "PSI",
+      "pct": 2.47,
+      "votes": 60722
+     },
+     {
+      "short": "PKB",
+      "pct": 1.69,
+      "votes": 41628
+     },
+     {
+      "short": "PKS",
+      "pct": 0.78,
+      "votes": 19145
+     },
+     {
+      "short": "Perindo",
+      "pct": 0.43,
+      "votes": 10531
+     },
+     {
+      "short": "PAN",
+      "pct": 0.27,
+      "votes": 6683
+     },
+     {
+      "short": "PPP",
+      "pct": 0.21,
+      "votes": 5232
+     }
+    ]
+   },
+   "ID-NB": {
+    "total": 3006171,
+    "results": [
+     {
+      "short": "Gerindra",
+      "pct": 14.44,
+      "votes": 434155
+     },
+     {
+      "short": "PKB",
+      "pct": 11.83,
+      "votes": 355767
+     },
+     {
+      "short": "PKS",
+      "pct": 10.62,
+      "votes": 319321
+     },
+     {
+      "short": "Golkar",
+      "pct": 9.49,
+      "votes": 285263
+     },
+     {
+      "short": "PAN",
+      "pct": 8.74,
+      "votes": 262809
+     },
+     {
+      "short": "NasDem",
+      "pct": 8.24,
+      "votes": 247854
+     },
+     {
+      "short": "Others",
+      "pct": 8.04,
+      "votes": 241724
+     },
+     {
+      "short": "Demokrat",
+      "pct": 7.33,
+      "votes": 220438
+     },
+     {
+      "short": "Perindo",
+      "pct": 7.05,
+      "votes": 212059
+     },
+     {
+      "short": "PPP",
+      "pct": 6.36,
+      "votes": 191199
+     },
+     {
+      "short": "PDI-P",
+      "pct": 6.28,
+      "votes": 188688
+     },
+     {
+      "short": "PSI",
+      "pct": 1.56,
+      "votes": 46894
+     }
+    ]
+   },
+   "ID-NT": {
+    "total": 2801119,
+    "results": [
+     {
+      "short": "PDI-P",
+      "pct": 15.97,
+      "votes": 447442
+     },
+     {
+      "short": "Golkar",
+      "pct": 13.53,
+      "votes": 378996
+     },
+     {
+      "short": "Demokrat",
+      "pct": 12.21,
+      "votes": 342001
+     },
+     {
+      "short": "NasDem",
+      "pct": 12.1,
+      "votes": 338882
+     },
+     {
+      "short": "Gerindra",
+      "pct": 11.61,
+      "votes": 325202
+     },
+     {
+      "short": "PKB",
+      "pct": 9.11,
+      "votes": 255277
+     },
+     {
+      "short": "PAN",
+      "pct": 7.6,
+      "votes": 212854
+     },
+     {
+      "short": "Others",
+      "pct": 6.21,
+      "votes": 173903
+     },
+     {
+      "short": "PSI",
+      "pct": 4.63,
+      "votes": 129806
+     },
+     {
+      "short": "Perindo",
+      "pct": 3.07,
+      "votes": 86108
+     },
+     {
+      "short": "PKS",
+      "pct": 2.0,
+      "votes": 55982
+     },
+     {
+      "short": "PPP",
+      "pct": 1.95,
+      "votes": 54666
+     }
+    ]
+   },
+   "ID-KB": {
+    "total": 3006307,
+    "results": [
+     {
+      "short": "PDI-P",
+      "pct": 24.47,
+      "votes": 735610
+     },
+     {
+      "short": "NasDem",
+      "pct": 17.11,
+      "votes": 514489
+     },
+     {
+      "short": "Golkar",
+      "pct": 13.61,
+      "votes": 409076
+     },
+     {
+      "short": "Gerindra",
+      "pct": 11.47,
+      "votes": 344780
+     },
+     {
+      "short": "PAN",
+      "pct": 6.3,
+      "votes": 189531
+     },
+     {
+      "short": "PKB",
+      "pct": 5.82,
+      "votes": 174943
+     },
+     {
+      "short": "PKS",
+      "pct": 4.57,
+      "votes": 137253
+     },
+     {
+      "short": "Demokrat",
+      "pct": 4.49,
+      "votes": 134940
+     },
+     {
+      "short": "Others",
+      "pct": 4.4,
+      "votes": 132158
+     },
+     {
+      "short": "PPP",
+      "pct": 3.79,
+      "votes": 114087
+     },
+     {
+      "short": "PSI",
+      "pct": 2.47,
+      "votes": 74358
+     },
+     {
+      "short": "Perindo",
+      "pct": 1.5,
+      "votes": 45082
+     }
+    ]
+   },
+   "ID-KT": {
+    "total": 1354625,
+    "results": [
+     {
+      "short": "PDI-P",
+      "pct": 21.83,
+      "votes": 295749
+     },
+     {
+      "short": "Golkar",
+      "pct": 14.31,
+      "votes": 193871
+     },
+     {
+      "short": "Gerindra",
+      "pct": 13.1,
+      "votes": 177420
+     },
+     {
+      "short": "Demokrat",
+      "pct": 11.4,
+      "votes": 154407
+     },
+     {
+      "short": "PAN",
+      "pct": 10.93,
+      "votes": 148111
+     },
+     {
+      "short": "NasDem",
+      "pct": 9.9,
+      "votes": 134107
+     },
+     {
+      "short": "PKB",
+      "pct": 8.23,
+      "votes": 111434
+     },
+     {
+      "short": "Others",
+      "pct": 3.13,
+      "votes": 42360
+     },
+     {
+      "short": "PKS",
+      "pct": 2.2,
+      "votes": 29778
+     },
+     {
+      "short": "Perindo",
+      "pct": 2.01,
+      "votes": 27215
+     },
+     {
+      "short": "PSI",
+      "pct": 1.58,
+      "votes": 21397
+     },
+     {
+      "short": "PPP",
+      "pct": 1.39,
+      "votes": 18776
+     }
+    ]
+   },
+   "ID-KS": {
+    "total": 2229816,
+    "results": [
+     {
+      "short": "Golkar",
+      "pct": 22.48,
+      "votes": 501255
+     },
+     {
+      "short": "PAN",
+      "pct": 16.71,
+      "votes": 372607
+     },
+     {
+      "short": "NasDem",
+      "pct": 13.28,
+      "votes": 296156
+     },
+     {
+      "short": "Gerindra",
+      "pct": 11.08,
+      "votes": 247043
+     },
+     {
+      "short": "PKS",
+      "pct": 7.62,
+      "votes": 169987
+     },
+     {
+      "short": "PKB",
+      "pct": 6.58,
+      "votes": 146780
+     },
+     {
+      "short": "PDI-P",
+      "pct": 6.51,
+      "votes": 145204
+     },
+     {
+      "short": "Demokrat",
+      "pct": 6.23,
+      "votes": 138909
+     },
+     {
+      "short": "PPP",
+      "pct": 4.59,
+      "votes": 102434
+     },
+     {
+      "short": "Others",
+      "pct": 3.34,
+      "votes": 74577
+     },
+     {
+      "short": "PSI",
+      "pct": 0.9,
+      "votes": 20058
+     },
+     {
+      "short": "Perindo",
+      "pct": 0.66,
+      "votes": 14806
+     }
+    ]
+   },
+   "ID-KI": {
+    "total": 2014025,
+    "results": [
+     {
+      "short": "Golkar",
+      "pct": 26.72,
+      "votes": 538115
+     },
+     {
+      "short": "Gerindra",
+      "pct": 15.26,
+      "votes": 307260
+     },
+     {
+      "short": "PDI-P",
+      "pct": 12.55,
+      "votes": 252717
+     },
+     {
+      "short": "NasDem",
+      "pct": 11.31,
+      "votes": 227808
+     },
+     {
+      "short": "PKS",
+      "pct": 7.23,
+      "votes": 145571
+     },
+     {
+      "short": "PKB",
+      "pct": 7.14,
+      "votes": 143870
+     },
+     {
+      "short": "PAN",
+      "pct": 5.52,
+      "votes": 111139
+     },
+     {
+      "short": "Demokrat",
+      "pct": 5.5,
+      "votes": 110797
+     },
+     {
+      "short": "Others",
+      "pct": 4.86,
+      "votes": 97975
+     },
+     {
+      "short": "PPP",
+      "pct": 1.92,
+      "votes": 38593
+     },
+     {
+      "short": "PSI",
+      "pct": 1.49,
+      "votes": 29911
+     },
+     {
+      "short": "Perindo",
+      "pct": 0.51,
+      "votes": 10269
+     }
+    ]
+   },
+   "ID-SA": {
+    "total": 1533523,
+    "results": [
+     {
+      "short": "PDI-P",
+      "pct": 33.34,
+      "votes": 511270
+     },
+     {
+      "short": "Demokrat",
+      "pct": 21.35,
+      "votes": 327386
+     },
+     {
+      "short": "Golkar",
+      "pct": 13.27,
+      "votes": 203548
+     },
+     {
+      "short": "NasDem",
+      "pct": 11.38,
+      "votes": 174555
+     },
+     {
+      "short": "Gerindra",
+      "pct": 7.62,
+      "votes": 116781
+     },
+     {
+      "short": "PAN",
+      "pct": 5.27,
+      "votes": 80753
+     },
+     {
+      "short": "PKS",
+      "pct": 1.87,
+      "votes": 28665
+     },
+     {
+      "short": "Others",
+      "pct": 1.76,
+      "votes": 26929
+     },
+     {
+      "short": "Perindo",
+      "pct": 1.4,
+      "votes": 21438
+     },
+     {
+      "short": "PSI",
+      "pct": 1.13,
+      "votes": 17317
+     },
+     {
+      "short": "PKB",
+      "pct": 1.09,
+      "votes": 16639
+     },
+     {
+      "short": "PPP",
+      "pct": 0.54,
+      "votes": 8242
+     }
+    ]
+   },
+   "ID-ST": {
+    "total": 1718343,
+    "results": [
+     {
+      "short": "Golkar",
+      "pct": 19.26,
+      "votes": 330971
+     },
+     {
+      "short": "NasDem",
+      "pct": 14.94,
+      "votes": 256799
+     },
+     {
+      "short": "Demokrat",
+      "pct": 14.83,
+      "votes": 254852
+     },
+     {
+      "short": "Gerindra",
+      "pct": 14.12,
+      "votes": 242635
+     },
+     {
+      "short": "PDI-P",
+      "pct": 7.95,
+      "votes": 136625
+     },
+     {
+      "short": "PAN",
+      "pct": 6.86,
+      "votes": 117811
+     },
+     {
+      "short": "PKB",
+      "pct": 5.92,
+      "votes": 101659
+     },
+     {
+      "short": "PKS",
+      "pct": 5.86,
+      "votes": 100727
+     },
+     {
+      "short": "Others",
+      "pct": 5.58,
+      "votes": 95926
+     },
+     {
+      "short": "Perindo",
+      "pct": 1.81,
+      "votes": 31068
+     },
+     {
+      "short": "PPP",
+      "pct": 1.65,
+      "votes": 28346
+     },
+     {
+      "short": "PSI",
+      "pct": 1.22,
+      "votes": 20924
+     }
+    ]
+   },
+   "ID-SN": {
+    "total": 5081429,
+    "results": [
+     {
+      "short": "Gerindra",
+      "pct": 18.91,
+      "votes": 960959
+     },
+     {
+      "short": "NasDem",
+      "pct": 17.24,
+      "votes": 876055
+     },
+     {
+      "short": "Golkar",
+      "pct": 16.02,
+      "votes": 814225
+     },
+     {
+      "short": "Demokrat",
+      "pct": 8.2,
+      "votes": 416719
+     },
+     {
+      "short": "PAN",
+      "pct": 8.1,
+      "votes": 411431
+     },
+     {
+      "short": "PKS",
+      "pct": 7.56,
+      "votes": 384394
+     },
+     {
+      "short": "PPP",
+      "pct": 7.52,
+      "votes": 382292
+     },
+     {
+      "short": "PDI-P",
+      "pct": 6.08,
+      "votes": 309000
+     },
+     {
+      "short": "PKB",
+      "pct": 5.29,
+      "votes": 268777
+     },
+     {
+      "short": "Others",
+      "pct": 2.79,
+      "votes": 141956
+     },
+     {
+      "short": "PSI",
+      "pct": 1.72,
+      "votes": 87631
+     },
+     {
+      "short": "Perindo",
+      "pct": 0.55,
+      "votes": 27990
+     }
+    ]
+   },
+   "ID-SG": {
+    "total": 1458333,
+    "results": [
+     {
+      "short": "Gerindra",
+      "pct": 16.01,
+      "votes": 233478
+     },
+     {
+      "short": "NasDem",
+      "pct": 14.21,
+      "votes": 207276
+     },
+     {
+      "short": "PDI-P",
+      "pct": 12.06,
+      "votes": 175830
+     },
+     {
+      "short": "Demokrat",
+      "pct": 10.92,
+      "votes": 159282
+     },
+     {
+      "short": "Golkar",
+      "pct": 10.27,
+      "votes": 149788
+     },
+     {
+      "short": "PKB",
+      "pct": 10.09,
+      "votes": 147175
+     },
+     {
+      "short": "PPP",
+      "pct": 8.12,
+      "votes": 118350
+     },
+     {
+      "short": "PAN",
+      "pct": 7.56,
+      "votes": 110211
+     },
+     {
+      "short": "Others",
+      "pct": 5.52,
+      "votes": 80571
+     },
+     {
+      "short": "PKS",
+      "pct": 4.33,
+      "votes": 63092
+     },
+     {
+      "short": "PSI",
+      "pct": 0.5,
+      "votes": 7274
+     },
+     {
+      "short": "Perindo",
+      "pct": 0.41,
+      "votes": 6006
+     }
+    ]
+   },
+   "ID-GO": {
+    "total": 741783,
+    "results": [
+     {
+      "short": "NasDem",
+      "pct": 30.67,
+      "votes": 227533
+     },
+     {
+      "short": "Golkar",
+      "pct": 21.98,
+      "votes": 163074
+     },
+     {
+      "short": "Gerindra",
+      "pct": 19.57,
+      "votes": 145152
+     },
+     {
+      "short": "PPP",
+      "pct": 9.53,
+      "votes": 70720
+     },
+     {
+      "short": "PDI-P",
+      "pct": 6.23,
+      "votes": 46225
+     },
+     {
+      "short": "Others",
+      "pct": 2.57,
+      "votes": 19041
+     },
+     {
+      "short": "PKS",
+      "pct": 2.37,
+      "votes": 17590
+     },
+     {
+      "short": "PAN",
+      "pct": 2.04,
+      "votes": 15149
+     },
+     {
+      "short": "PKB",
+      "pct": 2.01,
+      "votes": 14897
+     },
+     {
+      "short": "Demokrat",
+      "pct": 1.9,
+      "votes": 14090
+     },
+     {
+      "short": "Perindo",
+      "pct": 0.79,
+      "votes": 5843
+     },
+     {
+      "short": "PSI",
+      "pct": 0.33,
+      "votes": 2469
+     }
+    ]
+   },
+   "ID-SR": {
+    "total": 785247,
+    "results": [
+     {
+      "short": "NasDem",
+      "pct": 18.15,
+      "votes": 142496
+     },
+     {
+      "short": "PDI-P",
+      "pct": 16.9,
+      "votes": 132714
+     },
+     {
+      "short": "Demokrat",
+      "pct": 13.29,
+      "votes": 104369
+     },
+     {
+      "short": "PAN",
+      "pct": 12.94,
+      "votes": 101646
+     },
+     {
+      "short": "Golkar",
+      "pct": 12.71,
+      "votes": 99793
+     },
+     {
+      "short": "Gerindra",
+      "pct": 9.7,
+      "votes": 76133
+     },
+     {
+      "short": "PKB",
+      "pct": 6.44,
+      "votes": 50561
+     },
+     {
+      "short": "Others",
+      "pct": 3.01,
+      "votes": 23661
+     },
+     {
+      "short": "PKS",
+      "pct": 2.86,
+      "votes": 22460
+     },
+     {
+      "short": "Perindo",
+      "pct": 1.91,
+      "votes": 15003
+     },
+     {
+      "short": "PPP",
+      "pct": 1.67,
+      "votes": 13083
+     },
+     {
+      "short": "PSI",
+      "pct": 0.42,
+      "votes": 3328
+     }
+    ]
+   },
+   "ID-MA": {
+    "total": 1040166,
+    "results": [
+     {
+      "short": "PAN",
+      "pct": 17.19,
+      "votes": 178770
+     },
+     {
+      "short": "PKS",
+      "pct": 14.11,
+      "votes": 146716
+     },
+     {
+      "short": "PDI-P",
+      "pct": 14.01,
+      "votes": 145777
+     },
+     {
+      "short": "Gerindra",
+      "pct": 13.17,
+      "votes": 136989
+     },
+     {
+      "short": "NasDem",
+      "pct": 8.83,
+      "votes": 91835
+     },
+     {
+      "short": "Golkar",
+      "pct": 8.41,
+      "votes": 87508
+     },
+     {
+      "short": "Demokrat",
+      "pct": 6.75,
+      "votes": 70184
+     },
+     {
+      "short": "Others",
+      "pct": 5.72,
+      "votes": 59508
+     },
+     {
+      "short": "PKB",
+      "pct": 5.19,
+      "votes": 53963
+     },
+     {
+      "short": "Perindo",
+      "pct": 2.47,
+      "votes": 25690
+     },
+     {
+      "short": "PPP",
+      "pct": 2.15,
+      "votes": 22322
+     },
+     {
+      "short": "PSI",
+      "pct": 2.01,
+      "votes": 20904
+     }
+    ]
+   },
+   "ID-MU": {
+    "total": 699302,
+    "results": [
+     {
+      "short": "PDI-P",
+      "pct": 21.01,
+      "votes": 146937
+     },
+     {
+      "short": "Golkar",
+      "pct": 18.37,
+      "votes": 128475
+     },
+     {
+      "short": "PKS",
+      "pct": 10.12,
+      "votes": 70736
+     },
+     {
+      "short": "Gerindra",
+      "pct": 9.16,
+      "votes": 64089
+     },
+     {
+      "short": "PAN",
+      "pct": 8.93,
+      "votes": 62457
+     },
+     {
+      "short": "PKB",
+      "pct": 8.32,
+      "votes": 58175
+     },
+     {
+      "short": "NasDem",
+      "pct": 8.02,
+      "votes": 56105
+     },
+     {
+      "short": "Others",
+      "pct": 6.45,
+      "votes": 45118
+     },
+     {
+      "short": "Demokrat",
+      "pct": 4.94,
+      "votes": 34575
+     },
+     {
+      "short": "Perindo",
+      "pct": 2.62,
+      "votes": 18311
+     },
+     {
+      "short": "PPP",
+      "pct": 1.2,
+      "votes": 8395
+     },
+     {
+      "short": "PSI",
+      "pct": 0.85,
+      "votes": 5929
+     }
+    ]
+   },
+   "ID-PA": {
+    "total": 3395426,
+    "results": [
+     {
+      "short": "NasDem",
+      "pct": 23.27,
+      "votes": 790001
+     },
+     {
+      "short": "PDI-P",
+      "pct": 20.66,
+      "votes": 701428
+     },
+     {
+      "short": "PAN",
+      "pct": 11.26,
+      "votes": 382318
+     },
+     {
+      "short": "Golkar",
+      "pct": 10.86,
+      "votes": 368878
+     },
+     {
+      "short": "PKS",
+      "pct": 6.79,
+      "votes": 230683
+     },
+     {
+      "short": "PSI",
+      "pct": 6.31,
+      "votes": 214090
+     },
+     {
+      "short": "Gerindra",
+      "pct": 5.6,
+      "votes": 190123
+     },
+     {
+      "short": "Others",
+      "pct": 4.6,
+      "votes": 156119
+     },
+     {
+      "short": "Demokrat",
+      "pct": 4.29,
+      "votes": 145544
+     },
+     {
+      "short": "PKB",
+      "pct": 3.7,
+      "votes": 125793
+     },
+     {
+      "short": "PPP",
+      "pct": 1.88,
+      "votes": 63692
+     },
+     {
+      "short": "Perindo",
+      "pct": 0.79,
+      "votes": 26757
+     }
+    ]
+   },
+   "ID-PB": {
+    "total": 661094,
+    "results": [
+     {
+      "short": "Golkar",
+      "pct": 30.05,
+      "votes": 198669
+     },
+     {
+      "short": "NasDem",
+      "pct": 14.21,
+      "votes": 93923
+     },
+     {
+      "short": "PDI-P",
+      "pct": 10.99,
+      "votes": 72653
+     },
+     {
+      "short": "Gerindra",
+      "pct": 9.36,
+      "votes": 61850
+     },
+     {
+      "short": "Demokrat",
+      "pct": 8.75,
+      "votes": 57830
+     },
+     {
+      "short": "PKB",
+      "pct": 6.45,
+      "votes": 42648
+     },
+     {
+      "short": "PKS",
+      "pct": 5.35,
+      "votes": 35379
+     },
+     {
+      "short": "Others",
+      "pct": 5.26,
+      "votes": 34762
+     },
+     {
+      "short": "PAN",
+      "pct": 4.98,
+      "votes": 32950
+     },
+     {
+      "short": "PSI",
+      "pct": 2.2,
+      "votes": 14547
+     },
+     {
+      "short": "Perindo",
+      "pct": 1.26,
+      "votes": 8319
+     },
+     {
+      "short": "PPP",
+      "pct": 1.14,
+      "votes": 7564
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://jdih.kpu.go.id/data/data_kepkpu/2024kpt1050_L2.pdf",
+   "https://jdih.kpu.go.id/data/data_kepkpu/2024kpt1060.pdf",
+   "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+   "https://id.wikipedia.org/wiki/Pemilihan_umum_legislatif_Indonesia_2024"
+  ],
+  "notes": "Regions are sums of the 84 DPR electoral districts (daerah pemilihan) from KPU Decision 1050/2024 Lampiran II, the 'Jumlah' carry-over columns excluded. The Lembar 7 page is a scanned image: its figures were read from the image and checked against the column totals and the national party totals (all 18 parties match). Papua = Papua + Papua Tengah + Papua Pegunungan + Papua Selatan; Papua Barat = Papua Barat + Papua Barat Daya (Southwest Papua). Kalimantan Utara (North Kalimantan, 379,458 valid DPR votes) is not in the job's region list and is left out. Parties below 1% nationally are grouped as Others. Percentages are of valid votes; region totals are valid votes in the districts. Overseas (luar negeri) votes are not part of the 84-district table and are not included. Seat counts are not used."
+ },
+ "presidential": {
+  "name": "2024 Indonesian presidential election",
+  "date": "2024-02-14",
+  "round": "first round (won outright, no runoff)",
+  "certified": "2024-03-20, General Elections Commission (KPU), Decision 360/2024",
+  "national": [
+   {
+    "party": "Gerindra Party",
+    "short": "Gerindra",
+    "candidate": "Prabowo Subianto",
+    "pct": 58.59,
+    "votes": 96214691
+   },
+   {
+    "party": "Independent",
+    "short": "Independent",
+    "candidate": "Anies Baswedan",
+    "pct": 24.95,
+    "votes": 40971906
+   },
+   {
+    "party": "Indonesian Democratic Party of Struggle",
+    "short": "PDI-P",
+    "candidate": "Ganjar Pranowo",
+    "pct": 16.47,
+    "votes": 27040878
+   }
+  ],
+  "regions": {
+   "ID-AC": {
+    "total": 3221235,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 73.56,
+      "votes": 2369534
+     },
+     {
+      "short": "Gerindra",
+      "pct": 24.43,
+      "votes": 787024
+     },
+     {
+      "short": "PDI-P",
+      "pct": 2.01,
+      "votes": 64677
+     }
+    ]
+   },
+   "ID-SU": {
+    "total": 7999556,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 29.25,
+      "votes": 2339620
+     },
+     {
+      "short": "Gerindra",
+      "pct": 58.26,
+      "votes": 4660408
+     },
+     {
+      "short": "PDI-P",
+      "pct": 12.49,
+      "votes": 999528
+     }
+    ]
+   },
+   "ID-SB": {
+    "total": 3085400,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 56.53,
+      "votes": 1744042
+     },
+     {
+      "short": "Gerindra",
+      "pct": 39.45,
+      "votes": 1217314
+     },
+     {
+      "short": "PDI-P",
+      "pct": 4.02,
+      "votes": 124044
+     }
+    ]
+   },
+   "ID-RI": {
+    "total": 3688504,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 37.96,
+      "votes": 1400093
+     },
+     {
+      "short": "Gerindra",
+      "pct": 52.35,
+      "votes": 1931113
+     },
+     {
+      "short": "PDI-P",
+      "pct": 9.69,
+      "votes": 357298
+     }
+    ]
+   },
+   "ID-JA": {
+    "total": 2205808,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 24.15,
+      "votes": 532605
+     },
+     {
+      "short": "Gerindra",
+      "pct": 65.23,
+      "votes": 1438952
+     },
+     {
+      "short": "PDI-P",
+      "pct": 10.62,
+      "votes": 234251
+     }
+    ]
+   },
+   "ID-SS": {
+    "total": 5253631,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 18.98,
+      "votes": 997299
+     },
+     {
+      "short": "Gerindra",
+      "pct": 69.47,
+      "votes": 3649651
+     },
+     {
+      "short": "PDI-P",
+      "pct": 11.55,
+      "votes": 606681
+     }
+    ]
+   },
+   "ID-BE": {
+    "total": 1268750,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 18.1,
+      "votes": 229681
+     },
+     {
+      "short": "Gerindra",
+      "pct": 70.42,
+      "votes": 893499
+     },
+     {
+      "short": "PDI-P",
+      "pct": 11.47,
+      "votes": 145570
+     }
+    ]
+   },
+   "ID-LA": {
+    "total": 5110688,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 15.49,
+      "votes": 791892
+     },
+     {
+      "short": "Gerindra",
+      "pct": 69.55,
+      "votes": 3554310
+     },
+     {
+      "short": "PDI-P",
+      "pct": 14.96,
+      "votes": 764486
+     }
+    ]
+   },
+   "ID-BB": {
+    "total": 885340,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 23.08,
+      "votes": 204348
+     },
+     {
+      "short": "Gerindra",
+      "pct": 59.85,
+      "votes": 529883
+     },
+     {
+      "short": "PDI-P",
+      "pct": 17.07,
+      "votes": 151109
+     }
+    ]
+   },
+   "ID-KR": {
+    "total": 1152792,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 32.15,
+      "votes": 370671
+     },
+     {
+      "short": "Gerindra",
+      "pct": 55.64,
+      "votes": 641388
+     },
+     {
+      "short": "PDI-P",
+      "pct": 12.21,
+      "votes": 140733
+     }
+    ]
+   },
+   "ID-BT": {
+    "total": 7206710,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 34.02,
+      "votes": 2451383
+     },
+     {
+      "short": "Gerindra",
+      "pct": 55.99,
+      "votes": 4035052
+     },
+     {
+      "short": "PDI-P",
+      "pct": 9.99,
+      "votes": 720275
+     }
+    ]
+   },
+   "ID-JK": {
+    "total": 6460911,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 41.07,
+      "votes": 2653762
+     },
+     {
+      "short": "Gerindra",
+      "pct": 41.67,
+      "votes": 2692011
+     },
+     {
+      "short": "PDI-P",
+      "pct": 17.26,
+      "votes": 1115138
+     }
+    ]
+   },
+   "ID-JB": {
+    "total": 28726523,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 31.68,
+      "votes": 9099674
+     },
+     {
+      "short": "Gerindra",
+      "pct": 58.5,
+      "votes": 16805854
+     },
+     {
+      "short": "PDI-P",
+      "pct": 9.82,
+      "votes": 2820995
+     }
+    ]
+   },
+   "ID-JT": {
+    "total": 22790162,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 12.58,
+      "votes": 2866373
+     },
+     {
+      "short": "Gerindra",
+      "pct": 53.08,
+      "votes": 12096454
+     },
+     {
+      "short": "PDI-P",
+      "pct": 34.35,
+      "votes": 7827335
+     }
+    ]
+   },
+   "ID-YO": {
+    "total": 2506765,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 19.8,
+      "votes": 496280
+     },
+     {
+      "short": "Gerindra",
+      "pct": 50.63,
+      "votes": 1269265
+     },
+     {
+      "short": "PDI-P",
+      "pct": 29.57,
+      "votes": 741220
+     }
+    ]
+   },
+   "ID-JI": {
+    "total": 25644060,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 17.52,
+      "votes": 4492652
+     },
+     {
+      "short": "Gerindra",
+      "pct": 65.19,
+      "votes": 16716603
+     },
+     {
+      "short": "PDI-P",
+      "pct": 17.29,
+      "votes": 4434805
+     }
+    ]
+   },
+   "ID-KB": {
+    "total": 3217274,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 22.34,
+      "votes": 718641
+     },
+     {
+      "short": "Gerindra",
+      "pct": 61.05,
+      "votes": 1964183
+     },
+     {
+      "short": "PDI-P",
+      "pct": 16.61,
+      "votes": 534450
+     }
+    ]
+   },
+   "ID-KT": {
+    "total": 1512669,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 16.98,
+      "votes": 256811
+     },
+     {
+      "short": "Gerindra",
+      "pct": 72.53,
+      "votes": 1097070
+     },
+     {
+      "short": "PDI-P",
+      "pct": 10.5,
+      "votes": 158788
+     }
+    ]
+   },
+   "ID-KS": {
+    "total": 2417582,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 35.16,
+      "votes": 849948
+     },
+     {
+      "short": "Gerindra",
+      "pct": 58.23,
+      "votes": 1407684
+     },
+     {
+      "short": "PDI-P",
+      "pct": 6.62,
+      "votes": 159950
+     }
+    ]
+   },
+   "ID-KI": {
+    "total": 2230535,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 20.09,
+      "votes": 448046
+     },
+     {
+      "short": "Gerindra",
+      "pct": 69.15,
+      "votes": 1542346
+     },
+     {
+      "short": "PDI-P",
+      "pct": 10.77,
+      "votes": 240143
+     }
+    ]
+   },
+   "ID-BA": {
+    "total": 2681007,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 3.7,
+      "votes": 99233
+     },
+     {
+      "short": "Gerindra",
+      "pct": 54.26,
+      "votes": 1454640
+     },
+     {
+      "short": "PDI-P",
+      "pct": 42.04,
+      "votes": 1127134
+     }
+    ]
+   },
+   "ID-NB": {
+    "total": 3246488,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 26.2,
+      "votes": 850539
+     },
+     {
+      "short": "Gerindra",
+      "pct": 66.37,
+      "votes": 2154843
+     },
+     {
+      "short": "PDI-P",
+      "pct": 7.43,
+      "votes": 241106
+     }
+    ]
+   },
+   "ID-NT": {
+    "total": 2910704,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 5.27,
+      "votes": 153446
+     },
+     {
+      "short": "Gerindra",
+      "pct": 61.8,
+      "votes": 1798753
+     },
+     {
+      "short": "PDI-P",
+      "pct": 32.93,
+      "votes": 958505
+     }
+    ]
+   },
+   "ID-SA": {
+    "total": 1631968,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 7.3,
+      "votes": 119103
+     },
+     {
+      "short": "Gerindra",
+      "pct": 75.31,
+      "votes": 1229069
+     },
+     {
+      "short": "PDI-P",
+      "pct": 17.39,
+      "votes": 283796
+     }
+    ]
+   },
+   "ID-GO": {
+    "total": 773524,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 29.39,
+      "votes": 227354
+     },
+     {
+      "short": "Gerindra",
+      "pct": 65.24,
+      "votes": 504662
+     },
+     {
+      "short": "PDI-P",
+      "pct": 5.37,
+      "votes": 41508
+     }
+    ]
+   },
+   "ID-ST": {
+    "total": 1798650,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 21.5,
+      "votes": 386743
+     },
+     {
+      "short": "Gerindra",
+      "pct": 69.57,
+      "votes": 1251313
+     },
+     {
+      "short": "PDI-P",
+      "pct": 8.93,
+      "votes": 160594
+     }
+    ]
+   },
+   "ID-SG": {
+    "total": 1565656,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 23.09,
+      "votes": 361585
+     },
+     {
+      "short": "Gerindra",
+      "pct": 71.11,
+      "votes": 1113344
+     },
+     {
+      "short": "PDI-P",
+      "pct": 5.79,
+      "votes": 90727
+     }
+    ]
+   },
+   "ID-SR": {
+    "total": 819424,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 27.23,
+      "votes": 223153
+     },
+     {
+      "short": "Gerindra",
+      "pct": 65.14,
+      "votes": 533757
+     },
+     {
+      "short": "PDI-P",
+      "pct": 7.63,
+      "votes": 62514
+     }
+    ]
+   },
+   "ID-SN": {
+    "total": 5279755,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 37.94,
+      "votes": 2003081
+     },
+     {
+      "short": "Gerindra",
+      "pct": 57.02,
+      "votes": 3010726
+     },
+     {
+      "short": "PDI-P",
+      "pct": 5.04,
+      "votes": 265948
+     }
+    ]
+   },
+   "ID-MA": {
+    "total": 1080323,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 21.16,
+      "votes": 228557
+     },
+     {
+      "short": "Gerindra",
+      "pct": 61.59,
+      "votes": 665371
+     },
+     {
+      "short": "PDI-P",
+      "pct": 17.25,
+      "votes": 186395
+     }
+    ]
+   },
+   "ID-MU": {
+    "total": 746695,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 26.85,
+      "votes": 200459
+     },
+     {
+      "short": "Gerindra",
+      "pct": 60.93,
+      "votes": 454943
+     },
+     {
+      "short": "PDI-P",
+      "pct": 12.23,
+      "votes": 91293
+     }
+    ]
+   },
+   "ID-PA": {
+    "total": 3340599,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 15.63,
+      "votes": 522259
+     },
+     {
+      "short": "Gerindra",
+      "pct": 60.43,
+      "votes": 2018758
+     },
+     {
+      "short": "PDI-P",
+      "pct": 23.94,
+      "votes": 799582
+     }
+    ]
+   },
+   "ID-PB": {
+    "total": 688696,
+    "results": [
+     {
+      "short": "Independent",
+      "pct": 12.47,
+      "votes": 85864
+     },
+     {
+      "short": "Gerindra",
+      "pct": 55.52,
+      "votes": 382368
+     },
+     {
+      "short": "PDI-P",
+      "pct": 32.01,
+      "votes": 220464
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Indonesian_presidential_election",
+   "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+   "https://jdih.kpu.go.id/data/data_kepkpu/2024kpt1050_L2.pdf"
+  ],
+  "notes": "Province table from the English Wikipedia article (KPU figures); 38 provinces folded into the job's 33 regions: Papua = Papua, Central Papua, Highland Papua, South Papua; Papua Barat = West Papua, Southwest Papua. Overseas votes (671,366) are excluded from regions and are included in the national figures. North Kalimantan is not in the job's list and is left out. Prabowo won 58.59% in the first round, above the 50% threshold, so there was no runoff. Candidate shorts: Gerindra (Prabowo), Independent (Anies Baswedan), PDI-P (Ganjar Pranowo)."
+ },
+ "presidential_reason": ""
+}

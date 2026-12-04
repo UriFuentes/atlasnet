@@ -1,0 +1,358 @@
+{
+ "iso3": "CAN",
+ "country": "Canada",
+ "legislative": {
+  "name": "2025 Canadian federal election",
+  "date": "2025-04-28",
+  "body": "House of Commons",
+  "vote": "single-member constituencies (first-past-the-post); regional figures are province-level popular vote shares",
+  "certified": "Official Elections Canada results (exact certification date not stated in the source; judicial recounts were completed in 2025)",
+  "national": [
+   {
+    "party": "Liberal Party of Canada",
+    "short": "LPC",
+    "votes": 8595488,
+    "pct": 43.76
+   },
+   {
+    "party": "Conservative Party of Canada",
+    "short": "CPC",
+    "votes": 8113484,
+    "pct": 41.31
+   },
+   {
+    "party": "Bloc Québécois",
+    "short": "BQ",
+    "votes": 1236349,
+    "pct": 6.29
+   },
+   {
+    "party": "New Democratic Party",
+    "short": "NDP",
+    "votes": 1234673,
+    "pct": 6.29
+   },
+   {
+    "party": "Green Party of Canada",
+    "short": "GPC",
+    "votes": 238892,
+    "pct": 1.22
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.13
+   }
+  ],
+  "regions": {
+   "CA-BC": {
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 41.8
+     },
+     {
+      "short": "CPC",
+      "pct": 41.0
+     },
+     {
+      "short": "NDP",
+      "pct": 13.0
+     },
+     {
+      "short": "GPC",
+      "pct": 3.0
+     },
+     {
+      "short": "Others",
+      "pct": 1.1
+     }
+    ]
+   },
+   "CA-AB": {
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 27.9
+     },
+     {
+      "short": "CPC",
+      "pct": 63.5
+     },
+     {
+      "short": "NDP",
+      "pct": 6.3
+     },
+     {
+      "short": "GPC",
+      "pct": 0.4
+     },
+     {
+      "short": "Others",
+      "pct": 1.9
+     }
+    ]
+   },
+   "CA-SK": {
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 26.6
+     },
+     {
+      "short": "CPC",
+      "pct": 64.6
+     },
+     {
+      "short": "NDP",
+      "pct": 7.6
+     },
+     {
+      "short": "GPC",
+      "pct": 0.6
+     },
+     {
+      "short": "Others",
+      "pct": 0.8
+     }
+    ]
+   },
+   "CA-MB": {
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 40.8
+     },
+     {
+      "short": "CPC",
+      "pct": 46.3
+     },
+     {
+      "short": "NDP",
+      "pct": 11.0
+     },
+     {
+      "short": "GPC",
+      "pct": 0.7
+     },
+     {
+      "short": "Others",
+      "pct": 1.1
+     }
+    ]
+   },
+   "CA-ON": {
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 49.0
+     },
+     {
+      "short": "CPC",
+      "pct": 43.8
+     },
+     {
+      "short": "NDP",
+      "pct": 4.9
+     },
+     {
+      "short": "GPC",
+      "pct": 1.2
+     },
+     {
+      "short": "Others",
+      "pct": 1.1
+     }
+    ]
+   },
+   "CA-QC": {
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 42.6
+     },
+     {
+      "short": "CPC",
+      "pct": 23.3
+     },
+     {
+      "short": "BQ",
+      "pct": 27.7
+     },
+     {
+      "short": "NDP",
+      "pct": 4.5
+     },
+     {
+      "short": "GPC",
+      "pct": 0.9
+     },
+     {
+      "short": "Others",
+      "pct": 1.1
+     }
+    ]
+   },
+   "CA-NB": {
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 53.4
+     },
+     {
+      "short": "CPC",
+      "pct": 40.8
+     },
+     {
+      "short": "NDP",
+      "pct": 2.9
+     },
+     {
+      "short": "GPC",
+      "pct": 1.7
+     },
+     {
+      "short": "Others",
+      "pct": 1.1
+     }
+    ]
+   },
+   "CA-NS": {
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 57.2
+     },
+     {
+      "short": "CPC",
+      "pct": 35.2
+     },
+     {
+      "short": "NDP",
+      "pct": 5.2
+     },
+     {
+      "short": "GPC",
+      "pct": 0.9
+     },
+     {
+      "short": "Others",
+      "pct": 1.4
+     }
+    ]
+   },
+   "CA-PE": {
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 57.5
+     },
+     {
+      "short": "CPC",
+      "pct": 36.9
+     },
+     {
+      "short": "NDP",
+      "pct": 2.5
+     },
+     {
+      "short": "GPC",
+      "pct": 2.2
+     },
+     {
+      "short": "Others",
+      "pct": 0.9
+     }
+    ]
+   },
+   "CA-NL": {
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 54.0
+     },
+     {
+      "short": "CPC",
+      "pct": 39.7
+     },
+     {
+      "short": "NDP",
+      "pct": 5.5
+     },
+     {
+      "short": "GPC",
+      "pct": 0.1
+     },
+     {
+      "short": "Others",
+      "pct": 0.6
+     }
+    ]
+   },
+   "CA-YT": {
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 53.1
+     },
+     {
+      "short": "CPC",
+      "pct": 38.5
+     },
+     {
+      "short": "NDP",
+      "pct": 6.3
+     },
+     {
+      "short": "GPC",
+      "pct": 2.1
+     }
+    ]
+   },
+   "CA-NT": {
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 53.5
+     },
+     {
+      "short": "CPC",
+      "pct": 33.3
+     },
+     {
+      "short": "NDP",
+      "pct": 12.2
+     },
+     {
+      "short": "GPC",
+      "pct": 1.0
+     }
+    ]
+   },
+   "CA-NU": {
+    "results": [
+     {
+      "short": "LPC",
+      "pct": 36.7
+     },
+     {
+      "short": "CPC",
+      "pct": 26.0
+     },
+     {
+      "short": "NDP",
+      "pct": 37.3
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Canadian_federal_election",
+   "https://enr.elections.ca/National.aspx?lang=e",
+   "https://enr.elections.ca/Provinces.aspx?lang=e"
+  ],
+  "notes": "Regional figures are the province/territory popular vote percentages from the Wikipedia results-by-province table (sourced from CBC and Elections Canada); no regional vote counts were published in that table, so votes and totals are omitted. The Terrebonne riding result was annulled by the Supreme Court of Canada in February 2026 (by-election April 13, 2026); this changes seat counts, not the popular vote shares reported here. Quebec BQ share is the only BQ regional figure published; other provinces have no BQ entry because BQ ran only in Quebec. National percentages are from the infobox; the Others figure is the remainder (1.13 percent, shown as 1.1 in the Wikipedia table). Regions are listed in the job file as Canadian provinces and territories with the same ids."
+ },
+ "presidential": null,
+ "presidential_reason": "Canada is a parliamentary system; the head of state is the monarch and the head of government (prime minister) is chosen by the House of Commons, so there is no direct presidential election."
+}

@@ -1,0 +1,3150 @@
+{
+ "iso3": "JPN",
+ "country": "Japan",
+ "legislative": {
+  "name": "2026 Japanese general election",
+  "date": "2026-02-08",
+  "body": "House of Representatives",
+  "vote": "party-list (proportional) vote",
+  "certified": "2026-02-09 for district results (Tokyo metropolitan election commission marks its 2026-02-08 district tallies 確定 at 10:05 on 9 Feb 2026); national tally is MIC 速報 dated 2026-02-10, no separate national 確定 publication located",
+  "national": [
+   {
+    "party": "Liberal Democratic Party (Japan)",
+    "short": "LDP",
+    "pct": 36.72,
+    "votes": 21026139
+   },
+   {
+    "party": "Centrist Reform Alliance",
+    "short": "CRA",
+    "pct": 18.23,
+    "votes": 10438801
+   },
+   {
+    "party": "Democratic Party For the People",
+    "short": "DPP",
+    "pct": 9.73,
+    "votes": 5572951
+   },
+   {
+    "party": "Japan Innovation Party",
+    "short": "Ishin",
+    "pct": 8.63,
+    "votes": 4943330
+   },
+   {
+    "party": "Sanseitō",
+    "short": "Sanseito",
+    "pct": 7.44,
+    "votes": 4260620
+   },
+   {
+    "party": "Team Mirai",
+    "short": "Mirai",
+    "pct": 6.66,
+    "votes": 3813749
+   },
+   {
+    "party": "Japanese Communist Party",
+    "short": "JCP",
+    "pct": 4.4,
+    "votes": 2519807
+   },
+   {
+    "party": "Reiwa Shinsengumi",
+    "short": "Reiwa",
+    "pct": 2.92,
+    "votes": 1672499
+   },
+   {
+    "party": "Conservative Party of Japan",
+    "short": "Conservative",
+    "pct": 2.54,
+    "votes": 1455563
+   },
+   {
+    "party": "Tax Cuts Japan and Yukoku Alliance",
+    "short": "Tax Cuts",
+    "pct": 1.42,
+    "votes": 814874
+   },
+   {
+    "party": "Social Democratic Party (Japan)",
+    "short": "SDP",
+    "pct": 1.27,
+    "votes": 728602
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 0.02,
+    "votes": 13014
+   }
+  ],
+  "regions": {
+   "JP-01": {
+    "total": 2463323,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 37.01,
+      "votes": 911742
+     },
+     {
+      "short": "CRA",
+      "pct": 24.6,
+      "votes": 605889
+     },
+     {
+      "short": "DPP",
+      "pct": 8.88,
+      "votes": 218850
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.81,
+      "votes": 93966
+     },
+     {
+      "short": "Sanseito",
+      "pct": 6.63,
+      "votes": 163329
+     },
+     {
+      "short": "Mirai",
+      "pct": 5.46,
+      "votes": 134613
+     },
+     {
+      "short": "JCP",
+      "pct": 5.44,
+      "votes": 134084
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.09,
+      "votes": 76099
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.44,
+      "votes": 60119
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.33,
+      "votes": 32878
+     },
+     {
+      "short": "SDP",
+      "pct": 1.29,
+      "votes": 31754
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-02": {
+    "total": 492138,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 42.17,
+      "votes": 207510
+     },
+     {
+      "short": "CRA",
+      "pct": 22.56,
+      "votes": 111047
+     },
+     {
+      "short": "DPP",
+      "pct": 8.51,
+      "votes": 41857
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.58,
+      "votes": 17605
+     },
+     {
+      "short": "Sanseito",
+      "pct": 6.59,
+      "votes": 32441
+     },
+     {
+      "short": "Mirai",
+      "pct": 5.09,
+      "votes": 25042
+     },
+     {
+      "short": "JCP",
+      "pct": 4.38,
+      "votes": 21576
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.51,
+      "votes": 17285
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.07,
+      "votes": 10166
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "SDP",
+      "pct": 1.55,
+      "votes": 7609
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-03": {
+    "total": 569029,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 38.48,
+      "votes": 218970
+     },
+     {
+      "short": "CRA",
+      "pct": 22.23,
+      "votes": 126468
+     },
+     {
+      "short": "DPP",
+      "pct": 9.93,
+      "votes": 56518
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.74,
+      "votes": 21286
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.35,
+      "votes": 41841
+     },
+     {
+      "short": "Mirai",
+      "pct": 5.81,
+      "votes": 33081
+     },
+     {
+      "short": "JCP",
+      "pct": 4.83,
+      "votes": 27502
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.92,
+      "votes": 22328
+     },
+     {
+      "short": "Conservative",
+      "pct": 1.76,
+      "votes": 10008
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "SDP",
+      "pct": 1.94,
+      "votes": 11027
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-04": {
+    "total": 1041830,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 39.09,
+      "votes": 407292
+     },
+     {
+      "short": "CRA",
+      "pct": 21.85,
+      "votes": 227663
+     },
+     {
+      "short": "DPP",
+      "pct": 8.3,
+      "votes": 86489
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.83,
+      "votes": 50301
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.08,
+      "votes": 84169
+     },
+     {
+      "short": "Mirai",
+      "pct": 7.81,
+      "votes": 81363
+     },
+     {
+      "short": "JCP",
+      "pct": 4.01,
+      "votes": 41769
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.8,
+      "votes": 29141
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.12,
+      "votes": 22041
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "SDP",
+      "pct": 1.11,
+      "votes": 11602
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-05": {
+    "total": 442894,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 44.27,
+      "votes": 196090
+     },
+     {
+      "short": "CRA",
+      "pct": 17.06,
+      "votes": 75552
+     },
+     {
+      "short": "DPP",
+      "pct": 14.82,
+      "votes": 65635
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.51,
+      "votes": 24424
+     },
+     {
+      "short": "Sanseito",
+      "pct": 5.28,
+      "votes": 23402
+     },
+     {
+      "short": "Mirai",
+      "pct": 4.36,
+      "votes": 19299
+     },
+     {
+      "short": "JCP",
+      "pct": 3.41,
+      "votes": 15087
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.39,
+      "votes": 10592
+     },
+     {
+      "short": "Conservative",
+      "pct": 1.54,
+      "votes": 6831
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "SDP",
+      "pct": 1.35,
+      "votes": 5982
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-06": {
+    "total": 510916,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 42.91,
+      "votes": 219233
+     },
+     {
+      "short": "CRA",
+      "pct": 16.71,
+      "votes": 85374
+     },
+     {
+      "short": "DPP",
+      "pct": 13.99,
+      "votes": 71453
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.88,
+      "votes": 19816
+     },
+     {
+      "short": "Sanseito",
+      "pct": 6.65,
+      "votes": 33992
+     },
+     {
+      "short": "Mirai",
+      "pct": 5.73,
+      "votes": 29256
+     },
+     {
+      "short": "JCP",
+      "pct": 3.36,
+      "votes": 17177
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.49,
+      "votes": 17856
+     },
+     {
+      "short": "Conservative",
+      "pct": 1.88,
+      "votes": 9590
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "SDP",
+      "pct": 1.4,
+      "votes": 7169
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-07": {
+    "total": 860704,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 42.23,
+      "votes": 363481
+     },
+     {
+      "short": "CRA",
+      "pct": 23.56,
+      "votes": 202779
+     },
+     {
+      "short": "DPP",
+      "pct": 7.85,
+      "votes": 67551
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.68,
+      "votes": 31672
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.27,
+      "votes": 62565
+     },
+     {
+      "short": "Mirai",
+      "pct": 5.35,
+      "votes": 46009
+     },
+     {
+      "short": "JCP",
+      "pct": 4.11,
+      "votes": 35355
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.84,
+      "votes": 24429
+     },
+     {
+      "short": "Conservative",
+      "pct": 1.66,
+      "votes": 14253
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "SDP",
+      "pct": 1.47,
+      "votes": 12610
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-08": {
+    "total": 1218164,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 40.76,
+      "votes": 496556
+     },
+     {
+      "short": "CRA",
+      "pct": 18.53,
+      "votes": 225690
+     },
+     {
+      "short": "DPP",
+      "pct": 9.84,
+      "votes": 119899
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.4,
+      "votes": 65793
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.34,
+      "votes": 101621
+     },
+     {
+      "short": "Mirai",
+      "pct": 6.51,
+      "votes": 79295
+     },
+     {
+      "short": "JCP",
+      "pct": 3.32,
+      "votes": 40387
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.95,
+      "votes": 35920
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.14,
+      "votes": 26056
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.1,
+      "votes": 13372
+     },
+     {
+      "short": "SDP",
+      "pct": 1.11,
+      "votes": 13575
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-09": {
+    "total": 823493,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 40.9,
+      "votes": 336827
+     },
+     {
+      "short": "CRA",
+      "pct": 18.83,
+      "votes": 155029
+     },
+     {
+      "short": "DPP",
+      "pct": 9.59,
+      "votes": 78988
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.41,
+      "votes": 44569
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.5,
+      "votes": 70006
+     },
+     {
+      "short": "Mirai",
+      "pct": 6.17,
+      "votes": 50813
+     },
+     {
+      "short": "JCP",
+      "pct": 2.72,
+      "votes": 22434
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.19,
+      "votes": 26229
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.1,
+      "votes": 17282
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.23,
+      "votes": 10170
+     },
+     {
+      "short": "SDP",
+      "pct": 1.35,
+      "votes": 11146
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-10": {
+    "total": 822332,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 38.51,
+      "votes": 316716
+     },
+     {
+      "short": "CRA",
+      "pct": 18.68,
+      "votes": 153578
+     },
+     {
+      "short": "DPP",
+      "pct": 8.79,
+      "votes": 72305
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.56,
+      "votes": 37518
+     },
+     {
+      "short": "Sanseito",
+      "pct": 10.22,
+      "votes": 84065
+     },
+     {
+      "short": "Mirai",
+      "pct": 6.89,
+      "votes": 56627
+     },
+     {
+      "short": "JCP",
+      "pct": 4.34,
+      "votes": 35707
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.07,
+      "votes": 25282
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.45,
+      "votes": 20179
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.24,
+      "votes": 10207
+     },
+     {
+      "short": "SDP",
+      "pct": 1.23,
+      "votes": 10148
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-11": {
+    "total": 3232102,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 34.24,
+      "votes": 1106746
+     },
+     {
+      "short": "CRA",
+      "pct": 19.81,
+      "votes": 640420
+     },
+     {
+      "short": "DPP",
+      "pct": 11.0,
+      "votes": 355503
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.51,
+      "votes": 178248
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.75,
+      "votes": 250379
+     },
+     {
+      "short": "Mirai",
+      "pct": 8.69,
+      "votes": 280826
+     },
+     {
+      "short": "JCP",
+      "pct": 4.83,
+      "votes": 155969
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.93,
+      "votes": 94830
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.7,
+      "votes": 87292
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.22,
+      "votes": 39352
+     },
+     {
+      "short": "SDP",
+      "pct": 1.32,
+      "votes": 42537
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-12": {
+    "total": 2793159,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 36.95,
+      "votes": 1032177
+     },
+     {
+      "short": "CRA",
+      "pct": 20.26,
+      "votes": 565903
+     },
+     {
+      "short": "DPP",
+      "pct": 10.19,
+      "votes": 284514
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.21,
+      "votes": 145642
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.37,
+      "votes": 205959
+     },
+     {
+      "short": "Mirai",
+      "pct": 8.38,
+      "votes": 234001
+     },
+     {
+      "short": "JCP",
+      "pct": 4.01,
+      "votes": 112123
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.65,
+      "votes": 74018
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.49,
+      "votes": 69554
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.29,
+      "votes": 35966
+     },
+     {
+      "short": "SDP",
+      "pct": 1.19,
+      "votes": 33302
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-13": {
+    "total": 6778416,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 33.1,
+      "votes": 2243625
+     },
+     {
+      "short": "CRA",
+      "pct": 16.51,
+      "votes": 1119155
+     },
+     {
+      "short": "DPP",
+      "pct": 11.02,
+      "votes": 746660
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.67,
+      "votes": 384487
+     },
+     {
+      "short": "Sanseito",
+      "pct": 6.3,
+      "votes": 427028
+     },
+     {
+      "short": "Mirai",
+      "pct": 13.1,
+      "votes": 887849
+     },
+     {
+      "short": "JCP",
+      "pct": 6.01,
+      "votes": 407146
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.65,
+      "votes": 179614
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.09,
+      "votes": 209329
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.32,
+      "votes": 89161
+     },
+     {
+      "short": "SDP",
+      "pct": 1.24,
+      "votes": 84362
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-14": {
+    "total": 4239710,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 34.18,
+      "votes": 1449114
+     },
+     {
+      "short": "CRA",
+      "pct": 18.24,
+      "votes": 773316
+     },
+     {
+      "short": "DPP",
+      "pct": 11.17,
+      "votes": 473528
+     },
+     {
+      "short": "Ishin",
+      "pct": 7.11,
+      "votes": 301571
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.0,
+      "votes": 296591
+     },
+     {
+      "short": "Mirai",
+      "pct": 10.04,
+      "votes": 425686
+     },
+     {
+      "short": "JCP",
+      "pct": 4.41,
+      "votes": 187028
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.73,
+      "votes": 115875
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.55,
+      "votes": 107963
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.29,
+      "votes": 54541
+     },
+     {
+      "short": "SDP",
+      "pct": 1.29,
+      "votes": 54497
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-15": {
+    "total": 1034260,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 43.49,
+      "votes": 449769
+     },
+     {
+      "short": "CRA",
+      "pct": 22.6,
+      "votes": 233757
+     },
+     {
+      "short": "DPP",
+      "pct": 8.47,
+      "votes": 87646
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.76,
+      "votes": 59620
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.59,
+      "votes": 78539
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 3.72,
+      "votes": 38503
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.92,
+      "votes": 30242
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.21,
+      "votes": 22869
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.17,
+      "votes": 12073
+     },
+     {
+      "short": "SDP",
+      "pct": 1.66,
+      "votes": 17179
+     },
+     {
+      "short": "Others",
+      "pct": 0.39,
+      "votes": 4063
+     }
+    ]
+   },
+   "JP-16": {
+    "total": 440202,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 45.61,
+      "votes": 200772
+     },
+     {
+      "short": "CRA",
+      "pct": 14.28,
+      "votes": 62844
+     },
+     {
+      "short": "DPP",
+      "pct": 11.53,
+      "votes": 50750
+     },
+     {
+      "short": "Ishin",
+      "pct": 8.48,
+      "votes": 37312
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.97,
+      "votes": 39486
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 3.17,
+      "votes": 13967
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.56,
+      "votes": 11288
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.36,
+      "votes": 10404
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.22,
+      "votes": 5390
+     },
+     {
+      "short": "SDP",
+      "pct": 1.37,
+      "votes": 6027
+     },
+     {
+      "short": "Others",
+      "pct": 0.45,
+      "votes": 1962
+     }
+    ]
+   },
+   "JP-17": {
+    "total": 504235,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 44.7,
+      "votes": 225413
+     },
+     {
+      "short": "CRA",
+      "pct": 15.31,
+      "votes": 77185
+     },
+     {
+      "short": "DPP",
+      "pct": 10.87,
+      "votes": 54796
+     },
+     {
+      "short": "Ishin",
+      "pct": 8.68,
+      "votes": 43755
+     },
+     {
+      "short": "Sanseito",
+      "pct": 9.56,
+      "votes": 48221
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 3.04,
+      "votes": 15312
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.87,
+      "votes": 14483
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.21,
+      "votes": 11127
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.31,
+      "votes": 6620
+     },
+     {
+      "short": "SDP",
+      "pct": 1.09,
+      "votes": 5514
+     },
+     {
+      "short": "Others",
+      "pct": 0.36,
+      "votes": 1809
+     }
+    ]
+   },
+   "JP-18": {
+    "total": 327702,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 45.67,
+      "votes": 149675
+     },
+     {
+      "short": "CRA",
+      "pct": 15.58,
+      "votes": 51062
+     },
+     {
+      "short": "DPP",
+      "pct": 10.01,
+      "votes": 32811
+     },
+     {
+      "short": "Ishin",
+      "pct": 7.62,
+      "votes": 24957
+     },
+     {
+      "short": "Sanseito",
+      "pct": 11.9,
+      "votes": 39009
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 2.27,
+      "votes": 7439
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.44,
+      "votes": 7988
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.13,
+      "votes": 6987
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 0.95,
+      "votes": 3111
+     },
+     {
+      "short": "SDP",
+      "pct": 0.93,
+      "votes": 3052
+     },
+     {
+      "short": "Others",
+      "pct": 0.49,
+      "votes": 1611
+     }
+    ]
+   },
+   "JP-19": {
+    "total": 384594,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 40.73,
+      "votes": 156647
+     },
+     {
+      "short": "CRA",
+      "pct": 22.24,
+      "votes": 85544
+     },
+     {
+      "short": "DPP",
+      "pct": 7.94,
+      "votes": 30522
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.18,
+      "votes": 16074
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.47,
+      "votes": 28738
+     },
+     {
+      "short": "Mirai",
+      "pct": 5.92,
+      "votes": 22782
+     },
+     {
+      "short": "JCP",
+      "pct": 3.92,
+      "votes": 15073
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.32,
+      "votes": 12762
+     },
+     {
+      "short": "Conservative",
+      "pct": 1.89,
+      "votes": 7285
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.34,
+      "votes": 5139
+     },
+     {
+      "short": "SDP",
+      "pct": 1.05,
+      "votes": 4028
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-20": {
+    "total": 990469,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 36.56,
+      "votes": 362087
+     },
+     {
+      "short": "CRA",
+      "pct": 22.87,
+      "votes": 226483
+     },
+     {
+      "short": "DPP",
+      "pct": 9.77,
+      "votes": 96736
+     },
+     {
+      "short": "Ishin",
+      "pct": 6.67,
+      "votes": 66042
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.14,
+      "votes": 80642
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 6.57,
+      "votes": 65090
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.68,
+      "votes": 36496
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.24,
+      "votes": 22179
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.3,
+      "votes": 12900
+     },
+     {
+      "short": "SDP",
+      "pct": 1.84,
+      "votes": 18245
+     },
+     {
+      "short": "Others",
+      "pct": 0.36,
+      "votes": 3569
+     }
+    ]
+   },
+   "JP-21": {
+    "total": 916341,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 40.93,
+      "votes": 375047
+     },
+     {
+      "short": "CRA",
+      "pct": 17.3,
+      "votes": 158556
+     },
+     {
+      "short": "DPP",
+      "pct": 9.95,
+      "votes": 91137
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.42,
+      "votes": 49645
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.22,
+      "votes": 75278
+     },
+     {
+      "short": "Mirai",
+      "pct": 6.15,
+      "votes": 56397
+     },
+     {
+      "short": "JCP",
+      "pct": 3.29,
+      "votes": 30150
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.6,
+      "votes": 32970
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.2,
+      "votes": 20161
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 2.1,
+      "votes": 19278
+     },
+     {
+      "short": "SDP",
+      "pct": 0.84,
+      "votes": 7722
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-22": {
+    "total": 1714107,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 38.84,
+      "votes": 665801
+     },
+     {
+      "short": "CRA",
+      "pct": 16.82,
+      "votes": 288323
+     },
+     {
+      "short": "DPP",
+      "pct": 14.46,
+      "votes": 247894
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.69,
+      "votes": 80430
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.3,
+      "votes": 125151
+     },
+     {
+      "short": "Mirai",
+      "pct": 6.59,
+      "votes": 112909
+     },
+     {
+      "short": "JCP",
+      "pct": 3.38,
+      "votes": 57911
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.37,
+      "votes": 57719
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.36,
+      "votes": 40390
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.28,
+      "votes": 21909
+     },
+     {
+      "short": "SDP",
+      "pct": 0.91,
+      "votes": 15670
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-23": {
+    "total": 3535330,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 35.96,
+      "votes": 1271367
+     },
+     {
+      "short": "CRA",
+      "pct": 16.33,
+      "votes": 577412
+     },
+     {
+      "short": "DPP",
+      "pct": 12.17,
+      "votes": 430231
+     },
+     {
+      "short": "Ishin",
+      "pct": 6.3,
+      "votes": 222807
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.38,
+      "votes": 261046
+     },
+     {
+      "short": "Mirai",
+      "pct": 7.43,
+      "votes": 262779
+     },
+     {
+      "short": "JCP",
+      "pct": 3.62,
+      "votes": 128068
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.92,
+      "votes": 103329
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.58,
+      "votes": 91116
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 4.39,
+      "votes": 155047
+     },
+     {
+      "short": "SDP",
+      "pct": 0.91,
+      "votes": 32128
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-24": {
+    "total": 813578,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 38.82,
+      "votes": 315793
+     },
+     {
+      "short": "CRA",
+      "pct": 21.55,
+      "votes": 175289
+     },
+     {
+      "short": "DPP",
+      "pct": 8.22,
+      "votes": 66840
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.91,
+      "votes": 48082
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.09,
+      "votes": 65816
+     },
+     {
+      "short": "Mirai",
+      "pct": 5.68,
+      "votes": 46231
+     },
+     {
+      "short": "JCP",
+      "pct": 3.16,
+      "votes": 25719
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.05,
+      "votes": 24820
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.93,
+      "votes": 23839
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.59,
+      "votes": 12940
+     },
+     {
+      "short": "SDP",
+      "pct": 1.01,
+      "votes": 8209
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-25": {
+    "total": 648280,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 36.42,
+      "votes": 236085
+     },
+     {
+      "short": "CRA",
+      "pct": 12.73,
+      "votes": 82538
+     },
+     {
+      "short": "DPP",
+      "pct": 8.9,
+      "votes": 57672
+     },
+     {
+      "short": "Ishin",
+      "pct": 15.63,
+      "votes": 101354
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.35,
+      "votes": 47678
+     },
+     {
+      "short": "Mirai",
+      "pct": 6.49,
+      "votes": 42041
+     },
+     {
+      "short": "JCP",
+      "pct": 4.89,
+      "votes": 31730
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.33,
+      "votes": 21612
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.33,
+      "votes": 15095
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.07,
+      "votes": 6916
+     },
+     {
+      "short": "SDP",
+      "pct": 0.86,
+      "votes": 5559
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-26": {
+    "total": 1119154,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 32.26,
+      "votes": 361012
+     },
+     {
+      "short": "CRA",
+      "pct": 15.22,
+      "votes": 170309
+     },
+     {
+      "short": "DPP",
+      "pct": 7.48,
+      "votes": 83729
+     },
+     {
+      "short": "Ishin",
+      "pct": 14.94,
+      "votes": 167242
+     },
+     {
+      "short": "Sanseito",
+      "pct": 6.5,
+      "votes": 72695
+     },
+     {
+      "short": "Mirai",
+      "pct": 6.8,
+      "votes": 76106
+     },
+     {
+      "short": "JCP",
+      "pct": 9.14,
+      "votes": 102297
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.84,
+      "votes": 31763
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.76,
+      "votes": 30834
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.19,
+      "votes": 13347
+     },
+     {
+      "short": "SDP",
+      "pct": 0.88,
+      "votes": 9820
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-27": {
+    "total": 4023115,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 23.61,
+      "votes": 949883
+     },
+     {
+      "short": "CRA",
+      "pct": 13.3,
+      "votes": 535117
+     },
+     {
+      "short": "DPP",
+      "pct": 6.23,
+      "votes": 250773
+     },
+     {
+      "short": "Ishin",
+      "pct": 32.34,
+      "votes": 1301168
+     },
+     {
+      "short": "Sanseito",
+      "pct": 6.73,
+      "votes": 270778
+     },
+     {
+      "short": "Mirai",
+      "pct": 5.6,
+      "votes": 225477
+     },
+     {
+      "short": "JCP",
+      "pct": 4.83,
+      "votes": 194218
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.56,
+      "votes": 102839
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.95,
+      "votes": 118838
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.14,
+      "votes": 45689
+     },
+     {
+      "short": "SDP",
+      "pct": 0.7,
+      "votes": 28335
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-28": {
+    "total": 2466549,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 33.85,
+      "votes": 834997
+     },
+     {
+      "short": "CRA",
+      "pct": 16.07,
+      "votes": 396411
+     },
+     {
+      "short": "DPP",
+      "pct": 7.08,
+      "votes": 174564
+     },
+     {
+      "short": "Ishin",
+      "pct": 17.84,
+      "votes": 440016
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.02,
+      "votes": 173131
+     },
+     {
+      "short": "Mirai",
+      "pct": 6.36,
+      "votes": 156959
+     },
+     {
+      "short": "JCP",
+      "pct": 4.19,
+      "votes": 103389
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.66,
+      "votes": 65524
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.83,
+      "votes": 69874
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.16,
+      "votes": 28502
+     },
+     {
+      "short": "SDP",
+      "pct": 0.94,
+      "votes": 23182
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-29": {
+    "total": 674358,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 43.6,
+      "votes": 294009
+     },
+     {
+      "short": "CRA",
+      "pct": 12.58,
+      "votes": 84814
+     },
+     {
+      "short": "DPP",
+      "pct": 7.94,
+      "votes": 53521
+     },
+     {
+      "short": "Ishin",
+      "pct": 15.21,
+      "votes": 102590
+     },
+     {
+      "short": "Sanseito",
+      "pct": 5.21,
+      "votes": 35115
+     },
+     {
+      "short": "Mirai",
+      "pct": 5.04,
+      "votes": 33983
+     },
+     {
+      "short": "JCP",
+      "pct": 4.2,
+      "votes": 28304
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.11,
+      "votes": 14244
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.3,
+      "votes": 15533
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.01,
+      "votes": 6787
+     },
+     {
+      "short": "SDP",
+      "pct": 0.81,
+      "votes": 5458
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-30": {
+    "total": 416219,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 40.1,
+      "votes": 166890
+     },
+     {
+      "short": "CRA",
+      "pct": 15.27,
+      "votes": 63563
+     },
+     {
+      "short": "DPP",
+      "pct": 7.57,
+      "votes": 31526
+     },
+     {
+      "short": "Ishin",
+      "pct": 13.52,
+      "votes": 56265
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.64,
+      "votes": 31782
+     },
+     {
+      "short": "Mirai",
+      "pct": 4.55,
+      "votes": 18930
+     },
+     {
+      "short": "JCP",
+      "pct": 4.87,
+      "votes": 20250
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.66,
+      "votes": 11066
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.13,
+      "votes": 8881
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.06,
+      "votes": 4406
+     },
+     {
+      "short": "SDP",
+      "pct": 0.64,
+      "votes": 2660
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-31": {
+    "total": 207035,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 39.58,
+      "votes": 81949
+     },
+     {
+      "short": "CRA",
+      "pct": 28.01,
+      "votes": 57993
+     },
+     {
+      "short": "DPP",
+      "pct": 8.09,
+      "votes": 16746
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.17,
+      "votes": 10703
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.67,
+      "votes": 15882
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 4.04,
+      "votes": 8359
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.76,
+      "votes": 5720
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.18,
+      "votes": 4523
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.27,
+      "votes": 2639
+     },
+     {
+      "short": "SDP",
+      "pct": 1.22,
+      "votes": 2521
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-32": {
+    "total": 290610,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 45.44,
+      "votes": 132042
+     },
+     {
+      "short": "CRA",
+      "pct": 22.47,
+      "votes": 65288
+     },
+     {
+      "short": "DPP",
+      "pct": 7.75,
+      "votes": 22523
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.24,
+      "votes": 15239
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.69,
+      "votes": 22359
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 4.19,
+      "votes": 12191
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.94,
+      "votes": 8537
+     },
+     {
+      "short": "Conservative",
+      "pct": 1.86,
+      "votes": 5400
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.11,
+      "votes": 3216
+     },
+     {
+      "short": "SDP",
+      "pct": 1.31,
+      "votes": 3815
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-33": {
+    "total": 804502,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 44.53,
+      "votes": 358269
+     },
+     {
+      "short": "CRA",
+      "pct": 20.1,
+      "votes": 161741
+     },
+     {
+      "short": "DPP",
+      "pct": 8.65,
+      "votes": 69570
+     },
+     {
+      "short": "Ishin",
+      "pct": 6.73,
+      "votes": 54177
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.24,
+      "votes": 66307
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 4.02,
+      "votes": 32310
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.65,
+      "votes": 21341
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.54,
+      "votes": 20474
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.43,
+      "votes": 11491
+     },
+     {
+      "short": "SDP",
+      "pct": 1.1,
+      "votes": 8822
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-34": {
+    "total": 1107320,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 40.15,
+      "votes": 444534
+     },
+     {
+      "short": "CRA",
+      "pct": 21.05,
+      "votes": 233067
+     },
+     {
+      "short": "DPP",
+      "pct": 10.34,
+      "votes": 114518
+     },
+     {
+      "short": "Ishin",
+      "pct": 8.3,
+      "votes": 91918
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.23,
+      "votes": 91137
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 3.48,
+      "votes": 38584
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.05,
+      "votes": 33771
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.59,
+      "votes": 28653
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.45,
+      "votes": 16058
+     },
+     {
+      "short": "SDP",
+      "pct": 1.36,
+      "votes": 15080
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-35": {
+    "total": 595334,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 47.08,
+      "votes": 280284
+     },
+     {
+      "short": "CRA",
+      "pct": 17.15,
+      "votes": 102122
+     },
+     {
+      "short": "DPP",
+      "pct": 8.38,
+      "votes": 49906
+     },
+     {
+      "short": "Ishin",
+      "pct": 6.95,
+      "votes": 41391
+     },
+     {
+      "short": "Sanseito",
+      "pct": 9.47,
+      "votes": 56351
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 3.11,
+      "votes": 18524
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.01,
+      "votes": 17903
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.42,
+      "votes": 14381
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.19,
+      "votes": 7056
+     },
+     {
+      "short": "SDP",
+      "pct": 1.25,
+      "votes": 7416
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-36": {
+    "total": 316497,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 41.57,
+      "votes": 131576
+     },
+     {
+      "short": "CRA",
+      "pct": 17.91,
+      "votes": 56684
+     },
+     {
+      "short": "DPP",
+      "pct": 10.59,
+      "votes": 33528
+     },
+     {
+      "short": "Ishin",
+      "pct": 10.91,
+      "votes": 34527
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.39,
+      "votes": 26558
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 3.75,
+      "votes": 11868
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.2,
+      "votes": 10122
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.81,
+      "votes": 8882
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "SDP",
+      "pct": 0.87,
+      "votes": 2752
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-37": {
+    "total": 434439,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 39.45,
+      "votes": 171375
+     },
+     {
+      "short": "CRA",
+      "pct": 15.0,
+      "votes": 65162
+     },
+     {
+      "short": "DPP",
+      "pct": 23.33,
+      "votes": 101373
+     },
+     {
+      "short": "Ishin",
+      "pct": 6.85,
+      "votes": 29780
+     },
+     {
+      "short": "Sanseito",
+      "pct": 6.64,
+      "votes": 28858
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 2.73,
+      "votes": 11864
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.27,
+      "votes": 9867
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.62,
+      "votes": 11390
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "SDP",
+      "pct": 1.1,
+      "votes": 4770
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-38": {
+    "total": 593267,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 44.7,
+      "votes": 265167
+     },
+     {
+      "short": "CRA",
+      "pct": 19.87,
+      "votes": 117881
+     },
+     {
+      "short": "DPP",
+      "pct": 8.85,
+      "votes": 52501
+     },
+     {
+      "short": "Ishin",
+      "pct": 6.81,
+      "votes": 40387
+     },
+     {
+      "short": "Sanseito",
+      "pct": 9.66,
+      "votes": 57330
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 3.18,
+      "votes": 18887
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.11,
+      "votes": 18474
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.71,
+      "votes": 16072
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "SDP",
+      "pct": 1.11,
+      "votes": 6568
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-39": {
+    "total": 300590,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 41.01,
+      "votes": 123284
+     },
+     {
+      "short": "CRA",
+      "pct": 19.98,
+      "votes": 60050
+     },
+     {
+      "short": "DPP",
+      "pct": 8.74,
+      "votes": 26259
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.5,
+      "votes": 16523
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.46,
+      "votes": 25441
+     },
+     {
+      "short": "Mirai",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "JCP",
+      "pct": 8.55,
+      "votes": 25705
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.59,
+      "votes": 10804
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.64,
+      "votes": 7940
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "SDP",
+      "pct": 1.53,
+      "votes": 4584
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-40": {
+    "total": 2248185,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 37.35,
+      "votes": 839679
+     },
+     {
+      "short": "CRA",
+      "pct": 18.51,
+      "votes": 416055
+     },
+     {
+      "short": "DPP",
+      "pct": 8.67,
+      "votes": 194931
+     },
+     {
+      "short": "Ishin",
+      "pct": 6.92,
+      "votes": 155488
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.29,
+      "votes": 186404
+     },
+     {
+      "short": "Mirai",
+      "pct": 7.25,
+      "votes": 163044
+     },
+     {
+      "short": "JCP",
+      "pct": 3.47,
+      "votes": 78039
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.94,
+      "votes": 66124
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.94,
+      "votes": 65991
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.78,
+      "votes": 40026
+     },
+     {
+      "short": "SDP",
+      "pct": 1.89,
+      "votes": 42404
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-41": {
+    "total": 378617,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 42.9,
+      "votes": 162419
+     },
+     {
+      "short": "CRA",
+      "pct": 16.73,
+      "votes": 63340
+     },
+     {
+      "short": "DPP",
+      "pct": 6.45,
+      "votes": 24422
+     },
+     {
+      "short": "Ishin",
+      "pct": 3.92,
+      "votes": 14842
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.76,
+      "votes": 29365
+     },
+     {
+      "short": "Mirai",
+      "pct": 4.94,
+      "votes": 18686
+     },
+     {
+      "short": "JCP",
+      "pct": 2.02,
+      "votes": 7649
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.64,
+      "votes": 9979
+     },
+     {
+      "short": "Conservative",
+      "pct": 1.74,
+      "votes": 6581
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 9.62,
+      "votes": 36417
+     },
+     {
+      "short": "SDP",
+      "pct": 1.3,
+      "votes": 4917
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-42": {
+    "total": 592513,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 42.67,
+      "votes": 252817
+     },
+     {
+      "short": "CRA",
+      "pct": 18.5,
+      "votes": 109637
+     },
+     {
+      "short": "DPP",
+      "pct": 10.66,
+      "votes": 63158
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.86,
+      "votes": 34720
+     },
+     {
+      "short": "Sanseito",
+      "pct": 6.88,
+      "votes": 40781
+     },
+     {
+      "short": "Mirai",
+      "pct": 4.9,
+      "votes": 29023
+     },
+     {
+      "short": "JCP",
+      "pct": 2.81,
+      "votes": 16632
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.87,
+      "votes": 16987
+     },
+     {
+      "short": "Conservative",
+      "pct": 1.76,
+      "votes": 10447
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.38,
+      "votes": 8169
+     },
+     {
+      "short": "SDP",
+      "pct": 1.71,
+      "votes": 10142
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-43": {
+    "total": 787714,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 43.02,
+      "votes": 338891
+     },
+     {
+      "short": "CRA",
+      "pct": 17.03,
+      "votes": 134174
+     },
+     {
+      "short": "DPP",
+      "pct": 6.64,
+      "votes": 52336
+     },
+     {
+      "short": "Ishin",
+      "pct": 6.17,
+      "votes": 48620
+     },
+     {
+      "short": "Sanseito",
+      "pct": 9.82,
+      "votes": 77346
+     },
+     {
+      "short": "Mirai",
+      "pct": 5.77,
+      "votes": 45482
+     },
+     {
+      "short": "JCP",
+      "pct": 2.76,
+      "votes": 21767
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.2,
+      "votes": 25227
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.24,
+      "votes": 17622
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.38,
+      "votes": 10892
+     },
+     {
+      "short": "SDP",
+      "pct": 1.95,
+      "votes": 15357
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-44": {
+    "total": 525121,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 38.22,
+      "votes": 200678
+     },
+     {
+      "short": "CRA",
+      "pct": 21.58,
+      "votes": 113321
+     },
+     {
+      "short": "DPP",
+      "pct": 7.55,
+      "votes": 39657
+     },
+     {
+      "short": "Ishin",
+      "pct": 5.75,
+      "votes": 30178
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.32,
+      "votes": 43668
+     },
+     {
+      "short": "Mirai",
+      "pct": 5.08,
+      "votes": 26685
+     },
+     {
+      "short": "JCP",
+      "pct": 3.16,
+      "votes": 16577
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.83,
+      "votes": 14876
+     },
+     {
+      "short": "Conservative",
+      "pct": 3.18,
+      "votes": 16707
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.37,
+      "votes": 7174
+     },
+     {
+      "short": "SDP",
+      "pct": 2.97,
+      "votes": 15600
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-45": {
+    "total": 455856,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 41.43,
+      "votes": 188854
+     },
+     {
+      "short": "CRA",
+      "pct": 19.21,
+      "votes": 87548
+     },
+     {
+      "short": "DPP",
+      "pct": 9.76,
+      "votes": 44511
+     },
+     {
+      "short": "Ishin",
+      "pct": 6.38,
+      "votes": 29086
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.69,
+      "votes": 35039
+     },
+     {
+      "short": "Mirai",
+      "pct": 4.18,
+      "votes": 19064
+     },
+     {
+      "short": "JCP",
+      "pct": 2.72,
+      "votes": 12418
+     },
+     {
+      "short": "Reiwa",
+      "pct": 3.12,
+      "votes": 14225
+     },
+     {
+      "short": "Conservative",
+      "pct": 1.78,
+      "votes": 8108
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.3,
+      "votes": 5933
+     },
+     {
+      "short": "SDP",
+      "pct": 2.43,
+      "votes": 11070
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-46": {
+    "total": 697082,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 44.65,
+      "votes": 311213
+     },
+     {
+      "short": "CRA",
+      "pct": 19.27,
+      "votes": 134318
+     },
+     {
+      "short": "DPP",
+      "pct": 6.18,
+      "votes": 43069
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.99,
+      "votes": 34811
+     },
+     {
+      "short": "Sanseito",
+      "pct": 8.33,
+      "votes": 58049
+     },
+     {
+      "short": "Mirai",
+      "pct": 6.03,
+      "votes": 42067
+     },
+     {
+      "short": "JCP",
+      "pct": 2.57,
+      "votes": 17910
+     },
+     {
+      "short": "Reiwa",
+      "pct": 2.84,
+      "votes": 19823
+     },
+     {
+      "short": "Conservative",
+      "pct": 1.81,
+      "votes": 12604
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.25,
+      "votes": 8725
+     },
+     {
+      "short": "SDP",
+      "pct": 2.08,
+      "votes": 14493
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   },
+   "JP-47": {
+    "total": 628564,
+    "results": [
+     {
+      "short": "LDP",
+      "pct": 35.28,
+      "votes": 221782
+     },
+     {
+      "short": "CRA",
+      "pct": 19.62,
+      "votes": 123350
+     },
+     {
+      "short": "DPP",
+      "pct": 6.85,
+      "votes": 43045
+     },
+     {
+      "short": "Ishin",
+      "pct": 4.25,
+      "votes": 26683
+     },
+     {
+      "short": "Sanseito",
+      "pct": 7.84,
+      "votes": 49252
+     },
+     {
+      "short": "Mirai",
+      "pct": 4.99,
+      "votes": 31344
+     },
+     {
+      "short": "JCP",
+      "pct": 6.33,
+      "votes": 39759
+     },
+     {
+      "short": "Reiwa",
+      "pct": 6.38,
+      "votes": 40076
+     },
+     {
+      "short": "Conservative",
+      "pct": 2.18,
+      "votes": 13713
+     },
+     {
+      "short": "Tax Cuts",
+      "pct": 1.81,
+      "votes": 11377
+     },
+     {
+      "short": "SDP",
+      "pct": 4.48,
+      "votes": 28183
+     },
+     {
+      "short": "Others",
+      "pct": 0.0,
+      "votes": 0
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://www.soumu.go.jp/main_content/001055230.pdf",
+   "https://www.soumu.go.jp/senkyo/senkyo_s/data/shugiin51/index.html",
+   "https://en.wikipedia.org/wiki/2026_Japanese_general_election"
+  ],
+  "notes": "Regions are the 47 prefectures. Figures are the Ministry of Internal Affairs and Communications (MIC) party-list table '(7) 比例代表選挙区別都道府県別党派別得票数' (the PDF is headed 結果調（速報）, i.e. the MIC preliminary tally). The MIC tally was checked internally: each prefecture's party columns sum to its total, and each party's column sums to the national party total. Percentages are of the prefecture's valid party-list votes; national percentages are of 57,259,949 valid party-list votes. Because the job's regions are prefectures and the party-list vote is counted by PR block, the prefecture figures come from the MIC table (7), not from block results. Parties without a national share of at least 1% go into Others (only Consideration the Euthanasia System (安楽死制度を考える会), 13,014 votes, falls there). Certification: this is the most recent Japanese lower-house election and the MIC tally is 速報 (preliminary). A national 確定 PDF was not found on the MIC pages reachable from the shell, so the 'certified' status rests on the district 確定 notices and the MIC tally matching them (Tokyo's 有効投票数 6,664,628 in both). If a stricter certification standard is required, the previous election is 2024-10-27, and it would need to be run instead. Single-member (SMD) results are not used. Wikipedia's English prefecture table (percentages only, 8 parties) was used only as a cross-check: Aichi LDP 36.0 there against 35.96 here."
+ },
+ "presidential": null,
+ "presidential_reason": "Japan has no direct election of the head of state. The prime minister is chosen by the House of Representatives and the Diet from among its members, so there is no presidential election."
+}

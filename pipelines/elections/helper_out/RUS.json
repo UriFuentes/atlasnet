@@ -1,0 +1,4881 @@
+{
+ "iso3": "RUS",
+ "country": "Russia",
+ "legislative": {
+  "name": "2026 Russian legislative election (State Duma)",
+  "date": "2026-09-20",
+  "body": "State Duma",
+  "vote": "party-list (federal and regional groups) vote",
+  "certified": "2026-09-25, Central Election Commission of the Russian Federation",
+  "national": [
+   {
+    "party": "United Russia",
+    "short": "UR",
+    "pct": 58.21
+   },
+   {
+    "party": "Communist Party of the Russian Federation",
+    "short": "CPRF",
+    "pct": 13.85
+   },
+   {
+    "party": "Liberal Democratic Party of Russia",
+    "short": "LDPR",
+    "pct": 9.05
+   },
+   {
+    "party": "New People",
+    "short": "NP",
+    "pct": 7.98
+   },
+   {
+    "party": "A Just Russia",
+    "short": "JR",
+    "pct": 5.34
+   },
+   {
+    "party": "Russian Party of Pensioners for Social Justice",
+    "short": "Pensioners",
+    "pct": 1.97
+   },
+   {
+    "party": "The Greens",
+    "short": "Greens",
+    "pct": 1.15
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.9
+   }
+  ],
+  "regions": {
+   "RU-AL": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 44.24
+     },
+     {
+      "short": "CPRF",
+      "pct": 28.92
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.51
+     },
+     {
+      "short": "NP",
+      "pct": 7.88
+     },
+     {
+      "short": "JR",
+      "pct": 3.94
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.22
+     },
+     {
+      "short": "Greens",
+      "pct": 0.9
+     },
+     {
+      "short": "Others",
+      "pct": 2.39
+     }
+    ]
+   },
+   "RU-PSK": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 55.29
+     },
+     {
+      "short": "CPRF",
+      "pct": 14.81
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.39
+     },
+     {
+      "short": "NP",
+      "pct": 8.1
+     },
+     {
+      "short": "JR",
+      "pct": 6.12
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.88
+     },
+     {
+      "short": "Greens",
+      "pct": 1.15
+     },
+     {
+      "short": "Others",
+      "pct": 2.27
+     }
+    ]
+   },
+   "RU-KDA": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 60.72
+     },
+     {
+      "short": "CPRF",
+      "pct": 16.21
+     },
+     {
+      "short": "LDPR",
+      "pct": 8.16
+     },
+     {
+      "short": "NP",
+      "pct": 7.96
+     },
+     {
+      "short": "JR",
+      "pct": 3.62
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.81
+     },
+     {
+      "short": "Greens",
+      "pct": 0.73
+     },
+     {
+      "short": "Others",
+      "pct": 1.81
+     }
+    ]
+   },
+   "RU-KC": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 74.39
+     },
+     {
+      "short": "CPRF",
+      "pct": 13.11
+     },
+     {
+      "short": "LDPR",
+      "pct": 5.96
+     },
+     {
+      "short": "NP",
+      "pct": 1.43
+     },
+     {
+      "short": "JR",
+      "pct": 3.42
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.29
+     },
+     {
+      "short": "Greens",
+      "pct": 0.45
+     },
+     {
+      "short": "Others",
+      "pct": 0.95
+     }
+    ]
+   },
+   "RU-KB": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 70.35
+     },
+     {
+      "short": "CPRF",
+      "pct": 17.11
+     },
+     {
+      "short": "LDPR",
+      "pct": 5.15
+     },
+     {
+      "short": "NP",
+      "pct": 3.11
+     },
+     {
+      "short": "JR",
+      "pct": 3.87
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.07
+     },
+     {
+      "short": "Greens",
+      "pct": 0.12
+     },
+     {
+      "short": "Others",
+      "pct": 0.22
+     }
+    ]
+   },
+   "RU-SE": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 65.92
+     },
+     {
+      "short": "CPRF",
+      "pct": 6.67
+     },
+     {
+      "short": "LDPR",
+      "pct": 7.17
+     },
+     {
+      "short": "NP",
+      "pct": 5.09
+     },
+     {
+      "short": "JR",
+      "pct": 13.51
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.48
+     },
+     {
+      "short": "Greens",
+      "pct": 0.28
+     },
+     {
+      "short": "Others",
+      "pct": 0.87
+     }
+    ]
+   },
+   "RU-IN": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 90.91
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.0
+     },
+     {
+      "short": "LDPR",
+      "pct": 1.08
+     },
+     {
+      "short": "NP",
+      "pct": 2.82
+     },
+     {
+      "short": "JR",
+      "pct": 1.76
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.13
+     },
+     {
+      "short": "Greens",
+      "pct": 0.07
+     },
+     {
+      "short": "Others",
+      "pct": 0.23
+     }
+    ]
+   },
+   "RU-CE": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 93.04
+     },
+     {
+      "short": "CPRF",
+      "pct": 0.59
+     },
+     {
+      "short": "LDPR",
+      "pct": 4.01
+     },
+     {
+      "short": "NP",
+      "pct": 0.41
+     },
+     {
+      "short": "JR",
+      "pct": 1.51
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.11
+     },
+     {
+      "short": "Greens",
+      "pct": 0.06
+     },
+     {
+      "short": "Others",
+      "pct": 0.27
+     }
+    ]
+   },
+   "RU-DA": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 92.47
+     },
+     {
+      "short": "CPRF",
+      "pct": 2.46
+     },
+     {
+      "short": "LDPR",
+      "pct": 1.46
+     },
+     {
+      "short": "NP",
+      "pct": 0.37
+     },
+     {
+      "short": "JR",
+      "pct": 2.7
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.11
+     },
+     {
+      "short": "Greens",
+      "pct": 0.11
+     },
+     {
+      "short": "Others",
+      "pct": 0.32
+     }
+    ]
+   },
+   "RU-MUR": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 41.05
+     },
+     {
+      "short": "CPRF",
+      "pct": 15.96
+     },
+     {
+      "short": "LDPR",
+      "pct": 14.3
+     },
+     {
+      "short": "NP",
+      "pct": 12.66
+     },
+     {
+      "short": "JR",
+      "pct": 7.54
+     },
+     {
+      "short": "Pensioners",
+      "pct": 5.03
+     },
+     {
+      "short": "Greens",
+      "pct": 1.45
+     },
+     {
+      "short": "Others",
+      "pct": 2.0
+     }
+    ]
+   },
+   "RU-KR": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 32.81
+     },
+     {
+      "short": "CPRF",
+      "pct": 17.18
+     },
+     {
+      "short": "LDPR",
+      "pct": 14.34
+     },
+     {
+      "short": "NP",
+      "pct": 12.81
+     },
+     {
+      "short": "JR",
+      "pct": 13.1
+     },
+     {
+      "short": "Pensioners",
+      "pct": 4.88
+     },
+     {
+      "short": "Greens",
+      "pct": 2.61
+     },
+     {
+      "short": "Others",
+      "pct": 2.26
+     }
+    ]
+   },
+   "RU-LEN": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 59.38
+     },
+     {
+      "short": "CPRF",
+      "pct": 9.58
+     },
+     {
+      "short": "LDPR",
+      "pct": 12.14
+     },
+     {
+      "short": "NP",
+      "pct": 7.96
+     },
+     {
+      "short": "JR",
+      "pct": 5.13
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.61
+     },
+     {
+      "short": "Greens",
+      "pct": 1.61
+     },
+     {
+      "short": "Others",
+      "pct": 2.58
+     }
+    ]
+   },
+   "RU-KGD": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 53.52
+     },
+     {
+      "short": "CPRF",
+      "pct": 14.1
+     },
+     {
+      "short": "LDPR",
+      "pct": 10.16
+     },
+     {
+      "short": "NP",
+      "pct": 11.22
+     },
+     {
+      "short": "JR",
+      "pct": 4.88
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.57
+     },
+     {
+      "short": "Greens",
+      "pct": 1.23
+     },
+     {
+      "short": "Others",
+      "pct": 2.32
+     }
+    ]
+   },
+   "RU-SMO": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 66.19
+     },
+     {
+      "short": "CPRF",
+      "pct": 8.51
+     },
+     {
+      "short": "LDPR",
+      "pct": 8.62
+     },
+     {
+      "short": "NP",
+      "pct": 6.44
+     },
+     {
+      "short": "JR",
+      "pct": 6.27
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.51
+     },
+     {
+      "short": "Greens",
+      "pct": 0.87
+     },
+     {
+      "short": "Others",
+      "pct": 1.58
+     }
+    ]
+   },
+   "RU-BRY": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 67.3
+     },
+     {
+      "short": "CPRF",
+      "pct": 10.64
+     },
+     {
+      "short": "LDPR",
+      "pct": 13.38
+     },
+     {
+      "short": "NP",
+      "pct": 3.56
+     },
+     {
+      "short": "JR",
+      "pct": 3.19
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.62
+     },
+     {
+      "short": "Greens",
+      "pct": 0.32
+     },
+     {
+      "short": "Others",
+      "pct": 1.0
+     }
+    ]
+   },
+   "RU-KRS": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 61.1
+     },
+     {
+      "short": "CPRF",
+      "pct": 12.28
+     },
+     {
+      "short": "LDPR",
+      "pct": 8.87
+     },
+     {
+      "short": "NP",
+      "pct": 7.22
+     },
+     {
+      "short": "JR",
+      "pct": 4.47
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.96
+     },
+     {
+      "short": "Greens",
+      "pct": 0.93
+     },
+     {
+      "short": "Others",
+      "pct": 2.18
+     }
+    ]
+   },
+   "RU-BEL": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 59.74
+     },
+     {
+      "short": "CPRF",
+      "pct": 12.9
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.5
+     },
+     {
+      "short": "NP",
+      "pct": 6.75
+     },
+     {
+      "short": "JR",
+      "pct": 5.11
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.77
+     },
+     {
+      "short": "Greens",
+      "pct": 0.94
+     },
+     {
+      "short": "Others",
+      "pct": 2.29
+     }
+    ]
+   },
+   "RU-VOR": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 72.88
+     },
+     {
+      "short": "CPRF",
+      "pct": 10.18
+     },
+     {
+      "short": "LDPR",
+      "pct": 4.99
+     },
+     {
+      "short": "NP",
+      "pct": 5.92
+     },
+     {
+      "short": "JR",
+      "pct": 2.19
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.16
+     },
+     {
+      "short": "Greens",
+      "pct": 0.75
+     },
+     {
+      "short": "Others",
+      "pct": 1.93
+     }
+    ]
+   },
+   "RU-ROS": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 58.31
+     },
+     {
+      "short": "CPRF",
+      "pct": 15.47
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.94
+     },
+     {
+      "short": "NP",
+      "pct": 6.55
+     },
+     {
+      "short": "JR",
+      "pct": 3.42
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.34
+     },
+     {
+      "short": "Greens",
+      "pct": 0.8
+     },
+     {
+      "short": "Others",
+      "pct": 2.18
+     }
+    ]
+   },
+   "RU-BU": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 52.14
+     },
+     {
+      "short": "CPRF",
+      "pct": 24.17
+     },
+     {
+      "short": "LDPR",
+      "pct": 8.8
+     },
+     {
+      "short": "NP",
+      "pct": 6.83
+     },
+     {
+      "short": "JR",
+      "pct": 3.11
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.21
+     },
+     {
+      "short": "Greens",
+      "pct": 1.0
+     },
+     {
+      "short": "Others",
+      "pct": 1.74
+     }
+    ]
+   },
+   "RU-TY": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 88.5
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.51
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.73
+     },
+     {
+      "short": "NP",
+      "pct": 2.14
+     },
+     {
+      "short": "JR",
+      "pct": 2.0
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.31
+     },
+     {
+      "short": "Greens",
+      "pct": 0.12
+     },
+     {
+      "short": "Others",
+      "pct": 0.7
+     }
+    ]
+   },
+   "RU-ZAB": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 41.47
+     },
+     {
+      "short": "CPRF",
+      "pct": 17.51
+     },
+     {
+      "short": "LDPR",
+      "pct": 15.72
+     },
+     {
+      "short": "NP",
+      "pct": 8.42
+     },
+     {
+      "short": "JR",
+      "pct": 7.61
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.84
+     },
+     {
+      "short": "Greens",
+      "pct": 1.73
+     },
+     {
+      "short": "Others",
+      "pct": 3.7
+     }
+    ]
+   },
+   "RU-AMU": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 61.32
+     },
+     {
+      "short": "CPRF",
+      "pct": 13.9
+     },
+     {
+      "short": "LDPR",
+      "pct": 10.67
+     },
+     {
+      "short": "NP",
+      "pct": 6.02
+     },
+     {
+      "short": "JR",
+      "pct": 3.66
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.88
+     },
+     {
+      "short": "Greens",
+      "pct": 0.6
+     },
+     {
+      "short": "Others",
+      "pct": 1.95
+     }
+    ]
+   },
+   "RU-YEV": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 55.65
+     },
+     {
+      "short": "CPRF",
+      "pct": 14.81
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.58
+     },
+     {
+      "short": "NP",
+      "pct": 6.64
+     },
+     {
+      "short": "JR",
+      "pct": 3.64
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.73
+     },
+     {
+      "short": "Greens",
+      "pct": 0.87
+     },
+     {
+      "short": "Others",
+      "pct": 7.07
+     }
+    ]
+   },
+   "RU-KHA": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 49.65
+     },
+     {
+      "short": "CPRF",
+      "pct": 17.0
+     },
+     {
+      "short": "LDPR",
+      "pct": 13.19
+     },
+     {
+      "short": "NP",
+      "pct": 8.44
+     },
+     {
+      "short": "JR",
+      "pct": 4.98
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.25
+     },
+     {
+      "short": "Greens",
+      "pct": 1.35
+     },
+     {
+      "short": "Others",
+      "pct": 2.14
+     }
+    ]
+   },
+   "RU-PRI": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 62.8
+     },
+     {
+      "short": "CPRF",
+      "pct": 8.69
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.64
+     },
+     {
+      "short": "NP",
+      "pct": 7.84
+     },
+     {
+      "short": "JR",
+      "pct": 5.28
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.52
+     },
+     {
+      "short": "Greens",
+      "pct": 0.54
+     },
+     {
+      "short": "Others",
+      "pct": 1.69
+     }
+    ]
+   },
+   "RU-TYU": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 61.21
+     },
+     {
+      "short": "CPRF",
+      "pct": 11.75
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.55
+     },
+     {
+      "short": "NP",
+      "pct": 6.57
+     },
+     {
+      "short": "JR",
+      "pct": 5.62
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.12
+     },
+     {
+      "short": "Greens",
+      "pct": 0.6
+     },
+     {
+      "short": "Others",
+      "pct": 1.58
+     }
+    ]
+   },
+   "RU-KGN": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 58.36
+     },
+     {
+      "short": "CPRF",
+      "pct": 13.47
+     },
+     {
+      "short": "LDPR",
+      "pct": 10.09
+     },
+     {
+      "short": "NP",
+      "pct": 7.71
+     },
+     {
+      "short": "JR",
+      "pct": 4.66
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.12
+     },
+     {
+      "short": "Greens",
+      "pct": 0.75
+     },
+     {
+      "short": "Others",
+      "pct": 1.84
+     }
+    ]
+   },
+   "RU-OMS": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 44.92
+     },
+     {
+      "short": "CPRF",
+      "pct": 22.07
+     },
+     {
+      "short": "LDPR",
+      "pct": 10.33
+     },
+     {
+      "short": "NP",
+      "pct": 10.19
+     },
+     {
+      "short": "JR",
+      "pct": 4.98
+     },
+     {
+      "short": "Pensioners",
+      "pct": 4.16
+     },
+     {
+      "short": "Greens",
+      "pct": 1.05
+     },
+     {
+      "short": "Others",
+      "pct": 2.31
+     }
+    ]
+   },
+   "RU-NVS": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 43.95
+     },
+     {
+      "short": "CPRF",
+      "pct": 19.98
+     },
+     {
+      "short": "LDPR",
+      "pct": 10.67
+     },
+     {
+      "short": "NP",
+      "pct": 12.26
+     },
+     {
+      "short": "JR",
+      "pct": 5.45
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.46
+     },
+     {
+      "short": "Greens",
+      "pct": 1.4
+     },
+     {
+      "short": "Others",
+      "pct": 2.82
+     }
+    ]
+   },
+   "RU-CHE": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 50.05
+     },
+     {
+      "short": "CPRF",
+      "pct": 11.87
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.06
+     },
+     {
+      "short": "NP",
+      "pct": 10.61
+     },
+     {
+      "short": "JR",
+      "pct": 12.42
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.09
+     },
+     {
+      "short": "Greens",
+      "pct": 1.03
+     },
+     {
+      "short": "Others",
+      "pct": 1.87
+     }
+    ]
+   },
+   "RU-ALT": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 42.87
+     },
+     {
+      "short": "CPRF",
+      "pct": 21.32
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.48
+     },
+     {
+      "short": "NP",
+      "pct": 10.46
+     },
+     {
+      "short": "JR",
+      "pct": 6.64
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.54
+     },
+     {
+      "short": "Greens",
+      "pct": 1.0
+     },
+     {
+      "short": "Others",
+      "pct": 2.69
+     }
+    ]
+   },
+   "RU-ORE": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 63.86
+     },
+     {
+      "short": "CPRF",
+      "pct": 13.93
+     },
+     {
+      "short": "LDPR",
+      "pct": 6.73
+     },
+     {
+      "short": "NP",
+      "pct": 5.86
+     },
+     {
+      "short": "JR",
+      "pct": 4.65
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.34
+     },
+     {
+      "short": "Greens",
+      "pct": 0.58
+     },
+     {
+      "short": "Others",
+      "pct": 2.04
+     }
+    ]
+   },
+   "RU-SAR": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 64.33
+     },
+     {
+      "short": "CPRF",
+      "pct": 22.18
+     },
+     {
+      "short": "LDPR",
+      "pct": 5.57
+     },
+     {
+      "short": "NP",
+      "pct": 1.22
+     },
+     {
+      "short": "JR",
+      "pct": 5.25
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.4
+     },
+     {
+      "short": "Greens",
+      "pct": 0.19
+     },
+     {
+      "short": "Others",
+      "pct": 0.85
+     }
+    ]
+   },
+   "RU-AST": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 54.46
+     },
+     {
+      "short": "CPRF",
+      "pct": 12.16
+     },
+     {
+      "short": "LDPR",
+      "pct": 13.27
+     },
+     {
+      "short": "NP",
+      "pct": 7.0
+     },
+     {
+      "short": "JR",
+      "pct": 6.06
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.2
+     },
+     {
+      "short": "Greens",
+      "pct": 1.1
+     },
+     {
+      "short": "Others",
+      "pct": 2.75
+     }
+    ]
+   },
+   "RU-VGG": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 63.07
+     },
+     {
+      "short": "CPRF",
+      "pct": 13.17
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.28
+     },
+     {
+      "short": "NP",
+      "pct": 4.91
+     },
+     {
+      "short": "JR",
+      "pct": 6.95
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.1
+     },
+     {
+      "short": "Greens",
+      "pct": 0.73
+     },
+     {
+      "short": "Others",
+      "pct": 0.8
+     }
+    ]
+   },
+   "UA-43": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 62.19
+     },
+     {
+      "short": "CPRF",
+      "pct": 10.11
+     },
+     {
+      "short": "LDPR",
+      "pct": 7.92
+     },
+     {
+      "short": "NP",
+      "pct": 7.78
+     },
+     {
+      "short": "JR",
+      "pct": 5.46
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.23
+     },
+     {
+      "short": "Greens",
+      "pct": 1.58
+     },
+     {
+      "short": "Others",
+      "pct": 2.74
+     }
+    ]
+   },
+   "RU-MAG": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 62.17
+     },
+     {
+      "short": "CPRF",
+      "pct": 11.88
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.75
+     },
+     {
+      "short": "NP",
+      "pct": 8.16
+     },
+     {
+      "short": "JR",
+      "pct": 3.39
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.85
+     },
+     {
+      "short": "Greens",
+      "pct": 1.0
+     },
+     {
+      "short": "Others",
+      "pct": 1.8
+     }
+    ]
+   },
+   "RU-SAK": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 62.42
+     },
+     {
+      "short": "CPRF",
+      "pct": 14.15
+     },
+     {
+      "short": "LDPR",
+      "pct": 7.86
+     },
+     {
+      "short": "NP",
+      "pct": 7.12
+     },
+     {
+      "short": "JR",
+      "pct": 3.02
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.27
+     },
+     {
+      "short": "Greens",
+      "pct": 1.1
+     },
+     {
+      "short": "Others",
+      "pct": 2.06
+     }
+    ]
+   },
+   "UA-40": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 59.18
+     },
+     {
+      "short": "CPRF",
+      "pct": 10.94
+     },
+     {
+      "short": "LDPR",
+      "pct": 7.44
+     },
+     {
+      "short": "NP",
+      "pct": 11.48
+     },
+     {
+      "short": "JR",
+      "pct": 7.44
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.14
+     },
+     {
+      "short": "Greens",
+      "pct": 0.65
+     },
+     {
+      "short": "Others",
+      "pct": 1.73
+     }
+    ]
+   },
+   "RU-CHU": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 65.94
+     },
+     {
+      "short": "CPRF",
+      "pct": 8.95
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.86
+     },
+     {
+      "short": "NP",
+      "pct": 4.64
+     },
+     {
+      "short": "JR",
+      "pct": 4.23
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.9
+     },
+     {
+      "short": "Greens",
+      "pct": 0.79
+     },
+     {
+      "short": "Others",
+      "pct": 1.7
+     }
+    ]
+   },
+   "RU-YAN": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 73.75
+     },
+     {
+      "short": "CPRF",
+      "pct": 8.12
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.77
+     },
+     {
+      "short": "NP",
+      "pct": 3.59
+     },
+     {
+      "short": "JR",
+      "pct": 3.05
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.42
+     },
+     {
+      "short": "Greens",
+      "pct": 0.33
+     },
+     {
+      "short": "Others",
+      "pct": 0.96
+     }
+    ]
+   },
+   "RU-NEN": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 42.95
+     },
+     {
+      "short": "CPRF",
+      "pct": 23.62
+     },
+     {
+      "short": "LDPR",
+      "pct": 15.24
+     },
+     {
+      "short": "NP",
+      "pct": 7.78
+     },
+     {
+      "short": "JR",
+      "pct": 4.7
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.51
+     },
+     {
+      "short": "Greens",
+      "pct": 0.83
+     },
+     {
+      "short": "Others",
+      "pct": 2.38
+     }
+    ]
+   },
+   "RU-SA": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 43.9
+     },
+     {
+      "short": "CPRF",
+      "pct": 25.23
+     },
+     {
+      "short": "LDPR",
+      "pct": 6.56
+     },
+     {
+      "short": "NP",
+      "pct": 11.62
+     },
+     {
+      "short": "JR",
+      "pct": 7.44
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.11
+     },
+     {
+      "short": "Greens",
+      "pct": 1.16
+     },
+     {
+      "short": "Others",
+      "pct": 1.97
+     }
+    ]
+   },
+   "RU-SPE": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 55.06
+     },
+     {
+      "short": "CPRF",
+      "pct": 10.43
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.31
+     },
+     {
+      "short": "NP",
+      "pct": 11.93
+     },
+     {
+      "short": "JR",
+      "pct": 3.59
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.97
+     },
+     {
+      "short": "Greens",
+      "pct": 4.77
+     },
+     {
+      "short": "Others",
+      "pct": 1.94
+     }
+    ]
+   },
+   "RU-ARK": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 36.05
+     },
+     {
+      "short": "CPRF",
+      "pct": 19.49
+     },
+     {
+      "short": "LDPR",
+      "pct": 15.51
+     },
+     {
+      "short": "NP",
+      "pct": 11.72
+     },
+     {
+      "short": "JR",
+      "pct": 7.83
+     },
+     {
+      "short": "Pensioners",
+      "pct": 5.61
+     },
+     {
+      "short": "Greens",
+      "pct": 1.59
+     },
+     {
+      "short": "Others",
+      "pct": 2.19
+     }
+    ]
+   },
+   "RU-KYA": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 41.84
+     },
+     {
+      "short": "CPRF",
+      "pct": 19.49
+     },
+     {
+      "short": "LDPR",
+      "pct": 15.71
+     },
+     {
+      "short": "NP",
+      "pct": 10.6
+     },
+     {
+      "short": "JR",
+      "pct": 4.34
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.71
+     },
+     {
+      "short": "Greens",
+      "pct": 1.95
+     },
+     {
+      "short": "Others",
+      "pct": 2.35
+     }
+    ]
+   },
+   "RU-KL": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 55.9
+     },
+     {
+      "short": "CPRF",
+      "pct": 20.19
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.94
+     },
+     {
+      "short": "NP",
+      "pct": 5.32
+     },
+     {
+      "short": "JR",
+      "pct": 6.24
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.29
+     },
+     {
+      "short": "Greens",
+      "pct": 0.28
+     },
+     {
+      "short": "Others",
+      "pct": 0.84
+     }
+    ]
+   },
+   "RU-KAM": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 60.8
+     },
+     {
+      "short": "CPRF",
+      "pct": 11.92
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.85
+     },
+     {
+      "short": "NP",
+      "pct": 6.65
+     },
+     {
+      "short": "JR",
+      "pct": 4.88
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.89
+     },
+     {
+      "short": "Greens",
+      "pct": 0.7
+     },
+     {
+      "short": "Others",
+      "pct": 1.32
+     }
+    ]
+   },
+   "RU-X01~": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 46.46
+     },
+     {
+      "short": "CPRF",
+      "pct": 17.43
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.7
+     },
+     {
+      "short": "NP",
+      "pct": 11.39
+     },
+     {
+      "short": "JR",
+      "pct": 3.19
+     },
+     {
+      "short": "Pensioners",
+      "pct": 5.1
+     },
+     {
+      "short": "Greens",
+      "pct": 1.56
+     },
+     {
+      "short": "Others",
+      "pct": 3.17
+     }
+    ]
+   },
+   "RU-BA": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 61.14
+     },
+     {
+      "short": "CPRF",
+      "pct": 11.01
+     },
+     {
+      "short": "LDPR",
+      "pct": 8.48
+     },
+     {
+      "short": "NP",
+      "pct": 8.17
+     },
+     {
+      "short": "JR",
+      "pct": 8.17
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.79
+     },
+     {
+      "short": "Greens",
+      "pct": 0.6
+     },
+     {
+      "short": "Others",
+      "pct": 1.65
+     }
+    ]
+   },
+   "RU-SVE": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 42.14
+     },
+     {
+      "short": "CPRF",
+      "pct": 18.96
+     },
+     {
+      "short": "LDPR",
+      "pct": 10.99
+     },
+     {
+      "short": "NP",
+      "pct": 13.46
+     },
+     {
+      "short": "JR",
+      "pct": 8.26
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.75
+     },
+     {
+      "short": "Greens",
+      "pct": 1.28
+     },
+     {
+      "short": "Others",
+      "pct": 2.17
+     }
+    ]
+   },
+   "RU-KHM": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 56.28
+     },
+     {
+      "short": "CPRF",
+      "pct": 11.44
+     },
+     {
+      "short": "LDPR",
+      "pct": 14.09
+     },
+     {
+      "short": "NP",
+      "pct": 7.75
+     },
+     {
+      "short": "JR",
+      "pct": 5.12
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.61
+     },
+     {
+      "short": "Greens",
+      "pct": 0.59
+     },
+     {
+      "short": "Others",
+      "pct": 2.13
+     }
+    ]
+   },
+   "RU-LIP": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 49.14
+     },
+     {
+      "short": "CPRF",
+      "pct": 18.1
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.07
+     },
+     {
+      "short": "NP",
+      "pct": 8.29
+     },
+     {
+      "short": "JR",
+      "pct": 5.02
+     },
+     {
+      "short": "Pensioners",
+      "pct": 4.46
+     },
+     {
+      "short": "Greens",
+      "pct": 1.31
+     },
+     {
+      "short": "Others",
+      "pct": 2.61
+     }
+    ]
+   },
+   "RU-TAM": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 65.94
+     },
+     {
+      "short": "CPRF",
+      "pct": 12.89
+     },
+     {
+      "short": "LDPR",
+      "pct": 6.69
+     },
+     {
+      "short": "NP",
+      "pct": 5.13
+     },
+     {
+      "short": "JR",
+      "pct": 5.25
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.85
+     },
+     {
+      "short": "Greens",
+      "pct": 0.49
+     },
+     {
+      "short": "Others",
+      "pct": 2.76
+     }
+    ]
+   },
+   "RU-TOM": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 39.18
+     },
+     {
+      "short": "CPRF",
+      "pct": 19.97
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.18
+     },
+     {
+      "short": "NP",
+      "pct": 13.84
+     },
+     {
+      "short": "JR",
+      "pct": 8.96
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.32
+     },
+     {
+      "short": "Greens",
+      "pct": 1.31
+     },
+     {
+      "short": "Others",
+      "pct": 3.24
+     }
+    ]
+   },
+   "RU-TA": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 72.68
+     },
+     {
+      "short": "CPRF",
+      "pct": 11.12
+     },
+     {
+      "short": "LDPR",
+      "pct": 4.56
+     },
+     {
+      "short": "NP",
+      "pct": 6.93
+     },
+     {
+      "short": "JR",
+      "pct": 2.18
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.69
+     },
+     {
+      "short": "Greens",
+      "pct": 0.38
+     },
+     {
+      "short": "Others",
+      "pct": 1.46
+     }
+    ]
+   },
+   "RU-ULY": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 51.41
+     },
+     {
+      "short": "CPRF",
+      "pct": 22.52
+     },
+     {
+      "short": "LDPR",
+      "pct": 8.93
+     },
+     {
+      "short": "NP",
+      "pct": 8.23
+     },
+     {
+      "short": "JR",
+      "pct": 5.19
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.6
+     },
+     {
+      "short": "Greens",
+      "pct": 0.55
+     },
+     {
+      "short": "Others",
+      "pct": 1.57
+     }
+    ]
+   },
+   "RU-PNZ": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 53.25
+     },
+     {
+      "short": "CPRF",
+      "pct": 18.96
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.06
+     },
+     {
+      "short": "NP",
+      "pct": 10.9
+     },
+     {
+      "short": "JR",
+      "pct": 2.03
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.63
+     },
+     {
+      "short": "Greens",
+      "pct": 0.51
+     },
+     {
+      "short": "Others",
+      "pct": 1.67
+     }
+    ]
+   },
+   "RU-KEM": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 70.27
+     },
+     {
+      "short": "CPRF",
+      "pct": 8.19
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.62
+     },
+     {
+      "short": "NP",
+      "pct": 5.03
+     },
+     {
+      "short": "JR",
+      "pct": 3.81
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.9
+     },
+     {
+      "short": "Greens",
+      "pct": 0.49
+     },
+     {
+      "short": "Others",
+      "pct": 1.68
+     }
+    ]
+   },
+   "RU-ORL": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 43.9
+     },
+     {
+      "short": "CPRF",
+      "pct": 26.51
+     },
+     {
+      "short": "LDPR",
+      "pct": 8.38
+     },
+     {
+      "short": "NP",
+      "pct": 7.8
+     },
+     {
+      "short": "JR",
+      "pct": 7.57
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.23
+     },
+     {
+      "short": "Greens",
+      "pct": 0.89
+     },
+     {
+      "short": "Others",
+      "pct": 1.73
+     }
+    ]
+   },
+   "RU-IRK": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 36.84
+     },
+     {
+      "short": "CPRF",
+      "pct": 24.04
+     },
+     {
+      "short": "LDPR",
+      "pct": 13.29
+     },
+     {
+      "short": "NP",
+      "pct": 12.56
+     },
+     {
+      "short": "JR",
+      "pct": 6.31
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.3
+     },
+     {
+      "short": "Greens",
+      "pct": 1.2
+     },
+     {
+      "short": "Others",
+      "pct": 2.47
+     }
+    ]
+   },
+   "RU-KK": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 41.46
+     },
+     {
+      "short": "CPRF",
+      "pct": 27.12
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.43
+     },
+     {
+      "short": "NP",
+      "pct": 9.19
+     },
+     {
+      "short": "JR",
+      "pct": 5.12
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.26
+     },
+     {
+      "short": "Greens",
+      "pct": 2.01
+     },
+     {
+      "short": "Others",
+      "pct": 2.41
+     }
+    ]
+   },
+   "RU-MO": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 69.86
+     },
+     {
+      "short": "CPRF",
+      "pct": 9.67
+     },
+     {
+      "short": "LDPR",
+      "pct": 8.73
+     },
+     {
+      "short": "NP",
+      "pct": 4.61
+     },
+     {
+      "short": "JR",
+      "pct": 3.42
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.12
+     },
+     {
+      "short": "Greens",
+      "pct": 0.8
+     },
+     {
+      "short": "Others",
+      "pct": 1.8
+     }
+    ]
+   },
+   "RU-KLU": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 45.8
+     },
+     {
+      "short": "CPRF",
+      "pct": 17.41
+     },
+     {
+      "short": "LDPR",
+      "pct": 10.5
+     },
+     {
+      "short": "NP",
+      "pct": 11.16
+     },
+     {
+      "short": "JR",
+      "pct": 7.08
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.49
+     },
+     {
+      "short": "Greens",
+      "pct": 1.64
+     },
+     {
+      "short": "Others",
+      "pct": 2.93
+     }
+    ]
+   },
+   "RU-KOS": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 48.64
+     },
+     {
+      "short": "CPRF",
+      "pct": 18.66
+     },
+     {
+      "short": "LDPR",
+      "pct": 10.65
+     },
+     {
+      "short": "NP",
+      "pct": 10.24
+     },
+     {
+      "short": "JR",
+      "pct": 4.94
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.8
+     },
+     {
+      "short": "Greens",
+      "pct": 1.05
+     },
+     {
+      "short": "Others",
+      "pct": 2.02
+     }
+    ]
+   },
+   "RU-YAR": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 37.09
+     },
+     {
+      "short": "CPRF",
+      "pct": 19.44
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.32
+     },
+     {
+      "short": "NP",
+      "pct": 14.25
+     },
+     {
+      "short": "JR",
+      "pct": 10.28
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.75
+     },
+     {
+      "short": "Greens",
+      "pct": 1.77
+     },
+     {
+      "short": "Others",
+      "pct": 2.11
+     }
+    ]
+   },
+   "RU-VLA": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 51.59
+     },
+     {
+      "short": "CPRF",
+      "pct": 17.44
+     },
+     {
+      "short": "LDPR",
+      "pct": 10.97
+     },
+     {
+      "short": "NP",
+      "pct": 9.33
+     },
+     {
+      "short": "JR",
+      "pct": 4.41
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.69
+     },
+     {
+      "short": "Greens",
+      "pct": 1.35
+     },
+     {
+      "short": "Others",
+      "pct": 2.21
+     }
+    ]
+   },
+   "RU-RYA": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 61.7
+     },
+     {
+      "short": "CPRF",
+      "pct": 12.37
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.12
+     },
+     {
+      "short": "NP",
+      "pct": 6.39
+     },
+     {
+      "short": "JR",
+      "pct": 4.9
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.7
+     },
+     {
+      "short": "Greens",
+      "pct": 0.83
+     },
+     {
+      "short": "Others",
+      "pct": 1.99
+     }
+    ]
+   },
+   "RU-IVA": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 58.29
+     },
+     {
+      "short": "CPRF",
+      "pct": 15.4
+     },
+     {
+      "short": "LDPR",
+      "pct": 10.08
+     },
+     {
+      "short": "NP",
+      "pct": 6.16
+     },
+     {
+      "short": "JR",
+      "pct": 4.42
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.01
+     },
+     {
+      "short": "Greens",
+      "pct": 0.99
+     },
+     {
+      "short": "Others",
+      "pct": 2.65
+     }
+    ]
+   },
+   "RU-NIZ": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 53.99
+     },
+     {
+      "short": "CPRF",
+      "pct": 14.65
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.84
+     },
+     {
+      "short": "NP",
+      "pct": 8.77
+     },
+     {
+      "short": "JR",
+      "pct": 6.23
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.99
+     },
+     {
+      "short": "Greens",
+      "pct": 0.81
+     },
+     {
+      "short": "Others",
+      "pct": 1.73
+     }
+    ]
+   },
+   "RU-TUL": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 53.89
+     },
+     {
+      "short": "CPRF",
+      "pct": 14.51
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.28
+     },
+     {
+      "short": "NP",
+      "pct": 8.01
+     },
+     {
+      "short": "JR",
+      "pct": 7.38
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.1
+     },
+     {
+      "short": "Greens",
+      "pct": 0.82
+     },
+     {
+      "short": "Others",
+      "pct": 3.01
+     }
+    ]
+   },
+   "RU-CU": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 51.08
+     },
+     {
+      "short": "CPRF",
+      "pct": 18.5
+     },
+     {
+      "short": "LDPR",
+      "pct": 8.36
+     },
+     {
+      "short": "NP",
+      "pct": 9.17
+     },
+     {
+      "short": "JR",
+      "pct": 6.21
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.71
+     },
+     {
+      "short": "Greens",
+      "pct": 1.08
+     },
+     {
+      "short": "Others",
+      "pct": 1.9
+     }
+    ]
+   },
+   "RU-VLG": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 31.77
+     },
+     {
+      "short": "CPRF",
+      "pct": 27.61
+     },
+     {
+      "short": "LDPR",
+      "pct": 14.61
+     },
+     {
+      "short": "NP",
+      "pct": 11.1
+     },
+     {
+      "short": "JR",
+      "pct": 5.93
+     },
+     {
+      "short": "Pensioners",
+      "pct": 5.55
+     },
+     {
+      "short": "Greens",
+      "pct": 1.22
+     },
+     {
+      "short": "Others",
+      "pct": 2.22
+     }
+    ]
+   },
+   "RU-NGR": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 41.09
+     },
+     {
+      "short": "CPRF",
+      "pct": 18.23
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.87
+     },
+     {
+      "short": "NP",
+      "pct": 11.98
+     },
+     {
+      "short": "JR",
+      "pct": 7.83
+     },
+     {
+      "short": "Pensioners",
+      "pct": 4.89
+     },
+     {
+      "short": "Greens",
+      "pct": 1.63
+     },
+     {
+      "short": "Others",
+      "pct": 2.49
+     }
+    ]
+   },
+   "RU-TVE": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 47.82
+     },
+     {
+      "short": "CPRF",
+      "pct": 17.51
+     },
+     {
+      "short": "LDPR",
+      "pct": 11.36
+     },
+     {
+      "short": "NP",
+      "pct": 11.18
+     },
+     {
+      "short": "JR",
+      "pct": 5.0
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.82
+     },
+     {
+      "short": "Greens",
+      "pct": 1.03
+     },
+     {
+      "short": "Others",
+      "pct": 2.27
+     }
+    ]
+   },
+   "RU-MOW": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 56.87
+     },
+     {
+      "short": "CPRF",
+      "pct": 13.78
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.67
+     },
+     {
+      "short": "NP",
+      "pct": 9.09
+     },
+     {
+      "short": "JR",
+      "pct": 5.75
+     },
+     {
+      "short": "Pensioners",
+      "pct": 1.5
+     },
+     {
+      "short": "Greens",
+      "pct": 1.45
+     },
+     {
+      "short": "Others",
+      "pct": 1.9
+     }
+    ]
+   },
+   "RU-MOS": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 50.98
+     },
+     {
+      "short": "CPRF",
+      "pct": 12.89
+     },
+     {
+      "short": "LDPR",
+      "pct": 7.54
+     },
+     {
+      "short": "NP",
+      "pct": 11.13
+     },
+     {
+      "short": "JR",
+      "pct": 6.43
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.64
+     },
+     {
+      "short": "Greens",
+      "pct": 3.64
+     },
+     {
+      "short": "Others",
+      "pct": 3.75
+     }
+    ]
+   },
+   "RU-ME": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 44.24
+     },
+     {
+      "short": "CPRF",
+      "pct": 30.33
+     },
+     {
+      "short": "LDPR",
+      "pct": 8.05
+     },
+     {
+      "short": "NP",
+      "pct": 7.7
+     },
+     {
+      "short": "JR",
+      "pct": 4.03
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.72
+     },
+     {
+      "short": "Greens",
+      "pct": 0.96
+     },
+     {
+      "short": "Others",
+      "pct": 1.96
+     }
+    ]
+   },
+   "RU-KIR": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 35.97
+     },
+     {
+      "short": "CPRF",
+      "pct": 17.99
+     },
+     {
+      "short": "LDPR",
+      "pct": 18.96
+     },
+     {
+      "short": "NP",
+      "pct": 11.69
+     },
+     {
+      "short": "JR",
+      "pct": 7.8
+     },
+     {
+      "short": "Pensioners",
+      "pct": 4.52
+     },
+     {
+      "short": "Greens",
+      "pct": 1.01
+     },
+     {
+      "short": "Others",
+      "pct": 2.06
+     }
+    ]
+   },
+   "RU-UD": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 47.97
+     },
+     {
+      "short": "CPRF",
+      "pct": 18.61
+     },
+     {
+      "short": "LDPR",
+      "pct": 10.72
+     },
+     {
+      "short": "NP",
+      "pct": 11.46
+     },
+     {
+      "short": "JR",
+      "pct": 5.09
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.97
+     },
+     {
+      "short": "Greens",
+      "pct": 1.2
+     },
+     {
+      "short": "Others",
+      "pct": 1.98
+     }
+    ]
+   },
+   "RU-KO": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 44.35
+     },
+     {
+      "short": "CPRF",
+      "pct": 21.63
+     },
+     {
+      "short": "LDPR",
+      "pct": 12.37
+     },
+     {
+      "short": "NP",
+      "pct": 8.9
+     },
+     {
+      "short": "JR",
+      "pct": 4.84
+     },
+     {
+      "short": "Pensioners",
+      "pct": 3.87
+     },
+     {
+      "short": "Greens",
+      "pct": 1.68
+     },
+     {
+      "short": "Others",
+      "pct": 2.35
+     }
+    ]
+   },
+   "RU-PER": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 50.24
+     },
+     {
+      "short": "CPRF",
+      "pct": 16.26
+     },
+     {
+      "short": "LDPR",
+      "pct": 10.89
+     },
+     {
+      "short": "NP",
+      "pct": 10.45
+     },
+     {
+      "short": "JR",
+      "pct": 4.69
+     },
+     {
+      "short": "Pensioners",
+      "pct": 4.46
+     },
+     {
+      "short": "Greens",
+      "pct": 1.06
+     },
+     {
+      "short": "Others",
+      "pct": 1.97
+     }
+    ]
+   },
+   "RU-SAM": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 58.55
+     },
+     {
+      "short": "CPRF",
+      "pct": 16.88
+     },
+     {
+      "short": "LDPR",
+      "pct": 7.76
+     },
+     {
+      "short": "NP",
+      "pct": 8.14
+     },
+     {
+      "short": "JR",
+      "pct": 3.39
+     },
+     {
+      "short": "Pensioners",
+      "pct": 2.22
+     },
+     {
+      "short": "Greens",
+      "pct": 0.95
+     },
+     {
+      "short": "Others",
+      "pct": 2.1
+     }
+    ]
+   },
+   "RU-STA": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 67.94
+     },
+     {
+      "short": "CPRF",
+      "pct": 10.4
+     },
+     {
+      "short": "LDPR",
+      "pct": 7.16
+     },
+     {
+      "short": "NP",
+      "pct": 9.27
+     },
+     {
+      "short": "JR",
+      "pct": 3.26
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.45
+     },
+     {
+      "short": "Greens",
+      "pct": 0.33
+     },
+     {
+      "short": "Others",
+      "pct": 1.18
+     }
+    ]
+   },
+   "RU-AD": {
+    "results": [
+     {
+      "short": "UR",
+      "pct": 66.51
+     },
+     {
+      "short": "CPRF",
+      "pct": 12.04
+     },
+     {
+      "short": "LDPR",
+      "pct": 9.42
+     },
+     {
+      "short": "NP",
+      "pct": 4.57
+     },
+     {
+      "short": "JR",
+      "pct": 5.12
+     },
+     {
+      "short": "Pensioners",
+      "pct": 0.76
+     },
+     {
+      "short": "Greens",
+      "pct": 0.43
+     },
+     {
+      "short": "Others",
+      "pct": 1.15
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Russian_legislative_election",
+   "https://ru.wikipedia.org/wiki/Выборы_в_Государственную_думу_(2026)",
+   "https://www.svoboda.org/a/tsik-oglasil-itogi-vyborov-u-er-349-mandatov-u-vseh-ostaljnyh-101/33864180.html"
+  ],
+  "notes": "Voting 18-20 Sep 2026; the CEC announced final results on 25 Sep 2026, so this is the most recent certified national election. National shares are the CEC final party-list percentages as published on Wikipedia (of valid votes, sum 99.45); Others = Communists of Russia 0.84 + Rodina 0.71 + Party of Direct Democracy 0.35. National party-list vote counts omitted because the published totals do not reconcile with the final percentages. Regional figures come from the CEC-based regional table on ru.wikipedia (party-list). That table gives shares of all ballots including invalid (rows sum to 100 with the invalid column), so each region was converted to shares of valid votes by dividing by (100 minus its invalid %). Regional Others = Communists of Russia + Rodina + Party of Direct Democracy. Regional vote counts are not in the source, so omitted. Federal subjects matched by name; RU-CHU (Chukchi AO) filled from Chukotski AO; RU-X01~ (no name in job file) filled from Gorod Baikonur, an inference from the placeholder id. Crimea (UA-43) and Sevastopol (UA-40) are included because the CEC reports them under Russia; occupied Donetsk, Luhansk, Zaporizhzhia and Kherson are not in the job file and were left out; results abroad left out. All 86 job regions filled."
+ },
+ "presidential": {
+  "name": "2024 Russian presidential election",
+  "date": "2024-03-17",
+  "round": "single round (no runoff)",
+  "certified": "2024-03-21, Central Election Commission of the Russian Federation",
+  "national": [
+   {
+    "party": "Independent",
+    "short": "Ind",
+    "candidate": "Vladimir Putin",
+    "pct": 87.28,
+    "votes": 76277708
+   },
+   {
+    "party": "Communist Party of the Russian Federation",
+    "short": "CPRF",
+    "candidate": "Nikolay Kharitonov",
+    "pct": 4.31,
+    "votes": 3768470
+   },
+   {
+    "party": "New People",
+    "short": "NP",
+    "candidate": "Vladislav Davankov",
+    "pct": 3.85,
+    "votes": 3362484
+   },
+   {
+    "party": "Liberal Democratic Party of Russia",
+    "short": "LDPR",
+    "candidate": "Leonid Slutsky",
+    "pct": 3.2,
+    "votes": 2795629
+   }
+  ],
+  "regions": {
+   "RU-AL": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 86.49
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.63
+     },
+     {
+      "short": "NP",
+      "pct": 3.43
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.73
+     }
+    ]
+   },
+   "RU-PSK": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 84.7
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.29
+     },
+     {
+      "short": "NP",
+      "pct": 5.23
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.48
+     }
+    ]
+   },
+   "RU-KDA": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 92.59
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.42
+     },
+     {
+      "short": "NP",
+      "pct": 1.38
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.01
+     }
+    ]
+   },
+   "RU-KC": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 90.07
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.11
+     },
+     {
+      "short": "NP",
+      "pct": 1.04
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.92
+     }
+    ]
+   },
+   "RU-KB": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 94.21
+     },
+     {
+      "short": "CPRF",
+      "pct": 2.45
+     },
+     {
+      "short": "NP",
+      "pct": 1.12
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.12
+     }
+    ]
+   },
+   "RU-SE": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 89.01
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.1
+     },
+     {
+      "short": "NP",
+      "pct": 1.7
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.5
+     }
+    ]
+   },
+   "RU-IN": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 89.61
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.72
+     },
+     {
+      "short": "NP",
+      "pct": 2.45
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.83
+     }
+    ]
+   },
+   "RU-CE": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 98.99
+     },
+     {
+      "short": "CPRF",
+      "pct": 0.29
+     },
+     {
+      "short": "NP",
+      "pct": 0.15
+     },
+     {
+      "short": "LDPR",
+      "pct": 0.5
+     }
+    ]
+   },
+   "RU-DA": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 92.93
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.97
+     },
+     {
+      "short": "NP",
+      "pct": 0.73
+     },
+     {
+      "short": "LDPR",
+      "pct": 1.8
+     }
+    ]
+   },
+   "RU-MUR": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 83.21
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.03
+     },
+     {
+      "short": "NP",
+      "pct": 6.67
+     },
+     {
+      "short": "LDPR",
+      "pct": 4.16
+     }
+    ]
+   },
+   "RU-KR": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 79.53
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.76
+     },
+     {
+      "short": "NP",
+      "pct": 8.38
+     },
+     {
+      "short": "LDPR",
+      "pct": 5.02
+     }
+    ]
+   },
+   "RU-LEN": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 86.36
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.78
+     },
+     {
+      "short": "NP",
+      "pct": 3.99
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.95
+     }
+    ]
+   },
+   "RU-KGD": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 85.44
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.62
+     },
+     {
+      "short": "NP",
+      "pct": 5.86
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.13
+     }
+    ]
+   },
+   "RU-SMO": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 84.65
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.08
+     },
+     {
+      "short": "NP",
+      "pct": 4.75
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.25
+     }
+    ]
+   },
+   "RU-BRY": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 89.97
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.25
+     },
+     {
+      "short": "NP",
+      "pct": 1.44
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.62
+     }
+    ]
+   },
+   "RU-KRS": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 88.51
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.62
+     },
+     {
+      "short": "NP",
+      "pct": 3.8
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.78
+     }
+    ]
+   },
+   "RU-BEL": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 90.66
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.59
+     },
+     {
+      "short": "NP",
+      "pct": 2.36
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.5
+     }
+    ]
+   },
+   "RU-VOR": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 88.83
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.73
+     },
+     {
+      "short": "NP",
+      "pct": 3.95
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.39
+     }
+    ]
+   },
+   "RU-ROS": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 90.81
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.65
+     },
+     {
+      "short": "NP",
+      "pct": 2.76
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.07
+     }
+    ]
+   },
+   "RU-BU": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 87.96
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.32
+     },
+     {
+      "short": "NP",
+      "pct": 3.71
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.38
+     }
+    ]
+   },
+   "RU-TY": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 95.37
+     },
+     {
+      "short": "CPRF",
+      "pct": 2.1
+     },
+     {
+      "short": "NP",
+      "pct": 1.07
+     },
+     {
+      "short": "LDPR",
+      "pct": 1.14
+     }
+    ]
+   },
+   "RU-ZAB": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 87.71
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.99
+     },
+     {
+      "short": "NP",
+      "pct": 3.26
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.32
+     }
+    ]
+   },
+   "RU-AMU": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 86.97
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.94
+     },
+     {
+      "short": "NP",
+      "pct": 3.66
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.69
+     }
+    ]
+   },
+   "RU-YEV": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 92.35
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.17
+     },
+     {
+      "short": "NP",
+      "pct": 1.39
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.03
+     }
+    ]
+   },
+   "RU-KHA": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 80.06
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.43
+     },
+     {
+      "short": "NP",
+      "pct": 6.63
+     },
+     {
+      "short": "LDPR",
+      "pct": 5.01
+     }
+    ]
+   },
+   "RU-PRI": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 88.34
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.35
+     },
+     {
+      "short": "NP",
+      "pct": 2.72
+     },
+     {
+      "short": "LDPR",
+      "pct": 4.07
+     }
+    ]
+   },
+   "RU-TYU": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 84.76
+     },
+     {
+      "short": "CPRF",
+      "pct": 6.17
+     },
+     {
+      "short": "NP",
+      "pct": 2.03
+     },
+     {
+      "short": "LDPR",
+      "pct": 6.27
+     }
+    ]
+   },
+   "RU-KGN": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 85.63
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.01
+     },
+     {
+      "short": "NP",
+      "pct": 3.82
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.99
+     }
+    ]
+   },
+   "RU-OMS": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 82.77
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.71
+     },
+     {
+      "short": "NP",
+      "pct": 5.67
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.32
+     }
+    ]
+   },
+   "RU-NVS": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 83.88
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.6
+     },
+     {
+      "short": "NP",
+      "pct": 6.4
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.06
+     }
+    ]
+   },
+   "RU-CHE": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 84.32
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.4
+     },
+     {
+      "short": "NP",
+      "pct": 4.9
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.49
+     }
+    ]
+   },
+   "RU-ALT": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 84.88
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.41
+     },
+     {
+      "short": "NP",
+      "pct": 4.58
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.63
+     }
+    ]
+   },
+   "RU-ORE": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 87.05
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.06
+     },
+     {
+      "short": "NP",
+      "pct": 3.44
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.8
+     }
+    ]
+   },
+   "RU-SAR": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 91.66
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.78
+     },
+     {
+      "short": "NP",
+      "pct": 1.18
+     },
+     {
+      "short": "LDPR",
+      "pct": 1.75
+     }
+    ]
+   },
+   "RU-AST": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 87.45
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.39
+     },
+     {
+      "short": "NP",
+      "pct": 3.72
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.31
+     }
+    ]
+   },
+   "RU-VGG": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 88.0
+     },
+     {
+      "short": "CPRF",
+      "pct": 6.63
+     },
+     {
+      "short": "NP",
+      "pct": 1.13
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.72
+     }
+    ]
+   },
+   "UA-43": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 93.6
+     },
+     {
+      "short": "CPRF",
+      "pct": 2.08
+     },
+     {
+      "short": "NP",
+      "pct": 1.94
+     },
+     {
+      "short": "LDPR",
+      "pct": 1.3
+     }
+    ]
+   },
+   "RU-MAG": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 84.89
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.38
+     },
+     {
+      "short": "NP",
+      "pct": 4.73
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.85
+     }
+    ]
+   },
+   "RU-SAK": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 86.37
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.61
+     },
+     {
+      "short": "NP",
+      "pct": 3.85
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.25
+     }
+    ]
+   },
+   "UA-40": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 92.6
+     },
+     {
+      "short": "CPRF",
+      "pct": 2.07
+     },
+     {
+      "short": "NP",
+      "pct": 2.88
+     },
+     {
+      "short": "LDPR",
+      "pct": 1.54
+     }
+    ]
+   },
+   "RU-CHU": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 90.49
+     },
+     {
+      "short": "CPRF",
+      "pct": 2.3
+     },
+     {
+      "short": "NP",
+      "pct": 2.92
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.03
+     }
+    ]
+   },
+   "RU-YAN": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 91.75
+     },
+     {
+      "short": "CPRF",
+      "pct": 2.51
+     },
+     {
+      "short": "NP",
+      "pct": 1.6
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.37
+     }
+    ]
+   },
+   "RU-NEN": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 79.08
+     },
+     {
+      "short": "CPRF",
+      "pct": 6.86
+     },
+     {
+      "short": "NP",
+      "pct": 6.46
+     },
+     {
+      "short": "LDPR",
+      "pct": 5.84
+     }
+    ]
+   },
+   "RU-SA": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 87.79
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.32
+     },
+     {
+      "short": "NP",
+      "pct": 4.73
+     },
+     {
+      "short": "LDPR",
+      "pct": 1.76
+     }
+    ]
+   },
+   "RU-SPE": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 81.65
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.49
+     },
+     {
+      "short": "NP",
+      "pct": 6.99
+     },
+     {
+      "short": "LDPR",
+      "pct": 5.15
+     }
+    ]
+   },
+   "RU-ARK": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 79.25
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.31
+     },
+     {
+      "short": "NP",
+      "pct": 7.6
+     },
+     {
+      "short": "LDPR",
+      "pct": 5.93
+     }
+    ]
+   },
+   "RU-KYA": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 84.12
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.35
+     },
+     {
+      "short": "NP",
+      "pct": 5.46
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.98
+     }
+    ]
+   },
+   "RU-KL": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 87.17
+     },
+     {
+      "short": "CPRF",
+      "pct": 7.7
+     },
+     {
+      "short": "NP",
+      "pct": 2.06
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.13
+     }
+    ]
+   },
+   "RU-KAM": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 85.03
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.12
+     },
+     {
+      "short": "NP",
+      "pct": 4.86
+     },
+     {
+      "short": "LDPR",
+      "pct": 4.29
+     }
+    ]
+   },
+   "RU-BA": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 90.9
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.69
+     },
+     {
+      "short": "NP",
+      "pct": 2.72
+     },
+     {
+      "short": "LDPR",
+      "pct": 1.88
+     }
+    ]
+   },
+   "RU-SVE": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 82.1
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.23
+     },
+     {
+      "short": "NP",
+      "pct": 7.31
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.91
+     }
+    ]
+   },
+   "RU-KHM": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 86.71
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.56
+     },
+     {
+      "short": "NP",
+      "pct": 2.45
+     },
+     {
+      "short": "LDPR",
+      "pct": 4.43
+     }
+    ]
+   },
+   "RU-LIP": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 86.99
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.72
+     },
+     {
+      "short": "NP",
+      "pct": 4.04
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.88
+     }
+    ]
+   },
+   "RU-TAM": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 85.59
+     },
+     {
+      "short": "CPRF",
+      "pct": 6.43
+     },
+     {
+      "short": "NP",
+      "pct": 3.08
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.77
+     }
+    ]
+   },
+   "RU-TOM": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 82.15
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.39
+     },
+     {
+      "short": "NP",
+      "pct": 7.48
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.62
+     }
+    ]
+   },
+   "RU-TA": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 88.74
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.83
+     },
+     {
+      "short": "NP",
+      "pct": 1.53
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.93
+     }
+    ]
+   },
+   "RU-ULY": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 83.85
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.81
+     },
+     {
+      "short": "NP",
+      "pct": 4.71
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.62
+     }
+    ]
+   },
+   "RU-PNZ": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 89.97
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.05
+     },
+     {
+      "short": "NP",
+      "pct": 2.51
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.33
+     }
+    ]
+   },
+   "RU-KEM": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 95.72
+     },
+     {
+      "short": "CPRF",
+      "pct": 1.36
+     },
+     {
+      "short": "NP",
+      "pct": 1.0
+     },
+     {
+      "short": "LDPR",
+      "pct": 1.13
+     }
+    ]
+   },
+   "RU-ORL": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 80.23
+     },
+     {
+      "short": "CPRF",
+      "pct": 9.14
+     },
+     {
+      "short": "NP",
+      "pct": 4.35
+     },
+     {
+      "short": "LDPR",
+      "pct": 4.25
+     }
+    ]
+   },
+   "RU-IRK": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 84.65
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.96
+     },
+     {
+      "short": "NP",
+      "pct": 4.53
+     },
+     {
+      "short": "LDPR",
+      "pct": 4.79
+     }
+    ]
+   },
+   "RU-KK": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 85.28
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.84
+     },
+     {
+      "short": "NP",
+      "pct": 4.01
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.03
+     }
+    ]
+   },
+   "RU-MO": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 89.57
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.22
+     },
+     {
+      "short": "NP",
+      "pct": 2.38
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.0
+     }
+    ]
+   },
+   "RU-KLU": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 83.79
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.0
+     },
+     {
+      "short": "NP",
+      "pct": 5.74
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.48
+     }
+    ]
+   },
+   "RU-KOS": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 80.52
+     },
+     {
+      "short": "CPRF",
+      "pct": 6.49
+     },
+     {
+      "short": "NP",
+      "pct": 6.09
+     },
+     {
+      "short": "LDPR",
+      "pct": 4.69
+     }
+    ]
+   },
+   "RU-YAR": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 80.84
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.38
+     },
+     {
+      "short": "NP",
+      "pct": 7.39
+     },
+     {
+      "short": "LDPR",
+      "pct": 4.46
+     }
+    ]
+   },
+   "RU-VLA": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 84.93
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.68
+     },
+     {
+      "short": "NP",
+      "pct": 4.88
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.79
+     }
+    ]
+   },
+   "RU-RYA": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 89.93
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.29
+     },
+     {
+      "short": "NP",
+      "pct": 3.76
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.65
+     }
+    ]
+   },
+   "RU-IVA": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 86.88
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.66
+     },
+     {
+      "short": "NP",
+      "pct": 3.66
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.24
+     }
+    ]
+   },
+   "RU-NIZ": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 86.4
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.47
+     },
+     {
+      "short": "NP",
+      "pct": 3.75
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.32
+     }
+    ]
+   },
+   "RU-TUL": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 87.29
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.89
+     },
+     {
+      "short": "NP",
+      "pct": 3.5
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.87
+     }
+    ]
+   },
+   "RU-CU": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 85.49
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.35
+     },
+     {
+      "short": "NP",
+      "pct": 4.7
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.01
+     }
+    ]
+   },
+   "RU-VLG": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 79.74
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.66
+     },
+     {
+      "short": "NP",
+      "pct": 7.01
+     },
+     {
+      "short": "LDPR",
+      "pct": 5.77
+     }
+    ]
+   },
+   "RU-NGR": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 82.06
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.21
+     },
+     {
+      "short": "NP",
+      "pct": 6.22
+     },
+     {
+      "short": "LDPR",
+      "pct": 4.28
+     }
+    ]
+   },
+   "RU-TVE": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 84.38
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.8
+     },
+     {
+      "short": "NP",
+      "pct": 5.28
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.59
+     }
+    ]
+   },
+   "RU-MOW": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 86.5
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.09
+     },
+     {
+      "short": "NP",
+      "pct": 4.21
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.04
+     }
+    ]
+   },
+   "RU-MOS": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 85.13
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.84
+     },
+     {
+      "short": "NP",
+      "pct": 6.65
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.38
+     }
+    ]
+   },
+   "RU-ME": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 84.24
+     },
+     {
+      "short": "CPRF",
+      "pct": 6.11
+     },
+     {
+      "short": "NP",
+      "pct": 4.72
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.36
+     }
+    ]
+   },
+   "RU-KIR": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 80.08
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.56
+     },
+     {
+      "short": "NP",
+      "pct": 6.65
+     },
+     {
+      "short": "LDPR",
+      "pct": 5.41
+     }
+    ]
+   },
+   "RU-UD": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 81.83
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.42
+     },
+     {
+      "short": "NP",
+      "pct": 6.16
+     },
+     {
+      "short": "LDPR",
+      "pct": 4.23
+     }
+    ]
+   },
+   "RU-KO": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 80.49
+     },
+     {
+      "short": "CPRF",
+      "pct": 5.38
+     },
+     {
+      "short": "NP",
+      "pct": 6.45
+     },
+     {
+      "short": "LDPR",
+      "pct": 5.08
+     }
+    ]
+   },
+   "RU-SAM": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 86.76
+     },
+     {
+      "short": "CPRF",
+      "pct": 4.36
+     },
+     {
+      "short": "NP",
+      "pct": 4.18
+     },
+     {
+      "short": "LDPR",
+      "pct": 3.07
+     }
+    ]
+   },
+   "RU-STA": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 88.56
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.99
+     },
+     {
+      "short": "NP",
+      "pct": 1.51
+     },
+     {
+      "short": "LDPR",
+      "pct": 5.37
+     }
+    ]
+   },
+   "RU-AD": {
+    "results": [
+     {
+      "short": "Ind",
+      "pct": 90.18
+     },
+     {
+      "short": "CPRF",
+      "pct": 3.68
+     },
+     {
+      "short": "NP",
+      "pct": 2.2
+     },
+     {
+      "short": "LDPR",
+      "pct": 2.7
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Russian_presidential_election",
+   "https://ru.wikipedia.org/wiki/Президентские_выборы_в_России_(2024)"
+  ],
+  "notes": "Voting 15-17 Mar 2024; CEC announced results 21 Mar 2024. Single round. National and regional shares are as published on en.wikipedia (share of all ballots cast including invalid, 87.28 + 4.31 + 3.85 + 3.20 = 98.64 with invalid making up the rest). They were NOT converted to valid-vote shares, because regional invalid counts are not in the source, so national and regional stay on the same basis. Vote counts are the CEC national figures from the same article. Regional table is from en.wikipedia 'Results by federal subject' (sourced there to RIA Novosti). Filled 84 of 86 job regions. Missing: Perm Krai (source row is identical to Irkutsk Oblast on all four candidates, probably a copy error, so left out rather than guessed) and Gorod Baikonur (not in source table). Chukotka used for RU-CHU (the source lists Chukotka as one unit). Occupied Ukrainian regions in the source are not in the job file and were not used."
+ },
+ "presidential_reason": ""
+}

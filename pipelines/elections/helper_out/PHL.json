@@ -1,0 +1,1336 @@
+{
+ "iso3": "PHL",
+ "country": "Philippines",
+ "legislative": {
+  "name": "2025 Philippine House of Representatives election",
+  "date": "2025-05-12",
+  "body": "House of Representatives",
+  "vote": "congressional district (plurality) votes, summed by region; party-list votes not used",
+  "certified": "COMELEC proclamations of district winners, May-June 2025 (no single certification date in source)",
+  "national": [
+   {
+    "party": "Lakas–CMD",
+    "short": "Lakas",
+    "pct": 34.69,
+    "votes": 17914702
+   },
+   {
+    "party": "National Unity Party",
+    "short": "NUP",
+    "pct": 12.07,
+    "votes": 6235267
+   },
+   {
+    "party": "Nationalist People's Coalition",
+    "short": "NPC",
+    "pct": 11.81,
+    "votes": 6097498
+   },
+   {
+    "party": "Partido Federal ng Pilipinas",
+    "short": "PFP",
+    "pct": 10.29,
+    "votes": 5315003
+   },
+   {
+    "party": "Nacionalista Party",
+    "short": "NP",
+    "pct": 9.15,
+    "votes": 4724803
+   },
+   {
+    "party": "Independent",
+    "short": "IND",
+    "pct": 8.43,
+    "votes": 4354192
+   },
+   {
+    "party": "Liberal Party",
+    "short": "LP",
+    "pct": 3.01,
+    "votes": 1555941
+   },
+   {
+    "party": "Aksyon Demokratiko",
+    "short": "AKSYON",
+    "pct": 2.44,
+    "votes": 1261992
+   },
+   {
+    "party": "PDP–Laban",
+    "short": "PDP",
+    "pct": 1.29,
+    "votes": 666015
+   },
+   {
+    "party": "Hugpong sa Tawong Lungsod",
+    "short": "HTL",
+    "pct": 1.05,
+    "votes": 542710
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 5.75,
+    "votes": 2970493
+   }
+  ],
+  "regions": {
+   "PHL-1": {
+    "total": 1975350,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 57.58,
+      "votes": 1137437
+     },
+     {
+      "short": "NUP",
+      "pct": 7.1,
+      "votes": 140294
+     },
+     {
+      "short": "PFP",
+      "pct": 15.07,
+      "votes": 297591
+     },
+     {
+      "short": "IND",
+      "pct": 0.35,
+      "votes": 6888
+     },
+     {
+      "short": "LP",
+      "pct": 5.12,
+      "votes": 101206
+     },
+     {
+      "short": "AKSYON",
+      "pct": 2.32,
+      "votes": 45814
+     },
+     {
+      "short": "Others",
+      "pct": 12.46,
+      "votes": 246120
+     }
+    ]
+   },
+   "PHL-2": {
+    "total": 3685217,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 47.33,
+      "votes": 1744249
+     },
+     {
+      "short": "NPC",
+      "pct": 2.89,
+      "votes": 106637
+     },
+     {
+      "short": "PFP",
+      "pct": 16.66,
+      "votes": 613822
+     },
+     {
+      "short": "NP",
+      "pct": 5.24,
+      "votes": 193123
+     },
+     {
+      "short": "IND",
+      "pct": 12.77,
+      "votes": 470466
+     },
+     {
+      "short": "PDP",
+      "pct": 0.39,
+      "votes": 14210
+     },
+     {
+      "short": "HTL",
+      "pct": 14.73,
+      "votes": 542710
+     }
+    ]
+   },
+   "PHL-3": {
+    "total": 1827078,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 45.52,
+      "votes": 831748
+     },
+     {
+      "short": "NPC",
+      "pct": 13.45,
+      "votes": 245660
+     },
+     {
+      "short": "PFP",
+      "pct": 9.56,
+      "votes": 174750
+     },
+     {
+      "short": "NP",
+      "pct": 13.26,
+      "votes": 242240
+     },
+     {
+      "short": "IND",
+      "pct": 3.48,
+      "votes": 63547
+     },
+     {
+      "short": "LP",
+      "pct": 7.1,
+      "votes": 129731
+     },
+     {
+      "short": "PDP",
+      "pct": 2.07,
+      "votes": 37747
+     },
+     {
+      "short": "Others",
+      "pct": 5.56,
+      "votes": 101655
+     }
+    ]
+   },
+   "PHL-4": {
+    "total": 1556694,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 17.47,
+      "votes": 272017
+     },
+     {
+      "short": "NUP",
+      "pct": 6.47,
+      "votes": 100653
+     },
+     {
+      "short": "NPC",
+      "pct": 8.96,
+      "votes": 139469
+     },
+     {
+      "short": "PFP",
+      "pct": 13.59,
+      "votes": 211629
+     },
+     {
+      "short": "NP",
+      "pct": 12.95,
+      "votes": 201643
+     },
+     {
+      "short": "IND",
+      "pct": 7.89,
+      "votes": 122889
+     },
+     {
+      "short": "LP",
+      "pct": 17.45,
+      "votes": 271620
+     },
+     {
+      "short": "Others",
+      "pct": 15.21,
+      "votes": 236774
+     }
+    ]
+   },
+   "PHL-5": {
+    "total": 1308818,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 34.33,
+      "votes": 449277
+     },
+     {
+      "short": "NUP",
+      "pct": 18.44,
+      "votes": 241305
+     },
+     {
+      "short": "PFP",
+      "pct": 6.57,
+      "votes": 86026
+     },
+     {
+      "short": "NP",
+      "pct": 24.63,
+      "votes": 322355
+     },
+     {
+      "short": "IND",
+      "pct": 0.96,
+      "votes": 12625
+     },
+     {
+      "short": "LP",
+      "pct": 2.82,
+      "votes": 36958
+     },
+     {
+      "short": "AKSYON",
+      "pct": 4.62,
+      "votes": 60416
+     },
+     {
+      "short": "Others",
+      "pct": 7.63,
+      "votes": 99856
+     }
+    ]
+   },
+   "PHL-6": {
+    "total": 2428221,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 36.81,
+      "votes": 893805
+     },
+     {
+      "short": "NUP",
+      "pct": 7.95,
+      "votes": 193122
+     },
+     {
+      "short": "PFP",
+      "pct": 16.9,
+      "votes": 410428
+     },
+     {
+      "short": "NP",
+      "pct": 20.55,
+      "votes": 499064
+     },
+     {
+      "short": "IND",
+      "pct": 7.06,
+      "votes": 171372
+     },
+     {
+      "short": "AKSYON",
+      "pct": 4.04,
+      "votes": 98086
+     },
+     {
+      "short": "Others",
+      "pct": 6.69,
+      "votes": 162344
+     }
+    ]
+   },
+   "PHL-7": {
+    "total": 1857723,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 31.76,
+      "votes": 589988
+     },
+     {
+      "short": "NPC",
+      "pct": 10.09,
+      "votes": 187450
+     },
+     {
+      "short": "PFP",
+      "pct": 20.74,
+      "votes": 385362
+     },
+     {
+      "short": "NP",
+      "pct": 10.54,
+      "votes": 195870
+     },
+     {
+      "short": "IND",
+      "pct": 2.13,
+      "votes": 39603
+     },
+     {
+      "short": "AKSYON",
+      "pct": 7.15,
+      "votes": 132774
+     },
+     {
+      "short": "PDP",
+      "pct": 12.3,
+      "votes": 228466
+     },
+     {
+      "short": "Others",
+      "pct": 5.29,
+      "votes": 98210
+     }
+    ]
+   },
+   "PHL-8": {
+    "total": 2321647,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 34.95,
+      "votes": 811318
+     },
+     {
+      "short": "NUP",
+      "pct": 14.2,
+      "votes": 329585
+     },
+     {
+      "short": "NPC",
+      "pct": 2.94,
+      "votes": 68306
+     },
+     {
+      "short": "PFP",
+      "pct": 13.73,
+      "votes": 318648
+     },
+     {
+      "short": "NP",
+      "pct": 16.42,
+      "votes": 381205
+     },
+     {
+      "short": "IND",
+      "pct": 15.98,
+      "votes": 370932
+     },
+     {
+      "short": "AKSYON",
+      "pct": 0.54,
+      "votes": 12544
+     },
+     {
+      "short": "Others",
+      "pct": 1.25,
+      "votes": 29109
+     }
+    ]
+   },
+   "PHL-9": {
+    "total": 5723419,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 37.08,
+      "votes": 2122522
+     },
+     {
+      "short": "NUP",
+      "pct": 15.43,
+      "votes": 882915
+     },
+     {
+      "short": "NPC",
+      "pct": 7.84,
+      "votes": 448590
+     },
+     {
+      "short": "PFP",
+      "pct": 16.35,
+      "votes": 935898
+     },
+     {
+      "short": "NP",
+      "pct": 6.44,
+      "votes": 368757
+     },
+     {
+      "short": "IND",
+      "pct": 4.45,
+      "votes": 254434
+     },
+     {
+      "short": "LP",
+      "pct": 1.03,
+      "votes": 58845
+     },
+     {
+      "short": "AKSYON",
+      "pct": 1.29,
+      "votes": 74099
+     },
+     {
+      "short": "Others",
+      "pct": 10.09,
+      "votes": 577359
+     }
+    ]
+   },
+   "PHL-10": {
+    "total": 6919778,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 23.81,
+      "votes": 1647734
+     },
+     {
+      "short": "NUP",
+      "pct": 19.39,
+      "votes": 1341781
+     },
+     {
+      "short": "NPC",
+      "pct": 23.15,
+      "votes": 1601913
+     },
+     {
+      "short": "PFP",
+      "pct": 3.92,
+      "votes": 271273
+     },
+     {
+      "short": "NP",
+      "pct": 8.52,
+      "votes": 589220
+     },
+     {
+      "short": "IND",
+      "pct": 16.31,
+      "votes": 1128666
+     },
+     {
+      "short": "LP",
+      "pct": 0.6,
+      "votes": 41710
+     },
+     {
+      "short": "AKSYON",
+      "pct": 1.8,
+      "votes": 124314
+     },
+     {
+      "short": "Others",
+      "pct": 2.5,
+      "votes": 173167
+     }
+    ]
+   },
+   "PHL-11": {
+    "total": 3151865,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 35.09,
+      "votes": 1105974
+     },
+     {
+      "short": "NUP",
+      "pct": 23.07,
+      "votes": 727130
+     },
+     {
+      "short": "NPC",
+      "pct": 22.05,
+      "votes": 694991
+     },
+     {
+      "short": "PFP",
+      "pct": 6.1,
+      "votes": 192172
+     },
+     {
+      "short": "IND",
+      "pct": 1.79,
+      "votes": 56470
+     },
+     {
+      "short": "LP",
+      "pct": 6.28,
+      "votes": 197903
+     },
+     {
+      "short": "PDP",
+      "pct": 4.55,
+      "votes": 143436
+     },
+     {
+      "short": "Others",
+      "pct": 1.07,
+      "votes": 33789
+     }
+    ]
+   },
+   "PHL-12": {
+    "total": 5555668,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 20.48,
+      "votes": 1137991
+     },
+     {
+      "short": "NUP",
+      "pct": 15.25,
+      "votes": 847140
+     },
+     {
+      "short": "NPC",
+      "pct": 10.5,
+      "votes": 583437
+     },
+     {
+      "short": "PFP",
+      "pct": 6.56,
+      "votes": 364615
+     },
+     {
+      "short": "NP",
+      "pct": 12.9,
+      "votes": 716518
+     },
+     {
+      "short": "IND",
+      "pct": 9.86,
+      "votes": 547891
+     },
+     {
+      "short": "LP",
+      "pct": 5.09,
+      "votes": 282867
+     },
+     {
+      "short": "AKSYON",
+      "pct": 6.93,
+      "votes": 384836
+     },
+     {
+      "short": "PDP",
+      "pct": 1.4,
+      "votes": 77915
+     },
+     {
+      "short": "Others",
+      "pct": 11.02,
+      "votes": 612458
+     }
+    ]
+   },
+   "PHL-13": {
+    "total": 2849443,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 44.59,
+      "votes": 1270584
+     },
+     {
+      "short": "NUP",
+      "pct": 2.41,
+      "votes": 68719
+     },
+     {
+      "short": "NPC",
+      "pct": 24.68,
+      "votes": 703384
+     },
+     {
+      "short": "PFP",
+      "pct": 5.96,
+      "votes": 169880
+     },
+     {
+      "short": "NP",
+      "pct": 13.1,
+      "votes": 373251
+     },
+     {
+      "short": "IND",
+      "pct": 9.13,
+      "votes": 260047
+     },
+     {
+      "short": "PDP",
+      "pct": 0.13,
+      "votes": 3578
+     }
+    ]
+   },
+   "PHL-14": {
+    "total": 1746963,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 65.16,
+      "votes": 1138247
+     },
+     {
+      "short": "NUP",
+      "pct": 5.41,
+      "votes": 94508
+     },
+     {
+      "short": "NPC",
+      "pct": 3.11,
+      "votes": 54270
+     },
+     {
+      "short": "PFP",
+      "pct": 7.61,
+      "votes": 132882
+     },
+     {
+      "short": "NP",
+      "pct": 12.17,
+      "votes": 212665
+     },
+     {
+      "short": "IND",
+      "pct": 0.75,
+      "votes": 13057
+     },
+     {
+      "short": "AKSYON",
+      "pct": 5.74,
+      "votes": 100291
+     },
+     {
+      "short": "PDP",
+      "pct": 0.06,
+      "votes": 1043
+     }
+    ]
+   },
+   "PHL-15": {
+    "total": 3993123,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 37.02,
+      "votes": 1478367
+     },
+     {
+      "short": "NUP",
+      "pct": 15.29,
+      "votes": 610422
+     },
+     {
+      "short": "NPC",
+      "pct": 4.52,
+      "votes": 180517
+     },
+     {
+      "short": "PFP",
+      "pct": 7.66,
+      "votes": 305783
+     },
+     {
+      "short": "IND",
+      "pct": 9.1,
+      "votes": 363403
+     },
+     {
+      "short": "LP",
+      "pct": 10.9,
+      "votes": 435101
+     },
+     {
+      "short": "AKSYON",
+      "pct": 3.81,
+      "votes": 152247
+     },
+     {
+      "short": "PDP",
+      "pct": 2.64,
+      "votes": 105581
+     },
+     {
+      "short": "Others",
+      "pct": 9.06,
+      "votes": 361702
+     }
+    ]
+   },
+   "PHL-16": {
+    "total": 3839737,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 25.49,
+      "votes": 978756
+     },
+     {
+      "short": "NUP",
+      "pct": 17.13,
+      "votes": 657693
+     },
+     {
+      "short": "NPC",
+      "pct": 23.72,
+      "votes": 910750
+     },
+     {
+      "short": "PFP",
+      "pct": 6.16,
+      "votes": 236450
+     },
+     {
+      "short": "NP",
+      "pct": 8.96,
+      "votes": 343886
+     },
+     {
+      "short": "IND",
+      "pct": 9.59,
+      "votes": 368380
+     },
+     {
+      "short": "AKSYON",
+      "pct": 1.96,
+      "votes": 75286
+     },
+     {
+      "short": "PDP",
+      "pct": 1.4,
+      "votes": 53894
+     },
+     {
+      "short": "Others",
+      "pct": 5.59,
+      "votes": 214642
+     }
+    ]
+   },
+   "PHL-17": {
+    "total": 897872,
+    "results": [
+     {
+      "short": "Lakas",
+      "pct": 33.93,
+      "votes": 304688
+     },
+     {
+      "short": "NPC",
+      "pct": 19.17,
+      "votes": 172124
+     },
+     {
+      "short": "PFP",
+      "pct": 23.14,
+      "votes": 207794
+     },
+     {
+      "short": "NP",
+      "pct": 9.47,
+      "votes": 85006
+     },
+     {
+      "short": "IND",
+      "pct": 11.53,
+      "votes": 103522
+     },
+     {
+      "short": "AKSYON",
+      "pct": 0.14,
+      "votes": 1285
+     },
+     {
+      "short": "PDP",
+      "pct": 0.02,
+      "votes": 145
+     },
+     {
+      "short": "Others",
+      "pct": 2.6,
+      "votes": 23308
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+   "https://en.wikipedia.org/wiki/Results_of_the_2025_Philippine_House_of_Representatives_elections_by_congressional_district",
+   "https://2025electionresults.comelec.gov.ph/coc-result"
+  ],
+  "notes": "National % = share of all 254 district votes (party-list excluded). Regional results are the sum of each region's district candidates, grouped by party; cities with their own district (e.g. Cagayan de Oro, Davao City, Quezon City) are folded into the province/region they belong to. Provinces/cities were mapped to the 17 job regions by standard administrative geography (Cotabato under SOCCSKSARGEN, BARMM provinces under ARMM). Independent and 'Independent politician' combined as IND. Shares are computed from the summed candidate votes in the by-district article, so they differ slightly from the 2025 Wikipedia summary (e.g. Lakas 34.69% here vs 32.87% there, which uses a different base). Party-list seats are not included. Wikipedia notes COMELEC disputes (Manila 6th, Marikina 1st) resolved by June 25, 2025. All 17 regions filled."
+ },
+ "presidential": {
+  "name": "2022 Philippine presidential election",
+  "date": "2022-05-09",
+  "round": "single round (plurality)",
+  "certified": "2022-05-25, Congress of the Philippines joint session (proclamation)",
+  "national": [
+   {
+    "party": "Partido Federal ng Pilipinas",
+    "short": "PFP",
+    "candidate": "Bongbong Marcos",
+    "pct": 58.77,
+    "votes": 31629783
+   },
+   {
+    "party": "Independent",
+    "short": "IND",
+    "candidate": "Leni Robredo",
+    "pct": 27.94,
+    "votes": 15035773
+   },
+   {
+    "party": "PROMDI",
+    "short": "PROMDI",
+    "candidate": "Manny Pacquiao",
+    "pct": 6.81,
+    "votes": 3663113
+   },
+   {
+    "party": "Aksyon Demokratiko",
+    "short": "AKSYON",
+    "candidate": "Isko Moreno",
+    "pct": 3.59,
+    "votes": null
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.88,
+    "votes": null
+   }
+  ],
+  "regions": {
+   "PHL-13": {
+    "total": 3013569,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 84.69,
+      "votes": 2552114
+     },
+     {
+      "short": "IND",
+      "pct": 10.96,
+      "votes": 330436
+     },
+     {
+      "short": "PROMDI",
+      "pct": 1.15,
+      "votes": 34528
+     },
+     {
+      "short": "Others",
+      "pct": 3.2,
+      "votes": 96491
+     }
+    ]
+   },
+   "PHL-17": {
+    "total": 897506,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 83.39,
+      "votes": 748395
+     },
+     {
+      "short": "IND",
+      "pct": 9.88,
+      "votes": 88649
+     },
+     {
+      "short": "PROMDI",
+      "pct": 2.25,
+      "votes": 20206
+     },
+     {
+      "short": "Others",
+      "pct": 4.49,
+      "votes": 40256
+     }
+    ]
+   },
+   "PHL-14": {
+    "total": 1866676,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 86.19,
+      "votes": 1608871
+     },
+     {
+      "short": "IND",
+      "pct": 9.01,
+      "votes": 168184
+     },
+     {
+      "short": "PROMDI",
+      "pct": 1.68,
+      "votes": 31385
+     },
+     {
+      "short": "Others",
+      "pct": 3.12,
+      "votes": 58236
+     }
+    ]
+   },
+   "PHL-9": {
+    "total": 6153667,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 64.79,
+      "votes": 3986906
+     },
+     {
+      "short": "IND",
+      "pct": 26.86,
+      "votes": 1652668
+     },
+     {
+      "short": "PROMDI",
+      "pct": 1.8,
+      "votes": 110813
+     },
+     {
+      "short": "Others",
+      "pct": 6.55,
+      "votes": 403280
+     }
+    ]
+   },
+   "PHL-12": {
+    "total": 5893375,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 55.79,
+      "votes": 3287785
+     },
+     {
+      "short": "IND",
+      "pct": 30.84,
+      "votes": 1817465
+     },
+     {
+      "short": "PROMDI",
+      "pct": 1.57,
+      "votes": 92728
+     },
+     {
+      "short": "Others",
+      "pct": 11.8,
+      "votes": 695397
+     }
+    ]
+   },
+   "PHL-10": {
+    "total": 6298485,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 56.32,
+      "votes": 3547058
+     },
+     {
+      "short": "IND",
+      "pct": 32.33,
+      "votes": 2036394
+     },
+     {
+      "short": "PROMDI",
+      "pct": 2.3,
+      "votes": 145075
+     },
+     {
+      "short": "Others",
+      "pct": 9.05,
+      "votes": 569958
+     }
+    ]
+   },
+   "PHL-4": {
+    "total": 1597425,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 44.59,
+      "votes": 712329
+     },
+     {
+      "short": "IND",
+      "pct": 33.21,
+      "votes": 530533
+     },
+     {
+      "short": "PROMDI",
+      "pct": 13.98,
+      "votes": 223256
+     },
+     {
+      "short": "Others",
+      "pct": 7.44,
+      "votes": 206720
+     }
+    ]
+   },
+   "PHL-11": {
+    "total": 3204667,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 17.68,
+      "votes": 566581
+     },
+     {
+      "short": "IND",
+      "pct": 76.5,
+      "votes": 2451454
+     },
+     {
+      "short": "PROMDI",
+      "pct": 3.11,
+      "votes": 99649
+     },
+     {
+      "short": "Others",
+      "pct": 2.71,
+      "votes": 86983
+     }
+    ]
+   },
+   "PHL-16": {
+    "total": 4050440,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 37.44,
+      "votes": 1516464
+     },
+     {
+      "short": "IND",
+      "pct": 47.9,
+      "votes": 1940183
+     },
+     {
+      "short": "PROMDI",
+      "pct": 8.96,
+      "votes": 362955
+     },
+     {
+      "short": "Others",
+      "pct": 5.83,
+      "votes": 277244
+     }
+    ]
+   },
+   "PHL-15": {
+    "total": 4265253,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 54.81,
+      "votes": 2337847
+     },
+     {
+      "short": "IND",
+      "pct": 21.77,
+      "votes": 928445
+     },
+     {
+      "short": "PROMDI",
+      "pct": 17.79,
+      "votes": 758873
+     },
+     {
+      "short": "Others",
+      "pct": 5.45,
+      "votes": 193682
+     }
+    ]
+   },
+   "PHL-8": {
+    "total": 2497418,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 62.71,
+      "votes": 1566197
+     },
+     {
+      "short": "IND",
+      "pct": 23.4,
+      "votes": 584419
+     },
+     {
+      "short": "PROMDI",
+      "pct": 9.15,
+      "votes": 228410
+     },
+     {
+      "short": "Others",
+      "pct": 4.74,
+      "votes": 118392
+     }
+    ]
+   },
+   "PHL-3": {
+    "total": 1733398,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 59.58,
+      "votes": 1032725
+     },
+     {
+      "short": "IND",
+      "pct": 15.34,
+      "votes": 265862
+     },
+     {
+      "short": "PROMDI",
+      "pct": 20.2,
+      "votes": 350159
+     },
+     {
+      "short": "Others",
+      "pct": 4.88,
+      "votes": 84652
+     }
+    ]
+   },
+   "PHL-6": {
+    "total": 2465619,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 70.41,
+      "votes": 1736164
+     },
+     {
+      "short": "IND",
+      "pct": 11.25,
+      "votes": 277447
+     },
+     {
+      "short": "PROMDI",
+      "pct": 13.45,
+      "votes": 331574
+     },
+     {
+      "short": "Others",
+      "pct": 4.88,
+      "votes": 120434
+     }
+    ]
+   },
+   "PHL-2": {
+    "total": 2505064,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 83.46,
+      "votes": 2090787
+     },
+     {
+      "short": "IND",
+      "pct": 5.43,
+      "votes": 136106
+     },
+     {
+      "short": "PROMDI",
+      "pct": 8.11,
+      "votes": 203187
+     },
+     {
+      "short": "Others",
+      "pct": 2.99,
+      "votes": 74984
+     }
+    ]
+   },
+   "PHL-7": {
+    "total": 2021333,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 62.84,
+      "votes": 1270261
+     },
+     {
+      "short": "IND",
+      "pct": 12.8,
+      "votes": 258810
+     },
+     {
+      "short": "PROMDI",
+      "pct": 19.85,
+      "votes": 401322
+     },
+     {
+      "short": "Others",
+      "pct": 4.5,
+      "votes": 90940
+     }
+    ]
+   },
+   "PHL-5": {
+    "total": 1492334,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 65.52,
+      "votes": 977843
+     },
+     {
+      "short": "IND",
+      "pct": 19.71,
+      "votes": 294131
+     },
+     {
+      "short": "PROMDI",
+      "pct": 11.38,
+      "votes": 169895
+     },
+     {
+      "short": "Others",
+      "pct": 3.38,
+      "votes": 50465
+     }
+    ]
+   },
+   "PHL-1": {
+    "total": 1945330,
+    "results": [
+     {
+      "short": "PFP",
+      "pct": 56.84,
+      "votes": 1105812
+     },
+     {
+      "short": "IND",
+      "pct": 26.8,
+      "votes": 521333
+     },
+     {
+      "short": "PROMDI",
+      "pct": 2.01,
+      "votes": 39062
+     },
+     {
+      "short": "Others",
+      "pct": 14.35,
+      "votes": 279123
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2022_Philippine_presidential_election"
+  ],
+  "notes": "Regional figures from the article's 'Result per region' table (votes and % for Marcos, Robredo, Pacquiao, Others); the 'Absentee' row is excluded; the 17 regional totals sum to about 51.9 million, while the national total is 53.8 million, and the source does not itemise the gap (overseas/absentee votes). The regional table does not separate Isko Moreno (Aksyon, 3.59% nationally), so Moreno's regional share sits in 'Others' there; national Moreno votes are not given in the article, so only his % is shown. Regions are the 2022 administrative regions, mapped to job ids (BARMM = PHL-1 ARMM; Caraga = PHL-5 Dinagat Islands (Region XIII))."
+ },
+ "presidential_reason": ""
+}

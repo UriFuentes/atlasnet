@@ -1,0 +1,5081 @@
+{
+ "iso3": "TUR",
+ "country": "Turkey",
+ "legislative": {
+  "name": "2023 Turkish parliamentary election",
+  "date": "2023-05-14",
+  "body": "Grand National Assembly of Turkey (28th Parliament)",
+  "vote": "party-list proportional vote (D'Hondt; 87 electoral districts)",
+  "certified": "2023-05-19, Supreme Election Council (YSK)",
+  "national": [
+   {
+    "party": "Justice and Development Party",
+    "short": "AKP",
+    "pct": 35.56,
+    "votes": 19187170
+   },
+   {
+    "party": "Republican People's Party",
+    "short": "CHP",
+    "pct": 25.34,
+    "votes": 13675902
+   },
+   {
+    "party": "Nationalist Movement Party",
+    "short": "MHP",
+    "pct": 10.05,
+    "votes": 5421800
+   },
+   {
+    "party": "Good Party",
+    "short": "İYİ",
+    "pct": 9.68,
+    "votes": 5225196
+   },
+   {
+    "party": "Peoples' Equality and Democracy Party (Party of Greens and the Left Future)",
+    "short": "YSP",
+    "pct": 8.9,
+    "votes": 4800607
+   },
+   {
+    "party": "New Welfare Party",
+    "short": "YRP",
+    "pct": 2.8,
+    "votes": 1510745
+   },
+   {
+    "party": "Victory Party",
+    "short": "ZAFER",
+    "pct": 2.25,
+    "votes": 1211917
+   },
+   {
+    "party": "Workers' Party of Turkey",
+    "short": "TİP",
+    "pct": 1.77,
+    "votes": 954547
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.66,
+    "votes": 1974886
+   }
+  ],
+  "regions": {
+   "TR-75": {
+    "total": 55506,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 35.11,
+      "votes": 19489
+     },
+     {
+      "short": "CHP",
+      "pct": 29.86,
+      "votes": 16573
+     },
+     {
+      "short": "MHP",
+      "pct": 3.25,
+      "votes": 1802
+     },
+     {
+      "short": "İYİ",
+      "pct": 4.89,
+      "votes": 2716
+     },
+     {
+      "short": "YSP",
+      "pct": 21.49,
+      "votes": 11931
+     },
+     {
+      "short": "YRP",
+      "pct": 1.01,
+      "votes": 558
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.07,
+      "votes": 593
+     },
+     {
+      "short": "Others",
+      "pct": 3.32,
+      "votes": 1844
+     }
+    ]
+   },
+   "TR-08": {
+    "total": 118000,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 37.17,
+      "votes": 43865
+     },
+     {
+      "short": "CHP",
+      "pct": 29.88,
+      "votes": 35257
+     },
+     {
+      "short": "MHP",
+      "pct": 9.66,
+      "votes": 11401
+     },
+     {
+      "short": "İYİ",
+      "pct": 13.04,
+      "votes": 15386
+     },
+     {
+      "short": "YSP",
+      "pct": 1.16,
+      "votes": 1371
+     },
+     {
+      "short": "YRP",
+      "pct": 2.35,
+      "votes": 2772
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.18,
+      "votes": 1387
+     },
+     {
+      "short": "TİP",
+      "pct": 1.55,
+      "votes": 1830
+     },
+     {
+      "short": "Others",
+      "pct": 4.01,
+      "votes": 4731
+     }
+    ]
+   },
+   "TR-73": {
+    "total": 273790,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 21.45,
+      "votes": 58732
+     },
+     {
+      "short": "CHP",
+      "pct": 8.7,
+      "votes": 23826
+     },
+     {
+      "short": "MHP",
+      "pct": 2.46,
+      "votes": 6738
+     },
+     {
+      "short": "İYİ",
+      "pct": 1.16,
+      "votes": 3172
+     },
+     {
+      "short": "YSP",
+      "pct": 62.68,
+      "votes": 171602
+     },
+     {
+      "short": "YRP",
+      "pct": 0.6,
+      "votes": 1636
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.14,
+      "votes": 3117
+     },
+     {
+      "short": "Others",
+      "pct": 1.81,
+      "votes": 4967
+     }
+    ]
+   },
+   "TR-30": {
+    "total": 153416,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 20.63,
+      "votes": 31645
+     },
+     {
+      "short": "CHP",
+      "pct": 7.25,
+      "votes": 11125
+     },
+     {
+      "short": "MHP",
+      "pct": 2.99,
+      "votes": 4591
+     },
+     {
+      "short": "YSP",
+      "pct": 62.45,
+      "votes": 95810
+     },
+     {
+      "short": "YRP",
+      "pct": 1.97,
+      "votes": 3020
+     },
+     {
+      "short": "Others",
+      "pct": 4.71,
+      "votes": 7225
+     }
+    ]
+   },
+   "TR-76": {
+    "total": 105027,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 35.25,
+      "votes": 37022
+     },
+     {
+      "short": "CHP",
+      "pct": 6.58,
+      "votes": 6906
+     },
+     {
+      "short": "MHP",
+      "pct": 4.76,
+      "votes": 4998
+     },
+     {
+      "short": "İYİ",
+      "pct": 6.58,
+      "votes": 6913
+     },
+     {
+      "short": "YSP",
+      "pct": 43.55,
+      "votes": 45735
+     },
+     {
+      "short": "YRP",
+      "pct": 0.48,
+      "votes": 502
+     },
+     {
+      "short": "Others",
+      "pct": 2.81,
+      "votes": 2951
+     }
+    ]
+   },
+   "TR-04": {
+    "total": 219271,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 25.37,
+      "votes": 55633
+     },
+     {
+      "short": "CHP",
+      "pct": 11.16,
+      "votes": 24474
+     },
+     {
+      "short": "MHP",
+      "pct": 2.58,
+      "votes": 5667
+     },
+     {
+      "short": "İYİ",
+      "pct": 1.71,
+      "votes": 3747
+     },
+     {
+      "short": "YSP",
+      "pct": 54.46,
+      "votes": 119411
+     },
+     {
+      "short": "YRP",
+      "pct": 1.97,
+      "votes": 4320
+     },
+     {
+      "short": "Others",
+      "pct": 2.75,
+      "votes": 6019
+     }
+    ]
+   },
+   "TR-65": {
+    "total": 546605,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 26.15,
+      "votes": 142935
+     },
+     {
+      "short": "CHP",
+      "pct": 8.74,
+      "votes": 47763
+     },
+     {
+      "short": "MHP",
+      "pct": 5.12,
+      "votes": 27966
+     },
+     {
+      "short": "YSP",
+      "pct": 52.92,
+      "votes": 289239
+     },
+     {
+      "short": "YRP",
+      "pct": 3.14,
+      "votes": 17141
+     },
+     {
+      "short": "ZAFER",
+      "pct": 0.78,
+      "votes": 4280
+     },
+     {
+      "short": "Others",
+      "pct": 3.16,
+      "votes": 17281
+     }
+    ]
+   },
+   "TR-39": {
+    "total": 269334,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 25.27,
+      "votes": 68060
+     },
+     {
+      "short": "CHP",
+      "pct": 45.44,
+      "votes": 122375
+     },
+     {
+      "short": "MHP",
+      "pct": 4.87,
+      "votes": 13116
+     },
+     {
+      "short": "İYİ",
+      "pct": 15.22,
+      "votes": 40980
+     },
+     {
+      "short": "YSP",
+      "pct": 1.98,
+      "votes": 5327
+     },
+     {
+      "short": "YRP",
+      "pct": 0.68,
+      "votes": 1819
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.55,
+      "votes": 4169
+     },
+     {
+      "short": "TİP",
+      "pct": 1.79,
+      "votes": 4829
+     },
+     {
+      "short": "Others",
+      "pct": 3.21,
+      "votes": 8659
+     }
+    ]
+   },
+   "TR-22": {
+    "total": 291179,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 23.83,
+      "votes": 69383
+     },
+     {
+      "short": "CHP",
+      "pct": 39.38,
+      "votes": 114665
+     },
+     {
+      "short": "MHP",
+      "pct": 7.73,
+      "votes": 22515
+     },
+     {
+      "short": "İYİ",
+      "pct": 20.46,
+      "votes": 59583
+     },
+     {
+      "short": "YSP",
+      "pct": 2.05,
+      "votes": 5972
+     },
+     {
+      "short": "YRP",
+      "pct": 0.69,
+      "votes": 1995
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.49,
+      "votes": 4350
+     },
+     {
+      "short": "TİP",
+      "pct": 1.11,
+      "votes": 3227
+     },
+     {
+      "short": "Others",
+      "pct": 3.26,
+      "votes": 9489
+     }
+    ]
+   },
+   "TR-36": {
+    "total": 145892,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 25.81,
+      "votes": 37662
+     },
+     {
+      "short": "CHP",
+      "pct": 16.51,
+      "votes": 24090
+     },
+     {
+      "short": "MHP",
+      "pct": 9.74,
+      "votes": 14211
+     },
+     {
+      "short": "İYİ",
+      "pct": 14.89,
+      "votes": 21728
+     },
+     {
+      "short": "YSP",
+      "pct": 27.9,
+      "votes": 40710
+     },
+     {
+      "short": "YRP",
+      "pct": 1.95,
+      "votes": 2852
+     },
+     {
+      "short": "Others",
+      "pct": 3.18,
+      "votes": 4639
+     }
+    ]
+   },
+   "TR-47": {
+    "total": 446706,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 25.2,
+      "votes": 112572
+     },
+     {
+      "short": "CHP",
+      "pct": 7.16,
+      "votes": 31993
+     },
+     {
+      "short": "MHP",
+      "pct": 3.49,
+      "votes": 15572
+     },
+     {
+      "short": "İYİ",
+      "pct": 1.2,
+      "votes": 5362
+     },
+     {
+      "short": "YSP",
+      "pct": 54.63,
+      "votes": 244036
+     },
+     {
+      "short": "YRP",
+      "pct": 1.13,
+      "votes": 5037
+     },
+     {
+      "short": "ZAFER",
+      "pct": 0.5,
+      "votes": 2223
+     },
+     {
+      "short": "Others",
+      "pct": 6.7,
+      "votes": 29911
+     }
+    ]
+   },
+   "TR-63": {
+    "total": 987778,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 43.03,
+      "votes": 424999
+     },
+     {
+      "short": "CHP",
+      "pct": 8.05,
+      "votes": 79539
+     },
+     {
+      "short": "MHP",
+      "pct": 9.44,
+      "votes": 93267
+     },
+     {
+      "short": "İYİ",
+      "pct": 4.57,
+      "votes": 45097
+     },
+     {
+      "short": "YSP",
+      "pct": 24.85,
+      "votes": 245500
+     },
+     {
+      "short": "YRP",
+      "pct": 2.93,
+      "votes": 28949
+     },
+     {
+      "short": "Others",
+      "pct": 7.13,
+      "votes": 70427
+     }
+    ]
+   },
+   "TR-79": {
+    "total": 86886,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 39.68,
+      "votes": 34480
+     },
+     {
+      "short": "CHP",
+      "pct": 20.2,
+      "votes": 17552
+     },
+     {
+      "short": "MHP",
+      "pct": 26.76,
+      "votes": 23253
+     },
+     {
+      "short": "İYİ",
+      "pct": 5.75,
+      "votes": 4995
+     },
+     {
+      "short": "YSP",
+      "pct": 1.16,
+      "votes": 1011
+     },
+     {
+      "short": "YRP",
+      "pct": 2.34,
+      "votes": 2031
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.88,
+      "votes": 1632
+     },
+     {
+      "short": "Others",
+      "pct": 2.22,
+      "votes": 1932
+     }
+    ]
+   },
+   "TR-27": {
+    "total": 1171077,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 44.91,
+      "votes": 525985
+     },
+     {
+      "short": "CHP",
+      "pct": 20.36,
+      "votes": 238440
+     },
+     {
+      "short": "MHP",
+      "pct": 9.72,
+      "votes": 113801
+     },
+     {
+      "short": "İYİ",
+      "pct": 5.41,
+      "votes": 63401
+     },
+     {
+      "short": "YSP",
+      "pct": 9.13,
+      "votes": 106870
+     },
+     {
+      "short": "YRP",
+      "pct": 4.08,
+      "votes": 47809
+     },
+     {
+      "short": "ZAFER",
+      "pct": 3.25,
+      "votes": 38008
+     },
+     {
+      "short": "Others",
+      "pct": 3.14,
+      "votes": 36763
+     }
+    ]
+   },
+   "TR-31": {
+    "total": 894411,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 33.91,
+      "votes": 303304
+     },
+     {
+      "short": "CHP",
+      "pct": 28.39,
+      "votes": 253893
+     },
+     {
+      "short": "MHP",
+      "pct": 12.2,
+      "votes": 109142
+     },
+     {
+      "short": "İYİ",
+      "pct": 8.02,
+      "votes": 71729
+     },
+     {
+      "short": "YSP",
+      "pct": 3.25,
+      "votes": 29072
+     },
+     {
+      "short": "YRP",
+      "pct": 1.83,
+      "votes": 16387
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.32,
+      "votes": 11810
+     },
+     {
+      "short": "TİP",
+      "pct": 8.56,
+      "votes": 76580
+     },
+     {
+      "short": "Others",
+      "pct": 2.51,
+      "votes": 22494
+     }
+    ]
+   },
+   "TR-34": {
+    "total": 10423250,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 36.07,
+      "votes": 3759299
+     },
+     {
+      "short": "CHP",
+      "pct": 28.33,
+      "votes": 2953309
+     },
+     {
+      "short": "MHP",
+      "pct": 6.24,
+      "votes": 650876
+     },
+     {
+      "short": "İYİ",
+      "pct": 8.07,
+      "votes": 840853
+     },
+     {
+      "short": "YSP",
+      "pct": 8.19,
+      "votes": 853215
+     },
+     {
+      "short": "YRP",
+      "pct": 3.25,
+      "votes": 338445
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.78,
+      "votes": 289385
+     },
+     {
+      "short": "TİP",
+      "pct": 4.04,
+      "votes": 420909
+     },
+     {
+      "short": "Others",
+      "pct": 3.04,
+      "votes": 316959
+     }
+    ]
+   },
+   "TR-59": {
+    "total": 784672,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 30.73,
+      "votes": 241165
+     },
+     {
+      "short": "CHP",
+      "pct": 36.26,
+      "votes": 284485
+     },
+     {
+      "short": "MHP",
+      "pct": 6.45,
+      "votes": 50635
+     },
+     {
+      "short": "İYİ",
+      "pct": 11.17,
+      "votes": 87644
+     },
+     {
+      "short": "YSP",
+      "pct": 6.2,
+      "votes": 48679
+     },
+     {
+      "short": "YRP",
+      "pct": 1.58,
+      "votes": 12412
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.28,
+      "votes": 17873
+     },
+     {
+      "short": "TİP",
+      "pct": 1.6,
+      "votes": 12557
+     },
+     {
+      "short": "Others",
+      "pct": 3.72,
+      "votes": 29222
+     }
+    ]
+   },
+   "TR-17": {
+    "total": 404374,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 32.07,
+      "votes": 129674
+     },
+     {
+      "short": "CHP",
+      "pct": 35.25,
+      "votes": 142548
+     },
+     {
+      "short": "MHP",
+      "pct": 6.62,
+      "votes": 26775
+     },
+     {
+      "short": "İYİ",
+      "pct": 16.3,
+      "votes": 65927
+     },
+     {
+      "short": "YSP",
+      "pct": 2.19,
+      "votes": 8845
+     },
+     {
+      "short": "YRP",
+      "pct": 0.98,
+      "votes": 3965
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.99,
+      "votes": 8040
+     },
+     {
+      "short": "TİP",
+      "pct": 1.29,
+      "votes": 5224
+     },
+     {
+      "short": "Others",
+      "pct": 3.31,
+      "votes": 13376
+     }
+    ]
+   },
+   "TR-53": {
+    "total": 239155,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 53.4,
+      "votes": 127719
+     },
+     {
+      "short": "CHP",
+      "pct": 21.46,
+      "votes": 51331
+     },
+     {
+      "short": "MHP",
+      "pct": 12.98,
+      "votes": 31034
+     },
+     {
+      "short": "YSP",
+      "pct": 0.63,
+      "votes": 1495
+     },
+     {
+      "short": "YRP",
+      "pct": 5.04,
+      "votes": 12063
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.74,
+      "votes": 4152
+     },
+     {
+      "short": "TİP",
+      "pct": 0.38,
+      "votes": 919
+     },
+     {
+      "short": "Others",
+      "pct": 4.37,
+      "votes": 10442
+     }
+    ]
+   },
+   "TR-61": {
+    "total": 551477,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 47.77,
+      "votes": 263451
+     },
+     {
+      "short": "CHP",
+      "pct": 18.03,
+      "votes": 99425
+     },
+     {
+      "short": "MHP",
+      "pct": 10.84,
+      "votes": 59779
+     },
+     {
+      "short": "İYİ",
+      "pct": 12.09,
+      "votes": 66698
+     },
+     {
+      "short": "YSP",
+      "pct": 0.62,
+      "votes": 3426
+     },
+     {
+      "short": "YRP",
+      "pct": 4.49,
+      "votes": 24768
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.84,
+      "votes": 10137
+     },
+     {
+      "short": "TİP",
+      "pct": 0.34,
+      "votes": 1877
+     },
+     {
+      "short": "Others",
+      "pct": 3.97,
+      "votes": 21916
+     }
+    ]
+   },
+   "TR-28": {
+    "total": 310155,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 43.13,
+      "votes": 133761
+     },
+     {
+      "short": "CHP",
+      "pct": 20.67,
+      "votes": 64115
+     },
+     {
+      "short": "MHP",
+      "pct": 15.62,
+      "votes": 48431
+     },
+     {
+      "short": "İYİ",
+      "pct": 12.71,
+      "votes": 39428
+     },
+     {
+      "short": "YSP",
+      "pct": 0.56,
+      "votes": 1750
+     },
+     {
+      "short": "YRP",
+      "pct": 2.46,
+      "votes": 7628
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.53,
+      "votes": 4754
+     },
+     {
+      "short": "TİP",
+      "pct": 0.52,
+      "votes": 1613
+     },
+     {
+      "short": "Others",
+      "pct": 2.8,
+      "votes": 8675
+     }
+    ]
+   },
+   "TR-52": {
+    "total": 517265,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 45.25,
+      "votes": 234058
+     },
+     {
+      "short": "CHP",
+      "pct": 24.25,
+      "votes": 125438
+     },
+     {
+      "short": "MHP",
+      "pct": 12.73,
+      "votes": 65860
+     },
+     {
+      "short": "İYİ",
+      "pct": 9.78,
+      "votes": 50604
+     },
+     {
+      "short": "YSP",
+      "pct": 0.52,
+      "votes": 2706
+     },
+     {
+      "short": "YRP",
+      "pct": 2.29,
+      "votes": 11821
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.41,
+      "votes": 7309
+     },
+     {
+      "short": "TİP",
+      "pct": 0.43,
+      "votes": 2239
+     },
+     {
+      "short": "Others",
+      "pct": 3.33,
+      "votes": 17230
+     }
+    ]
+   },
+   "TR-55": {
+    "total": 921960,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 42.46,
+      "votes": 391480
+     },
+     {
+      "short": "CHP",
+      "pct": 19.76,
+      "votes": 182225
+     },
+     {
+      "short": "MHP",
+      "pct": 14.24,
+      "votes": 131298
+     },
+     {
+      "short": "İYİ",
+      "pct": 12.06,
+      "votes": 111192
+     },
+     {
+      "short": "YSP",
+      "pct": 0.6,
+      "votes": 5551
+     },
+     {
+      "short": "YRP",
+      "pct": 3.97,
+      "votes": 36610
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.15,
+      "votes": 19856
+     },
+     {
+      "short": "TİP",
+      "pct": 0.71,
+      "votes": 6506
+     },
+     {
+      "short": "Others",
+      "pct": 4.04,
+      "votes": 37242
+     }
+    ]
+   },
+   "TR-57": {
+    "total": 149787,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 42.75,
+      "votes": 64032
+     },
+     {
+      "short": "CHP",
+      "pct": 25.7,
+      "votes": 38493
+     },
+     {
+      "short": "MHP",
+      "pct": 9.15,
+      "votes": 13703
+     },
+     {
+      "short": "İYİ",
+      "pct": 9.41,
+      "votes": 14099
+     },
+     {
+      "short": "YSP",
+      "pct": 0.66,
+      "votes": 992
+     },
+     {
+      "short": "YRP",
+      "pct": 2.25,
+      "votes": 3363
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.49,
+      "votes": 2230
+     },
+     {
+      "short": "TİP",
+      "pct": 0.84,
+      "votes": 1258
+     },
+     {
+      "short": "Others",
+      "pct": 7.76,
+      "votes": 11617
+     }
+    ]
+   },
+   "TR-37": {
+    "total": 259763,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 45.49,
+      "votes": 118177
+     },
+     {
+      "short": "CHP",
+      "pct": 21.78,
+      "votes": 56570
+     },
+     {
+      "short": "MHP",
+      "pct": 15.03,
+      "votes": 39036
+     },
+     {
+      "short": "İYİ",
+      "pct": 7.62,
+      "votes": 19785
+     },
+     {
+      "short": "YSP",
+      "pct": 0.54,
+      "votes": 1407
+     },
+     {
+      "short": "YRP",
+      "pct": 4.04,
+      "votes": 10496
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.75,
+      "votes": 4542
+     },
+     {
+      "short": "Others",
+      "pct": 3.75,
+      "votes": 9750
+     }
+    ]
+   },
+   "TR-74": {
+    "total": 135932,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 36.96,
+      "votes": 50240
+     },
+     {
+      "short": "CHP",
+      "pct": 31.45,
+      "votes": 42751
+     },
+     {
+      "short": "MHP",
+      "pct": 23.49,
+      "votes": 31932
+     },
+     {
+      "short": "YSP",
+      "pct": 0.64,
+      "votes": 869
+     },
+     {
+      "short": "YRP",
+      "pct": 1.78,
+      "votes": 2413
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.45,
+      "votes": 1974
+     },
+     {
+      "short": "Others",
+      "pct": 4.23,
+      "votes": 5753
+     }
+    ]
+   },
+   "TR-67": {
+    "total": 405716,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 40.04,
+      "votes": 162434
+     },
+     {
+      "short": "CHP",
+      "pct": 32.08,
+      "votes": 130137
+     },
+     {
+      "short": "MHP",
+      "pct": 8.46,
+      "votes": 34320
+     },
+     {
+      "short": "İYİ",
+      "pct": 9.95,
+      "votes": 40371
+     },
+     {
+      "short": "YSP",
+      "pct": 0.65,
+      "votes": 2631
+     },
+     {
+      "short": "YRP",
+      "pct": 2.49,
+      "votes": 10093
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.79,
+      "votes": 7254
+     },
+     {
+      "short": "TİP",
+      "pct": 0.54,
+      "votes": 2193
+     },
+     {
+      "short": "Others",
+      "pct": 4.01,
+      "votes": 16283
+     }
+    ]
+   },
+   "TR-81": {
+    "total": 274402,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 49.58,
+      "votes": 136054
+     },
+     {
+      "short": "CHP",
+      "pct": 22.64,
+      "votes": 62129
+     },
+     {
+      "short": "MHP",
+      "pct": 16.13,
+      "votes": 44273
+     },
+     {
+      "short": "YSP",
+      "pct": 1.26,
+      "votes": 3459
+     },
+     {
+      "short": "YRP",
+      "pct": 3.83,
+      "votes": 10517
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.14,
+      "votes": 5874
+     },
+     {
+      "short": "TİP",
+      "pct": 0.52,
+      "votes": 1418
+     },
+     {
+      "short": "Others",
+      "pct": 3.89,
+      "votes": 10678
+     }
+    ]
+   },
+   "TR-54": {
+    "total": 728334,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 47.33,
+      "votes": 344743
+     },
+     {
+      "short": "CHP",
+      "pct": 16.4,
+      "votes": 119414
+     },
+     {
+      "short": "MHP",
+      "pct": 12.02,
+      "votes": 87531
+     },
+     {
+      "short": "İYİ",
+      "pct": 10.92,
+      "votes": 79512
+     },
+     {
+      "short": "YSP",
+      "pct": 1.74,
+      "votes": 12700
+     },
+     {
+      "short": "YRP",
+      "pct": 4.95,
+      "votes": 36058
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.62,
+      "votes": 19052
+     },
+     {
+      "short": "TİP",
+      "pct": 0.61,
+      "votes": 4414
+     },
+     {
+      "short": "Others",
+      "pct": 3.42,
+      "votes": 24910
+     }
+    ]
+   },
+   "TR-41": {
+    "total": 1405027,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 39.7,
+      "votes": 557756
+     },
+     {
+      "short": "CHP",
+      "pct": 23.97,
+      "votes": 336806
+     },
+     {
+      "short": "MHP",
+      "pct": 8.43,
+      "votes": 118434
+     },
+     {
+      "short": "İYİ",
+      "pct": 9.5,
+      "votes": 133510
+     },
+     {
+      "short": "YSP",
+      "pct": 5.82,
+      "votes": 81741
+     },
+     {
+      "short": "YRP",
+      "pct": 5.74,
+      "votes": 80609
+     },
+     {
+      "short": "ZAFER",
+      "pct": 3.11,
+      "votes": 43724
+     },
+     {
+      "short": "Others",
+      "pct": 3.73,
+      "votes": 52447
+     }
+    ]
+   },
+   "TR-77": {
+    "total": 180313,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 34.25,
+      "votes": 61762
+     },
+     {
+      "short": "CHP",
+      "pct": 28.74,
+      "votes": 51819
+     },
+     {
+      "short": "MHP",
+      "pct": 11.37,
+      "votes": 20500
+     },
+     {
+      "short": "İYİ",
+      "pct": 9.52,
+      "votes": 17173
+     },
+     {
+      "short": "YSP",
+      "pct": 5.77,
+      "votes": 10403
+     },
+     {
+      "short": "YRP",
+      "pct": 2.1,
+      "votes": 3795
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.28,
+      "votes": 4112
+     },
+     {
+      "short": "TİP",
+      "pct": 1.08,
+      "votes": 1951
+     },
+     {
+      "short": "Others",
+      "pct": 4.88,
+      "votes": 8798
+     }
+    ]
+   },
+   "TR-16": {
+    "total": 2178244,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 39.05,
+      "votes": 850506
+     },
+     {
+      "short": "CHP",
+      "pct": 24.38,
+      "votes": 530954
+     },
+     {
+      "short": "MHP",
+      "pct": 8.62,
+      "votes": 187777
+     },
+     {
+      "short": "İYİ",
+      "pct": 11.9,
+      "votes": 259184
+     },
+     {
+      "short": "YSP",
+      "pct": 4.47,
+      "votes": 97344
+     },
+     {
+      "short": "YRP",
+      "pct": 3.54,
+      "votes": 77121
+     },
+     {
+      "short": "ZAFER",
+      "pct": 3.63,
+      "votes": 79109
+     },
+     {
+      "short": "TİP",
+      "pct": 0.77,
+      "votes": 16722
+     },
+     {
+      "short": "Others",
+      "pct": 3.65,
+      "votes": 79527
+     }
+    ]
+   },
+   "TR-10": {
+    "total": 912028,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 34.67,
+      "votes": 316241
+     },
+     {
+      "short": "CHP",
+      "pct": 31.47,
+      "votes": 287053
+     },
+     {
+      "short": "MHP",
+      "pct": 8.2,
+      "votes": 74767
+     },
+     {
+      "short": "İYİ",
+      "pct": 14.6,
+      "votes": 133167
+     },
+     {
+      "short": "YSP",
+      "pct": 2.27,
+      "votes": 20685
+     },
+     {
+      "short": "YRP",
+      "pct": 2.07,
+      "votes": 18921
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.05,
+      "votes": 18716
+     },
+     {
+      "short": "TİP",
+      "pct": 1.27,
+      "votes": 11569
+     },
+     {
+      "short": "Others",
+      "pct": 3.39,
+      "votes": 30909
+     }
+    ]
+   },
+   "TR-35": {
+    "total": 3144052,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 25.26,
+      "votes": 794109
+     },
+     {
+      "short": "CHP",
+      "pct": 40.89,
+      "votes": 1285563
+     },
+     {
+      "short": "MHP",
+      "pct": 5.36,
+      "votes": 168664
+     },
+     {
+      "short": "İYİ",
+      "pct": 11.39,
+      "votes": 357955
+     },
+     {
+      "short": "YSP",
+      "pct": 7.54,
+      "votes": 237005
+     },
+     {
+      "short": "YRP",
+      "pct": 0.89,
+      "votes": 28048
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.33,
+      "votes": 73137
+     },
+     {
+      "short": "TİP",
+      "pct": 2.81,
+      "votes": 88271
+     },
+     {
+      "short": "Others",
+      "pct": 3.54,
+      "votes": 111300
+     }
+    ]
+   },
+   "TR-09": {
+    "total": 793908,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 28.72,
+      "votes": 227985
+     },
+     {
+      "short": "CHP",
+      "pct": 35.6,
+      "votes": 282600
+     },
+     {
+      "short": "MHP",
+      "pct": 8.65,
+      "votes": 68666
+     },
+     {
+      "short": "İYİ",
+      "pct": 12.95,
+      "votes": 102822
+     },
+     {
+      "short": "YSP",
+      "pct": 7.32,
+      "votes": 58127
+     },
+     {
+      "short": "YRP",
+      "pct": 0.75,
+      "votes": 5943
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.22,
+      "votes": 17622
+     },
+     {
+      "short": "Others",
+      "pct": 3.8,
+      "votes": 30143
+     }
+    ]
+   },
+   "TR-48": {
+    "total": 733125,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 24.51,
+      "votes": 179668
+     },
+     {
+      "short": "CHP",
+      "pct": 37.59,
+      "votes": 275572
+     },
+     {
+      "short": "MHP",
+      "pct": 6.26,
+      "votes": 45890
+     },
+     {
+      "short": "İYİ",
+      "pct": 17.04,
+      "votes": 124900
+     },
+     {
+      "short": "YSP",
+      "pct": 3.54,
+      "votes": 25981
+     },
+     {
+      "short": "YRP",
+      "pct": 0.63,
+      "votes": 4585
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.67,
+      "votes": 12251
+     },
+     {
+      "short": "TİP",
+      "pct": 5.62,
+      "votes": 41198
+     },
+     {
+      "short": "Others",
+      "pct": 3.15,
+      "votes": 23080
+     }
+    ]
+   },
+   "TR-07": {
+    "total": 1718557,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 29.07,
+      "votes": 499580
+     },
+     {
+      "short": "CHP",
+      "pct": 32.31,
+      "votes": 555281
+     },
+     {
+      "short": "MHP",
+      "pct": 10.03,
+      "votes": 172338
+     },
+     {
+      "short": "İYİ",
+      "pct": 11.31,
+      "votes": 194341
+     },
+     {
+      "short": "YSP",
+      "pct": 4.9,
+      "votes": 84269
+     },
+     {
+      "short": "YRP",
+      "pct": 1.26,
+      "votes": 21665
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.8,
+      "votes": 48115
+     },
+     {
+      "short": "TİP",
+      "pct": 4.55,
+      "votes": 78250
+     },
+     {
+      "short": "Others",
+      "pct": 3.77,
+      "votes": 64718
+     }
+    ]
+   },
+   "TR-33": {
+    "total": 1247865,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 24.96,
+      "votes": 311499
+     },
+     {
+      "short": "CHP",
+      "pct": 30.9,
+      "votes": 385539
+     },
+     {
+      "short": "MHP",
+      "pct": 12.0,
+      "votes": 149692
+     },
+     {
+      "short": "İYİ",
+      "pct": 11.84,
+      "votes": 147713
+     },
+     {
+      "short": "YSP",
+      "pct": 13.23,
+      "votes": 165078
+     },
+     {
+      "short": "YRP",
+      "pct": 0.91,
+      "votes": 11361
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.81,
+      "votes": 22540
+     },
+     {
+      "short": "TİP",
+      "pct": 2.02,
+      "votes": 25238
+     },
+     {
+      "short": "Others",
+      "pct": 2.34,
+      "votes": 29205
+     }
+    ]
+   },
+   "TR-01": {
+    "total": 1425685,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 30.86,
+      "votes": 440010
+     },
+     {
+      "short": "CHP",
+      "pct": 28.64,
+      "votes": 408253
+     },
+     {
+      "short": "MHP",
+      "pct": 11.03,
+      "votes": 157286
+     },
+     {
+      "short": "İYİ",
+      "pct": 10.75,
+      "votes": 153214
+     },
+     {
+      "short": "YSP",
+      "pct": 9.73,
+      "votes": 138737
+     },
+     {
+      "short": "YRP",
+      "pct": 1.79,
+      "votes": 25465
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.1,
+      "votes": 29953
+     },
+     {
+      "short": "TİP",
+      "pct": 2.3,
+      "votes": 32770
+     },
+     {
+      "short": "Others",
+      "pct": 2.81,
+      "votes": 39997
+     }
+    ]
+   },
+   "TR-14": {
+    "total": 218092,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 37.02,
+      "votes": 80727
+     },
+     {
+      "short": "CHP",
+      "pct": 21.88,
+      "votes": 47723
+     },
+     {
+      "short": "MHP",
+      "pct": 23.26,
+      "votes": 50726
+     },
+     {
+      "short": "İYİ",
+      "pct": 7.43,
+      "votes": 16195
+     },
+     {
+      "short": "YSP",
+      "pct": 1.12,
+      "votes": 2446
+     },
+     {
+      "short": "YRP",
+      "pct": 3.22,
+      "votes": 7026
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.9,
+      "votes": 4154
+     },
+     {
+      "short": "TİP",
+      "pct": 0.62,
+      "votes": 1358
+     },
+     {
+      "short": "Others",
+      "pct": 3.55,
+      "votes": 7737
+     }
+    ]
+   },
+   "TR-06": {
+    "total": 3974000,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 32.52,
+      "votes": 1292472
+     },
+     {
+      "short": "CHP",
+      "pct": 30.55,
+      "votes": 1214193
+     },
+     {
+      "short": "MHP",
+      "pct": 10.25,
+      "votes": 407182
+     },
+     {
+      "short": "İYİ",
+      "pct": 12.8,
+      "votes": 508605
+     },
+     {
+      "short": "YSP",
+      "pct": 3.15,
+      "votes": 125021
+     },
+     {
+      "short": "YRP",
+      "pct": 2.67,
+      "votes": 105934
+     },
+     {
+      "short": "ZAFER",
+      "pct": 3.33,
+      "votes": 132209
+     },
+     {
+      "short": "TİP",
+      "pct": 1.25,
+      "votes": 49617
+     },
+     {
+      "short": "Others",
+      "pct": 3.49,
+      "votes": 138767
+     }
+    ]
+   },
+   "TR-11": {
+    "total": 154943,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 37.32,
+      "votes": 57827
+     },
+     {
+      "short": "CHP",
+      "pct": 26.74,
+      "votes": 41425
+     },
+     {
+      "short": "MHP",
+      "pct": 10.3,
+      "votes": 15965
+     },
+     {
+      "short": "İYİ",
+      "pct": 12.17,
+      "votes": 18856
+     },
+     {
+      "short": "YSP",
+      "pct": 2.89,
+      "votes": 4473
+     },
+     {
+      "short": "YRP",
+      "pct": 3.24,
+      "votes": 5019
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.23,
+      "votes": 3453
+     },
+     {
+      "short": "TİP",
+      "pct": 0.9,
+      "votes": 1393
+     },
+     {
+      "short": "Others",
+      "pct": 4.22,
+      "votes": 6532
+     }
+    ]
+   },
+   "TR-26": {
+    "total": 635391,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 33.15,
+      "votes": 210655
+     },
+     {
+      "short": "CHP",
+      "pct": 34.06,
+      "votes": 216405
+     },
+     {
+      "short": "MHP",
+      "pct": 7.31,
+      "votes": 46453
+     },
+     {
+      "short": "İYİ",
+      "pct": 13.81,
+      "votes": 87764
+     },
+     {
+      "short": "YSP",
+      "pct": 2.23,
+      "votes": 14141
+     },
+     {
+      "short": "YRP",
+      "pct": 1.42,
+      "votes": 9049
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.96,
+      "votes": 18829
+     },
+     {
+      "short": "TİP",
+      "pct": 1.66,
+      "votes": 10550
+     },
+     {
+      "short": "Others",
+      "pct": 3.39,
+      "votes": 21545
+     }
+    ]
+   },
+   "TR-18": {
+    "total": 126431,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 42.73,
+      "votes": 54025
+     },
+     {
+      "short": "MHP",
+      "pct": 31.15,
+      "votes": 39385
+     },
+     {
+      "short": "İYİ",
+      "pct": 17.71,
+      "votes": 22392
+     },
+     {
+      "short": "YSP",
+      "pct": 0.62,
+      "votes": 789
+     },
+     {
+      "short": "YRP",
+      "pct": 3.01,
+      "votes": 3801
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.54,
+      "votes": 1947
+     },
+     {
+      "short": "TİP",
+      "pct": 0.33,
+      "votes": 420
+     },
+     {
+      "short": "Others",
+      "pct": 2.9,
+      "votes": 3672
+     }
+    ]
+   },
+   "TR-78": {
+    "total": 163577,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 37.67,
+      "votes": 61623
+     },
+     {
+      "short": "CHP",
+      "pct": 21.96,
+      "votes": 35917
+     },
+     {
+      "short": "MHP",
+      "pct": 15.95,
+      "votes": 26092
+     },
+     {
+      "short": "İYİ",
+      "pct": 9.65,
+      "votes": 15782
+     },
+     {
+      "short": "YSP",
+      "pct": 0.72,
+      "votes": 1175
+     },
+     {
+      "short": "YRP",
+      "pct": 8.2,
+      "votes": 13420
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.07,
+      "votes": 3392
+     },
+     {
+      "short": "TİP",
+      "pct": 0.41,
+      "votes": 676
+     },
+     {
+      "short": "Others",
+      "pct": 3.36,
+      "votes": 5500
+     }
+    ]
+   },
+   "TR-60": {
+    "total": 401223,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 37.67,
+      "votes": 151133
+     },
+     {
+      "short": "CHP",
+      "pct": 20.14,
+      "votes": 80814
+     },
+     {
+      "short": "MHP",
+      "pct": 22.23,
+      "votes": 89187
+     },
+     {
+      "short": "İYİ",
+      "pct": 11.12,
+      "votes": 44606
+     },
+     {
+      "short": "YSP",
+      "pct": 0.63,
+      "votes": 2538
+     },
+     {
+      "short": "YRP",
+      "pct": 2.33,
+      "votes": 9349
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.39,
+      "votes": 5572
+     },
+     {
+      "short": "TİP",
+      "pct": 0.4,
+      "votes": 1589
+     },
+     {
+      "short": "Others",
+      "pct": 4.1,
+      "votes": 16435
+     }
+    ]
+   },
+   "TR-58": {
+    "total": 417758,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 40.63,
+      "votes": 169729
+     },
+     {
+      "short": "CHP",
+      "pct": 16.37,
+      "votes": 68389
+     },
+     {
+      "short": "MHP",
+      "pct": 18.02,
+      "votes": 75299
+     },
+     {
+      "short": "İYİ",
+      "pct": 7.25,
+      "votes": 30284
+     },
+     {
+      "short": "YSP",
+      "pct": 0.75,
+      "votes": 3114
+     },
+     {
+      "short": "YRP",
+      "pct": 3.42,
+      "votes": 14273
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.78,
+      "votes": 7448
+     },
+     {
+      "short": "TİP",
+      "pct": 0.46,
+      "votes": 1921
+     },
+     {
+      "short": "Others",
+      "pct": 11.32,
+      "votes": 47301
+     }
+    ]
+   },
+   "TR-19": {
+    "total": 365809,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 40.31,
+      "votes": 147473
+     },
+     {
+      "short": "CHP",
+      "pct": 30.78,
+      "votes": 112593
+     },
+     {
+      "short": "MHP",
+      "pct": 20.16,
+      "votes": 73737
+     },
+     {
+      "short": "YSP",
+      "pct": 0.72,
+      "votes": 2646
+     },
+     {
+      "short": "YRP",
+      "pct": 3.27,
+      "votes": 11970
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.52,
+      "votes": 5554
+     },
+     {
+      "short": "TİP",
+      "pct": 0.44,
+      "votes": 1625
+     },
+     {
+      "short": "Others",
+      "pct": 2.79,
+      "votes": 10211
+     }
+    ]
+   },
+   "TR-05": {
+    "total": 238906,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 39.58,
+      "votes": 94568
+     },
+     {
+      "short": "CHP",
+      "pct": 29.61,
+      "votes": 70732
+     },
+     {
+      "short": "MHP",
+      "pct": 16.76,
+      "votes": 40037
+     },
+     {
+      "short": "İYİ",
+      "pct": 7.12,
+      "votes": 17001
+     },
+     {
+      "short": "YSP",
+      "pct": 0.66,
+      "votes": 1572
+     },
+     {
+      "short": "YRP",
+      "pct": 1.79,
+      "votes": 4273
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.5,
+      "votes": 3588
+     },
+     {
+      "short": "TİP",
+      "pct": 0.45,
+      "votes": 1078
+     },
+     {
+      "short": "Others",
+      "pct": 2.54,
+      "votes": 6057
+     }
+    ]
+   },
+   "TR-43": {
+    "total": 398826,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 46.64,
+      "votes": 186008
+     },
+     {
+      "short": "CHP",
+      "pct": 16.81,
+      "votes": 67044
+     },
+     {
+      "short": "MHP",
+      "pct": 13.02,
+      "votes": 51928
+     },
+     {
+      "short": "İYİ",
+      "pct": 10.48,
+      "votes": 41782
+     },
+     {
+      "short": "YSP",
+      "pct": 0.59,
+      "votes": 2352
+     },
+     {
+      "short": "YRP",
+      "pct": 7.04,
+      "votes": 28071
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.71,
+      "votes": 6811
+     },
+     {
+      "short": "TİP",
+      "pct": 0.34,
+      "votes": 1356
+     },
+     {
+      "short": "Others",
+      "pct": 3.38,
+      "votes": 13474
+     }
+    ]
+   },
+   "TR-42": {
+    "total": 1464575,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 47.96,
+      "votes": 702348
+     },
+     {
+      "short": "CHP",
+      "pct": 13.68,
+      "votes": 200427
+     },
+     {
+      "short": "MHP",
+      "pct": 14.31,
+      "votes": 209563
+     },
+     {
+      "short": "İYİ",
+      "pct": 8.66,
+      "votes": 126898
+     },
+     {
+      "short": "YSP",
+      "pct": 2.8,
+      "votes": 41036
+     },
+     {
+      "short": "YRP",
+      "pct": 5.07,
+      "votes": 74198
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.93,
+      "votes": 42981
+     },
+     {
+      "short": "TİP",
+      "pct": 0.41,
+      "votes": 5987
+     },
+     {
+      "short": "Others",
+      "pct": 4.17,
+      "votes": 61137
+     }
+    ]
+   },
+   "TR-70": {
+    "total": 170600,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 40.77,
+      "votes": 69558
+     },
+     {
+      "short": "CHP",
+      "pct": 19.16,
+      "votes": 32679
+     },
+     {
+      "short": "MHP",
+      "pct": 17.95,
+      "votes": 30617
+     },
+     {
+      "short": "İYİ",
+      "pct": 10.77,
+      "votes": 18378
+     },
+     {
+      "short": "YSP",
+      "pct": 0.8,
+      "votes": 1363
+     },
+     {
+      "short": "YRP",
+      "pct": 2.24,
+      "votes": 3829
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.85,
+      "votes": 3150
+     },
+     {
+      "short": "TİP",
+      "pct": 0.36,
+      "votes": 608
+     },
+     {
+      "short": "Others",
+      "pct": 6.11,
+      "votes": 10418
+     }
+    ]
+   },
+   "TR-51": {
+    "total": 229909,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 33.89,
+      "votes": 77906
+     },
+     {
+      "short": "CHP",
+      "pct": 24.14,
+      "votes": 55503
+     },
+     {
+      "short": "MHP",
+      "pct": 22.36,
+      "votes": 51413
+     },
+     {
+      "short": "İYİ",
+      "pct": 12.16,
+      "votes": 27949
+     },
+     {
+      "short": "YSP",
+      "pct": 0.77,
+      "votes": 1765
+     },
+     {
+      "short": "YRP",
+      "pct": 2.62,
+      "votes": 6019
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.46,
+      "votes": 3346
+     },
+     {
+      "short": "TİP",
+      "pct": 0.3,
+      "votes": 687
+     },
+     {
+      "short": "Others",
+      "pct": 2.31,
+      "votes": 5321
+     }
+    ]
+   },
+   "TR-38": {
+    "total": 947177,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 40.73,
+      "votes": 385798
+     },
+     {
+      "short": "CHP",
+      "pct": 17.24,
+      "votes": 163337
+     },
+     {
+      "short": "MHP",
+      "pct": 19.01,
+      "votes": 180094
+     },
+     {
+      "short": "İYİ",
+      "pct": 9.98,
+      "votes": 94482
+     },
+     {
+      "short": "YSP",
+      "pct": 1.14,
+      "votes": 10779
+     },
+     {
+      "short": "YRP",
+      "pct": 3.49,
+      "votes": 33062
+     },
+     {
+      "short": "ZAFER",
+      "pct": 3.18,
+      "votes": 30152
+     },
+     {
+      "short": "TİP",
+      "pct": 0.47,
+      "votes": 4468
+     },
+     {
+      "short": "Others",
+      "pct": 4.75,
+      "votes": 45005
+     }
+    ]
+   },
+   "TR-32": {
+    "total": 295557,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 32.7,
+      "votes": 96638
+     },
+     {
+      "short": "CHP",
+      "pct": 22.26,
+      "votes": 65788
+     },
+     {
+      "short": "MHP",
+      "pct": 20.39,
+      "votes": 60266
+     },
+     {
+      "short": "İYİ",
+      "pct": 16.33,
+      "votes": 48271
+     },
+     {
+      "short": "YSP",
+      "pct": 1.0,
+      "votes": 2956
+     },
+     {
+      "short": "YRP",
+      "pct": 1.82,
+      "votes": 5384
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.93,
+      "votes": 5694
+     },
+     {
+      "short": "TİP",
+      "pct": 0.4,
+      "votes": 1185
+     },
+     {
+      "short": "Others",
+      "pct": 3.17,
+      "votes": 9375
+     }
+    ]
+   },
+   "TR-45": {
+    "total": 1020605,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 31.79,
+      "votes": 324468
+     },
+     {
+      "short": "CHP",
+      "pct": 29.46,
+      "votes": 300648
+     },
+     {
+      "short": "MHP",
+      "pct": 14.12,
+      "votes": 144102
+     },
+     {
+      "short": "İYİ",
+      "pct": 11.06,
+      "votes": 112905
+     },
+     {
+      "short": "YSP",
+      "pct": 5.79,
+      "votes": 59090
+     },
+     {
+      "short": "YRP",
+      "pct": 1.56,
+      "votes": 15885
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.21,
+      "votes": 22537
+     },
+     {
+      "short": "Others",
+      "pct": 4.01,
+      "votes": 40970
+     }
+    ]
+   },
+   "TR-20": {
+    "total": 733394,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 33.99,
+      "votes": 249278
+     },
+     {
+      "short": "CHP",
+      "pct": 31.91,
+      "votes": 233993
+     },
+     {
+      "short": "MHP",
+      "pct": 8.46,
+      "votes": 62060
+     },
+     {
+      "short": "İYİ",
+      "pct": 14.06,
+      "votes": 103121
+     },
+     {
+      "short": "YSP",
+      "pct": 2.62,
+      "votes": 19186
+     },
+     {
+      "short": "YRP",
+      "pct": 1.36,
+      "votes": 9947
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.56,
+      "votes": 18741
+     },
+     {
+      "short": "TİP",
+      "pct": 1.07,
+      "votes": 7881
+     },
+     {
+      "short": "Others",
+      "pct": 3.98,
+      "votes": 29187
+     }
+    ]
+   },
+   "TR-15": {
+    "total": 184825,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 36.62,
+      "votes": 67690
+     },
+     {
+      "short": "CHP",
+      "pct": 31.08,
+      "votes": 57438
+     },
+     {
+      "short": "MHP",
+      "pct": 14.03,
+      "votes": 25933
+     },
+     {
+      "short": "İYİ",
+      "pct": 11.39,
+      "votes": 21049
+     },
+     {
+      "short": "YSP",
+      "pct": 0.93,
+      "votes": 1718
+     },
+     {
+      "short": "YRP",
+      "pct": 1.22,
+      "votes": 2249
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.44,
+      "votes": 2656
+     },
+     {
+      "short": "Others",
+      "pct": 3.3,
+      "votes": 6092
+     }
+    ]
+   },
+   "TR-68": {
+    "total": 257501,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 44.13,
+      "votes": 113634
+     },
+     {
+      "short": "MHP",
+      "pct": 21.01,
+      "votes": 54103
+     },
+     {
+      "short": "İYİ",
+      "pct": 24.7,
+      "votes": 63590
+     },
+     {
+      "short": "YSP",
+      "pct": 0.91,
+      "votes": 2344
+     },
+     {
+      "short": "YRP",
+      "pct": 2.58,
+      "votes": 6650
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.35,
+      "votes": 3464
+     },
+     {
+      "short": "TİP",
+      "pct": 0.34,
+      "votes": 880
+     },
+     {
+      "short": "Others",
+      "pct": 4.98,
+      "votes": 12836
+     }
+    ]
+   },
+   "TR-50": {
+    "total": 206013,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 39.47,
+      "votes": 81318
+     },
+     {
+      "short": "CHP",
+      "pct": 17.5,
+      "votes": 36062
+     },
+     {
+      "short": "MHP",
+      "pct": 20.25,
+      "votes": 41718
+     },
+     {
+      "short": "İYİ",
+      "pct": 15.75,
+      "votes": 32447
+     },
+     {
+      "short": "YSP",
+      "pct": 0.81,
+      "votes": 1659
+     },
+     {
+      "short": "YRP",
+      "pct": 2.0,
+      "votes": 4123
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.28,
+      "votes": 2627
+     },
+     {
+      "short": "TİP",
+      "pct": 0.47,
+      "votes": 967
+     },
+     {
+      "short": "Others",
+      "pct": 2.47,
+      "votes": 5092
+     }
+    ]
+   },
+   "TR-66": {
+    "total": 261821,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 43.9,
+      "votes": 114949
+     },
+     {
+      "short": "MHP",
+      "pct": 23.2,
+      "votes": 60752
+     },
+     {
+      "short": "İYİ",
+      "pct": 22.92,
+      "votes": 60001
+     },
+     {
+      "short": "YSP",
+      "pct": 0.67,
+      "votes": 1766
+     },
+     {
+      "short": "YRP",
+      "pct": 4.38,
+      "votes": 11479
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.3,
+      "votes": 3413
+     },
+     {
+      "short": "TİP",
+      "pct": 0.28,
+      "votes": 733
+     },
+     {
+      "short": "Others",
+      "pct": 3.33,
+      "votes": 8728
+     }
+    ]
+   },
+   "TR-40": {
+    "total": 153706,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 38.84,
+      "votes": 59700
+     },
+     {
+      "short": "CHP",
+      "pct": 29.2,
+      "votes": 44883
+     },
+     {
+      "short": "MHP",
+      "pct": 14.85,
+      "votes": 22830
+     },
+     {
+      "short": "İYİ",
+      "pct": 7.21,
+      "votes": 11077
+     },
+     {
+      "short": "YSP",
+      "pct": 2.73,
+      "votes": 4195
+     },
+     {
+      "short": "YRP",
+      "pct": 1.6,
+      "votes": 2458
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.93,
+      "votes": 2963
+     },
+     {
+      "short": "TİP",
+      "pct": 0.48,
+      "votes": 739
+     },
+     {
+      "short": "Others",
+      "pct": 3.16,
+      "votes": 4861
+     }
+    ]
+   },
+   "TR-64": {
+    "total": 256148,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 36.05,
+      "votes": 92329
+     },
+     {
+      "short": "CHP",
+      "pct": 29.04,
+      "votes": 74377
+     },
+     {
+      "short": "MHP",
+      "pct": 9.36,
+      "votes": 23971
+     },
+     {
+      "short": "İYİ",
+      "pct": 17.41,
+      "votes": 44606
+     },
+     {
+      "short": "YSP",
+      "pct": 1.59,
+      "votes": 4071
+     },
+     {
+      "short": "YRP",
+      "pct": 1.42,
+      "votes": 3627
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.61,
+      "votes": 4128
+     },
+     {
+      "short": "TİP",
+      "pct": 0.43,
+      "votes": 1100
+     },
+     {
+      "short": "Others",
+      "pct": 3.1,
+      "votes": 7939
+     }
+    ]
+   },
+   "TR-24": {
+    "total": 156161,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 38.67,
+      "votes": 60389
+     },
+     {
+      "short": "CHP",
+      "pct": 35.93,
+      "votes": 56111
+     },
+     {
+      "short": "MHP",
+      "pct": 19.64,
+      "votes": 30669
+     },
+     {
+      "short": "YSP",
+      "pct": 1.33,
+      "votes": 2076
+     },
+     {
+      "short": "YRP",
+      "pct": 1.45,
+      "votes": 2262
+     },
+     {
+      "short": "ZAFER",
+      "pct": 0.98,
+      "votes": 1530
+     },
+     {
+      "short": "TİP",
+      "pct": 0.33,
+      "votes": 518
+     },
+     {
+      "short": "Others",
+      "pct": 1.67,
+      "votes": 2606
+     }
+    ]
+   },
+   "TR-62": {
+    "total": 57864,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 13.23,
+      "votes": 7653
+     },
+     {
+      "short": "CHP",
+      "pct": 32.0,
+      "votes": 18518
+     },
+     {
+      "short": "MHP",
+      "pct": 5.6,
+      "votes": 3240
+     },
+     {
+      "short": "İYİ",
+      "pct": 2.26,
+      "votes": 1306
+     },
+     {
+      "short": "YSP",
+      "pct": 42.79,
+      "votes": 24762
+     },
+     {
+      "short": "YRP",
+      "pct": 0.99,
+      "votes": 571
+     },
+     {
+      "short": "Others",
+      "pct": 3.13,
+      "votes": 1814
+     }
+    ]
+   },
+   "TR-03": {
+    "total": 487407,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 44.17,
+      "votes": 215288
+     },
+     {
+      "short": "CHP",
+      "pct": 18.79,
+      "votes": 91589
+     },
+     {
+      "short": "MHP",
+      "pct": 16.06,
+      "votes": 78277
+     },
+     {
+      "short": "İYİ",
+      "pct": 12.35,
+      "votes": 60212
+     },
+     {
+      "short": "YSP",
+      "pct": 0.64,
+      "votes": 3126
+     },
+     {
+      "short": "YRP",
+      "pct": 2.94,
+      "votes": 14353
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.21,
+      "votes": 10764
+     },
+     {
+      "short": "TİP",
+      "pct": 0.31,
+      "votes": 1495
+     },
+     {
+      "short": "Others",
+      "pct": 2.52,
+      "votes": 12303
+     }
+    ]
+   },
+   "TR-71": {
+    "total": 182603,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 35.67,
+      "votes": 65135
+     },
+     {
+      "short": "CHP",
+      "pct": 26.61,
+      "votes": 48591
+     },
+     {
+      "short": "MHP",
+      "pct": 21.23,
+      "votes": 38774
+     },
+     {
+      "short": "İYİ",
+      "pct": 10.1,
+      "votes": 18449
+     },
+     {
+      "short": "YSP",
+      "pct": 0.62,
+      "votes": 1139
+     },
+     {
+      "short": "YRP",
+      "pct": 1.83,
+      "votes": 3342
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.53,
+      "votes": 2794
+     },
+     {
+      "short": "Others",
+      "pct": 2.4,
+      "votes": 4379
+     }
+    ]
+   },
+   "TR-46": {
+    "total": 648586,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 47.73,
+      "votes": 309547
+     },
+     {
+      "short": "CHP",
+      "pct": 16.3,
+      "votes": 105747
+     },
+     {
+      "short": "MHP",
+      "pct": 16.16,
+      "votes": 104826
+     },
+     {
+      "short": "İYİ",
+      "pct": 7.05,
+      "votes": 45699
+     },
+     {
+      "short": "YSP",
+      "pct": 1.45,
+      "votes": 9416
+     },
+     {
+      "short": "YRP",
+      "pct": 5.42,
+      "votes": 35125
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.71,
+      "votes": 11064
+     },
+     {
+      "short": "Others",
+      "pct": 4.19,
+      "votes": 27162
+     }
+    ]
+   },
+   "TR-49": {
+    "total": 188382,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 21.54,
+      "votes": 40585
+     },
+     {
+      "short": "MHP",
+      "pct": 16.62,
+      "votes": 31302
+     },
+     {
+      "short": "İYİ",
+      "pct": 5.57,
+      "votes": 10500
+     },
+     {
+      "short": "YSP",
+      "pct": 50.61,
+      "votes": 95332
+     },
+     {
+      "short": "YRP",
+      "pct": 2.86,
+      "votes": 5380
+     },
+     {
+      "short": "Others",
+      "pct": 2.8,
+      "votes": 5283
+     }
+    ]
+   },
+   "TR-25": {
+    "total": 443737,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 43.32,
+      "votes": 192248
+     },
+     {
+      "short": "CHP",
+      "pct": 7.04,
+      "votes": 31227
+     },
+     {
+      "short": "MHP",
+      "pct": 16.67,
+      "votes": 73952
+     },
+     {
+      "short": "İYİ",
+      "pct": 9.5,
+      "votes": 42143
+     },
+     {
+      "short": "YSP",
+      "pct": 9.9,
+      "votes": 43931
+     },
+     {
+      "short": "YRP",
+      "pct": 4.92,
+      "votes": 21822
+     },
+     {
+      "short": "ZAFER",
+      "pct": 2.36,
+      "votes": 10469
+     },
+     {
+      "short": "Others",
+      "pct": 6.3,
+      "votes": 27945
+     }
+    ]
+   },
+   "TR-44": {
+    "total": 439386,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 45.19,
+      "votes": 198557
+     },
+     {
+      "short": "CHP",
+      "pct": 21.6,
+      "votes": 94921
+     },
+     {
+      "short": "MHP",
+      "pct": 12.92,
+      "votes": 56762
+     },
+     {
+      "short": "İYİ",
+      "pct": 3.93,
+      "votes": 17277
+     },
+     {
+      "short": "YSP",
+      "pct": 3.22,
+      "votes": 14170
+     },
+     {
+      "short": "YRP",
+      "pct": 9.21,
+      "votes": 40448
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.13,
+      "votes": 4948
+     },
+     {
+      "short": "Others",
+      "pct": 2.8,
+      "votes": 12303
+     }
+    ]
+   },
+   "TR-23": {
+    "total": 368271,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 40.43,
+      "votes": 148896
+     },
+     {
+      "short": "CHP",
+      "pct": 20.74,
+      "votes": 76367
+     },
+     {
+      "short": "MHP",
+      "pct": 11.48,
+      "votes": 42286
+     },
+     {
+      "short": "İYİ",
+      "pct": 2.41,
+      "votes": 8868
+     },
+     {
+      "short": "YSP",
+      "pct": 7.14,
+      "votes": 26290
+     },
+     {
+      "short": "YRP",
+      "pct": 3.62,
+      "votes": 13325
+     },
+     {
+      "short": "ZAFER",
+      "pct": 0.56,
+      "votes": 2072
+     },
+     {
+      "short": "Others",
+      "pct": 13.62,
+      "votes": 50167
+     }
+    ]
+   },
+   "TR-13": {
+    "total": 177775,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 37.71,
+      "votes": 67037
+     },
+     {
+      "short": "MHP",
+      "pct": 3.87,
+      "votes": 6880
+     },
+     {
+      "short": "İYİ",
+      "pct": 13.01,
+      "votes": 23126
+     },
+     {
+      "short": "YSP",
+      "pct": 40.17,
+      "votes": 71418
+     },
+     {
+      "short": "YRP",
+      "pct": 2.1,
+      "votes": 3737
+     },
+     {
+      "short": "Others",
+      "pct": 3.14,
+      "votes": 5577
+     }
+    ]
+   },
+   "TR-12": {
+    "total": 149512,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 39.22,
+      "votes": 58635
+     },
+     {
+      "short": "CHP",
+      "pct": 5.82,
+      "votes": 8702
+     },
+     {
+      "short": "MHP",
+      "pct": 13.6,
+      "votes": 20341
+     },
+     {
+      "short": "İYİ",
+      "pct": 2.02,
+      "votes": 3018
+     },
+     {
+      "short": "YSP",
+      "pct": 23.95,
+      "votes": 35815
+     },
+     {
+      "short": "YRP",
+      "pct": 9.97,
+      "votes": 14903
+     },
+     {
+      "short": "Others",
+      "pct": 5.42,
+      "votes": 8098
+     }
+    ]
+   },
+   "TR-80": {
+    "total": 343313,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 33.21,
+      "votes": 114016
+     },
+     {
+      "short": "CHP",
+      "pct": 17.33,
+      "votes": 59490
+     },
+     {
+      "short": "MHP",
+      "pct": 28.48,
+      "votes": 97767
+     },
+     {
+      "short": "İYİ",
+      "pct": 12.56,
+      "votes": 43108
+     },
+     {
+      "short": "YSP",
+      "pct": 2.27,
+      "votes": 7780
+     },
+     {
+      "short": "YRP",
+      "pct": 1.95,
+      "votes": 6688
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.7,
+      "votes": 5846
+     },
+     {
+      "short": "TİP",
+      "pct": 0.37,
+      "votes": 1276
+     },
+     {
+      "short": "Others",
+      "pct": 2.14,
+      "votes": 7342
+     }
+    ]
+   },
+   "TR-02": {
+    "total": 325053,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 52.34,
+      "votes": 170133
+     },
+     {
+      "short": "CHP",
+      "pct": 18.75,
+      "votes": 60957
+     },
+     {
+      "short": "MHP",
+      "pct": 4.33,
+      "votes": 14070
+     },
+     {
+      "short": "YSP",
+      "pct": 12.03,
+      "votes": 39118
+     },
+     {
+      "short": "YRP",
+      "pct": 4.74,
+      "votes": 15406
+     },
+     {
+      "short": "ZAFER",
+      "pct": 0.63,
+      "votes": 2061
+     },
+     {
+      "short": "Others",
+      "pct": 7.17,
+      "votes": 23308
+     }
+    ]
+   },
+   "TR-21": {
+    "total": 926187,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 23.22,
+      "votes": 215076
+     },
+     {
+      "short": "CHP",
+      "pct": 8.24,
+      "votes": 76301
+     },
+     {
+      "short": "MHP",
+      "pct": 1.48,
+      "votes": 13739
+     },
+     {
+      "short": "İYİ",
+      "pct": 2.28,
+      "votes": 21112
+     },
+     {
+      "short": "YSP",
+      "pct": 60.93,
+      "votes": 564336
+     },
+     {
+      "short": "YRP",
+      "pct": 1.55,
+      "votes": 14395
+     },
+     {
+      "short": "Others",
+      "pct": 2.29,
+      "votes": 21228
+     }
+    ]
+   },
+   "TR-72": {
+    "total": 335934,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 29.22,
+      "votes": 98161
+     },
+     {
+      "short": "CHP",
+      "pct": 8.46,
+      "votes": 28417
+     },
+     {
+      "short": "MHP",
+      "pct": 1.47,
+      "votes": 4953
+     },
+     {
+      "short": "YSP",
+      "pct": 57.79,
+      "votes": 194141
+     },
+     {
+      "short": "YRP",
+      "pct": 1.07,
+      "votes": 3609
+     },
+     {
+      "short": "Others",
+      "pct": 1.98,
+      "votes": 6653
+     }
+    ]
+   },
+   "TR-56": {
+    "total": 165505,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 35.98,
+      "votes": 59553
+     },
+     {
+      "short": "CHP",
+      "pct": 7.76,
+      "votes": 12843
+     },
+     {
+      "short": "MHP",
+      "pct": 3.9,
+      "votes": 6462
+     },
+     {
+      "short": "İYİ",
+      "pct": 1.5,
+      "votes": 2482
+     },
+     {
+      "short": "YSP",
+      "pct": 46.69,
+      "votes": 77267
+     },
+     {
+      "short": "YRP",
+      "pct": 1.18,
+      "votes": 1958
+     },
+     {
+      "short": "Others",
+      "pct": 2.98,
+      "votes": 4940
+     }
+    ]
+   },
+   "TR-69": {
+    "total": 50340,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 59.96,
+      "votes": 30184
+     },
+     {
+      "short": "MHP",
+      "pct": 16.61,
+      "votes": 8363
+     },
+     {
+      "short": "İYİ",
+      "pct": 15.97,
+      "votes": 8040
+     },
+     {
+      "short": "YSP",
+      "pct": 0.75,
+      "votes": 376
+     },
+     {
+      "short": "YRP",
+      "pct": 2.94,
+      "votes": 1482
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.37,
+      "votes": 689
+     },
+     {
+      "short": "TİP",
+      "pct": 0.29,
+      "votes": 146
+     },
+     {
+      "short": "Others",
+      "pct": 2.11,
+      "votes": 1060
+     }
+    ]
+   },
+   "TR-29": {
+    "total": 80248,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 47.79,
+      "votes": 38347
+     },
+     {
+      "short": "MHP",
+      "pct": 26.44,
+      "votes": 21221
+     },
+     {
+      "short": "İYİ",
+      "pct": 18.32,
+      "votes": 14699
+     },
+     {
+      "short": "YSP",
+      "pct": 0.63,
+      "votes": 502
+     },
+     {
+      "short": "YRP",
+      "pct": 2.68,
+      "votes": 2154
+     },
+     {
+      "short": "ZAFER",
+      "pct": 1.11,
+      "votes": 892
+     },
+     {
+      "short": "TİP",
+      "pct": 0.36,
+      "votes": 287
+     },
+     {
+      "short": "Others",
+      "pct": 2.67,
+      "votes": 2146
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Turkish_parliamentary_election",
+   "https://tr.wikipedia.org/wiki/Adana%27da_2023_T%C3%BCrkiye_cumhurba%C5%9Fkanl%C4%B1%C4%9F%C4%B1_ve_genel_se%C3%A7imleri",
+   "https://sonuc.ysk.gov.tr/sorgu"
+  ],
+  "notes": "Regions = the 81 provinces. Per-province results taken from the Turkish Wikipedia articles for each province ('<province>da 2023 Türkiye cumhurbaşkanlığı ve genel seçimleri'), 'Toplam' (party total = Çevre oyu + Gümrük oyu) column. Ankara, Istanbul, Izmir and Bursa are split into several electoral districts; the province-level aggregate table is used, which equals the sum of its districts. Percentages computed from votes over the sum of party rows in each province. Party rows sum to within a few hundred votes of each page's printed valid total. Shorts: AKP = AK Parti (Justice and Development); YSP = Yeşiller ve Sol Gelecek Partisi (Party of Greens and the Left Future, ran within the Labour and Freedom Alliance); YRP = Yeniden Refah; ZAFER = Zafer Partisi; Others = all other parties and independents. National: party votes from the English Wikipedia results table; national percentages computed over the sum of all listed party and independent votes (53962770). Provincial party sums (54.41 million) exceed the national party-level table (53.96 million) by about 0.45 million; the cause was not confirmed, and overseas votes are not in any region. The YSK official site (sonuc.ysk.gov.tr) was not reachable from this environment, so values come from Wikipedia citing YSK. Certified date 2023-05-19 is taken from the election-calendar timeline on the English Wikipedia presidential-election article. No national lower-house election has been held since 2023 as of December 2026 (next scheduled May 2028)."
+ },
+ "presidential": {
+  "name": "2023 Turkish presidential election",
+  "date": "2023-05-28",
+  "round": "second round",
+  "certified": "2023-06-01, Supreme Election Council (YSK)",
+  "national": [
+   {
+    "party": "Justice and Development Party",
+    "short": "AKP",
+    "candidate": "Recep Tayyip Erdoğan",
+    "pct": 52.18,
+    "votes": 27834589
+   },
+   {
+    "party": "Republican People's Party",
+    "short": "CHP",
+    "candidate": "Kemal Kılıçdaroğlu",
+    "pct": 47.82,
+    "votes": 25504724
+   }
+  ],
+  "regions": {
+   "TR-75": {
+    "total": 53154,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 42.32,
+      "votes": 22497
+     },
+     {
+      "short": "CHP",
+      "pct": 57.68,
+      "votes": 30657
+     }
+    ]
+   },
+   "TR-08": {
+    "total": 113141,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 50.65,
+      "votes": 57308
+     },
+     {
+      "short": "CHP",
+      "pct": 49.35,
+      "votes": 55833
+     }
+    ]
+   },
+   "TR-73": {
+    "total": 253772,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 23.7,
+      "votes": 60133
+     },
+     {
+      "short": "CHP",
+      "pct": 76.3,
+      "votes": 193639
+     }
+    ]
+   },
+   "TR-30": {
+    "total": 142538,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 27.89,
+      "votes": 39754
+     },
+     {
+      "short": "CHP",
+      "pct": 72.11,
+      "votes": 102784
+     }
+    ]
+   },
+   "TR-76": {
+    "total": 94827,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 33.22,
+      "votes": 31501
+     },
+     {
+      "short": "CHP",
+      "pct": 66.78,
+      "votes": 63326
+     }
+    ]
+   },
+   "TR-04": {
+    "total": 198483,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 34.66,
+      "votes": 68790
+     },
+     {
+      "short": "CHP",
+      "pct": 65.34,
+      "votes": 129693
+     }
+    ]
+   },
+   "TR-65": {
+    "total": 501457,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 38.5,
+      "votes": 193036
+     },
+     {
+      "short": "CHP",
+      "pct": 61.5,
+      "votes": 308421
+     }
+    ]
+   },
+   "TR-39": {
+    "total": 256126,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 31.58,
+      "votes": 80875
+     },
+     {
+      "short": "CHP",
+      "pct": 68.42,
+      "votes": 175251
+     }
+    ]
+   },
+   "TR-22": {
+    "total": 277378,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 33.09,
+      "votes": 91786
+     },
+     {
+      "short": "CHP",
+      "pct": 66.91,
+      "votes": 185592
+     }
+    ]
+   },
+   "TR-36": {
+    "total": 135440,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 43.6,
+      "votes": 59057
+     },
+     {
+      "short": "CHP",
+      "pct": 56.4,
+      "votes": 76383
+     }
+    ]
+   },
+   "TR-47": {
+    "total": 420634,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 34.76,
+      "votes": 146215
+     },
+     {
+      "short": "CHP",
+      "pct": 65.24,
+      "votes": 274419
+     }
+    ]
+   },
+   "TR-63": {
+    "total": 940681,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 64.86,
+      "votes": 610116
+     },
+     {
+      "short": "CHP",
+      "pct": 35.14,
+      "votes": 330565
+     }
+    ]
+   },
+   "TR-79": {
+    "total": 81917,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 69.99,
+      "votes": 57337
+     },
+     {
+      "short": "CHP",
+      "pct": 30.01,
+      "votes": 24580
+     }
+    ]
+   },
+   "TR-27": {
+    "total": 1111712,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 62.72,
+      "votes": 697293
+     },
+     {
+      "short": "CHP",
+      "pct": 37.28,
+      "votes": 414419
+     }
+    ]
+   },
+   "TR-31": {
+    "total": 858909,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 50.14,
+      "votes": 430651
+     },
+     {
+      "short": "CHP",
+      "pct": 49.86,
+      "votes": 428258
+     }
+    ]
+   },
+   "TR-34": {
+    "total": 9889854,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 48.22,
+      "votes": 4768657
+     },
+     {
+      "short": "CHP",
+      "pct": 51.78,
+      "votes": 5121197
+     }
+    ]
+   },
+   "TR-59": {
+    "total": 743048,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 40.67,
+      "votes": 302233
+     },
+     {
+      "short": "CHP",
+      "pct": 59.33,
+      "votes": 440815
+     }
+    ]
+   },
+   "TR-17": {
+    "total": 383490,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 41.91,
+      "votes": 160736
+     },
+     {
+      "short": "CHP",
+      "pct": 58.09,
+      "votes": 222754
+     }
+    ]
+   },
+   "TR-53": {
+    "total": 228393,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 75.86,
+      "votes": 173248
+     },
+     {
+      "short": "CHP",
+      "pct": 24.14,
+      "votes": 55145
+     }
+    ]
+   },
+   "TR-61": {
+    "total": 520971,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 68.89,
+      "votes": 358915
+     },
+     {
+      "short": "CHP",
+      "pct": 31.11,
+      "votes": 162056
+     }
+    ]
+   },
+   "TR-28": {
+    "total": 294400,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 64.69,
+      "votes": 190440
+     },
+     {
+      "short": "CHP",
+      "pct": 35.31,
+      "votes": 103960
+     }
+    ]
+   },
+   "TR-52": {
+    "total": 490906,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 65.21,
+      "votes": 320120
+     },
+     {
+      "short": "CHP",
+      "pct": 34.79,
+      "votes": 170786
+     }
+    ]
+   },
+   "TR-55": {
+    "total": 872499,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 65.32,
+      "votes": 569954
+     },
+     {
+      "short": "CHP",
+      "pct": 34.68,
+      "votes": 302545
+     }
+    ]
+   },
+   "TR-57": {
+    "total": 144638,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 61.85,
+      "votes": 89454
+     },
+     {
+      "short": "CHP",
+      "pct": 38.15,
+      "votes": 55184
+     }
+    ]
+   },
+   "TR-37": {
+    "total": 247084,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 69.73,
+      "votes": 172280
+     },
+     {
+      "short": "CHP",
+      "pct": 30.27,
+      "votes": 74804
+     }
+    ]
+   },
+   "TR-74": {
+    "total": 129934,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 60.0,
+      "votes": 77963
+     },
+     {
+      "short": "CHP",
+      "pct": 40.0,
+      "votes": 51971
+     }
+    ]
+   },
+   "TR-67": {
+    "total": 386850,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 54.8,
+      "votes": 211991
+     },
+     {
+      "short": "CHP",
+      "pct": 45.2,
+      "votes": 174859
+     }
+    ]
+   },
+   "TR-81": {
+    "total": 261061,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 71.93,
+      "votes": 187783
+     },
+     {
+      "short": "CHP",
+      "pct": 28.07,
+      "votes": 73278
+     }
+    ]
+   },
+   "TR-54": {
+    "total": 685893,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 68.49,
+      "votes": 469765
+     },
+     {
+      "short": "CHP",
+      "pct": 31.51,
+      "votes": 216128
+     }
+    ]
+   },
+   "TR-41": {
+    "total": 1324159,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 57.01,
+      "votes": 754914
+     },
+     {
+      "short": "CHP",
+      "pct": 42.99,
+      "votes": 569245
+     }
+    ]
+   },
+   "TR-77": {
+    "total": 169011,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 50.42,
+      "votes": 85212
+     },
+     {
+      "short": "CHP",
+      "pct": 49.58,
+      "votes": 83799
+     }
+    ]
+   },
+   "TR-16": {
+    "total": 2046286,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 54.66,
+      "votes": 1118511
+     },
+     {
+      "short": "CHP",
+      "pct": 45.34,
+      "votes": 927775
+     }
+    ]
+   },
+   "TR-10": {
+    "total": 863524,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 47.8,
+      "votes": 412724
+     },
+     {
+      "short": "CHP",
+      "pct": 52.2,
+      "votes": 450800
+     }
+    ]
+   },
+   "TR-35": {
+    "total": 2976701,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 32.87,
+      "votes": 978326
+     },
+     {
+      "short": "CHP",
+      "pct": 67.13,
+      "votes": 1998375
+     }
+    ]
+   },
+   "TR-09": {
+    "total": 751268,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 40.16,
+      "votes": 301709
+     },
+     {
+      "short": "CHP",
+      "pct": 59.84,
+      "votes": 449559
+     }
+    ]
+   },
+   "TR-48": {
+    "total": 693755,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 33.46,
+      "votes": 232111
+     },
+     {
+      "short": "CHP",
+      "pct": 66.54,
+      "votes": 461644
+     }
+    ]
+   },
+   "TR-07": {
+    "total": 1615882,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 42.65,
+      "votes": 689175
+     },
+     {
+      "short": "CHP",
+      "pct": 57.35,
+      "votes": 926707
+     }
+    ]
+   },
+   "TR-33": {
+    "total": 1177077,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 39.73,
+      "votes": 467668
+     },
+     {
+      "short": "CHP",
+      "pct": 60.27,
+      "votes": 709409
+     }
+    ]
+   },
+   "TR-01": {
+    "total": 1351277,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 45.96,
+      "votes": 621003
+     },
+     {
+      "short": "CHP",
+      "pct": 54.04,
+      "votes": 730274
+     }
+    ]
+   },
+   "TR-14": {
+    "total": 206700,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 64.67,
+      "votes": 133671
+     },
+     {
+      "short": "CHP",
+      "pct": 35.33,
+      "votes": 73029
+     }
+    ]
+   },
+   "TR-06": {
+    "total": 3727550,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 48.77,
+      "votes": 1817800
+     },
+     {
+      "short": "CHP",
+      "pct": 51.23,
+      "votes": 1909750
+     }
+    ]
+   },
+   "TR-11": {
+    "total": 146276,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 53.47,
+      "votes": 78219
+     },
+     {
+      "short": "CHP",
+      "pct": 46.53,
+      "votes": 68057
+     }
+    ]
+   },
+   "TR-26": {
+    "total": 596658,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 44.59,
+      "votes": 266063
+     },
+     {
+      "short": "CHP",
+      "pct": 55.41,
+      "votes": 330595
+     }
+    ]
+   },
+   "TR-18": {
+    "total": 120633,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 76.76,
+      "votes": 92593
+     },
+     {
+      "short": "CHP",
+      "pct": 23.24,
+      "votes": 28040
+     }
+    ]
+   },
+   "TR-78": {
+    "total": 154605,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 63.72,
+      "votes": 98521
+     },
+     {
+      "short": "CHP",
+      "pct": 36.28,
+      "votes": 56084
+     }
+    ]
+   },
+   "TR-60": {
+    "total": 385016,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 66.3,
+      "votes": 255247
+     },
+     {
+      "short": "CHP",
+      "pct": 33.7,
+      "votes": 129769
+     }
+    ]
+   },
+   "TR-58": {
+    "total": 394218,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 73.09,
+      "votes": 288136
+     },
+     {
+      "short": "CHP",
+      "pct": 26.91,
+      "votes": 106082
+     }
+    ]
+   },
+   "TR-19": {
+    "total": 348247,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 64.78,
+      "votes": 225583
+     },
+     {
+      "short": "CHP",
+      "pct": 35.22,
+      "votes": 122664
+     }
+    ]
+   },
+   "TR-05": {
+    "total": 227239,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 59.16,
+      "votes": 134428
+     },
+     {
+      "short": "CHP",
+      "pct": 40.84,
+      "votes": 92811
+     }
+    ]
+   },
+   "TR-43": {
+    "total": 377417,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 70.59,
+      "votes": 266424
+     },
+     {
+      "short": "CHP",
+      "pct": 29.41,
+      "votes": 110993
+     }
+    ]
+   },
+   "TR-42": {
+    "total": 1381516,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 72.99,
+      "votes": 1008416
+     },
+     {
+      "short": "CHP",
+      "pct": 27.01,
+      "votes": 373100
+     }
+    ]
+   },
+   "TR-70": {
+    "total": 159850,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 65.88,
+      "votes": 105317
+     },
+     {
+      "short": "CHP",
+      "pct": 34.12,
+      "votes": 54533
+     }
+    ]
+   },
+   "TR-51": {
+    "total": 215891,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 62.05,
+      "votes": 133950
+     },
+     {
+      "short": "CHP",
+      "pct": 37.95,
+      "votes": 81941
+     }
+    ]
+   },
+   "TR-38": {
+    "total": 890797,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 67.89,
+      "votes": 604796
+     },
+     {
+      "short": "CHP",
+      "pct": 32.11,
+      "votes": 286001
+     }
+    ]
+   },
+   "TR-32": {
+    "total": 279065,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 57.67,
+      "votes": 160927
+     },
+     {
+      "short": "CHP",
+      "pct": 42.33,
+      "votes": 118138
+     }
+    ]
+   },
+   "TR-45": {
+    "total": 967048,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 50.2,
+      "votes": 485425
+     },
+     {
+      "short": "CHP",
+      "pct": 49.8,
+      "votes": 481623
+     }
+    ]
+   },
+   "TR-20": {
+    "total": 693482,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 47.01,
+      "votes": 326035
+     },
+     {
+      "short": "CHP",
+      "pct": 52.99,
+      "votes": 367447
+     }
+    ]
+   },
+   "TR-15": {
+    "total": 175452,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 55.83,
+      "votes": 97956
+     },
+     {
+      "short": "CHP",
+      "pct": 44.17,
+      "votes": 77496
+     }
+    ]
+   },
+   "TR-68": {
+    "total": 246236,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 75.38,
+      "votes": 185625
+     },
+     {
+      "short": "CHP",
+      "pct": 24.62,
+      "votes": 60611
+     }
+    ]
+   },
+   "TR-50": {
+    "total": 195177,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 66.54,
+      "votes": 129867
+     },
+     {
+      "short": "CHP",
+      "pct": 33.46,
+      "votes": 65310
+     }
+    ]
+   },
+   "TR-66": {
+    "total": 250022,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 76.36,
+      "votes": 190924
+     },
+     {
+      "short": "CHP",
+      "pct": 23.64,
+      "votes": 59098
+     }
+    ]
+   },
+   "TR-40": {
+    "total": 143865,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 57.32,
+      "votes": 82464
+     },
+     {
+      "short": "CHP",
+      "pct": 42.68,
+      "votes": 61401
+     }
+    ]
+   },
+   "TR-64": {
+    "total": 242592,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 51.02,
+      "votes": 123777
+     },
+     {
+      "short": "CHP",
+      "pct": 48.98,
+      "votes": 118815
+     }
+    ]
+   },
+   "TR-24": {
+    "total": 148655,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 62.05,
+      "votes": 92243
+     },
+     {
+      "short": "CHP",
+      "pct": 37.95,
+      "votes": 56412
+     }
+    ]
+   },
+   "TR-62": {
+    "total": 56890,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 17.19,
+      "votes": 9778
+     },
+     {
+      "short": "CHP",
+      "pct": 82.81,
+      "votes": 47112
+     }
+    ]
+   },
+   "TR-03": {
+    "total": 460588,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 67.84,
+      "votes": 312452
+     },
+     {
+      "short": "CHP",
+      "pct": 32.16,
+      "votes": 148136
+     }
+    ]
+   },
+   "TR-71": {
+    "total": 170056,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 63.71,
+      "votes": 108346
+     },
+     {
+      "short": "CHP",
+      "pct": 36.29,
+      "votes": 61710
+     }
+    ]
+   },
+   "TR-46": {
+    "total": 619052,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 75.77,
+      "votes": 469039
+     },
+     {
+      "short": "CHP",
+      "pct": 24.23,
+      "votes": 150013
+     }
+    ]
+   },
+   "TR-49": {
+    "total": 174496,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 41.67,
+      "votes": 72704
+     },
+     {
+      "short": "CHP",
+      "pct": 58.33,
+      "votes": 101792
+     }
+    ]
+   },
+   "TR-25": {
+    "total": 416690,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 73.55,
+      "votes": 306495
+     },
+     {
+      "short": "CHP",
+      "pct": 26.45,
+      "votes": 110195
+     }
+    ]
+   },
+   "TR-44": {
+    "total": 420084,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 71.96,
+      "votes": 302280
+     },
+     {
+      "short": "CHP",
+      "pct": 28.04,
+      "votes": 117804
+     }
+    ]
+   },
+   "TR-23": {
+    "total": 348512,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 70.27,
+      "votes": 244904
+     },
+     {
+      "short": "CHP",
+      "pct": 29.73,
+      "votes": 103608
+     }
+    ]
+   },
+   "TR-13": {
+    "total": 165150,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 49.79,
+      "votes": 82224
+     },
+     {
+      "short": "CHP",
+      "pct": 50.21,
+      "votes": 82926
+     }
+    ]
+   },
+   "TR-12": {
+    "total": 140615,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 68.08,
+      "votes": 95730
+     },
+     {
+      "short": "CHP",
+      "pct": 31.92,
+      "votes": 44885
+     }
+    ]
+   },
+   "TR-80": {
+    "total": 321685,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 66.2,
+      "votes": 212942
+     },
+     {
+      "short": "CHP",
+      "pct": 33.8,
+      "votes": 108743
+     }
+    ]
+   },
+   "TR-02": {
+    "total": 314473,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 68.84,
+      "votes": 216491
+     },
+     {
+      "short": "CHP",
+      "pct": 31.16,
+      "votes": 97982
+     }
+    ]
+   },
+   "TR-21": {
+    "total": 854055,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 28.34,
+      "votes": 242074
+     },
+     {
+      "short": "CHP",
+      "pct": 71.66,
+      "votes": 611981
+     }
+    ]
+   },
+   "TR-72": {
+    "total": 313676,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 31.94,
+      "votes": 100177
+     },
+     {
+      "short": "CHP",
+      "pct": 68.06,
+      "votes": 213499
+     }
+    ]
+   },
+   "TR-56": {
+    "total": 155105,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 44.56,
+      "votes": 69113
+     },
+     {
+      "short": "CHP",
+      "pct": 55.44,
+      "votes": 85992
+     }
+    ]
+   },
+   "TR-69": {
+    "total": 48186,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 82.45,
+      "votes": 39731
+     },
+     {
+      "short": "CHP",
+      "pct": 17.55,
+      "votes": 8455
+     }
+    ]
+   },
+   "TR-29": {
+    "total": 76906,
+    "results": [
+     {
+      "short": "AKP",
+      "pct": 78.54,
+      "votes": 60401
+     },
+     {
+      "short": "CHP",
+      "pct": 21.46,
+      "votes": 16505
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Turkish_presidential_election",
+   "https://tr.wikipedia.org/wiki/Adana%27da_2023_T%C3%BCrkiye_cumhurba%C5%9Fkanl%C4%B1%C4%9F%C4%B1_ve_genel_se%C3%A7imleri",
+   "https://sonuc.ysk.gov.tr/sorgu"
+  ],
+  "notes": "Second round, 28 May 2023. Regions = 81 provinces; each figure is from the second-round candidate table in the Turkish Wikipedia province article. Regional percentages computed over the two candidates' second-round votes. Overseas (Yurtdışı) and customs-gate (Gümrük) votes are not in any province, so regional sums (26.69 million AKP, 24.73 million CHP) are below the national totals (27.83 million, 25.50 million). National numbers are from the English Wikipedia presidential article's second-round table; percentages computed over the two candidates' total. Final results date 1 June 2023 is taken from the election-calendar timeline on the English Wikipedia article."
+ },
+ "presidential_reason": ""
+}

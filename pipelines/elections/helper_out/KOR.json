@@ -1,0 +1,1148 @@
+{
+ "iso3": "KOR",
+ "country": "South Korea",
+ "legislative": {
+  "name": "2024 South Korean legislative election",
+  "date": "2024-04-10",
+  "body": "National Assembly",
+  "vote": "party-list (proportional) vote",
+  "certified": "NEC official results (National Election Commission); a separate certification date is not stated in the source",
+  "national": [
+   {
+    "party": "People Power Party (with People Future Party)",
+    "short": "PPP",
+    "pct": 36.67,
+    "votes": 10395264
+   },
+   {
+    "party": "Democratic Party (Democratic Alliance of Korea)",
+    "short": "DPK",
+    "pct": 26.7,
+    "votes": 7567459
+   },
+   {
+    "party": "Rebuilding Korea Party",
+    "short": "RKP",
+    "pct": 24.25,
+    "votes": 6874278
+   },
+   {
+    "party": "Reform Party",
+    "short": "NRP",
+    "pct": 3.62,
+    "votes": 1025775
+   },
+   {
+    "party": "Liberal Unification Party",
+    "short": "LUP",
+    "pct": 2.27,
+    "votes": 642433
+   },
+   {
+    "party": "Green Party Korea–Justice Party (alliance)",
+    "short": "GJP",
+    "pct": 2.15,
+    "votes": 609313
+   },
+   {
+    "party": "New Future Party",
+    "short": "NFP",
+    "pct": 1.71,
+    "votes": 483827
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 2.63,
+    "votes": 746170
+   }
+  ],
+  "regions": {
+   "KR-42": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 43.6
+     },
+     {
+      "short": "DPK",
+      "pct": 24.9
+     },
+     {
+      "short": "RKP",
+      "pct": 20.1
+     },
+     {
+      "short": "NRP",
+      "pct": 3.1
+     },
+     {
+      "short": "LUP",
+      "pct": 2.3
+     },
+     {
+      "short": "GJP",
+      "pct": 2.0
+     },
+     {
+      "short": "NFP",
+      "pct": 1.3
+     },
+     {
+      "short": "Others",
+      "pct": 2.9
+     }
+    ]
+   },
+   "KR-41": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 33.9
+     },
+     {
+      "short": "DPK",
+      "pct": 29.1
+     },
+     {
+      "short": "RKP",
+      "pct": 24.3
+     },
+     {
+      "short": "NRP",
+      "pct": 4.1
+     },
+     {
+      "short": "LUP",
+      "pct": 2.4
+     },
+     {
+      "short": "GJP",
+      "pct": 2.2
+     },
+     {
+      "short": "NFP",
+      "pct": 1.7
+     },
+     {
+      "short": "Others",
+      "pct": 2.3
+     }
+    ]
+   },
+   "KR-44": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 39.0
+     },
+     {
+      "short": "DPK",
+      "pct": 28.3
+     },
+     {
+      "short": "RKP",
+      "pct": 21.1
+     },
+     {
+      "short": "NRP",
+      "pct": 2.9
+     },
+     {
+      "short": "LUP",
+      "pct": 2.5
+     },
+     {
+      "short": "GJP",
+      "pct": 2.0
+     },
+     {
+      "short": "NFP",
+      "pct": 1.4
+     },
+     {
+      "short": "Others",
+      "pct": 2.8
+     }
+    ]
+   },
+   "KR-28": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 34.9
+     },
+     {
+      "short": "DPK",
+      "pct": 30.0
+     },
+     {
+      "short": "RKP",
+      "pct": 22.7
+     },
+     {
+      "short": "NRP",
+      "pct": 3.3
+     },
+     {
+      "short": "LUP",
+      "pct": 2.5
+     },
+     {
+      "short": "GJP",
+      "pct": 2.3
+     },
+     {
+      "short": "NFP",
+      "pct": 1.8
+     },
+     {
+      "short": "Others",
+      "pct": 2.6
+     }
+    ]
+   },
+   "KR-45": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 8.5
+     },
+     {
+      "short": "DPK",
+      "pct": 37.6
+     },
+     {
+      "short": "RKP",
+      "pct": 45.5
+     },
+     {
+      "short": "NRP",
+      "pct": 2.0
+     },
+     {
+      "short": "LUP",
+      "pct": 1.1
+     },
+     {
+      "short": "GJP",
+      "pct": 1.5
+     },
+     {
+      "short": "NFP",
+      "pct": 1.6
+     },
+     {
+      "short": "Others",
+      "pct": 2.3
+     }
+    ]
+   },
+   "KR-46": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 6.6
+     },
+     {
+      "short": "DPK",
+      "pct": 39.9
+     },
+     {
+      "short": "RKP",
+      "pct": 44.0
+     },
+     {
+      "short": "NRP",
+      "pct": 2.0
+     },
+     {
+      "short": "LUP",
+      "pct": 0.9
+     },
+     {
+      "short": "GJP",
+      "pct": 1.4
+     },
+     {
+      "short": "NFP",
+      "pct": 2.3
+     },
+     {
+      "short": "Others",
+      "pct": 3.0
+     }
+    ]
+   },
+   "KR-48": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 46.2
+     },
+     {
+      "short": "DPK",
+      "pct": 21.5
+     },
+     {
+      "short": "RKP",
+      "pct": 20.5
+     },
+     {
+      "short": "NRP",
+      "pct": 3.0
+     },
+     {
+      "short": "LUP",
+      "pct": 2.0
+     },
+     {
+      "short": "GJP",
+      "pct": 2.2
+     },
+     {
+      "short": "NFP",
+      "pct": 1.2
+     },
+     {
+      "short": "Others",
+      "pct": 3.3
+     }
+    ]
+   },
+   "KR-26": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 45.9
+     },
+     {
+      "short": "DPK",
+      "pct": 20.8
+     },
+     {
+      "short": "RKP",
+      "pct": 22.5
+     },
+     {
+      "short": "NRP",
+      "pct": 3.2
+     },
+     {
+      "short": "LUP",
+      "pct": 2.3
+     },
+     {
+      "short": "GJP",
+      "pct": 1.6
+     },
+     {
+      "short": "NFP",
+      "pct": 1.3
+     },
+     {
+      "short": "Others",
+      "pct": 2.5
+     }
+    ]
+   },
+   "KR-31": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 41.8
+     },
+     {
+      "short": "DPK",
+      "pct": 24.2
+     },
+     {
+      "short": "RKP",
+      "pct": 22.2
+     },
+     {
+      "short": "NRP",
+      "pct": 3.2
+     },
+     {
+      "short": "LUP",
+      "pct": 1.8
+     },
+     {
+      "short": "GJP",
+      "pct": 2.0
+     },
+     {
+      "short": "NFP",
+      "pct": 1.4
+     },
+     {
+      "short": "Others",
+      "pct": 3.4
+     }
+    ]
+   },
+   "KR-47": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 60.2
+     },
+     {
+      "short": "DPK",
+      "pct": 14.7
+     },
+     {
+      "short": "RKP",
+      "pct": 11.7
+     },
+     {
+      "short": "NRP",
+      "pct": 3.2
+     },
+     {
+      "short": "LUP",
+      "pct": 3.1
+     },
+     {
+      "short": "GJP",
+      "pct": 1.9
+     },
+     {
+      "short": "NFP",
+      "pct": 1.1
+     },
+     {
+      "short": "Others",
+      "pct": 4.0
+     }
+    ]
+   },
+   "KR-49": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 31.4
+     },
+     {
+      "short": "DPK",
+      "pct": 28.3
+     },
+     {
+      "short": "RKP",
+      "pct": 27.9
+     },
+     {
+      "short": "NRP",
+      "pct": 3.0
+     },
+     {
+      "short": "LUP",
+      "pct": 1.3
+     },
+     {
+      "short": "GJP",
+      "pct": 4.1
+     },
+     {
+      "short": "NFP",
+      "pct": 1.5
+     },
+     {
+      "short": "Others",
+      "pct": 2.5
+     }
+    ]
+   },
+   "KR-11": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 36.9
+     },
+     {
+      "short": "DPK",
+      "pct": 26.2
+     },
+     {
+      "short": "RKP",
+      "pct": 22.9
+     },
+     {
+      "short": "NRP",
+      "pct": 4.4
+     },
+     {
+      "short": "LUP",
+      "pct": 2.4
+     },
+     {
+      "short": "GJP",
+      "pct": 2.7
+     },
+     {
+      "short": "NFP",
+      "pct": 2.1
+     },
+     {
+      "short": "Others",
+      "pct": 2.4
+     }
+    ]
+   },
+   "KR-30": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 35.5
+     },
+     {
+      "short": "DPK",
+      "pct": 27.7
+     },
+     {
+      "short": "RKP",
+      "pct": 24.0
+     },
+     {
+      "short": "NRP",
+      "pct": 3.8
+     },
+     {
+      "short": "LUP",
+      "pct": 2.7
+     },
+     {
+      "short": "GJP",
+      "pct": 1.9
+     },
+     {
+      "short": "NFP",
+      "pct": 2.1
+     },
+     {
+      "short": "Others",
+      "pct": 2.3
+     }
+    ]
+   },
+   "KR-50": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 29.9
+     },
+     {
+      "short": "DPK",
+      "pct": 25.1
+     },
+     {
+      "short": "RKP",
+      "pct": 30.9
+     },
+     {
+      "short": "NRP",
+      "pct": 4.7
+     },
+     {
+      "short": "LUP",
+      "pct": 1.8
+     },
+     {
+      "short": "GJP",
+      "pct": 2.1
+     },
+     {
+      "short": "NFP",
+      "pct": 3.4
+     },
+     {
+      "short": "Others",
+      "pct": 2.2
+     }
+    ]
+   },
+   "KR-43": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 39.1
+     },
+     {
+      "short": "DPK",
+      "pct": 27.5
+     },
+     {
+      "short": "RKP",
+      "pct": 21.9
+     },
+     {
+      "short": "NRP",
+      "pct": 3.1
+     },
+     {
+      "short": "LUP",
+      "pct": 2.2
+     },
+     {
+      "short": "GJP",
+      "pct": 2.1
+     },
+     {
+      "short": "NFP",
+      "pct": 1.4
+     },
+     {
+      "short": "Others",
+      "pct": 2.8
+     }
+    ]
+   },
+   "KR-29": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 5.8
+     },
+     {
+      "short": "DPK",
+      "pct": 36.3
+     },
+     {
+      "short": "RKP",
+      "pct": 47.7
+     },
+     {
+      "short": "NRP",
+      "pct": 2.3
+     },
+     {
+      "short": "LUP",
+      "pct": 0.7
+     },
+     {
+      "short": "GJP",
+      "pct": 1.5
+     },
+     {
+      "short": "NFP",
+      "pct": 2.9
+     },
+     {
+      "short": "Others",
+      "pct": 2.9
+     }
+    ]
+   },
+   "KR-27": {
+    "results": [
+     {
+      "short": "PPP",
+      "pct": 60.2
+     },
+     {
+      "short": "DPK",
+      "pct": 13.7
+     },
+     {
+      "short": "RKP",
+      "pct": 11.8
+     },
+     {
+      "short": "NRP",
+      "pct": 4.7
+     },
+     {
+      "short": "LUP",
+      "pct": 3.0
+     },
+     {
+      "short": "GJP",
+      "pct": 1.9
+     },
+     {
+      "short": "NFP",
+      "pct": 1.2
+     },
+     {
+      "short": "Others",
+      "pct": 3.5
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election",
+   "https://info.nec.go.kr"
+  ],
+  "notes": "Regional figures are party-list (proportional) percentages from the article's 'Party list vote results by city/province' table; that table gives percentages only, so region votes are omitted. National votes are from the infobox party-list figures; national % recomputed from votes as 28,344,519 valid party-list votes, which matches the infobox (PPP 36.67%, DPK 26.70%, RKP 24.25%). PPP column includes People Future Party (alliance); DPK column is the Democratic Alliance list. Green-Justice is shown as GJP, and the regional 'Other' column is mapped to Others. All 17 regions filled (province-level, with Sejong and the metropolitan cities as listed)."
+ },
+ "presidential": {
+  "name": "2025 South Korean presidential election",
+  "date": "2025-06-03",
+  "round": "single round (plurality)",
+  "certified": "2025-06-03, National Election Commission chair certification (winner takes office on certification)",
+  "national": [
+   {
+    "party": "Democratic Party",
+    "short": "DPK",
+    "candidate": "Lee Jae-myung",
+    "pct": 49.42,
+    "votes": 17287513
+   },
+   {
+    "party": "People Power Party",
+    "short": "PPP",
+    "candidate": "Kim Moon-soo",
+    "pct": 41.15,
+    "votes": 14395639
+   },
+   {
+    "party": "Reform Party",
+    "short": "NRP",
+    "candidate": "Lee Jun-seok",
+    "pct": 8.34,
+    "votes": 2917523
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 1.08,
+    "votes": 379941
+   }
+  ],
+  "regions": {
+   "KR-42": {
+    "total": 1021784,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 43.96,
+      "votes": 449161
+     },
+     {
+      "short": "PPP",
+      "pct": 47.31,
+      "votes": 483360
+     },
+     {
+      "short": "NRP",
+      "pct": 7.7,
+      "votes": 78704
+     },
+     {
+      "short": "Others",
+      "pct": 1.03,
+      "votes": 10559
+     }
+    ]
+   },
+   "KR-41": {
+    "total": 9234633,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 52.21,
+      "votes": 4821148
+     },
+     {
+      "short": "PPP",
+      "pct": 37.95,
+      "votes": 3504620
+     },
+     {
+      "short": "NRP",
+      "pct": 8.84,
+      "votes": 816435
+     },
+     {
+      "short": "Others",
+      "pct": 1.0,
+      "votes": 92430
+     }
+    ]
+   },
+   "KR-44": {
+    "total": 1386928,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 47.68,
+      "votes": 661316
+     },
+     {
+      "short": "PPP",
+      "pct": 43.27,
+      "votes": 600108
+     },
+     {
+      "short": "NRP",
+      "pct": 8.01,
+      "votes": 111092
+     },
+     {
+      "short": "Others",
+      "pct": 1.04,
+      "votes": 14412
+     }
+    ]
+   },
+   "KR-28": {
+    "total": 2020827,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 51.68,
+      "votes": 1044295
+     },
+     {
+      "short": "PPP",
+      "pct": 38.45,
+      "votes": 776952
+     },
+     {
+      "short": "NRP",
+      "pct": 8.75,
+      "votes": 176739
+     },
+     {
+      "short": "Others",
+      "pct": 1.13,
+      "votes": 22841
+     }
+    ]
+   },
+   "KR-45": {
+    "total": 1238009,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 82.65,
+      "votes": 1023272
+     },
+     {
+      "short": "PPP",
+      "pct": 10.9,
+      "votes": 134996
+     },
+     {
+      "short": "NRP",
+      "pct": 5.49,
+      "votes": 67961
+     },
+     {
+      "short": "Others",
+      "pct": 0.95,
+      "votes": 11780
+     }
+    ]
+   },
+   "KR-46": {
+    "total": 1294843,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 85.87,
+      "votes": 1111941
+     },
+     {
+      "short": "PPP",
+      "pct": 8.54,
+      "votes": 110624
+     },
+     {
+      "short": "NRP",
+      "pct": 4.7,
+      "votes": 60822
+     },
+     {
+      "short": "Others",
+      "pct": 0.88,
+      "votes": 11456
+     }
+    ]
+   },
+   "KR-48": {
+    "total": 2161642,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 39.4,
+      "votes": 851733
+     },
+     {
+      "short": "PPP",
+      "pct": 51.99,
+      "votes": 1123843
+     },
+     {
+      "short": "NRP",
+      "pct": 7.47,
+      "votes": 161579
+     },
+     {
+      "short": "Others",
+      "pct": 1.13,
+      "votes": 24487
+     }
+    ]
+   },
+   "KR-26": {
+    "total": 2230212,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 40.14,
+      "votes": 895213
+     },
+     {
+      "short": "PPP",
+      "pct": 51.4,
+      "votes": 1146238
+     },
+     {
+      "short": "NRP",
+      "pct": 7.55,
+      "votes": 168473
+     },
+     {
+      "short": "Others",
+      "pct": 0.91,
+      "votes": 20288
+     }
+    ]
+   },
+   "KR-31": {
+    "total": 742375,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 42.54,
+      "votes": 315820
+     },
+     {
+      "short": "PPP",
+      "pct": 47.57,
+      "votes": 353180
+     },
+     {
+      "short": "NRP",
+      "pct": 8.51,
+      "votes": 63177
+     },
+     {
+      "short": "Others",
+      "pct": 1.37,
+      "votes": 10198
+     }
+    ]
+   },
+   "KR-47": {
+    "total": 1734043,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 25.53,
+      "votes": 442683
+     },
+     {
+      "short": "PPP",
+      "pct": 66.87,
+      "votes": 1159594
+     },
+     {
+      "short": "NRP",
+      "pct": 6.69,
+      "votes": 116094
+     },
+     {
+      "short": "Others",
+      "pct": 0.9,
+      "votes": 15672
+     }
+    ]
+   },
+   "KR-49": {
+    "total": 417647,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 54.77,
+      "votes": 228729
+     },
+     {
+      "short": "PPP",
+      "pct": 34.79,
+      "votes": 145290
+     },
+     {
+      "short": "NRP",
+      "pct": 8.84,
+      "votes": 36909
+     },
+     {
+      "short": "Others",
+      "pct": 1.61,
+      "votes": 6719
+     }
+    ]
+   },
+   "KR-11": {
+    "total": 6589108,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 47.13,
+      "votes": 3105459
+     },
+     {
+      "short": "PPP",
+      "pct": 41.56,
+      "votes": 2738405
+     },
+     {
+      "short": "NRP",
+      "pct": 9.95,
+      "votes": 655346
+     },
+     {
+      "short": "Others",
+      "pct": 1.36,
+      "votes": 89898
+     }
+    ]
+   },
+   "KR-30": {
+    "total": 969608,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 48.51,
+      "votes": 470321
+     },
+     {
+      "short": "PPP",
+      "pct": 40.59,
+      "votes": 393549
+     },
+     {
+      "short": "NRP",
+      "pct": 9.77,
+      "votes": 94724
+     },
+     {
+      "short": "Others",
+      "pct": 1.13,
+      "votes": 11014
+     }
+    ]
+   },
+   "KR-50": {
+    "total": 252785,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 55.63,
+      "votes": 140620
+     },
+     {
+      "short": "PPP",
+      "pct": 33.22,
+      "votes": 83965
+     },
+     {
+      "short": "NRP",
+      "pct": 9.89,
+      "votes": 25004
+     },
+     {
+      "short": "Others",
+      "pct": 1.26,
+      "votes": 3196
+     }
+    ]
+   },
+   "KR-43": {
+    "total": 1057436,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 47.47,
+      "votes": 501990
+     },
+     {
+      "short": "PPP",
+      "pct": 43.22,
+      "votes": 457065
+     },
+     {
+      "short": "NRP",
+      "pct": 8.23,
+      "votes": 86984
+     },
+     {
+      "short": "Others",
+      "pct": 1.08,
+      "votes": 11397
+     }
+    ]
+   },
+   "KR-29": {
+    "total": 996424,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 84.77,
+      "votes": 844682
+     },
+     {
+      "short": "PPP",
+      "pct": 8.02,
+      "votes": 79937
+     },
+     {
+      "short": "NRP",
+      "pct": 6.23,
+      "votes": 62104
+     },
+     {
+      "short": "Others",
+      "pct": 0.97,
+      "votes": 9701
+     }
+    ]
+   },
+   "KR-27": {
+    "total": 1632312,
+    "results": [
+     {
+      "short": "DPK",
+      "pct": 23.23,
+      "votes": 379130
+     },
+     {
+      "short": "PPP",
+      "pct": 67.63,
+      "votes": 1103913
+     },
+     {
+      "short": "NRP",
+      "pct": 8.29,
+      "votes": 135376
+     },
+     {
+      "short": "Others",
+      "pct": 0.85,
+      "votes": 13893
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_South_Korean_presidential_election",
+   "https://info.nec.go.kr"
+  ],
+  "notes": "Regional figures from the article's 'By province and city' table (NEC source). Others = Kwon Yeong-guk (Democratic Labor Party, 0.98% nationally) plus Song Jin-ho (independent, 0.10%), grouped because each is under 1% nationally. Regional totals are the sum of the five candidates' votes (valid votes). Single round, no runoff."
+ },
+ "presidential_reason": ""
+}

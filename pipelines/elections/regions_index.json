@@ -1,0 +1,7957 @@
+{
+ "USA": {
+  "country": "United States",
+  "iso3": "USA",
+  "regions": [
+   {
+    "id": "US-WA",
+    "name": "Washington",
+    "also": [
+     "WA",
+     "Wash."
+    ]
+   },
+   {
+    "id": "US-ID",
+    "name": "Idaho",
+    "also": [
+     "ID"
+    ]
+   },
+   {
+    "id": "US-MT",
+    "name": "Montana",
+    "also": [
+     "MT",
+     "Mont."
+    ]
+   },
+   {
+    "id": "US-ND",
+    "name": "North Dakota",
+    "also": [
+     "N.D.",
+     "ND"
+    ]
+   },
+   {
+    "id": "US-MN",
+    "name": "Minnesota",
+    "also": [
+     "MN",
+     "Minn."
+    ]
+   },
+   {
+    "id": "US-MI",
+    "name": "Michigan",
+    "also": [
+     "MI",
+     "Mich."
+    ]
+   },
+   {
+    "id": "US-OH",
+    "name": "Ohio",
+    "also": [
+     "OH"
+    ]
+   },
+   {
+    "id": "US-PA",
+    "name": "Pennsylvania",
+    "also": [
+     "Commonwealth of Pennsylvania",
+     "PA"
+    ]
+   },
+   {
+    "id": "US-NY",
+    "name": "New York",
+    "also": [
+     "N.Y.",
+     "NY"
+    ]
+   },
+   {
+    "id": "US-VT",
+    "name": "Vermont",
+    "also": [
+     "VT"
+    ]
+   },
+   {
+    "id": "US-NH",
+    "name": "New Hampshire",
+    "also": [
+     "N.H.",
+     "NH"
+    ]
+   },
+   {
+    "id": "US-ME",
+    "name": "Maine",
+    "also": [
+     "ME"
+    ]
+   },
+   {
+    "id": "US-AZ",
+    "name": "Arizona",
+    "also": [
+     "AZ",
+     "Ariz."
+    ]
+   },
+   {
+    "id": "US-CA",
+    "name": "California",
+    "also": [
+     "CA",
+     "Calif."
+    ]
+   },
+   {
+    "id": "US-NM",
+    "name": "New Mexico",
+    "also": [
+     "N.M.",
+     "NM"
+    ]
+   },
+   {
+    "id": "US-TX",
+    "name": "Texas",
+    "also": [
+     "TX",
+     "Tex."
+    ]
+   },
+   {
+    "id": "US-AK",
+    "name": "Alaska",
+    "also": [
+     "AK"
+    ]
+   },
+   {
+    "id": "US-LA",
+    "name": "Louisiana",
+    "also": [
+     "LA"
+    ]
+   },
+   {
+    "id": "US-MS",
+    "name": "Mississippi",
+    "also": [
+     "MS",
+     "Miss."
+    ]
+   },
+   {
+    "id": "US-AL",
+    "name": "Alabama",
+    "also": [
+     "AL",
+     "Ala."
+    ]
+   },
+   {
+    "id": "US-FL",
+    "name": "Florida",
+    "also": [
+     "FL",
+     "Fla."
+    ]
+   },
+   {
+    "id": "US-GA",
+    "name": "Georgia",
+    "also": [
+     "GA",
+     "Ga."
+    ]
+   },
+   {
+    "id": "US-SC",
+    "name": "South Carolina",
+    "also": [
+     "S.C.",
+     "SC"
+    ]
+   },
+   {
+    "id": "US-NC",
+    "name": "North Carolina",
+    "also": [
+     "N.C.",
+     "NC"
+    ]
+   },
+   {
+    "id": "US-VA",
+    "name": "Virginia",
+    "also": [
+     "VA"
+    ]
+   },
+   {
+    "id": "US-DC",
+    "name": "District of Columbia",
+    "also": [
+     "D.C.",
+     "DC",
+     "Washington"
+    ]
+   },
+   {
+    "id": "US-MD",
+    "name": "Maryland",
+    "also": [
+     "MD"
+    ]
+   },
+   {
+    "id": "US-DE",
+    "name": "Delaware",
+    "also": [
+     "DE",
+     "Del."
+    ]
+   },
+   {
+    "id": "US-NJ",
+    "name": "New Jersey",
+    "also": [
+     "N.J.",
+     "NJ"
+    ]
+   },
+   {
+    "id": "US-CT",
+    "name": "Connecticut",
+    "also": [
+     "CT",
+     "Conn."
+    ]
+   },
+   {
+    "id": "US-RI",
+    "name": "Rhode Island",
+    "also": [
+     "R.I.",
+     "RI",
+     "State of Rhode Island and Providence Plantations"
+    ]
+   },
+   {
+    "id": "US-MA",
+    "name": "Massachusetts",
+    "also": [
+     "Commonwealth of Massachusetts",
+     "MA",
+     "Mass."
+    ]
+   },
+   {
+    "id": "US-OR",
+    "name": "Oregon",
+    "also": [
+     "OR",
+     "Ore."
+    ]
+   },
+   {
+    "id": "US-HI",
+    "name": "Hawaii",
+    "also": [
+     "HI"
+    ]
+   },
+   {
+    "id": "US-UT",
+    "name": "Utah",
+    "also": [
+     "UT"
+    ]
+   },
+   {
+    "id": "US-WY",
+    "name": "Wyoming",
+    "also": [
+     "WY",
+     "Wyo."
+    ]
+   },
+   {
+    "id": "US-NV",
+    "name": "Nevada",
+    "also": [
+     "NV",
+     "Nev."
+    ]
+   },
+   {
+    "id": "US-CO",
+    "name": "Colorado",
+    "also": [
+     "CO",
+     "Colo."
+    ]
+   },
+   {
+    "id": "US-SD",
+    "name": "South Dakota",
+    "also": [
+     "S.D.",
+     "SD"
+    ]
+   },
+   {
+    "id": "US-NE",
+    "name": "Nebraska",
+    "also": [
+     "NE",
+     "Nebr."
+    ]
+   },
+   {
+    "id": "US-KS",
+    "name": "Kansas",
+    "also": [
+     "KS",
+     "Kans."
+    ]
+   },
+   {
+    "id": "US-OK",
+    "name": "Oklahoma",
+    "also": [
+     "OK",
+     "Okla."
+    ]
+   },
+   {
+    "id": "US-IA",
+    "name": "Iowa",
+    "also": [
+     "IA"
+    ]
+   },
+   {
+    "id": "US-MO",
+    "name": "Missouri",
+    "also": [
+     "MO"
+    ]
+   },
+   {
+    "id": "US-WI",
+    "name": "Wisconsin",
+    "also": [
+     "WI",
+     "Wis."
+    ]
+   },
+   {
+    "id": "US-IL",
+    "name": "Illinois",
+    "also": [
+     "IL",
+     "Ill."
+    ]
+   },
+   {
+    "id": "US-KY",
+    "name": "Kentucky",
+    "also": [
+     "Commonwealth of Kentucky",
+     "KY"
+    ]
+   },
+   {
+    "id": "US-AR",
+    "name": "Arkansas",
+    "also": [
+     "AR",
+     "Ark."
+    ]
+   },
+   {
+    "id": "US-TN",
+    "name": "Tennessee",
+    "also": [
+     "TN",
+     "Tenn."
+    ]
+   },
+   {
+    "id": "US-WV",
+    "name": "West Virginia",
+    "also": [
+     "W.Va.",
+     "WV"
+    ]
+   },
+   {
+    "id": "US-IN",
+    "name": "Indiana",
+    "also": [
+     "IN",
+     "Ind."
+    ]
+   }
+  ]
+ },
+ "PRI": {
+  "country": "Puerto Rico",
+  "iso3": "PRI",
+  "regions": [
+   {
+    "id": "PR-013",
+    "name": "Arecibo",
+    "also": []
+   },
+   {
+    "id": "PR-019",
+    "name": "Barranquitas",
+    "also": []
+   },
+   {
+    "id": "PR-025",
+    "name": "Caguas",
+    "also": []
+   },
+   {
+    "id": "PR-031",
+    "name": "Carolina",
+    "also": []
+   },
+   {
+    "id": "PR-045",
+    "name": "Comerío",
+    "also": []
+   },
+   {
+    "id": "PR-054",
+    "name": "Florida",
+    "also": []
+   },
+   {
+    "id": "PR-061",
+    "name": "Guaynabo",
+    "also": []
+   },
+   {
+    "id": "PR-069",
+    "name": "Humacao",
+    "also": []
+   },
+   {
+    "id": "PR-083",
+    "name": "Las Marías",
+    "also": []
+   },
+   {
+    "id": "PR-093",
+    "name": "Maricao",
+    "also": []
+   },
+   {
+    "id": "PR-105",
+    "name": "Naranjito",
+    "also": []
+   },
+   {
+    "id": "PR-115",
+    "name": "Quebradillas",
+    "also": []
+   },
+   {
+    "id": "PR-129",
+    "name": "San Lorenzo",
+    "also": []
+   },
+   {
+    "id": "PR-135",
+    "name": "Toa Alta",
+    "also": []
+   },
+   {
+    "id": "PR-145",
+    "name": "Vega Baja",
+    "also": []
+   },
+   {
+    "id": "PR-027",
+    "name": "Camuy",
+    "also": []
+   },
+   {
+    "id": "PR-035",
+    "name": "Cayey",
+    "also": []
+   },
+   {
+    "id": "PR-041",
+    "name": "Cidra",
+    "also": []
+   },
+   {
+    "id": "PR-043",
+    "name": "Coamo",
+    "also": []
+   },
+   {
+    "id": "PR-053",
+    "name": "Fajardo",
+    "also": []
+   },
+   {
+    "id": "PR-055",
+    "name": "Guánica",
+    "also": []
+   },
+   {
+    "id": "PR-059",
+    "name": "Guayanilla",
+    "also": []
+   },
+   {
+    "id": "PR-067",
+    "name": "Hormigueros",
+    "also": []
+   },
+   {
+    "id": "PR-073",
+    "name": "Jayuya",
+    "also": []
+   },
+   {
+    "id": "PR-005",
+    "name": "Aguadilla",
+    "also": []
+   },
+   {
+    "id": "PR-079",
+    "name": "Lajas",
+    "also": []
+   },
+   {
+    "id": "PR-081",
+    "name": "Lares",
+    "also": []
+   },
+   {
+    "id": "PR-089",
+    "name": "Luquillo",
+    "also": []
+   },
+   {
+    "id": "PR-095",
+    "name": "Maunabo",
+    "also": []
+   },
+   {
+    "id": "PR-101",
+    "name": "Morovis",
+    "also": []
+   },
+   {
+    "id": "PR-103",
+    "name": "Naguabo",
+    "also": []
+   },
+   {
+    "id": "PR-109",
+    "name": "Patillas",
+    "also": []
+   },
+   {
+    "id": "PR-117",
+    "name": "Rincón",
+    "also": []
+   },
+   {
+    "id": "PR-119",
+    "name": "Río Grande",
+    "also": []
+   },
+   {
+    "id": "PR-125",
+    "name": "San Germán",
+    "also": []
+   },
+   {
+    "id": "PR-131",
+    "name": "San Sebastián",
+    "also": []
+   },
+   {
+    "id": "PR-137",
+    "name": "Toa Baja",
+    "also": []
+   },
+   {
+    "id": "PR-143",
+    "name": "Vega Alta",
+    "also": []
+   },
+   {
+    "id": "PR-075",
+    "name": "Juana Díaz",
+    "also": []
+   },
+   {
+    "id": "PR-147",
+    "name": "Vieques",
+    "also": []
+   },
+   {
+    "id": "PR-151",
+    "name": "Yabucoa",
+    "also": []
+   },
+   {
+    "id": "PR-153",
+    "name": "Yauco",
+    "also": []
+   },
+   {
+    "id": "PR-149",
+    "name": "Villalba",
+    "also": []
+   },
+   {
+    "id": "PR-017",
+    "name": "Barceloneta",
+    "also": []
+   },
+   {
+    "id": "PR-021",
+    "name": "Bayamón",
+    "also": []
+   },
+   {
+    "id": "PR-029",
+    "name": "Canóvanas",
+    "also": []
+   },
+   {
+    "id": "PR-039",
+    "name": "Ciales",
+    "also": []
+   },
+   {
+    "id": "PR-051",
+    "name": "Dorado",
+    "also": []
+   },
+   {
+    "id": "PR-063",
+    "name": "Gurabo",
+    "also": []
+   },
+   {
+    "id": "PR-077",
+    "name": "Juncos",
+    "also": []
+   },
+   {
+    "id": "PR-085",
+    "name": "Las Piedras",
+    "also": []
+   },
+   {
+    "id": "PR-099",
+    "name": "Moca",
+    "also": []
+   },
+   {
+    "id": "PR-111",
+    "name": "Peñuelas",
+    "also": []
+   },
+   {
+    "id": "PR-123",
+    "name": "Salinas",
+    "also": []
+   },
+   {
+    "id": "PR-139",
+    "name": "Trujillo Alto",
+    "also": []
+   },
+   {
+    "id": "PR-001",
+    "name": "Adjuntas",
+    "also": []
+   },
+   {
+    "id": "PR-007",
+    "name": "Aguas Buenas",
+    "also": []
+   },
+   {
+    "id": "PR-011",
+    "name": "Añasco",
+    "also": []
+   },
+   {
+    "id": "PR-023",
+    "name": "Cabo Rojo",
+    "also": []
+   },
+   {
+    "id": "PR-033",
+    "name": "Cataño",
+    "also": []
+   },
+   {
+    "id": "PR-037",
+    "name": "Ceiba",
+    "also": []
+   },
+   {
+    "id": "PR-047",
+    "name": "Corozal",
+    "also": []
+   },
+   {
+    "id": "PR-049",
+    "name": "Culebra",
+    "also": []
+   },
+   {
+    "id": "PR-057",
+    "name": "Guayama",
+    "also": []
+   },
+   {
+    "id": "PR-065",
+    "name": "Hatillo",
+    "also": []
+   },
+   {
+    "id": "PR-087",
+    "name": "Loíza",
+    "also": []
+   },
+   {
+    "id": "PR-091",
+    "name": "Manatí",
+    "also": []
+   },
+   {
+    "id": "PR-097",
+    "name": "Mayagüez",
+    "also": []
+   },
+   {
+    "id": "PR-107",
+    "name": "Orocovis",
+    "also": []
+   },
+   {
+    "id": "PR-113",
+    "name": "Ponce",
+    "also": []
+   },
+   {
+    "id": "PR-121",
+    "name": "Sabana Grande",
+    "also": []
+   },
+   {
+    "id": "PR-127",
+    "name": "San Juan",
+    "also": []
+   },
+   {
+    "id": "PR-133",
+    "name": "Santa Isabel",
+    "also": []
+   },
+   {
+    "id": "PR-141",
+    "name": "Utuado",
+    "also": []
+   },
+   {
+    "id": "PR-071",
+    "name": "Isabela",
+    "also": []
+   },
+   {
+    "id": "PR-003",
+    "name": "Aguada",
+    "also": []
+   },
+   {
+    "id": "PR-009",
+    "name": "Aibonito",
+    "also": []
+   },
+   {
+    "id": "PR-015",
+    "name": "Arroyo",
+    "also": []
+   }
+  ]
+ },
+ "CAN": {
+  "country": "Canada",
+  "iso3": "CAN",
+  "regions": [
+   {
+    "id": "CA-BC",
+    "name": "British Columbia",
+    "also": [
+     "Colombie britannique",
+     "New Caledonia"
+    ]
+   },
+   {
+    "id": "CA-AB",
+    "name": "Alberta",
+    "also": []
+   },
+   {
+    "id": "CA-SK",
+    "name": "Saskatchewan",
+    "also": []
+   },
+   {
+    "id": "CA-MB",
+    "name": "Manitoba",
+    "also": []
+   },
+   {
+    "id": "CA-ON",
+    "name": "Ontario",
+    "also": [
+     "Upper Canada"
+    ]
+   },
+   {
+    "id": "CA-QC",
+    "name": "Québec",
+    "also": [
+     "Lower Canada",
+     "Quebec"
+    ]
+   },
+   {
+    "id": "CA-NB",
+    "name": "New Brunswick",
+    "also": [
+     "Acadia",
+     "Nouveau-Brunswick"
+    ]
+   },
+   {
+    "id": "CA-YT",
+    "name": "Yukon",
+    "also": [
+     "Territoire du Yukon",
+     "Yukon Territory",
+     "Yuk¢n"
+    ]
+   },
+   {
+    "id": "CA-NU",
+    "name": "Nunavut",
+    "also": []
+   },
+   {
+    "id": "CA-NL",
+    "name": "Newfoundland and Labrador",
+    "also": [
+     "Newfoundland",
+     "Terre-Neuve",
+     "Terre-Neuve-et-Labrador"
+    ]
+   },
+   {
+    "id": "CA-NS",
+    "name": "Nova Scotia",
+    "also": [
+     "Acadia",
+     "Nouvelle-Écosse"
+    ]
+   },
+   {
+    "id": "CA-NT",
+    "name": "Northwest Territories",
+    "also": [
+     "Territoires du Nord-Ouest"
+    ]
+   },
+   {
+    "id": "CA-PE",
+    "name": "Prince Edward Island",
+    "also": [
+     "Île de Saint-Jean",
+     "Île du Prince-Édouard"
+    ]
+   }
+  ]
+ },
+ "MEX": {
+  "country": "Mexico",
+  "iso3": "MEX",
+  "regions": [
+   {
+    "id": "MX-SON",
+    "name": "Sonora",
+    "also": [
+     "Estado de Sonora"
+    ]
+   },
+   {
+    "id": "MX-BCN",
+    "name": "Baja California",
+    "also": [
+     "Estado de Baja California"
+    ]
+   },
+   {
+    "id": "MX-CHH",
+    "name": "Chihuahua",
+    "also": [
+     "Estado de Chihuahua"
+    ]
+   },
+   {
+    "id": "MX-COA",
+    "name": "Coahuila",
+    "also": [
+     "Estado de Coahuila de Zaragoza"
+    ]
+   },
+   {
+    "id": "MX-TAM",
+    "name": "Tamaulipas",
+    "also": [
+     "Estado de Tamaulipas"
+    ]
+   },
+   {
+    "id": "MX-NLE",
+    "name": "Nuevo León",
+    "also": [
+     "Estado de Nuevo Leon"
+    ]
+   },
+   {
+    "id": "MX-ROO",
+    "name": "Quintana Roo",
+    "also": [
+     "Estado de Quintana Roo"
+    ]
+   },
+   {
+    "id": "MX-CAM",
+    "name": "Campeche",
+    "also": [
+     "Estado de Campeche"
+    ]
+   },
+   {
+    "id": "MX-TAB",
+    "name": "Tabasco",
+    "also": [
+     "Estado de Tabasco"
+    ]
+   },
+   {
+    "id": "MX-CHP",
+    "name": "Chiapas",
+    "also": [
+     "Estado de Chiapas"
+    ]
+   },
+   {
+    "id": "MX-COL",
+    "name": "Colima",
+    "also": [
+     "Estado de Colima"
+    ]
+   },
+   {
+    "id": "MX-NAY",
+    "name": "Nayarit",
+    "also": [
+     "Estado de Nayarit"
+    ]
+   },
+   {
+    "id": "MX-BCS",
+    "name": "Baja California Sur",
+    "also": [
+     "Estado de Baja California Sur"
+    ]
+   },
+   {
+    "id": "MX-SIN",
+    "name": "Sinaloa",
+    "also": [
+     "Estado de Sinaloa"
+    ]
+   },
+   {
+    "id": "MX-YUC",
+    "name": "Yucatán",
+    "also": [
+     "Estado de Yucatan"
+    ]
+   },
+   {
+    "id": "MX-VER",
+    "name": "Veracruz",
+    "also": [
+     "Estado de Veracruz-Llave"
+    ]
+   },
+   {
+    "id": "MX-JAL",
+    "name": "Jalisco",
+    "also": [
+     "Estado de Jalisco"
+    ]
+   },
+   {
+    "id": "MX-MIC",
+    "name": "Michoacán",
+    "also": [
+     "Estado de Michoacan de Ocampo"
+    ]
+   },
+   {
+    "id": "MX-GRO",
+    "name": "Guerrero",
+    "also": [
+     "Estado de Guerrero"
+    ]
+   },
+   {
+    "id": "MX-OAX",
+    "name": "Oaxaca",
+    "also": [
+     "Estado de Oaxaca"
+    ]
+   },
+   {
+    "id": "MX-X01~",
+    "name": null,
+    "also": []
+   },
+   {
+    "id": "MX-MEX",
+    "name": "México",
+    "also": [
+     "Estado de Mexico",
+     "State of Mexico"
+    ]
+   },
+   {
+    "id": "MX-PUE",
+    "name": "Puebla",
+    "also": [
+     "Estado de Puebla"
+    ]
+   },
+   {
+    "id": "MX-MOR",
+    "name": "Morelos",
+    "also": [
+     "Estado de Morelos"
+    ]
+   },
+   {
+    "id": "MX-QUE",
+    "name": "Querétaro",
+    "also": [
+     "Estado de Queretaro de Arteaga"
+    ]
+   },
+   {
+    "id": "MX-HID",
+    "name": "Hidalgo",
+    "also": [
+     "Estado de Hidalgo"
+    ]
+   },
+   {
+    "id": "MX-GUA",
+    "name": "Guanajuato",
+    "also": [
+     "Estado de Guanajuato"
+    ]
+   },
+   {
+    "id": "MX-SLP",
+    "name": "San Luis Potosí",
+    "also": [
+     "Estado de San Luis Potosi"
+    ]
+   },
+   {
+    "id": "MX-ZAC",
+    "name": "Zacatecas",
+    "also": [
+     "Estado de Zacatecas"
+    ]
+   },
+   {
+    "id": "MX-AGU",
+    "name": "Aguascalientes",
+    "also": [
+     "Estado de Aguascalientes"
+    ]
+   },
+   {
+    "id": "MX-DUR",
+    "name": "Durango",
+    "also": [
+     "Estado de Durango"
+    ]
+   },
+   {
+    "id": "MX-TLA",
+    "name": "Tlaxcala",
+    "also": [
+     "Estado de Tlaxcala"
+    ]
+   },
+   {
+    "id": "MX-DIF",
+    "name": "Distrito Federal",
+    "also": [
+     "Mexico"
+    ]
+   }
+  ]
+ },
+ "BRA": {
+  "country": "Brazil",
+  "iso3": "BRA",
+  "regions": [
+   {
+    "id": "BR-RS",
+    "name": "Rio Grande do Sul",
+    "also": [
+     "Estado do Rio Grande do Sul"
+    ]
+   },
+   {
+    "id": "BR-RR",
+    "name": "Roraima",
+    "also": [
+     "Estado de Roraima",
+     "Rio Branco"
+    ]
+   },
+   {
+    "id": "BR-PA",
+    "name": "Pará",
+    "also": [
+     "Estado do Para"
+    ]
+   },
+   {
+    "id": "BR-AC",
+    "name": "Acre",
+    "also": [
+     "Estado do Acre"
+    ]
+   },
+   {
+    "id": "BR-AP",
+    "name": "Amapá",
+    "also": [
+     "Estado do Amapa"
+    ]
+   },
+   {
+    "id": "BR-MS",
+    "name": "Mato Grosso do Sul",
+    "also": [
+     "Estado de Mato Grosso do Sul"
+    ]
+   },
+   {
+    "id": "BR-PR",
+    "name": "Paraná",
+    "also": [
+     "Estado do Parana"
+    ]
+   },
+   {
+    "id": "BR-SC",
+    "name": "Santa Catarina",
+    "also": [
+     "Estado de Santa Catarina",
+     "Santa Catharina"
+    ]
+   },
+   {
+    "id": "BR-AM",
+    "name": "Amazonas",
+    "also": [
+     "Amazone",
+     "Estado do Amazonas"
+    ]
+   },
+   {
+    "id": "BR-RO",
+    "name": "Rondônia",
+    "also": [
+     "Estado de Rondonia",
+     "Guaporé"
+    ]
+   },
+   {
+    "id": "BR-MT",
+    "name": "Mato Grosso",
+    "also": [
+     "Estado de Mato Grosso",
+     "Matto Grosso"
+    ]
+   },
+   {
+    "id": "BR-MA",
+    "name": "Maranhão",
+    "also": [
+     "Estado do Maranhao",
+     "São Luíz de Maranhão"
+    ]
+   },
+   {
+    "id": "BR-PI",
+    "name": "Piauí",
+    "also": [
+     "Estado do Piaui",
+     "Piauhy"
+    ]
+   },
+   {
+    "id": "BR-CE",
+    "name": "Ceará",
+    "also": [
+     "Estado do Ceara"
+    ]
+   },
+   {
+    "id": "BR-RN",
+    "name": "Rio Grande do Norte",
+    "also": [
+     "Estado do Rio Grande do Norte"
+    ]
+   },
+   {
+    "id": "BR-PB",
+    "name": "Paraíba",
+    "also": [
+     "Estado da Paraiba",
+     "Parahyba"
+    ]
+   },
+   {
+    "id": "BR-PE",
+    "name": "Pernambuco",
+    "also": [
+     "Estado de Pernambuco",
+     "Pernambouc"
+    ]
+   },
+   {
+    "id": "BR-AL",
+    "name": "Alagoas",
+    "also": [
+     "Estado de Alagoas"
+    ]
+   },
+   {
+    "id": "BR-SE",
+    "name": "Sergipe",
+    "also": [
+     "Estado de Sergipe"
+    ]
+   },
+   {
+    "id": "BR-BA",
+    "name": "Bahia",
+    "also": [
+     "Ba¡a",
+     "Estado da Bahia"
+    ]
+   },
+   {
+    "id": "BR-ES",
+    "name": "Espírito Santo",
+    "also": [
+     "Espiritu Santo",
+     "Estado do Espirito Santo"
+    ]
+   },
+   {
+    "id": "BR-RJ",
+    "name": "Rio de Janeiro",
+    "also": [
+     "Estado do Rio de Janeiro"
+    ]
+   },
+   {
+    "id": "BR-SP",
+    "name": "São Paulo",
+    "also": [
+     "Estado de Sao Paulo"
+    ]
+   },
+   {
+    "id": "BR-GO",
+    "name": "Goiás",
+    "also": [
+     "Estado de Goias",
+     "Goiáz",
+     "Goyáz"
+    ]
+   },
+   {
+    "id": "BR-DF",
+    "name": "Distrito Federal",
+    "also": [
+     "Federal"
+    ]
+   },
+   {
+    "id": "BR-MG",
+    "name": "Minas Gerais",
+    "also": [
+     "Estado de Minas Gerais",
+     "Minas",
+     "Minas Geraes"
+    ]
+   },
+   {
+    "id": "BR-TO",
+    "name": "Tocantins",
+    "also": [
+     "Estado de Tocantins"
+    ]
+   }
+  ]
+ },
+ "ARG": {
+  "country": "Argentina",
+  "iso3": "ARG",
+  "regions": [
+   {
+    "id": "AR-E",
+    "name": "Entre Ríos",
+    "also": [
+     "Entre-Rios",
+     "Provincia de Entre Rios"
+    ]
+   },
+   {
+    "id": "AR-A",
+    "name": "Salta",
+    "also": [
+     "Provincia de Salta"
+    ]
+   },
+   {
+    "id": "AR-Y",
+    "name": "Jujuy",
+    "also": [
+     "Provincia de Jujuy"
+    ]
+   },
+   {
+    "id": "AR-P",
+    "name": "Formosa",
+    "also": [
+     "Provincia de Formosa"
+    ]
+   },
+   {
+    "id": "AR-N",
+    "name": "Misiones",
+    "also": [
+     "Missões",
+     "Provincia de Misiones"
+    ]
+   },
+   {
+    "id": "AR-H",
+    "name": "Chaco",
+    "also": [
+     "El Chaco",
+     "Presidente Juan Per¢n",
+     "Provincia del Chaco"
+    ]
+   },
+   {
+    "id": "AR-W",
+    "name": "Corrientes",
+    "also": [
+     "Provincia de Corrientes"
+    ]
+   },
+   {
+    "id": "AR-K",
+    "name": "Catamarca",
+    "also": [
+     "Provincia de Catamarca"
+    ]
+   },
+   {
+    "id": "AR-F",
+    "name": "La Rioja",
+    "also": [
+     "Provincia de La Rioja"
+    ]
+   },
+   {
+    "id": "AR-J",
+    "name": "San Juan",
+    "also": [
+     "Provincia de San Juan"
+    ]
+   },
+   {
+    "id": "AR-M",
+    "name": "Mendoza",
+    "also": [
+     "Provincia de Mendoza"
+    ]
+   },
+   {
+    "id": "AR-Q",
+    "name": "Neuquén",
+    "also": [
+     "Neuquém",
+     "Provincia del Neuquen"
+    ]
+   },
+   {
+    "id": "AR-U",
+    "name": "Chubut",
+    "also": [
+     "Provincia del Chubut"
+    ]
+   },
+   {
+    "id": "AR-R",
+    "name": "Río Negro",
+    "also": [
+     "Provincia de Rio Negro"
+    ]
+   },
+   {
+    "id": "AR-Z",
+    "name": "Santa Cruz",
+    "also": [
+     "Provincia de Santa Cruz"
+    ]
+   },
+   {
+    "id": "AR-V",
+    "name": "Tierra del Fuego",
+    "also": [
+     "Antártida e Islas del Atlántico Sur",
+     "Feuerland",
+     "Provincia de Tierra del Fuego, Antartida e Islas del Atlantico Sur",
+     "Terra del Fuoco",
+     "Terra do Fogo",
+     "Terre de Feu"
+    ]
+   },
+   {
+    "id": "AR-B",
+    "name": "Buenos Aires",
+    "also": [
+     "Provincia de Buenos Aires"
+    ]
+   },
+   {
+    "id": "AR-C",
+    "name": "Ciudad de Buenos Aires",
+    "also": [
+     "BUENOS AIRES D.F.",
+     "Buenos Aires",
+     "Capital Federal",
+     "Ciudad Autonoma de Buenos Aires",
+     "Distretto Federale",
+     "Distrito Federal"
+    ]
+   },
+   {
+    "id": "AR-S",
+    "name": "Santa Fe",
+    "also": [
+     "Provincia de Santa Fe",
+     "Santa Fé"
+    ]
+   },
+   {
+    "id": "AR-T",
+    "name": "Tucumán",
+    "also": [
+     "Provincia de Tucuman",
+     "Tucumão"
+    ]
+   },
+   {
+    "id": "AR-G",
+    "name": "Santiago del Estero",
+    "also": [
+     "Provincia de Santiago del Estero"
+    ]
+   },
+   {
+    "id": "AR-D",
+    "name": "San Luis",
+    "also": [
+     "Provincia de San Luis"
+    ]
+   },
+   {
+    "id": "AR-L",
+    "name": "La Pampa",
+    "also": [
+     "El Pampa",
+     "Eva Perln",
+     "Provincia de La Pampa"
+    ]
+   },
+   {
+    "id": "AR-X",
+    "name": "Córdoba",
+    "also": [
+     "Cordova",
+     "Provincia de Cordoba"
+    ]
+   }
+  ]
+ },
+ "COL": {
+  "country": "Colombia",
+  "iso3": "COL",
+  "regions": [
+   {
+    "id": "CO-NAR",
+    "name": "Nariño",
+    "also": [
+     "Departamento de Narino"
+    ]
+   },
+   {
+    "id": "CO-PUT",
+    "name": "Putumayo",
+    "also": [
+     "Departamento del Putumayo"
+    ]
+   },
+   {
+    "id": "CO-CHO",
+    "name": "Chocó",
+    "also": [
+     "Departamento del Choco"
+    ]
+   },
+   {
+    "id": "CO-GUA",
+    "name": "Guainía",
+    "also": [
+     "Departamento del Guainia",
+     "Guania"
+    ]
+   },
+   {
+    "id": "CO-VAU",
+    "name": "Vaupés",
+    "also": [
+     "Departamento del Vaupes"
+    ]
+   },
+   {
+    "id": "CO-AMA",
+    "name": "Amazonas",
+    "also": [
+     "Departamento del Amazonas"
+    ]
+   },
+   {
+    "id": "CO-LAG",
+    "name": "La Guajira",
+    "also": [
+     "Departamento de La Guajira",
+     "Goagira",
+     "Guajira",
+     "La Goajira"
+    ]
+   },
+   {
+    "id": "CO-CES",
+    "name": "Cesar",
+    "also": [
+     "Departamento del Cesar",
+     "El Cesar"
+    ]
+   },
+   {
+    "id": "CO-NSA",
+    "name": "Norte de Santander",
+    "also": [
+     "Departamento de Norte de Santander",
+     "Santander del Norte"
+    ]
+   },
+   {
+    "id": "CO-ARA",
+    "name": "Arauca",
+    "also": [
+     "Departamento de Arauca"
+    ]
+   },
+   {
+    "id": "CO-BOY",
+    "name": "Boyacá",
+    "also": [
+     "Departamento de Boyaca"
+    ]
+   },
+   {
+    "id": "CO-VID",
+    "name": "Vichada",
+    "also": [
+     "Departamento del Vichada"
+    ]
+   },
+   {
+    "id": "CO-CAU",
+    "name": "Cauca",
+    "also": [
+     "Departamento del Cauca"
+    ]
+   },
+   {
+    "id": "CO-VAC",
+    "name": "Valle del Cauca",
+    "also": [
+     "Departamento del Valle del Cauca",
+     "Valle"
+    ]
+   },
+   {
+    "id": "CO-ANT",
+    "name": "Antioquia",
+    "also": [
+     "Departamento de Antioquia"
+    ]
+   },
+   {
+    "id": "CO-COR",
+    "name": "Córdoba",
+    "also": [
+     "Departamento de Cordoba"
+    ]
+   },
+   {
+    "id": "CO-SUC",
+    "name": "Sucre",
+    "also": [
+     "Departamento de Sucre"
+    ]
+   },
+   {
+    "id": "CO-BOL",
+    "name": "Bolívar",
+    "also": [
+     "Departamento de Bolivar"
+    ]
+   },
+   {
+    "id": "CO-ATL",
+    "name": "Atlántico",
+    "also": [
+     "Departamento del Atlantico"
+    ]
+   },
+   {
+    "id": "CO-MAG",
+    "name": "Magdalena",
+    "also": [
+     "Departamento del Magdalena",
+     "La Magdalena"
+    ]
+   },
+   {
+    "id": "CO-SAP",
+    "name": "San Andrés y Providencia",
+    "also": [
+     "Archipelago of Saint Andréws",
+     "Providencia y Santa Catalina, Departamento de Archipielago de San Andres",
+     "Saint Andrew and Providence"
+    ]
+   },
+   {
+    "id": "CO-X01~",
+    "name": null,
+    "also": []
+   },
+   {
+    "id": "CO-CAQ",
+    "name": "Caquetá",
+    "also": [
+     "Departamento del Caqueta"
+    ]
+   },
+   {
+    "id": "CO-HUI",
+    "name": "Huila",
+    "also": [
+     "Departamento del Huila"
+    ]
+   },
+   {
+    "id": "CO-GUV",
+    "name": "Guaviare",
+    "also": [
+     "Departamento del Guaviare"
+    ]
+   },
+   {
+    "id": "CO-CAL",
+    "name": "Caldas",
+    "also": [
+     "Departamento de Caldas"
+    ]
+   },
+   {
+    "id": "CO-CAS",
+    "name": "Casanare",
+    "also": [
+     "Departamento de Casanare"
+    ]
+   },
+   {
+    "id": "CO-MET",
+    "name": "Meta",
+    "also": [
+     "Departamento del Meta"
+    ]
+   },
+   {
+    "id": "CO-DC",
+    "name": "Bogota",
+    "also": [
+     "Bogota Capital District",
+     "Bogotá",
+     "Distrito Capital de Bogota"
+    ]
+   },
+   {
+    "id": "CO-SAN",
+    "name": "Santander",
+    "also": [
+     "Departamento de Santander"
+    ]
+   },
+   {
+    "id": "CO-TOL",
+    "name": "Tolima",
+    "also": [
+     "Departamento de Tolima"
+    ]
+   },
+   {
+    "id": "CO-QUI",
+    "name": "Quindío",
+    "also": [
+     "Quindio Department"
+    ]
+   },
+   {
+    "id": "CO-CUN",
+    "name": "Cundinamarca",
+    "also": [
+     "Departamento de Cundinamarca"
+    ]
+   },
+   {
+    "id": "CO-RIS",
+    "name": "Risaralda",
+    "also": [
+     "Departamento de Risaralda"
+    ]
+   }
+  ]
+ },
+ "CHL": {
+  "country": "Chile",
+  "iso3": "CHL",
+  "regions": [
+   {
+    "id": "CL-AP",
+    "name": "Arica y Parinacota",
+    "also": [
+     "Region de Arica y Parinacota"
+    ]
+   },
+   {
+    "id": "CL-TA",
+    "name": "Tarapacá",
+    "also": [
+     "Region de Tarapaca",
+     "Tarapaca"
+    ]
+   },
+   {
+    "id": "CL-AN",
+    "name": "Antofagasta",
+    "also": [
+     "Region de Antofagasta"
+    ]
+   },
+   {
+    "id": "CL-AT",
+    "name": "Atacama",
+    "also": [
+     "Region de Atacama"
+    ]
+   },
+   {
+    "id": "CL-CO",
+    "name": "Coquimbo",
+    "also": [
+     "Region de Coquimbo"
+    ]
+   },
+   {
+    "id": "CL-RM",
+    "name": "Región Metropolitana de Santiago",
+    "also": [
+     "RM",
+     "Region Metropolitana de Santiago",
+     "Región Metropolitana",
+     "Région Metropolitaine de Santiago",
+     "Santiago"
+    ]
+   },
+   {
+    "id": "CL-VS",
+    "name": "Valparaíso",
+    "also": [
+     "Aconcagua",
+     "Region de Valparaiso"
+    ]
+   },
+   {
+    "id": "CL-ML",
+    "name": "Maule",
+    "also": [
+     "Region del Maule",
+     "VII"
+    ]
+   },
+   {
+    "id": "CL-LI",
+    "name": "Libertador General Bernardo O'Higgins",
+    "also": [
+     "Libertador",
+     "O'Higgins",
+     "Region del Libertador General Bernardo O'Higgins"
+    ]
+   },
+   {
+    "id": "CL-NB",
+    "name": "Ñuble",
+    "also": []
+   },
+   {
+    "id": "CL-AR",
+    "name": "La Araucanía",
+    "also": [
+     "Araucanía",
+     "IX",
+     "Region de la Araucania"
+    ]
+   },
+   {
+    "id": "CL-BI",
+    "name": "Bío-Bío",
+    "also": [
+     "Biobío",
+     "Bíobío",
+     "Region del Biobio",
+     "VIII"
+    ]
+   },
+   {
+    "id": "CL-LR",
+    "name": "Los Ríos",
+    "also": [
+     "Region de Los Rios",
+     "XIV"
+    ]
+   },
+   {
+    "id": "CL-LL",
+    "name": "Los Lagos",
+    "also": [
+     "Region de Los Lagos",
+     "X"
+    ]
+   },
+   {
+    "id": "CL-AI",
+    "name": "Aisén del General Carlos Ibáñez del Campo",
+    "also": [
+     "Aisén",
+     "Aysén",
+     "Aysén del General Carlos Ibáñez del Campo",
+     "Region Aisen del General Carlos Ibanez del Campo"
+    ]
+   },
+   {
+    "id": "CL-MA",
+    "name": "Magallanes y Antártica Chilena",
+    "also": [
+     "Magalhães",
+     "Magellan and the Chilean Antarctic",
+     "Magellan et Antarctique Chilienne",
+     "Region de Magallanes y de la Antartica Chilena",
+     "Región de Magallanes y de la Antártica Chilena"
+    ]
+   }
+  ]
+ },
+ "PER": {
+  "country": "Peru",
+  "iso3": "PER",
+  "regions": [
+   {
+    "id": "PE-TAC",
+    "name": "Tacna",
+    "also": [
+     "Region de Tacna"
+    ]
+   },
+   {
+    "id": "PE-MDD",
+    "name": "Madre de Dios",
+    "also": [
+     "Region de Madre de Dios"
+    ]
+   },
+   {
+    "id": "PE-LOR",
+    "name": "Loreto",
+    "also": [
+     "Region de Loreto"
+    ]
+   },
+   {
+    "id": "PE-AMA",
+    "name": "Amazonas",
+    "also": [
+     "Region de Amazonas"
+    ]
+   },
+   {
+    "id": "PE-CAJ",
+    "name": "Cajamarca",
+    "also": [
+     "Caxamarca",
+     "Region de Cajamarca"
+    ]
+   },
+   {
+    "id": "PE-TUM",
+    "name": "Tumbes",
+    "also": [
+     "Region de Tumbes",
+     "Tumbez"
+    ]
+   },
+   {
+    "id": "PE-PIU",
+    "name": "Piura",
+    "also": [
+     "Region de Piura"
+    ]
+   },
+   {
+    "id": "PE-UCA",
+    "name": "Ucayali",
+    "also": [
+     "Region de Ucayali"
+    ]
+   },
+   {
+    "id": "PE-PUN",
+    "name": "Puno",
+    "also": [
+     "El Callao",
+     "Region de Puno"
+    ]
+   },
+   {
+    "id": "PE-MOQ",
+    "name": "Moquegua",
+    "also": [
+     "Departamento de Moquegua"
+    ]
+   },
+   {
+    "id": "PE-ARE",
+    "name": "Arequipa",
+    "also": [
+     "Region de Arequipa"
+    ]
+   },
+   {
+    "id": "PE-ICA",
+    "name": "Ica",
+    "also": [
+     "Region de Ica"
+    ]
+   },
+   {
+    "id": "PE-LIM",
+    "name": "Lima",
+    "also": [
+     "Lima province",
+     "Region de Lima"
+    ]
+   },
+   {
+    "id": "PE-LMA",
+    "name": "Lima Province",
+    "also": [
+     "Federal capital",
+     "Lima",
+     "Provincia de Lima"
+    ]
+   },
+   {
+    "id": "PE-CAL",
+    "name": "Callao",
+    "also": [
+     "Region",
+     "Region de Callao"
+    ]
+   },
+   {
+    "id": "PE-ANC",
+    "name": "Áncash",
+    "also": [
+     "Ancachs",
+     "Region de Ancash"
+    ]
+   },
+   {
+    "id": "PE-LAL",
+    "name": "La Libertad",
+    "also": [
+     "Libertad",
+     "Region de La Libertad"
+    ]
+   },
+   {
+    "id": "PE-LAM",
+    "name": "Lambayeque",
+    "also": [
+     "Region de Lambayeque"
+    ]
+   },
+   {
+    "id": "PE-CUS",
+    "name": "Cusco",
+    "also": [
+     "Cusco Departament",
+     "Cuzco",
+     "Qosqo",
+     "Region de Cusco"
+    ]
+   },
+   {
+    "id": "PE-AYA",
+    "name": "Ayacucho",
+    "also": [
+     "Region de Ayacucho"
+    ]
+   },
+   {
+    "id": "PE-APU",
+    "name": "Apurímac",
+    "also": [
+     "Apuromac",
+     "Region de Apurimac"
+    ]
+   },
+   {
+    "id": "PE-HUV",
+    "name": "Huancavelica",
+    "also": [
+     "Region de Huancavelica"
+    ]
+   },
+   {
+    "id": "PE-SAM",
+    "name": "San Martín",
+    "also": [
+     "Region de San Martin",
+     "San Mart"
+    ]
+   },
+   {
+    "id": "PE-HUC",
+    "name": "Huánuco",
+    "also": [
+     "Huanuco",
+     "Huknuco",
+     "Region de Huanuco"
+    ]
+   },
+   {
+    "id": "PE-PAS",
+    "name": "Pasco",
+    "also": [
+     "Region de Pasco"
+    ]
+   },
+   {
+    "id": "PE-JUN",
+    "name": "Junín",
+    "also": [
+     "Junnn",
+     "Region de Junin"
+    ]
+   }
+  ]
+ },
+ "GBR": {
+  "country": "United Kingdom",
+  "iso3": "GBR",
+  "regions": [
+   {
+    "id": "GBR-1",
+    "name": "Northern Ireland",
+    "also": [
+     "Antrim",
+     "Antrim Borough",
+     "Ards",
+     "Ards District",
+     "Armagh",
+     "Armagh District"
+    ]
+   },
+   {
+    "id": "GBR-2",
+    "name": "Wales",
+    "also": [
+     "Aberconwy and Colwyn",
+     "Anglesey",
+     "Blaenau Gwent",
+     "Bridgend",
+     "Bridgend county borough",
+     "Caernarfonshire and Merionethshire"
+    ]
+   },
+   {
+    "id": "GBR-3",
+    "name": "North West",
+    "also": [
+     "Blackburn with Darwen",
+     "Blackburn, Blackburn and Darwen",
+     "Blackpool",
+     "Bolton",
+     "Borough of Blackburn with Darwen",
+     "Borough of Blackpool"
+    ]
+   },
+   {
+    "id": "GBR-4",
+    "name": "West Midlands",
+    "also": [
+     "Birmingham",
+     "Borough of Dudley",
+     "Borough of Sandwell",
+     "Borough of Solihull",
+     "Borough of Walsall",
+     "Borough of Wolverhampton"
+    ]
+   },
+   {
+    "id": "GBR-5",
+    "name": "South West",
+    "also": [
+     "Bath and North East Somerset",
+     "Borough of Bournemouth",
+     "Borough of Poole",
+     "Borough of Swindon",
+     "Borough of Torbay",
+     "Bournemouth"
+    ]
+   },
+   {
+    "id": "GBR-6",
+    "name": "Scotland",
+    "also": [
+     "Aberdeen",
+     "Aberdeen City",
+     "Aberdeenshire",
+     "Angus",
+     "Argyll and Bute",
+     "City of Edinburgh"
+    ]
+   },
+   {
+    "id": "GBR-7",
+    "name": "North East",
+    "also": [
+     "Borough of Darlington",
+     "Borough of Hartlepool",
+     "Borough of Middlesbrough",
+     "Borough of North Tyneside",
+     "Borough of Redcar and Cleveland",
+     "Borough of South Tyneside"
+    ]
+   },
+   {
+    "id": "GBR-8",
+    "name": "Yorkshire and the Humber",
+    "also": [
+     "Barnsley",
+     "Borough of Barnsley",
+     "Borough of Calderdale",
+     "Borough of Doncaster",
+     "Borough of Kirklees",
+     "Borough of Rotherham"
+    ]
+   },
+   {
+    "id": "GBR-9",
+    "name": "East Midlands",
+    "also": [
+     "City of Derby",
+     "City of Leicester",
+     "City of Nottingham",
+     "Derby",
+     "Derbyshire",
+     "District of Rutland"
+    ]
+   },
+   {
+    "id": "GBR-10",
+    "name": "East",
+    "also": [
+     "Bedford",
+     "Borough of Luton",
+     "Borough of Southend-on-Sea",
+     "Borough of Thurrock",
+     "Cambridgeshire",
+     "Central Bedfordshire"
+    ]
+   },
+   {
+    "id": "GBR-11",
+    "name": "South East",
+    "also": [
+     "Borough of Bracknell Forest",
+     "Borough of Brighton and Hove",
+     "Borough of Medway",
+     "Borough of Milton Keynes",
+     "Borough of Reading",
+     "Bracknell Forest"
+    ]
+   },
+   {
+    "id": "GBR-12",
+    "name": "Greater London",
+    "also": [
+     "Barking and Dagenham",
+     "Barnet",
+     "Bexley",
+     "Brent",
+     "Bromley",
+     "Camden"
+    ]
+   }
+  ]
+ },
+ "FRA": {
+  "country": "France",
+  "iso3": "FRA",
+  "regions": [
+   {
+    "id": "FR-GF",
+    "name": "Guyane française",
+    "also": [
+     "French Guiana",
+     "Guyane"
+    ]
+   },
+   {
+    "id": "FR-59",
+    "name": "Nord",
+    "also": [
+     "Departement du Nord"
+    ]
+   },
+   {
+    "id": "FR-08",
+    "name": "Ardennes",
+    "also": [
+     "Champaña-Ardenne",
+     "Departement des Ardennes"
+    ]
+   },
+   {
+    "id": "FR-02",
+    "name": "Aisne",
+    "also": [
+     "Departement de l'Aisne"
+    ]
+   },
+   {
+    "id": "FR-55",
+    "name": "Meuse",
+    "also": [
+     "Departement de la Meuse",
+     "Lorena"
+    ]
+   },
+   {
+    "id": "FR-54",
+    "name": "Meurthe-et-Moselle",
+    "also": [
+     "Departement de Meurthe-et-Moselle",
+     "Lorena"
+    ]
+   },
+   {
+    "id": "FR-57",
+    "name": "Moselle",
+    "also": [
+     "Departement de la Moselle",
+     "Lorena"
+    ]
+   },
+   {
+    "id": "FR-06",
+    "name": "Alpes-Maritimes",
+    "also": [
+     "Departement des Alpes-Maritimes",
+     "Provenza-Alpes-Costa de Azul"
+    ]
+   },
+   {
+    "id": "FR-04",
+    "name": "Alpes-de-Haute-Provence",
+    "also": [
+     "Departement des Alpes-de-Haute-Provence",
+     "Provenza-Alpes-Costa de Azul"
+    ]
+   },
+   {
+    "id": "FR-05",
+    "name": "Hautes-Alpes",
+    "also": [
+     "Departement des Hautes-Alpes",
+     "Provenza-Alpes-Costa de Azul"
+    ]
+   },
+   {
+    "id": "FR-73",
+    "name": "Savoie",
+    "also": [
+     "Departement de la Savoie",
+     "Rhone-Alpes"
+    ]
+   },
+   {
+    "id": "FR-74",
+    "name": "Haute-Savoie",
+    "also": [
+     "Departement de la Haute-Savoie",
+     "Rhone-Alpes"
+    ]
+   },
+   {
+    "id": "FR-64",
+    "name": "Pyrénées-Atlantiques",
+    "also": [
+     "Departement des Pyrenees-Atlantiques",
+     "Pyrenees-Atlantics"
+    ]
+   },
+   {
+    "id": "FR-31",
+    "name": "Haute-Garonne",
+    "also": [
+     "Departement de la Haute-Garonne"
+    ]
+   },
+   {
+    "id": "FR-65",
+    "name": "Hautes-Pyrénées",
+    "also": [
+     "Departement des Hautes-Pyrenees"
+    ]
+   },
+   {
+    "id": "FR-09",
+    "name": "Ariège",
+    "also": [
+     "Departement de l'Ariege"
+    ]
+   },
+   {
+    "id": "FR-66",
+    "name": "Pyrénées-Orientales",
+    "also": [
+     "Departement des Pyrenees-Orientales",
+     "Languedoc-Rosellon"
+    ]
+   },
+   {
+    "id": "FR-67",
+    "name": "Bas-Rhin",
+    "also": [
+     "Alsacia",
+     "Departement du Bas-Rhin"
+    ]
+   },
+   {
+    "id": "FR-68",
+    "name": "Haute-Rhin",
+    "also": [
+     "Alsacia",
+     "Departement du Haut-Rhin",
+     "Haut-Rhin"
+    ]
+   },
+   {
+    "id": "FR-90",
+    "name": "Territoire de Belfort",
+    "also": [
+     "Franco-Condado"
+    ]
+   },
+   {
+    "id": "FR-25",
+    "name": "Doubs",
+    "also": [
+     "Departement du Doubs",
+     "Franco-Condado"
+    ]
+   },
+   {
+    "id": "FR-01",
+    "name": "Ain",
+    "also": [
+     "Departement de l'Ain",
+     "Rhone-Alpes"
+    ]
+   },
+   {
+    "id": "FR-39",
+    "name": "Jura",
+    "also": [
+     "Departement du Jura",
+     "Franco-Condado"
+    ]
+   },
+   {
+    "id": "FR-83",
+    "name": "Var",
+    "also": [
+     "Departement du Var",
+     "Provenza-Alpes-Costa de Azul"
+    ]
+   },
+   {
+    "id": "FR-13",
+    "name": "Bouches-du-Rhône",
+    "also": [
+     "Departement des Bouches-du-Rhone",
+     "Provenza-Alpes-Costa de Azul"
+    ]
+   },
+   {
+    "id": "FR-30",
+    "name": "Gard",
+    "also": [
+     "Departement du Gard",
+     "Languedoc-Rosellon"
+    ]
+   },
+   {
+    "id": "FR-34",
+    "name": "Hérault",
+    "also": [
+     "Departement de l'Herault",
+     "Languedoc-Rosellon"
+    ]
+   },
+   {
+    "id": "FR-11",
+    "name": "Aude",
+    "also": [
+     "Departement de l'Aude",
+     "Languedoc-Rosellon"
+    ]
+   },
+   {
+    "id": "FR-40",
+    "name": "Landes",
+    "also": [
+     "Departement des Landes"
+    ]
+   },
+   {
+    "id": "FR-33",
+    "name": "Gironde",
+    "also": [
+     "Departement de la Gironde"
+    ]
+   },
+   {
+    "id": "FR-17",
+    "name": "Charente-Maritime",
+    "also": [
+     "Departement de la Charente-Maritime"
+    ]
+   },
+   {
+    "id": "FR-85",
+    "name": "Vendée",
+    "also": [
+     "Departement de la Vendee"
+    ]
+   },
+   {
+    "id": "FR-44",
+    "name": "Loire-Atlantique",
+    "also": [
+     "Departement de la Loire-Atlantique"
+    ]
+   },
+   {
+    "id": "FR-56",
+    "name": "Morbihan",
+    "also": [
+     "Bretaña",
+     "Brittany",
+     "Departement du Morbihan"
+    ]
+   },
+   {
+    "id": "FR-29",
+    "name": "Finistère",
+    "also": [
+     "Bretaña",
+     "Brittany",
+     "Departement du Finistere"
+    ]
+   },
+   {
+    "id": "FR-22",
+    "name": "Côtes-d'Armor",
+    "also": [
+     "Bretaña",
+     "Brittany",
+     "Departement des Cotes-d'Armor"
+    ]
+   },
+   {
+    "id": "FR-35",
+    "name": "Ille-et-Vilaine",
+    "also": [
+     "Bretaña",
+     "Brittany",
+     "Departement d'Ille-et-Vilaine"
+    ]
+   },
+   {
+    "id": "FR-50",
+    "name": "Manche",
+    "also": [
+     "Baja Normand¡a",
+     "Departement de la Manche",
+     "Lower Normandy"
+    ]
+   },
+   {
+    "id": "FR-14",
+    "name": "Calvados",
+    "also": [
+     "Baja Normand¡a",
+     "Departement du Calvados",
+     "Lower Normandy"
+    ]
+   },
+   {
+    "id": "FR-27",
+    "name": "Eure",
+    "also": [
+     "Alta Normand¡a",
+     "Departement de l'Eure",
+     "Upper Normandy"
+    ]
+   },
+   {
+    "id": "FR-76",
+    "name": "Seine-Maritime",
+    "also": [
+     "Alta Normand¡a",
+     "Departement de la Seine-Maritime",
+     "Upper Normandy"
+    ]
+   },
+   {
+    "id": "FR-80",
+    "name": "Somme",
+    "also": [
+     "Departement de la Somme"
+    ]
+   },
+   {
+    "id": "FR-62",
+    "name": "Pas-de-Calais",
+    "also": [
+     "Departement du Pas-de-Calais"
+    ]
+   },
+   {
+    "id": "FR-MQ",
+    "name": "Martinique",
+    "also": []
+   },
+   {
+    "id": "FR-GP",
+    "name": "Guadeloupe",
+    "also": []
+   },
+   {
+    "id": "FR-RE",
+    "name": "La Réunion",
+    "also": [
+     "Reunion",
+     "Réunion"
+    ]
+   },
+   {
+    "id": "FR-YT",
+    "name": "Mayotte",
+    "also": []
+   },
+   {
+    "id": "FR-2B",
+    "name": "Haute-Corse",
+    "also": [
+     "Corsica",
+     "C¢rcega",
+     "C¢rsega",
+     "Departement de la Haute-Corse"
+    ]
+   },
+   {
+    "id": "FR-2A",
+    "name": "Corse-du-Sud",
+    "also": [
+     "Corsica",
+     "C¢rcega",
+     "C¢rsega",
+     "Departement de la Corse-du-Sud"
+    ]
+   },
+   {
+    "id": "FR-32",
+    "name": "Gers",
+    "also": [
+     "Departement du Gers"
+    ]
+   },
+   {
+    "id": "FR-87",
+    "name": "Haute-Vienne",
+    "also": [
+     "Departement de la Haute-Vienne",
+     "Lemosin"
+    ]
+   },
+   {
+    "id": "FR-19",
+    "name": "Corrèze",
+    "also": [
+     "Departement de la Correze",
+     "Lemosin"
+    ]
+   },
+   {
+    "id": "FR-82",
+    "name": "Tarn-et-Garonne",
+    "also": [
+     "Departement du Tarn-et-Garonne"
+    ]
+   },
+   {
+    "id": "FR-81",
+    "name": "Tarn",
+    "also": [
+     "Departement du Tarn"
+    ]
+   },
+   {
+    "id": "FR-38",
+    "name": "Isère",
+    "also": [
+     "Departement de l'Isere",
+     "Rhone-Alpes"
+    ]
+   },
+   {
+    "id": "FR-26",
+    "name": "Drôme",
+    "also": [
+     "Departement de la Drome",
+     "Rhone-Alpes"
+    ]
+   },
+   {
+    "id": "FR-12",
+    "name": "Aveyron",
+    "also": [
+     "Departement de l'Aveyron"
+    ]
+   },
+   {
+    "id": "FR-46",
+    "name": "Lot",
+    "also": [
+     "Departement du Lot"
+    ]
+   },
+   {
+    "id": "FR-37",
+    "name": "Indre-et-Loire",
+    "also": [
+     "Departement d'Indre-et-Loire"
+    ]
+   },
+   {
+    "id": "FR-36",
+    "name": "Indre",
+    "also": [
+     "Departement de l'Indre"
+    ]
+   },
+   {
+    "id": "FR-41",
+    "name": "Loir-et-Cher",
+    "also": [
+     "Departement du Loir-et-Cher"
+    ]
+   },
+   {
+    "id": "FR-23",
+    "name": "Creuse",
+    "also": [
+     "Departement de la Creuse",
+     "Lemosin"
+    ]
+   },
+   {
+    "id": "FR-53",
+    "name": "Mayenne",
+    "also": [
+     "Departement de la Mayenne"
+    ]
+   },
+   {
+    "id": "FR-72",
+    "name": "Sarthe",
+    "also": [
+     "Departement de la Sarthe"
+    ]
+   },
+   {
+    "id": "FR-84",
+    "name": "Vaucluse",
+    "also": [
+     "Departement du Vaucluse",
+     "Provenza-Alpes-Costa de Azul"
+    ]
+   },
+   {
+    "id": "FR-52",
+    "name": "Haute-Marne",
+    "also": [
+     "Champaña-Ardenne",
+     "Departement de la Haute-Marne"
+    ]
+   },
+   {
+    "id": "FR-51",
+    "name": "Marne",
+    "also": [
+     "Champaña-Ardenne",
+     "Departement de la Marne"
+    ]
+   },
+   {
+    "id": "FR-24",
+    "name": "Dordogne",
+    "also": [
+     "Departement de la Dordogne"
+    ]
+   },
+   {
+    "id": "FR-69",
+    "name": "Rhône",
+    "also": [
+     "Departement du Rhone",
+     "Rhone-Alpes"
+    ]
+   },
+   {
+    "id": "FR-88",
+    "name": "Vosges",
+    "also": [
+     "Departement des Vosges",
+     "Lorena"
+    ]
+   },
+   {
+    "id": "FR-07",
+    "name": "Ardèche",
+    "also": [
+     "Departement de l'Ardeche",
+     "Rhone-Alpes"
+    ]
+   },
+   {
+    "id": "FR-42",
+    "name": "Loire",
+    "also": [
+     "Departement de la Loire",
+     "Rhone-Alpes"
+    ]
+   },
+   {
+    "id": "FR-63",
+    "name": "Puy-de-Dôme",
+    "also": [
+     "Departement du Puy-de-Dome"
+    ]
+   },
+   {
+    "id": "FR-03",
+    "name": "Allier",
+    "also": [
+     "Departement de l'Allier"
+    ]
+   },
+   {
+    "id": "FR-45",
+    "name": "Loiret",
+    "also": [
+     "Departement du Loiret"
+    ]
+   },
+   {
+    "id": "FR-49",
+    "name": "Maine-et-Loire",
+    "also": [
+     "Departement de Maine-et-Loire"
+    ]
+   },
+   {
+    "id": "FR-10",
+    "name": "Aube",
+    "also": [
+     "Champaña-Ardenne",
+     "Departement de l'Aube"
+    ]
+   },
+   {
+    "id": "FR-75",
+    "name": "Paris",
+    "also": [
+     "Ville de Paris"
+    ]
+   },
+   {
+    "id": "FR-92",
+    "name": "Hauts-de-Seine",
+    "also": [
+     "Departement des Hauts-de-Seine"
+    ]
+   },
+   {
+    "id": "FR-93",
+    "name": "Seine-Saint-Denis",
+    "also": [
+     "Departement de Seine-Saint-Denis"
+    ]
+   },
+   {
+    "id": "FR-95",
+    "name": "Val-d'Oise",
+    "also": [
+     "Departement du Val-d'Oise"
+    ]
+   },
+   {
+    "id": "FR-78",
+    "name": "Yvelines",
+    "also": [
+     "Departement des Yvelines"
+    ]
+   },
+   {
+    "id": "FR-16",
+    "name": "Charente",
+    "also": [
+     "Departement de la Charente"
+    ]
+   },
+   {
+    "id": "FR-18",
+    "name": "Cher",
+    "also": [
+     "Departement du Cher"
+    ]
+   },
+   {
+    "id": "FR-28",
+    "name": "Eure-et-Loir",
+    "also": [
+     "Departement d'Eure-et-Loir"
+    ]
+   },
+   {
+    "id": "FR-43",
+    "name": "Haute-Loire",
+    "also": [
+     "Departement de la Haute-Loire"
+    ]
+   },
+   {
+    "id": "FR-15",
+    "name": "Cantal",
+    "also": [
+     "Departement du Cantal"
+    ]
+   },
+   {
+    "id": "FR-47",
+    "name": "Lot-et-Garonne",
+    "also": [
+     "Departement du Lot-et-Garonne"
+    ]
+   },
+   {
+    "id": "FR-48",
+    "name": "Lozère",
+    "also": [
+     "Departement de la Lozere",
+     "Languedoc-Rosellon"
+    ]
+   },
+   {
+    "id": "FR-58",
+    "name": "Nièvre",
+    "also": [
+     "Borgoña",
+     "Burgundy",
+     "Departement de la Nievre"
+    ]
+   },
+   {
+    "id": "FR-21",
+    "name": "Côte-d'Or",
+    "also": [
+     "Borgoña",
+     "Burgundy",
+     "Côte-d’Or",
+     "Departement de la Cote-d'Or"
+    ]
+   },
+   {
+    "id": "FR-60",
+    "name": "Oise",
+    "also": [
+     "Departement de l'Oise"
+    ]
+   },
+   {
+    "id": "FR-61",
+    "name": "Orne",
+    "also": [
+     "Baja Normand¡a",
+     "Departement de l'Orne",
+     "Lower Normandy"
+    ]
+   },
+   {
+    "id": "FR-70",
+    "name": "Haute-Saône",
+    "also": [
+     "Departement de la Haute-Saone",
+     "Franco-Condado"
+    ]
+   },
+   {
+    "id": "FR-71",
+    "name": "Saône-et-Loire",
+    "also": [
+     "Borgoña",
+     "Burgundy",
+     "Departement de Saone-et-Loire"
+    ]
+   },
+   {
+    "id": "FR-79",
+    "name": "Deux-Sèvres",
+    "also": [
+     "Departement des Deux-Sevres"
+    ]
+   },
+   {
+    "id": "FR-86",
+    "name": "Vienne",
+    "also": [
+     "Departement de la Vienne"
+    ]
+   },
+   {
+    "id": "FR-89",
+    "name": "Yonne",
+    "also": [
+     "Borgoña",
+     "Burgundy",
+     "Departement de l'Yonne"
+    ]
+   },
+   {
+    "id": "FR-91",
+    "name": "Essonne",
+    "also": [
+     "Departement de l'Essonne"
+    ]
+   },
+   {
+    "id": "FR-77",
+    "name": "Seien-et-Marne",
+    "also": [
+     "Departement de Seine-et-Marne",
+     "Seine-et-Marne"
+    ]
+   },
+   {
+    "id": "FR-94",
+    "name": "Val-de-Marne",
+    "also": [
+     "Departement du Val-de-Marne"
+    ]
+   }
+  ]
+ },
+ "DEU": {
+  "country": "Germany",
+  "iso3": "DEU",
+  "regions": [
+   {
+    "id": "DE-SN",
+    "name": "Sachsen",
+    "also": [
+     "Freistaat Sachsen",
+     "Saxony"
+    ]
+   },
+   {
+    "id": "DE-BY",
+    "name": "Bayern",
+    "also": [
+     "Bavaria",
+     "Freistaat Bayern"
+    ]
+   },
+   {
+    "id": "DE-RP",
+    "name": "Rheinland-Pfalz",
+    "also": [
+     "Rhineland-Palatinate"
+    ]
+   },
+   {
+    "id": "DE-SL",
+    "name": "Saarland",
+    "also": []
+   },
+   {
+    "id": "DE-SH",
+    "name": "Schleswig-Holstein",
+    "also": [
+     "Land Schleswig-Holstein"
+    ]
+   },
+   {
+    "id": "DE-NI",
+    "name": "Niedersachsen",
+    "also": [
+     "Land Niedersachsen",
+     "Lower Saxony"
+    ]
+   },
+   {
+    "id": "DE-NW",
+    "name": "Nordrhein-Westfalen",
+    "also": [
+     "Land Nordrhein-Westfalen",
+     "North Rhine-Westphalia"
+    ]
+   },
+   {
+    "id": "DE-BW",
+    "name": "Baden-Württemberg",
+    "also": [
+     "Baden-Wuerttemberg"
+    ]
+   },
+   {
+    "id": "DE-BB",
+    "name": "Brandenburg",
+    "also": [
+     "Land Brandenburg"
+    ]
+   },
+   {
+    "id": "DE-MV",
+    "name": "Mecklenburg-Vorpommern",
+    "also": [
+     "Land Mecklenburg-Vorpommern",
+     "Mecklenburg-West Pomerania",
+     "Mecklenburg-Western Pomerania"
+    ]
+   },
+   {
+    "id": "DE-HB",
+    "name": "Bremen",
+    "also": [
+     "Free Hanseatic Bremen"
+    ]
+   },
+   {
+    "id": "DE-HH",
+    "name": "Hamburg",
+    "also": [
+     "Freie und Hansestadt Hamburg"
+    ]
+   },
+   {
+    "id": "DE-HE",
+    "name": "Hessen",
+    "also": [
+     "Hesse",
+     "Land Hessen"
+    ]
+   },
+   {
+    "id": "DE-TH",
+    "name": "Thüringen",
+    "also": [
+     "Freistaat Thuringen",
+     "Thuringia"
+    ]
+   },
+   {
+    "id": "DE-ST",
+    "name": "Sachsen-Anhalt",
+    "also": [
+     "Land Sachsen-Anhalt",
+     "Saxony-Anhalt"
+    ]
+   },
+   {
+    "id": "DE-BE",
+    "name": "Berlin",
+    "also": [
+     "Land Berlin"
+    ]
+   }
+  ]
+ },
+ "ITA": {
+  "country": "Italy",
+  "iso3": "ITA",
+  "regions": [
+   {
+    "id": "ITA-1",
+    "name": "Valle d'Aosta",
+    "also": [
+     "Aosta",
+     "Aosta Valley",
+     "Aoste",
+     "Provincia di Aosta",
+     "Val d'Aoste",
+     "Vallée d'Aoste"
+    ]
+   },
+   {
+    "id": "ITA-2",
+    "name": "Piemonte",
+    "also": [
+     "Alessandria",
+     "Asti",
+     "Biella",
+     "Cuneo",
+     "Novara",
+     "Piedmont"
+    ]
+   },
+   {
+    "id": "ITA-3",
+    "name": "Lombardia",
+    "also": [
+     "Bergamo",
+     "Brescia",
+     "Como",
+     "Cremona",
+     "Lecco",
+     "Lodi"
+    ]
+   },
+   {
+    "id": "ITA-4",
+    "name": "Trentino-Alto Adige",
+    "also": [
+     "Bolzano",
+     "Bozen",
+     "Provincia di Bolzano",
+     "Provincia di Trento",
+     "Trentino",
+     "Trentino - Alto Adige"
+    ]
+   },
+   {
+    "id": "ITA-5",
+    "name": "Liguria",
+    "also": [
+     "Genova",
+     "Imperia",
+     "La Spezia",
+     "Lacio",
+     "Latium",
+     "Provincia di Genova"
+    ]
+   },
+   {
+    "id": "ITA-6",
+    "name": "Emilia-Romagna",
+    "also": [
+     "Bologna",
+     "Emilia",
+     "Emilia Romagna",
+     "Emilia-Romaña",
+     "Ferrara",
+     "Forlì-Cesena"
+    ]
+   },
+   {
+    "id": "ITA-7",
+    "name": "Marche",
+    "also": [
+     "Ancona",
+     "Ascoli Piceno",
+     "Fermo",
+     "Macerata",
+     "Marca",
+     "Marches"
+    ]
+   },
+   {
+    "id": "ITA-8",
+    "name": "Veneto",
+    "also": [
+     "Belluno",
+     "Padova",
+     "Padua",
+     "Provincia di Belluno",
+     "Provincia di Padova",
+     "Provincia di Rovigo"
+    ]
+   },
+   {
+    "id": "ITA-9",
+    "name": "Friuli-Venezia Giulia",
+    "also": [
+     "Friuli Venezia Giulia",
+     "Friuli-Venecia Julia",
+     "Gorizia",
+     "Pordenone",
+     "Provincia di Gorizia",
+     "Provincia di Pordenone"
+    ]
+   },
+   {
+    "id": "ITA-10",
+    "name": "Abruzzo",
+    "also": [
+     "Abruzos",
+     "Abruzzen",
+     "Abruzzes",
+     "Abruzzi",
+     "Chieti",
+     "L'Aquila"
+    ]
+   },
+   {
+    "id": "ITA-11",
+    "name": "Molise",
+    "also": [
+     "Campobasso",
+     "Isernia",
+     "Molisa",
+     "Provincia di Campobasso",
+     "Provincia di Isernia"
+    ]
+   },
+   {
+    "id": "ITA-12",
+    "name": "Apulia",
+    "also": [
+     "Apulien",
+     "Bari",
+     "Barletta-Andria Trani",
+     "Barletta-Andria-Trani",
+     "Brindisi",
+     "Foggia"
+    ]
+   },
+   {
+    "id": "ITA-13",
+    "name": "Basilicata",
+    "also": [
+     "Basilicate",
+     "Lucania",
+     "Matera",
+     "Potenza",
+     "Provincia di Matera",
+     "Provincia di Potenza"
+    ]
+   },
+   {
+    "id": "ITA-14",
+    "name": "Calabria",
+    "also": [
+     "Calabre",
+     "Calabrie",
+     "Catanzaro",
+     "Cosenza",
+     "Crotene",
+     "Crotone"
+    ]
+   },
+   {
+    "id": "ITA-15",
+    "name": "Campania",
+    "also": [
+     "Avellino",
+     "Benevento",
+     "Campanha",
+     "Campanie",
+     "Caserta",
+     "Kampanien"
+    ]
+   },
+   {
+    "id": "ITA-16",
+    "name": "Lazio",
+    "also": [
+     "Frosinone",
+     "Lacio",
+     "Latina",
+     "Latium",
+     "Provincia di Frosinone",
+     "Provincia di Latina"
+    ]
+   },
+   {
+    "id": "ITA-17",
+    "name": "Toscana",
+    "also": [
+     "Arezzo",
+     "Firenze",
+     "Florence",
+     "Grosseto",
+     "Livorno",
+     "Lucca"
+    ]
+   },
+   {
+    "id": "ITA-18",
+    "name": "Sicily",
+    "also": [
+     "Agrigento",
+     "Caltanissetta",
+     "Catania",
+     "Enna",
+     "Messina",
+     "Palermo"
+    ]
+   },
+   {
+    "id": "ITA-19",
+    "name": "Sardegna",
+    "also": [
+     "Cagliari",
+     "Carbonia-Iglesias",
+     "Cerdeña",
+     "Medio Campidano",
+     "Nuoro",
+     "Ogliastra"
+    ]
+   },
+   {
+    "id": "ITA-20",
+    "name": "Umbria",
+    "also": [
+     "Ombrie",
+     "Perugia",
+     "Provincia di Perugia",
+     "Provincia di Terni",
+     "Terni",
+     "Umbrien"
+    ]
+   }
+  ]
+ },
+ "ESP": {
+  "country": "Spain",
+  "iso3": "ESP",
+  "regions": [
+   {
+    "id": "ES-CE",
+    "name": "Ceuta",
+    "also": []
+   },
+   {
+    "id": "ES-ML",
+    "name": "Melilla",
+    "also": []
+   },
+   {
+    "id": "ES-NA",
+    "name": "Navarra",
+    "also": [
+     "Navarre",
+     "Provincia de Navarra"
+    ]
+   },
+   {
+    "id": "ES-SS",
+    "name": "Gipuzkoa",
+    "also": [
+     "Provincia de Guipuzcoa"
+    ]
+   },
+   {
+    "id": "ES-HU",
+    "name": "Huesca",
+    "also": [
+     "Provincia de Huesca"
+    ]
+   },
+   {
+    "id": "ES-L",
+    "name": "Lérida",
+    "also": [
+     "Lleida",
+     "Provincia de Lleida"
+    ]
+   },
+   {
+    "id": "ES-GI",
+    "name": "Gerona",
+    "also": [
+     "Girona",
+     "Provincia de Girona"
+    ]
+   },
+   {
+    "id": "ES-BA",
+    "name": "Badajoz",
+    "also": [
+     "Provincia de Badajoz"
+    ]
+   },
+   {
+    "id": "ES-CA",
+    "name": "Cádiz",
+    "also": [
+     "Provincia de Cadiz"
+    ]
+   },
+   {
+    "id": "ES-OR",
+    "name": "Orense",
+    "also": [
+     "Ourense",
+     "Provincia de Ourense"
+    ]
+   },
+   {
+    "id": "ES-CC",
+    "name": "Cáceres",
+    "also": [
+     "Provincia de Caceres"
+    ]
+   },
+   {
+    "id": "ES-SA",
+    "name": "Salamanca",
+    "also": [
+     "Provincia de Salamanca"
+    ]
+   },
+   {
+    "id": "ES-ZA",
+    "name": "Zamora",
+    "also": [
+     "Provincia de Zamora"
+    ]
+   },
+   {
+    "id": "ES-PO",
+    "name": "Pontevedra",
+    "also": [
+     "Provincia de Pontevedra"
+    ]
+   },
+   {
+    "id": "ES-H",
+    "name": "Huelva",
+    "also": [
+     "Provincia de Huelva"
+    ]
+   },
+   {
+    "id": "ES-B",
+    "name": "Barcelona",
+    "also": [
+     "Provincia de Barcelona"
+    ]
+   },
+   {
+    "id": "ES-T",
+    "name": "Tarragona",
+    "also": [
+     "Provincia de Tarragona"
+    ]
+   },
+   {
+    "id": "ES-CS",
+    "name": "Castellón",
+    "also": [
+     "Provincia de Castello"
+    ]
+   },
+   {
+    "id": "ES-V",
+    "name": "Valencia",
+    "also": [
+     "Provincia de Valencia"
+    ]
+   },
+   {
+    "id": "ES-A",
+    "name": "Alicante",
+    "also": [
+     "Provincia de Alicante"
+    ]
+   },
+   {
+    "id": "ES-MU",
+    "name": "Murcia",
+    "also": []
+   },
+   {
+    "id": "ES-AL",
+    "name": "Almería",
+    "also": [
+     "Provincia de Almeria"
+    ]
+   },
+   {
+    "id": "ES-GR",
+    "name": "Granada",
+    "also": [
+     "Provincia de Granada"
+    ]
+   },
+   {
+    "id": "ES-MA",
+    "name": "Málaga",
+    "also": [
+     "Provincia de Malaga"
+    ]
+   },
+   {
+    "id": "ES-SE",
+    "name": "Sevilla",
+    "also": [
+     "Provincia de Sevilla",
+     "Seville"
+    ]
+   },
+   {
+    "id": "ES-C",
+    "name": "La Coruña",
+    "also": [
+     "A Coruña",
+     "Provincia da Coruna"
+    ]
+   },
+   {
+    "id": "ES-LU",
+    "name": "Lugo",
+    "also": [
+     "Provincia de Lugo"
+    ]
+   },
+   {
+    "id": "ES-O",
+    "name": "Asturias",
+    "also": [
+     "Province of Asturias"
+    ]
+   },
+   {
+    "id": "ES-S",
+    "name": "Cantabria",
+    "also": [
+     "Provincia de Cantabria"
+    ]
+   },
+   {
+    "id": "ES-BI",
+    "name": "Bizkaia",
+    "also": [
+     "Biscay",
+     "Vizcaya"
+    ]
+   },
+   {
+    "id": "ES-TF",
+    "name": "Santa Cruz de Tenerife",
+    "also": [
+     "Provincia de Santa Cruz de Tenerife"
+    ]
+   },
+   {
+    "id": "ES-GC",
+    "name": "Las Palmas",
+    "also": [
+     "Provincia de Las Palmas"
+    ]
+   },
+   {
+    "id": "ES-PM",
+    "name": "Baleares",
+    "also": [
+     "Balearic Islands",
+     "Illes Balears"
+    ]
+   },
+   {
+    "id": "ES-Z",
+    "name": "Zaragoza",
+    "also": [
+     "Provincia de Zaragoza"
+    ]
+   },
+   {
+    "id": "ES-LO",
+    "name": "La Rioja",
+    "also": [
+     "Provincia de La Rioja"
+    ]
+   },
+   {
+    "id": "ES-VI",
+    "name": "Álava",
+    "also": [
+     "Araba / Álava",
+     "Provincia de Alava"
+    ]
+   },
+   {
+    "id": "ES-AB",
+    "name": "Albacete",
+    "also": [
+     "Provincia de Albacete"
+    ]
+   },
+   {
+    "id": "ES-TE",
+    "name": "Teruel",
+    "also": [
+     "Provincia de Teruel"
+    ]
+   },
+   {
+    "id": "ES-CU",
+    "name": "Cuenca",
+    "also": [
+     "Provincia de Cuenca"
+    ]
+   },
+   {
+    "id": "ES-TO",
+    "name": "Toledo",
+    "also": [
+     "Province of Toledo"
+    ]
+   },
+   {
+    "id": "ES-LE",
+    "name": "León",
+    "also": [
+     "Provincia de Leon"
+    ]
+   },
+   {
+    "id": "ES-SO",
+    "name": "Soria",
+    "also": [
+     "Provincia de Soria"
+    ]
+   },
+   {
+    "id": "ES-BU",
+    "name": "Burgos",
+    "also": [
+     "Provincia de Burgos"
+    ]
+   },
+   {
+    "id": "ES-AV",
+    "name": "Ávila",
+    "also": [
+     "Provincia de Avila"
+    ]
+   },
+   {
+    "id": "ES-P",
+    "name": "Palencia",
+    "also": [
+     "Provincia de Palencia"
+    ]
+   },
+   {
+    "id": "ES-CR",
+    "name": "Ciudad Real",
+    "also": [
+     "Provincia de Ciudad Real"
+    ]
+   },
+   {
+    "id": "ES-CO",
+    "name": "Córdoba",
+    "also": [
+     "Province of Cordoba"
+    ]
+   },
+   {
+    "id": "ES-GU",
+    "name": "Guadalajara",
+    "also": [
+     "Provincia de Guadalajara"
+    ]
+   },
+   {
+    "id": "ES-J",
+    "name": "Jaén",
+    "also": [
+     "Provincia de Jaen"
+    ]
+   },
+   {
+    "id": "ES-M",
+    "name": "Madrid",
+    "also": [
+     "Community of Madrid",
+     "Provincia de Madrid"
+    ]
+   },
+   {
+    "id": "ES-SG",
+    "name": "Segovia",
+    "also": [
+     "Provincia de Segovia"
+    ]
+   },
+   {
+    "id": "ES-VA",
+    "name": "Valladolid",
+    "also": [
+     "Provincia de Valladolid"
+    ]
+   }
+  ]
+ },
+ "PRT": {
+  "country": "Portugal",
+  "iso3": "PRT",
+  "regions": [
+   {
+    "id": "PT-07",
+    "name": "Évora",
+    "also": [
+     "Distrito de Evora"
+    ]
+   },
+   {
+    "id": "PT-12",
+    "name": "Portalegre",
+    "also": [
+     "Distrito de Portalegre"
+    ]
+   },
+   {
+    "id": "PT-16",
+    "name": "Viana do Castelo",
+    "also": [
+     "Distrito de Viana do Castelo",
+     "Vianna do Castello"
+    ]
+   },
+   {
+    "id": "PT-05",
+    "name": "Castelo Branco",
+    "also": [
+     "Distrito de Castelo Branco"
+    ]
+   },
+   {
+    "id": "PT-09",
+    "name": "Guarda",
+    "also": [
+     "Distrito da Guarda"
+    ]
+   },
+   {
+    "id": "PT-04",
+    "name": "Bragança",
+    "also": [
+     "Braganza",
+     "Distrito de Braganca"
+    ]
+   },
+   {
+    "id": "PT-17",
+    "name": "Vila Real",
+    "also": [
+     "Distrito de Vila Real",
+     "Villa Real"
+    ]
+   },
+   {
+    "id": "PT-03",
+    "name": "Braga",
+    "also": [
+     "Distrito de Braga"
+    ]
+   },
+   {
+    "id": "PT-08",
+    "name": "Faro",
+    "also": [
+     "Distrito de Faro"
+    ]
+   },
+   {
+    "id": "PT-02",
+    "name": "Beja",
+    "also": [
+     "Distrito de Beja"
+    ]
+   },
+   {
+    "id": "PT-15",
+    "name": "Setúbal",
+    "also": [
+     "Distrito de Setubal"
+    ]
+   },
+   {
+    "id": "PT-11",
+    "name": "Lisboa",
+    "also": [
+     "Distrito de Lisboa",
+     "Lisbon",
+     "Lisbona",
+     "Lisbonne",
+     "Lissabon"
+    ]
+   },
+   {
+    "id": "PT-14",
+    "name": "Santarém",
+    "also": [
+     "Distrito de Santarem"
+    ]
+   },
+   {
+    "id": "PT-10",
+    "name": "Leiria",
+    "also": [
+     "Distrito de Leiria"
+    ]
+   },
+   {
+    "id": "PT-06",
+    "name": "Coimbra",
+    "also": [
+     "Distrito de Coimbra"
+    ]
+   },
+   {
+    "id": "PT-01",
+    "name": "Aveiro",
+    "also": [
+     "Distrito de Aveiro"
+    ]
+   },
+   {
+    "id": "PT-13",
+    "name": "Porto",
+    "also": [
+     "Distrito do Porto",
+     "Oporto"
+    ]
+   },
+   {
+    "id": "PT-30",
+    "name": "Madeira",
+    "also": [
+     "Regiao Autonoma da Madeira"
+    ]
+   },
+   {
+    "id": "PT-20",
+    "name": "Azores",
+    "also": [
+     "Açores",
+     "Regiao Autonoma dos Acores"
+    ]
+   },
+   {
+    "id": "PT-18",
+    "name": "Viseu",
+    "also": [
+     "Distrito de Viseu",
+     "Vizeu"
+    ]
+   }
+  ]
+ },
+ "NLD": {
+  "country": "Netherlands",
+  "iso3": "NLD",
+  "regions": [
+   {
+    "id": "NL-GR",
+    "name": "Groningen",
+    "also": [
+     "Groninga",
+     "Groningue",
+     "Provincie Groningen"
+    ]
+   },
+   {
+    "id": "NL-DR",
+    "name": "Drenthe",
+    "also": [
+     "Provincie Drenthe"
+    ]
+   },
+   {
+    "id": "NL-OV",
+    "name": "Overijssel",
+    "also": [
+     "Provincie Overijssel"
+    ]
+   },
+   {
+    "id": "NL-GE",
+    "name": "Gelderland",
+    "also": [
+     "Geldern",
+     "Gheldria",
+     "Guelders",
+     "Gueldre",
+     "Provincie Gelderland"
+    ]
+   },
+   {
+    "id": "NL-LI",
+    "name": "Limburg",
+    "also": [
+     "Limbourg",
+     "Limburgo",
+     "Provincie Limburg"
+    ]
+   },
+   {
+    "id": "NL-ZE",
+    "name": "Zeeland",
+    "also": [
+     "Provincie Zeeland",
+     "Zelanda",
+     "Zelândia",
+     "Zélande"
+    ]
+   },
+   {
+    "id": "NL-NB",
+    "name": "Noord-Brabant",
+    "also": [
+     "Brabant-septentrional",
+     "Brabante del Norte",
+     "Brabante do Norte",
+     "Brabante settentrionale",
+     "Nord-Brabant",
+     "Nort"
+    ]
+   },
+   {
+    "id": "NL-ZH",
+    "name": "Zuid-Holland",
+    "also": [
+     "Hollande-méridionale",
+     "Provincie Zuid-Holland",
+     "South Holland"
+    ]
+   },
+   {
+    "id": "NL-NH",
+    "name": "Noord-Holland",
+    "also": [
+     "Holanda do Norte",
+     "Hollande-septentrionale",
+     "North Holland",
+     "Provincie Noord-Holland"
+    ]
+   },
+   {
+    "id": "NL-FR",
+    "name": "Friesland",
+    "also": [
+     "Frise",
+     "Frisia",
+     "Frísia",
+     "Provincie Friesland"
+    ]
+   },
+   {
+    "id": "NL-BQ1",
+    "name": "Bonaire",
+    "also": []
+   },
+   {
+    "id": "NL-BQ3",
+    "name": "St. Eustatius",
+    "also": [
+     "Sint Eustatius"
+    ]
+   },
+   {
+    "id": "NL-BQ2",
+    "name": "Saba",
+    "also": []
+   },
+   {
+    "id": "NL-FL",
+    "name": "Flevoland",
+    "also": [
+     "Provincie Flevoland"
+    ]
+   },
+   {
+    "id": "NL-UT",
+    "name": "Utrecht",
+    "also": [
+     "Provincie Utrecht"
+    ]
+   }
+  ]
+ },
+ "POL": {
+  "country": "Poland",
+  "iso3": "POL",
+  "regions": [
+   {
+    "id": "PL-SL",
+    "name": "Silesian",
+    "also": [
+     "Silesian Voivodeship",
+     "Slaskie",
+     "Wojewodztwo Slaskie"
+    ]
+   },
+   {
+    "id": "PL-MA",
+    "name": "Lesser Poland",
+    "also": [
+     "Lesser Poland Voivodeship",
+     "Malopolskie",
+     "Wojewodztwo Malopolskie"
+    ]
+   },
+   {
+    "id": "PL-PK",
+    "name": "Subcarpathian",
+    "also": [
+     "Podkarpackie",
+     "Podkarpackie Voivodeship",
+     "Wojewodztwo Podkarpackie"
+    ]
+   },
+   {
+    "id": "PL-DS",
+    "name": "Lower Silesian",
+    "also": [
+     "Dolnoslaskie",
+     "Lower Silesian Voivodeship",
+     "Wojewodztwo Dolnoslaskie"
+    ]
+   },
+   {
+    "id": "PL-OP",
+    "name": "Opole",
+    "also": [
+     "Opole Voivodeship",
+     "Opolskie",
+     "Wojewodztwo Opolskie"
+    ]
+   },
+   {
+    "id": "PL-PD",
+    "name": "Podlachian",
+    "also": [
+     "Podlaskie",
+     "Podlaskie Voivodeship",
+     "Wojewodztwo Podlaskie"
+    ]
+   },
+   {
+    "id": "PL-WN",
+    "name": "Warmian-Masurian",
+    "also": [
+     "Warmian-Masurian Voivodeship",
+     "Warminsko-Mazurskie",
+     "Wojewodztwo Warminsko-Mazurskie"
+    ]
+   },
+   {
+    "id": "PL-LB",
+    "name": "Lubusz",
+    "also": [
+     "Lubuskie",
+     "Lubusz Voivodeship",
+     "Wojewodztwo Lubuskie"
+    ]
+   },
+   {
+    "id": "PL-ZP",
+    "name": "West Pomeranian",
+    "also": [
+     "West Pomeranian Voivodeship",
+     "Wojewodztwo Zachodniopomorskie",
+     "Zachodniopomorskie"
+    ]
+   },
+   {
+    "id": "PL-LU",
+    "name": "Lublin",
+    "also": [
+     "Lubelskie",
+     "Lublin Voivodeship",
+     "Wojewodztwo Lubelskie"
+    ]
+   },
+   {
+    "id": "PL-PM",
+    "name": "Pomeranian",
+    "also": [
+     "Pomeranian Voivodeship",
+     "Pomorskie",
+     "Wojewodztwo Pomorskie"
+    ]
+   },
+   {
+    "id": "PL-MZ",
+    "name": "Masovian",
+    "also": [
+     "Masovian Voivodeship",
+     "Mazowieckie",
+     "Wojewodztwo Mazowieckie"
+    ]
+   },
+   {
+    "id": "PL-LD",
+    "name": "Łódź",
+    "also": [
+     "Lódzkie",
+     "Wojewodztwo Lodzkie",
+     "Łódź Voivodeship"
+    ]
+   },
+   {
+    "id": "PL-KP",
+    "name": "Kuyavian-Pomeranian",
+    "also": [
+     "Kujawsko-Pomorskie",
+     "Kuyavian-Pomeranian Voivodeship",
+     "Wojewodztwo Kujawsko-Pomorskie"
+    ]
+   },
+   {
+    "id": "PL-WP",
+    "name": "Greater Poland",
+    "also": [
+     "Greater Poland Voivodeship",
+     "Wielkopolskie",
+     "Wojewodztwo Wielkopolskie"
+    ]
+   },
+   {
+    "id": "PL-SK",
+    "name": "Świętokrzyskie",
+    "also": [
+     "Swietokrzyskie",
+     "Wojewodztwo Swietokrzyskie",
+     "Świętokrzyskie Voivodeship"
+    ]
+   }
+  ]
+ },
+ "SWE": {
+  "country": "Sweden",
+  "iso3": "SWE",
+  "regions": [
+   {
+    "id": "SE-BD",
+    "name": "Norrbotten",
+    "also": [
+     "Norrbottens Laen",
+     "Norrbottens län"
+    ]
+   },
+   {
+    "id": "SE-AC",
+    "name": "Västerbotten",
+    "also": [
+     "Vaesterbottens Laen",
+     "Västerbottens län"
+    ]
+   },
+   {
+    "id": "SE-Z",
+    "name": "Jämtland",
+    "also": [
+     "Jaemtlands Laen",
+     "Jämtlands län"
+    ]
+   },
+   {
+    "id": "SE-W",
+    "name": "Dalarna",
+    "also": [
+     "Dalarnas Laen",
+     "Dalecarlia",
+     "Kopparberg"
+    ]
+   },
+   {
+    "id": "SE-S",
+    "name": "Värmland",
+    "also": [
+     "Vaermlands Laen",
+     "Värmlands län"
+    ]
+   },
+   {
+    "id": "SE-O",
+    "name": "Västra Götaland",
+    "also": [
+     "Vaestra Goetalands Laen"
+    ]
+   },
+   {
+    "id": "SE-Y",
+    "name": "Västernorrland",
+    "also": [
+     "Vaesternorrlands Laen",
+     "Västernorrlands län"
+    ]
+   },
+   {
+    "id": "SE-X",
+    "name": "Gävleborg",
+    "also": [
+     "Gaevleborgs Laen",
+     "Gävleborgs län"
+    ]
+   },
+   {
+    "id": "SE-C",
+    "name": "Uppsala",
+    "also": [
+     "Uppsala Laen",
+     "Uppsala län"
+    ]
+   },
+   {
+    "id": "SE-AB",
+    "name": "Stockholm",
+    "also": [
+     "Estocolmo",
+     "Stoccolmo",
+     "Stockholms Laen",
+     "Stockholms län"
+    ]
+   },
+   {
+    "id": "SE-D",
+    "name": "Södermanland",
+    "also": [
+     "Soedermanlands Laen",
+     "Södermanlands län",
+     "Sörmland"
+    ]
+   },
+   {
+    "id": "SE-E",
+    "name": "Östergötland",
+    "also": [
+     "OEstergoetlands Laen",
+     "Östergötlands län"
+    ]
+   },
+   {
+    "id": "SE-H",
+    "name": "Kalmar",
+    "also": [
+     "Kalmar Laen",
+     "Kalmar län"
+    ]
+   },
+   {
+    "id": "SE-K",
+    "name": "Blekinge",
+    "also": [
+     "Blekinge Laen",
+     "Blekinge län"
+    ]
+   },
+   {
+    "id": "SE-M",
+    "name": "Skåne",
+    "also": [
+     "Skane Laen"
+    ]
+   },
+   {
+    "id": "SE-N",
+    "name": "Halland",
+    "also": [
+     "Hallands Laen",
+     "Hallands län"
+    ]
+   },
+   {
+    "id": "SE-I",
+    "name": "Gotland",
+    "also": [
+     "Gothland",
+     "Gotlands Laen",
+     "Gotlands län",
+     "Gottland"
+    ]
+   },
+   {
+    "id": "SE-U",
+    "name": "Västmanland",
+    "also": [
+     "Vaestmanlands Laen",
+     "Västmanlands län"
+    ]
+   },
+   {
+    "id": "SE-F",
+    "name": "Jönköping",
+    "also": [
+     "Joenkoepings Laen",
+     "Jönköpings län"
+    ]
+   },
+   {
+    "id": "SE-T",
+    "name": "Orebro",
+    "also": [
+     "OErebro Laen",
+     "Örebro",
+     "Örebro län"
+    ]
+   },
+   {
+    "id": "SE-G",
+    "name": "Kronoberg",
+    "also": [
+     "Kronobergs Laen",
+     "Kronobergs län"
+    ]
+   }
+  ]
+ },
+ "TUR": {
+  "country": "Turkey",
+  "iso3": "TUR",
+  "regions": [
+   {
+    "id": "TR-75",
+    "name": "Ardahan",
+    "also": []
+   },
+   {
+    "id": "TR-08",
+    "name": "Artvin",
+    "also": [
+     "Çoruh"
+    ]
+   },
+   {
+    "id": "TR-73",
+    "name": "Sirnak",
+    "also": [
+     "Şırnak"
+    ]
+   },
+   {
+    "id": "TR-30",
+    "name": "Hakkari",
+    "also": [
+     "Hakkâri"
+    ]
+   },
+   {
+    "id": "TR-76",
+    "name": "Iğdir",
+    "also": [
+     "Igdir",
+     "Iğdır"
+    ]
+   },
+   {
+    "id": "TR-04",
+    "name": "Agri",
+    "also": [
+     "Ağri",
+     "Ağrı",
+     "Karaköse"
+    ]
+   },
+   {
+    "id": "TR-65",
+    "name": "Van",
+    "also": []
+   },
+   {
+    "id": "TR-39",
+    "name": "Kirklareli",
+    "also": [
+     "Kırklareli"
+    ]
+   },
+   {
+    "id": "TR-22",
+    "name": "Edirne",
+    "also": [
+     "Adrianopel",
+     "Adrianople"
+    ]
+   },
+   {
+    "id": "TR-36",
+    "name": "Kars",
+    "also": []
+   },
+   {
+    "id": "TR-47",
+    "name": "Mardin",
+    "also": []
+   },
+   {
+    "id": "TR-63",
+    "name": "Sanliurfa",
+    "also": [
+     "Urfa",
+     "Şanlıurfa"
+    ]
+   },
+   {
+    "id": "TR-79",
+    "name": "Kilis",
+    "also": []
+   },
+   {
+    "id": "TR-27",
+    "name": "Gaziantep",
+    "also": []
+   },
+   {
+    "id": "TR-31",
+    "name": "Hatay",
+    "also": []
+   },
+   {
+    "id": "TR-34",
+    "name": "Istanbul",
+    "also": [
+     "Constantinople",
+     "Estambul",
+     "Istambul",
+     "Konstantinopel",
+     "Stamboul",
+     "İstanbul"
+    ]
+   },
+   {
+    "id": "TR-59",
+    "name": "Tekirdag",
+    "also": [
+     "Tekirdağ"
+    ]
+   },
+   {
+    "id": "TR-17",
+    "name": "Çanakkale",
+    "also": [
+     "Canakkale"
+    ]
+   },
+   {
+    "id": "TR-53",
+    "name": "Rize",
+    "also": []
+   },
+   {
+    "id": "TR-61",
+    "name": "Trabzon",
+    "also": [
+     "Trapezunt",
+     "Trebizond",
+     "Trebizonda",
+     "Trébizonde"
+    ]
+   },
+   {
+    "id": "TR-28",
+    "name": "Giresun",
+    "also": [
+     "Kerasund"
+    ]
+   },
+   {
+    "id": "TR-52",
+    "name": "Ordu",
+    "also": []
+   },
+   {
+    "id": "TR-55",
+    "name": "Samsun",
+    "also": []
+   },
+   {
+    "id": "TR-57",
+    "name": "Sinop",
+    "also": []
+   },
+   {
+    "id": "TR-37",
+    "name": "Kastamonu",
+    "also": []
+   },
+   {
+    "id": "TR-74",
+    "name": "Bartın",
+    "also": [
+     "Bartin"
+    ]
+   },
+   {
+    "id": "TR-67",
+    "name": "Zinguldak",
+    "also": [
+     "Zonguldak"
+    ]
+   },
+   {
+    "id": "TR-81",
+    "name": "Düzce",
+    "also": [
+     "Duezce"
+    ]
+   },
+   {
+    "id": "TR-54",
+    "name": "Sakarya",
+    "also": []
+   },
+   {
+    "id": "TR-41",
+    "name": "Kocaeli",
+    "also": [
+     "İzmit"
+    ]
+   },
+   {
+    "id": "TR-77",
+    "name": "Yalova",
+    "also": []
+   },
+   {
+    "id": "TR-16",
+    "name": "Bursa",
+    "also": [
+     "Brousse",
+     "Brusa",
+     "Brussa",
+     "Burssa"
+    ]
+   },
+   {
+    "id": "TR-10",
+    "name": "Balikesir",
+    "also": [
+     "Balikisri",
+     "Balıkesir"
+    ]
+   },
+   {
+    "id": "TR-35",
+    "name": "Izmir",
+    "also": [
+     "Esmirna",
+     "Smirne",
+     "Smyrna",
+     "İzmir"
+    ]
+   },
+   {
+    "id": "TR-09",
+    "name": "Aydin",
+    "also": [
+     "Aydın"
+    ]
+   },
+   {
+    "id": "TR-48",
+    "name": "Mugla",
+    "also": [
+     "Muğla"
+    ]
+   },
+   {
+    "id": "TR-07",
+    "name": "Antalya",
+    "also": [
+     "Adalia",
+     "Anatolia"
+    ]
+   },
+   {
+    "id": "TR-33",
+    "name": "Mersin",
+    "also": [
+     "Icel",
+     "İçel"
+    ]
+   },
+   {
+    "id": "TR-01",
+    "name": "Adana",
+    "also": [
+     "Seyhan"
+    ]
+   },
+   {
+    "id": "TR-14",
+    "name": "Bolu",
+    "also": []
+   },
+   {
+    "id": "TR-06",
+    "name": "Ankara",
+    "also": [
+     "Ancara",
+     "Angora"
+    ]
+   },
+   {
+    "id": "TR-11",
+    "name": "Bilecik",
+    "also": []
+   },
+   {
+    "id": "TR-26",
+    "name": "Eskisehir",
+    "also": [
+     "Eskişehir"
+    ]
+   },
+   {
+    "id": "TR-18",
+    "name": "Çankiri",
+    "also": [
+     "Cankiri",
+     "Changra",
+     "Çankırı"
+    ]
+   },
+   {
+    "id": "TR-78",
+    "name": "Karabük",
+    "also": [
+     "Karabuek"
+    ]
+   },
+   {
+    "id": "TR-60",
+    "name": "Tokat",
+    "also": []
+   },
+   {
+    "id": "TR-58",
+    "name": "Sivas",
+    "also": []
+   },
+   {
+    "id": "TR-19",
+    "name": "Çorum",
+    "also": [
+     "Corum"
+    ]
+   },
+   {
+    "id": "TR-05",
+    "name": "Amasya",
+    "also": []
+   },
+   {
+    "id": "TR-43",
+    "name": "Kütahya",
+    "also": [
+     "Kuetahya",
+     "Kütanya"
+    ]
+   },
+   {
+    "id": "TR-42",
+    "name": "Konya",
+    "also": [
+     "Konieh",
+     "Kunja"
+    ]
+   },
+   {
+    "id": "TR-70",
+    "name": "Karaman",
+    "also": []
+   },
+   {
+    "id": "TR-51",
+    "name": "Nigde",
+    "also": [
+     "Niğde"
+    ]
+   },
+   {
+    "id": "TR-38",
+    "name": "Kayseri",
+    "also": []
+   },
+   {
+    "id": "TR-32",
+    "name": "Isparta",
+    "also": []
+   },
+   {
+    "id": "TR-45",
+    "name": "Manisa",
+    "also": []
+   },
+   {
+    "id": "TR-20",
+    "name": "Denizli",
+    "also": []
+   },
+   {
+    "id": "TR-15",
+    "name": "Burdur",
+    "also": []
+   },
+   {
+    "id": "TR-68",
+    "name": "Aksaray",
+    "also": []
+   },
+   {
+    "id": "TR-50",
+    "name": "Nevsehir",
+    "also": [
+     "Nevşehir"
+    ]
+   },
+   {
+    "id": "TR-66",
+    "name": "Yozgat",
+    "also": []
+   },
+   {
+    "id": "TR-40",
+    "name": "Kirsehir",
+    "also": [
+     "Kırşehir"
+    ]
+   },
+   {
+    "id": "TR-64",
+    "name": "Usak",
+    "also": [
+     "Uşak"
+    ]
+   },
+   {
+    "id": "TR-24",
+    "name": "Erzincan",
+    "also": []
+   },
+   {
+    "id": "TR-62",
+    "name": "Tunceli",
+    "also": []
+   },
+   {
+    "id": "TR-03",
+    "name": "Afyonkarahisar",
+    "also": [
+     "Afyon"
+    ]
+   },
+   {
+    "id": "TR-71",
+    "name": "Kinkkale",
+    "also": [
+     "Kirikkale",
+     "Kırıkkale"
+    ]
+   },
+   {
+    "id": "TR-46",
+    "name": "K. Maras",
+    "also": [
+     "Kahramanmaras",
+     "Kahramanmaraş"
+    ]
+   },
+   {
+    "id": "TR-49",
+    "name": "Mus",
+    "also": [
+     "Muş"
+    ]
+   },
+   {
+    "id": "TR-25",
+    "name": "Erzurum",
+    "also": []
+   },
+   {
+    "id": "TR-44",
+    "name": "Malatya",
+    "also": []
+   },
+   {
+    "id": "TR-23",
+    "name": "Elazig",
+    "also": [
+     "Elazığ"
+    ]
+   },
+   {
+    "id": "TR-13",
+    "name": "Bitlis",
+    "also": []
+   },
+   {
+    "id": "TR-12",
+    "name": "Bingöl",
+    "also": [
+     "Bingoel",
+     "Çapakçur"
+    ]
+   },
+   {
+    "id": "TR-80",
+    "name": "Osmaniye",
+    "also": []
+   },
+   {
+    "id": "TR-02",
+    "name": "Adiyaman",
+    "also": [
+     "Adıyaman"
+    ]
+   },
+   {
+    "id": "TR-21",
+    "name": "Diyarbakir",
+    "also": [
+     "Diyarbakır"
+    ]
+   },
+   {
+    "id": "TR-72",
+    "name": "Batman",
+    "also": []
+   },
+   {
+    "id": "TR-56",
+    "name": "Siirt",
+    "also": []
+   },
+   {
+    "id": "TR-69",
+    "name": "Bayburt",
+    "also": []
+   },
+   {
+    "id": "TR-29",
+    "name": "Gümüshane",
+    "also": [
+     "Guemueshane",
+     "Gümüşhane"
+    ]
+   }
+  ]
+ },
+ "RUS": {
+  "country": "Russia",
+  "iso3": "RUS",
+  "regions": [
+   {
+    "id": "RU-AL",
+    "name": "Gorno-Altay",
+    "also": [
+     "Altai Republic",
+     "Gorno-Altayskaya A.Obl.",
+     "Oirot",
+     "Republic of Altai",
+     "Respublika Altay",
+     "Республика Алтай"
+    ]
+   },
+   {
+    "id": "RU-PSK",
+    "name": "Pskov",
+    "also": [
+     "Pskovskaya Oblast",
+     "Pskovskaya Oblast'",
+     "Псковская область"
+    ]
+   },
+   {
+    "id": "RU-KDA",
+    "name": "Krasnodar",
+    "also": [
+     "Cossacks of the Black Sea",
+     "Krasnodar Krai",
+     "Krasnodarskiy Kray",
+     "Kuban",
+     "Kubanskaya",
+     "Yekaterinodar"
+    ]
+   },
+   {
+    "id": "RU-KC",
+    "name": "Karachay-Cherkess",
+    "also": [
+     "K",
+     "Karachay-Cherkess Republic",
+     "Karachay-Cherkessiya",
+     "Karachayevo-Cherkess Republic",
+     "Karachayevo-Cherkessiya",
+     "Karachayevo-Cherkesskaya Respublika"
+    ]
+   },
+   {
+    "id": "RU-KB",
+    "name": "Kabardin-Balkar",
+    "also": [
+     "Kabard",
+     "Kabardin A.S.S.R.",
+     "Kabardino-Balkaria",
+     "Kabardino-Balkariya",
+     "Kabardino-Balkarsk",
+     "Kabardino-Balkarskaya A.S.S.R."
+    ]
+   },
+   {
+    "id": "RU-SE",
+    "name": "North Ossetia",
+    "also": [
+     "Kuzey Osetya",
+     "North Ossetian A.S.S.R.",
+     "Republic of North Osetia-Alania",
+     "Republic of North Ossetia-Alania",
+     "Respublika Severnaya Osetiya",
+     "Severnaya Osetiya-Alaniya"
+    ]
+   },
+   {
+    "id": "RU-IN",
+    "name": "Ingush",
+    "also": [
+     "Ingouchie",
+     "Inguchétia",
+     "Inguschetien",
+     "Ingush Republic",
+     "Ingushetia",
+     "Ingushetiya"
+    ]
+   },
+   {
+    "id": "RU-CE",
+    "name": "Chechnya",
+    "also": [
+     "Cecenia",
+     "Chechen Republic",
+     "Chechen-Ingush A.S.S.R.",
+     "Chechenia",
+     "Checheno-Ingushetia",
+     "Chechenskaya Respublika"
+    ]
+   },
+   {
+    "id": "RU-DA",
+    "name": "Dagestan",
+    "also": [
+     "Dagestanskaya A.S.S.R.",
+     "Daghestan",
+     "Dagistan",
+     "Republic of Dagestan",
+     "Respublika Dagestan",
+     "Республика Дагестан"
+    ]
+   },
+   {
+    "id": "RU-MUR",
+    "name": "Murmansk",
+    "also": [
+     "Murmanskaya Oblast",
+     "Murmanskaya Oblast'",
+     "Мурманская область"
+    ]
+   },
+   {
+    "id": "RU-KR",
+    "name": "Karelia",
+    "also": [
+     "Karel'skaya A.S.S.R.",
+     "Karelian A.S.S.R.",
+     "Kareliya",
+     "Karelo-Finnish A.S.S.R.",
+     "Olonets",
+     "Olonetskaya G."
+    ]
+   },
+   {
+    "id": "RU-LEN",
+    "name": "Leningrad",
+    "also": [
+     "Leningradskaya Oblast",
+     "Leningradskaya Oblast'",
+     "Saint Petersburg",
+     "Sankt-Peterburgskaya G.",
+     "Ленинградская область"
+    ]
+   },
+   {
+    "id": "RU-KGD",
+    "name": "Kaliningrad",
+    "also": [
+     "Kaliningradskaya Oblast",
+     "Kaliningradskaya Oblast'",
+     "Калининградская область"
+    ]
+   },
+   {
+    "id": "RU-SMO",
+    "name": "Smolensk",
+    "also": [
+     "Smolenskaya Oblast",
+     "Smolenskaya Oblast'",
+     "Смоленская область"
+    ]
+   },
+   {
+    "id": "RU-BRY",
+    "name": "Bryansk",
+    "also": [
+     "Bryanskaya Oblast",
+     "Bryanskaya Oblast'",
+     "Брянская область"
+    ]
+   },
+   {
+    "id": "RU-KRS",
+    "name": "Kursk",
+    "also": [
+     "Kurskaya Oblast",
+     "Kurskaya Oblast'",
+     "Курская область"
+    ]
+   },
+   {
+    "id": "RU-BEL",
+    "name": "Belgorod",
+    "also": [
+     "Belgorodskaya Oblast",
+     "Belgorodskaya Oblast'",
+     "Белгородская область"
+    ]
+   },
+   {
+    "id": "RU-VOR",
+    "name": "Voronezh",
+    "also": [
+     "Voronezhskaya Oblast",
+     "Voronezhskaya Oblast'",
+     "Воронежская область"
+    ]
+   },
+   {
+    "id": "RU-ROS",
+    "name": "Rostov",
+    "also": [
+     "Province of the Don Cossacks",
+     "Provinz des Donischen Heeres",
+     "Rostovskaya Oblast",
+     "Rostovskaya Oblast'",
+     "Voyska Donskovo",
+     "Ростовская область"
+    ]
+   },
+   {
+    "id": "RU-BU",
+    "name": "Buryat",
+    "also": [
+     "Buryat-Mongol A.S.S.R.",
+     "Buryatiya",
+     "Buryatskaya A.S.S.R.",
+     "Republic of Buryatia",
+     "Respublika Buryatiya",
+     "Республика Бурятия"
+    ]
+   },
+   {
+    "id": "RU-TY",
+    "name": "Tuva",
+    "also": [
+     "Republic of Tuva",
+     "Republic of Tyva",
+     "Respublika Tyva",
+     "Tuva Republic",
+     "Tuvinskaya A.S.S.R.",
+     "Tyva"
+    ]
+   },
+   {
+    "id": "RU-ZAB",
+    "name": "Chita",
+    "also": [
+     "Chitinskaya Oblast",
+     "Transbaikalia",
+     "Transbaikalien",
+     "Zabaykal'skaya",
+     "Zabaykal'skiy Kray",
+     "Zabaykalsky Krai"
+    ]
+   },
+   {
+    "id": "RU-AMU",
+    "name": "Amur",
+    "also": [
+     "Amurskaya Oblast",
+     "Amurskaya Oblast'",
+     "Амурская область"
+    ]
+   },
+   {
+    "id": "RU-YEV",
+    "name": "Yevrey",
+    "also": [
+     "Den jødiske autonome oblasten",
+     "Evrey",
+     "Evreyskaya AOb",
+     "Eврейская АОб",
+     "Jewish",
+     "Jewish A.Obl."
+    ]
+   },
+   {
+    "id": "RU-KHA",
+    "name": "Khabarovsk",
+    "also": [
+     "Khabarovsk Krai",
+     "Khabarovskiy Kray",
+     "Хабаровский край"
+    ]
+   },
+   {
+    "id": "RU-PRI",
+    "name": "Primor'ye",
+    "also": [
+     "Küsten-Gebiet",
+     "Maritime Territory",
+     "Primorsk",
+     "Primorskiy Kray",
+     "Primorsky Krai",
+     "Приморский край"
+    ]
+   },
+   {
+    "id": "RU-TYU",
+    "name": "Tyumen'",
+    "also": [
+     "Tobol'sk",
+     "Tobol'skaya G.",
+     "Tyumen",
+     "Tyumenskaya Oblast",
+     "Tyumenskaya Oblast'",
+     "Тюменская область"
+    ]
+   },
+   {
+    "id": "RU-KGN",
+    "name": "Kurgan",
+    "also": [
+     "Kurganskaya Oblast",
+     "Kurganskaya Oblast'",
+     "Курганская область"
+    ]
+   },
+   {
+    "id": "RU-OMS",
+    "name": "Omsk",
+    "also": [
+     "Omskaya Oblast",
+     "Omskaya Oblast'",
+     "Омская область"
+    ]
+   },
+   {
+    "id": "RU-NVS",
+    "name": "Novosibirsk",
+    "also": [
+     "Novosibirskaya Oblast",
+     "Novosibirskaya Oblast'",
+     "Новосибирская область"
+    ]
+   },
+   {
+    "id": "RU-CHE",
+    "name": "Chelyabinsk",
+    "also": [
+     "Chelyabinskaya",
+     "Chelyabinskaya Oblast'",
+     "Челябинская область"
+    ]
+   },
+   {
+    "id": "RU-ALT",
+    "name": "Altay",
+    "also": [
+     "Altai Republic",
+     "Altayskiy Kray",
+     "Алтайский край"
+    ]
+   },
+   {
+    "id": "RU-ORE",
+    "name": "Orenburg",
+    "also": [
+     "Chkalov",
+     "Orenburgskaya",
+     "Orenburgskaya Oblast",
+     "Orenburgskaya Oblast'",
+     "Оренбургская область"
+    ]
+   },
+   {
+    "id": "RU-SAR",
+    "name": "Saratov",
+    "also": [
+     "Saratovskaya Oblast",
+     "Saratovskaya Oblast'",
+     "Саратовская область"
+    ]
+   },
+   {
+    "id": "RU-AST",
+    "name": "Astrakhan'",
+    "also": [
+     "Astrachan",
+     "Astrakhan",
+     "Astrakhanskaya Oblast",
+     "Astrakhanskaya Oblast'",
+     "Астраханская область"
+    ]
+   },
+   {
+    "id": "RU-VGG",
+    "name": "Volgograd",
+    "also": [
+     "Stalingrad",
+     "Volgogradskaya Oblast",
+     "Volgogradskaya Oblast'",
+     "Волгоградская область"
+    ]
+   },
+   {
+    "id": "UA-43",
+    "name": "Crimea",
+    "also": [
+     "Autonomous Republic of Crimea",
+     "Avtonomna Respublika Krym",
+     "Crimée",
+     "Criméia",
+     "Krim",
+     "Krymskaya Respublika"
+    ]
+   },
+   {
+    "id": "RU-MAG",
+    "name": "Maga Buryatdan",
+    "also": [
+     "Magadan",
+     "Magadanskaya Oblast",
+     "Magadanskaya Oblast'",
+     "Магаданская область"
+    ]
+   },
+   {
+    "id": "RU-SAK",
+    "name": "Sakhalin",
+    "also": [
+     "Sakhalinskaya Oblast",
+     "Sakhalinskaya Oblast'",
+     "Сахалинская область"
+    ]
+   },
+   {
+    "id": "UA-40",
+    "name": "Sevastopol",
+    "also": [
+     "Misto Sevastopol'"
+    ]
+   },
+   {
+    "id": "RU-CHU",
+    "name": "Chukchi Autonomous Okrug",
+    "also": [
+     "Chukotka Autonomous Okrug",
+     "Chukotskiy Avtonomnyy Okrug"
+    ]
+   },
+   {
+    "id": "RU-YAN",
+    "name": "Yamal-Nenets",
+    "also": [
+     "Yamalo-Nenets Autonomous Okrug",
+     "Yamalo-Nenetskiy A.Okr",
+     "Yamalo-Nenetskiy Avtonomnyy Okrug",
+     "Ямало-Ненецкий АОк"
+    ]
+   },
+   {
+    "id": "RU-NEN",
+    "name": "Nenets",
+    "also": [
+     "Nenets Autonomous Okrug",
+     "Nenetskiy A.Okr.",
+     "Nenetskiy AOk",
+     "Nenetskiy Avtonomnyy Okrug",
+     "Ненецкий АОк"
+    ]
+   },
+   {
+    "id": "RU-SA",
+    "name": "Sakha (Yakutia)",
+    "also": [
+     "Chukotka",
+     "Chukotskiy AOk",
+     "Respublika Sakha (Yakutiya)",
+     "Sakha Republic",
+     "Чукотский АОк"
+    ]
+   },
+   {
+    "id": "RU-SPE",
+    "name": "City of St. Petersburg",
+    "also": [
+     "Saint Petersburg",
+     "Sankt-Peterburg",
+     "Sankt-Peterburg gorsovet",
+     "Санкт-Петербург (горсовет)"
+    ]
+   },
+   {
+    "id": "RU-ARK",
+    "name": "Arkhangel'sk",
+    "also": [
+     "Arkhangel'skaya Oblast'",
+     "Arkhangelsk",
+     "Vologodskaya Oblast",
+     "Вологодская область"
+    ]
+   },
+   {
+    "id": "RU-KYA",
+    "name": "Krasnoyarsk",
+    "also": [
+     "Krasnoyarsk Krai",
+     "Krasnoyarskiy Kray",
+     "Yeniseisk",
+     "Yeniseyskaya G.",
+     "Красноярский край"
+    ]
+   },
+   {
+    "id": "RU-KL",
+    "name": "Kalmyk",
+    "also": [
+     "Kalmykiya",
+     "Kalmytskaya A.S.S.R.",
+     "Khalmg Tangch",
+     "Republic of Kalmykia",
+     "Respublika Kalmykiya",
+     "Республика Калмыкия"
+    ]
+   },
+   {
+    "id": "RU-KAM",
+    "name": "Kamchatka",
+    "also": [
+     "Kamchatka Krai",
+     "Kamchatskaya Oblast",
+     "Kamtchatski Kray",
+     "Kamçatka"
+    ]
+   },
+   {
+    "id": "RU-X01~",
+    "name": null,
+    "also": []
+   },
+   {
+    "id": "RU-BA",
+    "name": "Bashkortostan",
+    "also": [
+     "Bashkir",
+     "Bashkiriya",
+     "Bashkirskaya A.S.S.R.",
+     "Republic of Bashkortostan",
+     "Respublika Bashkortostan",
+     "Республика Башкортостан"
+    ]
+   },
+   {
+    "id": "RU-SVE",
+    "name": "Sverdlovsk",
+    "also": [
+     "Sverdlovskaya Oblast",
+     "Sverdlovskaya Oblast'",
+     "Yekaterinburg",
+     "Свердловская область"
+    ]
+   },
+   {
+    "id": "RU-KHM",
+    "name": "Khanty-Mansiy",
+    "also": [
+     "Khanty-Mansi Autonomous Okrug",
+     "Khanty-Mansiysk",
+     "Khanty-Mansiyskiy A.Okr.",
+     "Khanty-Mansiyskiy A.Okr.-Yugra",
+     "Khanty-Mansiyskiy AOk",
+     "Khanty-Mansiyskiy Avtonomnyy Okrug"
+    ]
+   },
+   {
+    "id": "RU-LIP",
+    "name": "Lipetsk",
+    "also": [
+     "Lipetskaya Oblast",
+     "Lipetskaya Oblast'",
+     "Липецкая область"
+    ]
+   },
+   {
+    "id": "RU-TAM",
+    "name": "Tambov",
+    "also": [
+     "Tambovskaya Oblast",
+     "Tambovskaya Oblast'",
+     "Тамбовская область"
+    ]
+   },
+   {
+    "id": "RU-TOM",
+    "name": "Tomsk",
+    "also": [
+     "Tomskaya",
+     "Tomskaya Oblast'",
+     "Томская область"
+    ]
+   },
+   {
+    "id": "RU-TA",
+    "name": "Tatarstan",
+    "also": [
+     "Kazan",
+     "Kazanskaya G.",
+     "Republic of Tatarstan",
+     "Respublika Tatars",
+     "Respublika Tatarstan",
+     "Tatar A.S.S.R."
+    ]
+   },
+   {
+    "id": "RU-ULY",
+    "name": "Ul'yanovsk",
+    "also": [
+     "Simbirsk",
+     "Simbirskaya G.",
+     "Ul'yanovskaya Oblast",
+     "Ul'yanovskaya Oblast'",
+     "Ulyanovsk",
+     "Ульяновская область"
+    ]
+   },
+   {
+    "id": "RU-PNZ",
+    "name": "Penza",
+    "also": [
+     "Penzenskaya Oblast",
+     "Penzenskaya Oblast'",
+     "Пензенская область"
+    ]
+   },
+   {
+    "id": "RU-KEM",
+    "name": "Kemerovo",
+    "also": [
+     "Kemerovskaya Oblast",
+     "Kemerovskaya Oblast'",
+     "Кемеровская область"
+    ]
+   },
+   {
+    "id": "RU-ORL",
+    "name": "Orel",
+    "also": [
+     "Or'ol",
+     "Orlovskaya",
+     "Orlovskaya Oblast",
+     "Orlovskaya Oblast'",
+     "Oryol",
+     "Орловская область"
+    ]
+   },
+   {
+    "id": "RU-IRK",
+    "name": "Irkutsk",
+    "also": [
+     "Irkutskaya Oblast",
+     "Irkutskaya Oblast'",
+     "Иркутская область"
+    ]
+   },
+   {
+    "id": "RU-KK",
+    "name": "Khakass",
+    "also": [
+     "Khakassiya",
+     "Khakasskaya A.Obl.",
+     "Republic of Khakasia",
+     "Republic of Khakassia",
+     "Respublika Khakasiya",
+     "Республика Хакасия"
+    ]
+   },
+   {
+    "id": "RU-MO",
+    "name": "Mordovia",
+    "also": [
+     "Mordov",
+     "Mordovian A.S.S.R.",
+     "Mordvian Autonomous Republic",
+     "Mordvinia",
+     "Republic of Mordovia",
+     "Respublika Mordoviya"
+    ]
+   },
+   {
+    "id": "RU-KLU",
+    "name": "Kaluga",
+    "also": [
+     "Kaluzhskaya Oblast",
+     "Kaluzhskaya Oblast'",
+     "Калужская область"
+    ]
+   },
+   {
+    "id": "RU-KOS",
+    "name": "Kostroma",
+    "also": [
+     "Kostromskaya",
+     "Kostromskaya Oblast'",
+     "Костромская область"
+    ]
+   },
+   {
+    "id": "RU-YAR",
+    "name": "Yaroslavl'",
+    "also": [
+     "Yaroslavl",
+     "Yaroslavskaya Oblast",
+     "Yaroslavskaya Oblast'",
+     "Ярославская область"
+    ]
+   },
+   {
+    "id": "RU-VLA",
+    "name": "Vladimir",
+    "also": [
+     "Vladimirskaya",
+     "Vladimirskaya Oblast'",
+     "Владимирская область"
+    ]
+   },
+   {
+    "id": "RU-RYA",
+    "name": "Ryazan'",
+    "also": [
+     "Ryazan",
+     "Ryazanskaya Oblast",
+     "Ryazanskaya Oblast'",
+     "Рязанская область"
+    ]
+   },
+   {
+    "id": "RU-IVA",
+    "name": "Ivanovo",
+    "also": [
+     "Ivanovskaya Oblast",
+     "Ivanovskaya Oblast'",
+     "Ивановская область"
+    ]
+   },
+   {
+    "id": "RU-NIZ",
+    "name": "Nizhegorod",
+    "also": [
+     "Gor'kiy",
+     "Gor'kovskaya",
+     "Gorky",
+     "Nizhegorodskaya",
+     "Nizhegorodskaya Oblast'",
+     "Nizhniy-Novgorod"
+    ]
+   },
+   {
+    "id": "RU-TUL",
+    "name": "Tula",
+    "also": [
+     "Tul'skaya",
+     "Tul'skaya Oblast'",
+     "Tulskaya Oblast",
+     "Тульская область"
+    ]
+   },
+   {
+    "id": "RU-CU",
+    "name": "Chuvash",
+    "also": [
+     "Chuvash Republic",
+     "Chuvashiya",
+     "Chuvashskaya A.S.S.R.",
+     "Chuvashskaya Respublika",
+     "Чувашская Республика"
+    ]
+   },
+   {
+    "id": "RU-VLG",
+    "name": "Vologda",
+    "also": [
+     "Vologodskaya Oblast",
+     "Vologodskaya Oblast'",
+     "Вологодская область"
+    ]
+   },
+   {
+    "id": "RU-NGR",
+    "name": "Novgorod",
+    "also": [
+     "Novgorodskaya Oblast",
+     "Novgorodskaya Oblast'",
+     "Новгородская область"
+    ]
+   },
+   {
+    "id": "RU-TVE",
+    "name": "Tver'",
+    "also": [
+     "Kalinin",
+     "Kalininskaya",
+     "Tver",
+     "Tverskaya Oblast",
+     "Tverskaya Oblast'",
+     "Тверская область"
+    ]
+   },
+   {
+    "id": "RU-MOW",
+    "name": "Moskovskaya",
+    "also": [
+     "Moscow",
+     "Moskovskaya Oblast",
+     "Moskovskaya Oblast'",
+     "Московская область"
+    ]
+   },
+   {
+    "id": "RU-MOS",
+    "name": "Moskva",
+    "also": [
+     "Mosca",
+     "Moscou",
+     "Moscow",
+     "Mosc£",
+     "Moskau",
+     "Moskova"
+    ]
+   },
+   {
+    "id": "RU-ME",
+    "name": "Mariy-El",
+    "also": [
+     "Mari",
+     "Mari El Republic",
+     "Mari-El",
+     "Mariyskaya A.S.S.R.",
+     "Republic of Mari El",
+     "Respublika Mariy El"
+    ]
+   },
+   {
+    "id": "RU-KIR",
+    "name": "Kirov",
+    "also": [
+     "Kirovskaya Oblast",
+     "Kirovskaya Oblast'",
+     "Vyatka",
+     "Vyatskaya G.",
+     "Кировская область"
+    ]
+   },
+   {
+    "id": "RU-UD",
+    "name": "Udmurt",
+    "also": [
+     "Udmurt Republic",
+     "Udmurtiya",
+     "Udmurtskaya A.S.S.R.",
+     "Udmurtskaya Respublika",
+     "Удмуртская Республика"
+    ]
+   },
+   {
+    "id": "RU-KO",
+    "name": "Komi",
+    "also": [
+     "Komi A.S.S.R.",
+     "Komi Republic",
+     "Republic of Komi",
+     "Respublika Komi",
+     "Республика Коми"
+    ]
+   },
+   {
+    "id": "RU-PER",
+    "name": "Perm'",
+    "also": [
+     "Molotov",
+     "Perm Krai",
+     "Permskaya Oblast",
+     "Пермская область"
+    ]
+   },
+   {
+    "id": "RU-SAM",
+    "name": "Samara",
+    "also": [
+     "Kuybyshev",
+     "Kuybyshevskaya",
+     "Samarskaya Oblast",
+     "Samarskaya Oblast'",
+     "Самарская область"
+    ]
+   },
+   {
+    "id": "RU-STA",
+    "name": "Stavropol'",
+    "also": [
+     "Stavropol Krai",
+     "Stavropol'skiy Kray",
+     "Stavropolskiy Kray",
+     "Ставропольский край"
+    ]
+   },
+   {
+    "id": "RU-AD",
+    "name": "Adygey",
+    "also": [
+     "Adygea",
+     "Adygeya",
+     "Adygeyskaya A.Obl.",
+     "Adygheya",
+     "Republic of Adygea",
+     "Republic of Adygeya"
+    ]
+   }
+  ]
+ },
+ "ZAF": {
+  "country": "South Africa",
+  "iso3": "ZAF",
+  "regions": [
+   {
+    "id": "ZA-NC",
+    "name": "Northern Cape",
+    "also": [
+     "Noord-Kaap",
+     "Province of Northern Cape"
+    ]
+   },
+   {
+    "id": "ZA-NL",
+    "name": "KwaZulu-Natal",
+    "also": [
+     "Natal and Zululand",
+     "Province of KwaZulu-Natal"
+    ]
+   },
+   {
+    "id": "ZA-FS",
+    "name": "Free State",
+    "also": [
+     "Orange Free State",
+     "Vrystaat"
+    ]
+   },
+   {
+    "id": "ZA-EC",
+    "name": "Eastern Cape",
+    "also": [
+     "Oos-Kaap",
+     "Province of Eastern Cape"
+    ]
+   },
+   {
+    "id": "ZA-LP",
+    "name": "Limpopo",
+    "also": [
+     "Noordelike Provinsie",
+     "Northern Province",
+     "Northern Transvaal"
+    ]
+   },
+   {
+    "id": "ZA-NW",
+    "name": "North West",
+    "also": [
+     "Noordwes",
+     "North-West",
+     "Province of North-West"
+    ]
+   },
+   {
+    "id": "ZA-MP",
+    "name": "Mpumalanga",
+    "also": [
+     "Eastern Transvaal"
+    ]
+   },
+   {
+    "id": "ZA-WC",
+    "name": "Western Cape",
+    "also": [
+     "Province of the Western Cape",
+     "Wes-Kaap"
+    ]
+   },
+   {
+    "id": "ZA-GT",
+    "name": "Gauteng",
+    "also": [
+     "Pretoria/Witwatersrand/Vaal"
+    ]
+   }
+  ]
+ },
+ "NGA": {
+  "country": "Nigeria",
+  "iso3": "NGA",
+  "regions": [
+   {
+    "id": "NG-KE",
+    "name": "Kebbi",
+    "also": [
+     "Kebbi State"
+    ]
+   },
+   {
+    "id": "NG-NI",
+    "name": "Niger",
+    "also": [
+     "Niger State"
+    ]
+   },
+   {
+    "id": "NG-KW",
+    "name": "Kwara",
+    "also": [
+     "Kwara State"
+    ]
+   },
+   {
+    "id": "NG-OG",
+    "name": "Ogun",
+    "also": [
+     "Ogun State"
+    ]
+   },
+   {
+    "id": "NG-OY",
+    "name": "Oyo",
+    "also": [
+     "Oyo State"
+    ]
+   },
+   {
+    "id": "NG-LA",
+    "name": "Lagos",
+    "also": [
+     "Lagos State"
+    ]
+   },
+   {
+    "id": "NG-BO",
+    "name": "Borno",
+    "also": [
+     "Borno State"
+    ]
+   },
+   {
+    "id": "NG-AD",
+    "name": "Adamawa",
+    "also": [
+     "Adamawa State"
+    ]
+   },
+   {
+    "id": "NG-TA",
+    "name": "Taraba",
+    "also": [
+     "Taraba State"
+    ]
+   },
+   {
+    "id": "NG-BE",
+    "name": "Benue",
+    "also": [
+     "Benue State"
+    ]
+   },
+   {
+    "id": "NG-CR",
+    "name": "Cross River",
+    "also": [
+     "Cross River State"
+    ]
+   },
+   {
+    "id": "NG-SO",
+    "name": "Sokoto",
+    "also": [
+     "Sokoto State"
+    ]
+   },
+   {
+    "id": "NG-ZA",
+    "name": "Zamfara",
+    "also": [
+     "Zamfara State"
+    ]
+   },
+   {
+    "id": "NG-YO",
+    "name": "Yobe",
+    "also": [
+     "Yobe State"
+    ]
+   },
+   {
+    "id": "NG-KT",
+    "name": "Katsina",
+    "also": [
+     "Katsina State"
+    ]
+   },
+   {
+    "id": "NG-JI",
+    "name": "Jigawa",
+    "also": [
+     "Jigawa State"
+    ]
+   },
+   {
+    "id": "NG-ON",
+    "name": "Ondo",
+    "also": [
+     "Ondo State"
+    ]
+   },
+   {
+    "id": "NG-DE",
+    "name": "Delta",
+    "also": [
+     "Delta State"
+    ]
+   },
+   {
+    "id": "NG-BY",
+    "name": "Bayelsa",
+    "also": [
+     "Bayelsa State"
+    ]
+   },
+   {
+    "id": "NG-RI",
+    "name": "Rivers",
+    "also": [
+     "Rivers State"
+    ]
+   },
+   {
+    "id": "NG-AK",
+    "name": "Akwa Ibom",
+    "also": [
+     "Akwa Ibom State"
+    ]
+   },
+   {
+    "id": "NG-AB",
+    "name": "Abia",
+    "also": [
+     "Abia State"
+    ]
+   },
+   {
+    "id": "NG-EB",
+    "name": "Ebonyi",
+    "also": [
+     "Ebonyi State"
+    ]
+   },
+   {
+    "id": "NG-AN",
+    "name": "Anambra",
+    "also": [
+     "Anambra State"
+    ]
+   },
+   {
+    "id": "NG-ED",
+    "name": "Edo",
+    "also": [
+     "Edo State"
+    ]
+   },
+   {
+    "id": "NG-BA",
+    "name": "Bauchi",
+    "also": [
+     "Bauchi State"
+    ]
+   },
+   {
+    "id": "NG-PL",
+    "name": "Plateau",
+    "also": [
+     "Plateau State"
+    ]
+   },
+   {
+    "id": "NG-NA",
+    "name": "Nassarawa",
+    "also": [
+     "Nasarawa State",
+     "Nassarawa State"
+    ]
+   },
+   {
+    "id": "NG-GO",
+    "name": "Gombe",
+    "also": [
+     "Gombe State"
+    ]
+   },
+   {
+    "id": "NG-EN",
+    "name": "Enugu",
+    "also": [
+     "Enugu State"
+    ]
+   },
+   {
+    "id": "NG-KO",
+    "name": "Kogi",
+    "also": [
+     "Kogi State"
+    ]
+   },
+   {
+    "id": "NG-OS",
+    "name": "Osun",
+    "also": [
+     "Osun State"
+    ]
+   },
+   {
+    "id": "NG-IM",
+    "name": "Imo",
+    "also": [
+     "Imo State"
+    ]
+   },
+   {
+    "id": "NG-EK",
+    "name": "Ekiti",
+    "also": [
+     "Ekiti State"
+    ]
+   },
+   {
+    "id": "NG-KD",
+    "name": "Kaduna",
+    "also": [
+     "Kaduna State"
+    ]
+   },
+   {
+    "id": "NG-KN",
+    "name": "Kano",
+    "also": [
+     "Kano State"
+    ]
+   },
+   {
+    "id": "NG-FC",
+    "name": "Federal Capital Territory",
+    "also": [
+     "Abuja"
+    ]
+   }
+  ]
+ },
+ "KEN": {
+  "country": "Kenya",
+  "iso3": "KEN",
+  "regions": [
+   {
+    "id": "KE-700",
+    "name": "Rift Valley",
+    "also": [
+     "Rift Valley Province"
+    ]
+   },
+   {
+    "id": "KE-400",
+    "name": "Eastern",
+    "also": [
+     "Eastern Province",
+     "Federal Area",
+     "Masai District",
+     "Nairobi District"
+    ]
+   },
+   {
+    "id": "KE-500",
+    "name": "North-Eastern",
+    "also": [
+     "North Eastern",
+     "North Eastern Province"
+    ]
+   },
+   {
+    "id": "KE-300",
+    "name": "Coast",
+    "also": [
+     "Coast Province"
+    ]
+   },
+   {
+    "id": "KE-600",
+    "name": "Nyanza",
+    "also": [
+     "Nyanza Province"
+    ]
+   },
+   {
+    "id": "KE-800",
+    "name": "Western",
+    "also": [
+     "Western Province"
+    ]
+   },
+   {
+    "id": "KE-110",
+    "name": "Nairobi",
+    "also": [
+     "Federal Area",
+     "Masai District",
+     "Nairobi District",
+     "Nairobi Province"
+    ]
+   },
+   {
+    "id": "KE-200",
+    "name": "Central",
+    "also": [
+     "Central Province"
+    ]
+   }
+  ]
+ },
+ "IND": {
+  "country": "India",
+  "iso3": "IND",
+  "regions": [
+   {
+    "id": "IN-LA",
+    "name": "Ladakh",
+    "also": []
+   },
+   {
+    "id": "IN-AR",
+    "name": "Arunachal Pradesh",
+    "also": [
+     "Agence de la Frontisre du Nord-Est(French-obsolete)",
+     "North East Frontier Agency",
+     "State of Arunachal Pradesh"
+    ]
+   },
+   {
+    "id": "IN-SK",
+    "name": "Sikkim",
+    "also": [
+     "State of Sikkim"
+    ]
+   },
+   {
+    "id": "IN-WB",
+    "name": "West Bengal",
+    "also": [
+     "Bangla",
+     "Bengala Occidentale",
+     "Bengala Ocidental",
+     "Bengale occidental",
+     "State of West Bengal"
+    ]
+   },
+   {
+    "id": "IN-AS",
+    "name": "Assam",
+    "also": [
+     "State of Assam"
+    ]
+   },
+   {
+    "id": "IN-UT",
+    "name": "Uttarakhand",
+    "also": [
+     "State of Uttarakhand",
+     "Uttaranchal"
+    ]
+   },
+   {
+    "id": "IN-NL",
+    "name": "Nagaland",
+    "also": [
+     "State of Nagaland"
+    ]
+   },
+   {
+    "id": "IN-MN",
+    "name": "Manipur",
+    "also": [
+     "State of Manipur"
+    ]
+   },
+   {
+    "id": "IN-MZ",
+    "name": "Mizoram",
+    "also": [
+     "State of Mizoram"
+    ]
+   },
+   {
+    "id": "IN-TR",
+    "name": "Tripura",
+    "also": [
+     "State of Tripura"
+    ]
+   },
+   {
+    "id": "IN-ML",
+    "name": "Meghalaya",
+    "also": [
+     "State of Meghalaya"
+    ]
+   },
+   {
+    "id": "IN-PB",
+    "name": "Punjab",
+    "also": [
+     "State of Punjab"
+    ]
+   },
+   {
+    "id": "IN-RJ",
+    "name": "Rajasthan",
+    "also": [
+     "Greater Rajasthan",
+     "Rajputana",
+     "State of Rajasthan"
+    ]
+   },
+   {
+    "id": "IN-GJ",
+    "name": "Gujarat",
+    "also": [
+     "State of Gujarat"
+    ]
+   },
+   {
+    "id": "IN-HP",
+    "name": "Himachal Pradesh",
+    "also": [
+     "State of Himachal Pradesh"
+    ]
+   },
+   {
+    "id": "IN-JK",
+    "name": "Jammu and Kashmir",
+    "also": [
+     "State of Jammu and Kashmir"
+    ]
+   },
+   {
+    "id": "IN-BR",
+    "name": "Bihar",
+    "also": [
+     "State of Bihar"
+    ]
+   },
+   {
+    "id": "IN-UP",
+    "name": "Uttar Pradesh",
+    "also": [
+     "State of Uttar Pradesh",
+     "United Provinces"
+    ]
+   },
+   {
+    "id": "IN-AP",
+    "name": "Andhra Pradesh",
+    "also": [
+     "State of Andhra Pradesh"
+    ]
+   },
+   {
+    "id": "IN-OR",
+    "name": "Odisha",
+    "also": [
+     "Orissa",
+     "State of Odisha"
+    ]
+   },
+   {
+    "id": "IN-DH",
+    "name": "Dadra and Nagar Haveli and Daman and Diu",
+    "also": [
+     "DAdra et Nagar Haveli",
+     "Dadra and Nagar Haveli",
+     "Dadra e Nagar Haveli",
+     "Union Territory of Dadra and Nagar Haveli"
+    ]
+   },
+   {
+    "id": "IN-MH",
+    "name": "Maharashtra",
+    "also": [
+     "State of Maharashtra"
+    ]
+   },
+   {
+    "id": "IN-GA",
+    "name": "Goa",
+    "also": [
+     "Gôa",
+     "State of Goa"
+    ]
+   },
+   {
+    "id": "IN-KA",
+    "name": "Karnataka",
+    "also": [
+     "Maisur",
+     "Mysore",
+     "State of Karnataka"
+    ]
+   },
+   {
+    "id": "IN-KL",
+    "name": "Kerala",
+    "also": [
+     "State of Kerala"
+    ]
+   },
+   {
+    "id": "IN-PY",
+    "name": "Puducherry",
+    "also": [
+     "Pondicherry",
+     "Pondichéry",
+     "Puduchcheri",
+     "Union Territory of Puducherry"
+    ]
+   },
+   {
+    "id": "IN-TN",
+    "name": "Tamil Nadu",
+    "also": [
+     "State of Tamil Nadu"
+    ]
+   },
+   {
+    "id": "IN-LD",
+    "name": "Lakshadweep",
+    "also": [
+     "Laccadive",
+     "Laccadives",
+     "Lackadiverna",
+     "Lakkadi",
+     "Lakkadiven",
+     "Minicoy and Amindivi Islands"
+    ]
+   },
+   {
+    "id": "IN-AN",
+    "name": "Andaman and Nicobar",
+    "also": [
+     "Andaman & Nicobar Islands",
+     "Andaman and Nicobar Islands",
+     "Andaman et Nicobar",
+     "Iihas de Andama e Nicobar",
+     "Inseln Andamanen und Nikobare",
+     "Union Territory of Andaman and Nicobar Islands"
+    ]
+   },
+   {
+    "id": "IN-JH",
+    "name": "Jharkhand",
+    "also": [
+     "State of Jharkhand",
+     "Vananchal"
+    ]
+   },
+   {
+    "id": "IN-DL",
+    "name": "Delhi",
+    "also": [
+     "National Capital Territory of Delhi"
+    ]
+   },
+   {
+    "id": "IN-CH",
+    "name": "Chandigarh",
+    "also": [
+     "Union Territory of Chandigarh"
+    ]
+   },
+   {
+    "id": "IN-MP",
+    "name": "Madhya Pradesh",
+    "also": [
+     "State of Madhya Pradesh"
+    ]
+   },
+   {
+    "id": "IN-CT",
+    "name": "Chhattisgarh",
+    "also": [
+     "State of Chhattisgarh"
+    ]
+   },
+   {
+    "id": "IN-HR",
+    "name": "Haryana",
+    "also": [
+     "State of Haryana"
+    ]
+   },
+   {
+    "id": "IN-TG",
+    "name": "Telangana",
+    "also": []
+   }
+  ]
+ },
+ "IDN": {
+  "country": "Indonesia",
+  "iso3": "IDN",
+  "regions": [
+   {
+    "id": "ID-KI",
+    "name": "Kalimantan Timur",
+    "also": [
+     "East Kalimantan",
+     "Kaltim",
+     "Provinsi Kalimantan Timur"
+    ]
+   },
+   {
+    "id": "ID-NT",
+    "name": "Nusa Tenggara Timur",
+    "also": [
+     "East Nusa Tenggara",
+     "NTT",
+     "Provinsi Nusa Tenggara Timur"
+    ]
+   },
+   {
+    "id": "ID-KB",
+    "name": "Kalimantan Barat",
+    "also": [
+     "Kalbar",
+     "Provinsi Kalimantan Barat",
+     "West Kalimantan"
+    ]
+   },
+   {
+    "id": "ID-PA",
+    "name": "Papua",
+    "also": [
+     "Batanta",
+     "Misool",
+     "New Guinea",
+     "Provinsi Papua",
+     "Salawati",
+     "Supiori Biak"
+    ]
+   },
+   {
+    "id": "ID-JI",
+    "name": "Jawa Timur",
+    "also": [
+     "East Java",
+     "Jatim",
+     "Provinsi Jawa Timur"
+    ]
+   },
+   {
+    "id": "ID-MA",
+    "name": "Maluku",
+    "also": [
+     "Molucas",
+     "Moluccas",
+     "Molucche",
+     "Moluckerna",
+     "Moluqu",
+     "Provinsi Maluku"
+    ]
+   },
+   {
+    "id": "ID-NB",
+    "name": "Nusa Tenggara Barat",
+    "also": [
+     "NTB",
+     "Propinsi Nusa Tenggara Barat",
+     "West Nusa Tenggara"
+    ]
+   },
+   {
+    "id": "ID-SN",
+    "name": "Sulawesi Selatan",
+    "also": [
+     "Provinsi Sulawesi Selatan",
+     "South Sulawesi",
+     "Sulsel"
+    ]
+   },
+   {
+    "id": "ID-JT",
+    "name": "Jawa Tengah",
+    "also": [
+     "Central Java",
+     "Jateng",
+     "Provinsi Jawa Tengah"
+    ]
+   },
+   {
+    "id": "ID-JB",
+    "name": "Jawa Barat",
+    "also": [
+     "Jabar",
+     "Provinsi Jawa Barat",
+     "West Java"
+    ]
+   },
+   {
+    "id": "ID-JK",
+    "name": "Jakarta Raya",
+    "also": [
+     "Daerah Khusus Ibukota Jakarta",
+     "Djakarta",
+     "Jakarta",
+     "Jawa"
+    ]
+   },
+   {
+    "id": "ID-BT",
+    "name": "Banten",
+    "also": [
+     "Provinsi Banten"
+    ]
+   },
+   {
+    "id": "ID-YO",
+    "name": "Yogyakarta",
+    "also": [
+     "Daerah Istimewa Yogyakarta",
+     "Jawa"
+    ]
+   },
+   {
+    "id": "ID-SG",
+    "name": "Sulawesi Tenggara",
+    "also": [
+     "Provinsi Sulawesi Tenggara",
+     "Southeast Sulawesi",
+     "Sultra"
+    ]
+   },
+   {
+    "id": "ID-PB",
+    "name": "Papua Barat",
+    "also": [
+     "Batanta",
+     "Irian Jaya Barat",
+     "Misool",
+     "New Guinea",
+     "Provinsi Papua Barat",
+     "Salawati"
+    ]
+   },
+   {
+    "id": "ID-ST",
+    "name": "Sulawesi Tengah",
+    "also": [
+     "Central Sulawesi",
+     "Provinsi Sulawesi Tengah",
+     "Sulteng"
+    ]
+   },
+   {
+    "id": "ID-MU",
+    "name": "Maluku Utara",
+    "also": [
+     "Malut",
+     "North Maluku",
+     "Provinsi Maluku Utara"
+    ]
+   },
+   {
+    "id": "ID-KR",
+    "name": "Kepulauan Riau",
+    "also": [
+     "Provinsi Kepulauan Riau",
+     "Rhio",
+     "Riau Islands",
+     "Riou",
+     "Riouw"
+    ]
+   },
+   {
+    "id": "ID-RI",
+    "name": "Riau",
+    "also": [
+     "Provinsi Riau",
+     "Rhio",
+     "Riou",
+     "Riouw"
+    ]
+   },
+   {
+    "id": "ID-GO",
+    "name": "Gorontalo",
+    "also": [
+     "Propinsi Gorontalo"
+    ]
+   },
+   {
+    "id": "ID-SA",
+    "name": "Sulawesi Utara",
+    "also": [
+     "North Sulawesi",
+     "Provinsi Sulawesi Utara",
+     "Sulut"
+    ]
+   },
+   {
+    "id": "ID-SR",
+    "name": "Sulawesi Barat",
+    "also": [
+     "Provinsi Sulawesi Barat",
+     "Sulsel",
+     "West Sulawesi"
+    ]
+   },
+   {
+    "id": "ID-JA",
+    "name": "Jambi",
+    "also": [
+     "Djambi",
+     "Provinsi Jambi"
+    ]
+   },
+   {
+    "id": "ID-SS",
+    "name": "Sumatera Selatan",
+    "also": [
+     "Provinsi Sumatera Selatan",
+     "South Sumatra",
+     "Sumsel"
+    ]
+   },
+   {
+    "id": "ID-LA",
+    "name": "Lampung",
+    "also": [
+     "Provinsi Lampung"
+    ]
+   },
+   {
+    "id": "ID-BE",
+    "name": "Bengkulu",
+    "also": [
+     "Bencoolen",
+     "Benkoelen",
+     "Benkulen",
+     "Propinsi Bengkulu"
+    ]
+   },
+   {
+    "id": "ID-SB",
+    "name": "Sumatera Barat",
+    "also": [
+     "Provinsi Sumatera Barat",
+     "Sumbar",
+     "West Sumatra"
+    ]
+   },
+   {
+    "id": "ID-SU",
+    "name": "Sumatera Utara",
+    "also": [
+     "North Sumatra",
+     "Provinsi Sumatera Utara",
+     "Sumut"
+    ]
+   },
+   {
+    "id": "ID-AC",
+    "name": "Aceh",
+    "also": [
+     "Achin",
+     "Atjeh",
+     "Nanggroe Aceh Darussalam",
+     "Nanggroe Aceh Darussalam Province"
+    ]
+   },
+   {
+    "id": "ID-KT",
+    "name": "Kalimantan Tengah",
+    "also": [
+     "Central Kalimantan",
+     "Kalteng",
+     "Provinsi Kalimantan Tengah"
+    ]
+   },
+   {
+    "id": "ID-KS",
+    "name": "Kalimantan Selatan",
+    "also": [
+     "Kalsel",
+     "Provinsi Kalimantan Selatan",
+     "South Kalimantan"
+    ]
+   },
+   {
+    "id": "ID-BA",
+    "name": "Bali",
+    "also": [
+     "Ceningan",
+     "Lembongan",
+     "Menjangan",
+     "Penida",
+     "Provinsi Bali"
+    ]
+   },
+   {
+    "id": "ID-BB",
+    "name": "Bangka-Belitung",
+    "also": [
+     "Babel",
+     "Bangka Belitung Islands",
+     "Kepulauan Bangka Belitung",
+     "Provinsi Kepulauan Bangka Belitung"
+    ]
+   }
+  ]
+ },
+ "PHL": {
+  "country": "Philippines",
+  "iso3": "PHL",
+  "regions": [
+   {
+    "id": "PHL-1",
+    "name": "Autonomous Region in Muslim Mindanao (ARMM)",
+    "also": [
+     "Basilan",
+     "Cotabato",
+     "Cotabato City",
+     "Lanao del Sur",
+     "Maguindanao",
+     "Province of Basilan"
+    ]
+   },
+   {
+    "id": "PHL-2",
+    "name": "Davao (Region XI)",
+    "also": [
+     "Compostela",
+     "Compostela Valley",
+     "Davao",
+     "Davao City",
+     "Davao Oriental",
+     "Davao de Oro"
+    ]
+   },
+   {
+    "id": "PHL-3",
+    "name": "Zamboanga Peninsula (Region IX)",
+    "also": [
+     "Province of  Zamboanga del Sur",
+     "Province of Zamboanga Sibugay",
+     "Province of Zamboanga del Norte",
+     "Zamboanga",
+     "Zamboanga City",
+     "Zamboanga Peninsula"
+    ]
+   },
+   {
+    "id": "PHL-4",
+    "name": "MIMAROPA (Region IV-B)",
+    "also": [
+     "Marinduque",
+     "Mindoro Occidental",
+     "Mindoro Oriental",
+     "Occidental Mindoro",
+     "Oriental Mindoro",
+     "Palawan"
+    ]
+   },
+   {
+    "id": "PHL-5",
+    "name": "Dinagat Islands (Region XIII)",
+    "also": [
+     "Agusan del Norte",
+     "Agusan del Sur",
+     "Butuan",
+     "Butuan City",
+     "Dinagat Islands",
+     "Province of Agusan del Norte"
+    ]
+   },
+   {
+    "id": "PHL-6",
+    "name": "Northern Mindanao (Region X)",
+    "also": [
+     "Bukidnon",
+     "Cagayan de Oro",
+     "Camiguin",
+     "Chartered City of Cagayan de Oro",
+     "Iligan",
+     "Lanao del Norte"
+    ]
+   },
+   {
+    "id": "PHL-7",
+    "name": "SOCCSKSARGEN (Region XII)",
+    "also": [
+     "Cotabato",
+     "General Santos",
+     "General Santos City",
+     "North Cotabato",
+     "Province of North Cotabato",
+     "Province of Sarangani"
+    ]
+   },
+   {
+    "id": "PHL-8",
+    "name": "Eastern Visayas (Region VIII)",
+    "also": [
+     "Biliran",
+     "Eastern Samar",
+     "Leyte",
+     "Northern Samar",
+     "Ormoc",
+     "Ormoc City"
+    ]
+   },
+   {
+    "id": "PHL-9",
+    "name": "Central Luzon (Region III)",
+    "also": [
+     "Angeles",
+     "Aurora",
+     "Bataan",
+     "Bulacan",
+     "Nueva Ecija",
+     "Olongapo"
+    ]
+   },
+   {
+    "id": "PHL-10",
+    "name": "CALABARZON (Region IV-A)",
+    "also": [
+     "Batangas",
+     "Cavite",
+     "Laguna",
+     "Lucena",
+     "Province of Batangas",
+     "Province of Cavite"
+    ]
+   },
+   {
+    "id": "PHL-11",
+    "name": "Bicol (Region V)",
+    "also": [
+     "Albay",
+     "Camarines Norte",
+     "Camarines Sur",
+     "Catanduanes",
+     "Masbate",
+     "Naga"
+    ]
+   },
+   {
+    "id": "PHL-12",
+    "name": "National Capital Region",
+    "also": [
+     "Caloocan",
+     "Caloocan City",
+     "City of Manila",
+     "Las Pinas",
+     "Makati",
+     "Makati City"
+    ]
+   },
+   {
+    "id": "PHL-13",
+    "name": "Ilocos (Region I)",
+    "also": [
+     "Dagupan",
+     "Dagupan City",
+     "Ilocos Norte",
+     "Ilocos Sur",
+     "La Union",
+     "Pangasinan"
+    ]
+   },
+   {
+    "id": "PHL-14",
+    "name": "Cagayan Valley (Region II)",
+    "also": [
+     "Batanes",
+     "Cagayan",
+     "Isabela",
+     "Nueva Vizcaya",
+     "Province of Batanes",
+     "Province of Cagayan"
+    ]
+   },
+   {
+    "id": "PHL-15",
+    "name": "Central Visayas (Region VII)",
+    "also": [
+     "Bohol",
+     "Cebu",
+     "Cebu City",
+     "Lapu-Lapu",
+     "Lapu-Lapu City",
+     "Mandaue"
+    ]
+   },
+   {
+    "id": "PHL-16",
+    "name": "Western Visayas (Region VI)",
+    "also": [
+     "Aklan",
+     "Antique",
+     "Bacolod",
+     "Capiz",
+     "Guimaras",
+     "Iloilo"
+    ]
+   },
+   {
+    "id": "PHL-17",
+    "name": "Cordillera Administrative Region (CAR)",
+    "also": [
+     "Abra",
+     "Apayao",
+     "Baguio",
+     "Baguio City",
+     "Benguet",
+     "Ifugao"
+    ]
+   }
+  ]
+ },
+ "JPN": {
+  "country": "Japan",
+  "iso3": "JPN",
+  "regions": [
+   {
+    "id": "JP-46",
+    "name": "Kagoshima",
+    "also": [
+     "Kagoshima Prefecture",
+     "Kagoshima-ken",
+     "鹿児島県"
+    ]
+   },
+   {
+    "id": "JP-44",
+    "name": "Ōita",
+    "also": [
+     "Oita-ken",
+     "Ōita Prefecture",
+     "大分県"
+    ]
+   },
+   {
+    "id": "JP-40",
+    "name": "Fukuoka",
+    "also": [
+     "Fukuoka Prefecture",
+     "Fukuoka-ken",
+     "Hukuoka",
+     "福岡県"
+    ]
+   },
+   {
+    "id": "JP-41",
+    "name": "Saga",
+    "also": [
+     "Saga Prefecture",
+     "Saga-ken",
+     "佐賀県"
+    ]
+   },
+   {
+    "id": "JP-42",
+    "name": "Nagasaki",
+    "also": [
+     "Nagasaki Prefecture",
+     "Nagasaki-ken",
+     "長崎県"
+    ]
+   },
+   {
+    "id": "JP-43",
+    "name": "Kumamoto",
+    "also": [
+     "Kumamoto Prefecture",
+     "Kumamoto-ken",
+     "熊本県"
+    ]
+   },
+   {
+    "id": "JP-45",
+    "name": "Miyazaki",
+    "also": [
+     "Miyazaki Prefecture",
+     "Miyazaki-ken",
+     "宮崎県"
+    ]
+   },
+   {
+    "id": "JP-36",
+    "name": "Tokushima",
+    "also": [
+     "Tokushima Prefecture",
+     "Tokushima-ken",
+     "Tokusima",
+     "徳島県"
+    ]
+   },
+   {
+    "id": "JP-37",
+    "name": "Kagawa",
+    "also": [
+     "Kagawa Prefecture",
+     "Kagawa-ken",
+     "香川県"
+    ]
+   },
+   {
+    "id": "JP-38",
+    "name": "Ehime",
+    "also": [
+     "Ehime Prefecture",
+     "Ehime-ken",
+     "愛媛県"
+    ]
+   },
+   {
+    "id": "JP-39",
+    "name": "Kōchi",
+    "also": [
+     "Kochi-ken",
+     "Koti",
+     "Kōchi Prefecture",
+     "高知県"
+    ]
+   },
+   {
+    "id": "JP-32",
+    "name": "Shimane",
+    "also": [
+     "Shimane Prefecture",
+     "Shimane-ken",
+     "Simane",
+     "島根県"
+    ]
+   },
+   {
+    "id": "JP-35",
+    "name": "Yamaguchi",
+    "also": [
+     "Yamaguchi Prefecture",
+     "Yamaguchi-ken",
+     "Yamaguti",
+     "山口県"
+    ]
+   },
+   {
+    "id": "JP-31",
+    "name": "Tottori",
+    "also": [
+     "Tottori Prefecture",
+     "Tottori-ken",
+     "鳥取県"
+    ]
+   },
+   {
+    "id": "JP-28",
+    "name": "Hyōgo",
+    "also": [
+     "Hiogo",
+     "Hyogo-ken",
+     "Hyōgo Prefecture",
+     "兵庫県"
+    ]
+   },
+   {
+    "id": "JP-26",
+    "name": "Kyōto",
+    "also": [
+     "Kioto",
+     "Kyoto-fu",
+     "Kyōto Prefecture",
+     "京都府"
+    ]
+   },
+   {
+    "id": "JP-18",
+    "name": "Fukui",
+    "also": [
+     "Fukui Prefecture",
+     "Fukui-ken",
+     "Hukui",
+     "福井県"
+    ]
+   },
+   {
+    "id": "JP-17",
+    "name": "Ishikawa",
+    "also": [
+     "Ishikawa Prefecture",
+     "Ishikawa-ken",
+     "Isikawa",
+     "石川県"
+    ]
+   },
+   {
+    "id": "JP-16",
+    "name": "Toyama",
+    "also": [
+     "Toyama Prefecture",
+     "Toyama-ken",
+     "富山県"
+    ]
+   },
+   {
+    "id": "JP-15",
+    "name": "Niigata",
+    "also": [
+     "Niigata Prefecture",
+     "Niigata-ken",
+     "新潟県"
+    ]
+   },
+   {
+    "id": "JP-06",
+    "name": "Yamagata",
+    "also": [
+     "Yamagata Prefecture",
+     "Yamagata-ken",
+     "山形県"
+    ]
+   },
+   {
+    "id": "JP-05",
+    "name": "Akita",
+    "also": [
+     "Akita Prefecture",
+     "Akita-ken",
+     "秋田県"
+    ]
+   },
+   {
+    "id": "JP-02",
+    "name": "Aomori",
+    "also": [
+     "Aomori Prefecture",
+     "Aomori-ken",
+     "青森県"
+    ]
+   },
+   {
+    "id": "JP-03",
+    "name": "Iwate",
+    "also": [
+     "Iwate Prefecture",
+     "Iwate-ken",
+     "岩手県"
+    ]
+   },
+   {
+    "id": "JP-04",
+    "name": "Miyagi",
+    "also": [
+     "Miyagi Ken",
+     "Miyagi Prefecture",
+     "宮城県"
+    ]
+   },
+   {
+    "id": "JP-07",
+    "name": "Fukushima",
+    "also": [
+     "Fukushima Prefecture",
+     "Fukushima-ken",
+     "Hukusima",
+     "福島県"
+    ]
+   },
+   {
+    "id": "JP-08",
+    "name": "Ibaraki",
+    "also": [
+     "Ibaraki Prefecture",
+     "Ibaraki-ken",
+     "茨城県"
+    ]
+   },
+   {
+    "id": "JP-12",
+    "name": "Chiba",
+    "also": [
+     "Chiba Prefecture",
+     "Chiba-ken",
+     "Tiba",
+     "Tsiba",
+     "千葉県"
+    ]
+   },
+   {
+    "id": "JP-13",
+    "name": "Tokyo",
+    "also": [
+     "Edo",
+     "Tokio",
+     "Tokyo-to",
+     "T¢quio",
+     "Yedo",
+     "東京都"
+    ]
+   },
+   {
+    "id": "JP-14",
+    "name": "Kanagawa",
+    "also": [
+     "Kanagawa Prefecture",
+     "Kanagawa-ken",
+     "神奈川県"
+    ]
+   },
+   {
+    "id": "JP-22",
+    "name": "Shizuoka",
+    "also": [
+     "Shizuoka Prefecture",
+     "Shizuoka-ken",
+     "Sizuoka"
+    ]
+   },
+   {
+    "id": "JP-23",
+    "name": "Aichi",
+    "also": [
+     "Aichi Prefecture",
+     "Aichi-ken",
+     "Aiti",
+     "愛知県"
+    ]
+   },
+   {
+    "id": "JP-24",
+    "name": "Mie",
+    "also": [
+     "Mie Prefecture",
+     "Mie-ken",
+     "Miye",
+     "三重県"
+    ]
+   },
+   {
+    "id": "JP-30",
+    "name": "Wakayama",
+    "also": [
+     "Wakayama Prefecture",
+     "Wakayama-ken",
+     "和歌山県"
+    ]
+   },
+   {
+    "id": "JP-27",
+    "name": "Ōsaka",
+    "also": [
+     "Osaka-fu",
+     "Ōsaka Prefecture",
+     "大阪府"
+    ]
+   },
+   {
+    "id": "JP-33",
+    "name": "Okayama",
+    "also": [
+     "Okayama Prefecture",
+     "Okayama-ken",
+     "岡山県"
+    ]
+   },
+   {
+    "id": "JP-34",
+    "name": "Hiroshima",
+    "also": [
+     "Hiroshima Prefecture",
+     "Hiroshima-ken",
+     "Hirosima",
+     "広島県"
+    ]
+   },
+   {
+    "id": "JP-01",
+    "name": "Hokkaidō",
+    "also": [
+     "Ezo",
+     "Hokkaido",
+     "Yeso",
+     "Yezo",
+     "北海道"
+    ]
+   },
+   {
+    "id": "JP-47",
+    "name": "Okinawa",
+    "also": [
+     "Okinawa Prefecture",
+     "Okinawa-ken",
+     "沖縄県"
+    ]
+   },
+   {
+    "id": "JP-10",
+    "name": "Gunma",
+    "also": [
+     "Gunma Prefecture",
+     "Gunma-ken",
+     "群馬県"
+    ]
+   },
+   {
+    "id": "JP-20",
+    "name": "Nagano",
+    "also": [
+     "Nagano Prefecture",
+     "Nagano-ken",
+     "長野県"
+    ]
+   },
+   {
+    "id": "JP-09",
+    "name": "Tochigi",
+    "also": [
+     "Tochigi Prefecture",
+     "Tochigi-ken",
+     "Totigi",
+     "栃木県"
+    ]
+   },
+   {
+    "id": "JP-21",
+    "name": "Gifu",
+    "also": [
+     "Gifu Prefecture",
+     "Gifu-ken",
+     "Gihu",
+     "岐阜県"
+    ]
+   },
+   {
+    "id": "JP-25",
+    "name": "Shiga",
+    "also": [
+     "Shiga Prefecture",
+     "Shiga-ken",
+     "Siga",
+     "滋賀県"
+    ]
+   },
+   {
+    "id": "JP-11",
+    "name": "Saitama",
+    "also": [
+     "Saitama Prefecture",
+     "Saitama-ken",
+     "埼玉県"
+    ]
+   },
+   {
+    "id": "JP-19",
+    "name": "Yamanashi",
+    "also": [
+     "Yamanashi Prefecture",
+     "Yamanashi-ken",
+     "Yamanasi",
+     "山梨県"
+    ]
+   },
+   {
+    "id": "JP-29",
+    "name": "Nara",
+    "also": [
+     "Nara Prefecture",
+     "Nara-ken",
+     "奈良県"
+    ]
+   }
+  ]
+ },
+ "KOR": {
+  "country": "South Korea",
+  "iso3": "KOR",
+  "regions": [
+   {
+    "id": "KR-42",
+    "name": "Gangwon",
+    "also": [
+     "Gang'weondo",
+     "Gangwon-do",
+     "Kang-Won-Do",
+     "Kangwon-do",
+     "Kogen-do",
+     "South Kangwon"
+    ]
+   },
+   {
+    "id": "KR-41",
+    "name": "Gyeonggi",
+    "also": [
+     "Gyeonggi-do",
+     "Keiki-do",
+     "Kyonggi-do",
+     "Kyunggi",
+     "경기도"
+    ]
+   },
+   {
+    "id": "KR-44",
+    "name": "South Chungcheong",
+    "also": [
+     "Ch'ungch'ong-namdo",
+     "Chungcheongnam-do",
+     "Chungchongnam-Do",
+     "Chusei Nan-do",
+     "South Chungchong",
+     "충청남도"
+    ]
+   },
+   {
+    "id": "KR-28",
+    "name": "Incheon",
+    "also": [
+     "IInch'on-gwangyoksi",
+     "Inchon",
+     "Jinsen",
+     "인천광역시"
+    ]
+   },
+   {
+    "id": "KR-45",
+    "name": "North Jeolla",
+    "also": [
+     "Cholla-bukto",
+     "Chollabuk-Do",
+     "Jeollabuk-do",
+     "Jeonrabugdo",
+     "North Cholla",
+     "Zenra Hoku-do"
+    ]
+   },
+   {
+    "id": "KR-46",
+    "name": "South Jeolla",
+    "also": [
+     "Jeollanam-do",
+     "Kwangju",
+     "Kwangju-gwangyoksi",
+     "전라남도"
+    ]
+   },
+   {
+    "id": "KR-48",
+    "name": "South Gyeongsang",
+    "also": [
+     "Gyeongsangnam-do",
+     "Keisho Nan-do",
+     "Kyongsang-namdo",
+     "Kyongsangnam-Do",
+     "South Kyongsang",
+     "경상남도"
+    ]
+   },
+   {
+    "id": "KR-26",
+    "name": "Busan",
+    "also": [
+     "Busan Gwang'yeogsi",
+     "Fusan",
+     "Pusan",
+     "Pusan-gwangyoksi",
+     "부산광역시"
+    ]
+   },
+   {
+    "id": "KR-31",
+    "name": "Ulsan",
+    "also": [
+     "Ulsan-gwangyoksi",
+     "울산광역시"
+    ]
+   },
+   {
+    "id": "KR-47",
+    "name": "North Gyeongsang",
+    "also": [
+     "Daegu Gwang'yeogsi",
+     "Gyeongsangbuk-do",
+     "Taegu",
+     "Taegu-gwangyoksi",
+     "Taikyu",
+     "경상북도"
+    ]
+   },
+   {
+    "id": "KR-49",
+    "name": "Jeju",
+    "also": [
+     "Cheju-do",
+     "Jeju-doQuelpart",
+     "Jeju-teukbyeoljachido",
+     "Saishu-to",
+     "제주특별자치도"
+    ]
+   },
+   {
+    "id": "KR-11",
+    "name": "Seoul",
+    "also": [
+     "Keijo",
+     "Seoul-teukbyeolsi",
+     "Seul",
+     "Seúl",
+     "Soul-t'ukpyolsi",
+     "Séoul"
+    ]
+   },
+   {
+    "id": "KR-30",
+    "name": "Daejeon",
+    "also": [
+     "Daejeon Gwang'yeogsi",
+     "Taejŏn-gwangyŏksi",
+     "Taiden",
+     "대전광역시"
+    ]
+   },
+   {
+    "id": "KR-50",
+    "name": "Sejong",
+    "also": [
+     "세종특별자치시"
+    ]
+   },
+   {
+    "id": "KR-43",
+    "name": "North Chungcheong",
+    "also": [
+     "Ch'ungch'ong-bukto",
+     "Chungcheongbugdo",
+     "Chungcheongbuk-do",
+     "Chungchongbuk-Do",
+     "Chusei Hoku-do",
+     "North Chungchong"
+    ]
+   },
+   {
+    "id": "KR-29",
+    "name": "Gwangju",
+    "also": [
+     "Kwangju",
+     "Kwangju-gwangyoksi",
+     "광주광역시"
+    ]
+   },
+   {
+    "id": "KR-27",
+    "name": "Daegu",
+    "also": [
+     "Daegu Gwang'yeogsi",
+     "Taegu",
+     "Taegu-gwangyoksi",
+     "Taikyu",
+     "대구광역시"
+    ]
+   }
+  ]
+ },
+ "TWN": {
+  "country": "Taiwan",
+  "iso3": "TWN",
+  "regions": [
+   {
+    "id": "TW-TAO",
+    "name": "Taoyuan",
+    "also": []
+   },
+   {
+    "id": "TW-HSQ",
+    "name": "Hsinchu",
+    "also": [
+     "Xinzhu"
+    ]
+   },
+   {
+    "id": "TW-HSZ",
+    "name": "Hsinchu City",
+    "also": [
+     "Hsinchu",
+     "Xinzhu Shi"
+    ]
+   },
+   {
+    "id": "TW-MIA",
+    "name": "Miaoli",
+    "also": []
+   },
+   {
+    "id": "TW-TXG",
+    "name": "Taichung City",
+    "also": [
+     "Taichung",
+     "Taizhong Shi"
+    ]
+   },
+   {
+    "id": "TW-CHA",
+    "name": "Changhua",
+    "also": [
+     "Changhwa",
+     "Zhanghua"
+    ]
+   },
+   {
+    "id": "TW-YUN",
+    "name": "Yunlin",
+    "also": [
+     "Yüanlin"
+    ]
+   },
+   {
+    "id": "TW-CYQ",
+    "name": "Chiayi",
+    "also": [
+     "Chiai",
+     "Jiayi"
+    ]
+   },
+   {
+    "id": "TW-TNN",
+    "name": "Tainan City",
+    "also": [
+     "Tainan",
+     "Tainan Shi"
+    ]
+   },
+   {
+    "id": "TW-KHH",
+    "name": "Kaohsiung City",
+    "also": [
+     "Gaoxiong Shi",
+     "Kao-hsiung Hsien",
+     "Kaohsiung"
+    ]
+   },
+   {
+    "id": "TW-PIF",
+    "name": "Pingtung",
+    "also": [
+     "Pingdong"
+    ]
+   },
+   {
+    "id": "TW-TTT",
+    "name": "Taitung",
+    "also": [
+     "Taidong"
+    ]
+   },
+   {
+    "id": "TW-HUA",
+    "name": "Hualien",
+    "also": [
+     "Hualian"
+    ]
+   },
+   {
+    "id": "TW-ILA",
+    "name": "Yilan",
+    "also": [
+     "Ilan"
+    ]
+   },
+   {
+    "id": "TW-TPQ",
+    "name": "New Taipei City",
+    "also": [
+     "New Taipei",
+     "Taipei",
+     "Xinbei Shi"
+    ]
+   },
+   {
+    "id": "TW-KEE",
+    "name": "Keelung City",
+    "also": [
+     "Chilung City",
+     "Jilong Shi",
+     "Keelung"
+    ]
+   },
+   {
+    "id": "TW-KIN",
+    "name": "Kinmen",
+    "also": [
+     "Chinmen",
+     "Jinmen"
+    ]
+   },
+   {
+    "id": "TW-PEN",
+    "name": "Penghu",
+    "also": []
+   },
+   {
+    "id": "TW-NAN",
+    "name": "Nantou",
+    "also": []
+   },
+   {
+    "id": "TW-TPE",
+    "name": "Taipei City",
+    "also": [
+     "T'ai-pei Shih",
+     "Taibei Shi",
+     "Taipei"
+    ]
+   },
+   {
+    "id": "TW-CYI",
+    "name": "Chiayi City",
+    "also": [
+     "Chiai City",
+     "Chiayi",
+     "Jiayi Shi"
+    ]
+   }
+  ]
+ },
+ "AUS": {
+  "country": "Australia",
+  "iso3": "AUS",
+  "regions": [
+   {
+    "id": "AU-WA",
+    "name": "Western Australia",
+    "also": [
+     "State of Western Australia"
+    ]
+   },
+   {
+    "id": "AU-NT",
+    "name": "Northern Territory",
+    "also": []
+   },
+   {
+    "id": "AU-SA",
+    "name": "South Australia",
+    "also": [
+     "State of South Australia"
+    ]
+   },
+   {
+    "id": "AU-QLD",
+    "name": "Queensland",
+    "also": [
+     "State of Queensland"
+    ]
+   },
+   {
+    "id": "AU-NSW",
+    "name": "New South Wales",
+    "also": [
+     "State of New South Wales"
+    ]
+   },
+   {
+    "id": "AU-X02~",
+    "name": "Jervis Bay Territory",
+    "also": [
+     "Australian Capital Territory"
+    ]
+   },
+   {
+    "id": "AU-VIC",
+    "name": "Victoria",
+    "also": [
+     "State of Victoria"
+    ]
+   },
+   {
+    "id": "AU-TAS",
+    "name": "Tasmania",
+    "also": [
+     "State of Tasmania"
+    ]
+   },
+   {
+    "id": "AU-X03~",
+    "name": "Macquarie Island",
+    "also": []
+   },
+   {
+    "id": "AU-NSW-2",
+    "name": "Lord Howe Island",
+    "also": []
+   },
+   {
+    "id": "AU-ACT",
+    "name": "Australian Capital Territory",
+    "also": []
+   }
+  ]
+ }
+}

@@ -1,44 +1,10 @@
 {
- "updated": "2026-12-03T08:00:00-04:00",
+ "updated": "2026-12-03T20:30:00-04:00",
  "note": "Summaries written by Claude from the linked reporting.",
  "days": [
   {
    "date": "2026-12-03",
    "stories": [
-    {
-     "id": "nato-rubio",
-     "cat": "diplomacy",
-     "level": 2,
-     "place": "Brussels, Belgium",
-     "lat": 50.88,
-     "lng": 4.42,
-     "countries": [
-      "United States",
-      "Poland",
-      "Ukraine",
-      "Germany",
-      "Russia"
-     ],
-     "headline": "Rubio warns Ukraine war could spread as NATO splits over shooting down Russian missiles",
-     "summary": "At a NATO foreign ministers’ meeting in Brussels, US Secretary of State Marco Rubio said Russia’s war risks spilling into other countries, pointing to airspace incursions and suspected sabotage. He signalled openness to a Polish-backed idea letting allies intercept missiles and drones over Ukraine in coordination with Kyiv. Germany was hesitant, and Secretary General Mark Rutte said allies have no consensus yet.",
-     "why": "Shooting down Russian missiles over Ukraine itself would draw NATO members more directly into the war.",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/tag/ukraine-russia-crisis/"
-      },
-      {
-       "name": "Euronews",
-       "url": "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-morning"
-      },
-      {
-       "name": "Guardian & PBS via 10 Things",
-       "url": "https://www.10things.news/p/10-things-global-news-3rd-december-48b"
-      }
-     ],
-     "space": false,
-     "thread": []
-    },
     {
      "id": "kyiv-strikes",
      "cat": "conflict",
@@ -49,108 +15,73 @@
      "countries": [
       "Ukraine",
       "Russia",
-      "Germany"
+      "Germany",
+      "France"
      ],
-     "headline": "Russian strikes on Kyiv and Kharkiv kill dozens and damage the German embassy",
-     "summary": "A wave of Russian drone and missile strikes hit Kyiv, Kharkiv and other cities on Wednesday. A drone exploded outside the German embassy in central Kyiv, setting cars on fire, a day after the British ambassador’s residence was damaged; Ukraine’s National Opera was also hit. Death tolls from Ukrainian officials rose through the day, with later counts at 25 or more nationwide, including at least 10 in Kyiv. Germany says its embassy will keep operating.",
-     "why": "Repeated damage to Western diplomatic sites raises pressure on European governments to respond directly.",
+     "headline": "Russian drone and missile barrage kills at least 24 across Ukraine and damages Germany’s Kyiv embassy",
+     "summary": "Ukraine’s interior minister said Russian strikes killed 24 people and injured about 90 nationwide, including 10 in the Kyiv region and six at Kharkiv’s main bus station. A drone blast blew out windows at the German embassy near the National Opera, the latest diplomatic building damaged in the capital this week. Germany’s foreign minister accused Putin of duplicity and France said Moscow was choosing escalation. Russia, for its part, said it downed more than 850 Ukrainian drones in a large overnight attack.",
+     "why": "Repeated hits on Western embassies and energy grids in winter raise pressure on Europe to respond while US-led peace talks stall.",
      "sources": [
       {
-       "name": "AP via The Hill",
-       "url": "https://thehill.com/homenews/ap/ap-international/"
-      },
-      {
-       "name": "Kyiv Independent",
-       "url": "https://kyivindependent.com/"
-      },
-      {
-       "name": "The Standard (HK)",
-       "url": "https://www.thestandard.com.hk/news/article/350310/Morning-Recap-December-3-2026"
+       "name": "RTÉ / AFP",
+       "url": "https://www.rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike/"
       }
      ],
      "space": false,
      "thread": []
     },
     {
-     "id": "estonia-border",
-     "cat": "conflict",
+     "id": "nato-rubio",
+     "cat": "diplomacy",
      "level": 2,
-     "place": "Narva, Estonia",
-     "lat": 59.37,
-     "lng": 27.95,
+     "place": "Brussels, Belgium",
+     "lat": 50.88,
+     "lng": 4.42,
      "countries": [
-      "Estonia",
+      "Poland",
+      "United States",
       "Russia",
-      "Latvia"
+      "Ukraine",
+      "Germany"
      ],
-     "headline": "Estonia’s border shutdown with Russia takes hold as trucks back up at Latvia",
-     "summary": "Estonia closed all its road crossings with Russia on December 1 for at least six months. Tallinn cites an attempted arson attack on drone maker Threod Systems that its security service attributes to Russian military intelligence. Moscow has called the move a “new Iron Curtain” and promised a response. Freight is now queuing at the Russian–Latvian border instead.",
-     "why": "It removes one of the last EU land routes to Russia and shifts pressure onto Latvia’s crossings.",
+     "headline": "Kremlin warns of ‘symmetrical’ response after Rubio backs Poland’s right to down Russian missiles",
+     "summary": "At the NATO foreign ministers’ meeting in Brussels, Marco Rubio said Poland has the right to shoot down missiles heading for its territory, appearing to support Warsaw’s push to intercept Russian missiles and drones over Ukraine. Secretary General Mark Rutte said allies have no consensus on the idea and that NATO’s top commander is looking at sending more assets east. On Thursday Kremlin spokesman Dmitry Peskov called such intercepts highly confrontational and said Russia would answer in kind.",
+     "why": "Intercepts over Ukrainian airspace would bring a NATO member into direct contact with Russian forces.",
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://aljazeera.com/news/2026/11/20/russia-complains-of-new-iron-curtain-as-estonia-shuts-its-borders"
+       "name": "Kyiv Post",
+       "url": "https://www.kyivpost.com/post/91981"
       },
       {
        "name": "Euronews",
-       "url": "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-morning"
+       "url": "https://www.euronews.com/2026/12/02/rubio-meets-nato-ministers-amid-deepening-divisions-over-russia"
       }
      ],
      "space": false,
      "thread": []
     },
     {
-     "id": "kim-xi",
+     "id": "ukraine-talks-dc",
      "cat": "diplomacy",
      "level": 2,
-     "place": "Beijing, China",
-     "lat": 39.91,
-     "lng": 116.39,
+     "place": "Washington, DC, United States",
+     "lat": 38.9,
+     "lng": -77.04,
      "countries": [
-      "North Korea",
-      "China",
-      "South Korea",
-      "United States"
+      "United States",
+      "United Kingdom",
+      "France",
+      "Germany",
+      "Ukraine",
+      "Russia"
      ],
-     "headline": "Kim Jong Un wraps up his first state visit to China after two days of talks with Xi",
-     "summary": "North Korean leader Kim Jong Un met Chinese President Xi Jinping on two consecutive days at Zhongnanhai, and the two agreed to deepen cooperation. Kim toured the industrial city of Tianjin before heading home. South Korea says Beijing has not accepted North Korea as a nuclear-armed state, and US Secretary of State Rubio said President Trump is not desperate for a summit with Kim.",
-     "why": "Closer Beijing–Pyongyang ties give Kim political and economic backing while US talks stay frozen.",
+     "headline": "British, French and German security advisers fly to Washington for Ukraine peace talks",
+     "summary": "National security advisers from the UK, France and Germany arrived in Washington on Thursday to meet US envoys Steve Witkoff and Jared Kushner, with a session with Rubio reported for Friday; they also met senators. The talks cover ways to end the war and Europe’s postwar security. Europeans were left out of last month’s US–Russia–Ukraine round in Abu Dhabi, and Rubio said Moscow has been told European security cannot be settled without them.",
+     "why": "It tests whether Europe can secure a seat at the table in shaping any settlement with Russia.",
      "sources": [
       {
-       "name": "SBS News",
-       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008875138"
-      },
-      {
-       "name": "AP via The Hill",
-       "url": "https://thehill.com/homenews/ap/ap-international/"
-      },
-      {
-       "name": "Reuters bulletin via Yahoo",
-       "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-3rd-060032347.html"
-      }
-     ],
-     "space": false,
-     "thread": []
-    },
-    {
-     "id": "china-japan",
-     "cat": "conflict",
-     "level": 2,
-     "place": "East China Sea",
-     "lat": 25.9,
-     "lng": 124.6,
-     "countries": [
-      "China",
-      "Japan",
-      "Philippines"
-     ],
-     "headline": "China flies combat-readiness patrols over the East China Sea as Japan tensions rise",
-     "summary": "China announced air combat-readiness patrols over the East China Sea, calling them a response to Japanese “provocations”; Japan rejected the accusation on Thursday. The patrols follow a 35-hour standoff between the two coast guards near the Japanese-administered Senkaku Islands, which China calls Diaoyu. Beijing also criticised Japan–Philippines defence ties and Tokyo’s planned defence build-up.",
-     "why": "Military signalling around the Senkakus raises the risk of an incident between Asia’s two largest economies.",
-     "sources": [
-      {
-       "name": "SCMP & Bloomberg via 10 Things",
-       "url": "https://www.10things.news/p/10-things-global-news-3rd-december-48b"
+       "name": "Kyiv Post",
+       "url": "https://www.kyivpost.com/post/92013"
       }
      ],
      "space": false,
@@ -166,92 +97,76 @@
      "countries": [
       "Iran",
       "United States",
-      "Qatar",
-      "Pakistan"
-     ],
-     "headline": "Iran vows to break the US naval blockade as inflation hits 85.8%",
-     "summary": "Iran’s parliament speaker Mohammad Bagher Ghalibaf said Tehran will raise the cost of the US naval blockade unless Washington meets its negotiating demands. Annual inflation reached 85.8% and the dollar traded above 305,000 tomans on Tehran’s open market. Tehran has proposed reopening the Strait of Hormuz in exchange for lifting the blockade and oil sanctions, while Qatari and Pakistani mediation has stalled.",
-     "why": "Hormuz carries a large share of the world’s oil, so any escalation moves global energy prices.",
-     "sources": [
-      {
-       "name": "Times of Israel & Guardian via 10 Things",
-       "url": "https://www.10things.news/p/10-things-global-news-3rd-december-48b"
-      }
-     ],
-     "space": false,
-     "thread": []
-    },
-    {
-     "id": "uae-sudan-quad",
-     "cat": "diplomacy",
-     "level": 2,
-     "place": "Abu Dhabi, UAE",
-     "lat": 24.45,
-     "lng": 54.38,
-     "countries": [
-      "United Arab Emirates",
-      "Sudan",
-      "United States",
       "Saudi Arabia",
-      "Egypt"
+      "United Arab Emirates",
+      "Qatar"
      ],
-     "headline": "UAE quits the US-led Sudan peace group",
-     "summary": "The United Arab Emirates announced an immediate withdrawal from the Quad mediation group on Sudan, which also includes the US, Saudi Arabia and Egypt, citing disagreements over a ceasefire and a civilian transition. Sudan’s army-backed government welcomed the move; it has accused Abu Dhabi of backing the paramilitary RSF, which the UAE denies. Rubio urged regional powers to keep pushing for a humanitarian ceasefire.",
-     "why": "The main diplomatic track for ending Sudan’s war, now in its fourth year, loses a key member.",
+     "headline": "Iran threatens to wipe out Gulf energy infrastructure if its own facilities are hit",
+     "summary": "Iran’s armed forces chief of staff Ali Abdollahi said on state TV that if Iranian power plants, gas plants or refineries are attacked, Tehran would strike oil terminals across the region, making a closure of Hormuz unnecessary. Iran’s Foreign Ministry called the US naval blockade of its ports an act of aggression and warned countries helping enforce it. President Trump said the blockade is hurting Iran without major use of force, and Iran’s army said it shot down a reconnaissance drone near the strait.",
+     "why": "A strike on Gulf export terminals would hit a large share of world oil supply at once.",
      "sources": [
       {
-       "name": "AP & Al Jazeera via 10 Things",
-       "url": "https://www.10things.news/p/10-things-global-news-3rd-december-48b"
-      }
-     ],
-     "space": false,
-     "thread": []
-    },
-    {
-     "id": "russia-petrol",
-     "cat": "trade",
-     "level": 2,
-     "place": "Moscow, Russia",
-     "lat": 55.75,
-     "lng": 37.62,
-     "countries": [
-      "Russia",
-      "Ukraine",
-      "Belarus"
-     ],
-     "headline": "Russian petrol output falls 24% after Ukrainian drone strikes on refineries",
-     "summary": "Industry estimates put Russia’s November petrol production 24% below October, about 2.5 million tonnes, as drone attacks forced major refineries offline. That is roughly 20% short of normal domestic demand. Russia has been importing fuel by sea and possibly from Belarus, and Gazprom Neft has limited purchases at its filling stations.",
-     "why": "Fuel shortages are one of the clearest signs of Ukraine’s long-range strikes hurting Russia’s home economy.",
-     "sources": [
-      {
-       "name": "Reuters & Moscow Times via 10 Things",
-       "url": "https://www.10things.news/p/10-things-global-news-3rd-december-48b"
-      }
-     ],
-     "space": false,
-     "thread": []
-    },
-    {
-     "id": "spain-election",
-     "cat": "elections",
-     "level": 1,
-     "place": "Madrid, Spain",
-     "lat": 40.42,
-     "lng": -3.7,
-     "countries": [
-      "Spain"
-     ],
-     "headline": "Spain swings right: PP and Vox win a majority and Sánchez quits as Socialist leader",
-     "summary": "In the November 29 snap election, Alberto Núñez Feijóo’s People’s Party won 132 seats and far-right Vox 52, together 184 of 350 seats, above the 176 needed for a majority. Pedro Sánchez’s Socialists fell to 116 seats, and Sánchez stepped down as party leader within a day. Turnout was about 79.5%.",
-     "why": "A PP–Vox government would bring a far-right party into Spain’s national government for the first time since the Franco era.",
-     "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+       "name": "Reuters via GV Wire",
+       "url": "https://gvwire.com/2026/12/02/iran-threatens-to-destroy-regional-energy-infrastructure-if-its-own-facilities-are-attacked/"
       },
       {
-       "name": "LSE EUROPP",
-       "url": "https://blogs.lse.ac.uk/europpblog/2026/12/01/what-happened-in-spains-2026-general-election/"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "houthi-riyadh",
+     "cat": "conflict",
+     "level": 2,
+     "place": "Riyadh, Saudi Arabia",
+     "lat": 24.71,
+     "lng": 46.68,
+     "countries": [
+      "Saudi Arabia",
+      "Yemen",
+      "Egypt"
+     ],
+     "headline": "Debris from intercepted Houthi cruise missile hits Riyadh office tower, injuring four",
+     "summary": "The Saudi-led coalition said it destroyed a Houthi cruise missile fired at Riyadh early Thursday; falling debris struck an office tower and hurt two Saudis and two Egyptians, according to Civil Defence. The coalition also reported downing missiles and drones aimed at Jazan and other regions and hitting a launch site in Yemen’s Hajjah. The Houthis say Saudi jets carried out 124 air strikes across Yemen on Wednesday, which the coalition did not address.",
+     "why": "Yemen’s reignited war now reaches the Saudi capital, tying it closer to the wider Iran conflict.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+      },
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/world/gulf/saudi/four-injured-as-debris-from-intercepted-houthi-cruise-missile-hits-riyadh-office-tower-1.500769556"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "gaza-isf",
+     "cat": "diplomacy",
+     "level": 2,
+     "place": "Rafah, Gaza",
+     "lat": 31.28,
+     "lng": 34.25,
+     "countries": [
+      "Palestine",
+      "Israel",
+      "United States",
+      "Morocco",
+      "Kosovo",
+      "Albania"
+     ],
+     "headline": "First international troops to enter Gaza within 60 days, stabilization force commander says",
+     "summary": "US General Jasper Jeffers, who heads the International Stabilization Force, said up to 500 personnel will deploy to an Israeli-held part of Rafah within 60 days, starting with road and base security. Israel approved the limited pilot under US pressure and says the force’s only job is disarming Hamas, while the UN mandate also covers aid protection and police training. Morocco, Kosovo and Albania have signed on; no US troops will deploy. Hamas and Israel each accuse the other of violating the ceasefire plan.",
+     "why": "It is the first concrete step toward the foreign force at the heart of the US plan for postwar Gaza.",
+     "sources": [
+      {
+       "name": "Reuters via Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/us-backed-peacekeeping-force-enter-gaza-within-60-days-commander-says"
       }
      ],
      "space": false,
@@ -267,266 +182,367 @@
      "countries": [
       "Israel"
      ],
-     "headline": "Eisenkot races a December 6 deadline to form Israel’s next government",
-     "summary": "Gadi Eisenkot, whose Yashar party leads the anti-Netanyahu bloc after October’s election, has until December 6 to form a government, with a possible 14-day extension. He has signed deals with Yisrael Beytenu and The Democrats, giving him 36 of the Knesset’s 120 seats. Unity talks with Benjamin Netanyahu’s Likud have stalled, and the two sides accuse each other of blocking a deal; a minority government is also on the table.",
-     "why": "The outcome decides whether Netanyahu’s long tenure ends or Israel heads toward another election.",
+     "headline": "Eisenkot’s bid to unseat Netanyahu survives as Bennett’s party splits from him",
+     "summary": "Naftali Bennett said Wednesday night he would not join a minority government relying on Arab parties, but all six of his faction partners broke away Thursday and said they would negotiate directly with Gadi Eisenkot. Eisenkot’s four-party bloc holds 48 of 120 seats against 46 for Netanyahu’s camp, so he is courting the ultra-Orthodox UTJ and the Arab-led Ra’am to win a confidence vote. His initial deadline to form a government is December 6.",
+     "why": "Success would end Benjamin Netanyahu’s long run in power at a time of war on several fronts.",
      "sources": [
-      {
-       "name": "Times of Israel",
-       "url": "https://timesofisrael.com/eisenkot-vows-to-form-government-within-8-days-accuses-likud-of-stalling-unity-talks/"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://aljazeera.com/news/2026/11/22/netanyahus-likud-eisenkots-yashar-end-coalition-talks-without-deal"
-      },
-      {
-       "name": "AP via The Hill",
-       "url": "https://thehill.com/homenews/ap/ap-international/"
-      }
-     ],
-     "space": false,
-     "thread": []
-    },
-    {
-     "id": "png-bougainville",
-     "cat": "elections",
-     "level": 2,
-     "place": "Port Moresby, Papua New Guinea",
-     "lat": -9.44,
-     "lng": 147.18,
-     "countries": [
-      "Papua New Guinea"
-     ],
-     "headline": "Papua New Guinea’s parliament rejects Bougainville’s independence bid",
-     "summary": "PNG’s parliament voted 81 to 25 on Bougainville’s independence, short of the required three-quarters majority, even though 97.7% of Bougainville voters backed independence in 2019. Prime Minister James Marape proposed another 15 years of self-government before a new vote. Bougainville’s president says he will keep pursuing independence through legal channels, while some regional leaders pledged a unilateral declaration next year.",
-     "why": "The vote reopens the risk of instability in a region where a 1990s civil war killed up to 15,000 people.",
-     "sources": [
-      {
-       "name": "ABC News & Guardian via 10 Things",
-       "url": "https://www.10things.news/p/10-things-global-news-3rd-december-48b"
-      }
-     ],
-     "space": false,
-     "thread": []
-    },
-    {
-     "id": "china-space-weapon",
-     "cat": "conflict",
-     "level": 2,
-     "place": "Low-Earth orbit",
-     "lat": 38.87,
-     "lng": -77.06,
-     "space": true,
-     "countries": [
-      "United States",
-      "China"
-     ],
-     "headline": "Pentagon confirms China tested a weapon in low-Earth orbit",
-     "summary": "The Pentagon confirmed that China tested a space-based weapon in low-Earth orbit in October and called it a threat to US national security, without giving technical details. China’s foreign ministry said Beijing opposes weaponising space and called for arms-control talks. Washington acknowledged in September that it has deployed weapons in orbit too.",
-     "why": "The 1967 Outer Space Treaty bans weapons of mass destruction in orbit but not conventional weapons, leaving this race largely unregulated.",
-     "sources": [
-      {
-       "name": "BBC & CNN via 10 Things",
-       "url": "https://www.10things.news/p/10-things-global-news-3rd-december-48b"
-      }
-     ],
-     "thread": []
-    },
-    {
-     "id": "nvidia-china",
-     "cat": "trade",
-     "level": 1,
-     "place": "Washington, D.C.",
-     "lat": 38.9,
-     "lng": -77.04,
-     "countries": [
-      "United States",
-      "China"
-     ],
-     "headline": "Nvidia faces Congress over how its AI chips reached China",
-     "summary": "Nvidia CEO Jensen Huang and the company’s general counsel met lawmakers on Capitol Hill who want to know how its restricted AI chips ended up in China. A source told reporters the Justice Department has subpoenaed Nvidia for help with chip-smuggling investigations.",
-     "why": "Leaks of advanced chips undercut US export controls meant to slow China’s AI and military progress.",
-     "sources": [
-      {
-       "name": "The Standard (HK)",
-       "url": "https://www.thestandard.com.hk/news/article/350310/Morning-Recap-December-3-2026"
-      }
-     ],
-     "space": false,
-     "thread": []
-    },
-    {
-     "id": "uk-china-embassy",
-     "cat": "diplomacy",
-     "level": 1,
-     "place": "London, United Kingdom",
-     "lat": 51.51,
-     "lng": -0.13,
-     "countries": [
-      "United Kingdom",
-      "China"
-     ],
-     "headline": "UK summons China’s ambassador over stun-gun threats at its London embassy",
-     "summary": "Britain summoned China’s ambassador after reports that guards at the Chinese embassy in London threatened protesters with stun guns, which are illegal in the UK.",
-     "why": "Embassy security incidents test how firmly London is willing to push back on Beijing.",
-     "sources": [
-      {
-       "name": "Just Security",
-       "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
-      }
-     ],
-     "space": false,
-     "thread": []
-    },
-    {
-     "id": "osce-lugano",
-     "cat": "diplomacy",
-     "level": 1,
-     "place": "Lugano, Switzerland",
-     "lat": 46.0,
-     "lng": 8.95,
-     "countries": [
-      "Switzerland",
-      "Ukraine",
-      "Russia",
-      "United States"
-     ],
-     "headline": "OSCE foreign ministers meet in Lugano with the forum’s future in doubt",
-     "summary": "Top diplomats from Europe and North America gather in Lugano, Switzerland, on Thursday for the annual OSCE ministerial meeting. They are trying to keep one of the world’s largest security forums working while the Ukraine war remains deadlocked.",
-     "why": "The OSCE is one of the few bodies where Russia and the West still sit at the same table.",
-     "sources": [
-      {
-       "name": "Reuters bulletin via Yahoo",
-       "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-3rd-060032347.html"
-      }
-     ],
-     "space": false,
-     "thread": []
-    },
-    {
-     "id": "cyprus-schengen",
-     "cat": "diplomacy",
-     "level": 1,
-     "place": "Nicosia, Cyprus",
-     "lat": 35.17,
-     "lng": 33.36,
-     "countries": [
-      "Cyprus"
-     ],
-     "headline": "Brussels backs Cyprus’s bid to join the Schengen area",
-     "summary": "The EU gave Cyprus the green light in its bid to join Schengen, Europe’s passport-free travel zone, Euronews reported. Joining still requires the agreement of all EU member states.",
-     "why": "Cyprus’s entry has long been complicated by the island’s division.",
-     "sources": [
-      {
-       "name": "Euronews",
-       "url": "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-morning"
-      }
-     ],
-     "space": false,
-     "thread": []
-    },
-    {
-     "id": "duterte-icc",
-     "cat": "elections",
-     "level": 1,
-     "place": "The Hague, Netherlands",
-     "lat": 52.07,
-     "lng": 4.3,
-     "countries": [
-      "Philippines",
-      "Netherlands"
-     ],
-     "headline": "Duterte pleads not guilty as his ICC trial gets under way",
-     "summary": "Former Philippine president Rodrigo Duterte pleaded not guilty to crimes against humanity over killings in his “war on drugs” as his trial opened this week at the International Criminal Court. He is the first former Asian head of state to be tried there. Prosecution witnesses are scheduled through December 15.",
-     "why": "The case tests whether international courts can hold former leaders to account for state violence.",
-     "sources": [
-      {
-       "name": "ICC",
-       "url": "https://www.icc-cpi.int/news/duterte-case-trial-open-30-november-2026"
-      },
-      {
-       "name": "Philstar",
-       "url": "https://www.philstar.com/bansa/2026/11/28/2573123/duterte-enter-plea-first-day-trial"
-      }
-     ],
-     "space": false,
-     "thread": []
-    },
-    {
-     "id": "buffett",
-     "cat": "other",
-     "level": 1,
-     "place": "Omaha, United States",
-     "lat": 41.26,
-     "lng": -95.94,
-     "countries": [
-      "United States"
-     ],
-     "headline": "Warren Buffett dies at 96",
-     "summary": "Berkshire Hathaway said its chairman emeritus Warren Buffett died peacefully on December 1, aged 96. He built Berkshire from a failing textile mill into a roughly $1 trillion conglomerate and stepped down as chairman in September. Most of his fortune, estimated at $150–160 billion, is set to go to family foundations.",
-     "why": "Buffett’s value-investing approach shaped generations of investors worldwide.",
-     "sources": [
-      {
-       "name": "Berkshire Hathaway",
-       "url": "https://www.berkshirehathaway.com/dec0126.pdf"
-      },
-      {
-       "name": "ABC News",
-       "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death"
-      }
-     ],
-     "space": false,
-     "thread": []
-    },
-    {
-     "id": "famine-warning",
-     "cat": "other",
-     "level": 3,
-     "place": "Darfur, Sudan",
-     "lat": 13.6,
-     "lng": 25.3,
-     "countries": [
-      "Sudan",
-      "South Sudan",
-      "Somalia"
-     ],
-     "headline": "UN chief warns of rising famine risk in Sudan, South Sudan and Somalia",
-     "summary": "UN Secretary-General Antonio Guterres warned that famine risk is rising in Sudan, South Sudan and Somalia, driven by conflict, El Niño-linked climate shocks and food prices. More than 19 million people in Sudan face acute food insecurity. Aid programmes are less than half funded, a gap of about $2.8 billion.",
-     "why": "UN food agencies say aid to the worst-hit countries fell by nearly two-thirds between 2022 and 2025.",
-     "sources": [
-      {
-       "name": "Al Jazeera & UN via 10 Things",
-       "url": "https://www.10things.news/p/10-things-global-news-3rd-december-48b"
-      },
       {
        "name": "Reuters via Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/11/un-warns-famine-risks-rising-hunger-hotspots-increase"
+       "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag"
       }
      ],
      "space": false,
      "thread": []
     },
     {
-     "id": "us-upf",
-     "cat": "other",
+     "id": "syria-us-aid",
+     "cat": "diplomacy",
      "level": 1,
-     "place": "Washington, D.C.",
-     "lat": 38.88,
-     "lng": -77.02,
+     "place": "Damascus, Syria",
+     "lat": 33.51,
+     "lng": 36.29,
+     "countries": [
+      "Syria",
+      "United States"
+     ],
+     "headline": "Trump declares Syria eligible for US military aid",
+     "summary": "A presidential determination published Wednesday makes Syria eligible for US defence equipment and services, though it names no specific package and any sales still need congressional approval. Syria’s foreign ministry welcomed it. The step follows the reopening of the US embassy in Damascus, Syria’s removal from US arms-export restrictions and the withdrawal of US troops in April.",
+     "why": "It marks Washington’s shift from sanctioning Damascus to arming the post-Assad government.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "china-japan",
+     "cat": "conflict",
+     "level": 2,
+     "place": "East China Sea",
+     "lat": 28.5,
+     "lng": 125.5,
+     "countries": [
+      "China",
+      "Japan",
+      "Taiwan",
+      "Philippines"
+     ],
+     "headline": "Japan scrambles jets as Chinese bomber flies within 150 km and Beijing demands Tokyo ‘correct its mistakes’",
+     "summary": "Japan scrambled fighters on Wednesday after a Chinese H-6 bomber and two Y-9 surveillance planes flew over the East China Sea, the bomber passing about 150 km from Japanese territory. China called its recent combat-readiness patrols a response to Japanese provocations and said it had lodged representations. Japan’s chief cabinet secretary said Tokyo will stay alert and that Chinese military activity near Japan keeps expanding.",
+     "why": "Rising military signalling around the disputed Senkaku/Diaoyu islands raises the risk of an incident between Asia’s two largest economies.",
+     "sources": [
+      {
+       "name": "Taipei Times / Reuters",
+       "url": "https://www.taipeitimes.com/News/front/archives/2026/12/04/2003868852"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "korea-kim-sentence",
+     "cat": "elections",
+     "level": 1,
+     "place": "Seoul, South Korea",
+     "lat": 37.53,
+     "lng": 126.92,
+     "countries": [
+      "South Korea"
+     ],
+     "headline": "On martial-law anniversary, Korea’s top court finalises ex-first lady Kim Keon Hee’s five-year term",
+     "summary": "South Korea’s Supreme Court upheld a five-year prison sentence for Kim Keon Hee, wife of ex-president Yoon Suk Yeol, for taking luxury jewellery, designer goods and artwork from favour seekers. The ruling came as President Lee Jae Myung marked two years since Yoon’s martial-law decree at the first People’s Sovereignty Day, vowing constitutional safeguards and to bring the insurrection to a definitive end.",
+     "why": "The cases are a test of how far South Korea goes in holding its former leadership to account.",
+     "sources": [
+      {
+       "name": "Korea Herald",
+       "url": "https://www.koreaherald.com/article/10958142"
+      },
+      {
+       "name": "Korea Herald",
+       "url": "https://www.koreaherald.com/article/10958597"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "india-delimitation",
+     "cat": "elections",
+     "level": 2,
+     "place": "New Delhi, India",
+     "lat": 28.61,
+     "lng": 77.21,
+     "countries": [
+      "India"
+     ],
+     "headline": "India’s parliament passes bills to enlarge the Lok Sabha, redraw seats and reserve a third for women",
+     "summary": "The upper house approved on Thursday a three-bill package the lower house passed Tuesday, which could grow the lower house from 543 to nearly 850 seats and redraw constituencies for the first time in about two decades. It also reserves one-third of seats in parliament and state assemblies for women. Prime Minister Modi called it a landmark for women’s empowerment, while Rahul Gandhi’s Congress says the BJP is using it to redraw boundaries in its favour, which the government denies.",
+     "why": "Redistributing seats by population would reshape the balance of power among India’s states for decades.",
+     "sources": [
+      {
+       "name": "Reuters via ThePrint",
+       "url": "https://theprint.in/world/indias-parliament-approves-landmark-bills-to-expand-legislatures-redraw-electoral-map/3116907/"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "papua-riots",
+     "cat": "conflict",
+     "level": 2,
+     "place": "Jayapura, Indonesia",
+     "lat": -2.53,
+     "lng": 140.72,
+     "countries": [
+      "Indonesia"
+     ],
+     "headline": "Death toll from Papua independence-anniversary riots rises to 10",
+     "summary": "Officials said 10 people died in riots across Indonesia’s Papua region, six in Jayapura and four in Nduga, after protests marking the anniversary of Papua’s independence declaration turned violent. Rumours that Papuan students had been killed in Sulawesi fuelled the unrest, which saw buildings burned in Wamena and Sorong; police say rioters targeted non-Native Papuans. The main separatist armed group denied involvement, and President Prabowo ordered order restored and an investigation.",
+     "why": "Communal violence could deepen Indonesia’s long-running separatist conflict in resource-rich Papua.",
+     "sources": [
+      {
+       "name": "Reuters via ThePrint",
+       "url": "https://theprint.in/world/death-toll-from-papua-riots-rises-to-10-officials-say/3116135/"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "nigeria-borgu",
+     "cat": "conflict",
+     "level": 2,
+     "place": "Borgu, Niger State, Nigeria",
+     "lat": 9.88,
+     "lng": 4.52,
+     "countries": [
+      "Nigeria"
+     ],
+     "headline": "More than 50 killed in two days of attacks on Kambari villages in Nigeria’s Niger State",
+     "summary": "Residents and a humanitarian intelligence report say more than 50 people were killed in attacks on Kambari communities in Borgu district, with survivors describing beheadings and burnings. A resident blamed Fulani bandits; police said they are still verifying the events. The violence follows a cycle of raids and vigilante reprisals since late November that has already killed dozens.",
+     "why": "Spiralling ethnic reprisals strain Nigeria’s security forces and feed regional instability.",
+     "sources": [
+      {
+       "name": "BusinessDay / AFP",
+       "url": "https://businessday.ng/news/article/more-than-50-killed-as-bandits-attack-kambari-communities-in-niger/"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "haiti-carrefour",
+     "cat": "conflict",
+     "level": 2,
+     "place": "Carrefour, Haiti",
+     "lat": 18.54,
+     "lng": -72.4,
+     "countries": [
+      "Haiti",
+      "El Salvador"
+     ],
+     "headline": "Salvadoran troops and Haitian forces seize key sites from gangs in Carrefour",
+     "summary": "Salvadoran soldiers working with Haitian police and coast guard took a power facility and the coast guard headquarters in Carrefour, a gang-held town on the main road south of Port-au-Prince, after landing by sea on Wednesday. President Nayib Bukele said his forces came under fire but neutralised all threats; Haiti’s prime minister called it a new phase in the fight against gangs. No casualties were reported.",
+     "why": "It is the first major territorial gain for Bukele’s intervention, a test of exporting his hardline anti-gang model.",
+     "sources": [
+      {
+       "name": "Reuters via ThePrint",
+       "url": "https://theprint.in/world/salvadoran-troops-in-haiti-secure-strategic-facilities-from-gangs/3117193/"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "mexico-us-trade",
+     "cat": "trade",
+     "level": 1,
+     "place": "Mexico City, Mexico",
+     "lat": 19.43,
+     "lng": -99.13,
+     "countries": [
+      "Mexico",
+      "United States"
+     ],
+     "headline": "Sheinbaum ‘optimistic’ on interim deal to cut US tariffs on Mexican cars and metals",
+     "summary": "President Claudia Sheinbaum said Mexico hopes to reach an interim deal lowering US Section 232 tariffs on autos, steel and aluminium, after her economy minister held talks in Washington. The US wants more Mexican investment and purchases of US goods; Mexico cited a decision to buy GE turbines for new power plants. Both sides are reportedly eyeing the G20 summit in Miami on December 14–15 to announce an accord.",
+     "why": "A deal would ease pressure on the most integrated trade relationship in North America.",
+     "sources": [
+      {
+       "name": "Reuters via ThePrint",
+       "url": "https://theprint.in/world/mexicos-sheinbaum-optimistic-on-us-tariff-relief-on-autos-metals-ahead-of-g20/3117058/"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "us-iran-funding",
+     "cat": "conflict",
+     "level": 1,
+     "place": "US Capitol, Washington, DC",
+     "lat": 38.89,
+     "lng": -77.01,
+     "countries": [
+      "United States",
+      "Iran"
+     ],
+     "headline": "Congress fights over limiting Iran war funds a week before shutdown deadline",
+     "summary": "Lawmakers have until December 11 to fund the government, and a dispute over the Iran war is holding up a deal. Democratic senators led by Tim Kaine want to bar Pentagon money for offensive operations against Iran, including the naval blockade, without congressional authorisation; the administration opposes this and Rubio warned it would embolden adversaries. Kaine expects a short-term funding bill rather than a shutdown.",
+     "why": "It is Congress’s most direct attempt yet to rein in the US war with Iran.",
+     "sources": [
+      {
+       "name": "WVIR NBC29",
+       "url": "https://www.29news.com/2026/12/03/kaine-pushes-cut-iran-war-funding-another-government-shutdown-deadline-approaches/"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "spain-election",
+     "cat": "elections",
+     "level": 1,
+     "place": "Madrid, Spain",
+     "lat": 40.42,
+     "lng": -3.7,
+     "countries": [
+      "Spain"
+     ],
+     "headline": "Feijóo and Vox’s Abascal open talks on Spain’s next government",
+     "summary": "People’s Party leader Alberto Núñez Feijóo and Vox leader Santiago Abascal met in Madrid for their first face-to-face talks since the November 29 election and agreed to set up a small negotiating team. They said the talks will be confidential and any deal published in full once concluded. They did not say whether Vox would enter the cabinet or back a PP minority from outside.",
+     "why": "The talks decide whether a far-right party enters Spain’s national government for the first time since democracy returned.",
+     "sources": [
+      {
+       "name": "The Spanish Eye",
+       "url": "https://www.thespanisheye.com/2026/12/03/feijoo-and-abascal-meet-in-madrid-to-open-talks-on-spains-next-government/"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "ebola-drc",
+     "cat": "other",
+     "level": 3,
+     "place": "Ituri, DR Congo",
+     "lat": 1.56,
+     "lng": 30.25,
+     "countries": [
+      "DR Congo",
+      "Uganda",
+      "Kenya",
+      "Nigeria"
+     ],
+     "headline": "Ebola deaths in Congo pass 6,000 as first Bundibugyo-strain vaccine trial begins",
+     "summary": "Health workers in Ituri, the outbreak’s epicentre, have started giving an experimental Oxford–Serum Institute vaccine aimed at the Bundibugyo strain to about 200 contacts of confirmed cases. Congolese authorities now count 12,254 cases and 6,025 deaths, a fatality rate near 50%, and aid groups warn the real toll may be higher. WHO keeps the outbreak a global health emergency; Kenya and Nigeria have had imported cases.",
+     "why": "It is one of the deadliest Ebola outbreaks on record, in a conflict zone bordering several countries.",
+     "sources": [
+      {
+       "name": "AFP via allAfrica",
+       "url": "https://allafrica.com/stories/202612020190.html"
+      },
+      {
+       "name": "WHO",
+       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "bitcoin-quantum",
+     "cat": "other",
+     "level": 2,
+     "place": "New York, United States",
+     "lat": 40.71,
+     "lng": -74.01,
      "countries": [
       "United States"
      ],
-     "headline": "US proposes its first federal definition of ultra-processed foods",
-     "summary": "The US government proposed its first official definition of ultra-processed foods, covering products with artificial colours, chemical preservatives and some sweeteners, thickeners and flavourings. Infant formula and foods meeting federal nutrition standards are exempt. A 30-day public comment period follows, and any rules would need separate rulemaking.",
-     "why": "A common definition could shape future food labels, school meals and research.",
+     "headline": "Bitcoin plunges to a two-year low after NSA warning on AI-assisted code-breaking",
+     "summary": "Bitcoin fell about 14% to near $51,000 on Thursday after the NSA said AI firms had reported discoveries that, combined with quantum computing, could threaten widely used encryption, and urged a faster move to quantum-resistant standards. Major tech and AI companies backed the call in a joint statement. CISA said there is no immediate, widespread threat, and no practical attack on Bitcoin’s cryptography has been shown; crypto stocks fell while cybersecurity shares rose.",
+     "why": "Doubts about encryption touch everything from bank systems to state secrets, not just crypto markets.",
      "sources": [
       {
-       "name": "Reuters & NYT via 10 Things",
-       "url": "https://www.10things.news/p/10-things-global-news-3rd-december-48b"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
+      },
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "brazil-gdp",
+     "cat": "other",
+     "level": 1,
+     "place": "Rio de Janeiro, Brazil",
+     "lat": -22.91,
+     "lng": -43.17,
+     "countries": [
+      "Brazil"
+     ],
+     "headline": "Brazil’s economy shrinks 0.4% in Q3, its first contraction since 2021",
+     "summary": "Statistics agency IBGE said GDP fell 0.4% from the previous quarter, slightly worse than forecast, ending 20 straight quarters of growth. Services dropped for the first time since 2020 while industry and farming grew; household spending and investment both slipped. The central bank’s benchmark rate stands at 13.75%.",
+     "why": "A slowdown in Latin America’s largest economy weighs on Lula’s new term and on regional trade.",
+     "sources": [
+      {
+       "name": "The Rio Times",
+       "url": "https://www.riotimesonline.com/brazil-economy-shrinks-third-quarter-2026-gdp/"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "nepal-flood-dead",
+     "cat": "other",
+     "level": 1,
+     "place": "Northern Nepal",
+     "lat": 28.2,
+     "lng": 85.4,
+     "countries": [
+      "Nepal",
+      "China"
+     ],
+     "headline": "Nepal declares 3,915 missing in August glacial flood dead",
+     "summary": "Nepal formally declared dead 3,915 people still missing after an August 26 glacial collapse sent mud and water through communities near the Chinese border, including 623 foreigners from 19 countries. Only 1,464 bodies have been recovered. A legal change after the search ended in October lets families get the death certificates needed for aid, instead of waiting 12 years.",
+     "why": "It is Nepal’s worst disaster since the 2015 earthquake and a stark example of Himalayan glacier risk.",
+     "sources": [
+      {
+       "name": "ABC News (Australia)",
+       "url": "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216"
+      }
+     ],
+     "space": false,
+     "thread": []
+    },
+    {
+     "id": "socal-storm",
+     "cat": "other",
+     "level": 1,
+     "place": "Ventura County, California, United States",
+     "lat": 34.28,
+     "lng": -119.23,
+     "countries": [
+      "United States",
+      "Mexico"
+     ],
+     "headline": "Record storm floods Southern California and Tijuana, leaving at least three dead",
+     "summary": "A powerful storm dumped record rain on Southern California, with Long Beach setting an all-time one-day mark and parts of Ventura County topping 10 inches. At least three people died or are presumed dead in Ventura County and Tijuana, where a major border crossing briefly flooded. Firefighters rescued about 200 people, and the system is moving east with severe-weather threats.",
+     "why": "Flooding shut a key US–Mexico crossing and a freight route out of the Los Angeles ports.",
+     "sources": [
+      {
+       "name": "The Weather Channel",
+       "url": "https://weather.com/2026/12/03/news/weather/storm-southern-california-tijuana-mexico-deaths"
       }
      ],
      "space": false,

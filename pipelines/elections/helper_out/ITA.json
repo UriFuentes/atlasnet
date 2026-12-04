@@ -1,0 +1,1330 @@
+{
+ "iso3": "ITA",
+ "country": "Italy",
+ "legislative": {
+  "name": "2022 Italian general election",
+  "date": "2022-09-25",
+  "body": "Chamber of Deputies",
+  "vote": "party-list (proportional) vote; list votes summed over the constituencies in each region",
+  "certified": "Official results by the Ministry of the Interior (Chamber data file published by the Camera dei deputati); the exact date of the national proclamation was not confirmed in the sources used",
+  "national": [
+   {
+    "party": "Brothers of Italy",
+    "short": "FdI",
+    "pct": 25.94,
+    "votes": 7118021
+   },
+   {
+    "party": "Democratic Party – Democratic and Progressive Italy",
+    "short": "PD",
+    "pct": 18.73,
+    "votes": 5140790
+   },
+   {
+    "party": "Five Star Movement",
+    "short": "M5S",
+    "pct": 15.81,
+    "votes": 4337411
+   },
+   {
+    "party": "League",
+    "short": "Lega",
+    "pct": 8.69,
+    "votes": 2385536
+   },
+   {
+    "party": "Forza Italia",
+    "short": "FI",
+    "pct": 8.08,
+    "votes": 2217953
+   },
+   {
+    "party": "Action – Italia Viva",
+    "short": "A-IV",
+    "pct": 7.97,
+    "votes": 2187693
+   },
+   {
+    "party": "Greens and Left Alliance",
+    "short": "AVS",
+    "pct": 3.53,
+    "votes": 969279
+   },
+   {
+    "party": "More Europe",
+    "short": "+E",
+    "pct": 2.76,
+    "votes": 758074
+   },
+   {
+    "party": "Italexit",
+    "short": "Italexit",
+    "pct": 1.95,
+    "votes": 534471
+   },
+   {
+    "party": "People's Union",
+    "short": "UP",
+    "pct": 1.47,
+    "votes": 403159
+   },
+   {
+    "party": "Sovereign and Popular Italy",
+    "short": "ISP",
+    "pct": 1.27,
+    "votes": 348203
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.79,
+    "votes": 1039037
+   }
+  ],
+  "regions": {
+   "ITA-2": {
+    "total": 2044377,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 26.83,
+      "votes": 548427
+     },
+     {
+      "short": "Lega",
+      "pct": 10.61,
+      "votes": 216861
+     },
+     {
+      "short": "FI",
+      "pct": 7.85,
+      "votes": 160556
+     },
+     {
+      "short": "Others",
+      "pct": 1.57,
+      "votes": 32119
+     },
+     {
+      "short": "PD",
+      "pct": 19.72,
+      "votes": 403107
+     },
+     {
+      "short": "AVS",
+      "pct": 3.96,
+      "votes": 80915
+     },
+     {
+      "short": "+E",
+      "pct": 4.02,
+      "votes": 82244
+     },
+     {
+      "short": "M5S",
+      "pct": 10.67,
+      "votes": 218186
+     },
+     {
+      "short": "A-IV",
+      "pct": 9.11,
+      "votes": 186154
+     },
+     {
+      "short": "Italexit",
+      "pct": 2.58,
+      "votes": 52687
+     },
+     {
+      "short": "UP",
+      "pct": 1.45,
+      "votes": 29665
+     },
+     {
+      "short": "ISP",
+      "pct": 1.64,
+      "votes": 33456
+     }
+    ]
+   },
+   "ITA-3": {
+    "total": 4934199,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 28.39,
+      "votes": 1400820
+     },
+     {
+      "short": "Lega",
+      "pct": 13.2,
+      "votes": 651337
+     },
+     {
+      "short": "FI",
+      "pct": 7.8,
+      "votes": 384683
+     },
+     {
+      "short": "Others",
+      "pct": 2.19,
+      "votes": 108051
+     },
+     {
+      "short": "PD",
+      "pct": 18.75,
+      "votes": 925053
+     },
+     {
+      "short": "AVS",
+      "pct": 3.77,
+      "votes": 186074
+     },
+     {
+      "short": "+E",
+      "pct": 3.47,
+      "votes": 171229
+     },
+     {
+      "short": "M5S",
+      "pct": 7.68,
+      "votes": 378841
+     },
+     {
+      "short": "A-IV",
+      "pct": 10.59,
+      "votes": 522507
+     },
+     {
+      "short": "Italexit",
+      "pct": 1.91,
+      "votes": 94014
+     },
+     {
+      "short": "UP",
+      "pct": 1.17,
+      "votes": 57517
+     },
+     {
+      "short": "ISP",
+      "pct": 1.1,
+      "votes": 54073
+     }
+    ]
+   },
+   "ITA-4": {
+    "total": 487074,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 18.76,
+      "votes": 91373
+     },
+     {
+      "short": "Lega",
+      "pct": 8.48,
+      "votes": 41305
+     },
+     {
+      "short": "FI",
+      "pct": 3.31,
+      "votes": 16104
+     },
+     {
+      "short": "Others",
+      "pct": 29.37,
+      "votes": 143071
+     },
+     {
+      "short": "PD",
+      "pct": 16.45,
+      "votes": 80124
+     },
+     {
+      "short": "AVS",
+      "pct": 5.35,
+      "votes": 26040
+     },
+     {
+      "short": "+E",
+      "pct": 2.77,
+      "votes": 13480
+     },
+     {
+      "short": "M5S",
+      "pct": 5.21,
+      "votes": 25390
+     },
+     {
+      "short": "A-IV",
+      "pct": 6.3,
+      "votes": 30676
+     },
+     {
+      "short": "Italexit",
+      "pct": 1.8,
+      "votes": 8755
+     },
+     {
+      "short": "UP",
+      "pct": 0.89,
+      "votes": 4330
+     },
+     {
+      "short": "ISP",
+      "pct": 1.32,
+      "votes": 6426
+     }
+    ]
+   },
+   "ITA-5": {
+    "total": 710038,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 24.16,
+      "votes": 171567
+     },
+     {
+      "short": "Lega",
+      "pct": 9.22,
+      "votes": 65493
+     },
+     {
+      "short": "FI",
+      "pct": 6.35,
+      "votes": 45083
+     },
+     {
+      "short": "Others",
+      "pct": 3.53,
+      "votes": 25099
+     },
+     {
+      "short": "PD",
+      "pct": 22.16,
+      "votes": 157318
+     },
+     {
+      "short": "AVS",
+      "pct": 4.28,
+      "votes": 30386
+     },
+     {
+      "short": "+E",
+      "pct": 3.29,
+      "votes": 23332
+     },
+     {
+      "short": "M5S",
+      "pct": 13.18,
+      "votes": 93615
+     },
+     {
+      "short": "A-IV",
+      "pct": 7.63,
+      "votes": 54164
+     },
+     {
+      "short": "Italexit",
+      "pct": 2.69,
+      "votes": 19117
+     },
+     {
+      "short": "UP",
+      "pct": 1.8,
+      "votes": 12803
+     },
+     {
+      "short": "ISP",
+      "pct": 1.7,
+      "votes": 12061
+     }
+    ]
+   },
+   "ITA-6": {
+    "total": 2258029,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 25.02,
+      "votes": 564927
+     },
+     {
+      "short": "Lega",
+      "pct": 7.51,
+      "votes": 169602
+     },
+     {
+      "short": "FI",
+      "pct": 5.82,
+      "votes": 131429
+     },
+     {
+      "short": "Others",
+      "pct": 2.81,
+      "votes": 63452
+     },
+     {
+      "short": "PD",
+      "pct": 27.73,
+      "votes": 626079
+     },
+     {
+      "short": "AVS",
+      "pct": 4.26,
+      "votes": 96285
+     },
+     {
+      "short": "+E",
+      "pct": 3.11,
+      "votes": 70170
+     },
+     {
+      "short": "M5S",
+      "pct": 10.13,
+      "votes": 228731
+     },
+     {
+      "short": "A-IV",
+      "pct": 8.74,
+      "votes": 197358
+     },
+     {
+      "short": "Italexit",
+      "pct": 1.98,
+      "votes": 44686
+     },
+     {
+      "short": "UP",
+      "pct": 1.43,
+      "votes": 32325
+     },
+     {
+      "short": "ISP",
+      "pct": 1.46,
+      "votes": 32985
+     }
+    ]
+   },
+   "ITA-7": {
+    "total": 745355,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 29.05,
+      "votes": 216530
+     },
+     {
+      "short": "Lega",
+      "pct": 7.89,
+      "votes": 58782
+     },
+     {
+      "short": "FI",
+      "pct": 6.73,
+      "votes": 50178
+     },
+     {
+      "short": "Others",
+      "pct": 3.58,
+      "votes": 26649
+     },
+     {
+      "short": "PD",
+      "pct": 20.02,
+      "votes": 149228
+     },
+     {
+      "short": "AVS",
+      "pct": 3.27,
+      "votes": 24354
+     },
+     {
+      "short": "+E",
+      "pct": 2.47,
+      "votes": 18394
+     },
+     {
+      "short": "M5S",
+      "pct": 13.9,
+      "votes": 103595
+     },
+     {
+      "short": "A-IV",
+      "pct": 7.57,
+      "votes": 56429
+     },
+     {
+      "short": "Italexit",
+      "pct": 2.69,
+      "votes": 20053
+     },
+     {
+      "short": "UP",
+      "pct": 1.4,
+      "votes": 10420
+     },
+     {
+      "short": "ISP",
+      "pct": 1.44,
+      "votes": 10743
+     }
+    ]
+   },
+   "ITA-8": {
+    "total": 2446208,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 32.58,
+      "votes": 796912
+     },
+     {
+      "short": "Lega",
+      "pct": 14.46,
+      "votes": 353687
+     },
+     {
+      "short": "FI",
+      "pct": 6.93,
+      "votes": 169577
+     },
+     {
+      "short": "Others",
+      "pct": 4.32,
+      "votes": 105691
+     },
+     {
+      "short": "PD",
+      "pct": 16.1,
+      "votes": 393898
+     },
+     {
+      "short": "AVS",
+      "pct": 3.28,
+      "votes": 80267
+     },
+     {
+      "short": "+E",
+      "pct": 3.04,
+      "votes": 74253
+     },
+     {
+      "short": "M5S",
+      "pct": 5.98,
+      "votes": 146315
+     },
+     {
+      "short": "A-IV",
+      "pct": 8.61,
+      "votes": 210684
+     },
+     {
+      "short": "Italexit",
+      "pct": 2.56,
+      "votes": 62507
+     },
+     {
+      "short": "UP",
+      "pct": 1.0,
+      "votes": 24578
+     },
+     {
+      "short": "ISP",
+      "pct": 1.14,
+      "votes": 27839
+     }
+    ]
+   },
+   "ITA-9": {
+    "total": 571285,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 31.21,
+      "votes": 178284
+     },
+     {
+      "short": "Lega",
+      "pct": 10.88,
+      "votes": 62152
+     },
+     {
+      "short": "FI",
+      "pct": 6.65,
+      "votes": 37993
+     },
+     {
+      "short": "Others",
+      "pct": 3.28,
+      "votes": 18760
+     },
+     {
+      "short": "PD",
+      "pct": 18.04,
+      "votes": 103032
+     },
+     {
+      "short": "AVS",
+      "pct": 3.6,
+      "votes": 20544
+     },
+     {
+      "short": "+E",
+      "pct": 3.19,
+      "votes": 18202
+     },
+     {
+      "short": "M5S",
+      "pct": 7.45,
+      "votes": 42575
+     },
+     {
+      "short": "A-IV",
+      "pct": 9.04,
+      "votes": 51624
+     },
+     {
+      "short": "Italexit",
+      "pct": 3.32,
+      "votes": 18966
+     },
+     {
+      "short": "UP",
+      "pct": 1.35,
+      "votes": 7734
+     },
+     {
+      "short": "ISP",
+      "pct": 2.0,
+      "votes": 11419
+     }
+    ]
+   },
+   "ITA-10": {
+    "total": 607901,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 27.6,
+      "votes": 167784
+     },
+     {
+      "short": "Lega",
+      "pct": 7.94,
+      "votes": 48296
+     },
+     {
+      "short": "FI",
+      "pct": 10.99,
+      "votes": 66792
+     },
+     {
+      "short": "Others",
+      "pct": 2.27,
+      "votes": 13775
+     },
+     {
+      "short": "PD",
+      "pct": 16.36,
+      "votes": 99434
+     },
+     {
+      "short": "AVS",
+      "pct": 2.66,
+      "votes": 16173
+     },
+     {
+      "short": "+E",
+      "pct": 1.94,
+      "votes": 11818
+     },
+     {
+      "short": "M5S",
+      "pct": 18.97,
+      "votes": 115339
+     },
+     {
+      "short": "A-IV",
+      "pct": 6.46,
+      "votes": 39296
+     },
+     {
+      "short": "Italexit",
+      "pct": 1.89,
+      "votes": 11500
+     },
+     {
+      "short": "UP",
+      "pct": 1.77,
+      "votes": 10768
+     },
+     {
+      "short": "ISP",
+      "pct": 1.14,
+      "votes": 6926
+     }
+    ]
+   },
+   "ITA-11": {
+    "total": 124999,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 21.47,
+      "votes": 26839
+     },
+     {
+      "short": "Lega",
+      "pct": 8.41,
+      "votes": 10511
+     },
+     {
+      "short": "FI",
+      "pct": 11.36,
+      "votes": 14202
+     },
+     {
+      "short": "Others",
+      "pct": 3.47,
+      "votes": 4341
+     },
+     {
+      "short": "PD",
+      "pct": 17.27,
+      "votes": 21588
+     },
+     {
+      "short": "AVS",
+      "pct": 2.8,
+      "votes": 3495
+     },
+     {
+      "short": "+E",
+      "pct": 1.52,
+      "votes": 1897
+     },
+     {
+      "short": "M5S",
+      "pct": 25.01,
+      "votes": 31266
+     },
+     {
+      "short": "A-IV",
+      "pct": 5.0,
+      "votes": 6250
+     },
+     {
+      "short": "Italexit",
+      "pct": 0.0,
+      "votes": 0
+     },
+     {
+      "short": "UP",
+      "pct": 1.99,
+      "votes": 2483
+     },
+     {
+      "short": "ISP",
+      "pct": 1.7,
+      "votes": 2127
+     }
+    ]
+   },
+   "ITA-12": {
+    "total": 1697470,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 23.78,
+      "votes": 403644
+     },
+     {
+      "short": "Lega",
+      "pct": 5.21,
+      "votes": 88405
+     },
+     {
+      "short": "FI",
+      "pct": 11.51,
+      "votes": 195463
+     },
+     {
+      "short": "Others",
+      "pct": 1.36,
+      "votes": 23063
+     },
+     {
+      "short": "PD",
+      "pct": 16.13,
+      "votes": 273767
+     },
+     {
+      "short": "AVS",
+      "pct": 2.78,
+      "votes": 47233
+     },
+     {
+      "short": "+E",
+      "pct": 1.81,
+      "votes": 30758
+     },
+     {
+      "short": "M5S",
+      "pct": 28.71,
+      "votes": 487395
+     },
+     {
+      "short": "A-IV",
+      "pct": 4.95,
+      "votes": 83981
+     },
+     {
+      "short": "Italexit",
+      "pct": 1.5,
+      "votes": 25426
+     },
+     {
+      "short": "UP",
+      "pct": 1.15,
+      "votes": 19486
+     },
+     {
+      "short": "ISP",
+      "pct": 1.11,
+      "votes": 18849
+     }
+    ]
+   },
+   "ITA-13": {
+    "total": 241495,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 18.12,
+      "votes": 43753
+     },
+     {
+      "short": "Lega",
+      "pct": 8.92,
+      "votes": 21553
+     },
+     {
+      "short": "FI",
+      "pct": 9.34,
+      "votes": 22561
+     },
+     {
+      "short": "Others",
+      "pct": 4.0,
+      "votes": 9669
+     },
+     {
+      "short": "PD",
+      "pct": 14.95,
+      "votes": 36095
+     },
+     {
+      "short": "AVS",
+      "pct": 3.37,
+      "votes": 8145
+     },
+     {
+      "short": "+E",
+      "pct": 2.06,
+      "votes": 4966
+     },
+     {
+      "short": "M5S",
+      "pct": 25.31,
+      "votes": 61113
+     },
+     {
+      "short": "A-IV",
+      "pct": 9.88,
+      "votes": 23865
+     },
+     {
+      "short": "Italexit",
+      "pct": 1.46,
+      "votes": 3520
+     },
+     {
+      "short": "UP",
+      "pct": 1.5,
+      "votes": 3617
+     },
+     {
+      "short": "ISP",
+      "pct": 1.09,
+      "votes": 2638
+     }
+    ]
+   },
+   "ITA-14": {
+    "total": 707703,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 18.98,
+      "votes": 134326
+     },
+     {
+      "short": "Lega",
+      "pct": 5.7,
+      "votes": 40307
+     },
+     {
+      "short": "FI",
+      "pct": 15.62,
+      "votes": 110541
+     },
+     {
+      "short": "Others",
+      "pct": 3.89,
+      "votes": 27541
+     },
+     {
+      "short": "PD",
+      "pct": 14.01,
+      "votes": 99127
+     },
+     {
+      "short": "AVS",
+      "pct": 1.67,
+      "votes": 11840
+     },
+     {
+      "short": "+E",
+      "pct": 1.06,
+      "votes": 7478
+     },
+     {
+      "short": "M5S",
+      "pct": 29.91,
+      "votes": 211658
+     },
+     {
+      "short": "A-IV",
+      "pct": 4.22,
+      "votes": 29857
+     },
+     {
+      "short": "Italexit",
+      "pct": 1.42,
+      "votes": 10049
+     },
+     {
+      "short": "UP",
+      "pct": 2.31,
+      "votes": 16368
+     },
+     {
+      "short": "ISP",
+      "pct": 1.22,
+      "votes": 8611
+     }
+    ]
+   },
+   "ITA-15": {
+    "total": 2263340,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 17.45,
+      "votes": 394921
+     },
+     {
+      "short": "Lega",
+      "pct": 4.33,
+      "votes": 98064
+     },
+     {
+      "short": "FI",
+      "pct": 9.71,
+      "votes": 219778
+     },
+     {
+      "short": "Others",
+      "pct": 4.06,
+      "votes": 91826
+     },
+     {
+      "short": "PD",
+      "pct": 15.34,
+      "votes": 347260
+     },
+     {
+      "short": "AVS",
+      "pct": 2.66,
+      "votes": 60115
+     },
+     {
+      "short": "+E",
+      "pct": 1.95,
+      "votes": 44182
+     },
+     {
+      "short": "M5S",
+      "pct": 35.2,
+      "votes": 796772
+     },
+     {
+      "short": "A-IV",
+      "pct": 5.31,
+      "votes": 120218
+     },
+     {
+      "short": "Italexit",
+      "pct": 1.14,
+      "votes": 25729
+     },
+     {
+      "short": "UP",
+      "pct": 2.08,
+      "votes": 47040
+     },
+     {
+      "short": "ISP",
+      "pct": 0.77,
+      "votes": 17435
+     }
+    ]
+   },
+   "ITA-16": {
+    "total": 2648157,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 31.28,
+      "votes": 828396
+     },
+     {
+      "short": "Lega",
+      "pct": 6.16,
+      "votes": 163205
+     },
+     {
+      "short": "FI",
+      "pct": 6.75,
+      "votes": 178876
+     },
+     {
+      "short": "Others",
+      "pct": 1.46,
+      "votes": 38690
+     },
+     {
+      "short": "PD",
+      "pct": 18.95,
+      "votes": 501860
+     },
+     {
+      "short": "AVS",
+      "pct": 3.8,
+      "votes": 100532
+     },
+     {
+      "short": "+E",
+      "pct": 2.9,
+      "votes": 76879
+     },
+     {
+      "short": "M5S",
+      "pct": 15.35,
+      "votes": 406476
+     },
+     {
+      "short": "A-IV",
+      "pct": 8.55,
+      "votes": 226286
+     },
+     {
+      "short": "Italexit",
+      "pct": 1.71,
+      "votes": 45237
+     },
+     {
+      "short": "UP",
+      "pct": 1.76,
+      "votes": 46571
+     },
+     {
+      "short": "ISP",
+      "pct": 1.33,
+      "votes": 35149
+     }
+    ]
+   },
+   "ITA-17": {
+    "total": 1833711,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 25.79,
+      "votes": 472929
+     },
+     {
+      "short": "Lega",
+      "pct": 6.53,
+      "votes": 119659
+     },
+     {
+      "short": "FI",
+      "pct": 5.55,
+      "votes": 101762
+     },
+     {
+      "short": "Others",
+      "pct": 1.66,
+      "votes": 30383
+     },
+     {
+      "short": "PD",
+      "pct": 26.06,
+      "votes": 477906
+     },
+     {
+      "short": "AVS",
+      "pct": 4.87,
+      "votes": 89294
+     },
+     {
+      "short": "+E",
+      "pct": 2.86,
+      "votes": 52525
+     },
+     {
+      "short": "M5S",
+      "pct": 11.41,
+      "votes": 209240
+     },
+     {
+      "short": "A-IV",
+      "pct": 9.63,
+      "votes": 176515
+     },
+     {
+      "short": "Italexit",
+      "pct": 1.76,
+      "votes": 32264
+     },
+     {
+      "short": "UP",
+      "pct": 2.29,
+      "votes": 42073
+     },
+     {
+      "short": "ISP",
+      "pct": 1.59,
+      "votes": 29161
+     }
+    ]
+   },
+   "ITA-18": {
+    "total": 2024784,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 19.14,
+      "votes": 387557
+     },
+     {
+      "short": "Lega",
+      "pct": 4.99,
+      "votes": 101012
+     },
+     {
+      "short": "FI",
+      "pct": 11.16,
+      "votes": 225920
+     },
+     {
+      "short": "Others",
+      "pct": 11.95,
+      "votes": 241918
+     },
+     {
+      "short": "PD",
+      "pct": 11.7,
+      "votes": 236826
+     },
+     {
+      "short": "AVS",
+      "pct": 2.03,
+      "votes": 41156
+     },
+     {
+      "short": "+E",
+      "pct": 1.64,
+      "votes": 33157
+     },
+     {
+      "short": "M5S",
+      "pct": 28.46,
+      "votes": 576229
+     },
+     {
+      "short": "A-IV",
+      "pct": 5.17,
+      "votes": 104643
+     },
+     {
+      "short": "Italexit",
+      "pct": 1.75,
+      "votes": 35421
+     },
+     {
+      "short": "UP",
+      "pct": 0.95,
+      "votes": 19202
+     },
+     {
+      "short": "ISP",
+      "pct": 1.07,
+      "votes": 21743
+     }
+    ]
+   },
+   "ITA-19": {
+    "total": 668100,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 23.68,
+      "votes": 158194
+     },
+     {
+      "short": "Lega",
+      "pct": 6.34,
+      "votes": 42377
+     },
+     {
+      "short": "FI",
+      "pct": 8.6,
+      "votes": 57474
+     },
+     {
+      "short": "Others",
+      "pct": 3.41,
+      "votes": 22807
+     },
+     {
+      "short": "PD",
+      "pct": 18.26,
+      "votes": 121993
+     },
+     {
+      "short": "AVS",
+      "pct": 4.75,
+      "votes": 31706
+     },
+     {
+      "short": "+E",
+      "pct": 2.17,
+      "votes": 14501
+     },
+     {
+      "short": "M5S",
+      "pct": 22.37,
+      "votes": 149481
+     },
+     {
+      "short": "A-IV",
+      "pct": 4.73,
+      "votes": 31585
+     },
+     {
+      "short": "Italexit",
+      "pct": 2.5,
+      "votes": 16670
+     },
+     {
+      "short": "UP",
+      "pct": 1.61,
+      "votes": 10737
+     },
+     {
+      "short": "ISP",
+      "pct": 1.58,
+      "votes": 10575
+     }
+    ]
+   },
+   "ITA-20": {
+    "total": 425402,
+    "results": [
+     {
+      "short": "FdI",
+      "pct": 30.76,
+      "votes": 130838
+     },
+     {
+      "short": "Lega",
+      "pct": 7.74,
+      "votes": 32928
+     },
+     {
+      "short": "FI",
+      "pct": 6.81,
+      "votes": 28981
+     },
+     {
+      "short": "Others",
+      "pct": 2.85,
+      "votes": 12132
+     },
+     {
+      "short": "PD",
+      "pct": 20.47,
+      "votes": 87095
+     },
+     {
+      "short": "AVS",
+      "pct": 3.46,
+      "votes": 14725
+     },
+     {
+      "short": "+E",
+      "pct": 2.02,
+      "votes": 8609
+     },
+     {
+      "short": "M5S",
+      "pct": 12.97,
+      "votes": 55194
+     },
+     {
+      "short": "A-IV",
+      "pct": 8.37,
+      "votes": 35601
+     },
+     {
+      "short": "Italexit",
+      "pct": 1.85,
+      "votes": 7870
+     },
+     {
+      "short": "UP",
+      "pct": 1.28,
+      "votes": 5442
+     },
+     {
+      "short": "ISP",
+      "pct": 1.41,
+      "votes": 5987
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://documenti.camera.it/leg19/risultatiElettorali2022/UGE/VotiListe/ItaliaVotiListeCIRC.csv",
+   "https://www.camera.it/deputati/elezioni/risultati-19-relazioni-csv-excel",
+   "https://en.wikipedia.org/wiki/Results_of_the_2022_Italian_general_election"
+  ],
+  "notes": "Regional totals are the sums of the Chamber constituency list votes (CSV file from the Camera; 27 domestic constituencies, abroad constituencies excluded, so national totals differ from the all-in figures on Wikipedia, e.g. FdI 7,118,021 domestic vs 7,301,303 total). Mapping: Piemonte 1-2, Lombardia 1-4, Veneto 1-2, Lazio 1-2, Campania 1-2, Sicilia 1-2 summed to region. Trentino-Alto Adige uses the single regional constituency (Trentino-Alto Adige/Südtirol). Percentages are of domestic list votes. Parties under 1% nationally are grouped as Others, which includes SVP-PATT (South Tyrolean People's Party, about 44% of the Südtirol list vote per the Trentino-Alto Adige figures; it is not shown separately in ITA-4). Valle d'Aosta (ITA-1) is left out: it elects its one deputy by first-past-the-post only, and the Camera list file has no list votes for it. Not checked: whether a later Italian general election was held by December 2026; none was found in the sources."
+ },
+ "presidential": null,
+ "presidential_reason": "Italy has no direct presidential election: the President is elected by Parliament in joint session with regional delegates."
+}

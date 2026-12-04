@@ -1,0 +1,877 @@
+{
+ "iso3": "DEU",
+ "country": "Germany",
+ "legislative": {
+  "name": "2025 German federal election",
+  "date": "2025-02-23",
+  "body": "Bundestag",
+  "vote": "party-list (second) vote",
+  "certified": "2025-03-16, Federal Returning Officer (final results publication, Heft 3)",
+  "national": [
+   {
+    "party": "Christian Democratic Union/Christian Social Union",
+    "short": "CDU/CSU",
+    "pct": 28.5,
+    "votes": 14160402
+   },
+   {
+    "party": "Alternative for Germany",
+    "short": "AfD",
+    "pct": 20.8,
+    "votes": 10328780
+   },
+   {
+    "party": "Social Democratic Party of Germany",
+    "short": "SPD",
+    "pct": 16.4,
+    "votes": 8149124
+   },
+   {
+    "party": "Alliance 90/The Greens",
+    "short": "Grüne",
+    "pct": 11.6,
+    "votes": 5762380
+   },
+   {
+    "party": "The Left",
+    "short": "Linke",
+    "pct": 8.8,
+    "votes": 4356532
+   },
+   {
+    "party": "Sahra Wagenknecht Alliance",
+    "short": "BSW",
+    "pct": 5.0,
+    "votes": 2472947
+   },
+   {
+    "party": "Free Democratic Party",
+    "short": "FDP",
+    "pct": 4.3,
+    "votes": 2148757
+   },
+   {
+    "party": "Free Voters",
+    "short": "FW",
+    "pct": 1.5,
+    "votes": 769279
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 3.0,
+    "votes": 1501311
+   }
+  ],
+  "regions": {
+   "DE-SN": {
+    "total": 2569572,
+    "results": [
+     {
+      "short": "AfD",
+      "pct": 37.3,
+      "votes": 958401
+     },
+     {
+      "short": "CDU/CSU",
+      "pct": 19.7,
+      "votes": 507247
+     },
+     {
+      "short": "Linke",
+      "pct": 11.3,
+      "votes": 290462
+     },
+     {
+      "short": "BSW",
+      "pct": 9.0,
+      "votes": 232257
+     },
+     {
+      "short": "SPD",
+      "pct": 8.5,
+      "votes": 217144
+     },
+     {
+      "short": "Grüne",
+      "pct": 6.5,
+      "votes": 167269
+     },
+     {
+      "short": "FDP",
+      "pct": 3.2,
+      "votes": 83436
+     },
+     {
+      "short": "Others",
+      "pct": 2.9,
+      "votes": 73217
+     },
+     {
+      "short": "FW",
+      "pct": 1.6,
+      "votes": 40139
+     }
+    ]
+   },
+   "DE-BY": {
+    "total": 7972054,
+    "results": [
+     {
+      "short": "CDU/CSU",
+      "pct": 37.2,
+      "votes": 2964028
+     },
+     {
+      "short": "AfD",
+      "pct": 19.0,
+      "votes": 1515731
+     },
+     {
+      "short": "Grüne",
+      "pct": 12.0,
+      "votes": 957435
+     },
+     {
+      "short": "SPD",
+      "pct": 11.5,
+      "votes": 920675
+     },
+     {
+      "short": "Linke",
+      "pct": 5.7,
+      "votes": 456935
+     },
+     {
+      "short": "FW",
+      "pct": 4.3,
+      "votes": 345840
+     },
+     {
+      "short": "FDP",
+      "pct": 4.2,
+      "votes": 333257
+     },
+     {
+      "short": "BSW",
+      "pct": 3.1,
+      "votes": 246518
+     },
+     {
+      "short": "Others",
+      "pct": 3.0,
+      "votes": 231635
+     }
+    ]
+   },
+   "DE-RP": {
+    "total": 2482358,
+    "results": [
+     {
+      "short": "CDU/CSU",
+      "pct": 30.6,
+      "votes": 760623
+     },
+     {
+      "short": "AfD",
+      "pct": 20.1,
+      "votes": 498695
+     },
+     {
+      "short": "SPD",
+      "pct": 18.6,
+      "votes": 462705
+     },
+     {
+      "short": "Grüne",
+      "pct": 10.3,
+      "votes": 256869
+     },
+     {
+      "short": "Linke",
+      "pct": 6.5,
+      "votes": 161867
+     },
+     {
+      "short": "FDP",
+      "pct": 4.6,
+      "votes": 114047
+     },
+     {
+      "short": "BSW",
+      "pct": 4.2,
+      "votes": 105103
+     },
+     {
+      "short": "Others",
+      "pct": 3.0,
+      "votes": 70436
+     },
+     {
+      "short": "FW",
+      "pct": 2.1,
+      "votes": 52013
+     }
+    ]
+   },
+   "DE-SL": {
+    "total": 599723,
+    "results": [
+     {
+      "short": "CDU/CSU",
+      "pct": 26.9,
+      "votes": 161113
+     },
+     {
+      "short": "SPD",
+      "pct": 21.9,
+      "votes": 131136
+     },
+     {
+      "short": "AfD",
+      "pct": 21.6,
+      "votes": 129294
+     },
+     {
+      "short": "Linke",
+      "pct": 7.4,
+      "votes": 44080
+     },
+     {
+      "short": "Grüne",
+      "pct": 7.2,
+      "votes": 43371
+     },
+     {
+      "short": "BSW",
+      "pct": 6.2,
+      "votes": 37001
+     },
+     {
+      "short": "FDP",
+      "pct": 4.3,
+      "votes": 25725
+     },
+     {
+      "short": "Others",
+      "pct": 3.2,
+      "votes": 19527
+     },
+     {
+      "short": "FW",
+      "pct": 1.4,
+      "votes": 8476
+     }
+    ]
+   },
+   "DE-SH": {
+    "total": 1880005,
+    "results": [
+     {
+      "short": "CDU/CSU",
+      "pct": 27.6,
+      "votes": 518424
+     },
+     {
+      "short": "SPD",
+      "pct": 18.8,
+      "votes": 352546
+     },
+     {
+      "short": "AfD",
+      "pct": 16.3,
+      "votes": 306165
+     },
+     {
+      "short": "Grüne",
+      "pct": 14.9,
+      "votes": 279923
+     },
+     {
+      "short": "Linke",
+      "pct": 7.8,
+      "votes": 146428
+     },
+     {
+      "short": "Others",
+      "pct": 5.8,
+      "votes": 109920
+     },
+     {
+      "short": "FDP",
+      "pct": 4.7,
+      "votes": 88147
+     },
+     {
+      "short": "BSW",
+      "pct": 3.4,
+      "votes": 64777
+     },
+     {
+      "short": "FW",
+      "pct": 0.7,
+      "votes": 13675
+     }
+    ]
+   },
+   "DE-NI": {
+    "total": 5015336,
+    "results": [
+     {
+      "short": "CDU/CSU",
+      "pct": 28.1,
+      "votes": 1410418
+     },
+     {
+      "short": "SPD",
+      "pct": 23.0,
+      "votes": 1153523
+     },
+     {
+      "short": "AfD",
+      "pct": 17.8,
+      "votes": 894540
+     },
+     {
+      "short": "Grüne",
+      "pct": 11.5,
+      "votes": 576845
+     },
+     {
+      "short": "Linke",
+      "pct": 8.1,
+      "votes": 405519
+     },
+     {
+      "short": "FDP",
+      "pct": 4.1,
+      "votes": 205163
+     },
+     {
+      "short": "BSW",
+      "pct": 3.8,
+      "votes": 189376
+     },
+     {
+      "short": "Others",
+      "pct": 2.8,
+      "votes": 142324
+     },
+     {
+      "short": "FW",
+      "pct": 0.8,
+      "votes": 37628
+     }
+    ]
+   },
+   "DE-NW": {
+    "total": 10526134,
+    "results": [
+     {
+      "short": "CDU/CSU",
+      "pct": 30.1,
+      "votes": 3170627
+     },
+     {
+      "short": "SPD",
+      "pct": 20.0,
+      "votes": 2108434
+     },
+     {
+      "short": "AfD",
+      "pct": 16.8,
+      "votes": 1770379
+     },
+     {
+      "short": "Grüne",
+      "pct": 12.4,
+      "votes": 1300901
+     },
+     {
+      "short": "Linke",
+      "pct": 8.3,
+      "votes": 877123
+     },
+     {
+      "short": "FDP",
+      "pct": 4.4,
+      "votes": 462446
+     },
+     {
+      "short": "BSW",
+      "pct": 4.1,
+      "votes": 432911
+     },
+     {
+      "short": "Others",
+      "pct": 3.5,
+      "votes": 350422
+     },
+     {
+      "short": "FW",
+      "pct": 0.5,
+      "votes": 52891
+     }
+    ]
+   },
+   "DE-BW": {
+    "total": 6349998,
+    "results": [
+     {
+      "short": "CDU/CSU",
+      "pct": 31.6,
+      "votes": 2006866
+     },
+     {
+      "short": "AfD",
+      "pct": 19.8,
+      "votes": 1256430
+     },
+     {
+      "short": "SPD",
+      "pct": 14.2,
+      "votes": 898778
+     },
+     {
+      "short": "Grüne",
+      "pct": 13.6,
+      "votes": 865738
+     },
+     {
+      "short": "Linke",
+      "pct": 6.8,
+      "votes": 429484
+     },
+     {
+      "short": "FDP",
+      "pct": 5.6,
+      "votes": 357539
+     },
+     {
+      "short": "BSW",
+      "pct": 4.1,
+      "votes": 260219
+     },
+     {
+      "short": "Others",
+      "pct": 2.9,
+      "votes": 188633
+     },
+     {
+      "short": "FW",
+      "pct": 1.4,
+      "votes": 86311
+     }
+    ]
+   },
+   "DE-BB": {
+    "total": 1647338,
+    "results": [
+     {
+      "short": "AfD",
+      "pct": 32.5,
+      "votes": 535275
+     },
+     {
+      "short": "CDU/CSU",
+      "pct": 18.1,
+      "votes": 298048
+     },
+     {
+      "short": "SPD",
+      "pct": 14.8,
+      "votes": 244010
+     },
+     {
+      "short": "BSW",
+      "pct": 10.7,
+      "votes": 176405
+     },
+     {
+      "short": "Linke",
+      "pct": 10.7,
+      "votes": 176224
+     },
+     {
+      "short": "Grüne",
+      "pct": 6.6,
+      "votes": 108598
+     },
+     {
+      "short": "FDP",
+      "pct": 3.2,
+      "votes": 53467
+     },
+     {
+      "short": "Others",
+      "pct": 2.0,
+      "votes": 31342
+     },
+     {
+      "short": "FW",
+      "pct": 1.5,
+      "votes": 23969
+     }
+    ]
+   },
+   "DE-MV": {
+    "total": 1021242,
+    "results": [
+     {
+      "short": "AfD",
+      "pct": 35.0,
+      "votes": 357361
+     },
+     {
+      "short": "CDU/CSU",
+      "pct": 17.8,
+      "votes": 181956
+     },
+     {
+      "short": "SPD",
+      "pct": 12.4,
+      "votes": 126687
+     },
+     {
+      "short": "Linke",
+      "pct": 12.0,
+      "votes": 123059
+     },
+     {
+      "short": "BSW",
+      "pct": 10.6,
+      "votes": 107872
+     },
+     {
+      "short": "Grüne",
+      "pct": 5.4,
+      "votes": 54719
+     },
+     {
+      "short": "FDP",
+      "pct": 3.2,
+      "votes": 32678
+     },
+     {
+      "short": "Others",
+      "pct": 2.5,
+      "votes": 26096
+     },
+     {
+      "short": "FW",
+      "pct": 1.1,
+      "votes": 10814
+     }
+    ]
+   },
+   "DE-HB": {
+    "total": 348256,
+    "results": [
+     {
+      "short": "SPD",
+      "pct": 23.1,
+      "votes": 80604
+     },
+     {
+      "short": "CDU/CSU",
+      "pct": 20.6,
+      "votes": 71573
+     },
+     {
+      "short": "Grüne",
+      "pct": 15.6,
+      "votes": 54280
+     },
+     {
+      "short": "AfD",
+      "pct": 15.1,
+      "votes": 52496
+     },
+     {
+      "short": "Linke",
+      "pct": 14.8,
+      "votes": 51461
+     },
+     {
+      "short": "BSW",
+      "pct": 4.3,
+      "votes": 15114
+     },
+     {
+      "short": "FDP",
+      "pct": 3.5,
+      "votes": 12295
+     },
+     {
+      "short": "Others",
+      "pct": 2.6,
+      "votes": 8815
+     },
+     {
+      "short": "FW",
+      "pct": 0.5,
+      "votes": 1618
+     }
+    ]
+   },
+   "DE-HH": {
+    "total": 1045620,
+    "results": [
+     {
+      "short": "SPD",
+      "pct": 22.7,
+      "votes": 237740
+     },
+     {
+      "short": "CDU/CSU",
+      "pct": 20.7,
+      "votes": 216935
+     },
+     {
+      "short": "Grüne",
+      "pct": 19.3,
+      "votes": 201713
+     },
+     {
+      "short": "Linke",
+      "pct": 14.5,
+      "votes": 151115
+     },
+     {
+      "short": "AfD",
+      "pct": 10.9,
+      "votes": 113608
+     },
+     {
+      "short": "FDP",
+      "pct": 4.5,
+      "votes": 47115
+     },
+     {
+      "short": "BSW",
+      "pct": 4.0,
+      "votes": 41919
+     },
+     {
+      "short": "Others",
+      "pct": 3.0,
+      "votes": 31609
+     },
+     {
+      "short": "FW",
+      "pct": 0.4,
+      "votes": 3866
+     }
+    ]
+   },
+   "DE-HE": {
+    "total": 3580834,
+    "results": [
+     {
+      "short": "CDU/CSU",
+      "pct": 28.9,
+      "votes": 1033842
+     },
+     {
+      "short": "SPD",
+      "pct": 18.4,
+      "votes": 657510
+     },
+     {
+      "short": "AfD",
+      "pct": 17.8,
+      "votes": 636778
+     },
+     {
+      "short": "Grüne",
+      "pct": 12.6,
+      "votes": 451510
+     },
+     {
+      "short": "Linke",
+      "pct": 8.7,
+      "votes": 311058
+     },
+     {
+      "short": "FDP",
+      "pct": 5.0,
+      "votes": 180823
+     },
+     {
+      "short": "BSW",
+      "pct": 4.4,
+      "votes": 158653
+     },
+     {
+      "short": "Others",
+      "pct": 2.9,
+      "votes": 104093
+     },
+     {
+      "short": "FW",
+      "pct": 1.3,
+      "votes": 46567
+     }
+    ]
+   },
+   "DE-TH": {
+    "total": 1324160,
+    "results": [
+     {
+      "short": "AfD",
+      "pct": 38.6,
+      "votes": 510527
+     },
+     {
+      "short": "CDU/CSU",
+      "pct": 18.6,
+      "votes": 246065
+     },
+     {
+      "short": "Linke",
+      "pct": 15.2,
+      "votes": 200688
+     },
+     {
+      "short": "BSW",
+      "pct": 9.4,
+      "votes": 124760
+     },
+     {
+      "short": "SPD",
+      "pct": 8.8,
+      "votes": 115915
+     },
+     {
+      "short": "Grüne",
+      "pct": 4.2,
+      "votes": 56097
+     },
+     {
+      "short": "FDP",
+      "pct": 2.8,
+      "votes": 37292
+     },
+     {
+      "short": "FW",
+      "pct": 1.6,
+      "votes": 20621
+     },
+     {
+      "short": "Others",
+      "pct": 0.9,
+      "votes": 12195
+     }
+    ]
+   },
+   "DE-ST": {
+    "total": 1337349,
+    "results": [
+     {
+      "short": "AfD",
+      "pct": 37.1,
+      "votes": 496110
+     },
+     {
+      "short": "CDU/CSU",
+      "pct": 19.2,
+      "votes": 256538
+     },
+     {
+      "short": "BSW",
+      "pct": 11.2,
+      "votes": 150411
+     },
+     {
+      "short": "SPD",
+      "pct": 11.0,
+      "votes": 146535
+     },
+     {
+      "short": "Linke",
+      "pct": 10.8,
+      "votes": 143807
+     },
+     {
+      "short": "Grüne",
+      "pct": 4.4,
+      "votes": 59077
+     },
+     {
+      "short": "FDP",
+      "pct": 3.1,
+      "votes": 41251
+     },
+     {
+      "short": "Others",
+      "pct": 1.8,
+      "votes": 25171
+     },
+     {
+      "short": "FW",
+      "pct": 1.4,
+      "votes": 18449
+     }
+    ]
+   },
+   "DE-BE": {
+    "total": 1949533,
+    "results": [
+     {
+      "short": "Linke",
+      "pct": 19.9,
+      "votes": 387222
+     },
+     {
+      "short": "CDU/CSU",
+      "pct": 18.3,
+      "votes": 356099
+     },
+     {
+      "short": "Grüne",
+      "pct": 16.8,
+      "votes": 328035
+     },
+     {
+      "short": "AfD",
+      "pct": 15.2,
+      "votes": 296990
+     },
+     {
+      "short": "SPD",
+      "pct": 15.1,
+      "votes": 295182
+     },
+     {
+      "short": "BSW",
+      "pct": 6.7,
+      "votes": 129651
+     },
+     {
+      "short": "Others",
+      "pct": 3.8,
+      "votes": 75876
+     },
+     {
+      "short": "FDP",
+      "pct": 3.8,
+      "votes": 74076
+     },
+     {
+      "short": "FW",
+      "pct": 0.3,
+      "votes": 6402
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_German_federal_election",
+   "https://en.wikipedia.org/wiki/Results_of_the_2025_German_federal_election",
+   "https://www.bundeswahlleiterin.de/en/bundestagswahlen/2025/ergebnisse/bund-99.html"
+  ],
+  "notes": "Second-vote (party list) totals per Land, from the state result tables in the Results of the 2025 German federal election article, which cite the Federal Returning Officer. Each state table was reconciled: the party rows sum to the table total minus the invalid list votes. Regional totals are valid party-list votes. CDU and CSU are combined as CDU/CSU in every state (CSU runs only in Bavaria). National percentages are computed from the national list votes over the sum of valid list votes (the article gives votes, not percentages). National list includes parties at 1% or more; Free Voters (1.5%) is included, and all others are grouped as Others. Regional percentages are the published list percentages, summed where CDU and CSU both appear."
+ },
+ "presidential": null,
+ "presidential_reason": "The Federal President is elected indirectly by the Federal Convention, not by direct popular vote."
+}

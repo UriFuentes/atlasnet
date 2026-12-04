@@ -1,0 +1,4785 @@
+{
+ "iso3": "PRI",
+ "country": "Puerto Rico",
+ "legislative": {
+  "name": "2024 Puerto Rico House of Representatives election",
+  "date": "2024-11-05",
+  "body": "Cámara de Representantes (House of Representatives), 32nd House",
+  "vote": "at-large (acumulación) candidate votes, summed by party; by municipio",
+  "certified": "2024-12-31, Comisión Estatal de Elecciones (CEE), final certification",
+  "national": [
+   {
+    "party": "New Progressive Party",
+    "short": "PNP",
+    "pct": 40.6,
+    "votes": 463931
+   },
+   {
+    "party": "Popular Democratic Party",
+    "short": "PPD",
+    "pct": 33.99,
+    "votes": 388352
+   },
+   {
+    "party": "Puerto Rican Independence Party",
+    "short": "PIP",
+    "pct": 16.84,
+    "votes": 192404
+   },
+   {
+    "party": "Project Dignity",
+    "short": "PD",
+    "pct": 7.44,
+    "votes": 84976
+   },
+   {
+    "party": "Independent (no party)",
+    "short": "IND",
+    "pct": 1.13,
+    "votes": 12910
+   }
+  ],
+  "regions": {
+   "PR-001": {
+    "total": 7753,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 39.98,
+      "votes": 3100
+     },
+     {
+      "short": "PPD",
+      "pct": 45.57,
+      "votes": 3533
+     },
+     {
+      "short": "PIP",
+      "pct": 6.87,
+      "votes": 533
+     },
+     {
+      "short": "PD",
+      "pct": 7.21,
+      "votes": 559
+     },
+     {
+      "short": "IND",
+      "pct": 0.36,
+      "votes": 28
+     }
+    ]
+   },
+   "PR-003": {
+    "total": 15435,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 44.66,
+      "votes": 6893
+     },
+     {
+      "short": "PPD",
+      "pct": 37.84,
+      "votes": 5841
+     },
+     {
+      "short": "PIP",
+      "pct": 9.39,
+      "votes": 1449
+     },
+     {
+      "short": "PD",
+      "pct": 7.24,
+      "votes": 1118
+     },
+     {
+      "short": "IND",
+      "pct": 0.87,
+      "votes": 134
+     }
+    ]
+   },
+   "PR-005": {
+    "total": 17623,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 43.47,
+      "votes": 7660
+     },
+     {
+      "short": "PPD",
+      "pct": 34.92,
+      "votes": 6154
+     },
+     {
+      "short": "PIP",
+      "pct": 12.32,
+      "votes": 2172
+     },
+     {
+      "short": "PD",
+      "pct": 8.47,
+      "votes": 1492
+     },
+     {
+      "short": "IND",
+      "pct": 0.82,
+      "votes": 145
+     }
+    ]
+   },
+   "PR-007": {
+    "total": 9335,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 47.18,
+      "votes": 4404
+     },
+     {
+      "short": "PPD",
+      "pct": 25.47,
+      "votes": 2378
+     },
+     {
+      "short": "PIP",
+      "pct": 19.31,
+      "votes": 1803
+     },
+     {
+      "short": "PD",
+      "pct": 7.02,
+      "votes": 655
+     },
+     {
+      "short": "IND",
+      "pct": 1.02,
+      "votes": 95
+     }
+    ]
+   },
+   "PR-009": {
+    "total": 9033,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 38.34,
+      "votes": 3463
+     },
+     {
+      "short": "PPD",
+      "pct": 34.96,
+      "votes": 3158
+     },
+     {
+      "short": "PIP",
+      "pct": 20.4,
+      "votes": 1843
+     },
+     {
+      "short": "PD",
+      "pct": 5.41,
+      "votes": 489
+     },
+     {
+      "short": "IND",
+      "pct": 0.89,
+      "votes": 80
+     }
+    ]
+   },
+   "PR-011": {
+    "total": 10261,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 46.74,
+      "votes": 4796
+     },
+     {
+      "short": "PPD",
+      "pct": 36.29,
+      "votes": 3724
+     },
+     {
+      "short": "PIP",
+      "pct": 10.34,
+      "votes": 1061
+     },
+     {
+      "short": "PD",
+      "pct": 6.01,
+      "votes": 617
+     },
+     {
+      "short": "IND",
+      "pct": 0.61,
+      "votes": 63
+     }
+    ]
+   },
+   "PR-013": {
+    "total": 30464,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 41.84,
+      "votes": 12747
+     },
+     {
+      "short": "PPD",
+      "pct": 37.64,
+      "votes": 11466
+     },
+     {
+      "short": "PIP",
+      "pct": 10.17,
+      "votes": 3097
+     },
+     {
+      "short": "PD",
+      "pct": 9.67,
+      "votes": 2947
+     },
+     {
+      "short": "IND",
+      "pct": 0.68,
+      "votes": 207
+     }
+    ]
+   },
+   "PR-015": {
+    "total": 7261,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 40.81,
+      "votes": 2963
+     },
+     {
+      "short": "PPD",
+      "pct": 43.73,
+      "votes": 3175
+     },
+     {
+      "short": "PIP",
+      "pct": 11.51,
+      "votes": 836
+     },
+     {
+      "short": "PD",
+      "pct": 3.65,
+      "votes": 265
+     },
+     {
+      "short": "IND",
+      "pct": 0.3,
+      "votes": 22
+     }
+    ]
+   },
+   "PR-017": {
+    "total": 8781,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 32.02,
+      "votes": 2812
+     },
+     {
+      "short": "PPD",
+      "pct": 44.55,
+      "votes": 3912
+     },
+     {
+      "short": "PIP",
+      "pct": 12.55,
+      "votes": 1102
+     },
+     {
+      "short": "PD",
+      "pct": 10.22,
+      "votes": 897
+     },
+     {
+      "short": "IND",
+      "pct": 0.66,
+      "votes": 58
+     }
+    ]
+   },
+   "PR-019": {
+    "total": 11459,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 49.03,
+      "votes": 5618
+     },
+     {
+      "short": "PPD",
+      "pct": 34.75,
+      "votes": 3982
+     },
+     {
+      "short": "PIP",
+      "pct": 12.45,
+      "votes": 1427
+     },
+     {
+      "short": "PD",
+      "pct": 2.81,
+      "votes": 322
+     },
+     {
+      "short": "IND",
+      "pct": 0.96,
+      "votes": 110
+     }
+    ]
+   },
+   "PR-021": {
+    "total": 60371,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 42.62,
+      "votes": 25731
+     },
+     {
+      "short": "PPD",
+      "pct": 26.4,
+      "votes": 15938
+     },
+     {
+      "short": "PIP",
+      "pct": 20.85,
+      "votes": 12585
+     },
+     {
+      "short": "PD",
+      "pct": 8.79,
+      "votes": 5306
+     },
+     {
+      "short": "IND",
+      "pct": 1.34,
+      "votes": 811
+     }
+    ]
+   },
+   "PR-023": {
+    "total": 14955,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 39.69,
+      "votes": 5935
+     },
+     {
+      "short": "PPD",
+      "pct": 32.19,
+      "votes": 4814
+     },
+     {
+      "short": "PIP",
+      "pct": 21.65,
+      "votes": 3238
+     },
+     {
+      "short": "PD",
+      "pct": 5.17,
+      "votes": 773
+     },
+     {
+      "short": "IND",
+      "pct": 1.3,
+      "votes": 195
+     }
+    ]
+   },
+   "PR-025": {
+    "total": 42740,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 32.58,
+      "votes": 13926
+     },
+     {
+      "short": "PPD",
+      "pct": 33.28,
+      "votes": 14223
+     },
+     {
+      "short": "PIP",
+      "pct": 25.26,
+      "votes": 10798
+     },
+     {
+      "short": "PD",
+      "pct": 7.34,
+      "votes": 3136
+     },
+     {
+      "short": "IND",
+      "pct": 1.54,
+      "votes": 657
+     }
+    ]
+   },
+   "PR-027": {
+    "total": 14189,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 55.67,
+      "votes": 7899
+     },
+     {
+      "short": "PPD",
+      "pct": 25.56,
+      "votes": 3627
+     },
+     {
+      "short": "PIP",
+      "pct": 8.63,
+      "votes": 1225
+     },
+     {
+      "short": "PD",
+      "pct": 9.58,
+      "votes": 1359
+     },
+     {
+      "short": "IND",
+      "pct": 0.56,
+      "votes": 79
+     }
+    ]
+   },
+   "PR-029": {
+    "total": 12908,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 45.48,
+      "votes": 5871
+     },
+     {
+      "short": "PPD",
+      "pct": 26.02,
+      "votes": 3359
+     },
+     {
+      "short": "PIP",
+      "pct": 16.26,
+      "votes": 2099
+     },
+     {
+      "short": "PD",
+      "pct": 11.27,
+      "votes": 1455
+     },
+     {
+      "short": "IND",
+      "pct": 0.96,
+      "votes": 124
+     }
+    ]
+   },
+   "PR-031": {
+    "total": 45659,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 35.39,
+      "votes": 16161
+     },
+     {
+      "short": "PPD",
+      "pct": 31.64,
+      "votes": 14446
+     },
+     {
+      "short": "PIP",
+      "pct": 22.18,
+      "votes": 10129
+     },
+     {
+      "short": "PD",
+      "pct": 9.22,
+      "votes": 4208
+     },
+     {
+      "short": "IND",
+      "pct": 1.57,
+      "votes": 715
+     }
+    ]
+   },
+   "PR-033": {
+    "total": 8676,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 46.7,
+      "votes": 4052
+     },
+     {
+      "short": "PPD",
+      "pct": 27.87,
+      "votes": 2418
+     },
+     {
+      "short": "PIP",
+      "pct": 17.0,
+      "votes": 1475
+     },
+     {
+      "short": "PD",
+      "pct": 7.12,
+      "votes": 618
+     },
+     {
+      "short": "IND",
+      "pct": 1.3,
+      "votes": 113
+     }
+    ]
+   },
+   "PR-035": {
+    "total": 13317,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 28.05,
+      "votes": 3736
+     },
+     {
+      "short": "PPD",
+      "pct": 42.21,
+      "votes": 5621
+     },
+     {
+      "short": "PIP",
+      "pct": 22.28,
+      "votes": 2967
+     },
+     {
+      "short": "PD",
+      "pct": 6.32,
+      "votes": 841
+     },
+     {
+      "short": "IND",
+      "pct": 1.14,
+      "votes": 152
+     }
+    ]
+   },
+   "PR-037": {
+    "total": 4159,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 49.19,
+      "votes": 2046
+     },
+     {
+      "short": "PPD",
+      "pct": 28.52,
+      "votes": 1186
+     },
+     {
+      "short": "PIP",
+      "pct": 11.3,
+      "votes": 470
+     },
+     {
+      "short": "PD",
+      "pct": 10.03,
+      "votes": 417
+     },
+     {
+      "short": "IND",
+      "pct": 0.96,
+      "votes": 40
+     }
+    ]
+   },
+   "PR-039": {
+    "total": 7973,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 47.37,
+      "votes": 3777
+     },
+     {
+      "short": "PPD",
+      "pct": 40.85,
+      "votes": 3257
+     },
+     {
+      "short": "PIP",
+      "pct": 7.01,
+      "votes": 559
+     },
+     {
+      "short": "PD",
+      "pct": 4.43,
+      "votes": 353
+     },
+     {
+      "short": "IND",
+      "pct": 0.34,
+      "votes": 27
+     }
+    ]
+   },
+   "PR-041": {
+    "total": 14170,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 39.86,
+      "votes": 5648
+     },
+     {
+      "short": "PPD",
+      "pct": 31.74,
+      "votes": 4497
+     },
+     {
+      "short": "PIP",
+      "pct": 21.48,
+      "votes": 3044
+     },
+     {
+      "short": "PD",
+      "pct": 5.94,
+      "votes": 841
+     },
+     {
+      "short": "IND",
+      "pct": 0.99,
+      "votes": 140
+     }
+    ]
+   },
+   "PR-043": {
+    "total": 12315,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 40.23,
+      "votes": 4954
+     },
+     {
+      "short": "PPD",
+      "pct": 42.27,
+      "votes": 5205
+     },
+     {
+      "short": "PIP",
+      "pct": 12.21,
+      "votes": 1504
+     },
+     {
+      "short": "PD",
+      "pct": 4.42,
+      "votes": 544
+     },
+     {
+      "short": "IND",
+      "pct": 0.88,
+      "votes": 108
+     }
+    ]
+   },
+   "PR-045": {
+    "total": 7458,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 42.59,
+      "votes": 3176
+     },
+     {
+      "short": "PPD",
+      "pct": 42.05,
+      "votes": 3136
+     },
+     {
+      "short": "PIP",
+      "pct": 11.72,
+      "votes": 874
+     },
+     {
+      "short": "PD",
+      "pct": 3.07,
+      "votes": 229
+     },
+     {
+      "short": "IND",
+      "pct": 0.58,
+      "votes": 43
+     }
+    ]
+   },
+   "PR-047": {
+    "total": 12541,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 49.64,
+      "votes": 6225
+     },
+     {
+      "short": "PPD",
+      "pct": 32.24,
+      "votes": 4043
+     },
+     {
+      "short": "PIP",
+      "pct": 12.75,
+      "votes": 1599
+     },
+     {
+      "short": "PD",
+      "pct": 4.56,
+      "votes": 572
+     },
+     {
+      "short": "IND",
+      "pct": 0.81,
+      "votes": 102
+     }
+    ]
+   },
+   "PR-049": {
+    "total": 918,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 52.07,
+      "votes": 478
+     },
+     {
+      "short": "PPD",
+      "pct": 23.86,
+      "votes": 219
+     },
+     {
+      "short": "PIP",
+      "pct": 17.54,
+      "votes": 161
+     },
+     {
+      "short": "PD",
+      "pct": 5.34,
+      "votes": 49
+     },
+     {
+      "short": "IND",
+      "pct": 1.2,
+      "votes": 11
+     }
+    ]
+   },
+   "PR-051": {
+    "total": 13554,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 31.64,
+      "votes": 4289
+     },
+     {
+      "short": "PPD",
+      "pct": 40.0,
+      "votes": 5421
+     },
+     {
+      "short": "PIP",
+      "pct": 19.26,
+      "votes": 2611
+     },
+     {
+      "short": "PD",
+      "pct": 7.74,
+      "votes": 1049
+     },
+     {
+      "short": "IND",
+      "pct": 1.36,
+      "votes": 184
+     }
+    ]
+   },
+   "PR-053": {
+    "total": 8499,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 47.94,
+      "votes": 4074
+     },
+     {
+      "short": "PPD",
+      "pct": 24.14,
+      "votes": 2052
+     },
+     {
+      "short": "PIP",
+      "pct": 16.77,
+      "votes": 1425
+     },
+     {
+      "short": "PD",
+      "pct": 10.06,
+      "votes": 855
+     },
+     {
+      "short": "IND",
+      "pct": 1.09,
+      "votes": 93
+     }
+    ]
+   },
+   "PR-054": {
+    "total": 4162,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 52.02,
+      "votes": 2165
+     },
+     {
+      "short": "PPD",
+      "pct": 21.41,
+      "votes": 891
+     },
+     {
+      "short": "PIP",
+      "pct": 10.28,
+      "votes": 428
+     },
+     {
+      "short": "PD",
+      "pct": 15.88,
+      "votes": 661
+     },
+     {
+      "short": "IND",
+      "pct": 0.41,
+      "votes": 17
+     }
+    ]
+   },
+   "PR-055": {
+    "total": 6265,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 38.28,
+      "votes": 2398
+     },
+     {
+      "short": "PPD",
+      "pct": 45.54,
+      "votes": 2853
+     },
+     {
+      "short": "PIP",
+      "pct": 12.04,
+      "votes": 754
+     },
+     {
+      "short": "PD",
+      "pct": 3.32,
+      "votes": 208
+     },
+     {
+      "short": "IND",
+      "pct": 0.83,
+      "votes": 52
+     }
+    ]
+   },
+   "PR-057": {
+    "total": 12977,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 37.31,
+      "votes": 4842
+     },
+     {
+      "short": "PPD",
+      "pct": 40.76,
+      "votes": 5289
+     },
+     {
+      "short": "PIP",
+      "pct": 15.85,
+      "votes": 2057
+     },
+     {
+      "short": "PD",
+      "pct": 5.02,
+      "votes": 651
+     },
+     {
+      "short": "IND",
+      "pct": 1.06,
+      "votes": 138
+     }
+    ]
+   },
+   "PR-059": {
+    "total": 8413,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 44.04,
+      "votes": 3705
+     },
+     {
+      "short": "PPD",
+      "pct": 39.14,
+      "votes": 3293
+     },
+     {
+      "short": "PIP",
+      "pct": 12.5,
+      "votes": 1052
+     },
+     {
+      "short": "PD",
+      "pct": 3.46,
+      "votes": 291
+     },
+     {
+      "short": "IND",
+      "pct": 0.86,
+      "votes": 72
+     }
+    ]
+   },
+   "PR-061": {
+    "total": 32846,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 44.38,
+      "votes": 14577
+     },
+     {
+      "short": "PPD",
+      "pct": 24.14,
+      "votes": 7929
+     },
+     {
+      "short": "PIP",
+      "pct": 22.75,
+      "votes": 7473
+     },
+     {
+      "short": "PD",
+      "pct": 7.0,
+      "votes": 2298
+     },
+     {
+      "short": "IND",
+      "pct": 1.73,
+      "votes": 569
+     }
+    ]
+   },
+   "PR-063": {
+    "total": 14963,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 42.24,
+      "votes": 6320
+     },
+     {
+      "short": "PPD",
+      "pct": 26.22,
+      "votes": 3923
+     },
+     {
+      "short": "PIP",
+      "pct": 22.19,
+      "votes": 3321
+     },
+     {
+      "short": "PD",
+      "pct": 8.08,
+      "votes": 1209
+     },
+     {
+      "short": "IND",
+      "pct": 1.27,
+      "votes": 190
+     }
+    ]
+   },
+   "PR-065": {
+    "total": 13552,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 42.39,
+      "votes": 5745
+     },
+     {
+      "short": "PPD",
+      "pct": 37.54,
+      "votes": 5088
+     },
+     {
+      "short": "PIP",
+      "pct": 10.04,
+      "votes": 1361
+     },
+     {
+      "short": "PD",
+      "pct": 9.41,
+      "votes": 1275
+     },
+     {
+      "short": "IND",
+      "pct": 0.61,
+      "votes": 83
+     }
+    ]
+   },
+   "PR-067": {
+    "total": 5928,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 31.85,
+      "votes": 1888
+     },
+     {
+      "short": "PPD",
+      "pct": 43.86,
+      "votes": 2600
+     },
+     {
+      "short": "PIP",
+      "pct": 17.32,
+      "votes": 1027
+     },
+     {
+      "short": "PD",
+      "pct": 6.02,
+      "votes": 357
+     },
+     {
+      "short": "IND",
+      "pct": 0.94,
+      "votes": 56
+     }
+    ]
+   },
+   "PR-069": {
+    "total": 17445,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 37.6,
+      "votes": 6559
+     },
+     {
+      "short": "PPD",
+      "pct": 38.91,
+      "votes": 6787
+     },
+     {
+      "short": "PIP",
+      "pct": 13.48,
+      "votes": 2352
+     },
+     {
+      "short": "PD",
+      "pct": 9.03,
+      "votes": 1576
+     },
+     {
+      "short": "IND",
+      "pct": 0.98,
+      "votes": 171
+     }
+    ]
+   },
+   "PR-071": {
+    "total": 14930,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 33.6,
+      "votes": 5017
+     },
+     {
+      "short": "PPD",
+      "pct": 45.21,
+      "votes": 6750
+     },
+     {
+      "short": "PIP",
+      "pct": 11.0,
+      "votes": 1642
+     },
+     {
+      "short": "PD",
+      "pct": 9.15,
+      "votes": 1366
+     },
+     {
+      "short": "IND",
+      "pct": 1.04,
+      "votes": 155
+     }
+    ]
+   },
+   "PR-073": {
+    "total": 7144,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 42.22,
+      "votes": 3016
+     },
+     {
+      "short": "PPD",
+      "pct": 45.63,
+      "votes": 3260
+     },
+     {
+      "short": "PIP",
+      "pct": 8.34,
+      "votes": 596
+     },
+     {
+      "short": "PD",
+      "pct": 3.5,
+      "votes": 250
+     },
+     {
+      "short": "IND",
+      "pct": 0.31,
+      "votes": 22
+     }
+    ]
+   },
+   "PR-075": {
+    "total": 14833,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 37.03,
+      "votes": 5492
+     },
+     {
+      "short": "PPD",
+      "pct": 40.88,
+      "votes": 6064
+     },
+     {
+      "short": "PIP",
+      "pct": 14.25,
+      "votes": 2114
+     },
+     {
+      "short": "PD",
+      "pct": 7.01,
+      "votes": 1040
+     },
+     {
+      "short": "IND",
+      "pct": 0.83,
+      "votes": 123
+     }
+    ]
+   },
+   "PR-077": {
+    "total": 12532,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 39.49,
+      "votes": 4949
+     },
+     {
+      "short": "PPD",
+      "pct": 34.95,
+      "votes": 4380
+     },
+     {
+      "short": "PIP",
+      "pct": 15.73,
+      "votes": 1971
+     },
+     {
+      "short": "PD",
+      "pct": 8.87,
+      "votes": 1112
+     },
+     {
+      "short": "IND",
+      "pct": 0.96,
+      "votes": 120
+     }
+    ]
+   },
+   "PR-079": {
+    "total": 7916,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 46.36,
+      "votes": 3670
+     },
+     {
+      "short": "PPD",
+      "pct": 34.7,
+      "votes": 2747
+     },
+     {
+      "short": "PIP",
+      "pct": 13.49,
+      "votes": 1068
+     },
+     {
+      "short": "PD",
+      "pct": 4.7,
+      "votes": 372
+     },
+     {
+      "short": "IND",
+      "pct": 0.75,
+      "votes": 59
+     }
+    ]
+   },
+   "PR-081": {
+    "total": 12562,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 39.11,
+      "votes": 4913
+     },
+     {
+      "short": "PPD",
+      "pct": 43.65,
+      "votes": 5483
+     },
+     {
+      "short": "PIP",
+      "pct": 8.72,
+      "votes": 1095
+     },
+     {
+      "short": "PD",
+      "pct": 8.22,
+      "votes": 1032
+     },
+     {
+      "short": "IND",
+      "pct": 0.31,
+      "votes": 39
+     }
+    ]
+   },
+   "PR-083": {
+    "total": 4338,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 55.67,
+      "votes": 2415
+     },
+     {
+      "short": "PPD",
+      "pct": 29.94,
+      "votes": 1299
+     },
+     {
+      "short": "PIP",
+      "pct": 6.13,
+      "votes": 266
+     },
+     {
+      "short": "PD",
+      "pct": 7.95,
+      "votes": 345
+     },
+     {
+      "short": "IND",
+      "pct": 0.3,
+      "votes": 13
+     }
+    ]
+   },
+   "PR-085": {
+    "total": 12701,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 47.18,
+      "votes": 5992
+     },
+     {
+      "short": "PPD",
+      "pct": 28.08,
+      "votes": 3567
+     },
+     {
+      "short": "PIP",
+      "pct": 15.16,
+      "votes": 1926
+     },
+     {
+      "short": "PD",
+      "pct": 8.6,
+      "votes": 1092
+     },
+     {
+      "short": "IND",
+      "pct": 0.98,
+      "votes": 124
+     }
+    ]
+   },
+   "PR-087": {
+    "total": 7041,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 47.45,
+      "votes": 3341
+     },
+     {
+      "short": "PPD",
+      "pct": 32.72,
+      "votes": 2304
+     },
+     {
+      "short": "PIP",
+      "pct": 10.99,
+      "votes": 774
+     },
+     {
+      "short": "PD",
+      "pct": 8.14,
+      "votes": 573
+     },
+     {
+      "short": "IND",
+      "pct": 0.7,
+      "votes": 49
+     }
+    ]
+   },
+   "PR-089": {
+    "total": 5891,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 38.72,
+      "votes": 2281
+     },
+     {
+      "short": "PPD",
+      "pct": 36.19,
+      "votes": 2132
+     },
+     {
+      "short": "PIP",
+      "pct": 14.53,
+      "votes": 856
+     },
+     {
+      "short": "PD",
+      "pct": 9.56,
+      "votes": 563
+     },
+     {
+      "short": "IND",
+      "pct": 1.0,
+      "votes": 59
+     }
+    ]
+   },
+   "PR-091": {
+    "total": 12339,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 49.22,
+      "votes": 6073
+     },
+     {
+      "short": "PPD",
+      "pct": 24.79,
+      "votes": 3059
+     },
+     {
+      "short": "PIP",
+      "pct": 14.36,
+      "votes": 1772
+     },
+     {
+      "short": "PD",
+      "pct": 10.6,
+      "votes": 1308
+     },
+     {
+      "short": "IND",
+      "pct": 1.03,
+      "votes": 127
+     }
+    ]
+   },
+   "PR-093": {
+    "total": 3226,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 48.14,
+      "votes": 1553
+     },
+     {
+      "short": "PPD",
+      "pct": 43.86,
+      "votes": 1415
+     },
+     {
+      "short": "PIP",
+      "pct": 3.69,
+      "votes": 119
+     },
+     {
+      "short": "PD",
+      "pct": 3.91,
+      "votes": 126
+     },
+     {
+      "short": "IND",
+      "pct": 0.4,
+      "votes": 13
+     }
+    ]
+   },
+   "PR-095": {
+    "total": 5591,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 46.93,
+      "votes": 2624
+     },
+     {
+      "short": "PPD",
+      "pct": 42.39,
+      "votes": 2370
+     },
+     {
+      "short": "PIP",
+      "pct": 8.26,
+      "votes": 462
+     },
+     {
+      "short": "PD",
+      "pct": 2.18,
+      "votes": 122
+     },
+     {
+      "short": "IND",
+      "pct": 0.23,
+      "votes": 13
+     }
+    ]
+   },
+   "PR-097": {
+    "total": 22338,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 33.57,
+      "votes": 7498
+     },
+     {
+      "short": "PPD",
+      "pct": 40.97,
+      "votes": 9152
+     },
+     {
+      "short": "PIP",
+      "pct": 17.95,
+      "votes": 4009
+     },
+     {
+      "short": "PD",
+      "pct": 6.39,
+      "votes": 1427
+     },
+     {
+      "short": "IND",
+      "pct": 1.13,
+      "votes": 252
+     }
+    ]
+   },
+   "PR-099": {
+    "total": 14772,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 46.38,
+      "votes": 6851
+     },
+     {
+      "short": "PPD",
+      "pct": 33.84,
+      "votes": 4999
+     },
+     {
+      "short": "PIP",
+      "pct": 7.72,
+      "votes": 1141
+     },
+     {
+      "short": "PD",
+      "pct": 11.42,
+      "votes": 1687
+     },
+     {
+      "short": "IND",
+      "pct": 0.64,
+      "votes": 94
+     }
+    ]
+   },
+   "PR-101": {
+    "total": 11536,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 43.75,
+      "votes": 5047
+     },
+     {
+      "short": "PPD",
+      "pct": 42.41,
+      "votes": 4892
+     },
+     {
+      "short": "PIP",
+      "pct": 9.06,
+      "votes": 1045
+     },
+     {
+      "short": "PD",
+      "pct": 4.18,
+      "votes": 482
+     },
+     {
+      "short": "IND",
+      "pct": 0.61,
+      "votes": 70
+     }
+    ]
+   },
+   "PR-103": {
+    "total": 8041,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 39.9,
+      "votes": 3208
+     },
+     {
+      "short": "PPD",
+      "pct": 36.05,
+      "votes": 2899
+     },
+     {
+      "short": "PIP",
+      "pct": 10.26,
+      "votes": 825
+     },
+     {
+      "short": "PD",
+      "pct": 12.85,
+      "votes": 1033
+     },
+     {
+      "short": "IND",
+      "pct": 0.95,
+      "votes": 76
+     }
+    ]
+   },
+   "PR-105": {
+    "total": 11649,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 43.83,
+      "votes": 5106
+     },
+     {
+      "short": "PPD",
+      "pct": 37.15,
+      "votes": 4328
+     },
+     {
+      "short": "PIP",
+      "pct": 14.46,
+      "votes": 1684
+     },
+     {
+      "short": "PD",
+      "pct": 3.7,
+      "votes": 431
+     },
+     {
+      "short": "IND",
+      "pct": 0.86,
+      "votes": 100
+     }
+    ]
+   },
+   "PR-107": {
+    "total": 9720,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 55.36,
+      "votes": 5381
+     },
+     {
+      "short": "PPD",
+      "pct": 33.91,
+      "votes": 3296
+     },
+     {
+      "short": "PIP",
+      "pct": 7.45,
+      "votes": 724
+     },
+     {
+      "short": "PD",
+      "pct": 2.74,
+      "votes": 266
+     },
+     {
+      "short": "IND",
+      "pct": 0.55,
+      "votes": 53
+     }
+    ]
+   },
+   "PR-109": {
+    "total": 6563,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 47.72,
+      "votes": 3132
+     },
+     {
+      "short": "PPD",
+      "pct": 35.04,
+      "votes": 2300
+     },
+     {
+      "short": "PIP",
+      "pct": 11.52,
+      "votes": 756
+     },
+     {
+      "short": "PD",
+      "pct": 5.04,
+      "votes": 331
+     },
+     {
+      "short": "IND",
+      "pct": 0.67,
+      "votes": 44
+     }
+    ]
+   },
+   "PR-111": {
+    "total": 8663,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 42.23,
+      "votes": 3658
+     },
+     {
+      "short": "PPD",
+      "pct": 39.43,
+      "votes": 3416
+     },
+     {
+      "short": "PIP",
+      "pct": 14.35,
+      "votes": 1243
+     },
+     {
+      "short": "PD",
+      "pct": 3.54,
+      "votes": 307
+     },
+     {
+      "short": "IND",
+      "pct": 0.45,
+      "votes": 39
+     }
+    ]
+   },
+   "PR-113": {
+    "total": 41815,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 34.34,
+      "votes": 14358
+     },
+     {
+      "short": "PPD",
+      "pct": 37.97,
+      "votes": 15878
+     },
+     {
+      "short": "PIP",
+      "pct": 18.18,
+      "votes": 7603
+     },
+     {
+      "short": "PD",
+      "pct": 8.49,
+      "votes": 3552
+     },
+     {
+      "short": "IND",
+      "pct": 1.01,
+      "votes": 424
+     }
+    ]
+   },
+   "PR-115": {
+    "total": 9860,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 44.95,
+      "votes": 4432
+     },
+     {
+      "short": "PPD",
+      "pct": 38.73,
+      "votes": 3819
+     },
+     {
+      "short": "PIP",
+      "pct": 9.21,
+      "votes": 908
+     },
+     {
+      "short": "PD",
+      "pct": 6.32,
+      "votes": 623
+     },
+     {
+      "short": "IND",
+      "pct": 0.79,
+      "votes": 78
+     }
+    ]
+   },
+   "PR-117": {
+    "total": 5405,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 36.34,
+      "votes": 1964
+     },
+     {
+      "short": "PPD",
+      "pct": 44.85,
+      "votes": 2424
+     },
+     {
+      "short": "PIP",
+      "pct": 12.6,
+      "votes": 681
+     },
+     {
+      "short": "PD",
+      "pct": 5.18,
+      "votes": 280
+     },
+     {
+      "short": "IND",
+      "pct": 1.04,
+      "votes": 56
+     }
+    ]
+   },
+   "PR-119": {
+    "total": 14207,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 34.34,
+      "votes": 4879
+     },
+     {
+      "short": "PPD",
+      "pct": 38.26,
+      "votes": 5436
+     },
+     {
+      "short": "PIP",
+      "pct": 15.11,
+      "votes": 2147
+     },
+     {
+      "short": "PD",
+      "pct": 11.16,
+      "votes": 1586
+     },
+     {
+      "short": "IND",
+      "pct": 1.12,
+      "votes": 159
+     }
+    ]
+   },
+   "PR-121": {
+    "total": 8145,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 32.35,
+      "votes": 2635
+     },
+     {
+      "short": "PPD",
+      "pct": 48.41,
+      "votes": 3943
+     },
+     {
+      "short": "PIP",
+      "pct": 14.55,
+      "votes": 1185
+     },
+     {
+      "short": "PD",
+      "pct": 3.86,
+      "votes": 314
+     },
+     {
+      "short": "IND",
+      "pct": 0.83,
+      "votes": 68
+     }
+    ]
+   },
+   "PR-123": {
+    "total": 8586,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 37.32,
+      "votes": 3204
+     },
+     {
+      "short": "PPD",
+      "pct": 44.88,
+      "votes": 3853
+     },
+     {
+      "short": "PIP",
+      "pct": 12.6,
+      "votes": 1082
+     },
+     {
+      "short": "PD",
+      "pct": 4.29,
+      "votes": 368
+     },
+     {
+      "short": "IND",
+      "pct": 0.92,
+      "votes": 79
+     }
+    ]
+   },
+   "PR-125": {
+    "total": 10999,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 40.28,
+      "votes": 4430
+     },
+     {
+      "short": "PPD",
+      "pct": 35.99,
+      "votes": 3958
+     },
+     {
+      "short": "PIP",
+      "pct": 17.84,
+      "votes": 1962
+     },
+     {
+      "short": "PD",
+      "pct": 5.1,
+      "votes": 561
+     },
+     {
+      "short": "IND",
+      "pct": 0.8,
+      "votes": 88
+     }
+    ]
+   },
+   "PR-127": {
+    "total": 105173,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 38.27,
+      "votes": 40248
+     },
+     {
+      "short": "PPD",
+      "pct": 25.57,
+      "votes": 26894
+     },
+     {
+      "short": "PIP",
+      "pct": 28.26,
+      "votes": 29725
+     },
+     {
+      "short": "PD",
+      "pct": 5.52,
+      "votes": 5804
+     },
+     {
+      "short": "IND",
+      "pct": 2.38,
+      "votes": 2502
+     }
+    ]
+   },
+   "PR-129": {
+    "total": 14433,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 45.49,
+      "votes": 6565
+     },
+     {
+      "short": "PPD",
+      "pct": 33.89,
+      "votes": 4892
+     },
+     {
+      "short": "PIP",
+      "pct": 14.12,
+      "votes": 2038
+     },
+     {
+      "short": "PD",
+      "pct": 5.79,
+      "votes": 836
+     },
+     {
+      "short": "IND",
+      "pct": 0.71,
+      "votes": 102
+     }
+    ]
+   },
+   "PR-131": {
+    "total": 16482,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 34.06,
+      "votes": 5614
+     },
+     {
+      "short": "PPD",
+      "pct": 32.43,
+      "votes": 5345
+     },
+     {
+      "short": "PIP",
+      "pct": 10.67,
+      "votes": 1759
+     },
+     {
+      "short": "PD",
+      "pct": 22.07,
+      "votes": 3638
+     },
+     {
+      "short": "IND",
+      "pct": 0.76,
+      "votes": 126
+     }
+    ]
+   },
+   "PR-133": {
+    "total": 9380,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 43.9,
+      "votes": 4118
+     },
+     {
+      "short": "PPD",
+      "pct": 40.0,
+      "votes": 3752
+     },
+     {
+      "short": "PIP",
+      "pct": 10.17,
+      "votes": 954
+     },
+     {
+      "short": "PD",
+      "pct": 4.83,
+      "votes": 453
+     },
+     {
+      "short": "IND",
+      "pct": 1.1,
+      "votes": 103
+     }
+    ]
+   },
+   "PR-135": {
+    "total": 21496,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 39.64,
+      "votes": 8522
+     },
+     {
+      "short": "PPD",
+      "pct": 29.84,
+      "votes": 6415
+     },
+     {
+      "short": "PIP",
+      "pct": 19.91,
+      "votes": 4280
+     },
+     {
+      "short": "PD",
+      "pct": 9.26,
+      "votes": 1990
+     },
+     {
+      "short": "IND",
+      "pct": 1.34,
+      "votes": 289
+     }
+    ]
+   },
+   "PR-137": {
+    "total": 21815,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 39.97,
+      "votes": 8719
+     },
+     {
+      "short": "PPD",
+      "pct": 27.28,
+      "votes": 5952
+     },
+     {
+      "short": "PIP",
+      "pct": 21.2,
+      "votes": 4624
+     },
+     {
+      "short": "PD",
+      "pct": 10.02,
+      "votes": 2185
+     },
+     {
+      "short": "IND",
+      "pct": 1.54,
+      "votes": 335
+     }
+    ]
+   },
+   "PR-139": {
+    "total": 21644,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 34.85,
+      "votes": 7544
+     },
+     {
+      "short": "PPD",
+      "pct": 29.62,
+      "votes": 6410
+     },
+     {
+      "short": "PIP",
+      "pct": 24.32,
+      "votes": 5264
+     },
+     {
+      "short": "PD",
+      "pct": 9.53,
+      "votes": 2063
+     },
+     {
+      "short": "IND",
+      "pct": 1.68,
+      "votes": 363
+     }
+    ]
+   },
+   "PR-141": {
+    "total": 12266,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 48.06,
+      "votes": 5895
+     },
+     {
+      "short": "PPD",
+      "pct": 36.61,
+      "votes": 4491
+     },
+     {
+      "short": "PIP",
+      "pct": 8.36,
+      "votes": 1026
+     },
+     {
+      "short": "PD",
+      "pct": 6.2,
+      "votes": 760
+     },
+     {
+      "short": "IND",
+      "pct": 0.77,
+      "votes": 94
+     }
+    ]
+   },
+   "PR-143": {
+    "total": 11352,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 43.77,
+      "votes": 4969
+     },
+     {
+      "short": "PPD",
+      "pct": 31.25,
+      "votes": 3547
+     },
+     {
+      "short": "PIP",
+      "pct": 15.25,
+      "votes": 1731
+     },
+     {
+      "short": "PD",
+      "pct": 8.78,
+      "votes": 997
+     },
+     {
+      "short": "IND",
+      "pct": 0.95,
+      "votes": 108
+     }
+    ]
+   },
+   "PR-145": {
+    "total": 17128,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 33.4,
+      "votes": 5720
+     },
+     {
+      "short": "PPD",
+      "pct": 39.52,
+      "votes": 6769
+     },
+     {
+      "short": "PIP",
+      "pct": 16.2,
+      "votes": 2775
+     },
+     {
+      "short": "PD",
+      "pct": 9.86,
+      "votes": 1689
+     },
+     {
+      "short": "IND",
+      "pct": 1.02,
+      "votes": 175
+     }
+    ]
+   },
+   "PR-147": {
+    "total": 2388,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 44.22,
+      "votes": 1056
+     },
+     {
+      "short": "PPD",
+      "pct": 33.58,
+      "votes": 802
+     },
+     {
+      "short": "PIP",
+      "pct": 16.04,
+      "votes": 383
+     },
+     {
+      "short": "PD",
+      "pct": 5.4,
+      "votes": 129
+     },
+     {
+      "short": "IND",
+      "pct": 0.75,
+      "votes": 18
+     }
+    ]
+   },
+   "PR-149": {
+    "total": 11540,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 49.93,
+      "votes": 5762
+     },
+     {
+      "short": "PPD",
+      "pct": 40.0,
+      "votes": 4616
+     },
+     {
+      "short": "PIP",
+      "pct": 7.31,
+      "votes": 844
+     },
+     {
+      "short": "PD",
+      "pct": 2.42,
+      "votes": 279
+     },
+     {
+      "short": "IND",
+      "pct": 0.34,
+      "votes": 39
+     }
+    ]
+   },
+   "PR-151": {
+    "total": 12883,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 41.36,
+      "votes": 5328
+     },
+     {
+      "short": "PPD",
+      "pct": 45.28,
+      "votes": 5834
+     },
+     {
+      "short": "PIP",
+      "pct": 9.14,
+      "votes": 1177
+     },
+     {
+      "short": "PD",
+      "pct": 3.73,
+      "votes": 481
+     },
+     {
+      "short": "IND",
+      "pct": 0.49,
+      "votes": 63
+     }
+    ]
+   },
+   "PR-153": {
+    "total": 12892,
+    "results": [
+     {
+      "short": "PNP",
+      "pct": 47.46,
+      "votes": 6119
+     },
+     {
+      "short": "PPD",
+      "pct": 29.26,
+      "votes": 3772
+     },
+     {
+      "short": "PIP",
+      "pct": 17.51,
+      "votes": 2257
+     },
+     {
+      "short": "PD",
+      "pct": 4.89,
+      "votes": 631
+     },
+     {
+      "short": "IND",
+      "pct": 0.88,
+      "votes": 113
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://elecciones2024.ceepur.org/Escrutinio_General_123/data/REPRESENTANTES_POR_ACUMULACION_Municipios.xml",
+   "https://elecciones2024.ceepur.org/Escrutinio_General_123/data/REPRESENTANTES_POR_ACUMULACION_<Municipio>.xml (one file per municipio, 78 files)",
+   "https://ww2.ceepur.org/sites/ComisionEE/es-pr/Certificaciones/Certificaci%C3%B3n%20de%20resultados%20finales%20Elecciones%20Generales%20y%20Plebiscito%202024%20-%20Gobernador,%20Comisionado%20Residente,%20C%C3%A1mara%20y%20Senado.pdf",
+   "https://en.wikipedia.org/wiki/2024_Puerto_Rico_House_of_Representatives_election"
+  ],
+  "notes": "Uses the House at-large (acumulación) votes, the only House tally the CEE publishes by municipio. District-level House votes exist in the CEE certification PDF (districts 1-40) but are not split by municipio, so they were not allocated to regions. National figures are island-wide at-large totals from the same municipal files, which match the CEE PDF at-large total for each party (e.g. PIP 192,404). Percentages are of at-large candidate votes (1,142,573); blank votes excluded. Party labels: INDPT in the CEE files is \"Independiente\", given here as IND. Candidates from parties under 1% statewide are grouped as Others. Municipios are matched by name to the 78 job regions."
+ },
+ "presidential": {
+  "name": "2024 Puerto Rico gubernatorial election",
+  "date": "2024-11-05",
+  "round": "single round (no runoff)",
+  "certified": "2024-12-31, Comisión Estatal de Elecciones (CEE), final certification",
+  "national": [
+   {
+    "party": "New Progressive Party",
+    "short": "PNP",
+    "candidate": "Jenniffer González-Colón",
+    "pct": 41.26,
+    "votes": 526020
+   },
+   {
+    "party": "Puerto Rican Independence Party",
+    "short": "PIP",
+    "candidate": "Juan Dalmau",
+    "pct": 30.77,
+    "votes": 392185
+   },
+   {
+    "party": "Popular Democratic Party",
+    "short": "PPD",
+    "candidate": "Jesús Manuel Ortiz",
+    "pct": 21.47,
+    "votes": 273649
+   },
+   {
+    "party": "Project Dignity",
+    "short": "PD",
+    "candidate": "Javier Jiménez Pérez",
+    "pct": 6.38,
+    "votes": 81369
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "candidate": "Javier Córdova Iturregui (paper candidate, MVC)",
+    "pct": 0.12,
+    "votes": 1522
+   }
+  ],
+  "regions": {
+   "PR-001": {
+    "total": 8662,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 33.32,
+      "votes": 2886
+     },
+     {
+      "short": "PNP",
+      "pct": 44.71,
+      "votes": 3873
+     },
+     {
+      "short": "PD",
+      "pct": 6.66,
+      "votes": 577
+     },
+     {
+      "short": "PIP",
+      "pct": 15.27,
+      "votes": 1323
+     },
+     {
+      "short": "Others",
+      "pct": 0.03,
+      "votes": 3
+     }
+    ]
+   },
+   "PR-003": {
+    "total": 17455,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 25.21,
+      "votes": 4401
+     },
+     {
+      "short": "PNP",
+      "pct": 41.92,
+      "votes": 7317
+     },
+     {
+      "short": "PD",
+      "pct": 8.35,
+      "votes": 1458
+     },
+     {
+      "short": "PIP",
+      "pct": 24.4,
+      "votes": 4259
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 20
+     }
+    ]
+   },
+   "PR-005": {
+    "total": 19843,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 21.98,
+      "votes": 4362
+     },
+     {
+      "short": "PNP",
+      "pct": 45.12,
+      "votes": 8953
+     },
+     {
+      "short": "PD",
+      "pct": 8.21,
+      "votes": 1629
+     },
+     {
+      "short": "PIP",
+      "pct": 24.54,
+      "votes": 4870
+     },
+     {
+      "short": "Others",
+      "pct": 0.15,
+      "votes": 29
+     }
+    ]
+   },
+   "PR-007": {
+    "total": 10263,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 16.96,
+      "votes": 1741
+     },
+     {
+      "short": "PNP",
+      "pct": 46.33,
+      "votes": 4755
+     },
+     {
+      "short": "PD",
+      "pct": 5.64,
+      "votes": 579
+     },
+     {
+      "short": "PIP",
+      "pct": 30.94,
+      "votes": 3175
+     },
+     {
+      "short": "Others",
+      "pct": 0.13,
+      "votes": 13
+     }
+    ]
+   },
+   "PR-009": {
+    "total": 10030,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 22.85,
+      "votes": 2292
+     },
+     {
+      "short": "PNP",
+      "pct": 37.38,
+      "votes": 3749
+     },
+     {
+      "short": "PD",
+      "pct": 4.55,
+      "votes": 456
+     },
+     {
+      "short": "PIP",
+      "pct": 35.12,
+      "votes": 3523
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 10
+     }
+    ]
+   },
+   "PR-011": {
+    "total": 11167,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 23.22,
+      "votes": 2593
+     },
+     {
+      "short": "PNP",
+      "pct": 44.86,
+      "votes": 5009
+     },
+     {
+      "short": "PD",
+      "pct": 6.95,
+      "votes": 776
+     },
+     {
+      "short": "PIP",
+      "pct": 24.84,
+      "votes": 2774
+     },
+     {
+      "short": "Others",
+      "pct": 0.13,
+      "votes": 15
+     }
+    ]
+   },
+   "PR-013": {
+    "total": 33624,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 23.26,
+      "votes": 7821
+     },
+     {
+      "short": "PNP",
+      "pct": 45.06,
+      "votes": 15151
+     },
+     {
+      "short": "PD",
+      "pct": 8.78,
+      "votes": 2951
+     },
+     {
+      "short": "PIP",
+      "pct": 22.81,
+      "votes": 7670
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 31
+     }
+    ]
+   },
+   "PR-015": {
+    "total": 7912,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 31.07,
+      "votes": 2458
+     },
+     {
+      "short": "PNP",
+      "pct": 43.44,
+      "votes": 3437
+     },
+     {
+      "short": "PD",
+      "pct": 2.86,
+      "votes": 226
+     },
+     {
+      "short": "PIP",
+      "pct": 22.51,
+      "votes": 1781
+     },
+     {
+      "short": "Others",
+      "pct": 0.13,
+      "votes": 10
+     }
+    ]
+   },
+   "PR-017": {
+    "total": 9797,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 26.64,
+      "votes": 2610
+     },
+     {
+      "short": "PNP",
+      "pct": 37.72,
+      "votes": 3695
+     },
+     {
+      "short": "PD",
+      "pct": 9.24,
+      "votes": 905
+     },
+     {
+      "short": "PIP",
+      "pct": 26.25,
+      "votes": 2572
+     },
+     {
+      "short": "Others",
+      "pct": 0.15,
+      "votes": 15
+     }
+    ]
+   },
+   "PR-019": {
+    "total": 12285,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 24.44,
+      "votes": 3002
+     },
+     {
+      "short": "PNP",
+      "pct": 47.72,
+      "votes": 5862
+     },
+     {
+      "short": "PD",
+      "pct": 2.25,
+      "votes": 276
+     },
+     {
+      "short": "PIP",
+      "pct": 25.56,
+      "votes": 3140
+     },
+     {
+      "short": "Others",
+      "pct": 0.04,
+      "votes": 5
+     }
+    ]
+   },
+   "PR-021": {
+    "total": 66525,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 15.95,
+      "votes": 10614
+     },
+     {
+      "short": "PNP",
+      "pct": 40.9,
+      "votes": 27212
+     },
+     {
+      "short": "PD",
+      "pct": 6.85,
+      "votes": 4555
+     },
+     {
+      "short": "PIP",
+      "pct": 36.17,
+      "votes": 24061
+     },
+     {
+      "short": "Others",
+      "pct": 0.12,
+      "votes": 83
+     }
+    ]
+   },
+   "PR-023": {
+    "total": 17080,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 16.86,
+      "votes": 2879
+     },
+     {
+      "short": "PNP",
+      "pct": 38.65,
+      "votes": 6602
+     },
+     {
+      "short": "PD",
+      "pct": 4.67,
+      "votes": 797
+     },
+     {
+      "short": "PIP",
+      "pct": 39.71,
+      "votes": 6782
+     },
+     {
+      "short": "Others",
+      "pct": 0.12,
+      "votes": 20
+     }
+    ]
+   },
+   "PR-025": {
+    "total": 47362,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 18.85,
+      "votes": 8930
+     },
+     {
+      "short": "PNP",
+      "pct": 33.78,
+      "votes": 15998
+     },
+     {
+      "short": "PD",
+      "pct": 5.69,
+      "votes": 2697
+     },
+     {
+      "short": "PIP",
+      "pct": 41.57,
+      "votes": 19687
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 50
+     }
+    ]
+   },
+   "PR-027": {
+    "total": 15386,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 20.04,
+      "votes": 3084
+     },
+     {
+      "short": "PNP",
+      "pct": 51.48,
+      "votes": 7920
+     },
+     {
+      "short": "PD",
+      "pct": 9.78,
+      "votes": 1504
+     },
+     {
+      "short": "PIP",
+      "pct": 18.62,
+      "votes": 2865
+     },
+     {
+      "short": "Others",
+      "pct": 0.08,
+      "votes": 13
+     }
+    ]
+   },
+   "PR-029": {
+    "total": 14338,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 17.3,
+      "votes": 2480
+     },
+     {
+      "short": "PNP",
+      "pct": 46.02,
+      "votes": 6599
+     },
+     {
+      "short": "PD",
+      "pct": 8.68,
+      "votes": 1245
+     },
+     {
+      "short": "PIP",
+      "pct": 27.79,
+      "votes": 3985
+     },
+     {
+      "short": "Others",
+      "pct": 0.2,
+      "votes": 29
+     }
+    ]
+   },
+   "PR-031": {
+    "total": 51443,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 17.93,
+      "votes": 9226
+     },
+     {
+      "short": "PNP",
+      "pct": 36.72,
+      "votes": 18890
+     },
+     {
+      "short": "PD",
+      "pct": 7.06,
+      "votes": 3634
+     },
+     {
+      "short": "PIP",
+      "pct": 38.15,
+      "votes": 19623
+     },
+     {
+      "short": "Others",
+      "pct": 0.14,
+      "votes": 70
+     }
+    ]
+   },
+   "PR-033": {
+    "total": 9913,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 16.7,
+      "votes": 1655
+     },
+     {
+      "short": "PNP",
+      "pct": 46.79,
+      "votes": 4638
+     },
+     {
+      "short": "PD",
+      "pct": 5.32,
+      "votes": 527
+     },
+     {
+      "short": "PIP",
+      "pct": 31.02,
+      "votes": 3075
+     },
+     {
+      "short": "Others",
+      "pct": 0.18,
+      "votes": 18
+     }
+    ]
+   },
+   "PR-035": {
+    "total": 15483,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 23.21,
+      "votes": 3594
+     },
+     {
+      "short": "PNP",
+      "pct": 31.51,
+      "votes": 4879
+     },
+     {
+      "short": "PD",
+      "pct": 4.58,
+      "votes": 709
+     },
+     {
+      "short": "PIP",
+      "pct": 40.59,
+      "votes": 6285
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 16
+     }
+    ]
+   },
+   "PR-037": {
+    "total": 4717,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 18.44,
+      "votes": 870
+     },
+     {
+      "short": "PNP",
+      "pct": 50.24,
+      "votes": 2370
+     },
+     {
+      "short": "PD",
+      "pct": 8.42,
+      "votes": 397
+     },
+     {
+      "short": "PIP",
+      "pct": 22.62,
+      "votes": 1067
+     },
+     {
+      "short": "Others",
+      "pct": 0.28,
+      "votes": 13
+     }
+    ]
+   },
+   "PR-039": {
+    "total": 8641,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 30.56,
+      "votes": 2641
+     },
+     {
+      "short": "PNP",
+      "pct": 49.06,
+      "votes": 4239
+     },
+     {
+      "short": "PD",
+      "pct": 3.95,
+      "votes": 341
+     },
+     {
+      "short": "PIP",
+      "pct": 16.34,
+      "votes": 1412
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 8
+     }
+    ]
+   },
+   "PR-041": {
+    "total": 15841,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 16.27,
+      "votes": 2577
+     },
+     {
+      "short": "PNP",
+      "pct": 41.13,
+      "votes": 6515
+     },
+     {
+      "short": "PD",
+      "pct": 4.18,
+      "votes": 662
+     },
+     {
+      "short": "PIP",
+      "pct": 38.32,
+      "votes": 6071
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 16
+     }
+    ]
+   },
+   "PR-043": {
+    "total": 13347,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 29.95,
+      "votes": 3998
+     },
+     {
+      "short": "PNP",
+      "pct": 40.62,
+      "votes": 5421
+     },
+     {
+      "short": "PD",
+      "pct": 3.52,
+      "votes": 470
+     },
+     {
+      "short": "PIP",
+      "pct": 25.85,
+      "votes": 3450
+     },
+     {
+      "short": "Others",
+      "pct": 0.06,
+      "votes": 8
+     }
+    ]
+   },
+   "PR-045": {
+    "total": 8137,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 28.66,
+      "votes": 2332
+     },
+     {
+      "short": "PNP",
+      "pct": 43.41,
+      "votes": 3532
+     },
+     {
+      "short": "PD",
+      "pct": 2.51,
+      "votes": 204
+     },
+     {
+      "short": "PIP",
+      "pct": 25.34,
+      "votes": 2062
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 7
+     }
+    ]
+   },
+   "PR-047": {
+    "total": 13678,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 22.48,
+      "votes": 3075
+     },
+     {
+      "short": "PNP",
+      "pct": 49.09,
+      "votes": 6715
+     },
+     {
+      "short": "PD",
+      "pct": 3.74,
+      "votes": 512
+     },
+     {
+      "short": "PIP",
+      "pct": 24.6,
+      "votes": 3365
+     },
+     {
+      "short": "Others",
+      "pct": 0.08,
+      "votes": 11
+     }
+    ]
+   },
+   "PR-049": {
+    "total": 1091,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 15.49,
+      "votes": 169
+     },
+     {
+      "short": "PNP",
+      "pct": 46.1,
+      "votes": 503
+     },
+     {
+      "short": "PD",
+      "pct": 4.58,
+      "votes": 50
+     },
+     {
+      "short": "PIP",
+      "pct": 33.55,
+      "votes": 366
+     },
+     {
+      "short": "Others",
+      "pct": 0.27,
+      "votes": 3
+     }
+    ]
+   },
+   "PR-051": {
+    "total": 15195,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 25.27,
+      "votes": 3840
+     },
+     {
+      "short": "PNP",
+      "pct": 34.75,
+      "votes": 5280
+     },
+     {
+      "short": "PD",
+      "pct": 6.13,
+      "votes": 932
+     },
+     {
+      "short": "PIP",
+      "pct": 33.74,
+      "votes": 5127
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 16
+     }
+    ]
+   },
+   "PR-053": {
+    "total": 9747,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 16.24,
+      "votes": 1583
+     },
+     {
+      "short": "PNP",
+      "pct": 46.96,
+      "votes": 4577
+     },
+     {
+      "short": "PD",
+      "pct": 7.83,
+      "votes": 763
+     },
+     {
+      "short": "PIP",
+      "pct": 28.84,
+      "votes": 2811
+     },
+     {
+      "short": "Others",
+      "pct": 0.13,
+      "votes": 13
+     }
+    ]
+   },
+   "PR-054": {
+    "total": 4542,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 15.57,
+      "votes": 707
+     },
+     {
+      "short": "PNP",
+      "pct": 53.46,
+      "votes": 2428
+     },
+     {
+      "short": "PD",
+      "pct": 11.96,
+      "votes": 543
+     },
+     {
+      "short": "PIP",
+      "pct": 18.93,
+      "votes": 860
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 4
+     }
+    ]
+   },
+   "PR-055": {
+    "total": 6865,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 31.46,
+      "votes": 2160
+     },
+     {
+      "short": "PNP",
+      "pct": 41.31,
+      "votes": 2836
+     },
+     {
+      "short": "PD",
+      "pct": 2.78,
+      "votes": 191
+     },
+     {
+      "short": "PIP",
+      "pct": 24.34,
+      "votes": 1671
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 7
+     }
+    ]
+   },
+   "PR-057": {
+    "total": 14581,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 24.78,
+      "votes": 3613
+     },
+     {
+      "short": "PNP",
+      "pct": 40.48,
+      "votes": 5903
+     },
+     {
+      "short": "PD",
+      "pct": 4.1,
+      "votes": 598
+     },
+     {
+      "short": "PIP",
+      "pct": 30.53,
+      "votes": 4452
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 15
+     }
+    ]
+   },
+   "PR-059": {
+    "total": 9418,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 26.44,
+      "votes": 2490
+     },
+     {
+      "short": "PNP",
+      "pct": 44.53,
+      "votes": 4194
+     },
+     {
+      "short": "PD",
+      "pct": 3.43,
+      "votes": 323
+     },
+     {
+      "short": "PIP",
+      "pct": 25.54,
+      "votes": 2405
+     },
+     {
+      "short": "Others",
+      "pct": 0.06,
+      "votes": 6
+     }
+    ]
+   },
+   "PR-061": {
+    "total": 36601,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 13.21,
+      "votes": 4836
+     },
+     {
+      "short": "PNP",
+      "pct": 43.1,
+      "votes": 15774
+     },
+     {
+      "short": "PD",
+      "pct": 5.43,
+      "votes": 1987
+     },
+     {
+      "short": "PIP",
+      "pct": 38.15,
+      "votes": 13964
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 40
+     }
+    ]
+   },
+   "PR-063": {
+    "total": 16503,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 14.22,
+      "votes": 2347
+     },
+     {
+      "short": "PNP",
+      "pct": 42.27,
+      "votes": 6976
+     },
+     {
+      "short": "PD",
+      "pct": 6.64,
+      "votes": 1096
+     },
+     {
+      "short": "PIP",
+      "pct": 36.78,
+      "votes": 6069
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 15
+     }
+    ]
+   },
+   "PR-065": {
+    "total": 14760,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 27.11,
+      "votes": 4001
+     },
+     {
+      "short": "PNP",
+      "pct": 43.05,
+      "votes": 6354
+     },
+     {
+      "short": "PD",
+      "pct": 8.28,
+      "votes": 1222
+     },
+     {
+      "short": "PIP",
+      "pct": 21.44,
+      "votes": 3164
+     },
+     {
+      "short": "Others",
+      "pct": 0.13,
+      "votes": 19
+     }
+    ]
+   },
+   "PR-067": {
+    "total": 6634,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 25.49,
+      "votes": 1691
+     },
+     {
+      "short": "PNP",
+      "pct": 34.13,
+      "votes": 2264
+     },
+     {
+      "short": "PD",
+      "pct": 5.59,
+      "votes": 371
+     },
+     {
+      "short": "PIP",
+      "pct": 34.64,
+      "votes": 2298
+     },
+     {
+      "short": "Others",
+      "pct": 0.15,
+      "votes": 10
+     }
+    ]
+   },
+   "PR-069": {
+    "total": 19518,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 25.33,
+      "votes": 4943
+     },
+     {
+      "short": "PNP",
+      "pct": 40.5,
+      "votes": 7905
+     },
+     {
+      "short": "PD",
+      "pct": 7.25,
+      "votes": 1416
+     },
+     {
+      "short": "PIP",
+      "pct": 26.77,
+      "votes": 5225
+     },
+     {
+      "short": "Others",
+      "pct": 0.15,
+      "votes": 29
+     }
+    ]
+   },
+   "PR-071": {
+    "total": 16694,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 26.99,
+      "votes": 4505
+     },
+     {
+      "short": "PNP",
+      "pct": 40.18,
+      "votes": 6708
+     },
+     {
+      "short": "PD",
+      "pct": 8.93,
+      "votes": 1491
+     },
+     {
+      "short": "PIP",
+      "pct": 23.86,
+      "votes": 3984
+     },
+     {
+      "short": "Others",
+      "pct": 0.04,
+      "votes": 6
+     }
+    ]
+   },
+   "PR-073": {
+    "total": 7693,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 34.86,
+      "votes": 2682
+     },
+     {
+      "short": "PNP",
+      "pct": 43.64,
+      "votes": 3357
+     },
+     {
+      "short": "PD",
+      "pct": 3.21,
+      "votes": 247
+     },
+     {
+      "short": "PIP",
+      "pct": 18.2,
+      "votes": 1400
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 7
+     }
+    ]
+   },
+   "PR-075": {
+    "total": 16097,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 26.17,
+      "votes": 4213
+     },
+     {
+      "short": "PNP",
+      "pct": 39.32,
+      "votes": 6329
+     },
+     {
+      "short": "PD",
+      "pct": 6.15,
+      "votes": 990
+     },
+     {
+      "short": "PIP",
+      "pct": 28.29,
+      "votes": 4554
+     },
+     {
+      "short": "Others",
+      "pct": 0.07,
+      "votes": 11
+     }
+    ]
+   },
+   "PR-077": {
+    "total": 13812,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 23.12,
+      "votes": 3194
+     },
+     {
+      "short": "PNP",
+      "pct": 41.86,
+      "votes": 5782
+     },
+     {
+      "short": "PD",
+      "pct": 6.57,
+      "votes": 907
+     },
+     {
+      "short": "PIP",
+      "pct": 28.37,
+      "votes": 3919
+     },
+     {
+      "short": "Others",
+      "pct": 0.07,
+      "votes": 10
+     }
+    ]
+   },
+   "PR-079": {
+    "total": 8803,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 23.31,
+      "votes": 2052
+     },
+     {
+      "short": "PNP",
+      "pct": 47.7,
+      "votes": 4199
+     },
+     {
+      "short": "PD",
+      "pct": 3.95,
+      "votes": 348
+     },
+     {
+      "short": "PIP",
+      "pct": 24.9,
+      "votes": 2192
+     },
+     {
+      "short": "Others",
+      "pct": 0.14,
+      "votes": 12
+     }
+    ]
+   },
+   "PR-081": {
+    "total": 13457,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 27.52,
+      "votes": 3703
+     },
+     {
+      "short": "PNP",
+      "pct": 43.5,
+      "votes": 5854
+     },
+     {
+      "short": "PD",
+      "pct": 12.2,
+      "votes": 1642
+     },
+     {
+      "short": "PIP",
+      "pct": 16.69,
+      "votes": 2246
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 12
+     }
+    ]
+   },
+   "PR-083": {
+    "total": 4715,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 21.97,
+      "votes": 1036
+     },
+     {
+      "short": "PNP",
+      "pct": 53.38,
+      "votes": 2517
+     },
+     {
+      "short": "PD",
+      "pct": 10.9,
+      "votes": 514
+     },
+     {
+      "short": "PIP",
+      "pct": 13.55,
+      "votes": 639
+     },
+     {
+      "short": "Others",
+      "pct": 0.19,
+      "votes": 9
+     }
+    ]
+   },
+   "PR-085": {
+    "total": 13874,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 19.48,
+      "votes": 2703
+     },
+     {
+      "short": "PNP",
+      "pct": 46.45,
+      "votes": 6445
+     },
+     {
+      "short": "PD",
+      "pct": 6.87,
+      "votes": 953
+     },
+     {
+      "short": "PIP",
+      "pct": 27.07,
+      "votes": 3756
+     },
+     {
+      "short": "Others",
+      "pct": 0.12,
+      "votes": 17
+     }
+    ]
+   },
+   "PR-087": {
+    "total": 8091,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 21.74,
+      "votes": 1759
+     },
+     {
+      "short": "PNP",
+      "pct": 51.27,
+      "votes": 4148
+     },
+     {
+      "short": "PD",
+      "pct": 7.01,
+      "votes": 567
+     },
+     {
+      "short": "PIP",
+      "pct": 19.86,
+      "votes": 1607
+     },
+     {
+      "short": "Others",
+      "pct": 0.12,
+      "votes": 10
+     }
+    ]
+   },
+   "PR-089": {
+    "total": 6513,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 24.81,
+      "votes": 1616
+     },
+     {
+      "short": "PNP",
+      "pct": 40.38,
+      "votes": 2630
+     },
+     {
+      "short": "PD",
+      "pct": 7.94,
+      "votes": 517
+     },
+     {
+      "short": "PIP",
+      "pct": 26.81,
+      "votes": 1746
+     },
+     {
+      "short": "Others",
+      "pct": 0.06,
+      "votes": 4
+     }
+    ]
+   },
+   "PR-091": {
+    "total": 13602,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 16.46,
+      "votes": 2239
+     },
+     {
+      "short": "PNP",
+      "pct": 48.84,
+      "votes": 6643
+     },
+     {
+      "short": "PD",
+      "pct": 8.45,
+      "votes": 1149
+     },
+     {
+      "short": "PIP",
+      "pct": 26.14,
+      "votes": 3556
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 15
+     }
+    ]
+   },
+   "PR-093": {
+    "total": 3451,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 33.15,
+      "votes": 1144
+     },
+     {
+      "short": "PNP",
+      "pct": 49.84,
+      "votes": 1720
+     },
+     {
+      "short": "PD",
+      "pct": 5.36,
+      "votes": 185
+     },
+     {
+      "short": "PIP",
+      "pct": 11.47,
+      "votes": 396
+     },
+     {
+      "short": "Others",
+      "pct": 0.17,
+      "votes": 6
+     }
+    ]
+   },
+   "PR-095": {
+    "total": 5930,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 34.35,
+      "votes": 2037
+     },
+     {
+      "short": "PNP",
+      "pct": 47.44,
+      "votes": 2813
+     },
+     {
+      "short": "PD",
+      "pct": 2.14,
+      "votes": 127
+     },
+     {
+      "short": "PIP",
+      "pct": 15.99,
+      "votes": 948
+     },
+     {
+      "short": "Others",
+      "pct": 0.08,
+      "votes": 5
+     }
+    ]
+   },
+   "PR-097": {
+    "total": 25424,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 24.49,
+      "votes": 6227
+     },
+     {
+      "short": "PNP",
+      "pct": 35.81,
+      "votes": 9104
+     },
+     {
+      "short": "PD",
+      "pct": 5.87,
+      "votes": 1493
+     },
+     {
+      "short": "PIP",
+      "pct": 33.7,
+      "votes": 8567
+     },
+     {
+      "short": "Others",
+      "pct": 0.13,
+      "votes": 33
+     }
+    ]
+   },
+   "PR-099": {
+    "total": 16141,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 23.73,
+      "votes": 3831
+     },
+     {
+      "short": "PNP",
+      "pct": 46.99,
+      "votes": 7584
+     },
+     {
+      "short": "PD",
+      "pct": 13.48,
+      "votes": 2175
+     },
+     {
+      "short": "PIP",
+      "pct": 15.69,
+      "votes": 2533
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 18
+     }
+    ]
+   },
+   "PR-101": {
+    "total": 12580,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 30.43,
+      "votes": 3828
+     },
+     {
+      "short": "PNP",
+      "pct": 45.42,
+      "votes": 5714
+     },
+     {
+      "short": "PD",
+      "pct": 3.82,
+      "votes": 481
+     },
+     {
+      "short": "PIP",
+      "pct": 20.25,
+      "votes": 2548
+     },
+     {
+      "short": "Others",
+      "pct": 0.07,
+      "votes": 9
+     }
+    ]
+   },
+   "PR-103": {
+    "total": 8828,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 23.96,
+      "votes": 2115
+     },
+     {
+      "short": "PNP",
+      "pct": 44.83,
+      "votes": 3958
+     },
+     {
+      "short": "PD",
+      "pct": 9.81,
+      "votes": 866
+     },
+     {
+      "short": "PIP",
+      "pct": 21.31,
+      "votes": 1881
+     },
+     {
+      "short": "Others",
+      "pct": 0.09,
+      "votes": 8
+     }
+    ]
+   },
+   "PR-105": {
+    "total": 12699,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 25.05,
+      "votes": 3181
+     },
+     {
+      "short": "PNP",
+      "pct": 42.44,
+      "votes": 5389
+     },
+     {
+      "short": "PD",
+      "pct": 3.2,
+      "votes": 406
+     },
+     {
+      "short": "PIP",
+      "pct": 29.25,
+      "votes": 3714
+     },
+     {
+      "short": "Others",
+      "pct": 0.07,
+      "votes": 9
+     }
+    ]
+   },
+   "PR-107": {
+    "total": 10701,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 23.89,
+      "votes": 2556
+     },
+     {
+      "short": "PNP",
+      "pct": 54.83,
+      "votes": 5867
+     },
+     {
+      "short": "PD",
+      "pct": 2.58,
+      "votes": 276
+     },
+     {
+      "short": "PIP",
+      "pct": 18.62,
+      "votes": 1993
+     },
+     {
+      "short": "Others",
+      "pct": 0.08,
+      "votes": 9
+     }
+    ]
+   },
+   "PR-109": {
+    "total": 7342,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 25.22,
+      "votes": 1852
+     },
+     {
+      "short": "PNP",
+      "pct": 46.94,
+      "votes": 3446
+     },
+     {
+      "short": "PD",
+      "pct": 3.77,
+      "votes": 277
+     },
+     {
+      "short": "PIP",
+      "pct": 23.93,
+      "votes": 1757
+     },
+     {
+      "short": "Others",
+      "pct": 0.14,
+      "votes": 10
+     }
+    ]
+   },
+   "PR-111": {
+    "total": 9675,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 26.59,
+      "votes": 2573
+     },
+     {
+      "short": "PNP",
+      "pct": 43.78,
+      "votes": 4236
+     },
+     {
+      "short": "PD",
+      "pct": 2.64,
+      "votes": 255
+     },
+     {
+      "short": "PIP",
+      "pct": 26.93,
+      "votes": 2605
+     },
+     {
+      "short": "Others",
+      "pct": 0.06,
+      "votes": 6
+     }
+    ]
+   },
+   "PR-113": {
+    "total": 47072,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 21.05,
+      "votes": 9911
+     },
+     {
+      "short": "PNP",
+      "pct": 37.66,
+      "votes": 17726
+     },
+     {
+      "short": "PD",
+      "pct": 6.56,
+      "votes": 3087
+     },
+     {
+      "short": "PIP",
+      "pct": 34.6,
+      "votes": 16285
+     },
+     {
+      "short": "Others",
+      "pct": 0.13,
+      "votes": 63
+     }
+    ]
+   },
+   "PR-115": {
+    "total": 10937,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 27.98,
+      "votes": 3060
+     },
+     {
+      "short": "PNP",
+      "pct": 44.28,
+      "votes": 4843
+     },
+     {
+      "short": "PD",
+      "pct": 6.55,
+      "votes": 716
+     },
+     {
+      "short": "PIP",
+      "pct": 21.14,
+      "votes": 2312
+     },
+     {
+      "short": "Others",
+      "pct": 0.05,
+      "votes": 6
+     }
+    ]
+   },
+   "PR-117": {
+    "total": 6260,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 30.3,
+      "votes": 1897
+     },
+     {
+      "short": "PNP",
+      "pct": 34.98,
+      "votes": 2190
+     },
+     {
+      "short": "PD",
+      "pct": 5.56,
+      "votes": 348
+     },
+     {
+      "short": "PIP",
+      "pct": 28.99,
+      "votes": 1815
+     },
+     {
+      "short": "Others",
+      "pct": 0.16,
+      "votes": 10
+     }
+    ]
+   },
+   "PR-119": {
+    "total": 15861,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 24.55,
+      "votes": 3894
+     },
+     {
+      "short": "PNP",
+      "pct": 39.82,
+      "votes": 6316
+     },
+     {
+      "short": "PD",
+      "pct": 8.6,
+      "votes": 1364
+     },
+     {
+      "short": "PIP",
+      "pct": 26.96,
+      "votes": 4276
+     },
+     {
+      "short": "Others",
+      "pct": 0.07,
+      "votes": 11
+     }
+    ]
+   },
+   "PR-121": {
+    "total": 8905,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 33.51,
+      "votes": 2984
+     },
+     {
+      "short": "PNP",
+      "pct": 35.95,
+      "votes": 3201
+     },
+     {
+      "short": "PD",
+      "pct": 3.41,
+      "votes": 304
+     },
+     {
+      "short": "PIP",
+      "pct": 27.01,
+      "votes": 2405
+     },
+     {
+      "short": "Others",
+      "pct": 0.12,
+      "votes": 11
+     }
+    ]
+   },
+   "PR-123": {
+    "total": 9678,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 30.05,
+      "votes": 2908
+     },
+     {
+      "short": "PNP",
+      "pct": 40.29,
+      "votes": 3899
+     },
+     {
+      "short": "PD",
+      "pct": 3.21,
+      "votes": 311
+     },
+     {
+      "short": "PIP",
+      "pct": 26.27,
+      "votes": 2542
+     },
+     {
+      "short": "Others",
+      "pct": 0.19,
+      "votes": 18
+     }
+    ]
+   },
+   "PR-125": {
+    "total": 12349,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 21.46,
+      "votes": 2650
+     },
+     {
+      "short": "PNP",
+      "pct": 41.8,
+      "votes": 5162
+     },
+     {
+      "short": "PD",
+      "pct": 4.75,
+      "votes": 586
+     },
+     {
+      "short": "PIP",
+      "pct": 31.85,
+      "votes": 3933
+     },
+     {
+      "short": "Others",
+      "pct": 0.15,
+      "votes": 18
+     }
+    ]
+   },
+   "PR-127": {
+    "total": 122099,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 13.99,
+      "votes": 17087
+     },
+     {
+      "short": "PNP",
+      "pct": 36.52,
+      "votes": 44595
+     },
+     {
+      "short": "PD",
+      "pct": 4.1,
+      "votes": 5011
+     },
+     {
+      "short": "PIP",
+      "pct": 45.19,
+      "votes": 55177
+     },
+     {
+      "short": "Others",
+      "pct": 0.19,
+      "votes": 229
+     }
+    ]
+   },
+   "PR-129": {
+    "total": 15574,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 22.76,
+      "votes": 3544
+     },
+     {
+      "short": "PNP",
+      "pct": 45.02,
+      "votes": 7011
+     },
+     {
+      "short": "PD",
+      "pct": 4.56,
+      "votes": 710
+     },
+     {
+      "short": "PIP",
+      "pct": 27.52,
+      "votes": 4286
+     },
+     {
+      "short": "Others",
+      "pct": 0.15,
+      "votes": 23
+     }
+    ]
+   },
+   "PR-131": {
+    "total": 18262,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 21.02,
+      "votes": 3839
+     },
+     {
+      "short": "PNP",
+      "pct": 32.39,
+      "votes": 5915
+     },
+     {
+      "short": "PD",
+      "pct": 27.61,
+      "votes": 5043
+     },
+     {
+      "short": "PIP",
+      "pct": 18.88,
+      "votes": 3447
+     },
+     {
+      "short": "Others",
+      "pct": 0.1,
+      "votes": 18
+     }
+    ]
+   },
+   "PR-133": {
+    "total": 10200,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 29.02,
+      "votes": 2960
+     },
+     {
+      "short": "PNP",
+      "pct": 44.25,
+      "votes": 4514
+     },
+     {
+      "short": "PD",
+      "pct": 3.9,
+      "votes": 398
+     },
+     {
+      "short": "PIP",
+      "pct": 22.71,
+      "votes": 2316
+     },
+     {
+      "short": "Others",
+      "pct": 0.12,
+      "votes": 12
+     }
+    ]
+   },
+   "PR-135": {
+    "total": 24059,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 17.62,
+      "votes": 4239
+     },
+     {
+      "short": "PNP",
+      "pct": 39.74,
+      "votes": 9560
+     },
+     {
+      "short": "PD",
+      "pct": 6.95,
+      "votes": 1671
+     },
+     {
+      "short": "PIP",
+      "pct": 35.58,
+      "votes": 8561
+     },
+     {
+      "short": "Others",
+      "pct": 0.12,
+      "votes": 28
+     }
+    ]
+   },
+   "PR-137": {
+    "total": 25424,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 16.19,
+      "votes": 4117
+     },
+     {
+      "short": "PNP",
+      "pct": 39.9,
+      "votes": 10143
+     },
+     {
+      "short": "PD",
+      "pct": 7.72,
+      "votes": 1964
+     },
+     {
+      "short": "PIP",
+      "pct": 36.08,
+      "votes": 9173
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 27
+     }
+    ]
+   },
+   "PR-139": {
+    "total": 24142,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 17.17,
+      "votes": 4145
+     },
+     {
+      "short": "PNP",
+      "pct": 35.61,
+      "votes": 8597
+     },
+     {
+      "short": "PD",
+      "pct": 7.36,
+      "votes": 1778
+     },
+     {
+      "short": "PIP",
+      "pct": 39.73,
+      "votes": 9592
+     },
+     {
+      "short": "Others",
+      "pct": 0.12,
+      "votes": 30
+     }
+    ]
+   },
+   "PR-141": {
+    "total": 13565,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 26.84,
+      "votes": 3641
+     },
+     {
+      "short": "PNP",
+      "pct": 48.54,
+      "votes": 6585
+     },
+     {
+      "short": "PD",
+      "pct": 6.42,
+      "votes": 871
+     },
+     {
+      "short": "PIP",
+      "pct": 18.13,
+      "votes": 2459
+     },
+     {
+      "short": "Others",
+      "pct": 0.07,
+      "votes": 9
+     }
+    ]
+   },
+   "PR-143": {
+    "total": 12543,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 22.83,
+      "votes": 2863
+     },
+     {
+      "short": "PNP",
+      "pct": 43.26,
+      "votes": 5426
+     },
+     {
+      "short": "PD",
+      "pct": 6.59,
+      "votes": 826
+     },
+     {
+      "short": "PIP",
+      "pct": 27.22,
+      "votes": 3414
+     },
+     {
+      "short": "Others",
+      "pct": 0.11,
+      "votes": 14
+     }
+    ]
+   },
+   "PR-145": {
+    "total": 19320,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 24.38,
+      "votes": 4710
+     },
+     {
+      "short": "PNP",
+      "pct": 37.12,
+      "votes": 7171
+     },
+     {
+      "short": "PD",
+      "pct": 7.68,
+      "votes": 1484
+     },
+     {
+      "short": "PIP",
+      "pct": 30.61,
+      "votes": 5914
+     },
+     {
+      "short": "Others",
+      "pct": 0.21,
+      "votes": 41
+     }
+    ]
+   },
+   "PR-147": {
+    "total": 2911,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 24.12,
+      "votes": 702
+     },
+     {
+      "short": "PNP",
+      "pct": 43.25,
+      "votes": 1259
+     },
+     {
+      "short": "PD",
+      "pct": 3.37,
+      "votes": 98
+     },
+     {
+      "short": "PIP",
+      "pct": 29.03,
+      "votes": 845
+     },
+     {
+      "short": "Others",
+      "pct": 0.24,
+      "votes": 7
+     }
+    ]
+   },
+   "PR-149": {
+    "total": 12612,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 29.42,
+      "votes": 3710
+     },
+     {
+      "short": "PNP",
+      "pct": 50.7,
+      "votes": 6394
+     },
+     {
+      "short": "PD",
+      "pct": 2.27,
+      "votes": 286
+     },
+     {
+      "short": "PIP",
+      "pct": 17.59,
+      "votes": 2219
+     },
+     {
+      "short": "Others",
+      "pct": 0.02,
+      "votes": 3
+     }
+    ]
+   },
+   "PR-151": {
+    "total": 14028,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 31.54,
+      "votes": 4425
+     },
+     {
+      "short": "PNP",
+      "pct": 43.22,
+      "votes": 6063
+     },
+     {
+      "short": "PD",
+      "pct": 3.38,
+      "votes": 474
+     },
+     {
+      "short": "PIP",
+      "pct": 21.74,
+      "votes": 3049
+     },
+     {
+      "short": "Others",
+      "pct": 0.12,
+      "votes": 17
+     }
+    ]
+   },
+   "PR-153": {
+    "total": 14438,
+    "results": [
+     {
+      "short": "PPD",
+      "pct": 19.5,
+      "votes": 2816
+     },
+     {
+      "short": "PNP",
+      "pct": 46.28,
+      "votes": 6682
+     },
+     {
+      "short": "PD",
+      "pct": 4.11,
+      "votes": 594
+     },
+     {
+      "short": "PIP",
+      "pct": 30.02,
+      "votes": 4335
+     },
+     {
+      "short": "Others",
+      "pct": 0.08,
+      "votes": 11
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://elecciones2024.ceepur.org/Escrutinio_General_123/data/GOBERNADOR_Mapa_Municipios.xml",
+   "https://elecciones2024.ceepur.org/Escrutinio_General_123/data/GOBERNADOR_<Municipio>.xml (one file per municipio, 78 files)",
+   "https://ww2.ceepur.org/sites/ComisionEE/es-pr/Certificaciones/Certificaci%C3%B3n%20de%20resultados%20finales%20Elecciones%20Generales%20y%20Plebiscito%202024%20-%20Gobernador,%20Comisionado%20Residente,%20C%C3%A1mara%20y%20Senado.pdf",
+   "https://en.wikipedia.org/wiki/2024_Puerto_Rico_gubernatorial_election"
+  ],
+  "notes": "Municipal figures from CEE per-municipio XML files; the 78 municipio totals sum exactly to the island totals in the CEE final certification PDF (González 526,020; Dalmau 392,185; Ortiz 273,649; Jiménez 81,369; Córdova 1,522; total candidate votes 1,274,745). pct = share of candidate votes (blank and null ballots excluded). Javier Córdova Iturregui (MVC, paper candidate, 0.12% statewide) is grouped as Others. Party labels follow the CEE files: Dalmau is PIP and Ortiz is PPD. Regions are the 78 municipios, matched by name. The certification PDF is scanned; its date line is partly illegible in OCR, so 2024-12-31 is taken from the PDF metadata and the Wikipedia citation."
+ },
+ "presidential_reason": ""
+}

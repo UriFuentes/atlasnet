@@ -1,0 +1,1175 @@
+{
+ "iso3": "ARG",
+ "country": "Argentina",
+ "legislative": {
+  "name": "2025 Argentine legislative election",
+  "date": "2025-10-26",
+  "body": "Chamber of Deputies",
+  "vote": "party-list vote (national total of provincial lists)",
+  "certified": "escrutinio definitivo completed late 2025 (exact day not confirmed; count began 2025-10-28), Cámara Nacional Electoral",
+  "national": [
+   {
+    "party": "La Libertad Avanza",
+    "short": "LLA",
+    "pct": 40.66,
+    "votes": 9437860
+   },
+   {
+    "party": "Fuerza Patria",
+    "short": "FP",
+    "pct": 33.71,
+    "votes": 7824427
+   },
+   {
+    "party": "Provincias Unidas",
+    "short": "PU",
+    "pct": 7.72,
+    "votes": 1792675
+   },
+   {
+    "party": "Frente de Izquierda y de Trabajadores - Unidad",
+    "short": "FIT",
+    "pct": 3.9,
+    "votes": 904434
+   },
+   {
+    "party": "Innovación Federal",
+    "short": "IF",
+    "pct": 2.14,
+    "votes": 497655
+   },
+   {
+    "party": "Propuesta Federal para el Cambio",
+    "short": "PFC",
+    "pct": 1.06,
+    "votes": 246246
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 10.81,
+    "votes": 2509318
+   }
+  ],
+  "regions": {
+   "AR-B": {
+    "total": 8809851,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 41.43,
+      "votes": 3649988
+     },
+     {
+      "short": "FP",
+      "pct": 41.1,
+      "votes": 3620634
+     },
+     {
+      "short": "PU",
+      "pct": 2.45,
+      "votes": 215585
+     },
+     {
+      "short": "FIT",
+      "pct": 5.03,
+      "votes": 443254
+     },
+     {
+      "short": "PFC",
+      "pct": 2.8,
+      "votes": 246246
+     },
+     {
+      "short": "Others",
+      "pct": 7.2,
+      "votes": 634144
+     }
+    ]
+   },
+   "AR-C": {
+    "total": 1651242,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 47.45,
+      "votes": 783585
+     },
+     {
+      "short": "FP",
+      "pct": 26.97,
+      "votes": 445340
+     },
+     {
+      "short": "PU",
+      "pct": 6.0,
+      "votes": 99034
+     },
+     {
+      "short": "FIT",
+      "pct": 9.12,
+      "votes": 150523
+     },
+     {
+      "short": "Others",
+      "pct": 10.46,
+      "votes": 172760
+     }
+    ]
+   },
+   "AR-K": {
+    "total": 220737,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 33.72,
+      "votes": 74423
+     },
+     {
+      "short": "FP",
+      "pct": 45.74,
+      "votes": 100961
+     },
+     {
+      "short": "PU",
+      "pct": 9.47,
+      "votes": 20912
+     },
+     {
+      "short": "FIT",
+      "pct": 1.93,
+      "votes": 4269
+     },
+     {
+      "short": "Others",
+      "pct": 9.14,
+      "votes": 20172
+     }
+    ]
+   },
+   "AR-H": {
+    "total": 584643,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 45.57,
+      "votes": 266402
+     },
+     {
+      "short": "FP",
+      "pct": 43.8,
+      "votes": 256077
+     },
+     {
+      "short": "PU",
+      "pct": 3.04,
+      "votes": 17800
+     },
+     {
+      "short": "FIT",
+      "pct": 1.35,
+      "votes": 7898
+     },
+     {
+      "short": "Others",
+      "pct": 6.24,
+      "votes": 36466
+     }
+    ]
+   },
+   "AR-U": {
+    "total": 318660,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 28.24,
+      "votes": 89982
+     },
+     {
+      "short": "FP",
+      "pct": 27.9,
+      "votes": 88904
+     },
+     {
+      "short": "PU",
+      "pct": 20.09,
+      "votes": 64008
+     },
+     {
+      "short": "FIT",
+      "pct": 5.1,
+      "votes": 16267
+     },
+     {
+      "short": "Others",
+      "pct": 18.67,
+      "votes": 59499
+     }
+    ]
+   },
+   "AR-X": {
+    "total": 1953503,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 42.44,
+      "votes": 829022
+     },
+     {
+      "short": "FP",
+      "pct": 5.08,
+      "votes": 99323
+     },
+     {
+      "short": "PU",
+      "pct": 28.45,
+      "votes": 555845
+     },
+     {
+      "short": "FIT",
+      "pct": 2.02,
+      "votes": 39545
+     },
+     {
+      "short": "Others",
+      "pct": 22.0,
+      "votes": 429768
+     }
+    ]
+   },
+   "AR-W": {
+    "total": 548814,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 32.69,
+      "votes": 179430
+     },
+     {
+      "short": "FP",
+      "pct": 28.32,
+      "votes": 155416
+     },
+     {
+      "short": "PU",
+      "pct": 33.89,
+      "votes": 185990
+     },
+     {
+      "short": "Others",
+      "pct": 5.1,
+      "votes": 27978
+     }
+    ]
+   },
+   "AR-E": {
+    "total": 714079,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 52.9,
+      "votes": 377741
+     },
+     {
+      "short": "FP",
+      "pct": 37.97,
+      "votes": 271164
+     },
+     {
+      "short": "PU",
+      "pct": 3.66,
+      "votes": 26148
+     },
+     {
+      "short": "FIT",
+      "pct": 2.52,
+      "votes": 18001
+     },
+     {
+      "short": "Others",
+      "pct": 2.94,
+      "votes": 21025
+     }
+    ]
+   },
+   "AR-P": {
+    "total": 327855,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 35.88,
+      "votes": 117638
+     },
+     {
+      "short": "FP",
+      "pct": 58.34,
+      "votes": 191267
+     },
+     {
+      "short": "PU",
+      "pct": 3.67,
+      "votes": 12044
+     },
+     {
+      "short": "FIT",
+      "pct": 1.11,
+      "votes": 3640
+     },
+     {
+      "short": "Others",
+      "pct": 1.0,
+      "votes": 3266
+     }
+    ]
+   },
+   "AR-Y": {
+    "total": 408817,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 37.29,
+      "votes": 152438
+     },
+     {
+      "short": "FP",
+      "pct": 15.52,
+      "votes": 63443
+     },
+     {
+      "short": "PU",
+      "pct": 20.02,
+      "votes": 81825
+     },
+     {
+      "short": "FIT",
+      "pct": 9.86,
+      "votes": 40300
+     },
+     {
+      "short": "Others",
+      "pct": 17.32,
+      "votes": 70811
+     }
+    ]
+   },
+   "AR-L": {
+    "total": 202761,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 43.52,
+      "votes": 88247
+     },
+     {
+      "short": "FP",
+      "pct": 44.63,
+      "votes": 90500
+     },
+     {
+      "short": "PU",
+      "pct": 8.6,
+      "votes": 17428
+     },
+     {
+      "short": "FIT",
+      "pct": 2.06,
+      "votes": 4170
+     },
+     {
+      "short": "Others",
+      "pct": 1.19,
+      "votes": 2416
+     }
+    ]
+   },
+   "AR-F": {
+    "total": 208354,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 43.18,
+      "votes": 89960
+     },
+     {
+      "short": "FP",
+      "pct": 43.62,
+      "votes": 90892
+     },
+     {
+      "short": "PU",
+      "pct": 3.29,
+      "votes": 6859
+     },
+     {
+      "short": "FIT",
+      "pct": 1.95,
+      "votes": 4063
+     },
+     {
+      "short": "Others",
+      "pct": 7.96,
+      "votes": 16580
+     }
+    ]
+   },
+   "AR-M": {
+    "total": 1009980,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 53.72,
+      "votes": 542593
+     },
+     {
+      "short": "FP",
+      "pct": 25.19,
+      "votes": 254447
+     },
+     {
+      "short": "PU",
+      "pct": 2.88,
+      "votes": 29120
+     },
+     {
+      "short": "FIT",
+      "pct": 3.46,
+      "votes": 34922
+     },
+     {
+      "short": "Others",
+      "pct": 14.74,
+      "votes": 148898
+     }
+    ]
+   },
+   "AR-N": {
+    "total": 605513,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 37.09,
+      "votes": 224583
+     },
+     {
+      "short": "FP",
+      "pct": 9.4,
+      "votes": 56940
+     },
+     {
+      "short": "FIT",
+      "pct": 1.42,
+      "votes": 8596
+     },
+     {
+      "short": "IF",
+      "pct": 30.07,
+      "votes": 182107
+     },
+     {
+      "short": "Others",
+      "pct": 22.01,
+      "votes": 133287
+     }
+    ]
+   },
+   "AR-Q": {
+    "total": 384993,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 33.38,
+      "votes": 128509
+     },
+     {
+      "short": "FP",
+      "pct": 13.14,
+      "votes": 50599
+     },
+     {
+      "short": "FIT",
+      "pct": 4.5,
+      "votes": 17316
+     },
+     {
+      "short": "Others",
+      "pct": 48.98,
+      "votes": 188569
+     }
+    ]
+   },
+   "AR-R": {
+    "total": 384305,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 34.23,
+      "votes": 131557
+     },
+     {
+      "short": "FP",
+      "pct": 29.48,
+      "votes": 113311
+     },
+     {
+      "short": "FIT",
+      "pct": 3.1,
+      "votes": 11922
+     },
+     {
+      "short": "IF",
+      "pct": 26.2,
+      "votes": 100694
+     },
+     {
+      "short": "Others",
+      "pct": 6.98,
+      "votes": 26821
+     }
+    ]
+   },
+   "AR-A": {
+    "total": 640652,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 38.25,
+      "votes": 245050
+     },
+     {
+      "short": "FP",
+      "pct": 18.85,
+      "votes": 120733
+     },
+     {
+      "short": "PU",
+      "pct": 2.29,
+      "votes": 14669
+     },
+     {
+      "short": "FIT",
+      "pct": 3.15,
+      "votes": 20176
+     },
+     {
+      "short": "IF",
+      "pct": 33.54,
+      "votes": 214854
+     },
+     {
+      "short": "Others",
+      "pct": 3.93,
+      "votes": 25170
+     }
+    ]
+   },
+   "AR-J": {
+    "total": 429498,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 26.05,
+      "votes": 111878
+     },
+     {
+      "short": "FP",
+      "pct": 34.47,
+      "votes": 148046
+     },
+     {
+      "short": "PU",
+      "pct": 1.89,
+      "votes": 8129
+     },
+     {
+      "short": "FIT",
+      "pct": 1.37,
+      "votes": 5868
+     },
+     {
+      "short": "Others",
+      "pct": 36.22,
+      "votes": 155577
+     }
+    ]
+   },
+   "AR-D": {
+    "total": 260110,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 51.46,
+      "votes": 133854
+     },
+     {
+      "short": "FP",
+      "pct": 40.23,
+      "votes": 104641
+     },
+     {
+      "short": "PU",
+      "pct": 3.69,
+      "votes": 9591
+     },
+     {
+      "short": "FIT",
+      "pct": 3.5,
+      "votes": 9104
+     },
+     {
+      "short": "Others",
+      "pct": 1.12,
+      "votes": 2920
+     }
+    ]
+   },
+   "AR-Z": {
+    "total": 166277,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 31.66,
+      "votes": 52646
+     },
+     {
+      "short": "FP",
+      "pct": 32.13,
+      "votes": 53421
+     },
+     {
+      "short": "PU",
+      "pct": 15.52,
+      "votes": 25810
+     },
+     {
+      "short": "FIT",
+      "pct": 4.87,
+      "votes": 8102
+     },
+     {
+      "short": "Others",
+      "pct": 15.82,
+      "votes": 26298
+     }
+    ]
+   },
+   "AR-S": {
+    "total": 1680528,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 40.73,
+      "votes": 684533
+     },
+     {
+      "short": "FP",
+      "pct": 28.76,
+      "votes": 483403
+     },
+     {
+      "short": "PU",
+      "pct": 18.36,
+      "votes": 308470
+     },
+     {
+      "short": "FIT",
+      "pct": 1.82,
+      "votes": 30572
+     },
+     {
+      "short": "Others",
+      "pct": 10.33,
+      "votes": 173550
+     }
+    ]
+   },
+   "AR-G": {
+    "total": 564752,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 14.43,
+      "votes": 81467
+     },
+     {
+      "short": "FP",
+      "pct": 72.37,
+      "votes": 408716
+     },
+     {
+      "short": "PU",
+      "pct": 1.11,
+      "votes": 6261
+     },
+     {
+      "short": "FIT",
+      "pct": 0.97,
+      "votes": 5506
+     },
+     {
+      "short": "Others",
+      "pct": 11.12,
+      "votes": 62802
+     }
+    ]
+   },
+   "AR-V": {
+    "total": 96804,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 38.54,
+      "votes": 37310
+     },
+     {
+      "short": "FP",
+      "pct": 30.99,
+      "votes": 30000
+     },
+     {
+      "short": "PU",
+      "pct": 3.16,
+      "votes": 3062
+     },
+     {
+      "short": "FIT",
+      "pct": 3.22,
+      "votes": 3119
+     },
+     {
+      "short": "Others",
+      "pct": 24.08,
+      "votes": 23313
+     }
+    ]
+   },
+   "AR-T": {
+    "total": 1039887,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 35.1,
+      "votes": 365024
+     },
+     {
+      "short": "FP",
+      "pct": 50.61,
+      "votes": 526249
+     },
+     {
+      "short": "PU",
+      "pct": 8.09,
+      "votes": 84085
+     },
+     {
+      "short": "FIT",
+      "pct": 1.66,
+      "votes": 17301
+     },
+     {
+      "short": "Others",
+      "pct": 4.54,
+      "votes": 47228
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025",
+   "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election",
+   "https://www.padron.gob.ar/publica/",
+   "https://www.electoral.gob.ar/nuevo/paginas/btn/actas2025.php"
+  ],
+  "notes": "Chamber of Deputies: 127 seats renewed; 24 jurisdictions (23 provinces + Ciudad de Buenos Aires, job id AR-C = \"Capital Federal\" in source). Region figures are the district list tables of the Spanish Wikipedia article (sourced to CNE/Justicia Electoral); district total = sum of list votes; percentages computed as votes / district valid votes. National figures = sum of the district lists, matching the article national totals for LLA (9,437,860), Fuerza Patria (7,824,427, all Peronist provincial fronts incl. Frente Cívico por Santiago), Provincias Unidas (1,792,675), FIT-U (904,434), Innovación Federal (497,655) and Propuesta Federal para el Cambio (246,246). Percentages are computed on 23,212,615 valid list votes; published figures differ by 0.01 for FP and PU. Others = all remaining lists, including PRO-only, UCR outside Salta, Libertarian, CC-ARI, NMAS and Defendamos Tierra del Fuego. Small list votes in Salta (UCR) are folded into Provincias Unidas to match the national article total."
+ },
+ "presidential": {
+  "name": "2023 Argentine general election",
+  "date": "2023-11-19",
+  "round": "second round",
+  "certified": "2023-11-28, Cámara Nacional Electoral (escrutinio definitivo of the runoff); Legislative Assembly proclamation 2023-11-29",
+  "national": [
+   {
+    "party": "La Libertad Avanza",
+    "short": "LLA",
+    "candidate": "Javier Milei",
+    "pct": 55.65,
+    "votes": 14554560
+   },
+   {
+    "party": "Unión por la Patria",
+    "short": "UP",
+    "candidate": "Sergio Massa",
+    "pct": 44.35,
+    "votes": 11598720
+   }
+  ],
+  "regions": {
+   "AR-B": {
+    "total": 9750919,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 49.24,
+      "votes": 4801185
+     },
+     {
+      "short": "UP",
+      "pct": 50.76,
+      "votes": 4949734
+     }
+    ]
+   },
+   "AR-C": {
+    "total": 1813666,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 57.25,
+      "votes": 1038310
+     },
+     {
+      "short": "UP",
+      "pct": 42.75,
+      "votes": 775356
+     }
+    ]
+   },
+   "AR-K": {
+    "total": 237319,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 52.81,
+      "votes": 125325
+     },
+     {
+      "short": "UP",
+      "pct": 47.19,
+      "votes": 111994
+     }
+    ]
+   },
+   "AR-H": {
+    "total": 716895,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 49.81,
+      "votes": 357106
+     },
+     {
+      "short": "UP",
+      "pct": 50.19,
+      "votes": 359789
+     }
+    ]
+   },
+   "AR-U": {
+    "total": 334892,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 59.07,
+      "votes": 197835
+     },
+     {
+      "short": "UP",
+      "pct": 40.93,
+      "votes": 137057
+     }
+    ]
+   },
+   "AR-X": {
+    "total": 2213415,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 74.05,
+      "votes": 1639102
+     },
+     {
+      "short": "UP",
+      "pct": 25.95,
+      "votes": 574313
+     }
+    ]
+   },
+   "AR-W": {
+    "total": 688922,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 53.16,
+      "votes": 366228
+     },
+     {
+      "short": "UP",
+      "pct": 46.84,
+      "votes": 322694
+     }
+    ]
+   },
+   "AR-E": {
+    "total": 861081,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 61.47,
+      "votes": 529318
+     },
+     {
+      "short": "UP",
+      "pct": 38.53,
+      "votes": 331763
+     }
+    ]
+   },
+   "AR-P": {
+    "total": 356594,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 43.27,
+      "votes": 154306
+     },
+     {
+      "short": "UP",
+      "pct": 56.73,
+      "votes": 202288
+     }
+    ]
+   },
+   "AR-Y": {
+    "total": 445069,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 58.14,
+      "votes": 258754
+     },
+     {
+      "short": "UP",
+      "pct": 41.86,
+      "votes": 186315
+     }
+    ]
+   },
+   "AR-L": {
+    "total": 221340,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 57.28,
+      "votes": 126794
+     },
+     {
+      "short": "UP",
+      "pct": 42.72,
+      "votes": 94546
+     }
+    ]
+   },
+   "AR-F": {
+    "total": 235174,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 53.73,
+      "votes": 126357
+     },
+     {
+      "short": "UP",
+      "pct": 46.27,
+      "votes": 108817
+     }
+    ]
+   },
+   "AR-M": {
+    "total": 1101765,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 71.17,
+      "votes": 784109
+     },
+     {
+      "short": "UP",
+      "pct": 28.83,
+      "votes": 317656
+     }
+    ]
+   },
+   "AR-N": {
+    "total": 714815,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 56.72,
+      "votes": 405460
+     },
+     {
+      "short": "UP",
+      "pct": 43.28,
+      "votes": 309355
+     }
+    ]
+   },
+   "AR-Q": {
+    "total": 421313,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 60.43,
+      "votes": 254613
+     },
+     {
+      "short": "UP",
+      "pct": 39.57,
+      "votes": 166700
+     }
+    ]
+   },
+   "AR-R": {
+    "total": 436765,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 54.22,
+      "votes": 236796
+     },
+     {
+      "short": "UP",
+      "pct": 45.78,
+      "votes": 199969
+     }
+    ]
+   },
+   "AR-A": {
+    "total": 800610,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 57.67,
+      "votes": 461685
+     },
+     {
+      "short": "UP",
+      "pct": 42.33,
+      "votes": 338925
+     }
+    ]
+   },
+   "AR-J": {
+    "total": 457327,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 60.71,
+      "votes": 277621
+     },
+     {
+      "short": "UP",
+      "pct": 39.29,
+      "votes": 179706
+     }
+    ]
+   },
+   "AR-D": {
+    "total": 316170,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 67.98,
+      "votes": 214938
+     },
+     {
+      "short": "UP",
+      "pct": 32.02,
+      "votes": 101232
+     }
+    ]
+   },
+   "AR-Z": {
+    "total": 180237,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 58.0,
+      "votes": 104531
+     },
+     {
+      "short": "UP",
+      "pct": 42.0,
+      "votes": 75706
+     }
+    ]
+   },
+   "AR-S": {
+    "total": 2040408,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 62.83,
+      "votes": 1282012
+     },
+     {
+      "short": "UP",
+      "pct": 37.17,
+      "votes": 758396
+     }
+    ]
+   },
+   "AR-G": {
+    "total": 631238,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 31.49,
+      "votes": 198805
+     },
+     {
+      "short": "UP",
+      "pct": 68.51,
+      "votes": 432433
+     }
+    ]
+   },
+   "AR-V": {
+    "total": 104973,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 53.32,
+      "votes": 55975
+     },
+     {
+      "short": "UP",
+      "pct": 46.68,
+      "votes": 48998
+     }
+    ]
+   },
+   "AR-T": {
+    "total": 1072373,
+    "results": [
+     {
+      "short": "LLA",
+      "pct": 51.98,
+      "votes": 557395
+     },
+     {
+      "short": "UP",
+      "pct": 48.02,
+      "votes": 514978
+     }
+    ]
+   }
+  },
+  "sources": [
+   "https://es.wikipedia.org/wiki/Elecciones_presidenciales_de_Argentina_de_2023",
+   "https://www.electoral.gob.ar/nuevo/paginas/btn/actas_esc_segvta2023.php",
+   "https://www.baenegocios.com/politica/Escrutinio-definitivo-con-que-porcentaje-gano-Javier-Milei-20231128-0117.html"
+  ],
+  "notes": "Runoff of 19 Nov 2023 (Milei vs Massa). Regional figures from the district table of the Spanish Wikipedia article; CF = Ciudad Autónoma de Buenos Aires mapped to AR-C. Votes shown are valid votes; the 24 jurisdictions sum to the national totals. Pct computed as votes / (Milei + Massa) per region."
+ },
+ "presidential_reason": ""
+}

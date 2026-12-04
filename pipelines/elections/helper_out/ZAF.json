@@ -1,0 +1,76 @@
+{
+ "iso3": "ZAF",
+ "country": "South Africa",
+ "legislative": {
+  "name": "2024 South African general election",
+  "date": "2024-05-29",
+  "body": "National Assembly",
+  "vote": "national ballot (party list; 200 compensatory seats are allocated from it, the regional ballot is not used here)",
+  "certified": "2024-06-02, Electoral Commission of South Africa (IEC), declaration of official results",
+  "national": [
+   {
+    "party": "African National Congress",
+    "short": "ANC",
+    "pct": 40.18,
+    "votes": 6459692
+   },
+   {
+    "party": "Democratic Alliance",
+    "short": "DA",
+    "pct": 21.81,
+    "votes": 3506864
+   },
+   {
+    "party": "uMkhonto weSizwe (MK Party)",
+    "short": "MK",
+    "pct": 14.58,
+    "votes": 2344311
+   },
+   {
+    "party": "Economic Freedom Fighters",
+    "short": "EFF",
+    "pct": 9.52,
+    "votes": 1529963
+   },
+   {
+    "party": "Inkatha Freedom Party",
+    "short": "IFP",
+    "pct": 3.85,
+    "votes": 618209
+   },
+   {
+    "party": "Patriotic Alliance",
+    "short": "PA",
+    "pct": 2.06,
+    "votes": 330425
+   },
+   {
+    "party": "Freedom Front Plus",
+    "short": "FF+",
+    "pct": 1.36,
+    "votes": 219053
+   },
+   {
+    "party": "ActionSA",
+    "short": "ActionSA",
+    "pct": 1.2,
+    "votes": 192372
+   },
+   {
+    "party": "Others",
+    "short": "Others",
+    "pct": 5.46,
+    "votes": 877204
+   }
+  ],
+  "regions": {},
+  "sources": [
+   "https://en.wikipedia.org/w/index.php?title=Results_of_the_2024_South_African_general_election&action=raw",
+   "https://en.wikipedia.org/w/index.php?title=2024_South_African_general_election&action=raw",
+   "https://www.sanews.gov.za/south-africa/sun-sets-2024-elections"
+  ],
+  "notes": "National figures: the national ballot party-list votes from Wikipedia's 'National ballot' table (16,078,093 party votes; ANC 40.18%, consistent with the IEC's reported roughly 40%). Others = all parties not listed separately, including those under 1% nationally. REGIONS MISSING: no per-province breakdown of the NATIONAL ballot was obtainable. Wikipedia's provincial tables are for the regional ballot (a different ballot) and were deliberately not substituted. The IEC per-province national-ballot report (results.elections.org.za) returned HTTP 526 and was not reachable, so all nine provinces (Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern Cape, North West, Western Cape) are left out. Presidential not applicable: the president is elected by the National Assembly."
+ },
+ "presidential": null,
+ "presidential_reason": "South Africa has no direct presidential election; the National Assembly elects the president from among its members after the general election."
+}
