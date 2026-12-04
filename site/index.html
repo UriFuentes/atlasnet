@@ -232,7 +232,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rgba=(hex,a)=>{const n=parseInt(hex.slice(1),16);return `rgba(${n>>16},${n>>8&255},${n&255},${a})`};
 const mobile=()=>innerWidth<=760;
-const S={news:null,countries:[],byName:{},cities:[],day:0,on:new Set(Object.keys(CATS)),story:null,country:null,alt:2.4,small:false};
+const S={news:null,countries:[],byName:{},cities:[],day:0,on:new Set(Object.keys(CATS)),story:null,country:null,alt:2.4,small:false,flick:null};
 
 /* ---------- boot ---------- */
 const log=(t,ok)=>{$('#bootlog').innerHTML+=`<br>${ok?'<span class="ok">[ OK ]</span> ':'… '}${esc(t)}`};
@@ -292,14 +292,22 @@ function buildBase(img,strokes){MAP.img=img=img||MAP.img;const c=document.create
 function drawPolys(){S.heat=heat();if(!MAP.base)return;const x=MAP.ctx;x.clearRect(0,0,MAP.W,MAP.H);x.drawImage(MAP.base,0,0);paintPolys(x,MAP.W/4096);
  if(MAP.tex)MAP.tex.needsUpdate=true;if(DET.on)detDraw()}
 /* fills and outlines, in colour-layer pixels; k scales the line widths (the detail canvas draws the same at a finer scale) */
+/* a brief glitch flash on the just-pressed country: a few off-colour, jittered redraws of its highlight, then back to normal (see flickerCountry) */
+function flickPaint(x,f,k,strokeOnly){const fl=S.flick;if(!fl||fl.name!==f.properties.n)return false;
+ if(fl.col){x.save();x.translate(fl.dx*k,0);x.globalAlpha=fl.a;x.strokeStyle=fl.col;x.lineWidth=(2+1.2*fl.a)*k;
+  if(!strokeOnly){x.fillStyle=fl.col;x.globalAlpha=fl.a*.3;x.fill(f.path,'evenodd');x.globalAlpha=fl.a}
+  x.stroke(f.path);x.restore()}
+ return true}
+function flickerCountry(name){const seq=[['#ffffff',1,3],['#35d0e6',.4,6],['#ffffff',.9,1],['#35d0e6',.3,8],['#ffffff',1,2],[null,0,0]];let i=0;
+ const tick=()=>{const[col,a,jx]=seq[i];S.flick=i<seq.length-1?{name,col,a,dx:(Math.random()-.5)*jx}:null;drawPolys();i++;if(i<seq.length)setTimeout(tick,30+Math.random()*35)};tick()}
 function paintPolys(x,k){const H=S.heat;x.lineJoin='round';
  if(S.mode==='econ'){if(ECO)for(const f of S.countries){const n=f.properties.n,e=ECO.countries[n],v=e?IND[S.ind].g(e):null,c=indColor(S.ind,v);
    each(x,f,()=>{if(c){x.fillStyle=rgba(c,.62);x.fill(f.path,'evenodd');x.strokeStyle=rgba(c,.95);x.lineWidth=1.2*k;x.stroke(f.path)}
-    if(n===S.country){x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
+    if(n===S.country&&!flickPaint(x,f,k,true)){x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
   drawEl(x,k);return}
  for(const f of S.countries){const n=f.properties.n,h=H[n];if(!h&&n!==S.country)continue;const i=h?h.n/S.max:0;
   each(x,f,()=>{if(h){x.fillStyle=rgba(CATS[h.cat].c,.16+.36*i);x.fill(f.path,'evenodd');x.strokeStyle=rgba(CATS[h.cat].c,.6+.4*i);x.lineWidth=1.6*k;x.stroke(f.path)}
-   if(n===S.country){x.fillStyle='rgba(255,255,255,.1)';x.fill(f.path,'evenodd');x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
+   if(n===S.country&&!flickPaint(x,f,k,false)){x.fillStyle='rgba(255,255,255,.1)';x.fill(f.path,'evenodd');x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
  drawEl(x,k)}
 /* zoomed in, the colour layer's 4096 px (about 10 km a pixel) turns outlines into a blur: a second canvas repaints just the
    area around the view at about one screen pixel per pixel, with ground-square pixels (longitude scaled by cos(latitude)).
@@ -570,7 +578,7 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  if(d.notes)h+=`<div class="soon" style="margin-top:12px">${esc(d.notes)}</div>`;
  if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
  return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
-function openCountry(name,go){const f=S.byName[name];if(!f)return;const same=S.country===name;if(!same&&S.el&&S.el.country!==name)stopEl();S.country=name;S.story=null;if(!same)blip(660,.07);
+function openCountry(name,go){const f=S.byName[name];if(!f)return;const same=S.country===name;if(!same&&S.el&&S.el.country!==name)stopEl();S.country=name;S.story=null;if(!same)blip(660,.07);if(go)flickerCountry(name);
  const [lng,lat]=f.properties.c,h=S.heat&&S.heat[name],c=h?CATS[h.cat].c:'#ffffff';
  if(!same){const el=document.createElement('div');el.className='tag';el.style.setProperty('--c',c);
   const a=document.createElement('span');a.className='c';a.textContent=fmtLL(lat,lng);const b=document.createElement('span');b.className='n';b.textContent=name.toUpperCase();el.append(a,b);
