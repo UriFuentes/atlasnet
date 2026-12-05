@@ -1,0 +1,106 @@
+{
+ "ruch": {
+  "url_used": "https://en.wikipedia.org/wiki/2001_Sino-Russian_Treaty_of_Friendship",
+  "loaded": true,
+  "members": {
+   "ok": true,
+   "missing": [],
+   "extra": [],
+   "status_diff": []
+  },
+  "dates": [
+   {"row": "founded 2001-07-16", "page_says": "Signed 16 July 2001 in Moscow by Jiang Zemin and Vladimir Putin", "verdict": "same", "url": "https://en.wikipedia.org/wiki/2001_Sino-Russian_Treaty_of_Friendship", "quote": "signed by Chinese leader Jiang Zemin and Russian President Vladimir Putin on 16 July 2001"},
+   {"row": "Russia|member|2002|None", "page_says": "Came into force 28 February 2002 (row has year only)", "verdict": "same", "url": "https://en.wikipedia.org/wiki/2001_Sino-Russian_Treaty_of_Friendship", "quote": "came into force on 28 February 2002"},
+   {"row": "China|member|2002|None", "page_says": "Came into force 28 February 2002 (row has year only)", "verdict": "same", "url": "https://en.wikipedia.org/wiki/2001_Sino-Russian_Treaty_of_Friendship", "quote": "came into force on 28 February 2002"}
+  ],
+  "psc": "only for au: not applicable",
+  "notes": "Page names only China and Russia as parties. Rows carry year-only dates for entry into force; page gives the full date."
+ },
+ "runk": {
+  "url_used": "none loaded",
+  "loaded": false,
+  "members": {
+   "ok": false,
+   "missing": [],
+   "extra": [],
+   "status_diff": []
+  },
+  "dates": [
+   {"row": "founded 2024-06-19", "page_says": "not checked", "verdict": "not on page", "url": "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf", "quote": ""},
+   {"row": "Russia|member|2024-12-04|None", "page_says": "not checked", "verdict": "not on page", "url": "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf", "quote": ""}
+  ],
+  "psc": "only for au: not applicable",
+  "notes": "Moscow Times PDF URL returned HTTP 410 Gone. Wikipedia URL attempts (2 forms of the page title) returned HTTP 404. Kremlin, Reuters and AP URLs were not known to me and were not tried. Group not verified; needs a working source URL."
+ },
+ "eu427": {
+  "url_used": "https://en.wikipedia.org/wiki/Member_states_of_the_European_Union",
+  "loaded": true,
+  "members": {
+   "ok": true,
+   "missing": [],
+   "extra": [],
+   "status_diff": []
+  },
+  "dates": [
+   {"row": "founded 2009-12-01", "page_says": "Article 42(7) TEU effective date not on page", "verdict": "not on page", "url": "https://en.wikipedia.org/wiki/Member_states_of_the_European_Union", "quote": ""},
+   {"row": "Croatia|member|2013-07-01|None", "page_says": "Membership table gives 1 July 2013", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Member_states_of_the_European_Union", "quote": "1 July 2013 (quote is from the reader's summary, not verbatim; recheck)"},
+   {"row": "United Kingdom|member|2009-12-01|2020-01-31", "page_says": "UK ceased to be an EU member on 31 January 2020", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Member_states_of_the_European_Union", "quote": "ceased to be an EU member state on 31 January 2020"}
+  ],
+  "psc": "only for au: not applicable",
+  "notes": "27 current members on the page match our 27 open rows exactly. Founded date is the Lisbon Treaty entry-into-force date; the page does not state it. The page was read only up to character 100000 of 161771."
+ },
+ "rio": {
+  "url_used": "https://www.oas.org/juridico/english/sigs/b-29.html",
+  "loaded": true,
+  "members": {
+   "ok": false,
+   "missing": [
+    {"n": "Cuba", "url": "https://www.oas.org/juridico/english/sigs/b-29.html", "quote": "Cuba: signed 09/02/47; ratified 12/04/48; deposited 12/09/48"}
+   ],
+   "extra": [],
+   "status_diff": []
+  },
+  "dates": [
+   {"row": "founded 1947-09-02", "page_says": "DATE: 09/02/47 (adoption date)", "verdict": "same", "url": "https://www.oas.org/juridico/english/sigs/b-29.html", "quote": "DATE: 09/02/47"},
+   {"row": "Mexico|member|1948|2004-09-06", "page_says": "Ceases to be in force for Mexico as of 09/06/04", "verdict": "same", "url": "https://www.oas.org/juridico/english/sigs/b-29.html", "quote": "ceases to be in force with respect to Mexico as of 09/06/04"},
+   {"row": "Venezuela|member|1948|2015-05-14", "page_says": "Denunciation received May 14, 2013; ratification redeposited 2019", "verdict": "differs", "url": "https://www.oas.org/juridico/english/sigs/b-29.html", "quote": "delivered the instrument of denunciation of the Inter-American Treaty of Reciprocal Assistance"},
+   {"row": "Ecuador|member|1950|2016-02-19", "page_says": "Denunciation received 19 Feb 2014; no cessation date given", "verdict": "differs", "url": "https://www.oas.org/juridico/english/sigs/b-29.html", "quote": "by which said country delivered the instrument of denunciation"}
+  ],
+  "psc": "only for au: not applicable",
+  "notes": "Page lists Cuba as signatory and ratifying state; our rows omit Cuba. Ecuador end date (2016) and Venezuela end date (2015) differ from the page's denunciation dates (2014 and 2013). Venezuela also shows 2019 re-ratification, which our row does not reflect. Bolivia (cessation 17 Oct 2014) and Nicaragua (cessation 6 Sep 2014) match the page. Uruguay's 2019 denunciation was withdrawn in 2020; our open row is consistent. Discrepancies counted: 3."
+ },
+ "gccps": {
+  "url_used": "https://en.wikipedia.org/wiki/Peninsula_Shield_Force",
+  "loaded": true,
+  "members": {
+   "ok": true,
+   "missing": [],
+   "extra": [],
+   "status_diff": []
+  },
+  "dates": [
+   {"row": "founded 1984", "page_says": "1984: GCC decided to create a joint military force", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Peninsula_Shield_Force", "quote": "In 1984, the Gulf Cooperation Council (GCC) decided to create a joint military force"},
+   {"row": "Bahrain|member|1984|None", "page_says": "1984 (year only; decision year)", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Peninsula_Shield_Force", "quote": "In 1984, the Gulf Cooperation Council (GCC) decided to create a joint military force"},
+   {"row": "Qatar|member|1984|None", "page_says": "1984 (year only; decision year)", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Peninsula_Shield_Force", "quote": "In 1984, the Gulf Cooperation Council (GCC) decided to create a joint military force"}
+  ],
+  "psc": "only for au: not applicable",
+  "notes": "Six members on the page (Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, UAE) match our rows exactly. The page gives a decision year, not a full formation date."
+ },
+ "au": {
+  "url_used": "https://en.wikipedia.org/wiki/Member_states_of_the_African_Union (members); https://en.wikipedia.org/wiki/African_Union (founding date, suspensions, PSC)",
+  "loaded": true,
+  "members": {
+   "ok": true,
+   "missing": [],
+   "extra": [],
+   "status_diff": []
+  },
+  "dates": [
+   {"row": "founded 2002-07-09", "page_says": "Launched on 9 July 2002 in Durban", "verdict": "same", "url": "https://en.wikipedia.org/wiki/African_Union", "quote": "The bloc was launched on 9 July 2002 in Durban, South Africa."},
+   {"row": "Morocco|member|2017-01-31|None", "page_says": "Joined 31 January 2017", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Member_states_of_the_African_Union", "quote": "having joined on 31 January 2017"},
+   {"row": "Burkina Faso|suspended|2022-01-31|None", "page_says": "Suspended again January 2022 (day not given)", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Member_states_of_the_African_Union", "quote": "suspended again January 2022"}
+  ],
+  "psc": "not on page: the page says the PSC has fifteen members but does not name them; our psc list has 12 names and cannot be confirmed from this source",
+  "notes": "Member list (55) matches our open member rows. Name difference only: page says Sahrawi Arab Democratic Republic, our row says Western Sahara. Suspended states on the page match our open suspended rows (Burkina Faso, Guinea-Bissau, Madagascar, Mali, Niger, Sudan). Mauritania 2008 suspension end date is not on the page. Gabon and Guinea reinstatements are not listed as suspensions on the page, which is consistent. Page is 289k characters; only the first 100k were read for the infobox and PSC section, and the member list page was read in full."
+ }
+}

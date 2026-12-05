@@ -1,0 +1,156 @@
+{
+  "groups": {
+    "usbi": {
+      "founded": "1951",
+      "hq": null,
+      "purpose": "A set of separate bilateral US defence treaties and one trilateral pact (ANZUS) that commit each party to act against an armed attack on the other parties' territory or forces in the Asia-Pacific region.",
+      "purposeSrc": "https://history.state.gov/milestones/1945-1952/anzus",
+      "statusDefs": {
+        "suspended": {"text": "For ANZUS: the United States formally suspended its treaty obligations to New Zealand on 17 September 1986; the treaty has not been formally abrogated.", "src": "https://history.state.gov/milestones/1945-1952/anzus"}
+      },
+      "members": [
+        {"n": "United States", "status": "member", "from": "1951", "to": null, "note": "Party to the ANZUS (1951), Philippines (1951), South Korea (1953), Japan (1960) and, per the job, Thailand arrangements.", "src": "https://history.state.gov/milestones/1945-1952/anzus"},
+        {"n": "Australia", "status": "member", "from": "1951", "to": null, "note": "ANZUS party; the treaty was concluded in mid-1951 and entered into force in 1952.", "src": "https://history.state.gov/milestones/1945-1952/anzus"},
+        {"n": "New Zealand", "status": "member", "from": "1952", "to": "1986-09-17", "note": "ANZUS entered into force 1952. The US suspended its obligations to New Zealand on 17 Sept 1986; New Zealand remains a party on paper.", "src": "https://history.state.gov/milestones/1945-1952/anzus"},
+        {"n": "New Zealand", "status": "suspended", "from": "1986-09-17", "to": null, "note": "US suspended ANZUS obligations toward New Zealand; the treaty has not been formally abrogated.", "src": "https://history.state.gov/milestones/1945-1952/anzus"},
+        {"n": "Philippines", "status": "member", "from": "1951-08-30", "to": null, "note": "US-Philippines Mutual Defense Treaty, signed 30 Aug 1951 in Washington (search-result date, page not opened; state.gov lists year in force 1951).", "src": "https://history.state.gov/milestones/1945-1952/anzus"},
+        {"n": "Japan", "status": "member", "from": "1960", "to": null, "note": "Treaty of Mutual Cooperation and Security (1960) replaced the 1951 US-Japan Security Treaty. Exact day not sourced.", "src": "https://2009-2017.state.gov/s/l/treaty/collectivedefense/index.htm"},
+        {"n": "South Korea", "status": "member", "from": "1953-10-01", "to": null, "note": "Mutual Defense Treaty signed 1 Oct 1953 (per search result, page not opened; state.gov timeline gives year in force 1953).", "src": "https://history.state.gov/milestones/1953-1960/manila-pact"},
+        {"n": "Thailand", "status": "member", "from": "1954", "to": null, "note": "Party to the Southeast Asia Collective Defense (Manila Pact) treaty, 1954. The 1962 Thanom-Rusk communique is NOT verified in any source read. The end of SEATO (dissolution) is NOT sourced here; status needs review.", "src": "https://history.state.gov/milestones/1953-1960/manila-pact"}
+      ],
+      "psc": [],
+      "treaties": [
+        {"name": "ANZUS Treaty", "signed": "1951 (mid-1951)", "partners": ["Australia", "New Zealand"], "src": "https://history.state.gov/milestones/1945-1952/anzus"},
+        {"name": "US-Philippines Mutual Defense Treaty", "signed": "1951-08-30", "partners": ["Philippines"], "src": "https://history.state.gov/milestones/1945-1952/anzus"},
+        {"name": "US-South Korea Mutual Defense Treaty", "signed": "1953-10-01", "partners": ["South Korea"], "src": "https://history.state.gov/milestones/1953-1960/manila-pact"},
+        {"name": "Treaty of Mutual Cooperation and Security (US-Japan)", "signed": "1960", "partners": ["Japan"], "src": "https://2009-2017.state.gov/s/l/treaty/collectivedefense/index.htm"},
+        {"name": "Southeast Asia Collective Defense Treaty (Manila Pact)", "signed": "1954-09-08", "partners": ["Thailand", "Philippines", "Australia", "New Zealand"], "src": "https://history.state.gov/milestones/1953-1960/manila-pact"}
+      ],
+      "sources": [
+        "https://history.state.gov/milestones/1945-1952/anzus",
+        "https://history.state.gov/milestones/1953-1960/manila-pact",
+        "https://2009-2017.state.gov/s/l/treaty/collectivedefense/index.htm"
+      ],
+      "gaps": "Current members: 6 full members (United States, Japan, South Korea, Philippines, Australia, Thailand), not counting New Zealand (suspended). The state.gov collective-defence page timed out with 403 for the fetcher; the 1951 US-Japan Security Treaty and the 1962 Thanom-Rusk communique were not sourced. Exact days for Japan 1960 and the Korea/Philippines dates come from search snippets, not opened pages. The status of the Manila Pact after SEATO dissolution is not sourced."
+    },
+    "ruch": {
+      "founded": "2001-07-16",
+      "hq": null,
+      "purpose": "A treaty of good-neighbourliness and friendly cooperation between Russia and China that sets out principles for relations and cooperation, with automatic five-year extensions.",
+      "purposeSrc": "https://www.pbs.org/newshour/world/russia-china-declare-friendship-treaty-extension-hail-ties",
+      "predecessor": "Shanghai Five (1996-2001)",
+      "predecessorSrc": "https://en.wikipedia.org/wiki/2001_Sino-Russian_Treaty_of_Friendship",
+      "statusDefs": {},
+      "members": [
+        {"n": "Russia", "status": "member", "from": "2002", "to": null, "note": "Entry into force early 2002; one Wikipedia citation gives 28 Feb 2002, not confirmed against a primary source.", "src": "https://en.wikipedia.org/wiki/2001_Sino-Russian_Treaty_of_Friendship"},
+        {"n": "China", "status": "member", "from": "2002", "to": null, "note": "Entry into force early 2002; one Wikipedia citation gives 28 Feb 2002, not confirmed against a primary source.", "src": "https://en.wikipedia.org/wiki/2001_Sino-Russian_Treaty_of_Friendship"}
+      ],
+      "psc": [],
+      "treaties": [
+        {"name": "Treaty of Good-Neighbourliness and Friendly Cooperation", "signed": "2001-07-16", "partners": ["Russia", "China"], "note": "Signed in Moscow by Jiang Zemin and Vladimir Putin. Ratified by the NPC Standing Committee 27 Oct 2001. Automatically extended in 2021 for five years from Feb 2022 (announced 28 June 2021); next expiry around Feb 2027.", "src": "https://www.pbs.org/newshour/world/russia-china-declare-friendship-treaty-extension-hail-ties"}
+      ],
+      "sources": [
+        "https://www.pbs.org/newshour/world/russia-china-declare-friendship-treaty-extension-hail-ties",
+        "https://en.wikipedia.org/wiki/2001_Sino-Russian_Treaty_of_Friendship",
+        "https://www.mfa.gov.cn/eng/zy/jj/2020zt/kjgzbdfyyq/202406/t20240606_11380048.html"
+      ],
+      "gaps": "Current members: 2. The Kremlin and fmprc.gov.cn pages failed (timeout/404), so the signing date and 2021 extension rest on search results and the PBS page, not the primary texts. The Wikipedia page was not opened directly; the entry-into-force date is from a search summary. A reference to a May 2026 extension was found only on Wikipedia and is unverified, so it is not included. Shanghai Five predecessor dates are from the Wikipedia link only."
+    },
+    "runk": {
+      "founded": "2024-06-19",
+      "hq": null,
+      "purpose": "A comprehensive strategic partnership treaty between Russia and North Korea that includes a commitment to provide military and other assistance if either party faces armed aggression, under Article 51 of the UN Charter.",
+      "purposeSrc": "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf",
+      "predecessor": "Bilateral friendship treaty of 9 February 2000, which became invalid on the date the 2024 ratification instruments were exchanged.",
+      "predecessorSrc": "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf",
+      "statusDefs": {},
+      "members": [
+        {"n": "Russia", "status": "member", "from": "2024-12-04", "to": null, "note": "Treaty in force 4 Dec 2024 after ratification documents exchanged in Moscow (KCNA).", "src": "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf"},
+        {"n": "North Korea", "status": "member", "from": "2024-12-04", "to": null, "note": "Treaty in force 4 Dec 2024 after ratification documents exchanged in Moscow (KCNA).", "src": "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf"}
+      ],
+      "psc": [],
+      "treaties": [
+        {"name": "Comprehensive Strategic Partnership Treaty", "signed": "2024-06-19", "partners": ["Russia", "North Korea"], "note": "Signed in Pyongyang 19 June 2024; entered into force 4 Dec 2024 (ratification exchange).", "src": "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf"}
+      ],
+      "sources": [
+        "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf",
+        "https://www.newsonair.gov.in/north-korea-russia-treaty-comes-into-force-kcna"
+      ],
+      "gaps": "Current members: 2. The Kremlin page failed (404) and the Wikipedia page was not reachable, so the dates come from a news-agency report and a search summary of KCNA reporting. The Moscow Times search results with 2026 URLs were duplicates or misdated and were not used."
+    },
+    "csto": {
+      "founded": "1992-05-15",
+      "hq": null,
+      "purpose": "A collective security treaty under which members consult on and respond to threats, including military assistance in the event of aggression against a member.",
+      "purposeSrc": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization",
+      "statusDefs": {
+        "suspended": {"text": "Armenia's participation is frozen: it has stopped taking part in the treaty while remaining listed as a party, and has said it will withdraw at a later date.", "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"}
+      },
+      "members": [
+        {"n": "Armenia", "status": "member", "from": "1992-05-15", "to": "2024-02-23", "note": "Signed the treaty 15 May 1992. Frozen participation 23 Feb 2024 (Pashinyan).", "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"},
+        {"n": "Armenia", "status": "suspended", "from": "2024-02-23", "to": null, "note": "Participation frozen 23 Feb 2024; Armenia announced 12 June 2024 it would withdraw at an unspecified later date. The source also mentions voting rights suspended 11 Nov 2026, which is not independently verified.", "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"},
+        {"n": "Kazakhstan", "status": "member", "from": "1992-05-15", "to": null, "note": null, "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"},
+        {"n": "Kyrgyzstan", "status": "member", "from": "1992-05-15", "to": null, "note": "Signature date from article text; ratification date not given.", "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"},
+        {"n": "Russia", "status": "member", "from": "1992-05-15", "to": null, "note": "Signature date from article text; ratification date not given.", "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"},
+        {"n": "Tajikistan", "status": "member", "from": "1992-05-15", "to": null, "note": "Signature date from article text; ratification date not given.", "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"},
+        {"n": "Uzbekistan", "status": "member", "from": "1992-05-15", "to": "1999-04-02", "note": "Did not join the 1999 renewal of the treaty.", "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"},
+        {"n": "Uzbekistan", "status": "member", "from": "2006-08-16", "to": "2012-12-19", "note": "Rejoined as a full member 2006 (ratification 16 Aug 2006 per table; ratified 28 Mar 2008 per article). Notified suspension 28 June 2012; CSTO suspended it 19 Dec 2012 (table date).", "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"},
+        {"n": "Azerbaijan", "status": "member", "from": "1993-09-24", "to": "1999-04-02", "note": "Acceded 1993 (ratification 24 Sept 1993 per table). Did not agree to the 1999 renewal.", "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"},
+        {"n": "Georgia", "status": "member", "from": "1993-09-09", "to": "1999-04-02", "note": "Acceded 1993 (ratification 9 Sept 1993 per table). Did not agree to the 1999 renewal; exact exit date not separately given.", "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"},
+        {"n": "Belarus", "status": "member", "from": "1993-12-31", "to": null, "note": "Ratification 31 Dec 1993 per table.", "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"}
+      ],
+      "psc": [],
+      "treaties": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+      ],
+      "gaps": "Current active members: 5 (Belarus, Kazakhstan, Kyrgyzstan, Russia, Tajikistan), plus Armenia in suspended/frozen status. Official CSTO sites (odkb-csto.org) were not reachable. Only Wikipedia was read, which cites the primary texts; the 1992 signing dates for Kyrgyzstan, Russia and Tajikistan come from article text and ratification dates are unsourced. The exact Georgia exit date and the Uzbekistan 2006 date discrepancy (join vs ratification) are not resolved. Armenia's 11 Nov 2026 voting-rights suspension figure is unverified."
+    },
+    "sco": {
+      "founded": "2001-06-15",
+      "hq": null,
+      "purpose": "A regional intergovernmental organisation covering security, counter-terrorism, economic and cultural cooperation among its members, with observer and dialogue partner tiers.",
+      "purposeSrc": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation",
+      "predecessor": "Shanghai Five (1996-2001)",
+      "predecessorSrc": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation",
+      "statusDefs": {
+        "observer": {"text": "A non-member tier granted by the SCO to states that take part in its meetings without full membership.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        "partner": {"text": "The SCO 'dialogue partner' tier granted to states for regular dialogue and cooperation with the organisation.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"}
+      },
+      "members": [
+        {"n": "China", "status": "member", "from": "2001-06-15", "to": null, "note": null, "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Kazakhstan", "status": "member", "from": "2001-06-15", "to": null, "note": null, "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Kyrgyzstan", "status": "member", "from": "2001-06-15", "to": null, "note": null, "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Russia", "status": "member", "from": "2001-06-15", "to": null, "note": null, "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Tajikistan", "status": "member", "from": "2001-06-15", "to": null, "note": null, "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Uzbekistan", "status": "member", "from": "2001-06-15", "to": null, "note": null, "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "India", "status": "observer", "from": "2005-07-05", "to": "2017-06-09", "note": "Observer from 5 July 2005 per Wikipedia 'Former observers'.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "India", "status": "member", "from": "2017-06-09", "to": null, "note": "Accession began 10 June 2015; full member 9 June 2017.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Pakistan", "status": "member", "from": "2017-06-09", "to": null, "note": "Full member June 2017 per article text. Observer start date not given in the source read; gap.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Iran", "status": "member", "from": "2023-07-04", "to": null, "note": "Accession started 17 Sept 2021; full member 4 July 2023. The observer date of 2005 in the job is attributed to India in the source, not Iran; Iran's observer dates are not sourced.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Belarus", "status": "observer", "from": "2015", "to": "2024-07-04", "note": "Observer 2015 per 'Former observers'.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Belarus", "status": "member", "from": "2024-07-04", "to": null, "note": "Accession started 16 Sept 2022; full member July 2024.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Mongolia", "status": "observer", "from": "2004", "to": null, "note": "Observer status granted 2004 per 'Current and former observer states'.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Afghanistan", "status": "observer", "from": "2012-06-07", "to": null, "note": "Observer granted 7 June 2012; listed as inactive since 2021. Whether the status is still current is not clear from the source.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Sri Lanka", "status": "partner", "from": "2010-05-06", "to": null, "note": "Dialogue partner granted 6 May 2010 (approved 15/16 June 2009).", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Turkey", "status": "partner", "from": "2013-04-26", "to": null, "note": "Dialogue partner granted 26 April 2013 (approved 7 June 2012).", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Cambodia", "status": "partner", "from": "2015-09-24", "to": null, "note": "Dialogue partner granted 24 Sept 2015 (approved 10 July 2015).", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Azerbaijan", "status": "partner", "from": "2016-03-14", "to": null, "note": "Dialogue partner 14 March 2016.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Nepal", "status": "partner", "from": "2016-03-22", "to": null, "note": "Dialogue partner 22 March 2016.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Armenia", "status": "partner", "from": "2016-04-16", "to": null, "note": "Dialogue partner 16 April 2016.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Egypt", "status": "partner", "from": "2022-09-14", "to": null, "note": "Dialogue partner granted 14 Sept 2022 (approved 16 Sept 2021).", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Qatar", "status": "partner", "from": "2023-05-05", "to": null, "note": "Dialogue partner granted 5 May 2023 (approved 16 Sept 2022).", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Saudi Arabia", "status": "partner", "from": "2023-05-05", "to": null, "note": "Dialogue partner granted 5 May 2023 (approved 16 Sept 2022).", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Kuwait", "status": "partner", "from": "2023-05-05", "to": null, "note": "Dialogue partner granted 5 May 2023 (approved 16 Sept 2022).", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Laos", "status": "partner", "from": "2026-07-10", "to": null, "note": "Approved 1 Sept 2025; granted 10 July 2026 per Wikipedia table.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"},
+        {"n": "Belarus", "status": "partner", "from": "2010-04-28", "to": "2015", "note": "Former dialogue partner; table lists 28 April 2010. End date not stated; 2015 is when Belarus became an observer. Treat end as unverified.", "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"}
+      ],
+      "psc": [],
+      "treaties": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+      ],
+      "gaps": "Current members: 10 (China, Kazakhstan, Kyrgyzstan, Russia, Tajikistan, Uzbekistan, India, Pakistan, Iran, Belarus). The official SCO site (eng.sectsco.org) timed out and was not read; all figures come from Wikipedia. Not sourced: Pakistan observer dates; Iran observer dates (the 2005 date is India's); dialogue partner grant dates for Maldives, Myanmar, UAE and Bahrain (the source gives only 15 July 2023, unclear whether approval or grant), so they are left out; Belarus partner end date. Current dialogue partners named: Sri Lanka, Turkey, Cambodia, Azerbaijan, Nepal, Armenia, Egypt, Qatar, Saudi Arabia, Kuwait, Laos. Headquarters (Beijing) not sourced in this pass."
+    }
+  }
+}

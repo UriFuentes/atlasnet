@@ -1,0 +1,749 @@
+{
+ "groups": {
+  "usbi": {
+   "founded": "1951",
+   "hq": null,
+   "purpose": "A set of separate bilateral US defence treaties and one trilateral pact (ANZUS) that commit each party to act against an armed attack on the other parties' territory or forces in the Asia-Pacific region.",
+   "purposeSrc": "https://history.state.gov/milestones/1945-1952/anzus",
+   "statusDefs": {
+    "suspended": {
+     "text": "For ANZUS: the United States formally suspended its treaty obligations to New Zealand on 17 September 1986; the treaty has not been formally abrogated.",
+     "src": "https://history.state.gov/milestones/1945-1952/anzus"
+    }
+   },
+   "members": [
+    {
+     "n": "United States",
+     "status": "member",
+     "from": "1951-09-01",
+     "to": null,
+     "note": "Party to ANZUS (signed 1 Sep 1951) and the bilateral treaties with the Philippines, South Korea, Japan and (Manila Pact) Thailand.",
+     "src": "https://en.wikipedia.org/wiki/ANZUS"
+    },
+    {
+     "n": "Australia",
+     "status": "member",
+     "from": "1951-09-01",
+     "to": null,
+     "note": "ANZUS signed 1 September 1951; in force 29 April 1952.",
+     "src": "https://en.wikipedia.org/wiki/ANZUS"
+    },
+    {
+     "n": "New Zealand",
+     "status": "member",
+     "from": "1951-09-01",
+     "to": "1986",
+     "note": "ANZUS signed 1 September 1951; in force 29 April 1952.",
+     "src": "https://en.wikipedia.org/wiki/ANZUS"
+    },
+    {
+     "n": "New Zealand",
+     "status": "suspended",
+     "from": "1986",
+     "to": null,
+     "note": "The US suspended its ANZUS security obligations to New Zealand in 1986; the day is not on the source page.",
+     "src": "https://en.wikipedia.org/wiki/ANZUS"
+    },
+    {
+     "n": "Philippines",
+     "status": "member",
+     "from": "1951-08-30",
+     "to": null,
+     "note": "Mutual Defense Treaty dated Washington, 30 August 1951; in force 27 August 1952.",
+     "src": "https://avalon.law.yale.edu/20th_century/phil001.asp"
+    },
+    {
+     "n": "Japan",
+     "status": "member",
+     "from": "1960-01-19",
+     "to": null,
+     "note": "Treaty of Mutual Cooperation and Security signed 19 January 1960; instruments exchanged 23 June 1960. Replaced the 1951 Security Treaty.",
+     "src": "https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security"
+    },
+    {
+     "n": "South Korea",
+     "status": "member",
+     "from": "1953-10-01",
+     "to": null,
+     "note": "Mutual Defense Treaty dated 1 October 1953; in force 17 November 1954.",
+     "src": "https://avalon.law.yale.edu/20th_century/kor001.asp"
+    },
+    {
+     "n": "Thailand",
+     "status": "member",
+     "from": "1954-09-08",
+     "to": null,
+     "note": "Manila Pact signed 8 September 1954. Its continued force for the US and Thailand after SEATO dissolved (30 June 1977) and the 1962 Thanom-Rusk communique are not sourced.",
+     "src": "https://en.wikipedia.org/wiki/Southeast_Asia_Collective_Defense_Treaty"
+    }
+   ],
+   "psc": [],
+   "treaties": [
+    {
+     "name": "ANZUS Treaty",
+     "signed": "1951-09-01",
+     "partners": [
+      "Australia",
+      "New Zealand"
+     ],
+     "src": "https://en.wikipedia.org/wiki/ANZUS"
+    },
+    {
+     "name": "US-Philippines Mutual Defense Treaty",
+     "signed": "1951-08-30",
+     "partners": [
+      "Philippines"
+     ],
+     "src": "https://avalon.law.yale.edu/20th_century/phil001.asp"
+    },
+    {
+     "name": "US-South Korea Mutual Defense Treaty",
+     "signed": "1953-10-01",
+     "partners": [
+      "South Korea"
+     ],
+     "src": "https://avalon.law.yale.edu/20th_century/kor001.asp"
+    },
+    {
+     "name": "Treaty of Mutual Cooperation and Security (US-Japan)",
+     "signed": "1960-01-19",
+     "partners": [
+      "Japan"
+     ],
+     "src": "https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security"
+    },
+    {
+     "name": "Southeast Asia Collective Defense Treaty (Manila Pact)",
+     "signed": "1954-09-08",
+     "partners": [
+      "Thailand",
+      "Philippines",
+      "Australia",
+      "New Zealand"
+     ],
+     "src": "https://en.wikipedia.org/wiki/Southeast_Asia_Collective_Defense_Treaty"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/ANZUS",
+    "https://avalon.law.yale.edu/20th_century/phil001.asp",
+    "https://avalon.law.yale.edu/20th_century/kor001.asp",
+    "https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security",
+    "https://en.wikipedia.org/wiki/Southeast_Asia_Collective_Defense_Treaty"
+   ],
+   "gaps": "Sources re-checked 2026-12-05 (spot-check). Dates are signing dates. Not sourced: that the Manila Pact stayed in force for the US and Thailand after SEATO dissolved on 30 June 1977, and the 1962 Thanom-Rusk communique; the Thailand row rests on the 1954 signing. The day of the 1986 US suspension of obligations to New Zealand is not on the page, so the year is used. The 1951 US-Japan Security Treaty (8 Sep 1951) is the predecessor of the 1960 treaty and is not counted.",
+   "predecessor": "US-Japan Security Treaty of 8 September 1951 (replaced in 1960)",
+   "predecessorSrc": "https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security"
+  },
+  "au": {
+   "founded": "2002-07-09",
+   "hq": null,
+   "purpose": "Continental body whose Constitutive Act sets out objectives including peace and security, democratic governance and non-interference, and provides for suspension of member states after unconstitutional changes of government.",
+   "purposeSrc": "https://en.wikipedia.org/wiki/African_Union",
+   "predecessor": "Organisation of African Unity (before 2002)",
+   "predecessorSrc": "https://en.wikipedia.org/wiki/African_Union",
+   "statusDefs": {
+    "suspended": {
+     "text": "A member that remains on the AU list but is barred from taking part in AU activities, usually after an unconstitutional change of government.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    }
+   },
+   "members": [
+    {
+     "n": "Algeria",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Angola",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Benin",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Botswana",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Burkina Faso",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": "2022-01-31",
+     "note": "Suspended after the January 2022 coup.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Burkina Faso",
+     "status": "suspended",
+     "from": "2022-01-31",
+     "to": null,
+     "note": "Still suspended per Wikipedia (African Union page, member list).",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Burundi",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Cabo Verde",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Cameroon",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Central African Republic",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": "2013-03",
+     "note": "Suspended March 2013 per Wikipedia's suspensions table (day not sourced).",
+     "src": "https://en.wikipedia.org/wiki/Member_states_of_the_African_Union"
+    },
+    {
+     "n": "Central African Republic",
+     "status": "suspended",
+     "from": "2013-03",
+     "to": "2016-04",
+     "note": "Lifted April 2016 per the same table (day not sourced).",
+     "src": "https://en.wikipedia.org/wiki/Member_states_of_the_African_Union"
+    },
+    {
+     "n": "Central African Republic",
+     "status": "member",
+     "from": "2016-04",
+     "to": null,
+     "note": "Readmitted April 2016.",
+     "src": "https://en.wikipedia.org/wiki/Member_states_of_the_African_Union"
+    },
+    {
+     "n": "Chad",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Comoros",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Congo",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Côte d'Ivoire",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": "Earlier AU suspension (2004-2007) not sourced here (gap).",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "DR Congo",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Djibouti",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Egypt",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": "Earlier AU suspension (2013-2014) not sourced here (gap).",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Equatorial Guinea",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Eritrea",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Eswatini",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Ethiopia",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Gabon",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": "2023-08-31",
+     "note": "Suspended after the August 2023 coup.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Gabon",
+     "status": "suspended",
+     "from": "2023-08-31",
+     "to": "2025-04-30",
+     "note": "Readmission decided April 2025; Wikipedia's suspension table gives 30 April 2025 as the end.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Gabon",
+     "status": "member",
+     "from": "2025-04-30",
+     "to": null,
+     "note": "Readmitted (decided April 2025).",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Gambia",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Ghana",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Guinea",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": "2021-09-10",
+     "note": "Suspended after the September 2021 coup; the readmission month is January 2026, day not sourced.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Guinea",
+     "status": "suspended",
+     "from": "2021-09-10",
+     "to": "2026-01",
+     "note": "Readmitted January 2026 per Wikipedia; day not sourced.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Guinea",
+     "status": "member",
+     "from": "2026-01",
+     "to": null,
+     "note": "Readmitted January 2026.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Guinea-Bissau",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": "2025-11-29",
+     "note": "Suspended after the 2025 coup. Wikipedia's member list gives 29 November 2025; the suspensions summary gives no date.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Guinea-Bissau",
+     "status": "suspended",
+     "from": "2025-11-29",
+     "to": null,
+     "note": "Still suspended per Wikipedia.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Kenya",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Lesotho",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Liberia",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Libya",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": "Earlier AU suspension (2011) not sourced here (gap).",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Madagascar",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": "2025",
+     "note": "Suspended after the 2025 coup; day not sourced.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Madagascar",
+     "status": "suspended",
+     "from": "2025",
+     "to": null,
+     "note": "Still suspended per Wikipedia.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Malawi",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Mali",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": "2020-08-19",
+     "note": "First suspension (coup, 19 August 2020).",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Mali",
+     "status": "suspended",
+     "from": "2020-08-19",
+     "to": "2020-10-09",
+     "note": "Lifted 9 October 2020 per Wikipedia.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Mali",
+     "status": "member",
+     "from": "2020-10-09",
+     "to": "2021-06-01",
+     "note": "Readmitted 9 October 2020.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Mali",
+     "status": "suspended",
+     "from": "2021-06-01",
+     "to": null,
+     "note": "Second suspension (coup, 1 June 2021), still in effect per Wikipedia.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Mauritania",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": "2005-08-03",
+     "note": "Suspended after the 3 August 2005 coup; lifting year 2007 (restored after the 2007 elections, day not sourced).",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Mauritania",
+     "status": "suspended",
+     "from": "2005-08-03",
+     "to": "2007",
+     "note": "Lifted after the 2007 elections per Wikipedia.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Mauritania",
+     "status": "member",
+     "from": "2007",
+     "to": "2008-08-06",
+     "note": "Restored after 2007 elections.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Mauritania",
+     "status": "suspended",
+     "from": "2008-08-06",
+     "to": "2009",
+     "note": "Second suspension (6 August 2008), lifted 2009 per Wikipedia; day not sourced.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Mauritania",
+     "status": "member",
+     "from": "2009",
+     "to": null,
+     "note": "Restored 2009.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Mauritius",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Morocco",
+     "status": "member",
+     "from": "2017-01-31",
+     "to": null,
+     "note": "Joined 31 January 2017 per the infobox of the African Union Wikipedia page.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Mozambique",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Namibia",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Niger",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": "2023-08-22",
+     "note": "Suspended after the July 2023 coup.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Niger",
+     "status": "suspended",
+     "from": "2023-08-22",
+     "to": null,
+     "note": "Still suspended per Wikipedia.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Nigeria",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Rwanda",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Senegal",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Seychelles",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Sierra Leone",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Somalia",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "South Africa",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "South Sudan",
+     "status": "member",
+     "from": "2011-07-09",
+     "to": null,
+     "note": "Admitted 9 July 2011 per the infobox of the African Union Wikipedia page.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Sudan",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": "2021-10-27",
+     "note": "Suspended after the October 2021 coup. Sources give 25 October 2021 in one table and 27 October 2021 in the body text; the body date is used. 2019 suspension (lifted September 2019) not sourced in this pass.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Sudan",
+     "status": "suspended",
+     "from": "2021-10-27",
+     "to": null,
+     "note": "Still suspended per Wikipedia.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "São Tomé and Príncipe",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Tanzania",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Togo",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Tunisia",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Uganda",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Western Sahara",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": "Sahrawi Arab Democratic Republic.",
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Zambia",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    },
+    {
+     "n": "Zimbabwe",
+     "status": "member",
+     "from": "2002-07-09",
+     "to": null,
+     "note": null,
+     "src": "https://en.wikipedia.org/wiki/African_Union"
+    }
+   ],
+   "psc": [],
+   "treaties": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/African_Union",
+    "https://en.wikipedia.org/wiki/Member_states_of_the_African_Union",
+    "https://amaniafrica-et.org/the-2026-elections-of-the-ten-members-of-the-peace-and-security-council-the-dynamics-process-and-candidates/",
+    "https://amaniafrica-et.org/the-2025-election-of-the-five-members-of-the-psc-conduct-and-outcome-of-the-elections/",
+    "https://www.peaceau.org/uploads/peace-dividends-newsletter-july-2025-vol-4-issue-2.pdf"
+   ],
+   "gaps": "PSC seats removed 2026-12-05 after the spot-check: the 12 names in B2.json could not be confirmed (ten cite a pre-election Amani Africa preview); the dashboard shows No information until a results source is found (issue #6). Current members: 49 (55 states on the AU list less 6 suspended: Burkina Faso, Guinea-Bissau, Madagascar, Mali, Niger, Sudan). Not sourced in this pass: (1) Togo 2005, Guinea 2008–2010, Madagascar 2009–2014, Niger 2010–2011, Côte d'Ivoire 2004–2007, Mali 2012–2013, Guinea-Bissau 2012–2014, Egypt 2013–2014, Sudan 2019 and Libya 2011 are not confirmed by the pages opened (the AU page excerpts gave no dates for them); Libya is not added. (2) Day-level dates are missing for Madagascar, Guinea readmission (January 2026), Mauritania's 2007 and 2009 lifts, Central African Republic, and the 2025 Guinea-Bissau/Madagascar suspensions except where noted. (3) Sudan's 2021 suspension date conflicts between sources (25 vs 27 October). Gabon's lifting is 30 April 2025 per Wikipedia's table, though the body text says decided April 2025. (4) PSC: the 12 rows are kept from the earlier pass. The Amani Africa page opened in this pass did not list the names; the 2026 election was held 11 February 2026 for terms from 1 April 2026 to 31 March 2028 per the ISS and TRT summaries, and the 2025 three-year-term election was 12 February 2025. Only 12 of 15 seats are named; the names of the 10 members elected in 2026 and the 2025 five-member cohort are NOT verified. (5) Morocco 2017-01-31 and South Sudan 2011-07-09 come from the infobox of the Wikipedia page. (6) HQ and OAU predecessor years not sourced."
+  }
+ }
+}

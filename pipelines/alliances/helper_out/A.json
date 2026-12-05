@@ -1,0 +1,852 @@
+{
+  "groups": {
+    "nato": {
+      "founded": "1949-04-04",
+      "hq": "Brussels",
+      "purpose": "A collective defence alliance in which an armed attack on one member is considered an attack on all members.",
+      "purposeSrc": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+      "statusDefs": {},
+      "members": [
+        {
+          "n": "Albania",
+          "status": "member",
+          "from": "2009",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Belgium",
+          "status": "member",
+          "from": "1949",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Bulgaria",
+          "status": "member",
+          "from": "2004",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Canada",
+          "status": "member",
+          "from": "1949",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Croatia",
+          "status": "member",
+          "from": "2009",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Czechia",
+          "status": "member",
+          "from": "1999",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Denmark",
+          "status": "member",
+          "from": "1949",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Estonia",
+          "status": "member",
+          "from": "2004",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Finland",
+          "status": "member",
+          "from": "2023",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "France",
+          "status": "member",
+          "from": "1949",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Germany",
+          "status": "member",
+          "from": "1955",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Greece",
+          "status": "member",
+          "from": "1952",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Hungary",
+          "status": "member",
+          "from": "1999",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Iceland",
+          "status": "member",
+          "from": "1949",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Italy",
+          "status": "member",
+          "from": "1949",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Latvia",
+          "status": "member",
+          "from": "2004",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Lithuania",
+          "status": "member",
+          "from": "2004",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Luxembourg",
+          "status": "member",
+          "from": "1949",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Montenegro",
+          "status": "member",
+          "from": "2017",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "North Macedonia",
+          "status": "member",
+          "from": "2020",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Norway",
+          "status": "member",
+          "from": "1949",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Poland",
+          "status": "member",
+          "from": "1999",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Portugal",
+          "status": "member",
+          "from": "1949",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Romania",
+          "status": "member",
+          "from": "2004",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Slovakia",
+          "status": "member",
+          "from": "2004",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Slovenia",
+          "status": "member",
+          "from": "2004",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Spain",
+          "status": "member",
+          "from": "1982",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Sweden",
+          "status": "member",
+          "from": "2024",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Netherlands",
+          "status": "member",
+          "from": "1949",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "Turkey",
+          "status": "member",
+          "from": "1952",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "United Kingdom",
+          "status": "member",
+          "from": "1949",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        },
+        {
+          "n": "United States",
+          "status": "member",
+          "from": "1949",
+          "to": null,
+          "note": null,
+          "src": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+        }
+      ],
+      "psc": [],
+      "treaties": [],
+      "sources": [
+        "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+      ],
+      "gaps": "Current members: 32 (the NATO page states 32). Accession years only; no days given on the source page, so day-level dates are not recorded."
+    },
+    "aukus": {
+      "founded": "2021-09-15",
+      "hq": "",
+      "purpose": "A trilateral security partnership among Australia, the United Kingdom and the United States, focused on the Indo-Pacific, with Pillar I (nuclear-powered submarines) and Pillar II (advanced capabilities).",
+      "purposeSrc": "https://en.wikipedia.org/wiki/AUKUS",
+      "statusDefs": {},
+      "members": [
+        {
+          "n": "Australia",
+          "status": "member",
+          "from": "2021-09-15",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/AUKUS"
+        },
+        {
+          "n": "United Kingdom",
+          "status": "member",
+          "from": "2021-09-15",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/AUKUS"
+        },
+        {
+          "n": "United States",
+          "status": "member",
+          "from": "2021-09-15",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/AUKUS"
+        }
+      ],
+      "psc": [],
+      "treaties": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AUKUS"
+      ],
+      "gaps": "Current members: 3. Source is Wikipedia only (no official AUKUS page fetched). The page does not describe formal partner tiers; Pillar II partners (e.g. Japan, New Zealand, Canada) are informal and are not recorded. Wikipedia cites Pillar II partner discussions without formal status."
+    },
+    "quad": {
+      "founded": "2007-05",
+      "hq": "",
+      "purpose": "An informal grouping of Australia, India, Japan and the United States for consultation and cooperation on the Indo-Pacific.",
+      "purposeSrc": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue",
+      "predecessor": "Quadrilateral Security Dialogue, first meeting Manila May 2007 (dialogue lapsed after 2008)",
+      "predecessorSrc": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue",
+      "statusDefs": {},
+      "members": [
+        {
+          "n": "Australia",
+          "status": "member",
+          "from": "2007",
+          "to": "2008",
+          "note": "Dialogue lapsed after Australia withdrew in 2008 (per Wikipedia).",
+          "src": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue"
+        },
+        {
+          "n": "India",
+          "status": "member",
+          "from": "2007",
+          "to": "2008",
+          "note": "Dialogue lapsed after 2008 (per Wikipedia).",
+          "src": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue"
+        },
+        {
+          "n": "Japan",
+          "status": "member",
+          "from": "2007",
+          "to": "2008",
+          "note": "Dialogue lapsed after 2008 (per Wikipedia).",
+          "src": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue"
+        },
+        {
+          "n": "United States",
+          "status": "member",
+          "from": "2007",
+          "to": "2008",
+          "note": "Dialogue lapsed after 2008 (per Wikipedia).",
+          "src": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue"
+        },
+        {
+          "n": "Australia",
+          "status": "member",
+          "from": "2017",
+          "to": null,
+          "note": "Revived 2017 (ASEAN summits, Manila, November 2017).",
+          "src": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue"
+        },
+        {
+          "n": "India",
+          "status": "member",
+          "from": "2017",
+          "to": null,
+          "note": "Revived 2017.",
+          "src": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue"
+        },
+        {
+          "n": "Japan",
+          "status": "member",
+          "from": "2017",
+          "to": null,
+          "note": "Revived 2017.",
+          "src": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue"
+        },
+        {
+          "n": "United States",
+          "status": "member",
+          "from": "2017",
+          "to": null,
+          "note": "Revived 2017.",
+          "src": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue"
+        }
+      ],
+      "psc": [],
+      "treaties": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue"
+      ],
+      "gaps": "Current members: 4. Quad is an informal dialogue with no treaty or formal membership tiers; the 2007-2008 rows are the earlier dialogue period. First leaders' summit: Wikipedia gives 24 March 2021 in one passage and 12 March 2021 in another; unresolved. No official Quad source fetched. Exact 2007 start day not recorded."
+    },
+    "fvey": {
+      "founded": "1946-03-05",
+      "hq": "",
+      "purpose": "An intelligence-sharing arrangement among the United States, United Kingdom, Canada, Australia and New Zealand, originating in the UKUSA signals intelligence agreement.",
+      "purposeSrc": "https://en.wikipedia.org/wiki/Five_Eyes",
+      "statusDefs": {},
+      "members": [
+        {
+          "n": "United States",
+          "status": "member",
+          "from": "1946-03-05",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Five_Eyes"
+        },
+        {
+          "n": "United Kingdom",
+          "status": "member",
+          "from": "1946-03-05",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Five_Eyes"
+        },
+        {
+          "n": "Canada",
+          "status": "member",
+          "from": "1948",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Five_Eyes"
+        },
+        {
+          "n": "Australia",
+          "status": "member",
+          "from": "1956",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Five_Eyes"
+        },
+        {
+          "n": "New Zealand",
+          "status": "member",
+          "from": "1956",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Five_Eyes"
+        }
+      ],
+      "psc": [],
+      "treaties": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Five_Eyes",
+        "https://www.theguardian.com/world/2013/dec/02/history-5-eyes-explainer-global-surveillance",
+        "https://www.theguardian.com/uk/2010/jun/25/deal-uk-us-intelligence"
+      ],
+      "gaps": "Current members: 5. Join dates for Canada, Australia and New Zealand are from Wikipedia citing a 2010 Guardian article; the Guardian articles were not opened directly. No formal charter or status tiers; statusDefs omitted."
+    },
+    "csto": {
+      "founded": "2002-10-07",
+      "hq": "",
+      "purpose": "A collective security organisation under the 1992 Collective Security Treaty, whose members agree to consult and respond jointly to threats to their security.",
+      "purposeSrc": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization",
+      "statusDefs": {
+        "suspended": {
+          "text": "Armenia has frozen its participation in CSTO activities and has not formally withdrawn; it is recorded here as suspended from the date of its freeze.",
+          "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+        }
+      },
+      "members": [
+        {
+          "n": "Armenia",
+          "status": "member",
+          "from": "1992",
+          "to": "2024-02-23",
+          "note": "Per Wikipedia, Pashinyan announced the freeze on this date.",
+          "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+        },
+        {
+          "n": "Armenia",
+          "status": "suspended",
+          "from": "2024-02-23",
+          "to": null,
+          "note": "Frozen participation; Wikipedia also reports other members suspended Armenia's voting rights (dated 11 November 2026 on the page, unverified).",
+          "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+        },
+        {
+          "n": "Belarus",
+          "status": "member",
+          "from": "1992",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+        },
+        {
+          "n": "Kazakhstan",
+          "status": "member",
+          "from": "1992",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+        },
+        {
+          "n": "Kyrgyzstan",
+          "status": "member",
+          "from": "1992",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+        },
+        {
+          "n": "Russia",
+          "status": "member",
+          "from": "1992",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+        },
+        {
+          "n": "Tajikistan",
+          "status": "member",
+          "from": "1992",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+        },
+        {
+          "n": "Azerbaijan",
+          "status": "member",
+          "from": "1992",
+          "to": "1999-04-02",
+          "note": "Declined the five-year renewal of the treaty in 1999 (per Wikipedia).",
+          "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+        },
+        {
+          "n": "Uzbekistan",
+          "status": "member",
+          "from": "2006",
+          "to": "2012-12-19",
+          "note": "Rejoined 2006; suspension notified 28 June 2012; withdrawal dated 19 December 2012 per Wikipedia table. Earlier 1992 membership not recorded (not sourced).",
+          "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+        }
+      ],
+      "psc": [],
+      "treaties": [
+        {
+          "name": "Collective Security Treaty",
+          "signed": "1992-05-15",
+          "partners": [
+            "Armenia",
+            "Belarus",
+            "Kazakhstan",
+            "Kyrgyzstan",
+            "Russia",
+            "Tajikistan"
+          ],
+          "src": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization"
+      ],
+      "gaps": "Current members: 6 counted by Wikipedia's member list including Armenia (frozen); 5 active. Georgia's withdrawal (not recorded: no date in the fetched source; Georgia's 1992-2009 membership needs a source). Azerbaijan's and Uzbekistan's exit dates are from a Wikipedia table, not the treaty text. The 2026 voting-rights suspension and whether Armenia has formally withdrawn are unverified. No official CSTO page fetched. Member rows for 1992 starts are from the treaty signing (not verified per-state ratification dates)."
+    },
+    "sco": {
+      "founded": "2001-06-15",
+      "hq": "",
+      "purpose": "A Eurasian political, security and economic organisation with members, observers and dialogue partners.",
+      "purposeSrc": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation",
+      "predecessor": "Shanghai Five (1996-2001)",
+      "predecessorSrc": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation",
+      "statusDefs": {
+        "observer": {
+          "text": "A state that takes part in SCO meetings without full membership, granted by the SCO.",
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        "partner": {
+          "text": "A dialogue partner: a state with a formal dialogue relationship with the SCO, granted by the SCO.",
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        }
+      },
+      "members": [
+        {
+          "n": "China",
+          "status": "member",
+          "from": "2001-06-15",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Kazakhstan",
+          "status": "member",
+          "from": "2001-06-15",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Kyrgyzstan",
+          "status": "member",
+          "from": "2001-06-15",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Russia",
+          "status": "member",
+          "from": "2001-06-15",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Tajikistan",
+          "status": "member",
+          "from": "2001-06-15",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Uzbekistan",
+          "status": "member",
+          "from": "2001-06-15",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "India",
+          "status": "observer",
+          "from": "2005-07-05",
+          "to": "2017-06-09",
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "India",
+          "status": "member",
+          "from": "2017-06-09",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Pakistan",
+          "status": "member",
+          "from": "2017-06-09",
+          "to": null,
+          "note": "Observer start date not given on the source page.",
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Iran",
+          "status": "member",
+          "from": "2023-07-04",
+          "to": null,
+          "note": "Observer start date not given on the source page.",
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Belarus",
+          "status": "partner",
+          "from": "2009",
+          "to": "2010-04-28",
+          "note": "Dialogue partner (earlier date given as 2009). Source page lists both dates.",
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Belarus",
+          "status": "observer",
+          "from": "2010-04-28",
+          "to": "2015",
+          "note": "Observer start per source table is uncertain; upgraded to member 2024.",
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Belarus",
+          "status": "member",
+          "from": "2024-07-04",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Mongolia",
+          "status": "observer",
+          "from": "2004",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Afghanistan",
+          "status": "observer",
+          "from": "2012-06-07",
+          "to": null,
+          "note": "Listed as inactive since 2021 on the source page; status not formally ended.",
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Sri Lanka",
+          "status": "partner",
+          "from": "2010-05-06",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Turkey",
+          "status": "partner",
+          "from": "2013-04-26",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Cambodia",
+          "status": "partner",
+          "from": "2015-09-24",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Azerbaijan",
+          "status": "partner",
+          "from": "2016-03-14",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Nepal",
+          "status": "partner",
+          "from": "2016-03-22",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Armenia",
+          "status": "partner",
+          "from": "2016-04-16",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Egypt",
+          "status": "partner",
+          "from": "2022-09-14",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Qatar",
+          "status": "partner",
+          "from": "2023-05-05",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Saudi Arabia",
+          "status": "partner",
+          "from": "2023-05-05",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Kuwait",
+          "status": "partner",
+          "from": "2023-05-05",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Maldives",
+          "status": "partner",
+          "from": "2023-07-15",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Myanmar",
+          "status": "partner",
+          "from": "2023-07-15",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "United Arab Emirates",
+          "status": "partner",
+          "from": "2023-07-15",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        },
+        {
+          "n": "Bahrain",
+          "status": "partner",
+          "from": "2023-07-15",
+          "to": null,
+          "note": null,
+          "src": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+        }
+      ],
+      "psc": [],
+      "treaties": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+      ],
+      "gaps": "Current members: 10 (the SCO page gives 10). Current observers: 2 listed (Mongolia; Afghanistan inactive). Dialogue partners: 15 per the page's infobox; Laos (1 September 2025 per the page, with an unexplained second date of 10 July 2026) is omitted because the date is unresolved. Pakistan and Iran observer start dates are not given. Belarus's observer/dialogue dates conflict across the page's table; verify against the SCO site. Wikipedia only; no official SCO page fetched. Belarus dialogue-partner row (2009-2010) is recorded as partner."
+    },
+    "usbi": {
+      "founded": "",
+      "hq": "",
+      "purpose": "US bilateral mutual-defence treaties with Japan, South Korea and the Philippines, and the ANZUS treaty with Australia and New Zealand.",
+      "purposeSrc": "",
+      "statusDefs": {},
+      "members": [],
+      "psc": [],
+      "treaties": [],
+      "sources": [],
+      "gaps": "No sources were opened for this group, so no rows are recorded. Not researched in this run. Needs: US-Japan 1960, US-ROK 1953, US-Philippines 1951, ANZUS 1951 (NZ suspension 1986), Manila Pact / Thanom-Rusk (Thailand). Current members: not counted."
+    },
+    "ruch": {
+      "founded": "2001-07-16",
+      "hq": "",
+      "purpose": "Treaty of Good-Neighbourliness and Friendly Cooperation between the People's Republic of China and the Russian Federation.",
+      "purposeSrc": "",
+      "statusDefs": {},
+      "members": [],
+      "psc": [],
+      "treaties": [],
+      "sources": [],
+      "gaps": "Wikipedia treaty URL returned 404; no source opened, so no rows recorded. Signed 16 July 2001 per the ALLIANCES.md brief, not verified here. Current members: not counted."
+    },
+    "runk": {
+      "founded": "",
+      "hq": "",
+      "purpose": "Comprehensive Strategic Partnership Treaty between Russia and North Korea.",
+      "purposeSrc": "",
+      "statusDefs": {},
+      "members": [],
+      "psc": [],
+      "treaties": [],
+      "sources": [],
+      "gaps": "No source opened for this group, so no rows recorded. Signing (June 2024) and entry-into-force (December 2024) dates are unverified; the founded value above is a placeholder and should be removed if not confirmed. Current members: not counted."
+    }
+  }
+}

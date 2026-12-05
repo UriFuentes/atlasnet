@@ -1,0 +1,448 @@
+{
+ "nato": {
+  "name": "NATO",
+  "founded": "1949-04-04",
+  "purposeSrc": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+  "srcs": {
+   "https://www.nato.int/cps/en/natohq/topics_52044.htm": 32
+  },
+  "rows": [
+   "Albania|member|2009|None",
+   "Belgium|member|1949|None",
+   "Bulgaria|member|2004|None",
+   "Canada|member|1949|None",
+   "Croatia|member|2009|None",
+   "Czechia|member|1999|None",
+   "Denmark|member|1949|None",
+   "Estonia|member|2004|None",
+   "Finland|member|2023|None",
+   "France|member|1949|None",
+   "Germany|member|1955|None",
+   "Greece|member|1952|None",
+   "Hungary|member|1999|None",
+   "Iceland|member|1949|None",
+   "Italy|member|1949|None",
+   "Latvia|member|2004|None",
+   "Lithuania|member|2004|None",
+   "Luxembourg|member|1949|None",
+   "Montenegro|member|2017|None",
+   "North Macedonia|member|2020|None",
+   "Norway|member|1949|None",
+   "Poland|member|1999|None",
+   "Portugal|member|1949|None",
+   "Romania|member|2004|None",
+   "Slovakia|member|2004|None",
+   "Slovenia|member|2004|None",
+   "Spain|member|1982|None",
+   "Sweden|member|2024|None",
+   "Netherlands|member|1949|None",
+   "Turkey|member|1952|None",
+   "United Kingdom|member|1949|None",
+   "United States|member|1949|None"
+  ],
+  "psc": []
+ },
+ "aukus": {
+  "name": "AUKUS",
+  "founded": "2021-09-15",
+  "purposeSrc": "https://en.wikipedia.org/wiki/AUKUS",
+  "srcs": {
+   "https://en.wikipedia.org/wiki/AUKUS": 3
+  },
+  "rows": [
+   "Australia|member|2021-09-15|None",
+   "United Kingdom|member|2021-09-15|None",
+   "United States|member|2021-09-15|None"
+  ],
+  "psc": []
+ },
+ "quad": {
+  "name": "Quad",
+  "founded": "2007-05",
+  "purposeSrc": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue",
+  "srcs": {
+   "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue": 8
+  },
+  "rows": [
+   "Australia|member|2007|2008",
+   "India|member|2007|2008",
+   "Japan|member|2007|2008",
+   "United States|member|2007|2008",
+   "Australia|member|2017|None",
+   "India|member|2017|None",
+   "Japan|member|2017|None",
+   "United States|member|2017|None"
+  ],
+  "psc": []
+ },
+ "fvey": {
+  "name": "Five Eyes",
+  "founded": "1946-03-05",
+  "purposeSrc": "https://en.wikipedia.org/wiki/Five_Eyes",
+  "srcs": {
+   "https://en.wikipedia.org/wiki/Five_Eyes": 5
+  },
+  "rows": [
+   "United States|member|1946-03-05|None",
+   "United Kingdom|member|1946-03-05|None",
+   "Canada|member|1948|None",
+   "Australia|member|1956|None",
+   "New Zealand|member|1956|None"
+  ],
+  "psc": []
+ },
+ "usbi": {
+  "name": "US bilateral treaties",
+  "founded": "1951",
+  "purposeSrc": "https://history.state.gov/milestones/1945-1952/anzus",
+  "srcs": {
+   "https://history.state.gov/milestones/1945-1952/anzus": 5,
+   "https://2009-2017.state.gov/s/l/treaty/collectivedefense/index.htm": 1,
+   "https://history.state.gov/milestones/1953-1960/manila-pact": 2
+  },
+  "rows": [
+   "United States|member|1951|None",
+   "Australia|member|1951|None",
+   "New Zealand|member|1952|1986-09-17",
+   "New Zealand|suspended|1986-09-17|None",
+   "Philippines|member|1951-08-30|None",
+   "Japan|member|1960|None",
+   "South Korea|member|1953-10-01|None",
+   "Thailand|member|1954|None"
+  ],
+  "psc": []
+ },
+ "csto": {
+  "name": "CSTO",
+  "founded": "1992-05-15",
+  "purposeSrc": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization",
+  "srcs": {
+   "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization": 11
+  },
+  "rows": [
+   "Armenia|member|1992-05-15|2024-02-23",
+   "Armenia|suspended|2024-02-23|None",
+   "Kazakhstan|member|1992-05-15|None",
+   "Kyrgyzstan|member|1992-05-15|None",
+   "Russia|member|1992-05-15|None",
+   "Tajikistan|member|1992-05-15|None",
+   "Uzbekistan|member|1992-05-15|1999-04-02",
+   "Uzbekistan|member|2006-08-16|2012-12-19",
+   "Azerbaijan|member|1993-09-24|1999-04-02",
+   "Georgia|member|1993-09-09|1999-04-02",
+   "Belarus|member|1993-12-31|None"
+  ],
+  "psc": []
+ },
+ "sco": {
+  "name": "SCO",
+  "founded": "2001-06-15",
+  "purposeSrc": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation",
+  "srcs": {
+   "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation": 26
+  },
+  "rows": [
+   "China|member|2001-06-15|None",
+   "Kazakhstan|member|2001-06-15|None",
+   "Kyrgyzstan|member|2001-06-15|None",
+   "Russia|member|2001-06-15|None",
+   "Tajikistan|member|2001-06-15|None",
+   "Uzbekistan|member|2001-06-15|None",
+   "India|observer|2005-07-05|2017-06-09",
+   "India|member|2017-06-09|None",
+   "Pakistan|member|2017-06-09|None",
+   "Iran|member|2023-07-04|None",
+   "Belarus|observer|2015|2024-07-04",
+   "Belarus|member|2024-07-04|None",
+   "Mongolia|observer|2004|None",
+   "Afghanistan|observer|2012-06-07|None",
+   "Sri Lanka|partner|2010-05-06|None",
+   "Turkey|partner|2013-04-26|None",
+   "Cambodia|partner|2015-09-24|None",
+   "Azerbaijan|partner|2016-03-14|None",
+   "Nepal|partner|2016-03-22|None",
+   "Armenia|partner|2016-04-16|None",
+   "Egypt|partner|2022-09-14|None",
+   "Qatar|partner|2023-05-05|None",
+   "Saudi Arabia|partner|2023-05-05|None",
+   "Kuwait|partner|2023-05-05|None",
+   "Laos|partner|2026-07-10|None",
+   "Belarus|partner|2010-04-28|2015"
+  ],
+  "psc": []
+ },
+ "ruch": {
+  "name": "Russia–China treaty",
+  "founded": "2001-07-16",
+  "purposeSrc": "https://www.pbs.org/newshour/world/russia-china-declare-friendship-treaty-extension-hail-ties",
+  "srcs": {
+   "https://en.wikipedia.org/wiki/2001_Sino-Russian_Treaty_of_Friendship": 2
+  },
+  "rows": [
+   "Russia|member|2002|None",
+   "China|member|2002|None"
+  ],
+  "psc": []
+ },
+ "runk": {
+  "name": "Russia–North Korea treaty",
+  "founded": "2024-06-19",
+  "purposeSrc": "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf",
+  "srcs": {
+   "https://www.themoscowtimes.com/2024/12/05/russia-north-korea-defense-pact-enters-force-a87233/pdf": 2
+  },
+  "rows": [
+   "Russia|member|2024-12-04|None",
+   "North Korea|member|2024-12-04|None"
+  ],
+  "psc": []
+ },
+ "eu427": {
+  "name": "EU mutual defence",
+  "founded": "2009-12-01",
+  "purposeSrc": "https://www.consilium.europa.eu/en/policies/eu-countries/",
+  "srcs": {
+   "https://en.wikipedia.org/wiki/Member_states_of_the_European_Union": 27,
+   "https://www.consilium.europa.eu/en/policies/eu-countries/": 1
+  },
+  "rows": [
+   "Austria|member|2009-12-01|None",
+   "Belgium|member|2009-12-01|None",
+   "Bulgaria|member|2009-12-01|None",
+   "Croatia|member|2013-07-01|None",
+   "Cyprus|member|2009-12-01|None",
+   "Czechia|member|2009-12-01|None",
+   "Denmark|member|2009-12-01|None",
+   "Estonia|member|2009-12-01|None",
+   "Finland|member|2009-12-01|None",
+   "France|member|2009-12-01|None",
+   "Germany|member|2009-12-01|None",
+   "Greece|member|2009-12-01|None",
+   "Hungary|member|2009-12-01|None",
+   "Ireland|member|2009-12-01|None",
+   "Italy|member|2009-12-01|None",
+   "Latvia|member|2009-12-01|None",
+   "Lithuania|member|2009-12-01|None",
+   "Luxembourg|member|2009-12-01|None",
+   "Malta|member|2009-12-01|None",
+   "Netherlands|member|2009-12-01|None",
+   "Poland|member|2009-12-01|None",
+   "Portugal|member|2009-12-01|None",
+   "Romania|member|2009-12-01|None",
+   "Slovakia|member|2009-12-01|None",
+   "Slovenia|member|2009-12-01|None",
+   "Spain|member|2009-12-01|None",
+   "Sweden|member|2009-12-01|None",
+   "United Kingdom|member|2009-12-01|2020-01-31"
+  ],
+  "psc": []
+ },
+ "rio": {
+  "name": "Rio Treaty",
+  "founded": "1947-09-02",
+  "purposeSrc": "https://en.wikipedia.org/wiki/Rio_Treaty",
+  "srcs": {
+   "https://www.oas.org/juridico/english/sigs/b-29.html": 22
+  },
+  "rows": [
+   "Argentina|member|1950|None",
+   "Bahamas|member|1982|None",
+   "Bolivia|member|1950|2014-10-17",
+   "Brazil|member|1948|None",
+   "Chile|member|1949|None",
+   "Colombia|member|1948|None",
+   "Costa Rica|member|1948|None",
+   "Dominican Republic|member|1947|None",
+   "Ecuador|member|1950|2016-02-19",
+   "El Salvador|member|1948|None",
+   "Guatemala|member|1955|None",
+   "Haiti|member|1947|None",
+   "Honduras|member|1948|None",
+   "Mexico|member|1948|2004-09-06",
+   "Nicaragua|member|1948|2014-09-06",
+   "Panama|member|1947|None",
+   "Paraguay|member|1948|None",
+   "Peru|member|1950|None",
+   "Trinidad and Tobago|member|1967|None",
+   "United States|member|1947|None",
+   "Uruguay|member|1948|None",
+   "Venezuela|member|1948|2015-05-14"
+  ],
+  "psc": []
+ },
+ "gccps": {
+  "name": "Peninsula Shield",
+  "founded": "1984",
+  "purposeSrc": "https://en.wikipedia.org/wiki/Peninsula_Shield_Force",
+  "srcs": {
+   "https://en.wikipedia.org/wiki/Peninsula_Shield_Force": 6
+  },
+  "rows": [
+   "Bahrain|member|1984|None",
+   "Kuwait|member|1984|None",
+   "Oman|member|1984|None",
+   "Qatar|member|1984|None",
+   "Saudi Arabia|member|1984|None",
+   "United Arab Emirates|member|1984|None"
+  ],
+  "psc": []
+ },
+ "au": {
+  "name": "African Union",
+  "founded": "2002-07-09",
+  "purposeSrc": "https://en.wikipedia.org/wiki/African_Union",
+  "srcs": {
+   "https://en.wikipedia.org/wiki/African_Union": 70,
+   "https://en.wikipedia.org/wiki/Member_states_of_the_African_Union": 3
+  },
+  "rows": [
+   "Algeria|member|2002-07-09|None",
+   "Angola|member|2002-07-09|None",
+   "Benin|member|2002-07-09|None",
+   "Botswana|member|2002-07-09|None",
+   "Burkina Faso|member|2002-07-09|2022-01-31",
+   "Burkina Faso|suspended|2022-01-31|None",
+   "Burundi|member|2002-07-09|None",
+   "Cabo Verde|member|2002-07-09|None",
+   "Cameroon|member|2002-07-09|None",
+   "Central African Republic|member|2002-07-09|2013-03",
+   "Central African Republic|suspended|2013-03|2016-04",
+   "Central African Republic|member|2016-04|None",
+   "Chad|member|2002-07-09|None",
+   "Comoros|member|2002-07-09|None",
+   "Congo|member|2002-07-09|None",
+   "Côte d'Ivoire|member|2002-07-09|None",
+   "DR Congo|member|2002-07-09|None",
+   "Djibouti|member|2002-07-09|None",
+   "Egypt|member|2002-07-09|None",
+   "Equatorial Guinea|member|2002-07-09|None",
+   "Eritrea|member|2002-07-09|None",
+   "Eswatini|member|2002-07-09|None",
+   "Ethiopia|member|2002-07-09|None",
+   "Gabon|member|2002-07-09|2023-08-31",
+   "Gabon|suspended|2023-08-31|2025-04-30",
+   "Gabon|member|2025-04-30|None",
+   "Gambia|member|2002-07-09|None",
+   "Ghana|member|2002-07-09|None",
+   "Guinea|member|2002-07-09|2021-09-10",
+   "Guinea|suspended|2021-09-10|2026-01",
+   "Guinea|member|2026-01|None",
+   "Guinea-Bissau|member|2002-07-09|2025-11-29",
+   "Guinea-Bissau|suspended|2025-11-29|None",
+   "Kenya|member|2002-07-09|None",
+   "Lesotho|member|2002-07-09|None",
+   "Liberia|member|2002-07-09|None",
+   "Libya|member|2002-07-09|None",
+   "Madagascar|member|2002-07-09|2025",
+   "Madagascar|suspended|2025|None",
+   "Malawi|member|2002-07-09|None",
+   "Mali|member|2002-07-09|2020-08-19",
+   "Mali|suspended|2020-08-19|2020-10-09",
+   "Mali|member|2020-10-09|2021-06-01",
+   "Mali|suspended|2021-06-01|None",
+   "Mauritania|member|2002-07-09|2005-08-03",
+   "Mauritania|suspended|2005-08-03|2007",
+   "Mauritania|member|2007|2008-08-06",
+   "Mauritania|suspended|2008-08-06|2009",
+   "Mauritania|member|2009|None",
+   "Mauritius|member|2002-07-09|None",
+   "Morocco|member|2017-01-31|None",
+   "Mozambique|member|2002-07-09|None",
+   "Namibia|member|2002-07-09|None",
+   "Niger|member|2002-07-09|2023-08-22",
+   "Niger|suspended|2023-08-22|None",
+   "Nigeria|member|2002-07-09|None",
+   "Rwanda|member|2002-07-09|None",
+   "Senegal|member|2002-07-09|None",
+   "Seychelles|member|2002-07-09|None",
+   "Sierra Leone|member|2002-07-09|None",
+   "Somalia|member|2002-07-09|None",
+   "South Africa|member|2002-07-09|None",
+   "South Sudan|member|2011-07-09|None",
+   "Sudan|member|2002-07-09|2021-10-27",
+   "Sudan|suspended|2021-10-27|None",
+   "São Tomé and Príncipe|member|2002-07-09|None",
+   "Tanzania|member|2002-07-09|None",
+   "Togo|member|2002-07-09|None",
+   "Tunisia|member|2002-07-09|None",
+   "Uganda|member|2002-07-09|None",
+   "Western Sahara|member|2002-07-09|None",
+   "Zambia|member|2002-07-09|None",
+   "Zimbabwe|member|2002-07-09|None"
+  ],
+  "psc": [
+   [
+    "Benin",
+    null,
+    null,
+    "https://amaniafrica-et.org/the-2026-elections-of-the-ten-members-of-the-peace-and-security-council-the-dynamics-process-and-candidates/"
+   ],
+   [
+    "Gabon",
+    null,
+    null,
+    "https://amaniafrica-et.org/the-2026-elections-of-the-ten-members-of-the-peace-and-security-council-the-dynamics-process-and-candidates/"
+   ],
+   [
+    "Somalia",
+    null,
+    null,
+    "https://amaniafrica-et.org/the-2026-elections-of-the-ten-members-of-the-peace-and-security-council-the-dynamics-process-and-candidates/"
+   ],
+   [
+    "South Africa",
+    null,
+    null,
+    "https://www.sanews.gov.za/south-africa/south-africa-elected-au-peace-and-security-council"
+   ],
+   [
+    "Lesotho",
+    null,
+    null,
+    "https://amaniafrica-et.org/the-2026-elections-of-the-ten-members-of-the-peace-and-security-council-the-dynamics-process-and-candidates/"
+   ],
+   [
+    "Morocco",
+    null,
+    null,
+    "https://amaniafrica-et.org/the-2026-elections-of-the-ten-members-of-the-peace-and-security-council-the-dynamics-process-and-candidates/"
+   ],
+   [
+    "Côte d'Ivoire",
+    null,
+    null,
+    "https://amaniafrica-et.org/the-2026-elections-of-the-ten-members-of-the-peace-and-security-council-the-dynamics-process-and-candidates/"
+   ],
+   [
+    "DR Congo",
+    null,
+    null,
+    "https://amaniafrica-et.org/the-2026-elections-of-the-ten-members-of-the-peace-and-security-council-the-dynamics-process-and-candidates/"
+   ],
+   [
+    "Sierra Leone",
+    null,
+    null,
+    "https://amaniafrica-et.org/the-2026-elections-of-the-ten-members-of-the-peace-and-security-council-the-dynamics-process-and-candidates/"
+   ],
+   [
+    "Uganda",
+    null,
+    null,
+    "https://amaniafrica-et.org/the-2026-elections-of-the-ten-members-of-the-peace-and-security-council-the-dynamics-process-and-candidates/"
+   ],
+   [
+    "Cameroon",
+    null,
+    null,
+    "https://www.peaceau.org/uploads/peace-dividends-newsletter-july-2025-vol-4-issue-2.pdf"
+   ],
+   [
+    "Ethiopia",
+    null,
+    null,
+    "https://www.peaceau.org/uploads/peace-dividends-newsletter-july-2025-vol-4-issue-2.pdf"
+   ]
+  ]
+ }
+}

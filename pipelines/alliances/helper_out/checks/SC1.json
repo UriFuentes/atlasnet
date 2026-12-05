@@ -1,0 +1,113 @@
+{
+ "nato": {
+  "url_used": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+  "loaded": true,
+  "members": {
+   "ok": true,
+   "missing": [],
+   "extra": [],
+   "status_diff": []
+  },
+  "dates": [
+   {"row": "founded 1949-04-04", "page_says": "4 April 1949", "verdict": "same", "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm", "quote": "NATO was created by 12 countries from Europe and North America on 4 April 1949."},
+   {"row": "Finland|member|2023|None", "page_says": "4 April 2023 (Instrument of Accession deposited)", "verdict": "same", "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm", "quote": "deposited its Instrument of Accession to the North Atlantic Treaty on 4 April 2023."},
+   {"row": "Germany|member|1955|None", "page_says": "6 May 1955", "verdict": "same", "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm", "quote": "Germany became a NATO member on 6 May 1955."}
+  ],
+  "notes": "Page lists 32 current members, matching our 32 rows, all status member. Sweden row year 2024 matches page 7 March 2024. Page read in full."
+ },
+ "aukus": {
+  "url_used": "https://en.wikipedia.org/wiki/AUKUS",
+  "loaded": true,
+  "members": {
+   "ok": true,
+   "missing": [],
+   "extra": [],
+   "status_diff": []
+  },
+  "dates": [
+   {"row": "founded 2021-09-15", "page_says": "15 September 2021", "verdict": "same", "url": "https://en.wikipedia.org/wiki/AUKUS", "quote": "Initially announced on 15 September 2021"},
+   {"row": "Australia|member|2021-09-15|None", "page_says": "15 September 2021 (formation)", "verdict": "same", "url": "https://en.wikipedia.org/wiki/AUKUS", "quote": "Formation date listed as 15 September 2021 in infobox"}
+  ],
+  "notes": "Infobox members are Australia, United Kingdom and United States, matching our rows. Only the first 100000 characters were read; the rest of the article was not checked."
+ },
+ "quad": {
+  "url_used": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue",
+  "loaded": true,
+  "members": {
+   "ok": true,
+   "missing": [],
+   "extra": [],
+   "status_diff": []
+  },
+  "dates": [
+   {"row": "founded 2007-05", "page_says": "2007 (month not on page)", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue", "quote": "The grouping was initiated in 2007 by Japanese prime minister Shinzo Abe"},
+   {"row": "Australia|member|2007|2008", "page_says": "ceased 2008", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue", "quote": "The Quad ceased in 2008"},
+   {"row": "Australia|member|2017|None", "page_says": "re-established November 2017 (infobox 2017)", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Quadrilateral_Security_Dialogue", "quote": "re-established after negotiations in November"}
+  ],
+  "notes": "Members listed on page are Australia, India, Japan and the United States, matching our rows. Only the first 100000 characters were read."
+ },
+ "fvey": {
+  "url_used": "https://en.wikipedia.org/wiki/Five_Eyes",
+  "loaded": true,
+  "members": {
+   "ok": true,
+   "missing": [],
+   "extra": [],
+   "status_diff": []
+  },
+  "dates": [
+   {"row": "founded 1946-03-05", "page_says": "5 March 1946 (UKUSA Agreement)", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Five_Eyes", "quote": "On 5 March 1946, the two governments formalized their secret treaty as the UKUSA Agreement."},
+   {"row": "Canada|member|1948|None", "page_says": "1948", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Five_Eyes", "quote": "UKUSA was extended to include Canada in 1948."},
+   {"row": "Australia|member|1956|None", "page_says": "1956", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Five_Eyes", "quote": "Australia and New Zealand in 1956."}
+  ],
+  "notes": "Members listed are Australia, Canada, New Zealand, UK and US, matching our 5 rows. Only the first 100000 characters of a long article were read."
+ },
+ "usbi": {
+  "url_used": "https://history.state.gov/milestones/1945-1952/anzus",
+  "loaded": true,
+  "members": {
+   "ok": false,
+   "missing": [],
+   "extra": ["Philippines", "Japan", "South Korea", "Thailand"],
+   "status_diff": []
+  },
+  "dates": [
+   {"row": "founded 1951", "page_says": "ANZUS signed in 1951, concluded mid-1951", "verdict": "same", "url": "https://history.state.gov/milestones/1945-1952/anzus", "quote": "an agreement signed in 1951 to protect the security of the Pacific"},
+   {"row": "New Zealand|suspended|1986-09-17|None", "page_says": "September 17, 1986 (US suspended obligations)", "verdict": "same", "url": "https://history.state.gov/milestones/1945-1952/anzus", "quote": "On September 17, 1986, the United States suspended its treaty obligations toward New Zealand."},
+   {"row": "Philippines|member|1951-08-30|None", "page_says": "not on page", "verdict": "not on page", "url": "https://history.state.gov/milestones/1945-1952/anzus", "quote": "not on page"}
+  ],
+  "notes": "This page covers only the ANZUS parties (US, Australia, NZ), so Philippines, Japan, South Korea and Thailand are listed as extra only because the page does not cover them; they are not confirmed wrong. NZ 1952 start is not on page. Other bilateral treaty sources (state.gov 2009-2017, Manila Pact milestone) were not checked."
+ },
+ "csto": {
+  "url_used": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization",
+  "loaded": true,
+  "members": {
+   "ok": false,
+   "missing": [],
+   "extra": [],
+   "status_diff": ["Armenia: our rows show suspended from 2024-02-23 with no end; page says it froze participation in February 2024 and announced withdrawal, with voting rights suspended 11 November 2026"]
+  },
+  "dates": [
+   {"row": "founded 1992-05-15", "page_says": "15 May 1992", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization", "quote": "The Collective Security Treaty was signed on 15 May 1992 by six post-Soviet states"},
+   {"row": "Belarus|member|1993-12-31|None", "page_says": "31 December 1993 (ratified)", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization", "quote": "Ratified the Collective Security Treaty on 31 December 1993"},
+   {"row": "Azerbaijan|member|1993-09-24|1999-04-02", "page_says": "2 April 1999 withdrawal", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization", "quote": "Withdrawal date listed as 2 April 1999."}
+  ],
+  "notes": "Current members Kazakhstan, Kyrgyzstan, Russia, Tajikistan and Belarus match our rows. Armenia differs (see status_diff). Uzbekistan: page gives 2006 return and 19 Dec 2012 withdrawal (match), but no 1999 withdrawal date (our 1999-04-02 not on page). Georgia 1999 end not on page. Only the first 100000 characters were read."
+ },
+ "sco": {
+  "url_used": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation",
+  "loaded": true,
+  "members": {
+   "ok": false,
+   "missing": ["Bahrain", "Maldives", "Myanmar", "United Arab Emirates"],
+   "extra": [],
+   "status_diff": []
+  },
+  "dates": [
+   {"row": "founded 2001-06-15", "page_says": "15 June 2001", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation", "quote": "15 June 2001; 25 years ago"},
+   {"row": "India|member|2017-06-09|None", "page_says": "June 2017 (day not on page)", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation", "quote": "In June 2017, it expanded to eight states, with India and Pakistan"},
+   {"row": "Belarus|member|2024-07-04|None", "page_says": "July 2024 (day not on page)", "verdict": "same", "url": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation", "quote": "Belarus in July 2024"}
+  ],
+  "notes": "The 10 members and current observers Mongolia and Afghanistan match our rows. Page lists 15 dialogue partners; our rows lack Bahrain, Maldives, Myanmar and UAE. Our 11 partner rows all appear on the page. Iran 2023 (page: July 2023) matches by month. Only the first 100000 characters were read."
+ }
+}

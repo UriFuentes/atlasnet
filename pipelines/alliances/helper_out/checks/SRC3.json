@@ -1,0 +1,26 @@
+{"facts": [
+{"id": 1, "fact": "US-Philippines Mutual Defense Treaty signed 30 August 1951", "page_says": "Treaty is dated Washington, 30 August 1951; footnote says it entered into force 27 August 1952 (ratifications exchanged at Manila).", "url": "https://avalon.law.yale.edu/20th_century/phil001.asp", "quote": "DONE in duplicate at Washington this thirtieth day of August 1951.", "loaded": true},
+{"id": 2, "fact": "US-Japan Treaty of Mutual Cooperation and Security signed 19 January 1960, in force 23 June 1960", "page_says": "Signed January 19, 1960 in Washington; instruments officially exchanged June 23, 1960.", "url": "https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security", "quote": "The instruments were officially exchanged on June 23, 1960", "loaded": true},
+{"id": 3, "fact": "US-Japan Security Treaty of 1951 signed 8 September 1951", "page_says": "The 1951 Security Treaty was signed on September 8, 1951, alongside the San Francisco Peace Treaty.", "url": "https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security", "quote": "It was signed on September 8, 1951", "loaded": true},
+{"id": 4, "fact": "US-South Korea Mutual Defense Treaty signed 1 October 1953", "page_says": "Treaty is dated Washington, first day of October 1953.", "url": "https://avalon.law.yale.edu/20th_century/kor001.asp", "quote": "DONE in duplicate at Washington... this first day of October 1953.", "loaded": true},
+{"id": 5, "fact": "US-South Korea Mutual Defense Treaty entered into force 17 November 1954", "page_says": "Footnote 1: entered into force Nov. 17, 1954; ratifications exchanged the same date.", "url": "https://avalon.law.yale.edu/20th_century/kor001.asp", "quote": "entered into force Nov. 17, 1954.", "loaded": true},
+{"id": 6, "fact": "Manila Pact (SEATO) signed 8 September 1954", "page_says": "Treaty signed on 8 September 1954 in Manila.", "url": "https://en.wikipedia.org/wiki/Southeast_Asia_Collective_Defense_Treaty", "quote": "signed on 8 September 1954 in Manila", "loaded": true},
+{"id": 7, "fact": "SEATO formally dissolved 1977", "page_says": "Organization formally dissolved on 30 June 1977.", "url": "https://en.wikipedia.org/wiki/Southeast_Asia_Collective_Defense_Treaty", "quote": "formally dissolved on 30 June 1977", "loaded": true},
+{"id": 8, "fact": "Manila Pact still in force for US and Thailand after 1977", "page_says": "Not confirmed: page does not state that the treaty remained in force for the US or Thailand after 1977.", "url": "https://en.wikipedia.org/wiki/Southeast_Asia_Collective_Defense_Treaty", "quote": "", "loaded": false},
+{"id": 9, "fact": "Thanom-Rusk communique 6 March 1962", "page_says": "Not found: no loadable page with this communique was retrieved.", "url": "", "quote": "", "loaded": false},
+{"id": 10, "fact": "ANZUS signed 1 September 1951", "page_says": "Treaty signed 1 September 1951.", "url": "https://en.wikipedia.org/wiki/ANZUS", "quote": "signed on 1 September 1951", "loaded": true},
+{"id": 11, "fact": "ANZUS entered into force 29 April 1952", "page_says": "Treaty entered into force on 29 April 1952.", "url": "https://en.wikipedia.org/wiki/ANZUS", "quote": "entered into force on 29 April 1952", "loaded": true},
+{"id": 12, "fact": "US suspended ANZUS obligations to New Zealand, September 1986", "page_says": "US announced suspension of treaty security obligations to New Zealand at a 1986 meeting in San Francisco; the page gives no September date.", "url": "https://en.wikipedia.org/wiki/ANZUS", "quote": "suspending its treaty security obligations to New Zealand", "loaded": true},
+{"id": 13, "fact": "Russia-North Korea Comprehensive Strategic Partnership Treaty signed 19 June 2024 in Pyongyang", "page_says": "Not confirmed: kremlin.ru and Wikipedia pages returned errors.", "url": "http://en.kremlin.ru/supplement/5652", "quote": "", "loaded": false},
+{"id": 14, "fact": "Russia-North Korea treaty in force 4 December 2024", "page_says": "Not confirmed: no loadable source retrieved.", "url": "https://en.wikipedia.org/wiki/Russia–North_Korea_Comprehensive_Strategic_Partnership_Treaty", "quote": "", "loaded": false}
+],
+"failed_urls": [
+"https://history.state.gov/milestones/1945-1952/manila-pact",
+"https://history.state.gov/milestones/1953-1960/japan-security",
+"https://history.state.gov/milestones/1953-1960/seato",
+"https://avalon.law.yale.edu/20th_century/jpn001.asp",
+"https://avalon.law.yale.edu/20th_century/seato.asp",
+"http://en.kremlin.ru/supplement/5652",
+"https://en.wikipedia.org/wiki/Thanom%E2%80%93Rusk_communiqu%C3%A9",
+"https://en.wikipedia.org/wiki/Russia–North_Korea_Comprehensive_Strategic_Partnership_Treaty"
+]}

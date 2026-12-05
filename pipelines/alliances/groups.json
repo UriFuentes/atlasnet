@@ -1,0 +1,15 @@
+[
+ {"id": "nato", "set": "western", "name": "NATO", "full": "North Atlantic Treaty Organization", "colour": "#3d7dff", "hub": null},
+ {"id": "aukus", "set": "western", "name": "AUKUS", "full": "Australia–United Kingdom–United States security partnership", "colour": "#9b7bff", "hub": null},
+ {"id": "quad", "set": "western", "name": "Quad", "full": "Quadrilateral Security Dialogue", "colour": "#21d0b2", "hub": null},
+ {"id": "fvey", "set": "western", "name": "Five Eyes", "full": "UKUSA intelligence alliance", "colour": "#e8e36a", "hub": null},
+ {"id": "usbi", "set": "western", "name": "US bilateral treaties", "full": "US mutual-defence treaties in Asia and the Pacific", "colour": "#6fc3ff", "hub": "United States"},
+ {"id": "csto", "set": "eurasian", "name": "CSTO", "full": "Collective Security Treaty Organization", "colour": "#ff4f5e", "hub": null},
+ {"id": "sco", "set": "eurasian", "name": "SCO", "full": "Shanghai Cooperation Organisation", "colour": "#ff9a2e", "hub": null},
+ {"id": "ruch", "set": "eurasian", "name": "Russia–China treaty", "full": "Treaty of Good-Neighbourliness and Friendly Cooperation", "colour": "#ff6fb5", "hub": "Russia"},
+ {"id": "runk", "set": "eurasian", "name": "Russia–North Korea treaty", "full": "Comprehensive Strategic Partnership Treaty", "colour": "#c23b3b", "hub": "Russia"},
+ {"id": "eu427", "set": "regional", "name": "EU mutual defence", "full": "EU mutual-assistance clause (Article 42.7 TEU)", "colour": "#4ad66d", "hub": null},
+ {"id": "rio", "set": "regional", "name": "Rio Treaty", "full": "Inter-American Treaty of Reciprocal Assistance", "colour": "#c7f464", "hub": null},
+ {"id": "gccps", "set": "regional", "name": "Peninsula Shield", "full": "GCC Peninsula Shield Force", "colour": "#d9a55b", "hub": null},
+ {"id": "au", "set": "regional", "name": "African Union", "full": "African Union · peace and security", "colour": "#ffc89a", "hub": null}
+]

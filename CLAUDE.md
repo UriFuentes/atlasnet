@@ -23,7 +23,8 @@ site/                       exactly what the artifact serves
   index.html                the whole app (HTML + CSS + one inline <script>); globe.gl 2.46.2 from jsDelivr
   data/news.json            7 days of stories (≈20/day: ~15 geopolitics + ~5 other)
   data/politics.json        leaders, chambers (seats, position, official colour, gov/opp side), cabinet, elections
-  data/economy.json         IMF/WB series 10y + forecasts, ranks, region/world aggregates, trade partners, FX, policy rates, ratings, wages
+  data/economy.json         IMF/WB series 10y + forecasts, ranks, region/world aggregates, trade partners, FX, policy rates, ratings, wages; military spending s.mil (US$ bn) / s.milGdp (%) from SIPRI
+  data/alliances.json       13 security groups: members/observers/partners/suspended as dated rows with a source each, status meanings, AU PSC, hub treaties, territory→sovereign map
   data/countries.json       simplified country/territory shapes (237 entities; territories are separate)
   data/borders10.json       1:10m border lines (loaded only when zooming in), delta-encoded
   data/borders-coarse.json  the same lines at 0.04° (loaded at boot, shown zoomed out)
@@ -39,10 +40,14 @@ pipelines/
   economy/    econ_fetch.py → econ_build.py; make_rate_jobs.py + RATES.md (Haiku policy-rate helpers); comtrade.py
   elections/  build_regions.py (Natural Earth admin-1 → regions), ELECTIONS.md (helper rules), validate.py, build.py  [pilot, 29 countries]
               build_regions_world.py, ELECTIONS_WORLD.md, validate_world.py, build_world.py, helper_out_world/  [all other countries, Dec 2026]
+  alliances/  groups.json (ids, colours, hubs, sets), ALLIANCES.md + jobs/ (Haiku helper rules), helper_out/ (parts; later files override per group; checks/ = spot-check reports),
+              build_territories.py → territories.json, validate.py, build.py → site/data/alliances.json
+  economy/mil_merge.py      adds s.mil / s.milGdp to economy.json from World Bank MS.MIL.XPND.* + the SIPRI xlsx (merge only; also in the artifact's tools/)
   calendar/   CALENDAR.md (helper rules), merge.py, calendar_status.py, election-calendar.md
   map/        build_countries.py (1:50m shapes for fills/picking), build_borders10.py (1:10m lines), build_tiles.py (relief tile packs)
   news/       initial builders
-tests/        Playwright screenshot + frame-timing scripts (headless Chrome + SwiftShader); perf_tiles.py compares an old index.html with the current one
+tests/        Playwright screenshot + frame-timing scripts (headless Chrome + SwiftShader); perf_tiles.py compares an old index.html with the current one;
+              pytest suites: test_ally_ui.py (Alliances, needs the :8765 server), test_alliances_pipeline.py, test_mil_merge.py; perf_ally.py times timeline play
 ```
 
 The pipeline scripts use absolute paths under `/home/claude/...` (they were written in Claude's cloud workspace). Adjust paths if running elsewhere.
@@ -61,17 +66,18 @@ Use the claude-artifacts tools (`publish_files`, mode `"patch"`, only the change
 
 ## App structure (index.html)
 
-- Globe modes (header select): **News** (stories as pulsing points/arcs, countries shaded by dominant category) and **Economy** (countries coloured by a chosen indicator, ranked list in the left panel).
+- Globe modes (header select): **News** (stories as pulsing points/arcs, countries shaded by dominant category) **Economy** (countries coloured by a chosen indicator, ranked list in the left panel) and **Alliances** (see below).
+- Alliances mode (ALLIANCES block in index.html, state in `S.ally` = {shown, year, sel, painted, playing}): the left panel toggles the 13 groups (default NATO + CSTO + SCO, saved in localStorage `atlas-ally`); paintAlly fills members in the group colour, 45° stripes for 2+ shown groups, dashed outlines for observer/partner/suspended; hub groups (US bilateral, Russia–China, Russia–North Korea) add arcs from the hub. One global timeline (legend: play + slider, 1946–now) drives the map, list, dashboard and country tab. A year step repaints only the countries whose status changed (bbRects patches, both copies for antimeridian countries; >25 changes = full repaint), shares one mipmap rebuild per flush (texMip) and resets arcs only when they change (allySetArcs). Territories follow their sovereign unless the group lists them. Group dashboard (openGroup): facts, combined GDP/population/military of current members (latest actual year, "excludes:" lists gaps), status meanings, membership-over-time chart + joins by year, AU PSC, hub treaties, sources.
 - Story markers (MK in index.html): screen-facing lock-on brackets (one merged mesh, depthTest off; half-size 16.1/20.7/26.45 px by level) + a ripple flat on the surface spreading from the story's location (second mesh, sized in screen pixels via uU). Each frame MK.track finds which stories are in view (front side, a little inside the limb, on screen): entering ones lock on, queued at least 200 ms apart (MK.GAP); leaving ones play it backwards. A soft blip (lockBlip, SFX on only) plays as the brackets snap tight (0.4 s); the ripple fades in after the full lock-on (0.66 s) and fades out over the exit. The selected story gets a slow scan line. All animation is in the shaders from a time uniform; the borrowed Float32BufferAttribute copies its array, so write per-frame state to `attribute.array`. Hover/click use MK.at.
 - News country shading: off by default; the COUNTRY OVERLAY switch on the map legend (alone on phones) turns on the shading by each country's main topic. A selected story outlines its countries with a light fill in its topic colour and hides the overlay until closed.
 - Category colours: conflict `#ff4d4d`, diplomacy `#35d0e6`, trade `#ffb02e`, elections `#8ee05a`, other white. Monospace UI (IBM Plex Mono), dark situation-room look.
-- Country panel tabs: **News**, **Economy** (tiles with world rank, gridded charts with green/red rise/fall shading, IMF forecasts dotted, Nominal/PPP and Region/World switches, trade partners, FX/policy rate/ratings, wages vs prices), **Politics** (leaders, Results map buttons, chamber seat charts).
+- Country panel tabs: **News**, **Economy** (tiles with world rank, gridded charts with green/red rise/fall shading, IMF forecasts dotted, Nominal/PPP and Region/World switches, trade partners, FX/policy rate/ratings, wages vs prices), **Politics** (leaders, Results map buttons, chamber seat charts), **Alliances** (memberships as of the timeline year with status meanings, former memberships, territory note; group names open the dashboard).
 - Seat charts: **Party | Bloc | Alignment**, plus an **Overlay** switch shown under Bloc. Party and Alignment share left–right seating; Bloc and Overlay share government/opposition seating. Moving between seatings uses the **Orbit** animation (seats travel along the arc) drawn on a temporary canvas.
 - Election results map: Politics → Results map → Legislative / Presidential (Governor for Puerto Rico). Regions are painted into the colour layer (and the detail overlay when zoomed in), coloured by the leader, stronger with a bigger share; hover/tap (regionAt, screenLL) shows every party's share and votes, and a hover change repaints only the two regions' patches.
 - Sections without data show "No information".
 - Map tiles (HI in index.html): the artifact can't load images from other sites, so the tiles ship with the page. globe.gl's tile engine asks for a URL; we return a placeholder and paint each tile from `img/tiles` (base.jpg, base3.jpg, or its zoom-3 pack once loaded). The engine keeps every tile it ever made (all 64 at zoom 3, most of the world at zoom 4), so only tiles in view ask for a pack; packs are decoded off the main thread (createImageBitmap), and so is each tile's crop and scale where the browser supports resize + flipY (ibCheck; otherwise a small canvas). At most ~4 ms of tile painting runs per frame, only the 6 most recently used packs stay decoded (3 on phones), base3.jpg is released after ~30 s unused, and a sharp tile out of view for ~10 s drops back to a 128 px image until it is seen again. Only the next-coarser tile level is kept underneath as gap filler. Boot files are preloaded in `<head>` (keep the crossorigin attributes matching how each file is requested).
 - Detail overlay (DET in index.html): below altitude 0.9 a second canvas repaints the fills/outlines for the area around the view at about one screen pixel per pixel (the 4096 px colour layer is ~10 km a pixel); the tile shader uses it inside its box and clips it to land using the relief's flat water colour. It redraws when the view leaves the box, the zoom changes a lot, or the colours change (drawPolys).
-- `window.__atlas = {S, world, HI}` is a test hook used by the Playwright scripts.
+- `window.__atlas = {S, world, HI, MK, MAP, ally}` is a test hook used by the Playwright scripts.
 
 ## Scheduled tasks (Claude scheduled tasks, run in the cloud, push notification when done)
 
@@ -92,4 +98,5 @@ Not yet set up (Uriel was asked, no answer yet): a monthly **economy** refresh (
 - Results map: South Africa is national only (no provincial national-ballot data). Mexico, Peru and Kenya have presidential only. France legislative misses the overseas departments and shows coalitions only; Chile legislative has 11/16 regions; Italy lacks Valle d'Aosta; Russia presidential lacks Perm.
 - Results waiting on certification: Brazil 2026 (due Dec 18, 2026), Spain Nov 29, 2026, US House 2026. The map shows the previous certified elections for these.
 - Economy: trade partners cover ~127 countries (UN Comtrade is slow); some policy rates come from secondary sources; ILO wage figures can be several years old.
-- Planned phases still to build: Alliances and Economic organisations globe modes (members light up, overlap shown as angled stripes, group dashboard, membership timeline).
+- Alliances: several rows rest on Wikipedia because official sites blocked the helpers; AU Peace and Security Council seats show No information (names unverified) and AU suspensions before 2020 are missing; SCO partners Bahrain, Maldives, Myanmar, UAE and Rio's Cuba are left out (dates/status unsourced); Thailand's post-1977 Manila Pact standing and the Russia–North Korea dates need a working source. Each group's `gaps` field in pipelines/alliances/helper_out says what is missing; GitHub issues track them. Not yet in a scheduled refresh.
+- Planned phase still to build: Economic organisations globe mode (reuse the Alliances engine: members light up, stripes, dashboard, timeline).
