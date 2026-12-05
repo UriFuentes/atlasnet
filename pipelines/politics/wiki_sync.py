@@ -220,7 +220,8 @@ def match(entries, parties, aliases):
 def compare(country, ch, parsed, aliases):
     parties = ch['parties']
     m, used = match(parsed['entries'], parties, aliases.get(country, {}).get(ch['name'], {}) | aliases.get(country, {}).get('*', {}))
-    rows, side_changes, seat_diffs = [], [], []
+    rows, side_changes, seat_diffs, kept = [], [], [], []
+    reviewed = aliases.get('_reviewed', {}).get(f'{country} / {ch["name"]}', {})
     for i, p in enumerate(parties):
         e = m.get(i)
         if not e:
@@ -230,12 +231,15 @@ def compare(country, ch, parsed, aliases):
         r = {'party': p['name'], 'short': p.get('short'), 'atlas_side': p.get('side'), 'atlas_seats': p['seats'],
              'wiki': e['name'], 'wiki_head': e['head'], 'wiki_side': ws, 'wiki_seats': e['seats']}
         rows.append(r)
-        if ws and ws != (p.get('side') or 'none'): side_changes.append(r)
+        rv = reviewed.get(p.get('short') or p['name'])
+        if ws and ws != (p.get('side') or 'none'):
+            if rv and rv.get('side') == (p.get('side') or 'none'): r['reviewed'] = rv['why']; kept.append(r)
+            else: side_changes.append(r)
         if e['seats'] != p['seats']: seat_diffs.append(r)
     leaf = [e for e in parsed['entries'] if e['depth'] == 0 and not e['group'] and e['bloc'] != 'skip']
     top = [e for j, e in enumerate(parsed['entries']) if j not in used and e in leaf]
     wiki_total = sum(e['seats'] for e in leaf)
-    return {'rows': rows, 'side_changes': side_changes, 'seat_diffs': seat_diffs,
+    return {'rows': rows, 'side_changes': side_changes, 'seat_diffs': seat_diffs, 'reviewed_kept': kept,
             'unmatched_atlas': [r for r in rows if not r['wiki']], 'unmatched_wiki': top,
             'wiki_total': wiki_total, 'atlas_total': ch.get('total'), 'split': parsed['split']}
 
@@ -326,6 +330,8 @@ def write_md(report, stamp):
         if not r['split']: L.append('- Wikipedia shows no government/opposition split for this chamber.')
         for x in r['side_changes']:
             L.append(f"- SIDE {x['short'] or x['party']}: ATLAS {x['atlas_side']} -> Wikipedia {x['wiki_side']} (under \"{x['wiki_head']}\")")
+        for x in r.get('reviewed_kept', []):
+            L.append(f"- kept {x['short'] or x['party']} as {x['atlas_side']} (Wikipedia: {x['wiki_side']}), reviewed: {x['reviewed']}")
         for x in r['seat_diffs']:
             L.append(f"- SEATS {x['short'] or x['party']}: ATLAS {x['atlas_seats']} vs Wikipedia {x['wiki_seats']}")
         for x in r['unmatched_atlas']:

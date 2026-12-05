@@ -50,5 +50,86 @@
    "RDP": "opp"
   },
   "_note": "Government/opposition split follows the Wikipedia infoboxes of the House and Senate (New Wafd in government; Social Democratic, Reform and Development, Justice, Tagammu and Conservative in opposition)."
+ },
+ "St. Kitts and Nevis": {
+  "National Assembly": {
+   "PLP": "opp",
+   "PAM": "opp"
+  },
+  "_ruling": "St Kitts and Nevis Labour Party (SKNLP), single-party majority under PM Terrance Drew",
+  "_coalition": "SKNLP (6 of 11 elected seats)"
+ },
+ "Nicaragua": {
+  "National Assembly": {
+   "PLC": "opp",
+   "ALN": "opp",
+   "PLI": "opp",
+   "APRE": "opp"
+  },
+  "_coalition": "FSLN"
+ },
+ "Suriname": {
+  "National Assembly": {
+   "VHP": "opp"
+  }
+ },
+ "Poland": {
+  "Sejm": {
+   "Centre": "gov"
+  },
+  "Senate": {
+   "NP–C": "gov"
+  }
+ },
+ "Belarus": {
+  "Council of the Republic": {
+   "KPB": "gov"
+  }
+ },
+ "India": {
+  "Lok Sabha": {
+   "SAD": "gov"
+  }
+ },
+ "Gambia": {
+  "National Assembly": {
+   "APRC": "gov"
+  }
+ },
+ "Bangladesh": {
+  "Jatiya Sangsad (House of the Nation)": {
+   "BJP": "gov"
+  }
+ },
+ "Botswana": {
+  "National Assembly": {
+   "BCP": "opp"
+  }
+ },
+ "Pakistan": {
+  "Senate": {
+   "ANP": "support"
+  }
+ },
+ "Mauritania": {
+  "National Assembly": {
+   "UDP": "gov",
+   "El Islah": "gov"
+  }
+ },
+ "Montenegro": {
+  "Parliament of Montenegro": {
+   "HGI": "opp"
+  }
+ },
+ "Chile": {
+  "Senate": {
+   "UDI": "gov"
+  }
+ },
+ "Greenland": {
+  "Inatsisartut": {
+   "Atassut": "gov"
+  }
  }
 }

@@ -29,5 +29,68 @@
   "Qatar / Consultative Assembly (Shura Council)": "Shura Council of Qatar",
   "Croatia / Sabor (Croatian Parliament)": "Croatian Parliament",
   "Niue / Legislative Assembly": "Niue Assembly"
+ },
+ "_reviewed": {
+  "_readme": "Side differences checked by hand where ATLAS was kept against Wikipedia. Listed in the report as 'kept' until the ATLAS side changes.",
+  "Chile / Senate": {
+   "UDI": {
+    "side": "gov",
+    "why": "2026-12-04: UDI's Claudio Alvarado is Interior minister (emol.com 19 May 2026)"
+   }
+  },
+  "Greenland / Inatsisartut": {
+   "Atassut": {
+    "side": "gov",
+    "why": "2026-12-04: Atassut a remaining coalition partner after Siumut left (arctictoday.com 13 Mar 2026)"
+   }
+  },
+  "Solomon Islands / National Parliament": {
+   "UP": {
+    "side": "gov",
+    "why": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
+   },
+   "PFP": {
+    "side": "gov",
+    "why": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
+   },
+   "DAP": {
+    "side": "gov",
+    "why": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
+   },
+   "U4C": {
+    "side": "gov",
+    "why": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
+   },
+   "SIPRA": {
+    "side": "gov",
+    "why": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
+   }
+  },
+  "El Salvador / Legislative Assembly": {
+   "PCN": {
+    "side": "opp",
+    "why": "2026-12-04: no dated source for a formal alliance with Nuevas Ideas found"
+   },
+   "PDC": {
+    "side": "opp",
+    "why": "2026-12-04: no dated source for a formal alliance with Nuevas Ideas found"
+   }
+  },
+  "Gabon / National Assembly": {
+   "PDG": {
+    "side": "gov",
+    "why": "2026-12-04: attended UDB presidential-bloc meeting 2 Apr 2026 (gabonreview.com); no formal statement either way"
+   },
+   "UN": {
+    "side": "gov",
+    "why": "2026-12-04: attended UDB presidential-bloc meeting 2 Apr 2026 (gabonreview.com); no formal statement either way"
+   }
+  },
+  "Guam / Legislature of Guam": {
+   "GOP": {
+    "side": "opp",
+    "why": "2026-12-04: Nov 2026 Republican 8-7 majority is unofficial, uncertified; 39th Legislature sits Jan 2027"
+   }
+  }
  }
 }

@@ -51,6 +51,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 21,
@@ -88,6 +89,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 31,
@@ -157,6 +159,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "We Continue the Change – Democratic Bulgaria",
@@ -358,6 +361,7 @@
      "wiki_seats": 3
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Christian Democrats, Social Green Regionalist Federation and independents",
@@ -423,7 +427,8 @@
      "wiki": "Independents",
      "wiki_head": "Opposition (25)",
      "wiki_side": "opp",
-     "wiki_seats": 2
+     "wiki_seats": 2,
+     "reviewed": "2026-12-04: UDI's Claudio Alvarado is Interior minister (emol.com 19 May 2026)"
     },
     {
      "party": "Party for Democracy",
@@ -511,16 +516,6 @@
    ],
    "side_changes": [
     {
-     "party": "Independent Democratic Union",
-     "short": "UDI",
-     "atlas_side": "gov",
-     "atlas_seats": 5,
-     "wiki": "Independents",
-     "wiki_head": "Opposition (25)",
-     "wiki_side": "opp",
-     "wiki_seats": 2
-    },
-    {
      "party": "National Libertarian Party",
      "short": "PNL",
      "atlas_side": "none",
@@ -540,7 +535,8 @@
      "wiki": "Independents",
      "wiki_head": "Opposition (25)",
      "wiki_side": "opp",
-     "wiki_seats": 2
+     "wiki_seats": 2,
+     "reviewed": "2026-12-04: UDI's Claudio Alvarado is Interior minister (emol.com 19 May 2026)"
     },
     {
      "party": "Social Green Regionalist Federation",
@@ -551,6 +547,19 @@
      "wiki_head": "Opposition (25)",
      "wiki_side": "opp",
      "wiki_seats": 2
+    }
+   ],
+   "reviewed_kept": [
+    {
+     "party": "Independent Democratic Union",
+     "short": "UDI",
+     "atlas_side": "gov",
+     "atlas_seats": 5,
+     "wiki": "Independents",
+     "wiki_head": "Opposition (25)",
+     "wiki_side": "opp",
+     "wiki_seats": 2,
+     "reviewed": "2026-12-04: UDI's Claudio Alvarado is Interior minister (emol.com 19 May 2026)"
     }
    ],
    "unmatched_atlas": [
@@ -755,6 +764,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 56,
@@ -787,7 +797,8 @@
      "wiki": "PCN",
      "wiki_head": "Government (57)",
      "wiki_side": "gov",
-     "wiki_seats": 2
+     "wiki_seats": 2,
+     "reviewed": "2026-12-04: no dated source for a formal alliance with Nuevas Ideas found"
     },
     {
      "party": "Christian Democratic Party",
@@ -797,7 +808,8 @@
      "wiki": "PDC",
      "wiki_head": "Government (57)",
      "wiki_side": "gov",
-     "wiki_seats": 1
+     "wiki_seats": 1,
+     "reviewed": "2026-12-04: no dated source for a formal alliance with Nuevas Ideas found"
     },
     {
      "party": "Nationalist Republican Alliance",
@@ -820,7 +832,9 @@
      "wiki_seats": 1
     }
    ],
-   "side_changes": [
+   "side_changes": [],
+   "seat_diffs": [],
+   "reviewed_kept": [
     {
      "party": "National Coalition Party",
      "short": "PCN",
@@ -829,7 +843,8 @@
      "wiki": "PCN",
      "wiki_head": "Government (57)",
      "wiki_side": "gov",
-     "wiki_seats": 2
+     "wiki_seats": 2,
+     "reviewed": "2026-12-04: no dated source for a formal alliance with Nuevas Ideas found"
     },
     {
      "party": "Christian Democratic Party",
@@ -839,16 +854,16 @@
      "wiki": "PDC",
      "wiki_head": "Government (57)",
      "wiki_side": "gov",
-     "wiki_seats": 1
+     "wiki_seats": 1,
+     "reviewed": "2026-12-04: no dated source for a formal alliance with Nuevas Ideas found"
     }
    ],
-   "seat_diffs": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 60,
    "atlas_total": 60,
    "split": true,
-   "status": "differs"
+   "status": "match"
   },
   {
    "country": "France",
@@ -1086,6 +1101,7 @@
      "wiki_seats": 9
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "La France Insoumise – New Popular Front",
@@ -1304,6 +1320,7 @@
      "wiki_seats": 15
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Senators not on any group list",
@@ -1348,7 +1365,8 @@
      "wiki": "Republican",
      "wiki_head": "Majority",
      "wiki_side": "gov",
-     "wiki_seats": 9
+     "wiki_seats": 9,
+     "reviewed": "2026-12-04: Nov 2026 Republican 8-7 majority is unofficial, uncertified; 39th Legislature sits Jan 2027"
     },
     {
      "party": "Democratic Party of Guam",
@@ -1362,16 +1380,6 @@
     }
    ],
    "side_changes": [
-    {
-     "party": "Republican Party of Guam",
-     "short": "GOP",
-     "atlas_side": "opp",
-     "atlas_seats": 8,
-     "wiki": "Republican",
-     "wiki_head": "Majority",
-     "wiki_side": "gov",
-     "wiki_seats": 9
-    },
     {
      "party": "Democratic Party of Guam",
      "short": "Dem",
@@ -1392,7 +1400,8 @@
      "wiki": "Republican",
      "wiki_head": "Majority",
      "wiki_side": "gov",
-     "wiki_seats": 9
+     "wiki_seats": 9,
+     "reviewed": "2026-12-04: Nov 2026 Republican 8-7 majority is unofficial, uncertified; 39th Legislature sits Jan 2027"
     },
     {
      "party": "Democratic Party of Guam",
@@ -1403,6 +1412,19 @@
      "wiki_head": "Minority",
      "wiki_side": "none",
      "wiki_seats": 6
+    }
+   ],
+   "reviewed_kept": [
+    {
+     "party": "Republican Party of Guam",
+     "short": "GOP",
+     "atlas_side": "opp",
+     "atlas_seats": 8,
+     "wiki": "Republican",
+     "wiki_head": "Majority",
+     "wiki_side": "gov",
+     "wiki_seats": 9,
+     "reviewed": "2026-12-04: Nov 2026 Republican 8-7 majority is unofficial, uncertified; 39th Legislature sits Jan 2027"
     }
    ],
    "unmatched_atlas": [],
@@ -1524,6 +1546,7 @@
      "wiki_seats": 2
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 63,
@@ -1636,6 +1659,7 @@
      "wiki_seats": 6
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Centrist Reform Alliance",
@@ -1909,6 +1933,7 @@
      "wiki_seats": 2
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -2002,6 +2027,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 100,
@@ -2170,6 +2196,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 229,
@@ -2268,6 +2295,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 101,
@@ -2376,6 +2404,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 275,
@@ -2474,6 +2503,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 59,
@@ -2646,6 +2676,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Alliance for Albanians (LSh)",
@@ -2801,6 +2832,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 130,
@@ -2929,6 +2961,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 60,
@@ -2995,6 +3028,7 @@
      "wiki_seats": 7
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Speaker and Deputy Speaker (presiding officers)",
@@ -3101,6 +3135,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Nation Opportunity Wealth (N.O.W.)",
@@ -3205,6 +3240,7 @@
      "wiki_seats": 26
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 57,
@@ -3484,6 +3520,7 @@
      "wiki_seats": 13
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 600,
@@ -3582,6 +3619,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 150,
@@ -3685,6 +3723,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 30,
@@ -3854,6 +3893,7 @@
      "wiki_seats": 2
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 140,
@@ -3992,6 +4032,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 150,
@@ -4120,6 +4161,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 76,
@@ -4157,6 +4199,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 109,
@@ -4181,6 +4224,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Appointed by the President (14) and statutory members (11)",
@@ -4333,6 +4377,7 @@
      "wiki_seats": 1
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Senate club SEN 21 and Pirates",
@@ -4382,6 +4427,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 100,
@@ -4416,6 +4462,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Appointed by the President",
@@ -4496,6 +4543,7 @@
      "wiki_seats": 15
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "A Fano Tia (breakaway pro-independence group)",
@@ -4796,6 +4844,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 160,
@@ -5207,7 +5256,7 @@
     {
      "party": "Shiromani Akali Dal",
      "short": "SAD",
-     "atlas_side": "opp",
+     "atlas_side": "gov",
      "atlas_seats": 1,
      "wiki": "SAD",
      "wiki_head": "Government (319)",
@@ -5264,16 +5313,6 @@
      "wiki": "KEC",
      "wiki_head": "Official Opposition (183)",
      "wiki_side": "opp",
-     "wiki_seats": 1
-    },
-    {
-     "party": "Shiromani Akali Dal",
-     "short": "SAD",
-     "atlas_side": "opp",
-     "atlas_seats": 1,
-     "wiki": "SAD",
-     "wiki_head": "Government (319)",
-     "wiki_side": "gov",
      "wiki_seats": 1
     },
     {
@@ -5359,6 +5398,7 @@
      "wiki_seats": 4
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "AD(WPD) (abbreviation as given on Wikipedia, not expanded)",
@@ -5917,6 +5957,7 @@
      "wiki_seats": 1
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Bahujan Samaj Party",
@@ -5987,6 +6028,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -6428,6 +6470,7 @@
      "wiki_seats": 11
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 129,
@@ -6667,6 +6710,7 @@
      "wiki_seats": 13
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -7004,6 +7048,7 @@
      "wiki_seats": 16
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -7201,6 +7246,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 24,
@@ -7388,6 +7434,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 150,
@@ -7576,6 +7623,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 75,
@@ -7882,6 +7930,7 @@
      "wiki_seats": 1
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Vacant",
@@ -8079,6 +8128,7 @@
      "wiki_seats": 4
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -8177,6 +8227,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 17,
@@ -8289,6 +8340,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 150,
@@ -8362,6 +8414,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -8464,6 +8517,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 125,
@@ -8551,6 +8605,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 52,
@@ -8847,6 +8902,7 @@
      "wiki_seats": 15
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Other single-seat parties (FAN, ANR, FBG, FCL, PRA, PUND)",
@@ -9133,6 +9189,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 174,
@@ -9211,6 +9268,7 @@
      "wiki_seats": 17
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -9290,6 +9348,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 60,
@@ -9327,6 +9386,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 36,
@@ -9371,6 +9431,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Governor's appointees (independent)",
@@ -9530,6 +9591,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Alianza por Colombia (Green Alliance)",
@@ -9879,6 +9941,7 @@
      "wiki_seats": 7
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Party of the U",
@@ -10132,6 +10195,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Democratic Party of Côte d'Ivoire–RDA",
@@ -10191,7 +10255,8 @@
      "wiki": "PDG",
      "wiki_head": "Opposition (41)",
      "wiki_side": "opp",
-     "wiki_seats": 21
+     "wiki_seats": 21,
+     "reviewed": "2026-12-04: attended UDB presidential-bloc meeting 2 Apr 2026 (gabonreview.com); no formal statement either way"
     },
     {
      "party": "UDB–PDG joint tickets",
@@ -10215,7 +10280,8 @@
      "wiki": "UN",
      "wiki_head": "Opposition (41)",
      "wiki_side": "opp",
-     "wiki_seats": 2
+     "wiki_seats": 2,
+     "reviewed": "2026-12-04: attended UDB presidential-bloc meeting 2 Apr 2026 (gabonreview.com); no formal statement either way"
     },
     {
      "party": "Gabonese Social Democrats",
@@ -10285,26 +10351,6 @@
    ],
    "side_changes": [
     {
-     "party": "Gabonese Democratic Party",
-     "short": "PDG",
-     "atlas_side": "gov",
-     "atlas_seats": 17,
-     "wiki": "PDG",
-     "wiki_head": "Opposition (41)",
-     "wiki_side": "opp",
-     "wiki_seats": 21
-    },
-    {
-     "party": "National Union",
-     "short": "UN",
-     "atlas_side": "gov",
-     "atlas_seats": 2,
-     "wiki": "UN",
-     "wiki_head": "Opposition (41)",
-     "wiki_side": "opp",
-     "wiki_seats": 2
-    },
-    {
      "party": "Social Democratic Party",
      "short": "PSD",
      "atlas_side": "none",
@@ -10334,7 +10380,32 @@
      "wiki": "PDG",
      "wiki_head": "Opposition (41)",
      "wiki_side": "opp",
-     "wiki_seats": 21
+     "wiki_seats": 21,
+     "reviewed": "2026-12-04: attended UDB presidential-bloc meeting 2 Apr 2026 (gabonreview.com); no formal statement either way"
+    }
+   ],
+   "reviewed_kept": [
+    {
+     "party": "Gabonese Democratic Party",
+     "short": "PDG",
+     "atlas_side": "gov",
+     "atlas_seats": 17,
+     "wiki": "PDG",
+     "wiki_head": "Opposition (41)",
+     "wiki_side": "opp",
+     "wiki_seats": 21,
+     "reviewed": "2026-12-04: attended UDB presidential-bloc meeting 2 Apr 2026 (gabonreview.com); no formal statement either way"
+    },
+    {
+     "party": "National Union",
+     "short": "UN",
+     "atlas_side": "gov",
+     "atlas_seats": 2,
+     "wiki": "UN",
+     "wiki_head": "Opposition (41)",
+     "wiki_side": "opp",
+     "wiki_seats": 2,
+     "reviewed": "2026-12-04: attended UDB presidential-bloc meeting 2 Apr 2026 (gabonreview.com); no formal statement either way"
     }
    ],
    "unmatched_atlas": [
@@ -10451,6 +10522,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 40,
@@ -10579,6 +10651,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 580,
@@ -10727,6 +10800,7 @@
      "wiki_seats": 1
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Islamic Action Front",
@@ -10847,6 +10921,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Appointed by the King (non-partisan)",
@@ -11004,6 +11079,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Other single-seat parties (LPC, HOPE, PFD, BCM, MPS, NIP, UFC, BPP)",
@@ -11241,6 +11317,7 @@
      "wiki_seats": 2
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 93,
@@ -11329,6 +11406,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 126,
@@ -11441,6 +11519,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 169,
@@ -11503,6 +11582,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 52,
@@ -11616,6 +11696,7 @@
      "wiki_seats": 3
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "NSi, SLS and FOKUS (joint list)",
@@ -11736,6 +11817,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 40,
@@ -11773,7 +11855,7 @@
     {
      "party": "People's Labour Party",
      "short": "PLP",
-     "atlas_side": "gov",
+     "atlas_side": "opp",
      "atlas_seats": 1,
      "wiki": "PLP",
      "wiki_head": "HM Loyal Opposition",
@@ -11783,7 +11865,7 @@
     {
      "party": "People's Action Movement",
      "short": "PAM",
-     "atlas_side": "gov",
+     "atlas_side": "opp",
      "atlas_seats": 1,
      "wiki": "PAM",
      "wiki_head": "HM Loyal Opposition",
@@ -11798,29 +11880,9 @@
      "wiki": null
     }
    ],
-   "side_changes": [
-    {
-     "party": "People's Labour Party",
-     "short": "PLP",
-     "atlas_side": "gov",
-     "atlas_seats": 1,
-     "wiki": "PLP",
-     "wiki_head": "HM Loyal Opposition",
-     "wiki_side": "opp",
-     "wiki_seats": 1
-    },
-    {
-     "party": "People's Action Movement",
-     "short": "PAM",
-     "atlas_side": "gov",
-     "atlas_seats": 1,
-     "wiki": "PAM",
-     "wiki_head": "HM Loyal Opposition",
-     "wiki_side": "opp",
-     "wiki_seats": 1
-    }
-   ],
+   "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Appointed senators and ex officio Attorney General",
@@ -11962,6 +12024,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 63,
@@ -12035,6 +12098,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 21,
@@ -12062,6 +12126,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 18,
@@ -12099,6 +12164,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 21,
@@ -12257,6 +12323,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 125,
@@ -12295,6 +12362,7 @@
      "wiki_seats": 20
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -12344,6 +12412,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 47,
@@ -12391,6 +12460,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 72,
@@ -12591,6 +12661,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Other parties (fewer than 10 seats each)",
@@ -12765,6 +12836,7 @@
      "wiki_seats": 4
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 101,
@@ -12802,7 +12874,7 @@
     {
      "party": "Alliance for Patriotic Reorientation and Construction",
      "short": "APRC",
-     "atlas_side": "opp",
+     "atlas_side": "gov",
      "atlas_seats": 3,
      "wiki": "APRC",
      "wiki_head": "Government (29)",
@@ -12852,16 +12924,6 @@
      "wiki_seats": 4
     },
     {
-     "party": "Alliance for Patriotic Reorientation and Construction",
-     "short": "APRC",
-     "atlas_side": "opp",
-     "atlas_seats": 3,
-     "wiki": "APRC",
-     "wiki_head": "Government (29)",
-     "wiki_side": "gov",
-     "wiki_seats": 3
-    },
-    {
      "party": "Independents",
      "short": "Ind.",
      "atlas_side": "none",
@@ -12873,6 +12935,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 58,
@@ -13042,6 +13105,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Vacant",
@@ -13232,6 +13296,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Ak Zhol Democratic Party",
@@ -13352,6 +13417,7 @@
      "wiki_seats": 1
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Coalition for Democratic Change",
@@ -13560,6 +13626,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 73,
@@ -13647,7 +13714,7 @@
     {
      "party": "Croatian Civic Initiative",
      "short": "HGI",
-     "atlas_side": "gov",
+     "atlas_side": "opp",
      "atlas_seats": 1,
      "wiki": "HGI",
      "wiki_head": "Opposition (30)",
@@ -13655,18 +13722,7 @@
      "wiki_seats": 1
     }
    ],
-   "side_changes": [
-    {
-     "party": "Croatian Civic Initiative",
-     "short": "HGI",
-     "atlas_side": "gov",
-     "atlas_seats": 1,
-     "wiki": "HGI",
-     "wiki_head": "Opposition (30)",
-     "wiki_side": "opp",
-     "wiki_seats": 1
-    }
-   ],
+   "side_changes": [],
    "seat_diffs": [
     {
      "party": "Europe Now!",
@@ -13679,6 +13735,7 @@
      "wiki_seats": 19
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Together! (DPS–SD–LP–UDSh)",
@@ -14061,6 +14118,7 @@
      "wiki_seats": 8
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Opportunity Party",
@@ -14177,7 +14235,7 @@
     {
      "party": "Centre",
      "short": "Centre",
-     "atlas_side": "opp",
+     "atlas_side": "gov",
      "atlas_seats": 15,
      "wiki": "Centre",
      "wiki_head": "Government (Tusk III) (237)",
@@ -14227,16 +14285,6 @@
    ],
    "side_changes": [
     {
-     "party": "Centre",
-     "short": "Centre",
-     "atlas_side": "opp",
-     "atlas_seats": 15,
-     "wiki": "Centre",
-     "wiki_head": "Government (Tusk III) (237)",
-     "wiki_side": "gov",
-     "wiki_seats": 15
-    },
-    {
      "party": "Independents",
      "short": "Ind.",
      "atlas_side": "none",
@@ -14279,6 +14327,7 @@
      "wiki_seats": 3
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Confederation",
@@ -14361,7 +14410,7 @@
     {
      "party": "NP–C caucus",
      "short": "NP–C",
-     "atlas_side": "opp",
+     "atlas_side": "gov",
      "atlas_seats": 6,
      "wiki": "NP–C",
      "wiki_head": "Government (64)",
@@ -14409,25 +14458,15 @@
      "wiki_seats": 1
     }
    ],
-   "side_changes": [
-    {
-     "party": "NP–C caucus",
-     "short": "NP–C",
-     "atlas_side": "opp",
-     "atlas_seats": 6,
-     "wiki": "NP–C",
-     "wiki_head": "Government (64)",
-     "wiki_side": "gov",
-     "wiki_seats": 6
-    }
-   ],
+   "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 100,
    "atlas_total": 100,
    "split": true,
-   "status": "differs"
+   "status": "match"
   },
   {
    "country": "San Marino",
@@ -14509,6 +14548,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 60,
@@ -14551,7 +14591,8 @@
      "wiki": "UP",
      "wiki_head": "Opposition (28)",
      "wiki_side": "opp",
-     "wiki_seats": 6
+     "wiki_seats": 6,
+     "reviewed": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
     },
     {
      "party": "People First Party",
@@ -14561,7 +14602,8 @@
      "wiki": "PFP",
      "wiki_head": "Opposition (28)",
      "wiki_side": "opp",
-     "wiki_seats": 3
+     "wiki_seats": 3,
+     "reviewed": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
     },
     {
      "party": "Kadere Party",
@@ -14581,7 +14623,8 @@
      "wiki": "DAP",
      "wiki_head": "Opposition (28)",
      "wiki_side": "opp",
-     "wiki_seats": 1
+     "wiki_seats": 1,
+     "reviewed": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
     },
     {
      "party": "U4C",
@@ -14591,7 +14634,8 @@
      "wiki": "U4C",
      "wiki_head": "Opposition (28)",
      "wiki_side": "opp",
-     "wiki_seats": 1
+     "wiki_seats": 1,
+     "reviewed": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
     },
     {
      "party": "Solomon Islands People's Alliance (SIPRA)",
@@ -14601,7 +14645,8 @@
      "wiki": "SIPRA",
      "wiki_head": "Opposition (28)",
      "wiki_side": "opp",
-     "wiki_seats": 1
+     "wiki_seats": 1,
+     "reviewed": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
     },
     {
      "party": "Independents",
@@ -14614,7 +14659,9 @@
      "wiki_seats": 11
     }
    ],
-   "side_changes": [
+   "side_changes": [],
+   "seat_diffs": [],
+   "reviewed_kept": [
     {
      "party": "United Party",
      "short": "UP",
@@ -14623,7 +14670,8 @@
      "wiki": "UP",
      "wiki_head": "Opposition (28)",
      "wiki_side": "opp",
-     "wiki_seats": 6
+     "wiki_seats": 6,
+     "reviewed": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
     },
     {
      "party": "People First Party",
@@ -14633,7 +14681,8 @@
      "wiki": "PFP",
      "wiki_head": "Opposition (28)",
      "wiki_side": "opp",
-     "wiki_seats": 3
+     "wiki_seats": 3,
+     "reviewed": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
     },
     {
      "party": "Democratic Alliance Party",
@@ -14643,7 +14692,8 @@
      "wiki": "DAP",
      "wiki_head": "Opposition (28)",
      "wiki_side": "opp",
-     "wiki_seats": 1
+     "wiki_seats": 1,
+     "reviewed": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
     },
     {
      "party": "U4C",
@@ -14653,7 +14703,8 @@
      "wiki": "U4C",
      "wiki_head": "Opposition (28)",
      "wiki_side": "opp",
-     "wiki_seats": 1
+     "wiki_seats": 1,
+     "reviewed": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
     },
     {
      "party": "Solomon Islands People's Alliance (SIPRA)",
@@ -14663,16 +14714,16 @@
      "wiki": "SIPRA",
      "wiki_head": "Opposition (28)",
      "wiki_side": "opp",
-     "wiki_seats": 1
+     "wiki_seats": 1,
+     "reviewed": "2026-12-04: part of the bloc that ousted Manele; Wale PM since 15 May 2026 (nit.com.au, idea.int May 2026); party list of Wale cabinet not confirmed"
     }
    ],
-   "seat_diffs": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 50,
    "atlas_total": 50,
    "split": true,
-   "status": "differs"
+   "status": "match"
   },
   {
    "country": "St. Pierre and Miquelon",
@@ -14729,6 +14780,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 403,
@@ -14766,6 +14818,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 15,
@@ -14875,6 +14928,7 @@
      "wiki_seats": 7
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -15016,6 +15070,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 28,
@@ -15164,6 +15219,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 130,
@@ -15252,6 +15308,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 36,
@@ -15300,6 +15357,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 125,
@@ -15358,6 +15416,7 @@
      "wiki_seats": 55
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -15640,6 +15699,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 151,
@@ -15785,6 +15845,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Vacant/unlisted",
@@ -16072,6 +16133,7 @@
      "wiki_seats": 5
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 179,
@@ -16124,6 +16186,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Elected members (non-partisan)",
@@ -16257,6 +16320,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 150,
@@ -16481,6 +16545,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "National Sovereignty Alliance",
@@ -16772,6 +16837,7 @@
      "wiki_seats": 3
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Wiper Democratic Movement",
@@ -16893,6 +16959,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 67,
@@ -16930,6 +16997,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 200,
@@ -16967,6 +17035,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 79,
@@ -17024,6 +17093,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 11,
@@ -17051,7 +17121,7 @@
     {
      "party": "Constitutionalist Liberal Party",
      "short": "PLC",
-     "atlas_side": "gov",
+     "atlas_side": "opp",
      "atlas_seats": 9,
      "wiki": "PLC",
      "wiki_head": "Opposition (14)",
@@ -17061,7 +17131,7 @@
     {
      "party": "Nicaraguan Liberal Alliance",
      "short": "ALN",
-     "atlas_side": "gov",
+     "atlas_side": "opp",
      "atlas_seats": 2,
      "wiki": "ALN",
      "wiki_head": "Opposition (14)",
@@ -17078,7 +17148,7 @@
     {
      "party": "Independent Liberal Party",
      "short": "PLI",
-     "atlas_side": "gov",
+     "atlas_side": "opp",
      "atlas_seats": 1,
      "wiki": "PLI",
      "wiki_head": "Opposition (14)",
@@ -17095,7 +17165,7 @@
     {
      "party": "APRE",
      "short": "APRE",
-     "atlas_side": "gov",
+     "atlas_side": "opp",
      "atlas_seats": 1,
      "wiki": "APRE",
      "wiki_head": "Opposition (14)",
@@ -17110,53 +17180,12 @@
      "wiki": null
     }
    ],
-   "side_changes": [
-    {
-     "party": "Constitutionalist Liberal Party",
-     "short": "PLC",
-     "atlas_side": "gov",
-     "atlas_seats": 9,
-     "wiki": "PLC",
-     "wiki_head": "Opposition (14)",
-     "wiki_side": "opp",
-     "wiki_seats": 9
-    },
-    {
-     "party": "Nicaraguan Liberal Alliance",
-     "short": "ALN",
-     "atlas_side": "gov",
-     "atlas_seats": 2,
-     "wiki": "ALN",
-     "wiki_head": "Opposition (14)",
-     "wiki_side": "opp",
-     "wiki_seats": 2
-    },
-    {
-     "party": "Independent Liberal Party",
-     "short": "PLI",
-     "atlas_side": "gov",
-     "atlas_seats": 1,
-     "wiki": "PLI",
-     "wiki_head": "Opposition (14)",
-     "wiki_side": "opp",
-     "wiki_seats": 2
-    },
-    {
-     "party": "APRE",
-     "short": "APRE",
-     "atlas_side": "gov",
-     "atlas_seats": 1,
-     "wiki": "APRE",
-     "wiki_head": "Opposition (14)",
-     "wiki_side": "opp",
-     "wiki_seats": 1
-    }
-   ],
+   "side_changes": [],
    "seat_diffs": [
     {
      "party": "Independent Liberal Party",
      "short": "PLI",
-     "atlas_side": "gov",
+     "atlas_side": "opp",
      "atlas_seats": 1,
      "wiki": "PLI",
      "wiki_head": "Opposition (14)",
@@ -17164,6 +17193,7 @@
      "wiki_seats": 2
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "YATAMA",
@@ -17449,6 +17479,7 @@
      "wiki_seats": 4
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Sunni Ittehad Council",
@@ -17533,7 +17564,7 @@
     {
      "party": "Awami National Party",
      "short": "ANP",
-     "atlas_side": "opp",
+     "atlas_side": "support",
      "atlas_seats": 3,
      "wiki": "ANP",
      "wiki_head": "Government (65)",
@@ -17640,7 +17671,7 @@
     {
      "party": "Awami National Party",
      "short": "ANP",
-     "atlas_side": "opp",
+     "atlas_side": "support",
      "atlas_seats": 3,
      "wiki": "ANP",
      "wiki_head": "Government (65)",
@@ -17680,6 +17711,7 @@
      "wiki_seats": 14
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "PML-Q",
@@ -17860,6 +17892,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 230,
@@ -17960,6 +17993,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Speaker and Attorney General (non-elected)",
@@ -18197,6 +18231,7 @@
      "wiki_seats": 57
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Other small government-side parties (9 parties, 1 seat each)",
@@ -18476,6 +18511,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 529,
@@ -18524,6 +18560,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 500,
@@ -18612,6 +18649,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 220,
@@ -18871,6 +18909,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "HDZ 1990",
@@ -19116,6 +19155,7 @@
      "wiki_seats": 4
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "SDS (Serb caucus)",
@@ -19329,6 +19369,7 @@
      "wiki_seats": 5
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Vacant",
@@ -19445,6 +19486,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 100,
@@ -19524,6 +19566,7 @@
      "wiki_seats": 3
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -19601,6 +19644,7 @@
      "wiki_seats": 58
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "UDJ–PDD coalition",
@@ -19695,6 +19739,7 @@
      "wiki_seats": 74
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Opposition parties and independents",
@@ -19847,6 +19892,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 630,
@@ -19909,6 +19955,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 65,
@@ -20064,6 +20111,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Independents",
@@ -20224,6 +20272,7 @@
      "wiki_seats": 17
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Independents",
@@ -20372,6 +20421,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 45,
@@ -20429,6 +20479,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 25,
@@ -20581,6 +20632,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Party of Progress and Socialism",
@@ -20938,6 +20990,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 120,
@@ -21069,6 +21122,7 @@
      "wiki_seats": 3
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Independent",
@@ -21235,6 +21289,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 165,
@@ -21420,6 +21475,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "uMkhonto weSizwe",
@@ -21546,6 +21602,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 65,
@@ -21735,6 +21792,7 @@
      "wiki_seats": 19
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 453,
@@ -21759,6 +21817,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Locally elected members (non-partisan lists; breakdown not available)",
@@ -21893,6 +21952,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 13,
@@ -21950,7 +22010,7 @@
     {
      "party": "Bangladesh Jatiya Party",
      "short": "BJP",
-     "atlas_side": "opp",
+     "atlas_side": "gov",
      "atlas_seats": 1,
      "wiki": "BJP",
      "wiki_head": "Government (249)",
@@ -22030,16 +22090,6 @@
    ],
    "side_changes": [
     {
-     "party": "Bangladesh Jatiya Party",
-     "short": "BJP",
-     "atlas_side": "opp",
-     "atlas_seats": 1,
-     "wiki": "BJP",
-     "wiki_head": "Government (249)",
-     "wiki_side": "gov",
-     "wiki_seats": 1
-    },
-    {
      "party": "Gono Odhikar Parishad",
      "short": "GOP",
      "atlas_side": "none",
@@ -22092,6 +22142,7 @@
      "wiki_seats": 7
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -22146,7 +22197,7 @@
     {
      "party": "Botswana Congress Party",
      "short": "BCP",
-     "atlas_side": "gov",
+     "atlas_side": "opp",
      "atlas_seats": 15,
      "wiki": "Botswana Congress Party",
      "wiki_head": "Official opposition",
@@ -22216,16 +22267,6 @@
    ],
    "side_changes": [
     {
-     "party": "Botswana Congress Party",
-     "short": "BCP",
-     "atlas_side": "gov",
-     "atlas_seats": 15,
-     "wiki": "Botswana Congress Party",
-     "wiki_head": "Official opposition",
-     "wiki_side": "opp",
-     "wiki_seats": 15
-    },
-    {
      "party": "Independents",
      "short": "Ind.",
      "atlas_side": "none",
@@ -22247,6 +22288,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 68,
@@ -22355,6 +22397,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 343,
@@ -22473,6 +22516,7 @@
      "wiki_seats": 13
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 105,
@@ -22551,6 +22595,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 57,
@@ -22609,6 +22654,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Appointed senators (on PM's advice)",
@@ -22731,6 +22777,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 276,
@@ -22790,6 +22837,7 @@
      "wiki_seats": 12
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -22842,6 +22890,7 @@
      "wiki_seats": 8
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -23020,6 +23069,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Turkish Democratic Party of Kosovo",
@@ -23271,6 +23321,7 @@
      "wiki_seats": 8
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Farmers and Greens Union",
@@ -23344,7 +23395,7 @@
     {
      "party": "Union for Democracy and Progress",
      "short": "UDP",
-     "atlas_side": "opp",
+     "atlas_side": "gov",
      "atlas_seats": 10,
      "wiki": "UDP",
      "wiki_head": "Government (129)",
@@ -23374,7 +23425,7 @@
     {
      "party": "El Islah",
      "short": "El Islah",
-     "atlas_side": "opp",
+     "atlas_side": "gov",
      "atlas_seats": 6,
      "wiki": "El Islah",
      "wiki_head": "Government (129)",
@@ -23484,31 +23535,11 @@
    ],
    "side_changes": [
     {
-     "party": "Union for Democracy and Progress",
-     "short": "UDP",
-     "atlas_side": "opp",
-     "atlas_seats": 10,
-     "wiki": "UDP",
-     "wiki_head": "Government (129)",
-     "wiki_side": "gov",
-     "wiki_seats": 10
-    },
-    {
      "party": "National Democratic Alliance",
      "short": "AND",
      "atlas_side": "none",
      "atlas_seats": 6,
      "wiki": "AND",
-     "wiki_head": "Government (129)",
-     "wiki_side": "gov",
-     "wiki_seats": 6
-    },
-    {
-     "party": "El Islah",
-     "short": "El Islah",
-     "atlas_side": "opp",
-     "atlas_seats": 6,
-     "wiki": "El Islah",
      "wiki_head": "Government (129)",
      "wiki_side": "gov",
      "wiki_seats": 6
@@ -23595,6 +23626,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 176,
@@ -23652,6 +23684,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 250,
@@ -23774,6 +23807,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Unreconciled (source figures sum to 108)",
@@ -23927,6 +23961,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 360,
@@ -23965,6 +24000,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 45,
@@ -24034,6 +24070,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Student List",
@@ -24225,6 +24262,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 300,
@@ -24252,7 +24290,7 @@
     {
      "party": "Progressive Reform Party",
      "short": "VHP",
-     "atlas_side": "gov",
+     "atlas_side": "opp",
      "atlas_seats": 17,
      "wiki": "VHP",
      "wiki_head": "Opposition (17)",
@@ -24312,16 +24350,6 @@
    ],
    "side_changes": [
     {
-     "party": "Progressive Reform Party",
-     "short": "VHP",
-     "atlas_side": "gov",
-     "atlas_seats": 17,
-     "wiki": "VHP",
-     "wiki_head": "Opposition (17)",
-     "wiki_side": "opp",
-     "wiki_seats": 17
-    },
-    {
      "party": "Alternative 2020",
      "short": "A20",
      "atlas_side": "none",
@@ -24333,6 +24361,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 51,
@@ -24421,6 +24450,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 113,
@@ -24445,6 +24475,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Senators (41 indirectly elected, 20 appointed; party breakdown not found, UNIR-dominated)",
@@ -24607,6 +24638,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 17,
@@ -24669,6 +24701,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Government senators (appointed on PM's advice, incl. 1 from Barbuda)",
@@ -24738,6 +24771,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 30,
@@ -24816,6 +24850,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 21,
@@ -25083,6 +25118,7 @@
      "wiki_seats": 10
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Workers' Party federation (PT–PCdoB–PV)",
@@ -25244,6 +25280,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Ex officio members (Deputy Governor, Attorney General)",
@@ -25475,6 +25512,7 @@
      "wiki_seats": 2
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Independent Democratic Serb Party",
@@ -25721,6 +25759,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 190,
@@ -25819,6 +25858,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 32,
@@ -25917,6 +25957,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 33,
@@ -26066,6 +26107,7 @@
      "wiki_seats": 13
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 300,
@@ -26154,6 +26196,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 128,
@@ -26340,6 +26383,7 @@
      "wiki_seats": 5
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "B'Yachad (Together)",
@@ -26462,6 +26506,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 60,
@@ -26651,6 +26696,7 @@
      "wiki_seats": 1
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -26710,6 +26756,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Independents / non-partisan (14 village + 6 common roll)",
@@ -26887,6 +26934,7 @@
      "wiki_seats": 3
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -27062,6 +27110,7 @@
      "wiki_seats": 13
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "AMT",
@@ -27222,6 +27271,7 @@
      "wiki_seats": 25
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "PACE",
@@ -27288,6 +27338,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 34,
@@ -27391,6 +27442,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 100,
@@ -27499,6 +27551,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 349,
@@ -27557,6 +27610,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -27820,6 +27874,7 @@
      "wiki_seats": 8
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 649,
@@ -28029,6 +28084,7 @@
      "wiki_seats": 45
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 794,
@@ -28116,6 +28172,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 301,
@@ -28367,6 +28424,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Federal Innovation",
@@ -28558,6 +28616,7 @@
      "wiki_seats": 4
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Popular bloc (Justicialist/Peronist)",
@@ -28748,6 +28807,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 110,
@@ -28775,7 +28835,7 @@
     {
      "party": "Communist Party of Belarus",
      "short": "KPB",
-     "atlas_side": "opp",
+     "atlas_side": "gov",
      "atlas_seats": 1,
      "wiki": "Communist Party",
      "wiki_head": "Government (64)",
@@ -28795,16 +28855,6 @@
    ],
    "side_changes": [
     {
-     "party": "Communist Party of Belarus",
-     "short": "KPB",
-     "atlas_side": "opp",
-     "atlas_seats": 1,
-     "wiki": "Communist Party",
-     "wiki_head": "Government (64)",
-     "wiki_side": "gov",
-     "wiki_seats": 1
-    },
-    {
      "party": "Independents (incl. 8 presidential appointees)",
      "short": "Ind.",
      "atlas_side": "none",
@@ -28816,6 +28866,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 64,
@@ -28925,6 +28976,7 @@
      "wiki_seats": 2
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 15,
@@ -28991,6 +29043,7 @@
      "wiki_seats": 15
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Vacant (runoff results pending)",
@@ -29147,6 +29200,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 151,
@@ -29233,6 +29287,7 @@
      "wiki_seats": 26
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "People First Party",
@@ -29303,21 +29358,11 @@
      "wiki": "Atassut",
      "wiki_head": "Opposition (12)",
      "wiki_side": "opp",
-     "wiki_seats": 2
+     "wiki_seats": 2,
+     "reviewed": "2026-12-04: Atassut a remaining coalition partner after Siumut left (arctictoday.com 13 Mar 2026)"
     }
    ],
-   "side_changes": [
-    {
-     "party": "Atassut",
-     "short": "Atassut",
-     "atlas_side": "gov",
-     "atlas_seats": 2,
-     "wiki": "Atassut",
-     "wiki_head": "Opposition (12)",
-     "wiki_side": "opp",
-     "wiki_seats": 2
-    }
-   ],
+   "side_changes": [],
    "seat_diffs": [
     {
      "party": "Democrats",
@@ -29338,6 +29383,19 @@
      "wiki_head": "Opposition (12)",
      "wiki_side": "opp",
      "wiki_seats": 2
+    }
+   ],
+   "reviewed_kept": [
+    {
+     "party": "Atassut",
+     "short": "Atassut",
+     "atlas_side": "gov",
+     "atlas_seats": 2,
+     "wiki": "Atassut",
+     "wiki_head": "Opposition (12)",
+     "wiki_side": "opp",
+     "wiki_seats": 2,
+     "reviewed": "2026-12-04: Atassut a remaining coalition partner after Siumut left (arctictoday.com 13 Mar 2026)"
     }
    ],
    "unmatched_atlas": [],
@@ -29619,6 +29677,7 @@
      "wiki_seats": 34
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -29782,6 +29841,7 @@
      "wiki_seats": 10
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Forza Italia–Berlusconi Presidente–EPP",
@@ -29907,6 +29967,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Pro-establishment directly elected (ACUM 3, UNIPRO 2, UPD 2, UGM 2, AGMM 2)",
@@ -30120,6 +30181,7 @@
      "wiki_seats": 29
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 500,
@@ -30204,6 +30266,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "No party",
@@ -30534,6 +30597,7 @@
      "wiki_seats": 1
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 103,
@@ -30612,6 +30676,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 42,
@@ -30786,6 +30851,7 @@
      "wiki_seats": 1
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 450,
@@ -30863,6 +30929,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 178,
@@ -30931,6 +30998,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 149,
@@ -31144,6 +31212,7 @@
      "wiki_seats": 5
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Adelante Andalucía",
@@ -31298,6 +31367,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Others (Compromís, BNG, CCa, AHI, UPN, MM, EiFS, ASG, GBai)",
@@ -31649,6 +31719,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 200,
@@ -31807,6 +31878,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 46,
@@ -31865,6 +31937,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 41,
@@ -31912,6 +31985,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 31,
@@ -31988,6 +32062,7 @@
      "wiki_seats": 217
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Not yet called / not assigned in AP count",
@@ -32110,6 +32185,7 @@
      "wiki_seats": 53
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 100,
@@ -32266,6 +32342,7 @@
      "wiki_seats": 171
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "To be determined",
@@ -32321,6 +32398,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 105,
@@ -32479,6 +32557,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 150,
@@ -32596,6 +32675,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 60,
@@ -32630,6 +32710,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Appointed members (non-partisan)",
@@ -32860,6 +32941,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 188,
@@ -32894,6 +32976,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Others / opposition",
@@ -33146,6 +33229,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 596,
@@ -33300,6 +33384,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Seven other government parties with 1 seat each (Will of a Generation, FEP, REP, Sadat, ADNP, DGP, Consciousness)",
@@ -33528,6 +33613,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 200,
@@ -33565,6 +33651,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 15,
@@ -33606,6 +33693,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Government-advised appointees",
@@ -33711,6 +33799,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 175,
@@ -33798,6 +33887,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 163,
@@ -33830,6 +33920,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 19,
@@ -33908,6 +33999,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 0,
@@ -34066,6 +34158,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 80,
@@ -34264,6 +34357,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 45,
@@ -34418,6 +34512,7 @@
      "wiki_seats": 27
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Rwandan Patriotic Front",
@@ -34517,6 +34612,7 @@
      "wiki_seats": 86
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -34737,6 +34833,7 @@
     }
    ],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 225,
@@ -34839,6 +34936,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 161,
@@ -34921,6 +35019,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -34993,6 +35092,7 @@
      "wiki_seats": 16
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [],
    "wiki_total": 30,
@@ -35030,6 +35130,7 @@
    ],
    "side_changes": [],
    "seat_diffs": [],
+   "reviewed_kept": [],
    "unmatched_atlas": [],
    "unmatched_wiki": [
     {
@@ -35140,6 +35241,7 @@
      "wiki_seats": 15
     }
    ],
+   "reviewed_kept": [],
    "unmatched_atlas": [
     {
      "party": "Youth",
