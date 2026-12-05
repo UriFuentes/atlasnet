@@ -480,3 +480,21 @@ def test_group_dashboard_keeps_globe_centred(apage):
     assert apage.evaluate('()=>__atlas.world.globeOffset()') == with_country
     apage.click('#close')
     assert apage.evaluate('()=>__atlas.world.globeOffset()') != with_country
+
+
+def test_country_label_white_unless_news_overlay(browser):
+    pg = boot(browser, storage=[['atlas-mode', 'news'], ['atlas-ovl', '0']])
+    pg.wait_for_function('()=>__atlas.S.heat&&Object.keys(__atlas.S.heat).length')
+    n = pg.evaluate('()=>Object.keys(__atlas.S.heat)[0]')
+    bg = lambda: pg.evaluate('()=>getComputedStyle(document.querySelector(".tag .n")).backgroundColor')
+    pg.evaluate('n=>openCountry(n,false)', n)
+    assert bg() == 'rgb(255, 255, 255)'
+    pg.evaluate('()=>document.querySelector("[data-ov]").click()')
+    assert bg() != 'rgb(255, 255, 255)'
+    pg.evaluate('()=>setMode("econ")')
+    assert bg() == 'rgb(255, 255, 255)'
+    pg.evaluate('()=>setMode("news")')
+    pg.evaluate('()=>document.querySelector("[data-ov]").click()')
+    assert bg() == 'rgb(255, 255, 255)'
+    assert pg.errors == [], pg.errors
+    pg.context.close()

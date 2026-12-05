@@ -350,7 +350,9 @@ function baseBlit(x,r){const B=MAP.base;if(B.full){x.drawImage(B.full,r.x,r.y,r.
  for(const [c,y] of B.caps){const y0=Math.max(r.y,y),y1=Math.min(r.y+r.h,y+c.height);if(y1>y0)x.drawImage(c,r.x,y0-y,r.w,y1-y0,r.x,y0,r.w,y1-y0)}}
 /* every colour-layer redraw goes through one queue: calls made in the same task (setDay, openCountry, a filter click ...) collapse
    into a single paint and a single texture upload, and a patch (the click flicker) uploads only its own rectangle to the GPU */
-function drawPolys(){S.heat=heat();MAP.full=true;mapQueue()}
+function drawPolys(){S.heat=heat();MAP.full=true;mapQueue();tagTint()}
+function tagC(n){const h=newsMode()&&S.ov&&!S.story&&S.heat&&S.heat[n];return h?CATS[h.cat].c:'#ffffff'}
+function tagTint(){if(S.tagEl&&S.country)S.tagEl.style.setProperty('--c',tagC(S.country))}
 function drawPolysRegion(r){if(!MAP.full)MAP.rects.push(r);mapQueue()}
 function mapQueue(){if(!MAP.q){MAP.q=true;queueMicrotask(mapFlush)}}
 function mapFlush(){MAP.q=false;if(!MAP.base)return;const x=MAP.ctx,k=MAP.W/4096;
@@ -780,10 +782,11 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
  return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
 function openCountry(name,go){const f=S.byName[name];if(!f)return;if(S.ally)S.ally.sel=null;const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS)drawPolys();if(!same)blip(660,.07);if(go)flickerCountry(name);
- const [lng,lat]=f.properties.c,h=S.heat&&S.heat[name],c=h?CATS[h.cat].c:'#ffffff';
- if(!same){const el=document.createElement('div');el.className='tag';el.style.setProperty('--c',c);
+ const [lng,lat]=f.properties.c;
+ if(!same){const el=document.createElement('div');el.className='tag';S.tagEl=el;
   const a=document.createElement('span');a.className='c';a.textContent=fmtLL(lat,lng);const b=document.createElement('span');b.className='n';b.textContent=name.toUpperCase();el.append(a,b);
   world.htmlElementsData([{lat,lng,el}]).htmlLat('lat').htmlLng('lng').htmlElement('el')}
+ tagTint();
  const mine=sorted(visible().filter(s=>s.countries.includes(name))),t=S.ctab;
  $('#sidehead').textContent='COUNTRY';
  const news=mine.length?mine.map(s=>`<button class="item" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c};padding-inline:0"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty">No stories involving '+esc(name)+' today'+(S.on.size<5?' with these filters':'')+'.</div>';
