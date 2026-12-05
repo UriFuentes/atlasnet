@@ -312,9 +312,11 @@ const world=new Globe($('#globe'),{animateIn:true})
  .htmlElementsData([]).htmlAltitude(.02);
 try{const m=world.globeMaterial();m.color&&m.color.set('#a9adb2')}catch(e){}
 const ctr=world.controls();ctr.autoRotate=true;ctr.autoRotateSpeed=.35;ctr.minDistance=115;ctr.maxDistance=900;
-let idleT;ctr.addEventListener('start',()=>{ctr.autoRotate=false;clearTimeout(idleT);idleT=setTimeout(()=>{if(!S.story&&!S.country)ctr.autoRotate=true},45000)});
+let idleT;ctr.addEventListener('start',()=>{ctr.autoRotate=false;clearTimeout(idleT);idleT=setTimeout(()=>{if(!sideOn())ctr.autoRotate=true},45000)});
 function size(){world.width(innerWidth).height(innerHeight);sizeLabels();offset()}
-function offset(){let x=0,y=0;if(mobile()){if(S.story||S.country)y=-innerHeight*.22}else{x=(($('#brief').offsetWidth||0)+12)/2;if(S.story||S.country)x-=(($('#side').offsetWidth||0)+12)/2}
+/* the side panel is open for a story, a country or an alliance group's dashboard */
+const sideOn=()=>!!(S.story||S.country||S.ally&&S.ally.sel);
+function offset(){let x=0,y=0;if(mobile()){if(sideOn())y=-innerHeight*.22}else{x=(($('#brief').offsetWidth||0)+12)/2;if(sideOn())x-=(($('#side').offsetWidth||0)+12)/2}
  try{world.globeOffset([x,y])}catch(e){}lastCam=''}
 addEventListener('resize',size);
 

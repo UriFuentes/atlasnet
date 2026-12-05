@@ -471,3 +471,12 @@ def test_tab_group_link_in_alliances_mode_isolates(apage):
     apage.click('#card [data-ally-g="nato"]')
     assert apage.evaluate('()=>[...__atlas.S.ally.shown]') == ['nato']
     assert apage.evaluate('()=>[...document.querySelectorAll("#list [data-ally-t][aria-pressed=true]")].map(b=>b.dataset.allyT)') == ['nato']
+
+
+def test_group_dashboard_keeps_globe_centred(apage):
+    apage.evaluate('()=>{__atlas.S.ctab="alliances";openCountry("Turkey",false)}')
+    with_country = apage.evaluate('()=>__atlas.world.globeOffset()')
+    apage.evaluate('()=>openGroup("nato")')
+    assert apage.evaluate('()=>__atlas.world.globeOffset()') == with_country
+    apage.click('#close')
+    assert apage.evaluate('()=>__atlas.world.globeOffset()') != with_country
