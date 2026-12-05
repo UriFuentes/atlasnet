@@ -157,7 +157,7 @@ footer:hover .track{animation-play-state:paused}
 .track button:hover{color:#fff}
 @keyframes tick{to{transform:translateX(-50%)}}
 /* legend + tag */
-.legend{position:fixed;right:16px;bottom:calc(var(--tick) + 14px);z-index:10;display:flex;gap:12px;font:11px "IBM Plex Mono",monospace;color:var(--dim);transition:right .35s}
+.legend{position:fixed;right:16px;bottom:calc(var(--tick) + 14px);z-index:10;display:flex;align-items:center;gap:12px;font:11px "IBM Plex Mono",monospace;color:var(--dim);transition:right .35s}
 body.sideopen .legend{right:calc(var(--right) + 30px)}
 .legend span{display:inline-flex;align-items:center;gap:5px}.legend i{width:7px;height:7px;border-radius:50%;background:var(--c)}
 .tag{pointer-events:none;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:flex-start;gap:2px;font-family:"IBM Plex Mono",monospace}
@@ -188,6 +188,8 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}
  .card h2{font-size:20px}
 }
 @media (prefers-reduced-motion:reduce){.track{animation:none}.live i{animation:none}}
+.ovsw{height:24px;padding:0 8px;font-size:11px}
+@media (max-width:760px){body:not(.econ):not(.elon) .legend{display:flex;left:12px;right:auto;bottom:calc(var(--tick) + 66px)}body:not(.econ):not(.elon) .legend span{display:none}body:not(.econ):not(.elon) #brief.up~.legend,body:not(.econ):not(.elon).sideopen .legend{display:none}}
 </style>
 </head>
 <body>
@@ -241,7 +243,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rgba=(hex,a)=>{const n=parseInt(hex.slice(1),16);return `rgba(${n>>16},${n>>8&255},${n&255},${a})`};
 const mobile=()=>innerWidth<=760;
-const S={news:null,countries:[],byName:{},cities:[],day:0,on:new Set(Object.keys(CATS)),story:null,country:null,alt:2.4,small:false,flick:null};
+const S={news:null,countries:[],byName:{},cities:[],day:0,on:new Set(Object.keys(CATS)),story:null,country:null,alt:2.4,small:false,flick:null,ov:false};/* ov: country colour overlay in News (off by default) */
 
 /* ---------- boot ---------- */
 const log=(t,ok)=>{$('#bootlog').innerHTML+=`<br>${ok?'<span class="ok">[ OK ]</span> ':'… '}${esc(t)}`};
@@ -256,6 +258,9 @@ async function getJSON(url,label){
 
 /* ---------- sound ---------- */
 let AC=null,sfx=false;
+/* lock-on sound (sample A, soft blip): a short sine with a 4 ms attack so it doesn't click */
+function lockBlip(){if(!sfx||!AC)return;const t=AC.currentTime,o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.value=1320;
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.048,t+.004);g.gain.exponentialRampToValueAtTime(.0001,t+.07);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+.09)}
 function blip(f=880,d=.06,v=.04){if(!sfx||!AC)return;const o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(v,AC.currentTime);g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d)}
 $('#snd').addEventListener('click',()=>{try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();AC.resume()}catch(e){}sfx=!sfx;$('#snd').setAttribute('aria-pressed',sfx);$('#snd').textContent=sfx?'SFX ON':'SFX OFF';blip(1200,.08)});
 
@@ -343,8 +348,11 @@ function paintPolys(x,k){const H=S.heat;x.lineJoin='round';
    each(x,f,()=>{if(c){x.fillStyle=rgba(c,.62);x.fill(f.path,'evenodd');x.strokeStyle=rgba(c,.95);x.lineWidth=1.2*k;x.stroke(f.path)}
     if(n===S.country&&!flickPaint(x,f,k,true)){x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
   drawEl(x,k);return}
- for(const f of S.countries){const n=f.properties.n,h=H[n];if(!h&&n!==S.country)continue;const i=h?h.n/S.max:0;
-  each(x,f,()=>{if(h){x.fillStyle=rgba(CATS[h.cat].c,.16+.36*i);x.fill(f.path,'evenodd');x.strokeStyle=rgba(CATS[h.cat].c,.6+.4*i);x.lineWidth=1.6*k;x.stroke(f.path)}
+ /* a selected story shades only its own countries (outline + light fill in its colour); otherwise the overlay, if switched on */
+ const SC=S.story?new Set(S.story.countries):null,sc=S.story?CATS[S.story.cat].c:null;
+ for(const f of S.countries){const n=f.properties.n,h=SC?null:S.ov?H[n]:null,st=SC&&SC.has(n);if(!h&&!st&&n!==S.country)continue;const i=h?h.n/S.max:0;
+  each(x,f,()=>{if(st){x.fillStyle=rgba(sc,.12);x.fill(f.path,'evenodd');x.strokeStyle=rgba(sc,.95);x.lineWidth=1.6*k;x.stroke(f.path)}
+   if(h){x.fillStyle=rgba(CATS[h.cat].c,.16+.36*i);x.fill(f.path,'evenodd');x.strokeStyle=rgba(CATS[h.cat].c,.6+.4*i);x.lineWidth=1.6*k;x.stroke(f.path)}
    if(n===S.country&&!flickPaint(x,f,k,false)){x.fillStyle='rgba(255,255,255,.1)';x.fill(f.path,'evenodd');x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
  drawEl(x,k)}
 /* zoomed in, the colour layer's 4096 px (about 10 km a pixel) turns outlines into a blur: a second canvas repaints just the
@@ -500,47 +508,81 @@ function arcsFor(list){const out=[];
   if(Math.hypot(lat-s.lat,lng-s.lng)<4)continue;
   const base={s,startLat:s.lat,startLng:s.lng,endLat:lat,endLng:lng,col:CATS[s.cat].c};
   out.push({...base,k:0},{...base,k:1},{...base,k:2})}}return out}
-/* story markers: flat radar arcs + ripple lying on the surface. One merged mesh (4 vertices a story, one draw call); the shader
-   draws the arcs, centre dot and ripple from a time uniform, so animation costs no CPU work. Sizes are in screen pixels (uU = world
-   units per pixel at the surface) so markers read the same at any zoom; three's classes are borrowed from the globe's own objects. */
-const MK={L:[],R:[0,14,18,23],RIP:[0,40,52,66],PER:[0,3.4,2.3,1.2],U:{uT:{value:0},uU:{value:.25}}};
+/* story markers, two merged meshes (one draw call each, 4 vertices a story); the shaders animate from a time uniform:
+   - ripple: flat on the surface, spreading from the story's location (sized in screen pixels via uU = world units per pixel);
+   - brackets: screen-facing lock-on brackets. Each frame a short loop over the stories finds which are in view (front side of the
+     globe, on screen); a story coming into view locks on (staggered), one leaving plays the lock-on backwards and disappears.
+     The selected story shows a slow scan line inside its box. three's classes are borrowed from the globe's own objects. */
+const MK={L:[],R:[0,16.1,20.7,26.45],RIP:[0,40,52,66],PER:[0,3.4,2.3,1.2],T0:performance.now(),GAP:.2,next:0,U:{uT:{value:0},uU:{value:.25},uV:{value:[1,1]}},sel:undefined};
 MK.ll=(lat,lng,r)=>{const D=Math.PI/180,ph=(90-lat)*D,th=(90-lng)*D;return [r*Math.sin(ph)*Math.cos(th),r*Math.cos(ph),r*Math.sin(ph)*Math.sin(th)]};
-MK.init=()=>{if(MK.mesh)return true;const gm=world.globeMaterial();let gl;world.scene().traverse(o=>{if(!gl&&o.isMesh&&o.material===gm)gl=o});if(!gl)return false;
- MK.Attr=gl.geometry.attributes.position.constructor;MK.geo=new (Object.getPrototypeOf(gl.geometry.constructor))();
- const m=new gm.constructor({transparent:true,depthWrite:false,side:2});
- m.onBeforeCompile=sh=>{sh.uniforms.uT=MK.U.uT;sh.uniforms.uU=MK.U.uU;
-  sh.vertexShader=`uniform float uU;attribute vec2 aO;attribute vec3 aE,aN,aC;attribute vec4 aL;varying vec2 vP;varying vec3 vC;varying vec4 vL;
-void main(){float h=max(aL.y,aL.x*1.1)+3.;vP=aO*h;vC=aC;vL=aL;vec3 p=position+(aE*aO.x+aN*aO.y)*h*uU;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`;
-  sh.fragmentShader=`uniform float uT;varying vec2 vP;varying vec3 vC;varying vec4 vL;
-float band(float d,float w,float aa){return 1.-smoothstep(w,w+aa,abs(d));}
-void main(){float r=length(vP),aa=max(fwidth(r),.75),R=vL.x,ang=atan(vP.y,vP.x);
- float q=mod(ang-uT*.8,1.5707963),seg=smoothstep(.22,.3,q)*(1.-smoothstep(1.05,1.13,q)),sg=smoothstep(.12,.2,q)*(1.-smoothstep(1.15,1.23,q));
- float a=band(r-R*1.1,1.25,aa)*seg,k=band(r-R*1.1,2.75,aa)*sg;
- float q2=mod(ang+uT*1.4+vL.w*6.283,6.2831853),s2=smoothstep(0.,.1,q2)*(1.-smoothstep(3.67,3.77,q2));
- a=max(a,.6*band(r-R*.65,.6,aa)*s2);k=max(k,.6*band(r-R*.65,2.,aa)*s2);
- a=max(a,1.-smoothstep(2.5,2.5+aa,r));k=max(k,1.-smoothstep(4.,4.+aa,r));
- if(vL.y>0.){float p=fract(uT/vL.z+vL.w),rr=mix(R*1.1,vL.y,p),f=.85*(1.-p);a=max(a,f*band(r-rr,.9,aa));k=max(k,.6*f*band(r-rr,2.2,aa));}
- float o=max(a,.55*k);if(o<.01)discard;gl_FragColor=vec4(vC*a/o,o);}`};
- m.customProgramCacheKey=()=>'atlas-mk';
- MK.mesh=new gl.constructor(MK.geo,m);MK.mesh.frustumCulled=false;MK.mesh.renderOrder=20;
- MK.mesh.onBeforeRender=(r,s,cam)=>{MK.U.uT.value=performance.now()/1000%3600;
-  MK.U.uU.value=Math.max(.01,cam.position.length()-100)*Math.tan(cam.fov*Math.PI/360)/(r.domElement.clientHeight/2)};
- world.scene().add(MK.mesh);return true};
+MK.now=()=>(performance.now()-MK.T0)/1000;
+MK.mat=(vs,fs,key)=>{const m=new MK.Mat({transparent:true,depthWrite:false,side:2});
+ m.onBeforeCompile=sh=>{Object.assign(sh.uniforms,MK.U);sh.vertexShader=vs;sh.fragmentShader=fs};m.customProgramCacheKey=()=>key;return m};
+MK.init=()=>{if(MK.rip)return true;const gm=world.globeMaterial();let gl;world.scene().traverse(o=>{if(!gl&&o.isMesh&&o.material===gm)gl=o});if(!gl)return false;
+ MK.Attr=gl.geometry.attributes.position.constructor;MK.Mat=gm.constructor;const Geo=Object.getPrototypeOf(gl.geometry.constructor);
+ const band='float band(float d,float w,float aa){return 1.-smoothstep(w,w+aa,abs(d));}';
+ MK.rip=new gl.constructor(new Geo(),MK.mat(`uniform float uU;attribute vec2 aO;attribute vec3 aE,aN,aC;attribute vec4 aL,aF;varying vec2 vP;varying vec3 vC;varying vec4 vL,vF;
+void main(){float h=aL.y+3.;vP=aO*h;vC=aC;vL=aL;vF=aF;vec3 p=position+(aE*aO.x+aN*aO.y)*h*uU;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,
+ `uniform float uT;varying vec2 vP;varying vec3 vC;varying vec4 vL,vF;${band}
+void main(){float f=vF.w>.5?smoothstep(vF.x+.66,vF.x+.96,uT):vF.z*(1.-clamp((uT-vF.x)/vF.y,0.,1.));if(f<.01)discard;/* fades in after the lock-on, out over the exit */
+ float r=length(vP),aa=max(fwidth(r),.75),p=fract(uT/vL.z+vL.w),a=f*.85*(1.-p)*band(r-vL.y*p,.9,aa);if(a<.01)discard;gl_FragColor=vec4(vC,a);}`,'atlas-mk-rip'));
+ const bm=MK.mat(`uniform vec2 uV;attribute vec2 aO;attribute vec3 aC;attribute vec4 aK;varying vec2 vP;varying vec3 vC;varying vec4 vK;
+void main(){float h=aK.x*2.4+6.;vP=aO*h;vC=aC;vK=aK;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_Position.xy+=aO*h*2./uV*gl_Position.w;}`,
+ `uniform float uT;varying vec2 vP;varying vec3 vC;varying vec4 vK;${band}
+float br(vec2 p,float b,float arm,float aa){vec2 q=abs(p);
+ return max(band(q.x-b,1.,aa)*smoothstep(b-arm-aa,b-arm,q.y)*(1.-smoothstep(b+1.,b+1.+aa,q.y)),band(q.y-b,1.,aa)*smoothstep(b-arm-aa,b-arm,q.x)*(1.-smoothstep(b+1.,b+1.+aa,q.x)));}
+void main(){float R=vK.x,e=uT-vK.y,t=vK.z>.5?min(e,.66):.66-e;if(t<=0.)discard;
+ float aa=.75,k=clamp(t/.4,0.,1.),ez=1.-pow(1.-k,3.),b=R*(2.4-1.4*ez),al=.3+.7*ez;
+ float a=al*max(br(vP,b,R*.45,aa),1.-smoothstep(2.5,2.5+aa,length(vP)));
+ if(t>.4&&t<.66&&mod(floor(t*18.),2.)>.5)a=max(a,.5*br(vP,R+4.,R*.45,aa));
+ if(vK.w>.5&&k>=1.){float y=R-2.*R*fract(uT/2.6);if(abs(vP.x)<R-3.){a=max(a,.85*band(vP.y-y,.75,aa));if(vP.y>y&&vP.y<y+10.)a=max(a,.12);}}
+ if(a<.01)discard;gl_FragColor=vec4(vC,a);}`,'atlas-mk-br');bm.depthTest=false;
+ MK.br=new gl.constructor(new Geo(),bm);
+ for(const m of [MK.rip,MK.br]){m.frustumCulled=false;m.renderOrder=20;world.scene().add(m)}MK.br.renderOrder=21;
+ MK.rip.onBeforeRender=(r,s,cam)=>{MK.U.uT.value=MK.now();MK.U.uU.value=Math.max(.01,cam.position.length()-100)*Math.tan(cam.fov*Math.PI/360)/(r.domElement.clientHeight/2)};
+ MK.br.onBeforeRender=(r,s,cam)=>{MK.U.uT.value=MK.now();MK.U.uV.value=[r.domElement.clientWidth,r.domElement.clientHeight];MK.track(cam)};
+ return true};
+/* in view: on screen and, on the surface, facing the camera a little inside the limb (so the exit plays before it goes round the back);
+   an orbit story is in view unless the globe hides it */
+MK.inView=(m,o,v,cam)=>{const [x,y,z]=m.c;
+ if(m.s.space){const dx=x-o.x,dy=y-o.y,dz=z-o.z,L=Math.hypot(dx,dy,dz),t=-(o.x*dx+o.y*dy+o.z*dz)/L;
+  if(t>0&&t<L){const px=o.x+dx/L*t,py=o.y+dy/L*t,pz=o.z+dz/L*t;if(Math.hypot(px,py,pz)<100)return false}}
+ else{const dx=o.x-x,dy=o.y-y,dz=o.z-z;if((x*dx+y*dy+z*dz)/(Math.hypot(x,y,z)*Math.hypot(dx,dy,dz))<.12)return false}
+ v.set(x,y,z).project(cam);return v.z<1&&Math.abs(v.x)<=1&&Math.abs(v.y)<=1};
+/* ripple strength now (as the shader computes it), to start a fade-out from where it is */
+MK.rf=(m,now)=>{if(m.on){const x=Math.min(1,Math.max(0,(now-m.t0-.66)/.3));return x*x*(3-2*x)}return m.fx===undefined?0:m.rf*(1-Math.min(1,Math.max(0,(now-m.fx)/m.fd)))};
+MK.track=cam=>{const K=MK.K;if(!K)return;const o=cam.position,v=o.clone(),now=MK.now();let ch=false;
+ const sel=S.story;if(sel!==MK.sel){MK.sel=sel;ch=true;MK.L.forEach((m,i)=>{for(let k=0;k<4;k++)K[(i*4+k)*4+3]=m.s===sel?1:0})}
+ MK.L.forEach((m,i)=>{const on=MK.inView(m,o,v,cam);if(on===m.on)return;ch=true;
+  let t0;if(on){const back=m.on===false?Math.max(0,.66-(now-m.t0)):0;if(back<.4)m.bp=false;t0=back>0?now-back:Math.max(now,MK.next);if(!back)MK.next=t0+MK.GAP}/* GAP: least time between any two lock-ons (they queue) *//* re-entering mid-exit continues from where it was */
+  else{const [x,y,z]=m.c,hid=!m.s.space&&x*(o.x-x)+y*(o.y-y)+z*(o.z-z)<0,into=m.on===undefined||hid?0:Math.min(.66,now-m.t0);/* already behind the globe: gone at once */t0=now-(.66-into)}
+  if(m.ri>=0){const F=MK.F,was=MK.rf(m,now),fd=Math.max(.05,on?1:.66-(now-t0)),row=on?[t0,1,0,1]:[now,fd,was,0];
+   if(!on){m.fx=now;m.fd=fd;m.rf=was}for(let k=0;k<4;k++)F.set(row,(m.ri*4+k)*4);MK.rip.geometry.attributes.aF.needsUpdate=true}
+  m.on=on;m.t0=t0;for(let k=0;k<4;k++){const j=(i*4+k)*4;K[j+1]=t0;K[j+2]=on?1:0}});
+ for(const m of MK.L)if(m.on&&!m.bp&&now>=m.t0+.4){m.bp=true;lockBlip()}/* a sound the moment each bracket snaps tight (.4 s into the lock-on) */
+ if(ch)MK.br.geometry.attributes.aK.needsUpdate=true};
 MK.set=list=>{if(!MK.init()){setTimeout(()=>MK.set(list),150);return}
- const n=list.length,P=new Float32Array(n*12),O=new Float32Array(n*8),E=new Float32Array(n*12),N=new Float32Array(n*12),C=new Float32Array(n*12),L=new Float32Array(n*16),I=[];
+ const n=list.length,P=new Float32Array(n*12),Q=new Float32Array(n*12),O=new Float32Array(n*8),E=new Float32Array(n*12),N=new Float32Array(n*12),L=new Float32Array(n*16),K=new Float32Array(n*16),I=[],J=[];
+ const old=new Map(MK.L.map(m=>[m.s,m]));let r=0;
  MK.L=list.map((s,i)=>{const c=MK.ll(s.lat,s.lng,s.space?132:100.4),l=Math.hypot(...c),u=c.map(v=>v/l);
   let e=[u[2],0,-u[0]];const el=Math.hypot(...e)||1;e=e.map(v=>v/el);if(Math.hypot(u[0],u[2])<1e-4)e=[1,0,0];
-  const nn=[u[1]*e[2]-u[2]*e[1],u[2]*e[0]-u[0]*e[2],u[0]*e[1]-u[1]*e[0]],h=CATS[s.cat].c,col=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);
+  const nn=[u[1]*e[2]-u[2]*e[1],u[2]*e[0]-u[0]*e[2],u[0]*e[1]-u[1]*e[0]];
   let ph=0;for(const ch of s.headline||'')ph=(ph*31+ch.charCodeAt(0))%997;ph/=997;
-  [[-1,-1],[1,-1],[1,1],[-1,1]].forEach((o,k)=>{const j=i*4+k;P.set(c,j*3);E.set(e,j*3);N.set(nn,j*3);C.set(col,j*3);O.set(o,j*2);
-   L.set([MK.R[s.level]||8,s.space?0:MK.RIP[s.level]||24,MK.PER[s.level]||3,ph],j*4)});
-  const b=i*4;I.push(b,b+1,b+2,b,b+2,b+3);return {s,c,R:MK.R[s.level]||8}});
- const g=MK.geo;g.setAttribute('position',new MK.Attr(P,3));g.setAttribute('aO',new MK.Attr(O,2));g.setAttribute('aE',new MK.Attr(E,3));
- g.setAttribute('aN',new MK.Attr(N,3));g.setAttribute('aC',new MK.Attr(C,3));g.setAttribute('aL',new MK.Attr(L,4));g.setIndex(I);g.setDrawRange(0,I.length);MK.mesh.visible=n>0};
-/* the story under a screen point: nearest front-facing marker within its arc radius (a little more on touch screens) */
-MK.at=(cx,cy)=>{if(!MK.L.length||!MK.mesh||!MK.mesh.visible)return null;const cam=world.camera(),r=world.renderer().domElement.getBoundingClientRect(),o=cam.position,v=o.clone();
- let best=null,bd=1e9;for(const m of MK.L){const [x,y,z]=m.c;if(x*(o.x-x)+y*(o.y-y)+z*(o.z-z)<=0&&!m.s.space)continue;
-  v.set(x,y,z).project(cam);if(v.z>1)continue;const sx=r.left+(v.x+1)/2*r.width,sy=r.top+(1-v.y)/2*r.height,d=Math.hypot(sx-cx,sy-cy),lim=Math.max(m.R*1.5,mobile()?22:14);
+  const R=MK.R[s.level]||14,prev=old.get(s),m={s,c,R,on:prev?prev.on:undefined,t0:prev?prev.t0:-9,ri:s.space?-1:r};
+  [[-1,-1],[1,-1],[1,1],[-1,1]].forEach((o,k)=>{const j=i*4+k;Q.set(c,j*3);O.set(o,j*2);K.set([R,m.t0,m.on?1:0,s===S.story?1:0],j*4);
+   if(!s.space){const q=r*4+k;P.set(c,q*3);E.set(e,q*3);N.set(nn,q*3);L.set([R,MK.RIP[s.level]||40,MK.PER[s.level]||3,ph],q*4)}});
+  I.push(i*4,i*4+1,i*4+2,i*4,i*4+2,i*4+3);if(!s.space){const b=r*4;J.push(b,b+1,b+2,b,b+2,b+3);r++}
+  return m});
+ /* ripple buffers hold surface stories only, packed */
+ const RC=new Float32Array(r*12),RO=new Float32Array(r*8),RF=new Float32Array(r*16);for(const m of MK.L)if(m.ri>=0)for(let k=0;k<4;k++)RF.set(m.on?[m.t0,1,0,1]:[-9,1,0,0],(m.ri*4+k)*4);let q=0;list.forEach((s,i)=>{if(s.space)return;const h=CATS[s.cat].c,col=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);
+  for(let k=0;k<4;k++){RC.set(col,(q*4+k)*3);RO.set([[-1,-1],[1,-1],[1,1],[-1,1]][k],(q*4+k)*2)}q++});
+ const g=MK.rip.geometry,A=MK.Attr;g.setAttribute('position',new A(P.slice(0,r*12),3));g.setAttribute('aO',new A(RO,2));g.setAttribute('aE',new A(E.slice(0,r*12),3));
+ g.setAttribute('aN',new A(N.slice(0,r*12),3));g.setAttribute('aC',new A(RC,3));g.setAttribute('aL',new A(L.slice(0,r*16),4));g.setAttribute('aF',new A(RF,4));MK.F=g.attributes.aF.array;g.setIndex(J);MK.rip.visible=r>0;
+ const b=MK.br.geometry;b.setAttribute('position',new A(Q,3));b.setAttribute('aO',new A(O,2));b.setAttribute('aC',new A(new Float32Array(list.flatMap(s=>{const h=CATS[s.cat].c,col=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);return [...col,...col,...col,...col]})),3));
+ b.setAttribute('aK',new A(K,4));b.setIndex(I);MK.K=b.attributes.aK.array;/* the attribute class copies its array: write to its own */MK.sel=S.story;MK.br.visible=n>0};
+/* the story under a screen point: nearest marker that is in view, within its bracket box (a little more on touch screens) */
+MK.at=(cx,cy)=>{if(!MK.L.length||!MK.br||!MK.br.visible)return null;const cam=world.camera(),r=world.renderer().domElement.getBoundingClientRect(),v=cam.position.clone();
+ let best=null,bd=1e9;for(const m of MK.L){if(!m.on)continue;v.set(...m.c).project(cam);const sx=r.left+(v.x+1)/2*r.width,sy=r.top+(1-v.y)/2*r.height,d=Math.hypot(sx-cx,sy-cy),lim=Math.max(m.R*1.3,mobile()?22:14);
   if(d<lim&&d<bd){bd=d;best=m.s}}return best};
 function drawLayers(progressive){
  const v=S.mode==='econ'?[]:visible();
@@ -578,14 +620,15 @@ function pips(l,c){return `<span class="pips" style="--c:${c}" title="Hotspot le
 function renderFilters(){_renderFilters();if(S.el)$('#legend').innerHTML=elLegend()}
 function _renderFilters(){if(S.mode==='econ'){$('#filters').innerHTML='';$('#legend').innerHTML=ecoLegend();return}const all=stories();
  $('#filters').innerHTML=Object.entries(CATS).map(([k,v])=>`<button class="chip" style="--c:${v.c}" data-k="${k}" aria-pressed="${S.on.has(k)}"><i></i>${esc(v.n)} <small>${all.filter(s=>s.cat===k).length}</small></button>`).join('');
- $('#legend').innerHTML=Object.entries(CATS).map(([k,v])=>`<span style="--c:${v.c}"><i></i>${esc(v.n.split(' ')[0].replace(',',''))}</span>`).join('')}
+ $('#legend').innerHTML=`<button class="btn ovsw" data-ov aria-pressed="${S.ov}" title="Shade countries by their stories' main topic">COUNTRY OVERLAY ${S.ov?'ON':'OFF'}</button>`+Object.entries(CATS).map(([k,v])=>`<span style="--c:${v.c}"><i></i>${esc(v.n.split(' ')[0].replace(',',''))}</span>`).join('')}
+$('#legend').addEventListener('click',e=>{if(!e.target.closest('[data-ov]'))return;S.ov=!S.ov;renderFilters();drawPolys();blip(S.ov?900:500,.05)});
 function sorted(list){return [...list].sort((a,b)=>b.level-a.level||(a.cat==='other')-(b.cat==='other'))}
 function renderList(){if(S.mode==='econ'){$('#bdate').textContent=ECO?IND[S.ind].n.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=ecoRankList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ECONOMY · ';return}{const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='DAILY BRIEFING · ';if(S.news&&S.news.days[S.day])$('#bdate').textContent=fmtDate(S.news.days[S.day].date)}const v=sorted(visible());$('#bcount').textContent=v.length+' / '+stories().length;$('#count').textContent=v.length;
  $('#list').innerHTML=v.length?v.map(s=>`<button class="item${S.story===s?' on':''}" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty" style="padding:18px 14px">No stories match these filters.</div>';
  const t=sorted(visible());const items=t.map(s=>`<button data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><i></i>${esc(s.headline)}</button>`).join('');$('#track').innerHTML=items+items}
 function find(id){return stories().find(s=>s.id===id)}
 function fly(lat,lng,alt=1.55){ctr.autoRotate=false;world.pointOfView({lat,lng,altitude:alt},1300)}
-function openStory(s,go){const prev=S.country;S.story=s;S.country=null;world.htmlElementsData([]);blip(980,.07);
+function openStory(s,go){const prev=S.country;S.story=s;drawPolys();S.country=null;world.htmlElementsData([]);blip(980,.07);
  const c=CATS[s.cat].c;$('#sidehead').textContent=s.space?'STORY · ORBIT':'STORY';
  const thread=(s.thread||[]).map(t=>`<button class="ct" style="--c:${c}" data-day="${esc(t.date)}" data-sid="${esc(t.id)}">${esc(t.date)}</button>`).join('');
  $('#card').innerHTML=`<div class="cat" style="--c:${c}"><i></i>${esc(CATS[s.cat].n)} · ${pips(s.level,c)}</div>
@@ -691,7 +734,7 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  if(d.notes)h+=`<div class="soon" style="margin-top:12px">${esc(d.notes)}</div>`;
  if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
  return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
-function openCountry(name,go){const f=S.byName[name];if(!f)return;const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();S.country=name;S.story=null;if(!same)blip(660,.07);if(go)flickerCountry(name);
+function openCountry(name,go){const f=S.byName[name];if(!f)return;const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS)drawPolys();if(!same)blip(660,.07);if(go)flickerCountry(name);
  const [lng,lat]=f.properties.c,h=S.heat&&S.heat[name],c=h?CATS[h.cat].c:'#ffffff';
  if(!same){const el=document.createElement('div');el.className='tag';el.style.setProperty('--c',c);
   const a=document.createElement('span');a.className='c';a.textContent=fmtLL(lat,lng);const b=document.createElement('span');b.className='n';b.textContent=name.toUpperCase();el.append(a,b);
@@ -704,7 +747,7 @@ function openCountry(name,go){const f=S.byName[name];if(!f)return;const same=S.c
  ${t==='politics'?polHTML(name):t==='economy'?ecoHTML(name):news}`;
  if(!same||go){openSide();renderList();hlRedraw(prev,name)}if(go)fly(lat,lng,Math.min(S.alt,1.8))}
 function openSide(){$('#side').classList.add('open');document.body.classList.add('sideopen');if(mobile())$('#brief').classList.remove('up');offset()}
-function closeSide(){const prev=S.country;S.story=null;S.country=null;world.htmlElementsData([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();hlRedraw(prev,null);offset();blip(420,.05)}
+function closeSide(){const prev=S.country,hadS=S.story;S.story=null;if(hadS)drawPolys();S.country=null;world.htmlElementsData([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();hlRedraw(prev,null);offset();blip(420,.05)}
 $('#close').addEventListener('click',closeSide);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&(S.story||S.country))closeSide()});
 /* ---------- ECONOMY ---------- */
