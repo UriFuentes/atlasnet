@@ -23,7 +23,7 @@
    COLOUR and TYPE: near-black, grayscale terrain, five category hues; Plex Sans + Plex Mono.
    LAYOUT: globe fills the screen; briefing left, story card right, ticker along the foot. */
 :root{color-scheme:dark;--bg:#05070a;--panel:rgba(10,13,18,.86);--line:rgba(255,255,255,.09);--ink:#e8eaed;--dim:#8b939c;--faint:#5b636c;
---conflict:#ff4d4d;--diplomacy:#35d0e6;--trade:#ffb02e;--elections:#a98bff;--other:#e8eaed;--top:52px;--tick:40px;--left:340px;--right:400px}
+--conflict:#ff4d4d;--diplomacy:#35d0e6;--trade:#ffb02e;--elections:#8ee05a;--other:#e8eaed;--top:52px;--tick:40px;--left:340px;--right:400px}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);overflow:hidden}
 body{font:15px/1.5 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -237,7 +237,7 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}
 <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
 <script>
 {
-const CATS={conflict:{n:'Conflict & security',c:'#ff4d4d'},diplomacy:{n:'Diplomacy & alliances',c:'#35d0e6'},trade:{n:'Trade, sanctions & energy',c:'#ffb02e'},elections:{n:'Elections & leadership',c:'#a98bff'},other:{n:'Other',c:'#e8eaed'}};
+const CATS={conflict:{n:'Conflict & security',c:'#ff4d4d'},diplomacy:{n:'Diplomacy & alliances',c:'#35d0e6'},trade:{n:'Trade, sanctions & energy',c:'#ffb02e'},elections:{n:'Elections & leadership',c:'#8ee05a'},other:{n:'Other',c:'#e8eaed'}};
 const PRI=['conflict','trade','elections','diplomacy','other'];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
