@@ -61,6 +61,7 @@ Use the claude-artifacts tools (`publish_files`, mode `"patch"`, only the change
 ## App structure (index.html)
 
 - Globe modes (header select): **News** (stories as pulsing points/arcs, countries shaded by dominant category) and **Economy** (countries coloured by a chosen indicator, ranked list in the left panel).
+- Story markers (MK in index.html): flat radar arcs + ripple lying on the surface (orbit stories at altitude .32, no ripple). One merged mesh, 4 vertices a story, one draw call; the shader draws everything from a time uniform, sized in screen pixels (uU = world units per pixel) so markers read the same at every zoom. No globe.gl points/rings layer: hover tooltip and click use MK.at (screen-space hit test).
 - Category colours: conflict `#ff4d4d`, diplomacy `#35d0e6`, trade `#ffb02e`, elections `#a98bff`, other white. Monospace UI (IBM Plex Mono), dark situation-room look.
 - Country panel tabs: **News**, **Economy** (tiles with world rank, gridded charts with green/red rise/fall shading, IMF forecasts dotted, Nominal/PPP and Region/World switches, trade partners, FX/policy rate/ratings, wages vs prices), **Politics** (leaders, Results map buttons, chamber seat charts).
 - Seat charts: **Party | Bloc | Alignment**, plus an **Overlay** switch shown under Bloc. Party and Alignment share left–right seating; Bloc and Overlay share government/opposition seating. Moving between seatings uses the **Orbit** animation (seats travel along the arc) drawn on a temporary canvas.

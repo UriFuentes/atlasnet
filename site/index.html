@@ -500,12 +500,51 @@ function arcsFor(list){const out=[];
   if(Math.hypot(lat-s.lat,lng-s.lng)<4)continue;
   const base={s,startLat:s.lat,startLng:s.lng,endLat:lat,endLng:lng,col:CATS[s.cat].c};
   out.push({...base,k:0},{...base,k:1},{...base,k:2})}}return out}
+/* story markers: flat radar arcs + ripple lying on the surface. One merged mesh (4 vertices a story, one draw call); the shader
+   draws the arcs, centre dot and ripple from a time uniform, so animation costs no CPU work. Sizes are in screen pixels (uU = world
+   units per pixel at the surface) so markers read the same at any zoom; three's classes are borrowed from the globe's own objects. */
+const MK={L:[],R:[0,14,18,23],RIP:[0,40,52,66],PER:[0,3.4,2.3,1.2],U:{uT:{value:0},uU:{value:.25}}};
+MK.ll=(lat,lng,r)=>{const D=Math.PI/180,ph=(90-lat)*D,th=(90-lng)*D;return [r*Math.sin(ph)*Math.cos(th),r*Math.cos(ph),r*Math.sin(ph)*Math.sin(th)]};
+MK.init=()=>{if(MK.mesh)return true;const gm=world.globeMaterial();let gl;world.scene().traverse(o=>{if(!gl&&o.isMesh&&o.material===gm)gl=o});if(!gl)return false;
+ MK.Attr=gl.geometry.attributes.position.constructor;MK.geo=new (Object.getPrototypeOf(gl.geometry.constructor))();
+ const m=new gm.constructor({transparent:true,depthWrite:false,side:2});
+ m.onBeforeCompile=sh=>{sh.uniforms.uT=MK.U.uT;sh.uniforms.uU=MK.U.uU;
+  sh.vertexShader=`uniform float uU;attribute vec2 aO;attribute vec3 aE,aN,aC;attribute vec4 aL;varying vec2 vP;varying vec3 vC;varying vec4 vL;
+void main(){float h=max(aL.y,aL.x*1.1)+3.;vP=aO*h;vC=aC;vL=aL;vec3 p=position+(aE*aO.x+aN*aO.y)*h*uU;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`;
+  sh.fragmentShader=`uniform float uT;varying vec2 vP;varying vec3 vC;varying vec4 vL;
+float band(float d,float w,float aa){return 1.-smoothstep(w,w+aa,abs(d));}
+void main(){float r=length(vP),aa=max(fwidth(r),.75),R=vL.x,ang=atan(vP.y,vP.x);
+ float q=mod(ang-uT*.8,1.5707963),seg=smoothstep(.22,.3,q)*(1.-smoothstep(1.05,1.13,q)),sg=smoothstep(.12,.2,q)*(1.-smoothstep(1.15,1.23,q));
+ float a=band(r-R*1.1,1.25,aa)*seg,k=band(r-R*1.1,2.75,aa)*sg;
+ float q2=mod(ang+uT*1.4+vL.w*6.283,6.2831853),s2=smoothstep(0.,.1,q2)*(1.-smoothstep(3.67,3.77,q2));
+ a=max(a,.6*band(r-R*.65,.6,aa)*s2);k=max(k,.6*band(r-R*.65,2.,aa)*s2);
+ a=max(a,1.-smoothstep(2.5,2.5+aa,r));k=max(k,1.-smoothstep(4.,4.+aa,r));
+ if(vL.y>0.){float p=fract(uT/vL.z+vL.w),rr=mix(R*1.1,vL.y,p),f=.85*(1.-p);a=max(a,f*band(r-rr,.9,aa));k=max(k,.6*f*band(r-rr,2.2,aa));}
+ float o=max(a,.55*k);if(o<.01)discard;gl_FragColor=vec4(vC*a/o,o);}`};
+ m.customProgramCacheKey=()=>'atlas-mk';
+ MK.mesh=new gl.constructor(MK.geo,m);MK.mesh.frustumCulled=false;MK.mesh.renderOrder=20;
+ MK.mesh.onBeforeRender=(r,s,cam)=>{MK.U.uT.value=performance.now()/1000%3600;
+  MK.U.uU.value=Math.max(.01,cam.position.length()-100)*Math.tan(cam.fov*Math.PI/360)/(r.domElement.clientHeight/2)};
+ world.scene().add(MK.mesh);return true};
+MK.set=list=>{if(!MK.init()){setTimeout(()=>MK.set(list),150);return}
+ const n=list.length,P=new Float32Array(n*12),O=new Float32Array(n*8),E=new Float32Array(n*12),N=new Float32Array(n*12),C=new Float32Array(n*12),L=new Float32Array(n*16),I=[];
+ MK.L=list.map((s,i)=>{const c=MK.ll(s.lat,s.lng,s.space?132:100.4),l=Math.hypot(...c),u=c.map(v=>v/l);
+  let e=[u[2],0,-u[0]];const el=Math.hypot(...e)||1;e=e.map(v=>v/el);if(Math.hypot(u[0],u[2])<1e-4)e=[1,0,0];
+  const nn=[u[1]*e[2]-u[2]*e[1],u[2]*e[0]-u[0]*e[2],u[0]*e[1]-u[1]*e[0]],h=CATS[s.cat].c,col=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);
+  let ph=0;for(const ch of s.headline||'')ph=(ph*31+ch.charCodeAt(0))%997;ph/=997;
+  [[-1,-1],[1,-1],[1,1],[-1,1]].forEach((o,k)=>{const j=i*4+k;P.set(c,j*3);E.set(e,j*3);N.set(nn,j*3);C.set(col,j*3);O.set(o,j*2);
+   L.set([MK.R[s.level]||8,s.space?0:MK.RIP[s.level]||24,MK.PER[s.level]||3,ph],j*4)});
+  const b=i*4;I.push(b,b+1,b+2,b,b+2,b+3);return {s,c,R:MK.R[s.level]||8}});
+ const g=MK.geo;g.setAttribute('position',new MK.Attr(P,3));g.setAttribute('aO',new MK.Attr(O,2));g.setAttribute('aE',new MK.Attr(E,3));
+ g.setAttribute('aN',new MK.Attr(N,3));g.setAttribute('aC',new MK.Attr(C,3));g.setAttribute('aL',new MK.Attr(L,4));g.setIndex(I);g.setDrawRange(0,I.length);MK.mesh.visible=n>0};
+/* the story under a screen point: nearest front-facing marker within its arc radius (a little more on touch screens) */
+MK.at=(cx,cy)=>{if(!MK.L.length||!MK.mesh||!MK.mesh.visible)return null;const cam=world.camera(),r=world.renderer().domElement.getBoundingClientRect(),o=cam.position,v=o.clone();
+ let best=null,bd=1e9;for(const m of MK.L){const [x,y,z]=m.c;if(x*(o.x-x)+y*(o.y-y)+z*(o.z-z)<=0&&!m.s.space)continue;
+  v.set(x,y,z).project(cam);if(v.z>1)continue;const sx=r.left+(v.x+1)/2*r.width,sy=r.top+(1-v.y)/2*r.height,d=Math.hypot(sx-cx,sy-cy),lim=Math.max(m.R*1.5,mobile()?22:14);
+  if(d<lim&&d<bd){bd=d;best=m.s}}return best};
 function drawLayers(progressive){
  const v=S.mode==='econ'?[]:visible();
- world.pointsData(v).pointLat('lat').pointLng('lng').pointAltitude(s=>s.space?.32:.012).pointRadius(s=>[0,.3,.42,.6][s.level]).pointColor(s=>CATS[s.cat].c)
-  .pointLabel(s=>mobile()?'':`<div class="tip">${esc(s.headline)}<small>${esc(s.place)} · ${esc(CATS[s.cat].n)}</small></div>`)
-  .ringsData(v.filter(s=>!s.space)).ringLat('lat').ringLng('lng').ringColor(s=>t=>rgba(CATS[s.cat].c,.9*(1-t)))
-  .ringMaxRadius(s=>[0,1.8,2.5,3.4][s.level]).ringPropagationSpeed(s=>[0,1.4,1.8,2.4][s.level]).ringRepeatPeriod(s=>[0,3400,2300,1200][s.level]);
+ MK.set(v);
  const A=arcsFor(v);
  /* flat line arcs: faint trail (k0) + a moving glow made of a bright short head (k1) over a dim long tail (k2), leading edges aligned */
  const AL=[.32,1,.16],DL=[1,.045,.17],SW=[null,.11,.42];
@@ -515,8 +554,8 @@ function drawLayers(progressive){
  if(progressive){let i=0;const step=()=>{if(S.mode==='econ'){world.arcsData([]);return}i+=2;world.arcsData(A.slice(0,i));if(i%6===0)blip(500+i*20,.03,.02);if(i<A.length)setTimeout(step,110)};step()}else world.arcsData(A);
  drawPolys();
 }
-world.onPointClick(s=>openStory(s,true)).onArcClick(a=>openStory(a.s,true))
- .onGlobeClick(({lat,lng},ev)=>{if(S.el){const g=regionAt(lat,lng);if(g){elHover(g);showTip(g,ev?ev.clientX:PTR[0],ev?ev.clientY:PTR[1]);return}elHover(null);hideTip()}const f=countryAt(lat,lng);if(f)openCountry(f.properties.n,true);else if(S.country&&!S.story)closeSide()});
+world.onArcClick(a=>openStory(a.s,true))
+ .onGlobeClick(({lat,lng},ev)=>{const mk=ev&&MK.at(ev.clientX,ev.clientY);if(mk){openStory(mk,true);return}if(S.el){const g=regionAt(lat,lng);if(g){elHover(g);showTip(g,ev?ev.clientX:PTR[0],ev?ev.clientY:PTR[1]);return}elHover(null);hideTip()}const f=countryAt(lat,lng);if(f)openCountry(f.properties.n,true);else if(S.country&&!S.story)closeSide()});
 
 world.onZoom(p=>{S.alt=p.altitude;hiLod();detWant()});
 /* city names: flat text on one 2D overlay, redrawn only when the camera actually moves */
@@ -833,7 +872,17 @@ function elPick(){elPickQ=false;if(!S.el||mobile())return;const ll=screenLL(PTR[
 const PTR=[0,0];addEventListener('pointermove',e=>{PTR[0]=e.clientX;PTR[1]=e.clientY;if(!S.el||mobile())return;
  if(!$('#globe').contains(e.target)){if(S.el.hover){elHover(null);hideTip()}return}
  if(S.el.hover&&!tip.hidden)showTipPos(e.clientX,e.clientY);if(!elPickQ){elPickQ=true;requestAnimationFrame(elPick)}/* one hit test per frame */},{passive:true});
-window.__atlas={S,world,HI};
+/* marker hover (desktop): one hit test per frame, a tooltip and a pointer cursor; clicks off the globe reach orbit (space) stories */
+const mkTip=document.createElement('div');mkTip.className='tip';mkTip.style.cssText='position:fixed;z-index:55;pointer-events:none';mkTip.hidden=true;document.body.appendChild(mkTip);
+let mkQ=false,mkCur=null,mkDown=null;
+function mkPick(){mkQ=false;const s=(S.el||mobile())?null:MK.at(PTR[0],PTR[1]);$('#globe').style.cursor=s?'pointer':'';
+ if(s!==mkCur){mkCur=s;mkTip.hidden=!s;if(s)mkTip.innerHTML=`${esc(s.headline)}<small>${esc(s.place)} · ${esc(CATS[s.cat].n)}</small>`}
+ if(s){mkTip.style.left=Math.min(PTR[0]+14,innerWidth-mkTip.offsetWidth-8)+'px';mkTip.style.top=(PTR[1]+14)+'px'}}
+$('#globe').addEventListener('pointermove',()=>{if(!mkQ){mkQ=true;requestAnimationFrame(mkPick)}},{passive:true});
+$('#globe').addEventListener('pointerleave',()=>{mkCur=null;mkTip.hidden=true});
+$('#globe').addEventListener('pointerdown',e=>{mkDown=[e.clientX,e.clientY]},{passive:true});
+$('#globe').addEventListener('click',e=>{if(!mkDown||Math.hypot(e.clientX-mkDown[0],e.clientY-mkDown[1])>6||screenLL(e.clientX,e.clientY))return;const s=MK.at(e.clientX,e.clientY);if(s)openStory(s,true)});
+window.__atlas={S,world,HI,MK};
 function stopEl(){if(!S.el)return;S.el=null;hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;x.lineJoin='round';
