@@ -35,6 +35,7 @@ site/                       exactly what the artifact serves
   tools/ (artifact only)    economy scripts + calendar_status.py copied here for scheduled runs
 pipelines/
   politics/   build.py (merges helper outputs, official colours from Wikipedia Module:Political_party, side overrides)
+              wiki_sync.py + WIKI_SYNC.md: agent-free check of every chamber against its Wikipedia infobox (sides, seats); report in wiki_sync/report.md
   economy/    econ_fetch.py → econ_build.py; make_rate_jobs.py + RATES.md (Haiku policy-rate helpers); comtrade.py
   elections/  build_regions.py (Natural Earth admin-1 → regions), ELECTIONS.md (helper rules), validate.py, build.py  [pilot, 29 countries]
               build_regions_world.py, ELECTIONS_WORLD.md, validate_world.py, build_world.py, helper_out_world/  [all other countries, Dec 2026]

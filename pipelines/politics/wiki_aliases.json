@@ -1,0 +1,33 @@
+{
+ "_readme": "Hand-checked help for wiki_sync.py. _titles pins the Wikipedia article for a chamber ('Country / Chamber'). Per country, per chamber (or '*'), map a Wikipedia row name or link title to the ATLAS party name or short.",
+ "_titles": {
+  "Germany / Bundestag": "Bundestag",
+  "United States / House of Representatives": "United States House of Representatives",
+  "United States / Senate": "United States Senate",
+  "France / Senate": "Senate (France)",
+  "Brazil / Chamber of Deputies": "Chamber of Deputies (Brazil)",
+  "Spain / Congress of Deputies": "Congress of Deputies",
+  "Sweden / Riksdag": "Riksdag",
+  "Israel / Knesset": "Knesset",
+  "Turkey / Grand National Assembly": "Grand National Assembly of Turkey",
+  "New Zealand / House of Representatives": "New Zealand House of Representatives",
+  "Hungary / National Assembly": "National Assembly (Hungary)",
+  "Puerto Rico / Senate": "Senate of Puerto Rico",
+  "Puerto Rico / House of Representatives": "House of Representatives of Puerto Rico",
+  "Colombia / Senate": "Senate of Colombia",
+  "Colombia / Chamber of Representatives": "Chamber of Representatives of Colombia",
+  "Chile / Senate": "Senate of Chile",
+  "Czechia / Senate": "Senate of the Czech Republic",
+  "Kazakhstan / Kurultai": "Kurultai (Kazakhstan)",
+  "Isle of Man / House of Keys": "House of Keys",
+  "Japan / House of Councillors": "Senate (Japan)",
+  "Guernsey / States of Deliberation": "States of Guernsey",
+  "Turks and Caicos Islands / House of Assembly": "Parliament of the Turks and Caicos Islands",
+  "San Marino / Grand and General Council": "Great and General Council",
+  "Malta / House of Representatives": "Parliament of Malta",
+  "Kosovo / Assembly of the Republic of Kosovo": "Assembly of Kosovo",
+  "Qatar / Consultative Assembly (Shura Council)": "Shura Council of Qatar",
+  "Croatia / Sabor (Croatian Parliament)": "Croatian Parliament",
+  "Niue / Legislative Assembly": "Niue Assembly"
+ }
+}
