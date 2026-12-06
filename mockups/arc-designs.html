@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATLAS · arc design lab</title>
+<style>
+:root{color-scheme:dark;--bg:#05070a;--panel:rgba(10,13,18,.86);--line:rgba(255,255,255,.09);--ink:#e8eaed;--dim:#8b939c;--faint:#5b636c}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);overflow:hidden;font:12px "IBM Plex Mono",ui-monospace,Consolas,monospace}
+canvas{display:block}
+.scan{position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0 1px,transparent 1px 3px)}
+.vignette{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.6))}
+header{position:fixed;top:0;left:0;right:0;display:flex;align-items:center;gap:14px;padding:10px 16px;background:linear-gradient(rgba(5,7,10,.92),rgba(5,7,10,.4));border-bottom:1px solid var(--line);flex-wrap:wrap;z-index:2}
+h1{font-size:13px;letter-spacing:.18em;margin:0;font-weight:600}
+h1 b{color:var(--dim);font-weight:400}
+.seg{display:flex;gap:4px;flex-wrap:wrap}
+.seg button{font:inherit;color:var(--dim);background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:6px;padding:7px 10px;cursor:pointer}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed=true]{background:rgba(255,255,255,.09);color:var(--ink);border-color:rgba(255,255,255,.22)}
+.panel{position:fixed;left:16px;bottom:16px;width:min(380px,calc(100vw - 32px));background:var(--panel);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:8px;padding:14px 16px;z-index:2}
+.panel h2{margin:0 0 6px;font-size:13px;letter-spacing:.12em}
+.panel p{margin:0 0 8px;color:var(--dim);line-height:1.55}
+.panel .k{color:var(--faint);font-size:11px;line-height:1.5}
+.legend{position:fixed;right:16px;bottom:16px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;z-index:2;display:grid;gap:6px}
+.legend span{display:flex;align-items:center;gap:8px;color:var(--dim)}
+.legend i{width:8px;height:8px;border-radius:50%}
+#fps{position:fixed;right:16px;top:64px;color:var(--faint);z-index:2}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<header>
+ <h1>ATLAS <b>// ARC DESIGN LAB</b></h1>
+ <div class="seg" id="seg"></div>
+</header>
+<div class="panel"><h2 id="name"></h2><p id="desc"></p><div class="k" id="tech"></div></div>
+<div class="legend">
+ <span><i style="background:#ff4d4d"></i>Conflict</span><span><i style="background:#35d0e6"></i>Diplomacy</span>
+ <span><i style="background:#ffb02e"></i>Trade</span><span><i style="background:#8ee05a"></i>Elections</span>
+</div>
+<div id="fps"></div>
+<div class="scan"></div><div class="vignette"></div>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
+
+const R=100, CAT={conflict:'#ff4d4d',diplomacy:'#35d0e6',trade:'#ffb02e',elections:'#8ee05a'};
+/* sample story arcs (origin → related country), only to show the look */
+const ARCS=[
+ ['conflict',55.75,37.62,50.45,30.52],['conflict',35.69,51.39,32.08,34.78],['conflict',15.5,32.56,9.03,38.74],
+ ['diplomacy',38.9,-77.04,39.9,116.4],['diplomacy',50.85,4.35,39.93,32.86],['diplomacy',-1.29,36.82,-26.2,28.05],['diplomacy',28.61,77.21,35.68,139.69],
+ ['trade',31.23,121.47,51.92,4.48],['trade',-33.45,-70.67,35.68,139.69],['trade',19.43,-99.13,38.9,-77.04],
+ ['elections',-15.79,-47.88,38.72,-9.14],['elections',18.47,-66.1,40.42,-3.7]
+].map(([c,a,b,d,e],i)=>({col:new THREE.Color(CAT[c]),a:[a,b],b:[d,e],seed:(i*.6180339)%1}));
+
+const ll=(lat,lng,r=R)=>{const p=(90-lat)*Math.PI/180,t=(lng+180)*Math.PI/180;return new THREE.Vector3(-r*Math.sin(p)*Math.cos(t),r*Math.cos(p),r*Math.sin(p)*Math.sin(t))};
+function path(arc,n=80,alt=1){const A=ll(...arc.a).normalize(),B=ll(...arc.b).normalize(),ang=A.angleTo(B),h=.32*ang/Math.PI*2*.55*alt,P=[];
+ for(let i=0;i<=n;i++){const t=i/n,v=new THREE.Vector3().copy(A).multiplyScalar(Math.sin((1-t)*ang)/Math.sin(ang)).addScaledVector(B,Math.sin(t*ang)/Math.sin(ang));
+  P.push(v.normalize().multiplyScalar(R*(1+h*Math.sin(Math.PI*t))+.3))}
+ let L=0;for(let i=1;i<P.length;i++)L+=P[i].distanceTo(P[i-1]);return {P,L}}
+function fill(g,n,arc,L,extra={}){const c=[],s=[],l=[];for(let i=0;i<n;i++){c.push(arc.col.r,arc.col.g,arc.col.b);s.push(arc.seed);l.push(L)}
+ g.setAttribute('aCol',new THREE.Float32BufferAttribute(c,3));g.setAttribute('aSeed',new THREE.Float32BufferAttribute(s,1));g.setAttribute('aLen',new THREE.Float32BufferAttribute(l,1));
+ for(const k in extra)g.setAttribute(k,new THREE.Float32BufferAttribute(new Array(n).fill(extra[k]),1));return g}
+/* one merged tube mesh for all arcs: uv.x = position along the arc (0 origin → 1 target) */
+function tubes(radius,{alt=1,segs=96,radial=5}={}){return mergeGeometries(ARCS.map(a=>{const {P,L}=path(a,segs,alt);
+ const g=new THREE.TubeGeometry(new THREE.CatmullRomCurve3(P),segs,radius,radial,false);g.deleteAttribute('normal');g.computeVertexNormals();return fill(g,g.attributes.position.count,a,L)}))}
+/* flat quads lying on the surface at each arc's origin (kind 0) and target (kind 1) */
+function ends(size){return mergeGeometries(ARCS.flatMap(a=>[0,1].map(k=>{const p=ll(...(k?a.b:a.a),R+.35),g=new THREE.PlaneGeometry(size,size);
+ g.lookAt(p);g.translate(p.x,p.y,p.z);return fill(g,4,a,0,{aKind:k})})))}
+
+const U={uT:{value:0},uPx:{value:1}};
+const VS=`attribute vec3 aCol;attribute float aSeed,aLen;varying vec3 vCol;varying float vT,vSeed,vLen;varying vec2 vUv;varying vec3 vN,vV;
+void main(){vCol=aCol;vT=uv.x;vUv=uv;vSeed=aSeed;vLen=aLen;vec4 mv=modelViewMatrix*vec4(position,1.);vN=normalize(normalMatrix*normal);vV=normalize(-mv.xyz);gl_Position=projectionMatrix*mv;}`;
+const END_VS=`attribute vec3 aCol;attribute float aSeed,aKind;varying vec3 vCol;varying float vSeed,vKind;varying vec2 vUv;
+void main(){vCol=aCol;vSeed=aSeed;vKind=aKind;vUv=uv*2.-1.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
+const HEAD=`uniform float uT;varying vec3 vCol;varying float vT,vSeed,vLen;varying vec2 vUv;varying vec3 vN,vV;
+float ends(){return smoothstep(0.,.02,vT)*smoothstep(1.,.98,vT);}`;
+const mat=(fs,vs=VS,extra={})=>new THREE.ShaderMaterial({uniforms:U,vertexShader:vs,fragmentShader:fs,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,...extra});
+
+const D=[
+{id:'now',name:'0 · CURRENT',desc:'Today’s News arcs: a faint trail plus a comet (bright short head over a dim long tail) that loops every 2.6 s.',tech:'Reference. globe.gl arcs, three layers per story, dash animation.',
+ build(){return [new THREE.Mesh(tubes(.12),mat(`${HEAD}void main(){float p=fract(uT/2.6+vSeed)*1.17,d=p-vT;
+  float a=.32;if(d>=0.&&d<.17)a=max(a,.16+.32);if(d>=0.&&d<.045)a=1.;gl_FragColor=vec4(vCol*a,1.)*ends();}`))]}},
+
+{id:'packets',name:'1 · PACKET STREAM',desc:'A dim carrier line with evenly spaced data packets flowing origin → target at a constant ground speed, so long routes carry more packets. Reads as “ongoing traffic”, good for trade and diplomacy.',tech:'One tube mesh, pattern from arc length in the shader. No per-frame CPU work.',
+ build(){return [new THREE.Mesh(tubes(.26),mat(`${HEAD}void main(){float f=fract(vT*vLen/22.-uT*1.1-vSeed*3.);
+  float pk=pow(f,6.);vec3 c=mix(vCol,vec3(1.),pow(f,24.)*.8);gl_FragColor=vec4(c*(.24+pk*1.5),1.)*ends();}`))]}},
+
+{id:'launch',name:'2 · LAUNCH TRACK',desc:'Each arc is drawn out from the story’s location with a white-hot head, holds, then retracts into the target. A ring flashes at the origin on launch and an impact ripple spreads where it lands. Staggered per story so the map breathes.',tech:'Tube + one quad per endpoint; the 5 s cycle and the ripples are computed from a time uniform.',
+ build(){const P='5.',DR='1.4',HO='3.2';return [
+  new THREE.Mesh(tubes(.22),mat(`${HEAD}float ez(float x){x=clamp(x,0.,1.);return 1.-pow(1.-x,3.);}
+  void main(){float l=mod(uT+vSeed*${P},${P}),h=ez(l/${DR}),tl=ez((l-${HO})/1.);
+  if(vT>h||vT<tl)discard;float hd=exp(-(h-vT)*35.)*step(l,${DR}+.25);
+  vec3 c=mix(vCol*.75,vec3(1.),hd*.85);gl_FragColor=vec4(c*(.55+hd*.9),1.)*ends();}`)),
+  new THREE.Mesh(ends(14),mat(`uniform float uT;varying vec3 vCol;varying float vSeed,vKind;varying vec2 vUv;
+  void main(){float l=mod(uT+vSeed*${P},${P}),age=l-(vKind>.5?${DR}:0.),d=length(vUv);if(age<0.||age>1.2)discard;float k=age/1.2;
+  float r=mix(.08,1.,1.-pow(1.-k,2.)),ring=smoothstep(.07,0.,abs(d-r))*(1.-k);float core=smoothstep(.18,0.,d)*(1.-k)*vKind;
+  gl_FragColor=vec4(mix(vCol,vec3(1.),core)*(ring+core),1.);}`,END_VS))]}},
+
+{id:'dots',name:'3 · TELEMETRY DOTS',desc:'The arc is a string of evenly spaced plotted dots, like a radar track. A brightness wave rolls along it toward the target and the lit dots swell slightly. Crisp at any zoom because dots are sized in screen pixels.',tech:'One THREE.Points cloud (≈1 dot per 2.4 globe units); round dots drawn in the fragment shader.',
+ build(){const pos=[],t=[],c=[],s=[],l=[];for(const a of ARCS){const {P,L}=path(a,400),n=Math.max(8,Math.round(L/2.4));
+  for(let i=0;i<=n;i++){const p=P[Math.round(i/n*400)];pos.push(p.x,p.y,p.z);t.push(i/n);c.push(a.col.r,a.col.g,a.col.b);s.push(a.seed);l.push(L)}}
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setAttribute('aT',new THREE.Float32BufferAttribute(t,1));
+  g.setAttribute('aCol',new THREE.Float32BufferAttribute(c,3));g.setAttribute('aSeed',new THREE.Float32BufferAttribute(s,1));g.setAttribute('aLen',new THREE.Float32BufferAttribute(l,1));
+  return [new THREE.Points(g,mat(`varying vec3 vCol;varying float vB;void main(){vec2 q=gl_PointCoord*2.-1.;float d=length(q);if(d>1.)discard;
+   gl_FragColor=vec4(mix(vCol,vec3(1.),vB*.5)*(.3+vB)*smoothstep(1.,.55,d),1.);}`,
+   `uniform float uT,uPx;attribute vec3 aCol;attribute float aT,aSeed,aLen;varying vec3 vCol;varying float vB;
+   void main(){vCol=aCol;float w=fract(aT*aLen/70.-uT*.45-aSeed);vB=pow(w,5.);vec4 mv=modelViewMatrix*vec4(position,1.);
+   gl_PointSize=(2.6+vB*2.6)*uPx;gl_Position=projectionMatrix*mv;}`))]}},
+
+{id:'tactical',name:'4 · TACTICAL DASH',desc:'A dash-dot pattern (— · — ·) marching toward the target, with rotating diamond reticles marking both ends: hollow at the origin, filled with a cross at the target. Strongly “situation room”, keeps direction obvious even when the arc is still.',tech:'Tube with an arc-length dash pattern + one quad per endpoint for the reticles.',
+ build(){return [
+  new THREE.Mesh(tubes(.2),mat(`${HEAD}void main(){float m=mod(vT*vLen-uT*9.-vSeed*20.,9.);
+   float on=step(m,5.)+step(6.6,m)*step(m,7.6);if(on<.5)discard;gl_FragColor=vec4(vCol*.95,1.)*ends();}`)),
+  new THREE.Mesh(ends(7),mat(`uniform float uT;varying vec3 vCol;varying float vSeed,vKind;varying vec2 vUv;
+   void main(){float a=uT*.6+vSeed*6.28;vec2 q=mat2(cos(a),-sin(a),sin(a),cos(a))*vUv;float dm=abs(q.x)+abs(q.y);
+   float ring=smoothstep(.07,0.,abs(dm-.78));float fillD=vKind*smoothstep(.36,.3,dm)*.6;float cross=vKind*(smoothstep(.05,0.,abs(vUv.x))+smoothstep(.05,0.,abs(vUv.y)))*step(.55,length(vUv))*step(length(vUv),1.);
+   float v=max(max(ring,fillD),cross*.7);if(v<.01)discard;gl_FragColor=vec4(vCol*v,1.);}`,END_VS))]}},
+
+{id:'curtain',name:'5 · FLIGHT CURTAIN',desc:'The arc casts a dashed ground track on the surface and hangs a curtain of thin drop lines down to it, fading toward the ground. A highlight sweeps slowly along the curtain. Shows the route over the map clearly; best for few arcs (Alliances hubs).',tech:'Tube for the arc + LineSegments for ground track and drop lines (1 px lines, very cheap).',
+ build(){const pos=[],t=[],h=[],c=[],s=[];for(const a of ARCS){const {P}=path(a,120,1.5),n=120;
+  for(let i=0;i<=n;i+=3){const p=P[i],g=p.clone().setLength(R+.25);pos.push(p.x,p.y,p.z,g.x,g.y,g.z);t.push(i/n,i/n);h.push(1,0);for(let k=0;k<2;k++){c.push(a.col.r,a.col.g,a.col.b);s.push(a.seed)}}
+  for(let i=0;i<n;i+=2){const g0=P[i].clone().setLength(R+.25),g1=P[i+1].clone().setLength(R+.25);pos.push(g0.x,g0.y,g0.z,g1.x,g1.y,g1.z);t.push(i/n,(i+1)/n);h.push(-1,-1);for(let k=0;k<2;k++){c.push(a.col.r,a.col.g,a.col.b);s.push(a.seed)}}}
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setAttribute('aT',new THREE.Float32BufferAttribute(t,1));
+  g.setAttribute('aH',new THREE.Float32BufferAttribute(h,1));g.setAttribute('aCol',new THREE.Float32BufferAttribute(c,3));g.setAttribute('aSeed',new THREE.Float32BufferAttribute(s,1));
+  return [new THREE.Mesh(tubes(.18,{alt:1.5}),mat(`${HEAD}void main(){float sw=fract(uT*.22+vSeed);float hl=exp(-abs(vT-sw)*22.);gl_FragColor=vec4(mix(vCol,vec3(1.),hl*.5)*(.55+hl*.8),1.)*ends();}`)),
+   new THREE.LineSegments(g,mat(`uniform float uT;varying vec3 vCol;varying float vT,vH,vSeed;void main(){float sw=fract(uT*.22+vSeed);float hl=exp(-abs(vT-sw)*22.);
+    float a=vH<0.?.45+hl*.5:(.06+.55*pow(vH,1.4))*(.6+hl*1.8);gl_FragColor=vec4(vCol*a,1.);}`,
+    `attribute vec3 aCol;attribute float aT,aH,aSeed;varying vec3 vCol;varying float vT,vH,vSeed;void main(){vCol=aCol;vT=aT;vH=aH;vSeed=aSeed;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`))]}},
+
+{id:'beam',name:'6 · ENERGY BEAM',desc:'A bright thin core inside a soft glowing sheath, shifting from the topic colour at the origin to near-white at the target, with a slow surge of light travelling along it and glowing nodes at both ends. The most dramatic; suited to a selected story or a few headline links.',tech:'Two tubes (core + halo with a view-angle falloff) + soft endpoint glows.',
+ build(){const surge=`float sg=exp(-pow((vT-fract(uT*.33+vSeed)*1.3+.15)*5.,2.));`;return [
+  new THREE.Mesh(tubes(.13),mat(`${HEAD}void main(){${surge}vec3 c=mix(vCol,vec3(1.),.25+vT*.5);gl_FragColor=vec4(c*(.75+sg*.8),1.)*ends();}`)),
+  new THREE.Mesh(tubes(1.15,{radial:10}),mat(`${HEAD}void main(){${surge}float f=pow(abs(dot(vN,vV)),2.5);vec3 c=mix(vCol,vec3(1.),vT*.3);gl_FragColor=vec4(c*f*(.13+sg*.35),1.)*ends();}`)),
+  new THREE.Mesh(ends(9),mat(`uniform float uT;varying vec3 vCol;varying float vSeed,vKind;varying vec2 vUv;void main(){float d=length(vUv);
+   float p=.75+.25*sin(uT*3.+vSeed*6.28);float g=exp(-d*d*9.)*p;gl_FragColor=vec4(mix(vCol,vec3(1.),g*.6)*g,1.);}`,END_VS))]}}
+];
+
+/* scene: dark relief globe, faint graticule, rim glow */
+const rnd=new THREE.WebGLRenderer({antialias:true});rnd.setPixelRatio(Math.min(devicePixelRatio,2));document.body.prepend(rnd.domElement);
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,1,2000);cam.position.copy(ll(32,30,300));
+const ctl=new OrbitControls(cam,rnd.domElement);ctl.enableDamping=true;ctl.minDistance=125;ctl.maxDistance=600;ctl.autoRotate=!location.search.includes("still");ctl.autoRotateSpeed=.35;ctl.enablePan=false;
+const tex=new THREE.TextureLoader().load('../site/img/earth-gray.jpg');tex.colorSpace=THREE.SRGBColorSpace;
+scene.add(new THREE.Mesh(new THREE.SphereGeometry(R,96,64),new THREE.MeshBasicMaterial({map:tex,color:0x9aa4ab})));
+{const v=[];for(let lat=-60;lat<=60;lat+=30)for(let g=0;g<360;g+=3)v.push(ll(lat,g,R+.1),ll(lat,g+3,R+.1));for(let g=0;g<360;g+=30)for(let lat=-87;lat<87;lat+=3)v.push(ll(lat,g,R+.1),ll(lat+3,g,R+.1));
+ scene.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(v),new THREE.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.05})))}
+scene.add(new THREE.Mesh(new THREE.SphereGeometry(R*1.13,64,48),new THREE.ShaderMaterial({side:THREE.BackSide,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,
+ vertexShader:`varying vec3 n,v;void main(){vec4 m=modelViewMatrix*vec4(position,1.);n=normalize(normalMatrix*normal);v=normalize(-m.xyz);gl_Position=projectionMatrix*m;}`,
+ fragmentShader:`varying vec3 n,v;void main(){float f=pow(clamp(1.+dot(n,v)*1.25,0.,1.),2.5);gl_FragColor=vec4(vec3(.5,.65,.72)*f*.35,1.);}`})));
+
+let group=null;const built={};
+function show(i){const d=D[i];if(group)scene.remove(group);group=built[d.id]||(built[d.id]=new THREE.Group().add(...d.build()));scene.add(group);
+ for(const b of seg.children)b.setAttribute('aria-pressed',b.dataset.i==i);$('name').textContent=d.name;$('desc').textContent=d.desc;$('tech').textContent=d.tech;history.replaceState(0,'','#'+d.id)}
+const $=id=>document.getElementById(id),seg=$('seg');
+D.forEach((d,i)=>{const b=document.createElement('button');b.textContent=d.name;b.dataset.i=i;b.onclick=()=>show(i);seg.append(b)});
+addEventListener('keydown',e=>{if(e.key>='0'&&e.key<='6')show(+e.key)});
+{const i=D.findIndex(d=>'#'+d.id===location.hash);show(i<0?1:i)}
+
+function size(){rnd.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();U.uPx.value=rnd.getPixelRatio()}
+addEventListener('resize',size);size();
+const t0=performance.now();let fr=0,ft=t0;
+rnd.setAnimationLoop(now=>{U.uT.value=(now-t0)/1000;ctl.update();rnd.render(scene,cam);fr++;if(now-ft>1000){$('fps').textContent=Math.round(fr*1000/(now-ft))+' fps';fr=0;ft=now}});
+</script>
+</body>
+</html>

@@ -393,9 +393,10 @@ function paintPolys(x,k){const H=S.heat;x.lineJoin='round';
    each(x,f,()=>{if(c){x.fillStyle=rgba(c,.62);x.fill(f.path,'evenodd');x.strokeStyle=rgba(c,.95);x.lineWidth=1.2*k;x.stroke(f.path)}
     if(n===S.country&&!flickPaint(x,f,k,true)){x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
   drawEl(x,k);return}
- /* a selected story shades only its own countries (outline + light fill in its colour); otherwise the overlay, if switched on */
+ /* a selected story shades only its own countries (outline + light fill in its colour); otherwise the overlay, if switched on.
+    While arcs are landing, only the countries in S.lit are shaded (null = all; see newsArcs) */
  const SC=S.story?new Set(S.story.countries):null,sc=S.story?CATS[S.story.cat].c:null;
- for(const f of S.countries){const n=f.properties.n,h=SC?null:S.ov?H[n]:null,st=SC&&SC.has(n);if(!h&&!st&&n!==S.country)continue;const i=h?h.n/S.max:0;
+ for(const f of S.countries){const n=f.properties.n,lit=!S.lit||S.lit.has(n),h=SC||!lit?null:S.ov?H[n]:null,st=SC&&SC.has(n)&&lit;if(!h&&!st&&n!==S.country)continue;const i=h?h.n/S.max:0;
   each(x,f,()=>{if(st){x.fillStyle=rgba(sc,.12);x.fill(f.path,'evenodd');x.strokeStyle=rgba(sc,.95);x.lineWidth=1.6*k;x.stroke(f.path)}
    if(h){x.fillStyle=rgba(CATS[h.cat].c,.16+.36*i);x.fill(f.path,'evenodd');x.strokeStyle=rgba(CATS[h.cat].c,.6+.4*i);x.lineWidth=1.6*k;x.stroke(f.path)}
    if(n===S.country&&!flickPaint(x,f,k,false)){x.fillStyle='rgba(255,255,255,.1)';x.fill(f.path,'evenodd');x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
@@ -551,8 +552,8 @@ function countryAt(lat,lng){for(const f of S.countries){const b=f.bb;for(const L
 function arcsFor(list){const out=[];
  for(const s of list){if(s.space)continue;for(const c of s.countries){const f=S.byName[c];if(!f)continue;const [lng,lat]=f.properties.c;
   if(Math.hypot(lat-s.lat,lng-s.lng)<4)continue;
-  const base={s,startLat:s.lat,startLng:s.lng,endLat:lat,endLng:lng,col:CATS[s.cat].c};
-  out.push({...base,k:0},{...base,k:1},{...base,k:2})}}return out}
+  const base={s,to:c,startLat:s.lat,startLng:s.lng,endLat:lat,endLng:lng,col:CATS[s.cat].c};
+  out.push(base)}}return out}
 /* story markers, two merged meshes (one draw call each, 4 vertices a story); the shaders animate from a time uniform:
    - ripple: flat on the surface, spreading from the story's location (sized in screen pixels via uU = world units per pixel);
    - brackets: screen-facing lock-on brackets. Each frame a short loop over the stories finds which are in view (front side of the
@@ -629,19 +630,87 @@ MK.set=list=>{if(!MK.init()){setTimeout(()=>MK.set(list),150);return}
 MK.at=(cx,cy)=>{if(!MK.L.length||!MK.br||!MK.br.visible)return null;const cam=world.camera(),r=world.renderer().domElement.getBoundingClientRect(),v=cam.position.clone();
  let best=null,bd=1e9;for(const m of MK.L){if(!m.on)continue;v.set(...m.c).project(cam);const sx=r.left+(v.x+1)/2*r.width,sy=r.top+(1-v.y)/2*r.height,d=Math.hypot(sx-cx,sy-cy),lim=Math.max(m.R*1.3,mobile()?22:14);
   if(d<lim&&d<bd){bd=d;best=m.s}}return best};
-function drawLayers(progressive){
- if(S.mode==='ally'){MK.set([]);world.arcColor(a=>rgba(a.col,a.alpha)).arcStroke(.45).arcCurveResolution(48).arcDashLength(1).arcDashGap(0).arcDashInitialGap(0).arcDashAnimateTime(0)
-  .arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.lbl)}</div>`);allySetArcs(true);drawPolys();return}
- const v=newsMode()?visible():[];
- MK.set(v);
- const A=arcsFor(v);
- /* flat line arcs: faint trail (k0) + a moving glow made of a bright short head (k1) over a dim long tail (k2), leading edges aligned */
- const AL=[.32,1,.16],DL=[1,.045,.17],SW=[null,.11,.42];
- world.arcColor(a=>[rgba(a.col,AL[a.k]),rgba(a.col,AL[a.k])]).arcStroke(a=>SW[a.k]).arcCurveResolution(48).arcCircularResolution(4)
-  .arcDashLength(a=>DL[a.k]).arcDashGap(a=>a.k?1-DL[a.k]:0).arcDashInitialGap(a=>a.k?DL[2]-DL[a.k]:0).arcDashAnimateTime(a=>a.k?2600:0)
-  .arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.s.headline)}</div>`);
- if(progressive){let i=0;const step=()=>{if(!newsMode()){world.arcsData([]);return}i+=2;world.arcsData(A.slice(0,i));if(i%6===0)blip(500+i*20,.03,.02);if(i<A.length)setTimeout(step,110)};step()}else world.arcsData(A);
- drawPolys();
+/* ---------- ARCS: "launch track" ----------
+   Each arc draws out from the story's location with a white-hot head, holds, then retracts into the target country (5 s cycle that
+   repeats); a ring flashes at the origin on launch and a ripple spreads where it lands. News shows only the selected story's arcs,
+   launched one after another 0.25 s apart, or every visible story's arcs at once while the COUNTRY OVERLAY switch is on; Alliances
+   shows its hub arcs. All arcs are one merged ribbon mesh (screen-space, constant pixel width at any zoom) + one quad mesh for the
+   endpoint rings, animated in the shaders from MK's time uniform. globe.gl still gets the arcs, never drawn, for hover labels/clicks. */
+const ARC={list:[],meshes:[],U:{uW:{value:4.5}},P:5,DRAW:1.4,HOLD:3.2,GAP:.25};
+ARC.LINE_VS=`uniform vec2 uV;uniform float uW;attribute vec3 aNx,aC;attribute vec4 aD;attribute vec2 aE;attribute float aA;varying vec3 vC;varying vec4 vD;varying vec2 vE;varying float vX,vA;
+void main(){vC=aC;vD=aD;vE=aE;vX=aE.x;vA=aA;vec4 a=projectionMatrix*modelViewMatrix*vec4(position,1.),b=projectionMatrix*modelViewMatrix*vec4(aNx,1.);
+ vec2 d=b.xy/b.w*uV-a.xy/a.w*uV;d=length(d)>1e-4?normalize(d):vec2(1.,0.);a.xy+=vec2(-d.y,d.x)*aE.x*uW*aE.y/uV*a.w;gl_Position=a;}`;
+/* aD = (t along the arc, length in globe units, unused, launch time); aE = (side -1/1, width factor); aC colour; aA alpha (Alliances dims
+   some arcs); quads add aO (corner) and aQ (x = 1 at the target end). Normal alpha blending: additive glow washes out over the light relief. */
+ARC.QUAD_VS=`uniform vec2 uV;attribute vec2 aO;attribute vec3 aC;attribute vec4 aD,aQ;attribute float aA;varying vec3 vC;varying vec4 vD,vQ;varying vec2 vP;varying float vA;
+void main(){vC=aC;vD=aD;vQ=aQ;vP=aO;vA=aA;vec4 p=projectionMatrix*modelViewMatrix*vec4(position,1.);p.xy+=aO*22.*2./uV*p.w;gl_Position=p;}`;
+ARC.CYC=`float cyc(){float e=uT-vD.w;if(e<0.)discard;return mod(e,${ARC.P.toFixed(1)});}float ez(float x){x=clamp(x,0.,1.);return 1.-pow(1.-x,3.);}`;
+/* the line: grows to the head h, its tail tl follows after the hold; the soft edge leaves 1.2 px spare on each side of the ribbon */
+ARC.LINE_FS=`uniform float uT,uW;varying vec3 vC;varying vec4 vD;varying vec2 vE;varying float vX,vA;${ARC.CYC}
+void main(){float l=cyc(),h=ez(l/${ARC.DRAW.toFixed(1)}),tl=ez((l-${ARC.HOLD.toFixed(1)})/1.);if(vD.x>h||vD.x<tl)discard;
+ float hd=exp(-(h-vD.x)*40.)*step(l,${(ARC.DRAW+.25).toFixed(2)}),hw=uW*vE.y*.5,px=abs(vX)*hw;
+ float a=smoothstep(0.,.015,vD.x)*smoothstep(1.,.985,vD.x)*(1.-smoothstep(hw-1.9,hw-1.2,px))*vA;if(a<.01)discard;gl_FragColor=vec4(mix(vC,vec3(1.),hd*.85),a);}`;
+/* the rings: a flash at the origin as the arc launches, a ripple at the target when the head lands */
+ARC.QUAD_FS=`uniform float uT;varying vec3 vC;varying vec4 vD,vQ;varying vec2 vP;varying float vA;${ARC.CYC}
+void main(){float age=cyc()-(vQ.x>.5?${ARC.DRAW.toFixed(1)}:0.),d=length(vP);if(age<0.||age>1.2)discard;float k=age/1.2,f=1.-k;
+ float r=mix(.08,.95,1.-pow(1.-k,2.)),ring=smoothstep(.06,.02,abs(d-r))*f,core=smoothstep(.2,.1,d)*f*vQ.x,a=clamp(max(ring,core),0.,1.)*vA;
+ if(a<.01)discard;gl_FragColor=vec4(mix(vC,vec3(1.),core),a);}`;
+ARC.mat=(vs,fs,key)=>{const m=new MK.Mat({transparent:true,depthWrite:false,side:2});
+ m.onBeforeCompile=sh=>{Object.assign(sh.uniforms,MK.U,ARC.U);sh.vertexShader=vs;sh.fragmentShader=fs};m.customProgramCacheKey=()=>key;return m};
+/* the arc's points: slerp between the ends, lifted by a sine bump about as high as globe.gl's arcs (altitude auto-scale .32) */
+ARC.path=(a,n)=>{const u=MK.ll(a.startLat,a.startLng,1),w=MK.ll(a.endLat,a.endLng,1),ang=Math.acos(Math.min(1,Math.max(-1,u[0]*w[0]+u[1]*w[1]+u[2]*w[2]))),s=Math.sin(ang)||1,h=.12*ang,P=[];
+ for(let i=0;i<=n;i++){const t=i/n,A=Math.sin((1-t)*ang)/s,B=Math.sin(t*ang)/s,r=100*(1+h*Math.sin(Math.PI*t))+.3;let v=[u[0]*A+w[0]*B,u[1]*A+w[1]*B,u[2]*A+w[2]*B];const l=Math.hypot(...v)||1;P.push(v.map(x=>x/l*r))}
+ let L=0;for(let i=1;i<P.length;i++)L+=Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1],P[i][2]-P[i-1][2]);return {P,L}};
+ARC.col=h=>[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);
+/* ribbons: one polyline per arc (64 segments) → one geometry, two vertices per point */
+ARC.ribbons=A=>{const N=64,n=A.length*(N+1)*2,pos=new Float32Array(n*3),nx=new Float32Array(n*3),C=new Float32Array(n*3),Dd=new Float32Array(n*4),E=new Float32Array(n*2),Al=new Float32Array(n),I=[];let v=0;
+ for(const a of A){const {P,L}=ARC.path(a,N),c=ARC.col(a.col);for(let i=0;i<=N;i++){const p=P[i],q=i<N?P[i+1]:[2*p[0]-P[i-1][0],2*p[1]-P[i-1][1],2*p[2]-P[i-1][2]];
+  for(const sd of [-1,1]){pos.set(p,v*3);nx.set(q,v*3);C.set(c,v*3);Dd.set([i/N,L,0,a.born],v*4);E.set([sd,1],v*2);Al[v]=a.alpha;v++}
+  if(i<N){const b=v-2;I.push(b,b+1,b+3,b,b+3,b+2)}}}
+ const g=new ARC.Geo(),At=MK.Attr;g.setAttribute('position',new At(pos,3));g.setAttribute('aNx',new At(nx,3));g.setAttribute('aC',new At(C,3));g.setAttribute('aD',new At(Dd,4));g.setAttribute('aE',new At(E,2));g.setAttribute('aA',new At(Al,1));g.setIndex(I);return g};
+/* endpoint quads: origin (aQ.x 0) and target (aQ.x 1) of every arc */
+ARC.quads=A=>{const n=A.length*8,pos=new Float32Array(n*3),O=new Float32Array(n*2),C=new Float32Array(n*3),Dd=new Float32Array(n*4),Qa=new Float32Array(n*4),Al=new Float32Array(n),I=[];let j=0;
+ for(const a of A){const {P}=ARC.path(a,1),c=ARC.col(a.col);for(const k of [0,1]){[[-1,-1],[1,-1],[1,1],[-1,1]].forEach((o,q)=>{const v=j*4+q;pos.set(P[k],v*3);O.set(o,v*2);C.set(c,v*3);Dd.set([k,0,0,a.born],v*4);Qa.set([k,0,0,0],v*4);Al[v]=a.alpha});
+  const b=j*4;I.push(b,b+1,b+2,b,b+2,b+3);j++}}
+ const g=new ARC.Geo(),At=MK.Attr;g.setAttribute('position',new At(pos,3));g.setAttribute('aO',new At(O,2));g.setAttribute('aC',new At(C,3));g.setAttribute('aD',new At(Dd,4));g.setAttribute('aQ',new At(Qa,4));g.setAttribute('aA',new At(Al,1));g.setIndex(I);return g};
+ARC.clear=()=>{for(const m of ARC.meshes){world.scene().remove(m);m.geometry.dispose()}ARC.meshes=[]};
+/* list: [{startLat,startLng,endLat,endLng,col,alpha}] (one per arc). Every arc launches now, or one after another `gap` seconds apart. */
+ARC.set=(list,gap=0)=>{ARC.list=list;ARC.clear();ARC.hushSoon();if(!list.length||!MK.init())return;
+ if(!ARC.Geo){let gl;const gm=world.globeMaterial();world.scene().traverse(o=>{if(!gl&&o.isMesh&&o.material===gm)gl=o});ARC.Geo=Object.getPrototypeOf(gl.geometry.constructor);ARC.Mesh=gl.constructor}
+ const now=MK.now(),A=list.map((a,i)=>({...a,alpha:a.alpha==null?1:a.alpha,born:now+i*gap}));
+ if(!ARC.mats)ARC.mats=[ARC.mat(ARC.LINE_VS,ARC.LINE_FS,'atlas-arc-line'),ARC.mat(ARC.QUAD_VS,ARC.QUAD_FS,'atlas-arc-ends')];
+ [ARC.ribbons(A),ARC.quads(A)].forEach((g,i)=>{const m=new ARC.Mesh(g,ARC.mats[i]);m.frustumCulled=false;m.renderOrder=19;
+  /* uV (viewport px) is MK's uniform: keep it fresh even when no story markers are shown */
+  m.onBeforeRender=r=>{if(!i)ARC.hush();MK.U.uT.value=MK.now();MK.U.uV.value=[r.domElement.clientWidth,r.domElement.clientHeight]};
+  world.scene().add(m);ARC.meshes.push(m)})};
+/* globe.gl's arcs stay in the scene for the hover labels and clicks, but their meshes write depth even when fully transparent, which
+   would hide ours: they write neither colour nor depth. globe.gl builds and reuses arc objects a frame or two after arcsData, so this
+   runs every frame our arcs draw, and for 2 s after a change. */
+ARC.hush=()=>{let g=ARC.grp;
+ if(!g||!g.parent){g=null;world.scene().traverse(o=>{if(!g&&o.__globeObjType==='arc')g=o.parent});ARC.grp=g}if(!g)return;
+ for(const a of g.children)a.traverse(c=>{const m=c.material;if(m&&m.colorWrite){m.colorWrite=false;m.depthWrite=false}})};
+ARC.hushSoon=()=>{ARC.hushEnd=performance.now()+2000;if(ARC.hushRaf)return;const f=()=>{ARC.hush();ARC.hushRaf=performance.now()<ARC.hushEnd?requestAnimationFrame(f):0};ARC.hushRaf=requestAnimationFrame(f)};
+/* News arcs: the selected story's (staggered), else every visible story's while the overlay is on, else none (also outside News) */
+function newsArcs(){const s=newsMode()?S.story:null,L=!newsMode()?[]:s?arcsFor([s]):S.ov?arcsFor(visible()):[];
+ world.arcsData(L);ARC.set(L,s?ARC.GAP:0);litStage(s,L)}
+/* country shading waits for the arcs: a selected story's countries light one by one as each arc lands (the same moment its impact
+   ripple starts), the story's own country (no arc to it) with the first landing; with the overlay on, the whole overlay appears when
+   the arcs (all launched together) land. Each landing repaints only that country's patch. */
+function litStage(s,L){for(const t of LIT.t)clearTimeout(t);LIT.t=[];const was=S.lit;S.lit=null;
+ if(!L.length){if(was)drawPolys();return}
+ S.lit=new Set();const land=i=>(i*(s?ARC.GAP:0)+ARC.DRAW)*1000,paint=n=>{const f=S.byName[n];if(!f||!f.bb||f.wrap){drawPolys();return}for(const r of bbRects(f))drawPolysRegion(r)};
+ if(!s){LIT.t.push(setTimeout(()=>{S.lit=null;drawPolys()},land(0)));return}
+ const tgt=new Set(L.map(a=>a.to));
+ L.forEach((a,i)=>LIT.t.push(setTimeout(()=>{if(S.story!==s)return;const add=i?[a.to]:[a.to,...s.countries.filter(n=>!tgt.has(n))];
+  for(const n of add){S.lit.add(n);paint(n)}},land(i))))}
+const LIT={t:[]};
+function drawLayers(){
+ /* globe.gl's arcs are never drawn (see ARC.hush); they only carry the hover label and click */
+ world.arcColor(()=>'rgba(0,0,0,0)').arcStroke(.8).arcCurveResolution(48).arcCircularResolution(4).arcDashLength(1).arcDashGap(0).arcDashInitialGap(0).arcDashAnimateTime(0);
+ if(S.mode==='ally'){MK.set([]);world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.lbl)}</div>`);allySetArcs(true);drawPolys();return}
+ MK.set(newsMode()?visible():[]);
+ world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.s.headline)}</div>`);
+ newsArcs();drawPolys();
 }
 world.onArcClick(a=>{if(a.ally){if(typeof openGroup==='function')openGroup(a.g);return}openStory(a.s,true)})
  .onGlobeClick(({lat,lng},ev)=>{const mk=ev&&MK.at(ev.clientX,ev.clientY);if(mk){openStory(mk,true);return}if(S.el){const g=regionAt(lat,lng);if(g){elHover(g);showTip(g,ev?ev.clientX:PTR[0],ev?ev.clientY:PTR[1]);return}elHover(null);hideTip()}const f=countryAt(lat,lng);if(f)openCountry(f.properties.n,true);else if(S.country&&!S.story)closeSide()});
@@ -668,14 +737,14 @@ function renderFilters(){_renderFilters();if(S.el)$('#legend').innerHTML=elLegen
 function _renderFilters(){if(S.mode==='ally'){$('#filters').innerHTML='';$('#legend').innerHTML=allyLegend();return}if(S.mode==='econ'){$('#filters').innerHTML='';$('#legend').innerHTML=ecoLegend();return}const all=stories();
  $('#filters').innerHTML=Object.entries(CATS).map(([k,v])=>`<button class="chip" style="--c:${v.c}" data-k="${k}" aria-pressed="${S.on.has(k)}"><i></i>${esc(v.n)} <small>${all.filter(s=>s.cat===k).length}</small></button>`).join('');
  $('#legend').innerHTML=`<button class="btn ovsw" data-ov aria-pressed="${S.ov}" title="Shade countries by their stories' main topic">COUNTRY OVERLAY ${S.ov?'ON':'OFF'}</button>`+Object.entries(CATS).map(([k,v])=>`<span style="--c:${v.c}"><i></i>${esc(v.n.split(' ')[0].replace(',',''))}</span>`).join('')}
-$('#legend').addEventListener('click',e=>{if(!e.target.closest('[data-ov]'))return;S.ov=!S.ov;renderFilters();drawPolys();blip(S.ov?900:500,.05)});
+$('#legend').addEventListener('click',e=>{if(!e.target.closest('[data-ov]'))return;S.ov=!S.ov;renderFilters();drawPolys();newsArcs();blip(S.ov?900:500,.05)});
 function sorted(list){return [...list].sort((a,b)=>b.level-a.level||(a.cat==='other')-(b.cat==='other'))}
 function renderList(){if(S.mode==='ally'){$('#bdate').textContent=ALLY&&!ALLY.failed?S.ally.shown.size+' SHOWN':'';$('#bcount').textContent='';allyPut($('#list'),renderAllyList());const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ALLIANCES · ';return}if(S.mode==='econ'){$('#bdate').textContent=ECO?IND[S.ind].n.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=ecoRankList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ECONOMY · ';return}{const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='DAILY BRIEFING · ';if(S.news&&S.news.days[S.day])$('#bdate').textContent=fmtDate(S.news.days[S.day].date)}const v=sorted(visible());$('#bcount').textContent=v.length+' / '+stories().length;$('#count').textContent=v.length;
  $('#list').innerHTML=v.length?v.map(s=>`<button class="item${S.story===s?' on':''}" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty" style="padding:18px 14px">No stories match these filters.</div>';
  const t=sorted(visible());const items=t.map(s=>`<button data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><i></i>${esc(s.headline)}</button>`).join('');$('#track').innerHTML=items+items}
 function find(id){return stories().find(s=>s.id===id)}
 function fly(lat,lng,alt=1.55){ctr.autoRotate=false;world.pointOfView({lat,lng,altitude:alt},1300)}
-function openStory(s,go){if(S.ally)S.ally.sel=null;const prev=S.country;S.story=s;drawPolys();S.country=null;world.htmlElementsData([]);blip(980,.07);
+function openStory(s,go){if(S.ally)S.ally.sel=null;const prev=S.country;S.story=s;drawPolys();if(newsMode())newsArcs();S.country=null;world.htmlElementsData([]);blip(980,.07);
  const c=CATS[s.cat].c;$('#sidehead').textContent=s.space?'STORY · ORBIT':'STORY';
  const thread=(s.thread||[]).map(t=>`<button class="ct" style="--c:${c}" data-day="${esc(t.date)}" data-sid="${esc(t.id)}">${esc(t.date)}</button>`).join('');
  $('#card').innerHTML=`<div class="cat" style="--c:${c}"><i></i>${esc(CATS[s.cat].n)} · ${pips(s.level,c)}</div>
@@ -781,7 +850,7 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  if(d.notes)h+=`<div class="soon" style="margin-top:12px">${esc(d.notes)}</div>`;
  if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
  return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
-function openCountry(name,go){const f=S.byName[name];if(!f)return;if(S.ally)S.ally.sel=null;const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS)drawPolys();if(!same)blip(660,.07);if(go)flickerCountry(name);
+function openCountry(name,go){const f=S.byName[name];if(!f)return;if(S.ally)S.ally.sel=null;const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}if(!same)blip(660,.07);if(go)flickerCountry(name);
  const [lng,lat]=f.properties.c;
  if(!same){const el=document.createElement('div');el.className='tag';S.tagEl=el;
   const a=document.createElement('span');a.className='c';a.textContent=fmtLL(lat,lng);const b=document.createElement('span');b.className='n';b.textContent=name.toUpperCase();el.append(a,b);
@@ -795,7 +864,7 @@ function openCountry(name,go){const f=S.byName[name];if(!f)return;if(S.ally)S.al
  ${t==='alliances'?allyHTML(name):t==='politics'?polHTML(name):t==='economy'?ecoHTML(name):news}`;
  if(!same||go){openSide();renderList();hlRedraw(prev,name)}if(go)fly(lat,lng,Math.min(S.alt,1.8))}
 function openSide(){$('#side').classList.add('open');document.body.classList.add('sideopen');if(mobile())$('#brief').classList.remove('up');offset()}
-function closeSide(){if(S.ally)S.ally.sel=null;const prev=S.country,hadS=S.story;S.story=null;if(hadS)drawPolys();S.country=null;world.htmlElementsData([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();hlRedraw(prev,null);offset();blip(420,.05)}
+function closeSide(){if(S.ally)S.ally.sel=null;const prev=S.country,hadS=S.story;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}S.country=null;world.htmlElementsData([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();hlRedraw(prev,null);offset();blip(420,.05)}
 $('#close').addEventListener('click',closeSide);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&(S.story||S.country||S.ally&&S.ally.sel))closeSide()});
 /* ---------- ECONOMY ---------- */
@@ -998,7 +1067,7 @@ function allyYearRepaint(y0,y1){const ch=[];let wrap=false;
  if(wrap||ch.length>25){ALLY_STATS.full++;drawPolys()}else for(const f of ch)for(const r of bbRects(f)){ALLY_STATS.region++;drawPolysRegion(r)}
  allySetArcs()}
 /* hands globe.gl a new arc list only when it differs (a new list rebuilds every arc mesh) */
-function allySetArcs(force){const A=allyArcs(),key=A.map(a=>a.g+a.endLat+','+a.endLng+a.alpha).join('|');if(!force&&key===allySetArcs.key)return;allySetArcs.key=key;world.arcsData(A)}
+function allySetArcs(force){const A=allyArcs(),key=A.map(a=>a.g+a.endLat+','+a.endLng+a.alpha).join('|');if(!force&&key===allySetArcs.key)return;allySetArcs.key=key;world.arcsData(A);ARC.set(A)}
 /* ---------- group dashboard (side panel) ---------- */
 const ALLY_STL={member:'Member',observer:'Observer',partner:'Partner',suspended:'Suspended'};
 function allyStl(g,s){return s==='partner'&&g.id==='sco'?'Dialogue partner':ALLY_STL[s]||s}
@@ -1142,7 +1211,7 @@ $('#globe').addEventListener('pointermove',()=>{if(!mkQ){mkQ=true;requestAnimati
 $('#globe').addEventListener('pointerleave',()=>{mkCur=null;mkTip.hidden=true});
 $('#globe').addEventListener('pointerdown',e=>{mkDown=[e.clientX,e.clientY]},{passive:true});
 $('#globe').addEventListener('click',e=>{if(!mkDown||Math.hypot(e.clientX-mkDown[0],e.clientY-mkDown[1])>6||screenLL(e.clientX,e.clientY))return;const s=MK.at(e.clientX,e.clientY);if(s)openStory(s,true)});
-window.__atlas={S,world,HI,MK,MAP,ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
+window.__atlas={S,world,HI,MK,MAP,ARC,ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
 function stopEl(){if(!S.el)return;S.el=null;hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;x.lineJoin='round';
