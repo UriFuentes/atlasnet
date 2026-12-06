@@ -819,7 +819,7 @@ function fmtLL(lat,lng){return `${Math.abs(lat).toFixed(2)}°${lat>=0?'N':'S'} $
 /* ---------- country panel: News + Politics ---------- */
 const POS=['far-left','left','centre-left','centre','centre-right','right','far-right'];
 const SPEC={'far-left':'#8b1a2b','left':'#d7263d','centre-left':'#f08a6c','centre':'#e6d27c','centre-right':'#86b6e8','right':'#3f7fd0','far-right':'#20407e','big-tent':'#a194cc'};
-let POL=null,polLoading=false;try{S.polMode=({gov:'bloc',overview:'bloc',official:'party',spectrum:'align'})[localStorage.getItem('atlas-polmode')]||localStorage.getItem('atlas-polmode')||'bloc'}catch(e){S.polMode='bloc'}if(!['party','bloc','overlay','align'].includes(S.polMode))S.polMode='bloc';try{S.ovl=localStorage.getItem('atlas-ovl')==='1'||S.polMode==='overlay'}catch(e){S.ovl=false}
+let POL=null,polLoading=false;try{S.polMode=({gov:'bloc',overview:'bloc',official:'party',spectrum:'align'})[localStorage.getItem('atlas-polmode')]||localStorage.getItem('atlas-polmode')||'bloc'}catch(e){S.polMode='bloc'}if(!['party','bloc','overlay','align'].includes(S.polMode))S.polMode='bloc';try{S.ovl=localStorage.getItem('atlas-ovl')==='1'||S.polMode==='overlay'||S.polMode==='align'}catch(e){S.ovl=false}if(S.ovl&&S.polMode==='party')S.polMode='align';if(S.ovl&&S.polMode==='bloc')S.polMode='overlay';if(!S.ovl&&S.polMode==='align')S.polMode='party';if(!S.ovl&&S.polMode==='overlay')S.polMode='bloc';
 S.ctab='news';
 async function loadPol(){if(POL||polLoading)return;polLoading=true;try{const r=await fetch('data/politics.json');POL=r.ok?await r.json():{countries:{}}}catch(e){POL={countries:{}}}polLoading=false;if(S.country&&S.ctab==='politics')openCountry(S.country,false)}
 function pOrder(p){const i=POS.indexOf(p.position);return p.position==='big-tent'?3:i<0?7:i}
@@ -828,7 +828,7 @@ const SIDES=[['gov','GOVERNMENT','#eef3f7',1],['support','SUPPORTS GOVT','#eef3f
 const sideI=p=>{const i=SIDES.findIndex(x=>x[0]===p.side);return i<0?3:i};
 const hasSides=ch=>ch.parties.some(p=>p.side==='gov'||p.side==='opp');
 function sideSums(ch){const t={gov:0,support:0,opp:0,none:0};for(const p of ch.parties)t[SIDES[sideI(p)][0]]+=p.seats||0;return t}
-const GSEAT=m=>m==='bloc'||m==='overlay',OFFI=m=>m==='bloc'||m==='party';
+const GSEAT=m=>m==='bloc'||m==='overlay',OFFI=m=>m==='bloc'||m==='party',OVL=m=>m==='overlay'||m==='align';
 function hemi(ch,mode){const hs=hasSides(ch),byPos=(a,b)=>pOrder(a)-pOrder(b)||b.seats-a.seats,bySide=(a,b)=>sideI(a)-sideI(b)||b.seats-a.seats;
  const N=Math.max(ch.total||0,ch.parties.reduce((a,p)=>a+(p.seats||0),0));if(!N)return '';const r0=.36;
  const cap=R=>{const st=(1-r0)/R;let c=0;for(let i=0;i<R;i++)c+=Math.floor(Math.PI*(r0+(1-r0)*(i+.5)/R)/st)+1;return c};
@@ -853,13 +853,13 @@ function hemi(ch,mode){const hs=hasSides(ch),byPos=(a,b)=>pOrder(a)-pOrder(b)||b
  return `<svg class="hemi" viewBox="-108 -110 216 118" role="img" aria-label="${esc(ch.name)} seat chart"><line x1="0" y1="2" x2="0" y2="-106" stroke="rgba(255,255,255,.55)" stroke-width=".5" stroke-dasharray="2 2"/>${arcs}${out}<text x="0" y="6" fill="#8b939c" font-size="6" font-family="IBM Plex Mono,monospace" text-anchor="middle">MAJORITY ${esc(ch.majority||Math.floor(N/2)+1)}</text></svg>`}
 const POLNOTE={party:'Seats arranged left to right by party position, in official party colours.',
  bloc:'Government seats sit on the left at full brightness under a white arc; opposition is dimmed under a grey arc. Dashed arc = outside support. Official party colours.',
- overlay:'Bloc seating, coloured by each party’s left–right position. Grey = independent, appointed or unplaced.',
- align:'Seats arranged left to right by party position (approximate). Grey = independent, appointed or unplaced.'};
+ overlay:'Governing Bloc seating, coloured by each party’s left–right position. Grey = independent, appointed or unplaced.',
+ align:'Party seating, coloured by each party’s left–right position (approximate). Grey = independent, appointed or unplaced.'};
 /* Orbit transition: seats travel along the chamber's curve (angle and radius interpolated separately) */
 let polAnim=0;
 function setPolMode(m){const old=S.polMode;if(m===old)return;S.polMode=m;try{localStorage.setItem('atlas-polmode',m)}catch(e){}
  const card=$('#card');if(!card)return;
- card.querySelectorAll('[data-polmode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.polmode===m||(b.dataset.polmode==='bloc'&&GSEAT(m))));card.querySelectorAll('[data-ovl]').forEach(b=>{b.hidden=!GSEAT(m);b.setAttribute('aria-pressed',m==='overlay')});
+ card.querySelectorAll('[data-polmode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.polmode==='bloc'?GSEAT(m):!GSEAT(m)));card.querySelectorAll('[data-ovl]').forEach(b=>b.setAttribute('aria-pressed',OVL(m)));
  card.querySelectorAll('.pl i[data-o]').forEach(i=>i.style.background=OFFI(m)?i.dataset.o:i.dataset.s);
  const note=card.querySelector('.pmnote');if(note)note.textContent=POLNOTE[m];
  const moving=GSEAT(old)!==GSEAT(m),toA=!GSEAT(m),token=++polAnim;
@@ -894,7 +894,7 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  const ldr=x=>x&&x.name?(x.title?x.title+': ':'')+x.name:null,m=S.polMode;
  let h=row('System',d.system)+row('Head of state',ldr(L.headOfState))+row('Head of government',ldr(L.headOfGovernment))+row('Governing',d.ruling);
  {const ei=ELX&&ELX[name];if(!ELX)loadElIndex();if(ei){h+=`<div class="lbl">RESULTS MAP</div><div class="elbtns">${['legislative','presidential'].filter(k=>ei[k]).map(k=>`<button data-elmap="${k}" aria-pressed="${!!(S.el&&S.el.country===name&&S.el.kind===k)}"><b>${elLabel(ei.iso3,k)}</b><small>${esc(ei[k].name)}</small></button>`).join('')}</div><div class="soon">Shows the latest certified result on the globe, coloured by the leading ${ei.presidential?'party or candidate':'party'} in each region.</div>`}}
- if(d.chambers&&d.chambers.length){h+=`<div class="seg" role="group" aria-label="Chamber view"><button data-polmode="party" aria-pressed="${m==='party'}">Party</button><button data-polmode="bloc" aria-pressed="${GSEAT(m)}">Bloc</button><button data-polmode="align" aria-pressed="${m==='align'}">Alignment</button></div><button class="ovl" data-ovl aria-pressed="${m==='overlay'}" title="Colour Bloc seats by left–right position"${GSEAT(m)?'':' hidden'}><i></i>Overlay</button>`;
+ if(d.chambers&&d.chambers.length){h+=`<div class="seg" role="group" aria-label="Chamber view"><button data-polmode="party" aria-pressed="${!GSEAT(m)}">Party</button><button data-polmode="bloc" aria-pressed="${GSEAT(m)}">Governing Bloc</button></div><button class="ovl" data-ovl aria-pressed="${OVL(m)}" title="Colour seats by left–right position"><i></i>Overlay</button>`;
   for(const ch of d.chambers){const hs=hasSides(ch),ps=[...ch.parties].sort(hs?((a,b)=>sideI(a)-sideI(b)||b.seats-a.seats):((a,b)=>b.seats-a.seats));
    const prow=p=>`<i style="background:${esc(pColor(p,OFFI(m)?'overview':'align'))}" data-o="${esc(pColor(p,'overview'))}" data-s="${esc(pColor(p,'align'))}"></i><span>${esc(p.short&&p.short!==p.name?p.short:p.name)} <em>${esc(p.short&&p.short!==p.name?p.name:'')}</em></span><b>${esc(p.seats)}</b>`;
    let list='',sum='';
@@ -1366,8 +1366,8 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-id],[data-
  if(t.hasAttribute('data-elexit')){stopEl();blip(520,.04);return}
  if(t.dataset.eco){const v=t.dataset.eco;if(v==='ppp'||v==='nom')S.ecoPPP=v==='ppp';else S.ecoCmp=v;try{localStorage.setItem('atlas-ecoppp',S.ecoPPP?'1':'0');localStorage.setItem('atlas-ecocmp',S.ecoCmp)}catch(e){}blip(820,.04);if(S.country)openCountry(S.country,false);return}
  if(t.dataset.tab){S.ctab=t.dataset.tab;blip(760,.04);if(S.country)openCountry(S.country,false);return}
- if(t.hasAttribute('data-ovl')){blip(820,.04);S.ovl=S.polMode!=='overlay';try{localStorage.setItem('atlas-ovl',S.ovl?'1':'0')}catch(x){}setPolMode(S.ovl?'overlay':'bloc');return}
- if(t.dataset.polmode){blip(820,.04);const v=t.dataset.polmode;setPolMode(v==='bloc'?(S.ovl?'overlay':'bloc'):v);return}
+ if(t.hasAttribute('data-ovl')){blip(820,.04);S.ovl=!OVL(S.polMode);try{localStorage.setItem('atlas-ovl',S.ovl?'1':'0')}catch(x){}setPolMode(GSEAT(S.polMode)?(S.ovl?'overlay':'bloc'):(S.ovl?'align':'party'));return}
+ if(t.dataset.polmode){blip(820,.04);const v=t.dataset.polmode;setPolMode(v==='bloc'?(S.ovl?'overlay':'bloc'):(S.ovl?'align':'party'));return}
  if(t.dataset.k){const k=t.dataset.k;S.on.has(k)?S.on.delete(k):S.on.add(k);if(!S.on.size)S.on.add(k);blip(S.on.has(k)?900:500,.05);renderFilters();renderList();drawLayers(false);if(S.country)openCountry(S.country,false);return}
  if(t.dataset.country){openCountry(t.dataset.country,true);return}
  if(t.dataset.day){const i=S.news.days.findIndex(d=>d.date===t.dataset.day);if(i>=0){setDay(i);const s=find(t.dataset.sid);if(s)openStory(s,true)}return}
