@@ -44,6 +44,11 @@ header{position:fixed;top:0;left:0;right:0;height:var(--top);display:flex;align-
 .status{flex:1;display:flex;gap:18px;justify-content:center;font:12px/1 "IBM Plex Mono",monospace;color:var(--dim);white-space:nowrap;overflow:hidden}
 .status span b{color:var(--ink);font-weight:500}
 .ctrl{display:flex;gap:8px;align-items:center}
+#gear{width:34px;padding:0;font-size:16px}
+#settings{position:fixed;top:calc(var(--top) + 6px);right:12px;min-width:250px;display:flex;flex-direction:column;gap:12px;padding:12px 14px;background:rgba(10,13,18,.97);border:1px solid var(--line);border-radius:6px;font:12px "IBM Plex Mono",monospace;color:var(--ink)}
+#settings[hidden]{display:none}#settings>b{font-weight:600;letter-spacing:.1em;color:var(--dim)}
+#settings .srow{display:flex;flex-direction:column;gap:6px}#settings .srow.h{flex-direction:row;justify-content:space-between;align-items:center}#settings .srow[hidden]{display:none}
+#settings label{display:flex;gap:8px;align-items:center;cursor:pointer}#settings input{accent-color:var(--diplomacy);margin:0}
 select,.btn{white-space:nowrap;height:34px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);border-radius:6px;padding:0 10px;font:12px "IBM Plex Mono",monospace}
 .btn[aria-pressed=true]{border-color:var(--diplomacy);color:var(--diplomacy)}
 /* panels */
@@ -198,6 +203,9 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}
 .tag .c{background:#0b0d10;color:#fff;font-size:11px;padding:2px 6px;border:1px solid rgba(255,255,255,.5)}
 .tag .n{background:var(--c,#fff);color:#05070a;font-weight:600;font-size:12px;padding:2px 6px;letter-spacing:.06em}
 .tip{font:13px/1.35 "IBM Plex Sans",sans-serif;max-width:260px;background:rgba(10,13,18,.95);border:1px solid var(--line);padding:8px 10px;border-radius:6px;color:var(--ink)}
+.tip .stk{margin-top:6px;font:11px "IBM Plex Mono",monospace;color:var(--dim)}.tip .stk span{color:var(--diplomacy);margin-left:6px}
+#mkcard{position:fixed;z-index:56;width:min(320px,calc(100vw - 16px));max-width:none;touch-action:none;user-select:none}#mkcard .mkb{cursor:pointer}
+#mkcard .mkn{display:flex;align-items:center;gap:8px;margin-top:8px;font:11px "IBM Plex Mono",monospace;color:var(--dim)}#mkcard .mkn .btn{width:34px;padding:0;font-size:16px}#mkcard .mkn em{margin-left:auto;font-style:normal}
 .tip small{display:block;font:11px "IBM Plex Mono",monospace;color:var(--dim);margin-top:3px}
 /* boot */
 #boot{position:fixed;inset:0;z-index:50;background:#030406;display:flex;align-items:center;justify-content:center;transition:opacity .8s}
@@ -248,7 +256,14 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}
   <select id="mode" aria-label="Globe mode"><option value="news">News</option><option value="econ">Economy</option><option value="ally">Alliances</option></select>
   <select id="ind" aria-label="Economy indicator" hidden></select>
   <select id="day" aria-label="Choose a day from the last 7 days"></select>
-  <button class="btn" id="snd" aria-pressed="false" title="Sound">SFX OFF</button>
+  <button class="btn" id="gear" aria-label="Settings" aria-expanded="false" aria-controls="settings">⚙</button>
+  <div id="settings" role="dialog" aria-label="Settings" hidden>
+   <b>SETTINGS</b>
+   <div class="srow h"><span>Sound effects</span><button class="btn" id="snd" aria-pressed="false">OFF</button></div>
+   <div class="srow" id="setwheel"><span>Cycle stacked stories</span>
+    <label><input type="radio" name="stackwheel" value="wheel" checked> Scroll wheel</label>
+    <label><input type="radio" name="stackwheel" value="shift"> Shift + scroll wheel</label></div>
+  </div>
  </div>
 </header>
 
@@ -277,7 +292,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rgba=(hex,a)=>{const n=parseInt(hex.slice(1),16);return `rgba(${n>>16},${n>>8&255},${n&255},${a})`};
 const mobile=()=>innerWidth<=760;
-const S={news:null,countries:[],byName:{},cities:[],day:0,on:new Set(Object.keys(CATS)),story:null,country:null,alt:2.4,small:false,flick:null,ov:false};/* ov: country colour overlay in News (off by default) */
+const S={news:null,countries:[],byName:{},cities:[],day:0,on:new Set(Object.keys(CATS)),story:null,country:null,alt:2.4,small:false,ov:false};/* ov: country colour overlay in News (off by default) */
 
 /* ---------- boot ---------- */
 const log=(t,ok)=>{$('#bootlog').innerHTML+=`<br>${ok?'<span class="ok">[ OK ]</span> ':'… '}${esc(t)}`};
@@ -296,7 +311,7 @@ let AC=null,sfx=false;
 function lockBlip(){if(!sfx||!AC)return;const t=AC.currentTime,o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.value=1320;
  g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.048,t+.004);g.gain.exponentialRampToValueAtTime(.0001,t+.07);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+.09)}
 function blip(f=880,d=.06,v=.04){if(!sfx||!AC)return;const o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(v,AC.currentTime);g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d)}
-$('#snd').addEventListener('click',()=>{try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();AC.resume()}catch(e){}sfx=!sfx;$('#snd').setAttribute('aria-pressed',sfx);$('#snd').textContent=sfx?'SFX ON':'SFX OFF';blip(1200,.08)});
+$('#snd').addEventListener('click',()=>{try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();AC.resume()}catch(e){}sfx=!sfx;$('#snd').setAttribute('aria-pressed',sfx);$('#snd').textContent=sfx?'ON':'OFF';blip(1200,.08)});
 
 /* ---------- clocks ---------- */
 function clocks(){const f=tz=>new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:tz});
@@ -349,7 +364,7 @@ function buildBase(img,strokes){MAP.img=img=img||MAP.img;if(!img)return;
 function baseBlit(x,r){const B=MAP.base;if(B.full){x.drawImage(B.full,r.x,r.y,r.w,r.h,r.x,r.y,r.w,r.h);return}
  for(const [c,y] of B.caps){const y0=Math.max(r.y,y),y1=Math.min(r.y+r.h,y+c.height);if(y1>y0)x.drawImage(c,r.x,y0-y,r.w,y1-y0,r.x,y0,r.w,y1-y0)}}
 /* every colour-layer redraw goes through one queue: calls made in the same task (setDay, openCountry, a filter click ...) collapse
-   into a single paint and a single texture upload, and a patch (the click flicker) uploads only its own rectangle to the GPU */
+   into a single paint and a single texture upload, and a patch (a selection, a landing arc) uploads only its own rectangle to the GPU */
 function drawPolys(){S.heat=heat();MAP.full=true;mapQueue();tagTint()}
 function tagC(n){const h=newsMode()&&S.ov&&!S.story&&S.heat&&S.heat[n];return h?CATS[h.cat].c:'#ffffff'}
 function tagTint(){if(S.tagEl&&S.country)S.tagEl.style.setProperty('--c',tagC(S.country))}
@@ -378,20 +393,13 @@ function bbPx(b){const pad=6,x0=Math.max(0,Math.floor((b[0]+180)/360*MAP.W)-pad)
 /* a country's patches: its box, plus the copy each() paints one world-width over when it crosses the antimeridian */
 function bbRects(f){const b=f.bb,R=[bbPx(b)];if(b[2]>180)R.push(bbPx([-180,b[1],b[2]-360,b[3]]));if(b[0]<-180)R.push(bbPx([b[0]+360,b[1],180,b[3]]));return R}
 /* fills and outlines, in colour-layer pixels; k scales the line widths (the detail canvas draws the same at a finer scale) */
-/* a plain white blink on the just-pressed country: on, off, then back to its normal steady highlight (see flickerCountry) */
-function flickPaint(x,f,k,strokeOnly){const fl=S.flick;if(!fl||fl.name!==f.properties.n)return false;
- if(fl.on){x.strokeStyle='#ffffff';x.lineWidth=3.4*k;if(!strokeOnly){x.fillStyle='rgba(255,255,255,.4)';x.fill(f.path,'evenodd')}x.stroke(f.path)}
- return true}
 /* the selected country's highlight moved from a to b (either may be null): repaint just those two patches when they're compact */
 function hlRedraw(a,b){if(a===b)return;for(const n of [a,b]){if(!n)continue;const f=S.byName[n];if(!f||f.wrap){drawPolys();return}drawPolysRegion(bbPx(f.bb))}}
-function flickerCountry(name){const f=S.byName[name];if(!f)return;const r=f.wrap?null:bbPx(f.bb);const seq=[true,false,null];let i=0;
- const tick=()=>{const on=seq[i];S.flick=on===null?null:{name,on};if(r)drawPolysRegion(r);else drawPolys();
-  i++;if(i<seq.length)setTimeout(tick,80)};tick()}
 function paintPolys(x,k){const H=S.heat;x.lineJoin='round';
  if(S.mode==='ally'){paintAlly(x,k);return}
  if(S.mode==='econ'){if(ECO)for(const f of S.countries){const n=f.properties.n,e=ECO.countries[n],v=e?IND[S.ind].g(e):null,c=indColor(S.ind,v);
    each(x,f,()=>{if(c){x.fillStyle=rgba(c,.62);x.fill(f.path,'evenodd');x.strokeStyle=rgba(c,.95);x.lineWidth=1.2*k;x.stroke(f.path)}
-    if(n===S.country&&!flickPaint(x,f,k,true)){x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
+    if(n===S.country){x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
   drawEl(x,k);return}
  /* a selected story shades only its own countries (outline + light fill in its colour); otherwise the overlay, if switched on.
     While arcs are landing, only the countries in S.lit are shaded (null = all; see newsArcs) */
@@ -399,7 +407,7 @@ function paintPolys(x,k){const H=S.heat;x.lineJoin='round';
  for(const f of S.countries){const n=f.properties.n,lit=!S.lit||S.lit.has(n),h=SC||!lit?null:S.ov?H[n]:null,st=SC&&SC.has(n)&&lit;if(!h&&!st&&n!==S.country)continue;const i=h?h.n/S.max:0;
   each(x,f,()=>{if(st){x.fillStyle=rgba(sc,.12);x.fill(f.path,'evenodd');x.strokeStyle=rgba(sc,.95);x.lineWidth=1.6*k;x.stroke(f.path)}
    if(h){x.fillStyle=rgba(CATS[h.cat].c,.16+.36*i);x.fill(f.path,'evenodd');x.strokeStyle=rgba(CATS[h.cat].c,.6+.4*i);x.lineWidth=1.6*k;x.stroke(f.path)}
-   if(n===S.country&&!flickPaint(x,f,k,false)){x.fillStyle='rgba(255,255,255,.1)';x.fill(f.path,'evenodd');x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
+   if(n===S.country){x.fillStyle='rgba(255,255,255,.1)';x.fill(f.path,'evenodd');x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
  drawEl(x,k)}
 /* zoomed in, the colour layer's 4096 px (about 10 km a pixel) turns outlines into a blur: a second canvas repaints just the
    area around the view at about one screen pixel per pixel, with ground-square pixels (longitude scaled by cos(latitude)).
@@ -460,15 +468,15 @@ function hiStart(){if(!HI.on||HI.gl)return;const gm=world.globeMaterial();let gr
  buildBase(null,true);drawPolys();requestAnimationFrame(hiTick);hiBorders()}
 /* tiles blend the colour layer (MAP.cv, equirectangular) into their own shading: one pass instead of a second transparent globe */
 function hiShader(sh){const u=this.userData.ov||[-180,360];sh.uniforms.ovMap={value:MAP.tex};sh.uniforms.ovL0={value:u[0]};sh.uniforms.ovLs={value:u[1]};
- sh.uniforms.ovDet=HI.U.det;sh.uniforms.ovBox=HI.U.box;/* shared objects: one update reaches every tile */
+ sh.uniforms.ovDet=HI.U.det;sh.uniforms.ovBox=HI.U.box;Object.assign(sh.uniforms,RV.U);/* shared objects: one update reaches every tile */
  /* colour-layer coordinates per vertex: longitude from the tile's own span (tiles never straddle ±180), latitude from the position */
  sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nuniform float ovL0,ovLs;varying vec2 vOv;').replace('#include <begin_vertex>','#include <begin_vertex>\nvOv=vec2((ovL0+uv.x*ovLs+180.)/360.,asin(clamp(normalize(position).y,-1.,1.))/PI+.5);');
- sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\nuniform sampler2D ovMap,ovDet;uniform vec4 ovBox;varying vec2 vOv;').replace('#include <map_fragment>',
+ sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\nuniform sampler2D ovMap,ovDet,rvMap;uniform vec4 ovBox,rvU;uniform float rvT;varying vec2 vOv;'+RV.GLSL).replace('#include <map_fragment>',
   '#include <map_fragment>\nvec4 ov=texture2D(ovMap,vOv);'+
   /* inside the detail box (x wraps at ±180°) use the sharp canvas, clipped to land where the relief shows water (its flat near-black) */
   'vec2 dq=vec2(fract(vOv.x-ovBox.x),vOv.y-ovBox.y)/max(ovBox.zw,1e-6);vec4 dv=texture2D(ovDet,clamp(dq,0.,1.));dv.a*=smoothstep(.006,.012,sampledDiffuseColor.g);'+
   'ov=mix(ov,dv,step(1e-6,ovBox.z)*step(dq.x,1.)*step(0.,dq.y)*step(dq.y,1.));'+
-  'ov.a*=step(abs(vOv.y-.5),.466);diffuseColor.rgb=mix(diffuseColor.rgb,ov.rgb,ov.a);')}/* not the painted polar caps (beyond 84°) */
+  'ov.a*=step(abs(vOv.y-.5),.466);if(rvU.z>.5)ov=rvApply(ov);diffuseColor.rgb=mix(diffuseColor.rgb,ov.rgb,ov.a);')}/* not the painted polar caps (beyond 84°) */
 function hiTick(){requestAnimationFrame(hiTick);/* tiles arrive asynchronously: look for unpainted ones a few times a second (a short loop over the visible tiles) */
  if(++HI.f%6&&!HI.dirty)return;if(!HI.caps&&HI.te){const t=HI.te.children.find(m=>m.material&&m.material.map&&m.material.map.__k);
   if(t){const M=new t.material.constructor({map:MAP.tex}),c=(90-HI.LAT+.1)*Math.PI/180;HI.caps=[HI.cap(0,c,M),HI.cap(Math.PI-c,Math.PI,M)]}}/* polar caps, shaded like the tiles */
@@ -559,7 +567,7 @@ function arcsFor(list){const out=[];
    - brackets: screen-facing lock-on brackets. Each frame a short loop over the stories finds which are in view (front side of the
      globe, on screen); a story coming into view locks on (staggered), one leaving plays the lock-on backwards and disappears.
      The selected story shows a slow scan line inside its box. three's classes are borrowed from the globe's own objects. */
-const MK={L:[],R:[0,16.1,20.7,26.45],RIP:[0,40,52,66],PER:[0,3.4,2.3,1.2],T0:performance.now(),GAP:.2,next:0,U:{uT:{value:0},uU:{value:.25},uV:{value:[1,1]}},sel:undefined};
+const MK={L:[],DIM:.3,R:[0,16.1,20.7,26.45],RIP:[0,40,52,66],PER:[0,3.4,2.3,1.2],T0:performance.now(),GAP:.2,next:0,U:{uT:{value:0},uU:{value:.25},uV:{value:[1,1]}},sel:undefined};
 MK.ll=(lat,lng,r)=>{const D=Math.PI/180,ph=(90-lat)*D,th=(90-lng)*D;return [r*Math.sin(ph)*Math.cos(th),r*Math.cos(ph),r*Math.sin(ph)*Math.sin(th)]};
 MK.now=()=>(performance.now()-MK.T0)/1000;
 MK.mat=(vs,fs,key)=>{const m=new MK.Mat({transparent:true,depthWrite:false,side:2});
@@ -567,14 +575,14 @@ MK.mat=(vs,fs,key)=>{const m=new MK.Mat({transparent:true,depthWrite:false,side:
 MK.init=()=>{if(MK.rip)return true;const gm=world.globeMaterial();let gl;world.scene().traverse(o=>{if(!gl&&o.isMesh&&o.material===gm)gl=o});if(!gl)return false;
  MK.Attr=gl.geometry.attributes.position.constructor;MK.Mat=gm.constructor;const Geo=Object.getPrototypeOf(gl.geometry.constructor);
  const band='float band(float d,float w,float aa){return 1.-smoothstep(w,w+aa,abs(d));}';
- MK.rip=new gl.constructor(new Geo(),MK.mat(`uniform float uU;attribute vec2 aO;attribute vec3 aE,aN,aC;attribute vec4 aL,aF;varying vec2 vP;varying vec3 vC;varying vec4 vL,vF;
-void main(){float h=aL.y+3.;vP=aO*h;vC=aC;vL=aL;vF=aF;vec3 p=position+(aE*aO.x+aN*aO.y)*h*uU;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,
- `uniform float uT;varying vec2 vP;varying vec3 vC;varying vec4 vL,vF;${band}
+ MK.rip=new gl.constructor(new Geo(),MK.mat(`uniform float uU;attribute vec2 aO;attribute vec3 aE,aN,aC;attribute vec4 aL,aF;attribute float aD;varying vec2 vP;varying vec3 vC;varying vec4 vL,vF;varying float vD;
+void main(){float h=aL.y+3.;vP=aO*h;vC=aC;vL=aL;vF=aF;vD=aD;vec3 p=position+(aE*aO.x+aN*aO.y)*h*uU;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,
+ `uniform float uT;varying vec2 vP;varying vec3 vC;varying vec4 vL,vF;varying float vD;${band}
 void main(){float f=vF.w>.5?smoothstep(vF.x+.66,vF.x+.96,uT):vF.z*(1.-clamp((uT-vF.x)/vF.y,0.,1.));if(f<.01)discard;/* fades in after the lock-on, out over the exit */
- float r=length(vP),aa=max(fwidth(r),.75),p=fract(uT/vL.z+vL.w),a=f*.85*(1.-p)*band(r-vL.y*p,.9,aa);if(a<.01)discard;gl_FragColor=vec4(vC,a);}`,'atlas-mk-rip'));
- const bm=MK.mat(`uniform vec2 uV;attribute vec2 aO;attribute vec3 aC;attribute vec4 aK;varying vec2 vP;varying vec3 vC;varying vec4 vK;
-void main(){float h=aK.x*2.4+6.;vP=aO*h;vC=aC;vK=aK;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_Position.xy+=aO*h*2./uV*gl_Position.w;}`,
- `uniform float uT;varying vec2 vP;varying vec3 vC;varying vec4 vK;${band}
+ float r=length(vP),aa=max(fwidth(r),.75),p=fract(uT/vL.z+vL.w),a=f*.85*(1.-p)*band(r-vL.y*p,.9,aa)*vD;if(a<.01)discard;gl_FragColor=vec4(vC,a);}`,'atlas-mk-rip'));
+ const bm=MK.mat(`uniform vec2 uV;attribute vec2 aO;attribute vec3 aC;attribute vec4 aK;attribute float aD;varying vec2 vP;varying vec3 vC;varying vec4 vK;varying float vD;
+void main(){float h=aK.x*2.4+6.;vP=aO*h;vC=aC;vK=aK;vD=aD;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_Position.xy+=aO*h*2./uV*gl_Position.w;}`,
+ `uniform float uT;varying vec2 vP;varying vec3 vC;varying vec4 vK;varying float vD;${band}
 float br(vec2 p,float b,float arm,float aa){vec2 q=abs(p);
  return max(band(q.x-b,1.,aa)*smoothstep(b-arm-aa,b-arm,q.y)*(1.-smoothstep(b+1.,b+1.+aa,q.y)),band(q.y-b,1.,aa)*smoothstep(b-arm-aa,b-arm,q.x)*(1.-smoothstep(b+1.,b+1.+aa,q.x)));}
 void main(){float R=vK.x,e=uT-vK.y,t=vK.z>.5?min(e,.66):.66-e;if(t<=0.)discard;
@@ -582,11 +590,12 @@ void main(){float R=vK.x,e=uT-vK.y,t=vK.z>.5?min(e,.66):.66-e;if(t<=0.)discard;
  float a=al*max(br(vP,b,R*.45,aa),1.-smoothstep(2.5,2.5+aa,length(vP)));
  if(t>.4&&t<.66&&mod(floor(t*18.),2.)>.5)a=max(a,.5*br(vP,R+4.,R*.45,aa));
  if(vK.w>.5&&k>=1.){float y=R-2.*R*fract(uT/2.6);if(abs(vP.x)<R-3.){a=max(a,.85*band(vP.y-y,.75,aa));if(vP.y>y&&vP.y<y+10.)a=max(a,.12);}}
- if(a<.01)discard;gl_FragColor=vec4(vC,a);}`,'atlas-mk-br');bm.depthTest=false;
+ a*=vD;if(a<.01)discard;gl_FragColor=vec4(vC,a);}`,'atlas-mk-br');bm.depthTest=false;
  MK.br=new gl.constructor(new Geo(),bm);
  for(const m of [MK.rip,MK.br]){m.frustumCulled=false;m.renderOrder=20;world.scene().add(m)}MK.br.renderOrder=21;
  MK.rip.onBeforeRender=(r,s,cam)=>{MK.U.uT.value=MK.now();MK.U.uU.value=Math.max(.01,cam.position.length()-100)*Math.tan(cam.fov*Math.PI/360)/(r.domElement.clientHeight/2)};
- MK.br.onBeforeRender=(r,s,cam)=>{MK.U.uT.value=MK.now();MK.U.uV.value=[r.domElement.clientWidth,r.domElement.clientHeight];MK.track(cam)};
+ MK.br.onBeforeRender=(r,s,cam)=>{MK.U.uT.value=MK.now();MK.U.uV.value=[r.domElement.clientWidth,r.domElement.clientHeight];MK.track(cam);
+  if(MK.stkCam)MK.stkCam(cam)};
  return true};
 /* in view: on screen and, on the surface, facing the camera a little inside the limb (so the exit plays before it goes round the back);
    an orbit story is in view unless the globe hides it */
@@ -623,13 +632,29 @@ MK.set=list=>{if(!MK.init()){setTimeout(()=>MK.set(list),150);return}
  const RC=new Float32Array(r*12),RO=new Float32Array(r*8),RF=new Float32Array(r*16);for(const m of MK.L)if(m.ri>=0)for(let k=0;k<4;k++)RF.set(m.on?[m.t0,1,0,1]:[-9,1,0,0],(m.ri*4+k)*4);let q=0;list.forEach((s,i)=>{if(s.space)return;const h=CATS[s.cat].c,col=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);
   for(let k=0;k<4;k++){RC.set(col,(q*4+k)*3);RO.set([[-1,-1],[1,-1],[1,1],[-1,1]][k],(q*4+k)*2)}q++});
  const g=MK.rip.geometry,A=MK.Attr;g.setAttribute('position',new A(P.slice(0,r*12),3));g.setAttribute('aO',new A(RO,2));g.setAttribute('aE',new A(E.slice(0,r*12),3));
- g.setAttribute('aN',new A(N.slice(0,r*12),3));g.setAttribute('aC',new A(RC,3));g.setAttribute('aL',new A(L.slice(0,r*16),4));g.setAttribute('aF',new A(RF,4));MK.F=g.attributes.aF.array;g.setIndex(J);MK.rip.visible=r>0;
+ g.setAttribute('aN',new A(N.slice(0,r*12),3));g.setAttribute('aC',new A(RC,3));g.setAttribute('aL',new A(L.slice(0,r*16),4));g.setAttribute('aF',new A(RF,4));MK.F=g.attributes.aF.array;g.setAttribute('aD',new A(new Float32Array(r*4).fill(1),1));MK.RD=g.attributes.aD.array;g.setIndex(J);MK.rip.visible=r>0;
  const b=MK.br.geometry;b.setAttribute('position',new A(Q,3));b.setAttribute('aO',new A(O,2));b.setAttribute('aC',new A(new Float32Array(list.flatMap(s=>{const h=CATS[s.cat].c,col=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);return [...col,...col,...col,...col]})),3));
- b.setAttribute('aK',new A(K,4));b.setIndex(I);MK.K=b.attributes.aK.array;/* the attribute class copies its array: write to its own */MK.sel=S.story;MK.br.visible=n>0};
+ b.setAttribute('aK',new A(K,4));b.setAttribute('aD',new A(new Float32Array(n*4).fill(1),1));b.setIndex(I);MK.K=b.attributes.aK.array;if(MK.stkReset)MK.stkReset();MK.D=b.attributes.aD.array;/* aD: per-marker dim (stacks), 1 = full *//* the attribute class copies its array: write to its own */MK.sel=S.story;MK.br.visible=n>0};
 /* the story under a screen point: nearest marker that is in view, within its bracket box (a little more on touch screens) */
 MK.at=(cx,cy)=>{if(!MK.L.length||!MK.br||!MK.br.visible)return null;const cam=world.camera(),r=world.renderer().domElement.getBoundingClientRect(),v=cam.position.clone();
  let best=null,bd=1e9;for(const m of MK.L){if(!m.on)continue;v.set(...m.c).project(cam);const sx=r.left+(v.x+1)/2*r.width,sy=r.top+(1-v.y)/2*r.height,d=Math.hypot(sx-cx,sy-cy),lim=Math.max(m.R*1.3,mobile()?22:14);
   if(d<lim&&d<bd){bd=d;best=m.s}}return best};
+/* ---------- stacks: markers whose brackets touch on screen (distance < R1+R2), chains included ---------- */
+MK.scr=m=>{const cam=world.camera(),r=world.renderer().domElement.getBoundingClientRect(),v=(MK.v3||(MK.v3=cam.position.clone())).set(...m.c).project(cam);
+ return [r.left+(v.x+1)/2*r.width,r.top+(1-v.y)/2*r.height]};
+MK.groups=pts=>{const p=pts.map((_,i)=>i),f=i=>p[i]===i?i:(p[i]=f(p[i]));/* union-find over a handful of points */
+ for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const a=pts[i],b=pts[j];if(Math.hypot(a.x-b.x,a.y-b.y)<a.R+b.R)p[f(i)]=f(j)}
+ const G=new Map();pts.forEach((_,i)=>{const k=f(i);if(G.has(k))G.get(k).push(i);else G.set(k,[i])});return [...G.values()]};
+/* the stack (2+ in-view markers, biggest story first) holding the marker under a screen point; null for a lone marker */
+MK.stackAt=(cx,cy)=>{const hit=MK.at(cx,cy);if(!hit)return null;const L=MK.L.filter(m=>m.on),
+ g=MK.groups(L.map(m=>{const [x,y]=MK.scr(m);return {x,y,R:m.R}})).find(g=>g.some(i=>L[i].s===hit));return g&&g.length>1?sorted(g.map(i=>L[i].s)):null};
+/* fade a stack's markers except the focused one (brackets + ripple) and draw the focused one last; null clears. One small upload, no repaint */
+MK.setDim=(list,focus)=>{if(!MK.D)return;const set=list?new Set(list):null,D=MK.D,RD=MK.RD;let fi=-1;
+ MK.L.forEach((m,i)=>{const d=set&&set.has(m.s)&&m.s!==focus?MK.DIM:1;if(m.s===focus)fi=i;for(let k=0;k<4;k++)D[i*4+k]=d;if(m.ri>=0)for(let k=0;k<4;k++)RD[m.ri*4+k]=d});
+ const b=MK.br.geometry,ix=b.index.array;let q=0;const put=i=>{const v=i*4;ix.set([v,v+1,v+2,v,v+2,v+3],q);q+=6};
+ MK.L.forEach((m,i)=>{if(i!==fi)put(i)});if(fi>=0)put(fi);
+ b.attributes.aD.needsUpdate=true;b.index.needsUpdate=true;if(MK.rip.geometry.attributes.aD)MK.rip.geometry.attributes.aD.needsUpdate=true};
+MK.dimOf=s=>{const i=MK.L.findIndex(m=>m.s===s);return i<0||!MK.D?null:MK.D[i*4]};
 /* ---------- ARCS: "launch track" ----------
    Each arc draws out from the story's location with a white-hot head, holds, then retracts into the target country (5 s cycle that
    repeats); a ring flashes at the origin on launch and a ripple spreads where it lands. News shows only the selected story's arcs,
@@ -641,9 +666,12 @@ ARC.LINE_VS=`uniform vec2 uV;uniform float uW;attribute vec3 aNx,aC;attribute ve
 void main(){vC=aC;vD=aD;vE=aE;vX=aE.x;vA=aA;vec4 a=projectionMatrix*modelViewMatrix*vec4(position,1.),b=projectionMatrix*modelViewMatrix*vec4(aNx,1.);
  vec2 d=b.xy/b.w*uV-a.xy/a.w*uV;d=length(d)>1e-4?normalize(d):vec2(1.,0.);a.xy+=vec2(-d.y,d.x)*aE.x*uW*aE.y/uV*a.w;gl_Position=a;}`;
 /* aD = (t along the arc, length in globe units, unused, launch time); aE = (side -1/1, width factor); aC colour; aA alpha (Alliances dims
-   some arcs); quads add aO (corner) and aQ (x = 1 at the target end). Normal alpha blending: additive glow washes out over the light relief. */
-ARC.QUAD_VS=`uniform vec2 uV;attribute vec2 aO;attribute vec3 aC;attribute vec4 aD,aQ;attribute float aA;varying vec3 vC;varying vec4 vD,vQ;varying vec2 vP;varying float vA;
-void main(){vC=aC;vD=aD;vQ=aQ;vP=aO;vA=aA;vec4 p=projectionMatrix*modelViewMatrix*vec4(position,1.);p.xy+=aO*22.*2./uV*p.w;gl_Position=p;}`;
+   some arcs); quads add aO (corner) and aQ (x = 1 at the target end: that quad lies flat on the surface, the launch flash faces the screen). Normal alpha blending: additive glow washes out over the light relief. */
+ARC.QUAD_VS=`uniform vec2 uV;uniform float uU;attribute vec2 aO;attribute vec3 aC;attribute vec4 aD,aQ;attribute float aA;varying vec3 vC;varying vec4 vD,vQ;varying vec2 vP;varying float vA;
+void main(){vC=aC;vD=aD;vQ=aQ;vP=aO;vA=aA;
+ if(aQ.x>.5){vec3 n=normalize(position),e=normalize(cross(vec3(0.,1.,0.),n)+vec3(1e-5,0.,0.)),u=cross(n,e);/* the landing ripple lies flat on the globe (22 px across at the view centre, via uU) */
+  gl_Position=projectionMatrix*modelViewMatrix*vec4(position+(e*aO.x+u*aO.y)*22.*uU,1.);return;}
+ vec4 p=projectionMatrix*modelViewMatrix*vec4(position,1.);p.xy+=aO*22.*2./uV*p.w;gl_Position=p;}`;
 ARC.CYC=`float cyc(){float e=uT-vD.w;if(e<0.)discard;return mod(e,${ARC.P.toFixed(1)});}float ez(float x){x=clamp(x,0.,1.);return 1.-pow(1.-x,3.);}`;
 /* the line: grows to the head h, its tail tl follows after the hold; the soft edge leaves 1.2 px spare on each side of the ribbon */
 ARC.LINE_FS=`uniform float uT,uW;varying vec3 vC;varying vec4 vD;varying vec2 vE;varying float vX,vA;${ARC.CYC}
@@ -681,7 +709,8 @@ ARC.set=(list,gap=0)=>{ARC.list=list;ARC.clear();ARC.hushSoon();if(!list.length|
  if(!ARC.mats)ARC.mats=[ARC.mat(ARC.LINE_VS,ARC.LINE_FS,'atlas-arc-line'),ARC.mat(ARC.QUAD_VS,ARC.QUAD_FS,'atlas-arc-ends')];
  [ARC.ribbons(A),ARC.quads(A)].forEach((g,i)=>{const m=new ARC.Mesh(g,ARC.mats[i]);m.frustumCulled=false;m.renderOrder=19;
   /* uV (viewport px) is MK's uniform: keep it fresh even when no story markers are shown */
-  m.onBeforeRender=r=>{if(!i)ARC.hush();MK.U.uT.value=MK.now();MK.U.uV.value=[r.domElement.clientWidth,r.domElement.clientHeight]};
+  m.onBeforeRender=(r,sc,cam)=>{if(!i)ARC.hush();MK.U.uT.value=MK.now();MK.U.uV.value=[r.domElement.clientWidth,r.domElement.clientHeight];
+   MK.U.uU.value=Math.max(.01,cam.position.length()-100)*Math.tan(cam.fov*Math.PI/360)/(r.domElement.clientHeight/2)};
   world.scene().add(m);ARC.meshes.push(m)})};
 /* globe.gl's arcs stay in the scene for the hover labels and clicks, but their meshes write depth even when fully transparent, which
    would hide ours: they write neither colour nor depth. globe.gl builds and reuses arc objects a frame or two after arcsData, so this
@@ -696,15 +725,50 @@ function newsArcs(){const s=newsMode()?S.story:null,L=!newsMode()?[]:s?arcsFor([
 /* country shading waits for the arcs: a selected story's countries light one by one as each arc lands (the same moment its impact
    ripple starts), the story's own country (no arc to it) with the first landing; with the overlay on, the whole overlay appears when
    the arcs (all launched together) land. Each landing repaints only that country's patch. */
-function litStage(s,L){for(const t of LIT.t)clearTimeout(t);LIT.t=[];const was=S.lit;S.lit=null;
+function litStage(s,L){for(const t of LIT.t)clearTimeout(t);LIT.t=[];const was=S.lit;S.lit=null;RV.stop();
  if(!L.length){if(was)drawPolys();return}
  S.lit=new Set();const land=i=>(i*(s?ARC.GAP:0)+ARC.DRAW)*1000,paint=n=>{const f=S.byName[n];if(!f||!f.bb||f.wrap){drawPolys();return}for(const r of bbRects(f))drawPolysRegion(r)};
- if(!s){LIT.t.push(setTimeout(()=>{S.lit=null;drawPolys()},land(0)));return}
- const tgt=new Set(L.map(a=>a.to));
- L.forEach((a,i)=>LIT.t.push(setTimeout(()=>{if(S.story!==s)return;const add=i?[a.to]:[a.to,...s.countries.filter(n=>!tgt.has(n))];
-  for(const n of add){S.lit.add(n);paint(n)}},land(i))))}
+ if(!s){const fs=Object.keys(S.heat||heat()).map(n=>S.byName[n]).filter(Boolean);RV.add(fs,fs.map(()=>ARC.DRAW));
+  LIT.t.push(setTimeout(()=>{S.lit=null;drawPolys();RV.sound()},land(0)));return}
+ const tgt=new Set(L.map(a=>a.to)),own=s.countries.filter(n=>!tgt.has(n)),fs=[],ds=[];
+ L.forEach((a,i)=>{fs.push(S.byName[a.to]);ds.push(land(i)/1000)});for(const n of own){fs.push(S.byName[n]);ds.push(ARC.DRAW)}RV.add(fs,ds);
+ L.forEach((a,i)=>LIT.t.push(setTimeout(()=>{if(S.story!==s)return;const add=i?[a.to]:[a.to,...own];
+  for(const n of add){S.lit.add(n);paint(n)}RV.sound()},land(i))))}
 const LIT={t:[]};
+/* Country light-up, "power-on": the light flickers on, off, on, off, then settles with a white flash and a fading glow (0.8 s). Used when
+   a story's countries light as their arcs land, when the overlay appears, and on the country a user selects (its white highlight).
+   The colour layer is painted at once, as before; the tile shader reveals it through a mask: a 1024x512 canvas where each lighting
+   country carries R = its start (1/40 s after rvU.x, up to 6.4 s). It runs on the GPU from a time uniform: one small texture upload
+   per start instead of a repaint per frame. */
+const RV={W:1024,H:512,DUR:.8,end:0,raf:0,U:{rvMap:{value:null},rvU:{value:[0,0,0,0]},rvT:{value:0}}};
+RV.cv=document.createElement('canvas');RV.cv.width=RV.W;RV.cv.height=RV.H;RV.ctx=RV.cv.getContext('2d');
+/* the colour-layer pixel after the reveal: k scales it (0 = dark), g adds a white flash and glow over its own colour */
+RV.GLSL=`
+vec4 rvApply(vec4 ov){vec4 m=texture2D(rvMap,vOv);if(m.a<.004)return ov;float t=rvT-rvU.x-floor(m.r/m.a*255.+.5)/40.,
+ k=t<0.?0.:t<.05?1.:t<.12?0.:t<.17?.8:t<.26?0.:1.,g=k*(t<.26?.5:.9*exp(-(t-.26)*6.))*(1.-smoothstep(.55,.78,t))*m.a,b=ov.a*mix(1.,k,m.a);
+ return vec4(mix(ov.rgb,vec3(1.),g*.7),b+(1.-b)*g*.55);}
+`;
+/* countries fs power on at now + ds[i] seconds; joins a reveal still running (a selection doesn't cut the overlay's short) */
+RV.add=(fs,ds)=>{if(!HI.T||!MAP.W)return;const now=MK.now(),U=RV.U.rvU;
+ if(!RV.tex){const t=RV.tex=new HI.T.Texture(RV.cv);t.generateMipmaps=false;t.minFilter=t.magFilter=1006;t.premultiplyAlpha=true;RV.U.rvMap.value=t}
+ const x=RV.ctx,k=RV.W/MAP.W,live=RV.raf&&now-U.value[0]<4;if(!live){x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,RV.W,RV.H)}
+ const t0=live?U.value[0]:now;x.setTransform(k,0,0,k,0,0);x.lineJoin='round';x.lineWidth=1/k;let last=0;
+ fs.forEach((f,i)=>{if(!f||!f.path)return;const c=Math.max(0,Math.min(255,Math.round((now-t0+ds[i])*40)));last=Math.max(last,c/40);
+  x.fillStyle=x.strokeStyle=`rgb(${c},0,0)`;each(x,f,()=>{x.fill(f.path,'evenodd');x.stroke(f.path)})});
+ x.setTransform(1,0,0,1,0,0);RV.tex.needsUpdate=true;U.value=[t0,0,1,0];RV.end=Math.max(live?RV.end:0,t0+last+RV.DUR+.1);RV.U.rvT.value=now;
+ if(!RV.raf){const loop=()=>{const n=MK.now();RV.U.rvT.value=n;if(n>RV.end){RV.stop();return}RV.raf=requestAnimationFrame(loop)};RV.raf=requestAnimationFrame(loop)}};
+RV.stop=()=>{if(RV.raf)cancelAnimationFrame(RV.raf);RV.raf=0;RV.U.rvU.value=[0,0,0,0]};
+/* the selected country powers on (its white highlight), with the sound */
+RV.power=f=>{RV.add([f],[0]);RV.sound()};
+/* the sound (SFX on only): two relay clicks with the flicker, then a low hum and a chime as the light settles */
+RV.noise=()=>{if(RV.nb)return RV.nb;const n=AC.sampleRate,b=AC.createBuffer(1,n,n),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1;return RV.nb=b};
+RV.tone=(t,type,f0,dur,v,att=.004)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.value=f0;
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+att);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+dur+.02)};
+RV.click=(t,v)=>{const s=AC.createBufferSource(),bp=AC.createBiquadFilter(),g=AC.createGain();s.buffer=RV.noise();bp.type='bandpass';bp.Q.value=1.2;bp.frequency.value=3000;
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.002);g.gain.exponentialRampToValueAtTime(.0001,t+.04);s.connect(bp).connect(g).connect(AC.destination);s.start(t,Math.random()*.5);s.stop(t+.06)};
+RV.sound=()=>{if(!sfx||!AC)return;try{const t=AC.currentTime+.005;RV.click(t,.05);RV.click(t+.12,.04);RV.tone(t+.26,'triangle',110,.32,.03,.01);RV.tone(t+.26,'sine',1500,.14,.018)}catch(e){}};
 function drawLayers(){
+ RV.stop();
  /* globe.gl's arcs are never drawn (see ARC.hush); they only carry the hover label and click */
  world.arcColor(()=>'rgba(0,0,0,0)').arcStroke(.8).arcCurveResolution(48).arcCircularResolution(4).arcDashLength(1).arcDashGap(0).arcDashInitialGap(0).arcDashAnimateTime(0);
  if(S.mode==='ally'){MK.set([]);world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.lbl)}</div>`);allySetArcs(true);drawPolys();return}
@@ -712,8 +776,8 @@ function drawLayers(){
  world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.s.headline)}</div>`);
  newsArcs();drawPolys();
 }
-world.onArcClick(a=>{if(a.ally){if(typeof openGroup==='function')openGroup(a.g);return}openStory(a.s,true)})
- .onGlobeClick(({lat,lng},ev)=>{const mk=ev&&MK.at(ev.clientX,ev.clientY);if(mk){openStory(mk,true);return}if(S.el){const g=regionAt(lat,lng);if(g){elHover(g);showTip(g,ev?ev.clientX:PTR[0],ev?ev.clientY:PTR[1]);return}elHover(null);hideTip()}const f=countryAt(lat,lng);if(f)openCountry(f.properties.n,true);else if(S.country&&!S.story)closeSide()});
+world.onArcClick((a,ev)=>{if(a.ally){if(typeof openGroup==='function')openGroup(a.g);return}if(ev&&mkTap(ev.clientX,ev.clientY))return;openStory(a.s,true)})/* an arc starts under its story's marker: a stack's focus wins */
+ .onGlobeClick(({lat,lng},ev)=>{if(ev&&mkTap(ev.clientX,ev.clientY))return;if(S.el){const g=regionAt(lat,lng);if(g){elHover(g);showTip(g,ev?ev.clientX:PTR[0],ev?ev.clientY:PTR[1]);return}elHover(null);hideTip()}const f=countryAt(lat,lng);if(f)openCountry(f.properties.n,true);else if(S.country&&!S.story)closeSide()});
 
 world.onZoom(p=>{S.alt=p.altitude;hiLod();detWant()});
 /* city names: flat text on one 2D overlay, redrawn only when the camera actually moves */
@@ -850,7 +914,7 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  if(d.notes)h+=`<div class="soon" style="margin-top:12px">${esc(d.notes)}</div>`;
  if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
  return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
-function openCountry(name,go){const f=S.byName[name];if(!f)return;if(S.ally)S.ally.sel=null;const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}if(!same)blip(660,.07);if(go)flickerCountry(name);
+function openCountry(name,go){const f=S.byName[name];if(!f)return;if(S.ally)S.ally.sel=null;const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}if(go)RV.power(f);else if(!same)blip(660,.07);
  const [lng,lat]=f.properties.c;
  if(!same){const el=document.createElement('div');el.className='tag';S.tagEl=el;
   const a=document.createElement('span');a.className='c';a.textContent=fmtLL(lat,lng);const b=document.createElement('span');b.className='n';b.textContent=name.toUpperCase();el.append(a,b);
@@ -1044,7 +1108,7 @@ function paintAlly(x,k){const y=S.ally.year;
    else if(F.length>1){x.fillStyle=allyPattern(x,F,k);x.fill(f.path,'evenodd');x.strokeStyle='rgba(255,255,255,.7)';x.lineWidth=1.5*k;x.stroke(f.path)}
    st.dim.forEach((id,i)=>{const c=allyGroup(id).colour;if(!F.length){x.fillStyle=rgba(c,.07);x.fill(f.path,'evenodd')}
     x.setLineDash([7*k,6*k]);x.lineDashOffset=i*6*k;x.strokeStyle=rgba(c,.85);x.lineWidth=2.2*k;x.stroke(f.path);x.setLineDash([]);x.lineDashOffset=0});
-   if(sel&&!flickPaint(x,f,k,F.length>0)){if(!F.length){x.fillStyle='rgba(255,255,255,.1)';x.fill(f.path,'evenodd')}x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
+   if(sel){if(!F.length){x.fillStyle='rgba(255,255,255,.1)';x.fill(f.path,'evenodd')}x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
  drawEl(x,k)}
 /* 45-degree bands, 10 colour-layer px each (about 100 km on the ground, so the detail overlay shows the same stripes);
    the detail overlay draws at up to ~16x the colour layer's scale, so its tile is built r times finer and scaled back */
@@ -1202,16 +1266,77 @@ const PTR=[0,0];addEventListener('pointermove',e=>{PTR[0]=e.clientX;PTR[1]=e.cli
  if(!$('#globe').contains(e.target)){if(S.el.hover){elHover(null);hideTip()}return}
  if(S.el.hover&&!tip.hidden)showTipPos(e.clientX,e.clientY);if(!elPickQ){elPickQ=true;requestAnimationFrame(elPick)}/* one hit test per frame */},{passive:true});
 /* marker hover (desktop): one hit test per frame, a tooltip and a pointer cursor; clicks off the globe reach orbit (space) stories */
-const mkTip=document.createElement('div');mkTip.className='tip';mkTip.style.cssText='position:fixed;z-index:55;pointer-events:none';mkTip.hidden=true;document.body.appendChild(mkTip);
-let mkQ=false,mkCur=null,mkDown=null;
-function mkPick(){mkQ=false;const s=(S.el||mobile())?null:MK.at(PTR[0],PTR[1]);$('#globe').style.cursor=s?'pointer':'';
- if(s!==mkCur){mkCur=s;mkTip.hidden=!s;if(s)mkTip.innerHTML=`${esc(s.headline)}<small>${esc(s.place)} · ${esc(CATS[s.cat].n)}</small>`}
+const mkTip=document.createElement('div');mkTip.className='tip';mkTip.id='mktip';mkTip.style.cssText='position:fixed;z-index:55;pointer-events:none';mkTip.hidden=true;document.body.appendChild(mkTip);
+let mkQ=false,mkCur=null,mkDown=null,mkKey='';
+/* stacks: markers whose brackets touch share one preview; the wheel (or Shift+wheel, see settings) and the up/down keys step through them,
+   biggest story first, and a click opens the focused one. The others in the stack are dimmed (MK.setDim: one small upload, no repaint).
+   Leaving the stack and coming back within 2 s keeps the place. */
+let touchUI=false;addEventListener('pointerdown',e=>{touchUI=e.pointerType==='touch'},{capture:true,passive:true});
+const cardUI=()=>mobile()||touchUI;/* phones, and a finger on a wide touch screen (tablet): stacks use the card */
+const STK={list:null,key:'',i:0,acc:0,t:0,last:null};
+function stkFocus(list){const key=list?list.map(s=>s.id).join('|'):'';if(key===STK.key){STK.list=list;return}
+ const now=performance.now();if(STK.list)STK.last={key:STK.key,i:STK.i,at:now};
+ STK.key=key;STK.list=list;STK.acc=0;STK.at=STK.xy=null;/* a new stack: the card re-anchors */STK.i=list&&STK.last&&STK.last.key===key&&now-STK.last.at<2000?Math.min(STK.last.i,list.length-1):0;
+ MK.setDim(list,list?list[STK.i]:null)}
+function stkStep(d){const L=STK.list;if(!L)return;STK.i=(STK.i+d+L.length)%L.length;MK.setDim(L,L[STK.i]);if(STK.card)stkCard();else mkTipShow();blip(940,.04)}
+function stkWheelOn(e){return S.wheel==='shift'?e.shiftKey:true}
+/* settings popup (gear): sound effects, and whether the plain wheel or Shift+wheel cycles a stack (atlas-stackwheel) */
+try{S.wheel=localStorage.getItem('atlas-stackwheel')==='shift'?'shift':'wheel'}catch(e){S.wheel='wheel'}
+document.querySelector(`input[name=stackwheel][value=${S.wheel}]`).checked=true;
+function setOpen(on){$('#settings').hidden=!on;$('#gear').setAttribute('aria-expanded',on);if(on)$('#setwheel').hidden=mobile()||matchMedia('(hover: none)').matches}/* no wheel on phones and touch-only tablets */
+$('#gear').addEventListener('click',()=>{setOpen($('#settings').hidden);blip(820,.04)});
+addEventListener('pointerdown',e=>{if(!$('#settings').hidden&&!e.target.closest('#settings,#gear'))setOpen(false)},{passive:true});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#settings').hidden)setOpen(false)});
+document.querySelectorAll('input[name=stackwheel]').forEach(r=>r.addEventListener('change',()=>{S.wheel=r.value;try{localStorage.setItem('atlas-stackwheel',S.wheel)}catch(e){}blip(820,.04)}));
+MK.stkReset=()=>{if(STK.card){STK.card=false;mkCard.hidden=true}STK.list=null;STK.key='';STK.i=0;STK.acc=0;mkKey='';mkCur=null;mkTip.hidden=true};/* MK.set rebuilt the markers (all undimmed) */
+function mkTipShow(){const f=STK.list?STK.list[STK.i]:mkCur;mkTip.hidden=!f;if(!f){mkKey='';return}
+ const key=f.id+'#'+STK.key+'#'+STK.i+'#'+S.wheel;if(key===mkKey)return;mkKey=key;
+ mkTip.innerHTML=`${esc(f.headline)}<small>${esc(f.place)} · ${esc(CATS[f.cat].n)}</small>`+(STK.list?`<div class="stk">◂ ${STK.i+1} / ${STK.list.length} ▸ <span>${S.wheel==='shift'?'⇧ scroll':'scroll'}</span></div>`:'')}
+function mkPick(){mkQ=false;if(mobile())return;const s=S.el?null:MK.at(PTR[0],PTR[1]);$('#globe').style.cursor=s?'pointer':'';
+ mkCur=s;stkFocus(s?MK.stackAt(PTR[0],PTR[1]):null);mkTipShow();
  if(s){mkTip.style.left=Math.min(PTR[0]+14,innerWidth-mkTip.offsetWidth-8)+'px';mkTip.style.top=(PTR[1]+14)+'px'}}
-$('#globe').addEventListener('pointermove',()=>{if(!mkQ){mkQ=true;requestAnimationFrame(mkPick)}},{passive:true});
-$('#globe').addEventListener('pointerleave',()=>{mkCur=null;mkTip.hidden=true});
+const mkPickQ=()=>{if(!mkQ){mkQ=true;requestAnimationFrame(mkPick)}};
+MK.stkCam=cam=>{if(STK.card){stkCardPos(true);return}
+ if(!STK.list||mobile())return;const p=cam.position;if(MK.cp&&MK.cp.distanceToSquared(p)<1e-8)return;(MK.cp||(MK.cp=p.clone())).copy(p);mkPickQ()};
+/* the story a click at this point opens: the focused one when the point is on its stack */
+function mkTarget(cx,cy){const hit=MK.at(cx,cy);if(!hit)return null;return STK.list&&STK.list.includes(hit)?STK.list[STK.i]:hit}
+/* a tap or click on a marker: on phones a stack first shows the card (swipe or arrows to cycle, tap the card to open); returns whether it was handled.
+   While the card is up, a tap anywhere else on the globe only closes it */
+function mkTap(cx,cy){const hit=MK.at(cx,cy);
+ if(!hit){if(STK.card){stkCardClose();return true}return false}
+ if(cardUI()){const L=MK.stackAt(cx,cy);if(L){stkFocus(L);stkCard();return true}}
+ const s=mkTarget(cx,cy);stkCardClose();openStory(s,true);return true}
+const mkCard=document.createElement('div');mkCard.id='mkcard';mkCard.className='tip';mkCard.setAttribute('role','dialog');mkCard.setAttribute('aria-label','Stacked stories');mkCard.hidden=true;
+mkCard.innerHTML='<div class="mkb"></div><div class="mkn"><button class="btn prev" aria-label="Previous story">‹</button><span></span><button class="btn next" aria-label="Next story">›</button><em>tap to open</em></div>';
+document.body.appendChild(mkCard);
+function stkCard(){const L=STK.list;if(!L)return;const f=L[STK.i],open=!STK.card;STK.card=true;mkCard.hidden=false;
+ mkCard.querySelector('.mkb').innerHTML=`${esc(f.headline)}<small>${esc(f.place)} · ${esc(CATS[f.cat].n)}</small>`;mkCard.querySelector('.mkn span').textContent=`${STK.i+1} / ${L.length}`;
+ if(open)STK.at=null;stkCardPos(false)}
+/* above the stack, below it if there's no room. Each frame it follows the stack through the globe's easing to a stop; a real drag or fly
+   (the stack 24+ px from where the card opened, or out of view) closes it */
+function stkCardPos(follow){const m=STK.list&&MK.L.find(m=>m.s===STK.list[0]);if(!m||(follow&&!m.on)){stkCardClose();return}const [x,y]=MK.scr(m);
+ if(!STK.at)STK.at=[x,y];else if(follow&&Math.hypot(x-STK.at[0],y-STK.at[1])>24){stkCardClose();return}
+ if(follow&&STK.xy&&Math.abs(x-STK.xy[0])+Math.abs(y-STK.xy[1])<.5)return;STK.xy=[x,y];
+ const w=mkCard.offsetWidth,h=mkCard.offsetHeight,top=$('header').offsetHeight+8;
+ mkCard.style.left=Math.max(8,Math.min(x-w/2,innerWidth-w-8))+'px';mkCard.style.top=(y-m.R-10-h>=top?y-m.R-10-h:y+m.R+10)+'px'}
+function stkCardClose(){if(!STK.card)return;STK.card=false;mkCard.hidden=true;stkFocus(null)}
+mkCard.querySelector('.prev').addEventListener('click',()=>stkStep(-1));mkCard.querySelector('.next').addEventListener('click',()=>stkStep(1));
+{const b=mkCard.querySelector('.mkb');let x0=null;
+ b.addEventListener('pointerdown',e=>{x0=e.clientX},{passive:true});
+ b.addEventListener('pointerup',e=>{if(x0===null)return;const dx=e.clientX-x0;x0=null;
+  if(Math.abs(dx)>=40)stkStep(dx<0?1:-1);else if(Math.abs(dx)<8&&STK.list){const s=STK.list[STK.i];stkCardClose();openStory(s,true)}})}
+addEventListener('pointerdown',e=>{if(STK.card&&!e.target.closest('#mkcard,#globe'))stkCardClose()},{passive:true});/* a tap on the rest of the page */
+$('#globe').addEventListener('pointermove',e=>{if(e.pointerType!=='touch')mkPickQ()},{passive:true});
+$('#globe').addEventListener('pointerleave',()=>{if(STK.card)return;mkCur=null;stkFocus(null);mkTipShow()});/* touch pointers 'leave' after every tap: keep the card's stack */
 $('#globe').addEventListener('pointerdown',e=>{mkDown=[e.clientX,e.clientY]},{passive:true});
-$('#globe').addEventListener('click',e=>{if(!mkDown||Math.hypot(e.clientX-mkDown[0],e.clientY-mkDown[1])>6||screenLL(e.clientX,e.clientY))return;const s=MK.at(e.clientX,e.clientY);if(s)openStory(s,true)});
-window.__atlas={S,world,HI,MK,MAP,ARC,ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
+/* capture phase: over a stack the wheel never reaches globe.gl's zoom. Deltas add up so a trackpad steps about once per wheel notch (100) */
+$('#globe').addEventListener('wheel',e=>{if(e.ctrlKey||!STK.list||mobile()||!stkWheelOn(e))return;/* ctrlKey: a trackpad pinch, which stays a zoom */e.preventDefault();e.stopPropagation();
+ const now=performance.now();STK.acc+=(e.deltaY||e.deltaX)*(e.deltaMode===1?40:1);/* Firefox: lines, 3 per notch */
+ if(Math.abs(STK.acc)>=100&&now-STK.t>=120){stkStep(STK.acc>0?1:-1);STK.acc=0;STK.t=now}},{capture:true,passive:false});
+addEventListener('keydown',e=>{if(!STK.list||mobile()||(e.key!=='ArrowDown'&&e.key!=='ArrowUp')||/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;
+ e.preventDefault();stkStep(e.key==='ArrowDown'?1:-1)});
+$('#globe').addEventListener('click',e=>{if(!mkDown||Math.hypot(e.clientX-mkDown[0],e.clientY-mkDown[1])>6||screenLL(e.clientX,e.clientY))return;mkTap(e.clientX,e.clientY)});
+window.__atlas={S,world,HI,MK,MAP,ARC,RV,sorted,closeSide,STK,ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
 function stopEl(){if(!S.el)return;S.el=null;hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;x.lineJoin='round';
