@@ -781,7 +781,7 @@ world.onArcClick((a,ev)=>{if(a.ally){if(typeof openGroup==='function')openGroup(
 
 world.onZoom(p=>{S.alt=p.altitude;hiLod();detWant()});
 /* city names: flat text on one 2D overlay, redrawn only when the camera actually moves */
-const LC=$('#labels'),LX=LC.getContext('2d'),LD=Math.min(devicePixelRatio||1,2);let lastCam='';
+const LC=$('#labels'),LX=LC.getContext('2d'),LD=Math.min(devicePixelRatio||1,2);world.renderer().domElement.after(LC);/* city names sit above the map but under globe.gl's HTML layer (the country tag) */let lastCam='';
 function sizeLabels(){LC.width=innerWidth*LD;LC.height=innerHeight*LD;lastCam='';LC.blank=false}
 function prepCities(){const r=Math.PI/180;S.cities=S.cities.map(c=>{const ph=(90-c[1])*r,th=(90-c[2])*r;return {n:c[0],lat:c[1],lng:c[2],cap:c[3],u:[Math.sin(ph)*Math.cos(th),Math.cos(ph),Math.sin(ph)*Math.sin(th)]}}).sort((a,b)=>b.cap-a.cap)}
 function drawLabels(){requestAnimationFrame(drawLabels);if(!S.cities.length)return;
