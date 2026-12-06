@@ -1,0 +1,80 @@
+{
+ "Yemen": {
+  "seat": "Aden",
+  "quote": "Since then, the internationally recognized Yemeni government has moved the seat to Aden, the former capital of South Yemen.",
+  "source": "https://en.wikipedia.org/wiki/Sana%27a",
+  "note": "Sanaa is controlled by the Houthis (Ansar Allah): \"In September 2014, the Houthis captured Sanaa from the government of President Abdrabbuh Mansur Hadi.\" (same source). Aden article: \"has been the de facto capital of the internationally recognized government of Yemen since 2014\" (https://en.wikipedia.org/wiki/Aden). CIA Factbook no longer published (sunset Feb 2026), so not used."
+ },
+ "South Georgia": {
+  "seat": "King Edward Point",
+  "quote": "King Edward Point ... is the capital of the British Overseas Territory of South Georgia and the South Sandwich Islands.",
+  "source": "https://en.wikipedia.org/wiki/King_Edward_Point",
+  "note": "Sources disagree. The gov.gs contact page lists \"GSGSSI, Government House, Stanley, Falkland Islands, South Atlantic\" (https://www.gov.gs/). The Wikipedia article calls King Edward Point the territory's capital but does not say the government officer is based there, and it is a British Antarctic Survey station. No source found for the Government Officer's office. Needs a check of the gov.gs pages on the Government Officer. Government contact address is Government House, Stanley (Falklands, outside the territory); King Edward Point is the territory capital and base of the Government Officer."
+ },
+ "Montserrat": {
+  "seat": "Brades",
+  "quote": "Brades is a town and the seat of government of Montserrat since 1998.",
+  "source": "https://en.wikipedia.org/wiki/Brades,_Montserrat",
+  "note": "Plymouth is the historic capital (destroyed by the 1995-97 Soufrière Hills eruptions). Factbook not available."
+ },
+ "Eswatini": {
+  "seat": "Mbabane",
+  "quote": "is one of the two capitals (along with Lobamba), serving as the executive capital.",
+  "source": "https://en.wikipedia.org/wiki/Mbabane",
+  "note": "Wikipedia capitals list: \"Lobamba (legislative), Eswatini.\" The article does not say where the ministries or the Prime Minister's office are, so the split is only partly settled. Executive capital; Lobamba is the legislative and royal capital."
+ },
+ "Sri Lanka": {
+  "seat": "Colombo",
+  "quote": "Colombo ... is Sri Lanka's executive and judicial capital, as well as the country's most populous city.",
+  "source": "https://en.wikipedia.org/wiki/Colombo",
+  "note": "The article does not say where the executive (President, Cabinet, ministries) sits. It calls Colombo \"Sri Lanka's de facto economic capital\". Executive seat not confirmed by the source; Colombo is the likely answer but unverified here. Kotte is the legislative capital."
+ },
+ "South Africa": {
+  "seat": "Pretoria",
+  "quote": "Pretoria ... the executive capital of South Africa, serving as the seat of the executive branch of government.",
+  "source": "https://en.wikipedia.org/wiki/Pretoria",
+  "note": "Pretoria \"hosts the headquarters of all national government departments and agencies\" (same source). Cape Town is the legislative capital (Parliament); Bloemfontein is the judicial capital (not checked this run). Executive capital; Cape Town legislative, Bloemfontein judicial."
+ },
+ "Netherlands": {
+  "seat": "The Hague",
+  "quote": "The Hague is the country's administrative centre and its seat of government ... while Amsterdam is the official capital of the Netherlands",
+  "source": "https://en.wikipedia.org/wiki/The_Hague",
+  "note": "Quote is a combination of two sentences from the article, not one exact sentence."
+ },
+ "Malaysia": {
+  "seat": "Putrajaya",
+  "quote": "The seat of the federal government of Malaysia was shifted in 1999 from Kuala Lumpur to Putrajaya",
+  "source": "https://en.wikipedia.org/wiki/Putrajaya",
+  "note": "Kuala Lumpur \"remains Malaysia's national capital city per the federal constitution\" (same source)."
+ },
+ "Israel": {
+  "seat": "Jerusalem",
+  "quote": "All branches of the Israeli government are located in Jerusalem, including the Knesset (Israel's parliament), the residences of the prime minister and president, and the Supreme Court.",
+  "source": "https://en.wikipedia.org/wiki/Jerusalem",
+  "note": "Most countries do not recognise Jerusalem as Israel's capital. Tel Aviv hosts many embassies and is the ministries' location in some reports, but no source checked here says that, so it is not claimed."
+ },
+ "Palestine": {
+  "seat": "Ramallah",
+  "quote": "Currently, Ramallah is the seat of power of the Palestinian Authority, with most of its offices located within the city.",
+  "source": "https://en.wikipedia.org/wiki/Ramallah",
+  "note": "The article calls it the \"administrative capital of Palestine\" and the de facto capital, an interim solution. East Jerusalem is the claimed capital (not recognised by most states)."
+ },
+ "Indonesia": {
+  "seat": "Jakarta",
+  "quote": "Nusantara is described as \"a city under construction\" that is \"planned to be the capital city of Indonesia\" once completed. ... However, the move did not take place.",
+  "source": "https://en.wikipedia.org/wiki/Nusantara",
+  "note": "Not formally moved as of the source's latest information. Original 17 Aug 2024 inauguration did not happen; the first cabinet meeting in Nusantara on 12 Aug 2024 began the transition; the Vice President's office began relocating in 2026; the 2028 target is for readiness as the national capital and completion is targeted for 2045. The source does not state Jakarta has ceased to be capital. Verify against a 2026 official source before publishing. Nusantara planned capital, move not completed as of 2026."
+ },
+ "Bolivia": {
+  "seat": "La Paz",
+  "quote": "La Paz ... is the seat of government of Bolivia.",
+  "source": "https://en.wikipedia.org/wiki/La_Paz",
+  "note": "Sucre is the constitutional capital: \"The constitutional capital of Bolivia, Sucre, retains the judicial power.\" (same source)."
+ },
+ "Benin": {
+  "seat": "Cotonou",
+  "quote": "the larger city of Cotonou is the seat of government.",
+  "source": "https://en.wikipedia.org/wiki/Porto-Novo",
+  "note": "Porto-Novo is \"the official capital, where the national legislature sits\"; \"most other government institutions, including the presidency, are located in Cotonou\" (same source). Porto-Novo is the official capital with the legislature."
+ }
+}

@@ -29,7 +29,9 @@ site/                       exactly what the artifact serves
   data/borders10.json       1:10m border lines (loaded only when zooming in), delta-encoded
   data/borders-coarse.json  the same lines at 0.04° (loaded at boot, shown zoomed out)
   img/tiles/                base.jpg (world, zoom 0-2) + base3.jpg (world, zoom 3) + <x>-<y>.jpg packs per zoom-3 tile (zoom 4-5), index.json; Natural Earth GRAY_HR_SR_W
+  data/capitals.json         name -> {g centre, k capital [lng, lat], city, src} (pipelines/map/places.py: Wikidata P36; seats of government from helper_out/seats.json)
   data/cities.json, country-names.json, img/earth-gray.jpg (boot image + polar caps)
+  data/arms.json + img/arms/<b>.webp     coats of arms (greyscale, Wikimedia Commons): 8 per WebP sheet (the artifact allows 512 files/version and only web file types); arms.json gives each country's sheet cell, size, licence and Commons page
   data/regions/<ISO3>.json  state/province shapes for the election overlay (only countries whose results have regions)
   data/elections/<ISO3>.json + index.json   certified results (187 countries/territories; regions {} = national only)
   data/election-calendar.json               election cycles for every country (see below)
@@ -44,10 +46,11 @@ pipelines/
               build_territories.py → territories.json, validate.py, build.py → site/data/alliances.json
   economy/mil_merge.py      adds s.mil / s.milGdp to economy.json from World Bank MS.MIL.XPND.* + the SIPRI xlsx (merge only; also in the artifact's tools/)
   calendar/   CALENDAR.md (helper rules), merge.py, calendar_status.py, election-calendar.md
-  map/        build_countries.py (1:50m shapes for fills/picking), build_borders10.py (1:10m lines), build_tiles.py (relief tile packs)
+  heraldry/   fetch.py (Wikidata P94/P237/P158 -> Commons thumbnails, manifest.json, gaps.md), build_site.py (grey PNGs -> sheets + arms.json)
+  map/        build_countries.py (1:50m shapes for fills/picking), build_borders10.py (1:10m lines), build_tiles.py (relief tile packs), places.py (main-landmass centres + capitals -> capitals.json; used by heraldry/build_site.py)
   news/       initial builders
 tests/        Playwright screenshot + frame-timing scripts (headless Chrome + SwiftShader); perf_tiles.py compares an old index.html with the current one;
-              pytest suites: test_ally_ui.py (Alliances, needs the :8765 server), test_stack_ui.py (stacked markers; perf_stack.py times cycling), test_alliances_pipeline.py, test_mil_merge.py; perf_ally.py times timeline play
+              pytest suites: test_ally_ui.py (Alliances, needs the :8765 server), test_arms_ui.py + test_arms_pipeline.py (coat of arms; perf_arms.py times it), test_stack_ui.py (stacked markers; perf_stack.py times cycling), test_alliances_pipeline.py, test_mil_merge.py; perf_ally.py times timeline play
 ```
 
 The pipeline scripts use absolute paths under `/home/claude/...` (they were written in Claude's cloud workspace). Adjust paths if running elsewhere.
@@ -81,6 +84,7 @@ Use the claude-artifacts tools (`publish_files`, mode `"patch"`, only the change
 - Sections without data show "No information".
 - Map tiles (HI in index.html): the artifact can't load images from other sites, so the tiles ship with the page. globe.gl's tile engine asks for a URL; we return a placeholder and paint each tile from `img/tiles` (base.jpg, base3.jpg, or its zoom-3 pack once loaded). The engine keeps every tile it ever made (all 64 at zoom 3, most of the world at zoom 4), so only tiles in view ask for a pack; packs are decoded off the main thread (createImageBitmap), and so is each tile's crop and scale where the browser supports resize + flipY (ibCheck; otherwise a small canvas). At most ~4 ms of tile painting runs per frame, only the 6 most recently used packs stay decoded (3 on phones), base3.jpg is released after ~30 s unused, and a sharp tile out of view for ~10 s drops back to a 128 px image until it is seen again. Only the next-coarser tile level is kept underneath as gap filler. Boot files are preloaded in `<head>` (keep the crossorigin attributes matching how each file is requested).
 - Detail overlay (DET in index.html): below altitude 0.9 a second canvas repaints the fills/outlines for the area around the view at about one screen pixel per pixel (the 4096 px colour layer is ~10 km a pixel); the tile shader uses it inside its box and clips it to land using the relief's flat water colour. It redraws when the view leaves the box, the zoom changes a lot, or the colours change (drawPolys).
+- Coat of arms (ARMS in index.html): a direct selection (openCountry go=true: globe click or a list item) shows the country's greyscale arms lying flat on the globe: one 24x24 grid mesh bent onto the sphere in its vertex shader at the geographic centre of the main landmass (arms.json `c`, from pipelines/map/places.py: the largest land piece, or all pieces when none holds half the land), 45% of the land's width x 0.65 (0.5 for China, India and Russia: ARMS.BIG), at least 90 px x that scale on screen, 60% opacity; a "decode" entrance (pixel blocks sharpening, 0.16 s steps) in the fragment shader from a time uniform, 0.45 s fade out on deselect, story, group select; hidden while a results map shows (ARMS.suspend). The sheet loads on demand, the cell is cropped to a canvas texture (cached per country). Credit line at the bottom of the country card. The name tag and the panel coordinates sit on the capital (data/capitals.json `k`, PLACES in index.html; the seat of government where there are several; no capital → the centre `g`), and the camera flies to the centre. No emblem: Antarctica, Heard and McDonald Is., Australian Indian Ocean Territories, Saint Helena, Western Sahara.
 - `window.__atlas = {S, world, HI, MK, MAP, ally}` is a test hook used by the Playwright scripts.
 
 ## Scheduled tasks (Claude scheduled tasks, run in the cloud, push notification when done)

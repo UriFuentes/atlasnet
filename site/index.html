@@ -45,6 +45,7 @@ header{position:fixed;top:0;left:0;right:0;height:var(--top);display:flex;align-
 .status span b{color:var(--ink);font-weight:500}
 .ctrl{display:flex;gap:8px;align-items:center}
 #gear{width:34px;padding:0;font-size:16px}
+.armscr{margin-top:14px;font-size:10px;line-height:1.4}.armscr a{color:inherit;text-decoration:underline}
 #settings{position:fixed;top:calc(var(--top) + 6px);right:12px;min-width:250px;display:flex;flex-direction:column;gap:12px;padding:12px 14px;background:rgba(10,13,18,.97);border:1px solid var(--line);border-radius:6px;font:12px "IBM Plex Mono",monospace;color:var(--ink)}
 #settings[hidden]{display:none}#settings>b{font-weight:600;letter-spacing:.1em;color:var(--dim)}
 #settings .srow{display:flex;flex-direction:column;gap:6px}#settings .srow.h{flex-direction:row;justify-content:space-between;align-items:center}#settings .srow[hidden]{display:none}
@@ -280,7 +281,6 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}
 </section>
 
 <div class="legend" id="legend"></div>
-
 <footer><div class="tlabel">HEADLINES</div><div class="track" id="track"></div></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
@@ -763,6 +763,67 @@ RV.tone=(t,type,f0,dur,v,att=.004)=>{const o=AC.createOscillator(),g=AC.createGa
 RV.click=(t,v)=>{const s=AC.createBufferSource(),bp=AC.createBiquadFilter(),g=AC.createGain();s.buffer=RV.noise();bp.type='bandpass';bp.Q.value=1.2;bp.frequency.value=3000;
  g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.002);g.gain.exponentialRampToValueAtTime(.0001,t+.04);s.connect(bp).connect(g).connect(AC.destination);s.start(t,Math.random()*.5);s.stop(t+.06)};
 RV.sound=()=>{if(!sfx||!AC)return;try{const t=AC.currentTime+.005;RV.click(t,.05);RV.click(t+.12,.04);RV.tone(t+.26,'triangle',110,.32,.03,.01);RV.tone(t+.26,'sine',1500,.14,.018)}catch(e){}};
+/* COAT OF ARMS (ARMS): the directly selected country's greyscale arms lie flat on the globe at its geographic centre.
+   One 24x24 grid mesh; the vertex shader bends it onto the sphere (size = 45% of the main body's width x scale, at least
+   90 px x scale on screen via uU, like the marker ripple) and the fragment shader runs the "decode" entrance from a time
+   uniform (pixel blocks 48 -> 24 -> 12 -> 6 -> 3 -> sharp, 0.16 s each). Look chosen by Uriel: scale 0.65 (0.5 for the
+   largest countries, ARMS.BIG), opacity 60%.
+   No colour-layer repaint; one texture upload per country (cached). data/arms.json: name -> {b, x, y, iw, ih (sheet cell), ar, w, c, lic, by, page}. */
+const ARMS={D:null,cur:null,vis:false,sus:false,tok:0,tex:new Map(),SCALE:.65,BIG:{China:.5,India:.5,Russia:.5},OP:.6,
+ U:{uMap:{value:null},uC:{value:null},uE:{value:null},uN:{value:null},uW:{value:1},uAR:{value:1},uU:{value:.25},uMin:{value:90},
+  uT:{value:0},uT0:{value:0},uOut:{value:-1},uOp:{value:.6},uPx:{value:[1/512,1/512]}}};
+ARMS.load=()=>ARMS.P||(ARMS.P=fetch('data/arms.json').then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>ARMS.D=d));
+ARMS.init=()=>{if(ARMS.mesh)return true;if(!HI.T||!MK.init())return false;const V=world.camera().position.constructor,N=24,pos=[],idx=[];
+ for(let j=0;j<=N;j++)for(let i=0;i<=N;i++)pos.push(i/N-.5,j/N-.5,0);
+ for(let j=0;j<N;j++)for(let i=0;i<N;i++){const a=j*(N+1)+i,b=a+1,c=a+N+1,d=c+1;idx.push(a,b,d,a,d,c)}
+ const g=new MK.rip.geometry.constructor();
+ g.setAttribute('position',new MK.Attr(new Float32Array(pos),3));g.setIndex(idx);
+ const m=new MK.Mat({transparent:true,depthWrite:false,side:2});ARMS.U.uC.value=new V(0,0,1);ARMS.U.uE.value=new V(1,0,0);ARMS.U.uN.value=new V(0,1,0);
+ m.onBeforeCompile=sh=>{Object.assign(sh.uniforms,ARMS.U);sh.vertexShader=`uniform vec3 uC,uE,uN;uniform float uW,uAR,uU,uMin;varying vec2 vUv;
+void main(){float w=max(uW,uMin*uU);vec2 o=position.xy;vUv=o+.5;
+ vec3 p=normalize(uC*100.+uE*o.x*w+uN*o.y*w/uAR)*100.12;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`;
+  sh.fragmentShader=`uniform sampler2D uMap;uniform float uT,uT0,uOut,uOp;uniform vec2 uPx;varying vec2 vUv;
+void main(){float t=uT-uT0,fo=uOut<0.?1.:1.-clamp((uT-uOut)/.45,0.,1.);vec2 uv=vUv;
+ {float i=floor(t/.16),q=i<1.?48.:i<2.?24.:i<3.?12.:i<4.?6.:i<5.?3.:0.;if(q>0.){vec2 n=1./(uPx*q);uv=(floor(uv*n)+.5)/n;}}
+ vec4 c=texture2D(uMap,uv);vec3 col=c.rgb;float a=c.a;
+ a*=uOp*(t<0.?0.:1.);
+ a*=fo;if(a<.004)discard;gl_FragColor=vec4(col,a);}`};
+ m.customProgramCacheKey=()=>'atlas-arms';
+ const me=ARMS.mesh=new MK.rip.constructor(g,m);me.frustumCulled=false;me.renderOrder=12;me.visible=false;
+ me.onBeforeRender=(r,s,cam)=>{ARMS.U.uT.value=MK.now();ARMS.U.uU.value=Math.max(.01,cam.position.length()-100)*Math.tan(cam.fov*Math.PI/360)/(r.domElement.clientHeight/2)};
+ world.scene().add(me);return true};
+/* place: centre and local east/north from globe.gl's own coordinates, so its axis conventions don't matter here */
+ARMS.place=a=>{const [lng,lat]=a.c,V=world.camera().position.constructor,p=world.getCoords(lat,lng,0),C=new V(p.x,p.y,p.z).normalize(),
+  q=world.getCoords(lat,lng+.01,0),r=world.getCoords(Math.min(89.99,lat+.01),lng,0),
+  E=new V(q.x,q.y,q.z).sub(new V(p.x,p.y,p.z)).normalize(),Nn=new V(r.x,r.y,r.z).sub(new V(p.x,p.y,p.z)).normalize();
+ const U=ARMS.U;U.uC.value.copy(C);U.uE.value.copy(E);U.uN.value.copy(Nn);U.uAR.value=a.ar;ARMS.size()};
+ARMS.size=()=>{const a=ARMS.D&&ARMS.cur&&ARMS.D[ARMS.cur];if(!a)return;const U=ARMS.U;
+ const k=ARMS.BIG[ARMS.cur]||ARMS.SCALE;U.uW.value=a.w*Math.PI/180*100*.45*k;U.uMin.value=90*k;U.uOp.value=ARMS.OP};
+/* emblems ship 8 to a WebP sheet (img/arms/<b>.webp; the artifact allows 512 files): load the sheet once (the last 4 stay
+   decoded), crop the country's cell into a small canvas for its texture */
+ARMS.sheets=new Map();
+ARMS.sheet=b=>{let p=ARMS.sheets.get(b);if(!p){const img=new Image();img.src='img/arms/'+b+'.webp';
+  p=img.decode().then(()=>img);p.catch(()=>ARMS.sheets.delete(b));ARMS.sheets.set(b,p);
+  if(ARMS.sheets.size>4)ARMS.sheets.delete(ARMS.sheets.keys().next().value)}return p};
+ARMS.texture=async name=>{if(ARMS.tex.has(name))return ARMS.tex.get(name);const a=ARMS.D[name],img=await ARMS.sheet(a.b),
+  cv=document.createElement('canvas');cv.width=a.iw;cv.height=a.ih;cv.getContext('2d').drawImage(img,a.x,a.y,a.iw,a.ih,0,0,a.iw,a.ih);
+ const t=new HI.T.Texture(cv);t.anisotropy=4;t.needsUpdate=true;ARMS.tex.set(name,t);return t};
+/* direct selection: load (cached) and play the entrance; a newer show/hide wins over a slow load */
+ARMS.show=async name=>{const tok=++ARMS.tok;ARMS.cur=name;await ARMS.load();const a=ARMS.D[name];
+ if(!a){ARMS.off();return}if(!ARMS.init())return;let t;try{t=await ARMS.texture(name)}catch(e){return}if(tok!==ARMS.tok)return;
+ const U=ARMS.U;U.uMap.value=t;U.uPx.value=[1/t.image.width,1/t.image.height];ARMS.place(a);U.uT0.value=MK.now();U.uOut.value=-1;
+ ARMS.vis=true;ARMS.mesh.visible=!ARMS.sus};
+ARMS.hide=()=>{++ARMS.tok;const was=ARMS.vis;ARMS.cur=null;ARMS.vis=false;if(!ARMS.mesh||!ARMS.mesh.visible||!was){ARMS.off();return}
+ const tok=ARMS.tok;ARMS.U.uOut.value=MK.now();setTimeout(()=>{if(tok===ARMS.tok)ARMS.mesh.visible=false},500)};
+ARMS.off=()=>{ARMS.vis=false;if(ARMS.mesh)ARMS.mesh.visible=false};
+/* results map: hide while it shows, back without replaying the entrance */
+ARMS.suspend=on=>{ARMS.sus=on;if(ARMS.mesh)ARMS.mesh.visible=ARMS.vis&&!on};
+ARMS.credit=name=>{const a=ARMS.D&&ARMS.D[name];if(!a)return '';
+ return `<div class="armscr dim">Coat of arms: <a href="${esc(a.page)}" target="_blank" rel="noopener">Wikimedia Commons</a> · ${esc(a.lic)}${a.by?' · '+esc(a.by):''}</div>`};
+ARMS.load();
+/* data/capitals.json: name -> {g: geographic centre (main landmass; all islands for archipelagos), k: capital (seat of
+   government where there are several), city, src}. The name tag and the panel's coordinates sit on k (g when there is none). */
+const PLACES={D:null};fetch('data/capitals.json').then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>PLACES.D=d);
 function drawLayers(){
  RV.stop();
  /* globe.gl's arcs are never drawn (see ARC.hush); they only carry the hover label and click */
@@ -804,7 +865,7 @@ function renderList(){if(S.mode==='ally'){$('#bdate').textContent=ALLY&&!ALLY.fa
  const t=sorted(visible());const items=t.map(s=>`<button data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><i></i>${esc(s.headline)}</button>`).join('');$('#track').innerHTML=items+items}
 function find(id){return stories().find(s=>s.id===id)}
 function fly(lat,lng,alt=1.55){ctr.autoRotate=false;world.pointOfView({lat,lng,altitude:alt},1300)}
-function openStory(s,go){if(S.ally)S.ally.sel=null;const prev=S.country;S.story=s;drawPolys();if(newsMode())newsArcs();S.country=null;world.htmlElementsData([]);blip(980,.07);
+function openStory(s,go){ARMS.hide();if(S.ally)S.ally.sel=null;const prev=S.country;S.story=s;drawPolys();if(newsMode())newsArcs();S.country=null;world.htmlElementsData([]);blip(980,.07);
  const c=CATS[s.cat].c;$('#sidehead').textContent=s.space?'STORY · ORBIT':'STORY';
  const thread=(s.thread||[]).map(t=>`<button class="ct" style="--c:${c}" data-day="${esc(t.date)}" data-sid="${esc(t.id)}">${esc(t.date)}</button>`).join('');
  $('#card').innerHTML=`<div class="cat" style="--c:${c}"><i></i>${esc(CATS[s.cat].n)} · ${pips(s.level,c)}</div>
@@ -911,7 +972,8 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
  return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
 function openCountry(name,go){const f=S.byName[name];if(!f)return;if(S.ally)S.ally.sel=null;const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}if(go)RV.power(f);else if(!same)blip(660,.07);
- const [lng,lat]=f.properties.c;
+ if(go)ARMS.show(name);else if(ARMS.cur!==name)ARMS.hide();
+ const P=PLACES.D&&PLACES.D[name],[lng,lat]=P?(P.k||P.g):f.properties.c,[clng,clat]=P?P.g:f.properties.c;
  if(!same){const el=document.createElement('div');el.className='tag';S.tagEl=el;
   const a=document.createElement('span');a.className='c';a.textContent=fmtLL(lat,lng);const b=document.createElement('span');b.className='n';b.textContent=name.toUpperCase();el.append(a,b);
   world.htmlElementsData([{lat,lng,el}]).htmlLat('lat').htmlLng('lng').htmlElement('el')}
@@ -921,10 +983,10 @@ function openCountry(name,go){const f=S.byName[name];if(!f)return;if(S.ally)S.al
  const news=mine.length?mine.map(s=>`<button class="item" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c};padding-inline:0"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty">No stories involving '+esc(name)+' today'+(S.on.size<5?' with these filters':'')+'.</div>';
  $('#card').innerHTML=`<h2>${esc(name)}</h2><div class="coord">${fmtLL(lat,lng)}</div>
  <div class="tabs" role="tablist"><button class="tab" role="tab" data-tab="news" aria-selected="${t==='news'}">News</button><button class="tab" role="tab" data-tab="economy" aria-selected="${t==='economy'}">Economy</button><button class="tab" role="tab" data-tab="politics" aria-selected="${t==='politics'}">Politics</button><button class="tab" role="tab" data-tab="alliances" aria-selected="${t==='alliances'}">Alliances</button></div>
- ${t==='alliances'?allyHTML(name):t==='politics'?polHTML(name):t==='economy'?ecoHTML(name):news}`;
- if(!same||go){openSide();renderList();hlRedraw(prev,name)}if(go)fly(lat,lng,Math.min(S.alt,1.8))}
+ ${t==='alliances'?allyHTML(name):t==='politics'?polHTML(name):t==='economy'?ecoHTML(name):news}${ARMS.credit(name)}`;
+ if(!same||go){openSide();renderList();hlRedraw(prev,name)}if(go)fly(clat,clng,Math.min(S.alt,1.8))}
 function openSide(){$('#side').classList.add('open');document.body.classList.add('sideopen');if(mobile())$('#brief').classList.remove('up');offset()}
-function closeSide(){if(S.ally)S.ally.sel=null;const prev=S.country,hadS=S.story;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}S.country=null;world.htmlElementsData([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();hlRedraw(prev,null);offset();blip(420,.05)}
+function closeSide(){ARMS.hide();if(S.ally)S.ally.sel=null;const prev=S.country,hadS=S.story;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}S.country=null;world.htmlElementsData([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();hlRedraw(prev,null);offset();blip(420,.05)}
 $('#close').addEventListener('click',closeSide);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&(S.story||S.country||S.ally&&S.ally.sel))closeSide()});
 /* ---------- ECONOMY ---------- */
@@ -1209,7 +1271,7 @@ function allyFocus(id){if(!allyGroup(id))return;S.ally.shown.clear();S.ally.show
 $('#card').addEventListener('click',e=>{const g=e.target.closest('[data-ally-g]');if(g)allyFocus(g.dataset.allyG)});
 function openGroup(id){const g=allyGroup(id);if(!g)return;const prev=S.country,hadS=S.story;
  if(!S.ally.shown.has(id)){S.ally.shown.add(id);allySaveShown();if(S.mode==='ally'){renderFilters();allyRepaint()}}
- S.ally.sel=id;S.country=null;S.story=null;if(hadS)drawPolys();world.htmlElementsData([]);
+ ARMS.hide();S.ally.sel=id;S.country=null;S.story=null;if(hadS)drawPolys();world.htmlElementsData([]);
  $('#sidehead').textContent='GROUP';openSide();allyRenderGroup();renderList();if(prev)hlRedraw(prev,null);blip(700,.06)}
 function allyStop(){if(S.ally.playing){clearInterval(S.ally.playing);S.ally.playing=null}const b=$('#allyPlay');if(b)b.textContent='▶'}
 function allyPlay(){if(S.ally.playing){allyStop();return}if(S.ally.year>=ALLY_Y1)allySetYear(ALLY_Y0);$('#allyPlay').textContent='❚❚';
@@ -1243,7 +1305,7 @@ function elPrep(){const E=S.el,el=E.d[E.kind],nat={};for(const p of el.national)
 async function startEl(country,kind){const ix=ELX&&ELX[country];if(!ix)return;
  if(S.el&&S.el.country===country&&S.el.kind===kind){stopEl();return}
  let c;try{c=await loadEl(ix.iso3,country)}catch(e){return}
- S.el={country,kind,iso:ix.iso3,g:c.g,d:c.d,hover:null};elPrep();
+ S.el={country,kind,iso:ix.iso3,g:c.g,d:c.d,hover:null};elPrep();ARMS.suspend(true);
  {const B=[1e9,1e9,-1e9,-1e9],F=S.byName[country],C=F?F.properties.c:null;for(const g of S.el.regs.map(r=>r.f)){const b=g.bb;if(b[2]-b[0]>180)continue;if(C&&Math.hypot((b[0]+b[2])/2-C[0],(b[1]+b[3])/2-C[1])>28)continue;B[0]=Math.min(B[0],b[0]);B[1]=Math.min(B[1],b[1]);B[2]=Math.max(B[2],b[2]);B[3]=Math.max(B[3],b[3])}
   if(B[0]<1e9){const span=Math.max(B[2]-B[0],(B[3]-B[1])*1.6);fly((B[1]+B[3])/2,(B[0]+B[2])/2,Math.max(.35,Math.min(2.2,span/30)))}}
  drawPolys();renderFilters();document.body.classList.add('elon');refreshElButtons();blip(760,.05)}
@@ -1332,8 +1394,8 @@ $('#globe').addEventListener('wheel',e=>{if(e.ctrlKey||!STK.list||mobile()||!stk
 addEventListener('keydown',e=>{if(!STK.list||mobile()||(e.key!=='ArrowDown'&&e.key!=='ArrowUp')||/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;
  e.preventDefault();stkStep(e.key==='ArrowDown'?1:-1)});
 $('#globe').addEventListener('click',e=>{if(!mkDown||Math.hypot(e.clientX-mkDown[0],e.clientY-mkDown[1])>6||screenLL(e.clientX,e.clientY))return;mkTap(e.clientX,e.clientY)});
-window.__atlas={S,world,HI,MK,MAP,ARC,RV,sorted,closeSide,STK,ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
-function stopEl(){if(!S.el)return;S.el=null;hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
+window.__atlas={S,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,STK,ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
+function stopEl(){if(!S.el)return;S.el=null;ARMS.suspend(false);hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;x.lineJoin='round';
  const reg=(g,on)=>each(x,g.f,()=>{x.fillStyle=g.col?rgba(g.col,on?1:.88):'rgba(58,65,73,.8)';x.fill(g.f.path,'evenodd');x.strokeStyle=on?'#ffffff':'rgba(255,255,255,.55)';x.lineWidth=(on?2.2:.9)*k;x.stroke(g.f.path)});
