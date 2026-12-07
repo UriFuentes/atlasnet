@@ -1,0 +1,260 @@
+{
+  "job": 16,
+  "conflicts": [
+    {
+      "ucdp": 353,
+      "drop": false,
+      "dropReason": null,
+      "name": "Cameroon: Boko Haram/JAS insurgency in the Far North",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Cameroon"],
+      "centre": [14.5, 11.0],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "Boko Haram factions, including the group tagged JAS, attack security forces and villages in Cameroon's Far North and North regions, with commanders who are Cameroonian extending the group's reach. ISS counts 714 attacks in 2025 and 227 in January to June 2026 under Cameroonian leaders. The government is expanding its Lake Chad force.",
+      "summarySrc": [
+        "https://issafrica.org/iss-today/boko-haram-s-cameroonian-commanders-are-extending-the-group-s-reach",
+        "https://www.aljazeera.com/amp/news/2026/9/22/hundreds-flee-homes-in-far-north-cameroon-after-armed-group-raid-kills-15"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Government of Cameroon (Cameroonian armed forces, incl. the Lake Chad task force)", "n": "Cameroon", "kind": "state", "src": "https://panafricanvisions.com/2026/10/cameroon-to-reinforce-lake-chad-security-response-amid-renewed-boko-haram-threat/"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "JAS (Jama'tu Ahlis Sunna Lidda'awati Wal-Jihad, Boko Haram)", "n": null, "kind": "armed group", "src": "https://issafrica.org/iss-today/boko-haram-s-cameroonian-commanders-are-extending-the-group-s-reach"}
+          ]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [
+        {"type": "killed_total", "value": 399, "low": null, "high": null, "period": "2025", "asOf": "2025-12", "srcName": "OCHA Cameroon, December 2025 report (as reported)", "src": "https://www.thestar.com.my/news/world/2026/02/27/un-says-over-390-killed-in-violence-in-cameroon039s-far-north-region-in-2025"}
+      ],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://issafrica.org/iss-today/boko-haram-s-cameroonian-commanders-are-extending-the-group-s-reach",
+        "https://allafrica.com/stories/202608030669.html",
+        "https://www.thestar.com.my/news/world/2026/02/27/un-says-over-390-killed-in-violence-in-cameroon039s-far-north-region-in-2025",
+        "https://www.aljazeera.com/amp/news/2026/9/22/hundreds-flee-homes-in-far-north-cameroon-after-armed-group-raid-kills-15",
+        "https://fr.allafrica.com/stories/202607060698.html",
+        "https://www.aljazeera.com/news/2026/5/5/boko-haram-attack-kills-23-soldiers-in-chads-lake-chad-region",
+        "https://panafricanvisions.com/2026/10/cameroon-to-reinforce-lake-chad-security-response-amid-renewed-boko-haram-threat/"
+      ],
+      "notes": "Civil-type conflict with a UCDP-listed Chad government (side_a_2nd): no source found tying Chadian troops or strikes to Cameroon in 2026, so backers is empty. The Chad army's 4 May 2026 post attack (23 soldiers killed) was on Chad's Barka Tolorom island, with no Cameroon fighting reported. Start date not sourced: the UCDP start is 1960 (a conflict-coding artefact, not the JAS campaign), and no outbreak article was found, so start is null. Grey roles used per job instruction; UN seat not added (another step). Civilian deaths: the 399 OCHA figure covers all violence in the Far North in 2025 and does not split civilians from combatants, so it is recorded as killed_total. No 2026 OCHA death total found; incident figures only (Feb 2026: 2 killed, 19 abducted; July 2026 Milari: 9 civilians per AllAfrica, single source; Sept 2026 Madegoua/Makary: 15 killed per Al Jazeera, attribution suspected). Those incident figures are not added as rows: they lack a UN source. Control: no dated admin1 control map found; method none. The Cameroon ISS piece names Far North, North, Mayo-Sava, Mayo-Tsanaga and Waza National Park as affected but gives no control data. OHCHR and UN mission pages were not opened."
+    },
+    {
+      "ucdp": 303,
+      "drop": false,
+      "dropReason": null,
+      "name": "Nigeria: IPOB/ESN separatist insurgency in the South-East",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Nigeria"],
+      "centre": [7.2, 5.6],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "Nigerian security forces run operations against IPOB and its armed wing, the Eastern Security Network (ESN), mainly in Imo, Anambra and Abia states. In late November 2026 the army reported camp raids and killed fighters, while IPOB accused the army of collective punishment and aerial bombardment. The two accounts conflict and no independent casualty total was found.",
+      "summarySrc": [
+        "https://saharareporters.com/2026/12/01/ipob-accuses-nigerian-army-terrorising-abia-communities-demands-identities-allegedly",
+        "https://saharareporters.com/2026/11/20/ipob-lambasts-nigerian-military-over-aerial-bombardment-targeting-imo-communities-while",
+        "https://saharareporters.com/2026/12/02/nigerian-army-claims-troops-destroyed-esn-camp-imo-killed-several-fighters-recovered-ak"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Government of Nigeria (Nigerian Army)", "n": "Nigeria", "kind": "state", "src": "https://saharareporters.com/2026/12/01/ipob-accuses-nigerian-army-terrorising-abia-communities-demands-identities-allegedly"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Indigenous People of Biafra (IPOB)", "n": null, "kind": "armed group", "src": "https://www.gov.uk/government/publications/nigeria-country-policy-and-information-notes/country-policy-and-information-note-separatist-groups-in-the-south-east-nigeria-april-2026-accessible"},
+            {"name": "Eastern Security Network (ESN)", "n": null, "kind": "armed group", "src": "https://saharareporters.com/2026/11/30/nigerian-army-launches-manhunt-esn-members-abia-after-gunmen-killed-two-soldiers"}
+          ]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://saharareporters.com/2026/12/01/ipob-accuses-nigerian-army-terrorising-abia-communities-demands-identities-allegedly",
+        "https://saharareporters.com/2026/11/16/ipob-raises-alarm-tinubu-uzodinmas-deployment-3000-soldiers-tanks-helicopters-imo",
+        "https://saharareporters.com/2026/11/20/ipob-lambasts-nigerian-military-over-aerial-bombardment-targeting-imo-communities-while",
+        "https://saharareporters.com/2026/12/02/nigerian-army-claims-troops-destroyed-esn-camp-imo-killed-several-fighters-recovered-ak",
+        "https://saharareporters.com/2026/11/30/nigerian-army-launches-manhunt-esn-members-abia-after-gunmen-killed-two-soldiers",
+        "https://saharareporters.com/2026/08/15/nigerian-troops-raid-alleged-esn-camps-anambra-kill-three-persons-arrest-three-others",
+        "https://www.gov.uk/government/publications/nigeria-country-policy-and-information-notes/country-policy-and-information-note-separatist-groups-in-the-south-east-nigeria-april-2026-accessible",
+        "https://ucdp.uu.se/conflict/303"
+      ],
+      "notes": "Civil-type conflict: UN seat of Nigeria not sourced in this step, so grey roles used per instruction. Start not sourced: the UCDP start 1967-07-06 is the coding start; no outbreak article for the current phase was found, so start is null. Casualties: no UN, OHCHR, health-ministry or IDMC/UNHCR figure found for the South-East. Amnesty International (Nov 2025, allafrica.com/stories/202511110170.html) reports over 1,800 killed across the South-East in about two years, but Amnesty is not a UN or health source, so it is not recorded as a row. Army claims (camps destroyed, fighters killed; 2 soldiers killed in Abia late Nov 2026) and IPOB allegations (3,000 troops, aerial bombardment in Imo) are unverified and not recorded as figures. The OHCHR statement found (Nov 2026) concerns western Nigeria (New Bussa), not this conflict. Control: no dated control map; method none. Source note: the sources are mostly Sahara Reporters (partisan on both sides), so claims are attributed to the speaker."
+    },
+    {
+      "ucdp": 423,
+      "drop": false,
+      "dropReason": null,
+      "name": "Thailand: BRN-led insurgency in the Deep South",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Thailand"],
+      "centre": [101.4, 6.5],
+      "start": {"date": "2004", "label": "insurgency in the three southernmost provinces, marked as 22 years old in January 2026", "src": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/01/05/thailand039s-deep-south-insurgency-marks-22-years-10116-attacks-5999-deaths"},
+      "roots": null,
+      "phase": {"date": "2026-08-23", "label": "51 coordinated attacks (mostly arson and small bombs) across Narathiwat, Pattani and Yala", "src": "https://www.euronews.com/2026/08/24/thai-pm-meets-security-chiefs-after-coordinated-attacks-in-three-southern-provinces"},
+      "summary": "Separatists in Thailand's Deep South, widely believed to be the BRN (Barisan Revolusi Nasional), fight Thai state forces in Narathiwat, Pattani and Yala. On the night of 23 August 2026, 51 attacks, mostly arson and small bombs, hit government offices and vehicles; no group claimed them. The government has held intermittent peace talks with the BRN.",
+      "summarySrc": [
+        "https://www.euronews.com/2026/08/24/thai-pm-meets-security-chiefs-after-coordinated-attacks-in-three-southern-provinces",
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/26/coordinated-attacks-thailand039s-southern-insurgency-flares"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Government of Thailand (Royal Thai Government and security forces)", "n": "Thailand", "kind": "state", "src": "https://www.euronews.com/2026/08/24/thai-pm-meets-security-chiefs-after-coordinated-attacks-in-three-southern-provinces"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "BRN (Barisan Revolusi Nasional Melayu Patani)", "n": null, "kind": "armed group", "src": "https://www.euronews.com/2026/08/24/thai-pm-meets-security-chiefs-after-coordinated-attacks-in-three-southern-provinces"}
+          ]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [
+        {"type": "killed_total", "value": 88, "low": null, "high": null, "period": "Jan–Sep 2025", "asOf": "2025-09", "srcName": "Deep South Watch, as cited by RSIS", "src": "https://rsis.edu.sg/ctta-newsarticle/thailand-3/"}
+      ],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://www.euronews.com/2026/08/24/thai-pm-meets-security-chiefs-after-coordinated-attacks-in-three-southern-provinces",
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/26/coordinated-attacks-thailand039s-southern-insurgency-flares",
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/01/05/thailand039s-deep-south-insurgency-marks-22-years-10116-attacks-5999-deaths",
+        "https://rsis.edu.sg/ctta-newsarticle/thailand-3/",
+        "https://www.foreignpolicy.com/2026/10/28/thailand-violence-south-armed-groups-security/",
+        "https://www.malaymail.com/amp/news/world/2026/08/27/explainer-why-thailands-southern-insurgency-is-flaring-again/232696"
+      ],
+      "notes": "Civil-type conflict: UN seat not sourced in this step (grey roles). Start: the 2004 year comes from The Star's January 2026 '22 years' article; no outbreak article for 2004 was opened. Casualties: the only death figure is Deep South Watch's nine-month count (88 deaths, Jan-Sep 2025) cited by RSIS; it is not a full-year figure and not a UN or health-ministry source, so it is listed as killed_total from a research-institute monitor. Not recorded: the Thai Southern Border Provinces Administrative Centre (SBPAC) figure of 48 deaths in 2025 (38 state personnel, 10 civilians) reported in a search snippet, because that page was not opened and the civilian split is not from a health ministry. Full-year 2025 Deep South Watch totals were not found. Foreign Policy reports 523 incidents-casualties-type figure for 2025 without a death split; not used. Control: no dated control map; method none. The government's 'rest' is not applicable. Peace talks with BRN are intermittent; the Euronews article notes no group was publicly blamed for the 23 August attacks, and BRN is 'generally believed' responsible."
+    },
+    {
+      "ucdp": 14275,
+      "drop": false,
+      "dropReason": null,
+      "name": "Philippines: Dawlah Islamiyah-Maute Group (Islamic State) in Mindanao",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Philippines"],
+      "centre": [124.3, 7.8],
+      "start": {"date": "2017-05-23", "label": "siege of Marawi begins after a raid targeting Isnilon Hapilon; Maute group and Abu Sayyaf respond", "src": "https://www.aljazeera.com/amp/features/2017/10/29/what-happened-in-marawi"},
+      "roots": null,
+      "phase": {"date": "2026-01-23", "label": "ambush in Munai, Lanao del Norte, kills four soldiers; military links it to Maute fighters", "src": "https://www.arabnews.pk/node/2640366"},
+      "summary": "Remnants of the Dawlah Islamiyah-Maute Group, which pledged allegiance to the Islamic State in 2015, fight the Philippine military in Lanao del Sur and nearby Mindanao provinces. On 17 April 2026 security forces killed ten members in a raid in Marantao, Lanao del Sur, including the faction chief. The army says the group now has fewer than 10 members.",
+      "summarySrc": [
+        "https://www.arabnews.pk/node/2640366",
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/17/philippines-forces-kill-10-islamist-militants-in-arrest-gunfight"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Government of the Philippines (Armed Forces of the Philippines, Western Mindanao Command, PNP)", "n": "Philippines", "kind": "state", "src": "https://www.arabnews.pk/node/2640366"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Dawlah Islamiyah-Maute Group (Islamic State Lanao)", "n": null, "kind": "armed group", "src": "https://www.arabnews.pk/node/2640366"}
+          ]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://www.arabnews.pk/node/2640366",
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/17/philippines-forces-kill-10-islamist-militants-in-arrest-gunfight",
+        "https://www.aljazeera.com/amp/features/2017/10/29/what-happened-in-marawi",
+        "https://www.aljazeera.com/amp/news/2026/9/22/hundreds-flee-homes-in-far-north-cameroon-after-armed-group-raid-kills-15"
+      ],
+      "notes": "Civil-type conflict: UN seat not sourced in this step (grey roles). Start date 2017-05-23 comes from an Al Jazeera feature found in search results; the page itself was not opened, so verify it. The 2026 Munai ambush date (23 Jan 2026) comes from the Arab News page. The Wikipedia timeline was not used as a source. Casualties: the only 2026 figures are militant deaths in the 17 April raid (10 DI-MG members, from AP via Arab News) and four soldiers killed in January; neither is an official civilian or military total from a UN source, so no rows are recorded (military_killed needs an official source). No civilian death figure found. The April raid on Marantao was by Joint Task Force ZAMPELAN. Control: no dated admin1 control map; the 2026 activity is small and localised, method none. Regions in Mindanao (ARMM, Lanao, Maguindanao del Sur, North Cotabato) are named in reports but not mapped by any dated source."
+    }
+  ]
+}

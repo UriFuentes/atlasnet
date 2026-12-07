@@ -1,0 +1,149 @@
+{
+ "job": 10,
+ "conflicts": [
+  {
+   "ucdp": 14129,
+   "drop": false,
+   "dropReason": null,
+   "name": "Cameroon Anglophone crisis (Ambazonia insurgents)",
+   "type": "intrastate",
+   "tier": null,
+   "frozenBasis": null,
+   "countries": ["Cameroon"],
+   "centre": [10.15, 5.96],
+   "start": {"date": "2017-09-16", "label": "UCDP onset date for the Ambazonia conflict record; no wire article dating the outbreak was found", "src": "https://ucdp.uu.se/conflict/14129"},
+   "roots": null,
+   "phase": null,
+   "summary": "Separatist armed groups in Cameroon's Northwest and Southwest regions, who declared independence for 'Ambazonia' in 2017, are fighting government security forces. Al Jazeera reports in November 2026 that dozens of smaller factions now operate in both regions, and that some ex-fighters have been presented as renouncing armed struggle. OCHA describes the humanitarian situation in early 2026 as severe.",
+   "summarySrc": ["https://aljazeera.com/news/2026/11/23/cameroons-ex-rebels-caught-between-hiding-and-broken-promises", "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=459139"],
+   "sides": [
+    {"id": "a", "role": "blue", "basis": "Cameroon's government holds the UN seat and its foreign minister addressed the UN General Assembly on behalf of President Paul Biya (2025)", "basisSrc": "https://gadebate.un.org/en/node/80031",
+     "parties": [{"name": "Government of Cameroon", "n": "Cameroon", "kind": "state", "src": "https://gadebate.un.org/en/node/80031"}]},
+    {"id": "b", "role": "red", "basis": "Armed groups fighting the government that holds the UN seat", "basisSrc": "https://gadebate.un.org/en/node/80031",
+     "parties": [{"name": "Ambazonia separatist armed groups", "n": null, "kind": "armed group", "src": "https://aljazeera.com/news/2026/11/23/cameroons-ex-rebels-caught-between-hiding-and-broken-promises"}]}
+   ],
+   "backers": [],
+   "support": [],
+   "casualties": [
+    {"type": "killed_total", "value": null, "low": 7000, "high": null, "period": "since 2017 (peak years included)", "asOf": null, "srcName": "Crisis Group, as cited by the Canadian IRB", "src": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=459139"}
+   ],
+   "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null,
+               "areas": [], "polygonSource": null},
+   "sources": [
+    "https://aljazeera.com/news/2026/11/23/cameroons-ex-rebels-caught-between-hiding-and-broken-promises",
+    "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=459139",
+    "https://globalr2p.org/countries/cameroon",
+    "https://gadebate.un.org/en/node/80031",
+    "https://ucdp.uu.se/conflict/14129"
+   ],
+   "notes": "No OHCHR or UN civilian death total for 2026 was found; OHCHR's December 2024 mission note is only about reduced intensity, so no civilians_killed row. The only 2026 incident figure is a non-authoritative wiki mirror (14 civilians, Mbandfung, 14 Jan 2026), not used. The 7,000+ figure is a Crisis Group figure reported secondhand by the IRB with no date, so asOf is null. Control: no dated map or institute analysis found (ACLED and Crisis Group pages not reachable); method none. Start date is UCDP's onset record, not a wire article. Displacement skipped per the rules."
+  },
+  {
+   "ucdp": 16470,
+   "drop": false,
+   "dropReason": null,
+   "name": "Israel and Yemen (Houthi-controlled Yemen) strikes and missile attacks",
+   "type": "interstate",
+   "tier": null,
+   "frozenBasis": null,
+   "countries": ["Israel", "Yemen"],
+   "centre": [44.2, 15.4],
+   "start": {"date": "2024-12-26", "label": "UCDP record start for this interstate conflict; the wider Houthi-Israel exchange predates it", "src": "https://ucdp.uu.se/conflict/16470"},
+   "roots": null,
+   "phase": null,
+   "summary": "Israel and the Houthi-run authorities in Yemen have exchanged missile and air strikes. In September 2026 Al Jazeera, citing Yemen's state-run Saba agency, reported a Houthi missile strike on a road south of Taiz that killed at least four civilians, and Times of Israel reported Houthi strikes on the besieged city of Taiz in the same period.",
+   "summarySrc": ["https://www.aljazeera.com/news/2026/9/5/at-least-four-killed-in-houthi-missile-strike-near-yemens-taiz", "https://www.timesofisrael.com/houthis-strike-besieged-city-in-yemen-that-un-warns-is-at-grave-risk/"],
+   "sides": [
+    {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Israel", "n": "Israel", "kind": "state", "src": "https://ucdp.uu.se/conflict/16470"}]},
+    {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Houthi authorities (Ansar Allah), recorded by UCDP as Government of Yemen (North Yemen)", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/news/2026/9/5/at-least-four-killed-in-houthi-missile-strike-near-yemens-taiz"}]}
+   ],
+   "backers": [],
+   "support": [],
+   "casualties": [
+    {"type": "civilians_killed", "value": 4, "low": null, "high": null, "period": "single Houthi missile strike on a road south of Taiz, 2026-09-05", "asOf": "2026-09-05", "srcName": "Saba (Yemen state news agency), cited by Al Jazeera", "src": "https://www.aljazeera.com/news/2026/9/5/at-least-four-killed-in-houthi-missile-strike-near-yemens-taiz"}
+   ],
+   "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null,
+               "areas": [], "polygonSource": null},
+   "sources": [
+    "https://www.aljazeera.com/news/2026/9/5/at-least-four-killed-in-houthi-missile-strike-near-yemens-taiz",
+    "https://www.timesofisrael.com/houthis-strike-besieged-city-in-yemen-that-un-warns-is-at-grave-risk/",
+    "https://www.aljazeera.com/news/2026/8/7/two-civilians-killed-in-houthi-strike-on-marib-says-yemens-government",
+    "https://ucdp.uu.se/conflict/16470"
+   ],
+   "notes": "Sides are grey: no UN General Assembly or Security Council resolution or ICJ ruling was found naming an aggressor, so rule 1 does not apply. Israeli strike tolls in the results are Houthi health ministry figures and were undated, so not used. Only the Taiz strike has a dated civilian figure; the Marib strike (2 civilians, 7 Aug 2026, Yemeni government source) is older and of the same source type, so it is not added. No OCHA casualty total was found. Control: no dated control source; method none. No UN casualty figure for Israeli strikes; no state backers or supporters were confirmed with a source, so both lists are empty. Start date is UCDP's record start, not a wire article."
+  },
+  {
+   "ucdp": 221,
+   "drop": false,
+   "dropReason": null,
+   "name": "Myanmar (Burma) Karen conflict: KNU/KNLA vs military",
+   "type": "intrastate",
+   "tier": null,
+   "frozenBasis": null,
+   "countries": ["Myanmar"],
+   "centre": [97.6, 17.2],
+   "start": {"date": "1948-12-31", "label": "UCDP record start for the Karen conflict; no wire article dating the outbreak was found", "src": "https://ucdp.uu.se/conflict/221"},
+   "roots": null,
+   "phase": {"date": "2026-05-20", "label": "military retakes the Thai border town of Mawtaung after a two-week offensive, after the KNU had held it since November 2025", "src": "https://www.khaosodenglish.com/news/international/2026/05/21/myanmar-military-retakes-thai-border-town-after-siege-forcing-4000-to-flee/"},
+   "summary": "The Karen National Union and its armed wing (KNLA) are fighting Myanmar's military and allied Karen militias in Karen State and neighbouring regions. In 2026 the KNU retook the Kabawtu base in Hpapun District (25 April), and the military retook Mawtaung on the Thai border (20 May) after a siege. Irrawaddy and DVB report continuing counteroffensives in southern Karen State.",
+   "summarySrc": ["https://www.khaosodenglish.com/news/international/2026/05/21/myanmar-military-retakes-thai-border-town-after-siege-forcing-4000-to-flee/", "https://www.irrawaddy.com/news/burma/knu-braces-for-battle-as-myanmar-junta-troops-mass-in-northern-karen-state.html"],
+   "sides": [
+    {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Government of Myanmar (Burma) / military", "n": "Myanmar", "kind": "state", "src": "https://www.irrawaddy.com/news/burma/knu-braces-for-battle-as-myanmar-junta-troops-mass-in-northern-karen-state.html"}]},
+    {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Karen National Union (KNU) and Karen National Liberation Army (KNLA)", "n": null, "kind": "armed group", "src": "https://www.irrawaddy.com/news/burma/knu-braces-for-battle-as-myanmar-junta-troops-mass-in-northern-karen-state.html"}]}
+   ],
+   "backers": [],
+   "support": [],
+   "casualties": [],
+   "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null,
+               "areas": [], "polygonSource": null},
+   "sources": [
+    "https://www.khaosodenglish.com/news/international/2026/05/21/myanmar-military-retakes-thai-border-town-after-siege-forcing-4000-to-flee/",
+    "https://www.irrawaddy.com/news/burma/knu-braces-for-battle-as-myanmar-junta-troops-mass-in-northern-karen-state.html",
+    "https://www.bnionline.net/en/node/114699",
+    "https://ispmyanmar.com/wp-content/uploads/2025/07/Map_105_ENG.pdf",
+    "https://ucdp.uu.se/conflict/221"
+   ],
+   "notes": "Sides are grey: Myanmar's UN seat is disputed, so rule 2 does not apply (no basis). Control: the only quantified figure is ISP-Myanmar's July 2025 estimate that the KNU holds about 61 percent of Karen State (Map 105, ISP-Myanmar, July 2025). It is not a dated province list, so no admin1 areas were entered; method none until a dated township or state map is sourced. Mappr says there is no single authoritative control ledger. Casualties: no OHCHR or UN civilian figure found for 2026. Displacement skipped per the rules (note: KNU Karen Peace Support Network reports over 1.2 million displaced in KNU areas, not a UN figure). The Kabawtu date (25 April) comes from a search snippet of BNI Online and is not confirmed on the page. Start date is UCDP's record start, not a wire article."
+  },
+  {
+   "ucdp": 15256,
+   "drop": false,
+   "dropReason": null,
+   "name": "Benin and Burkina Faso: JNIM insurgency in the north",
+   "type": "intrastate",
+   "tier": null,
+   "frozenBasis": null,
+   "countries": ["Benin", "Burkina Faso"],
+   "centre": [2.5, 11.5],
+   "start": {"date": "2020-02-09", "label": "UCDP record start for the JNIM conflict in Benin; no wire article dating the outbreak was found", "src": "https://ucdp.uu.se/conflict/15256"},
+   "roots": null,
+   "phase": null,
+   "summary": "The JNIM jihadist group, al-Qaeda's Sahel branch, attacks Benin's army and posts in the northern departments near the Niger and Burkina Faso borders. In March 2026 a JNIM raid on a base at Kofouno killed 15 soldiers according to Africanews. The UN Security Council condemned attacks in Benin in January 2025 and discussed Sahel terrorism in December 2025.",
+   "summarySrc": ["https://www.africanews.com/2026/03/06/15-soldiers-killed-in-jihadist-attack-in-northern-benin/", "https://digitallibrary.un.org/record/4073136"],
+   "sides": [
+    {"id": "a", "role": "blue", "basis": "Benin's government holds the UN seat; its Permanent Representative briefed the Security Council on West Africa and the Sahel in December 2025", "basisSrc": "https://press.un.org/en/2025/sc16257.doc.htm",
+     "parties": [{"name": "Government of Benin", "n": "Benin", "kind": "state", "src": "https://press.un.org/en/2025/sc16257.doc.htm"}]},
+    {"id": "b", "role": "red", "basis": "Armed group fighting the government that holds the UN seat", "basisSrc": "https://press.un.org/en/2025/sc16257.doc.htm",
+     "parties": [{"name": "JNIM (Group for the Support of Islam and Muslims)", "n": null, "kind": "armed group", "src": "https://www.africanews.com/2026/03/06/15-soldiers-killed-in-jihadist-attack-in-northern-benin/"}]}
+   ],
+   "backers": [],
+   "support": [],
+   "casualties": [],
+   "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null,
+               "areas": [], "polygonSource": null},
+   "sources": [
+    "https://www.africanews.com/2026/03/06/15-soldiers-killed-in-jihadist-attack-in-northern-benin/",
+    "https://press.un.org/en/2025/sc16257.doc.htm",
+    "https://digitallibrary.un.org/record/4073136",
+    "https://coi.euaa.europa.eu/administration/france/PLib/2606_BEN_Situation_securitaire_168636_web.pdf",
+    "https://www.idea.int/democracytracker/report/benin/april-2025",
+    "https://ucdp.uu.se/conflict/15256"
+   ],
+   "notes": "Blue/red basis rests on the Benin representative's December 2025 Security Council briefing (the press release excerpt was read, not the full text). The 15 soldiers killed (Kofouno, March 2026) is a wire report of an attack, not an official toll, so it is not entered as military_killed (only official or UN sources qualify). Civilian casualties for Benin/Burkina Faso in 2026 were not found from a UN or official source, so no civilians_killed row. Dated 2025 attacks (Alibori, 8 January 2025, 28 soldiers; April 2025 attack) appear only in secondary sources and are not entered. Control: no dated map found; method none. Burkina Faso is listed as a country per the job; no 2026 Burkina Faso control source was found. Displacement skipped per the rules. Start date is UCDP's record start, not a wire article."
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "job": 9,
+ "conflicts": [
+  {
+   "ucdp": 11347,
+   "id": "mali-jnim-insurgency",
+   "name": "Mali: JNIM insurgency",
+   "countries": [
+    "Mali"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Mali"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "JNIM"
+     ]
+    }
+   ],
+   "summary": "JNIM, an al-Qaeda affiliate, is fighting the Malian government and its Russian partners, with a fuel and transport blockade around Bamako since 2025 and a coordinated offensive from late April 2026 with the Tuareg-led Azawad Liberation Front (FLA). Malian forces and Russia's Africa Corps retook Kidal on 6 October 2026 after the FLA withdrew. Human rights groups report abuses by all sides.",
+   "regions": {}
+  },
+  {
+   "ucdp": 267,
+   "id": "ethiopia-tigray-conflict-federal-government-vs-tplf",
+   "name": "Ethiopia: Tigray conflict (federal government vs TPLF)",
+   "countries": [
+    "Ethiopia",
+    "Eritrea",
+    "Sudan"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Ethiopia",
+      "Tigray Peace Force"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "Tigray People's Liberation Front (TPLF) / Tigray Defence Forces"
+     ]
+    }
+   ],
+   "summary": "Ethiopia's federal forces and allied Tigray Peace Force are fighting the TPLF and Tigray Defence Forces in Tigray. Federal forces recaptured Mekelle in October 2026 according to the UK government bulletin, but control in parts of Tigray remains fluid and contested. A government airstrike on a residential compound in Mekelle on 20 August 2026 wounded 13 civilians, according to Human Rights Watch.",
+   "regions": {
+    "Ethiopia": [
+     [
+      "ET-SN",
+      "Southern Nations, Nationalities and Peoples"
+     ],
+     [
+      "ET-SO",
+      "Somali"
+     ],
+     [
+      "ET-AF",
+      "Afar"
+     ],
+     [
+      "ET-AM",
+      "Amhara"
+     ],
+     [
+      "ET-TI",
+      "Tigray"
+     ],
+     [
+      "ET-BE",
+      "Benshangul-Gumaz"
+     ],
+     [
+      "ET-GA",
+      "Gambela Peoples"
+     ],
+     [
+      "ET-OR",
+      "Oromiya"
+     ],
+     [
+      "ET-DD",
+      "Dire Dawa"
+     ],
+     [
+      "ET-AA",
+      "Addis Ababa"
+     ],
+     [
+      "ET-HA",
+      "Harari People"
+     ]
+    ],
+    "Sudan": [
+     [
+      "SD-DE",
+      "Central Darfur"
+     ],
+     [
+      "SD-DS",
+      "Southern Darfur"
+     ],
+     [
+      "SD-GD",
+      "Gedarif"
+     ],
+     [
+      "SD-NB",
+      "Blue Nile"
+     ],
+     [
+      "SD-SI",
+      "Sennar"
+     ],
+     [
+      "SD-NO",
+      "Northern"
+     ],
+     [
+      "SD-NR",
+      "River Nile"
+     ],
+     [
+      "SD-DN",
+      "North Darfur"
+     ],
+     [
+      "SD-DW",
+      "Western Darfur"
+     ],
+     [
+      "SD-RS",
+      "Red Sea"
+     ],
+     [
+      "SD-KA",
+      "Kassala"
+     ],
+     [
+      "SD-NW",
+      "White Nile"
+     ],
+     [
+      "SD-KS",
+      "South Kordufan"
+     ],
+     [
+      "SDN-14",
+      "Eastern Darfur"
+     ],
+     [
+      "SD-GZ",
+      "Gezira"
+     ],
+     [
+      "SD-KH",
+      "Khartoum"
+     ],
+     [
+      "SD-KN",
+      "North Kordufan"
+     ]
+    ]
+   }
+  }
+ ]
+}

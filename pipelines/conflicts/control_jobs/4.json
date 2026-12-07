@@ -1,0 +1,377 @@
+{
+ "job": 4,
+ "conflicts": [
+  {
+   "ucdp": 16905,
+   "id": "iran-israel-united-states-war",
+   "name": "Iran–Israel–United States war",
+   "countries": [
+    "Iran",
+    "United Arab Emirates",
+    "Israel",
+    "Kuwait",
+    "Iraq",
+    "Lebanon",
+    "Bahrain",
+    "Saudi Arabia",
+    "Jordan",
+    "Oman",
+    "Sri Lanka",
+    "Syria"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Government of Iran"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "Government of Israel",
+      "Government of United States of America"
+     ]
+    }
+   ],
+   "summary": "The United States and Israel fought Iran from late February 2026, and a two-week ceasefire was agreed in early April 2026. A later memorandum of understanding between the United States and Iran was reported, but the search did not establish its implementation or the state of hostilities in December 2026. A UN fact-finding mission on Iran (September 2026) found reasonable grounds to believe the United States committed war crimes in 2026 airstrikes that killed at least 178 civilians.",
+   "regions": {
+    "Iran": [
+     [
+      "IR-02",
+      "West Azarbaijan"
+     ],
+     [
+      "IR-01",
+      "East Azarbaijan"
+     ],
+     [
+      "IR-03",
+      "Ardebil"
+     ],
+     [
+      "IR-19",
+      "Gilan"
+     ],
+     [
+      "IR-16",
+      "Kordestan"
+     ],
+     [
+      "IR-17",
+      "Kermanshah"
+     ],
+     [
+      "IR-05",
+      "Ilam"
+     ],
+     [
+      "IR-10",
+      "Khuzestan"
+     ],
+     [
+      "IR-31",
+      "North Khorasan"
+     ],
+     [
+      "IR-27",
+      "Golestan"
+     ],
+     [
+      "IR-30",
+      "Razavi Khorasan"
+     ],
+     [
+      "IR-29",
+      "South Khorasan"
+     ],
+     [
+      "IR-13",
+      "Sistan and Baluchestan"
+     ],
+     [
+      "IR-06",
+      "Bushehr"
+     ],
+     [
+      "IR-23",
+      "Hormozgan"
+     ],
+     [
+      "IR-21",
+      "Mazandaran"
+     ],
+     [
+      "IR-12",
+      "Semnan"
+     ],
+     [
+      "IR-11",
+      "Zanjan"
+     ],
+     [
+      "IR-28",
+      "Qazvin"
+     ],
+     [
+      "IR-22",
+      "Markazi"
+     ],
+     [
+      "IR-04",
+      "Esfahan"
+     ],
+     [
+      "IR-08",
+      "Chahar Mahall and Bakhtiari"
+     ],
+     [
+      "IR-18",
+      "Kohgiluyeh and Buyer Ahmad"
+     ],
+     [
+      "IR-14",
+      "Fars"
+     ],
+     [
+      "IR-15",
+      "Kerman"
+     ],
+     [
+      "IR-24",
+      "Hamadan"
+     ],
+     [
+      "IR-20",
+      "Lorestan"
+     ],
+     [
+      "IR-25",
+      "Yazd"
+     ],
+     [
+      "IR-26",
+      "Qom"
+     ],
+     [
+      "IR-07",
+      "Tehran"
+     ],
+     [
+      "IRN-31",
+      "Alborz"
+     ]
+    ],
+    "Iraq": [
+     [
+      "IQ-DA",
+      "Dihok"
+     ],
+     [
+      "IQ-AR",
+      "Arbil"
+     ],
+     [
+      "IQ-BA",
+      "Al-Basrah"
+     ],
+     [
+      "IQ-MU",
+      "Al-Muthannia"
+     ],
+     [
+      "IQ-SU",
+      "As-Sulaymaniyah"
+     ],
+     [
+      "IQ-DI",
+      "Diyala"
+     ],
+     [
+      "IQ-WA",
+      "Wasit"
+     ],
+     [
+      "IQ-MA",
+      "Maysan"
+     ],
+     [
+      "IQ-AN",
+      "Al-Anbar"
+     ],
+     [
+      "IQ-NA",
+      "An-Najaf"
+     ],
+     [
+      "IQ-NI",
+      "Ninawa"
+     ],
+     [
+      "IQ-SD",
+      "Sala ad-Din"
+     ],
+     [
+      "IQ-TS",
+      "At-Ta'mim"
+     ],
+     [
+      "IQ-BG",
+      "Baghdad"
+     ],
+     [
+      "IQ-BB",
+      "Babil"
+     ],
+     [
+      "IQ-QA",
+      "Al-Qādisiyyah"
+     ],
+     [
+      "IQ-DQ",
+      "Dhi-Qar"
+     ],
+     [
+      "IQ-KA",
+      "Karbala'"
+     ]
+    ],
+    "Lebanon": [
+     [
+      "LB-NA",
+      "An Nabatiyah"
+     ],
+     [
+      "LB-JA",
+      "South Lebanon"
+     ],
+     [
+      "LB-BI",
+      "Beqaa"
+     ],
+     [
+      "LB-AS",
+      "North Lebanon"
+     ],
+     [
+      "LB-JL",
+      "Mount Lebanon"
+     ],
+     [
+      "LB-BA",
+      "Beirut"
+     ]
+    ],
+    "Sri Lanka": [
+     [
+      "LKA-1",
+      "Eastern"
+     ],
+     [
+      "LKA-2",
+      "Northern"
+     ],
+     [
+      "LKA-3",
+      "North Western"
+     ],
+     [
+      "LKA-4",
+      "Western"
+     ],
+     [
+      "LKA-5",
+      "Southern"
+     ],
+     [
+      "LKA-6",
+      "Sabaragamuwa"
+     ],
+     [
+      "LKA-7",
+      "Uva"
+     ],
+     [
+      "LKA-8",
+      "Central"
+     ],
+     [
+      "LKA-9",
+      "North Central"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 16069,
+   "id": "ethiopia-amhara-conflict-fano",
+   "name": "Ethiopia: Amhara conflict (Fano)",
+   "countries": [
+    "Ethiopia"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Government of Ethiopia"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "Fano"
+     ]
+    }
+   ],
+   "summary": "Federal Ethiopian forces and Fano, a loose network of Amhara militias, have fought in the Amhara region since 2023, and the UK guidance says the fighting spread across the region. Late 2025 saw Fano seize areas of North Wollo, and drone strikes on displaced people's camps in Amhara killed civilians in October 2026, according to press reports. WHO warned in November 2026 that attacks in northern Ethiopia were pushing the health system toward collapse.",
+   "regions": {
+    "Ethiopia": [
+     [
+      "ET-SN",
+      "Southern Nations, Nationalities and Peoples"
+     ],
+     [
+      "ET-SO",
+      "Somali"
+     ],
+     [
+      "ET-AF",
+      "Afar"
+     ],
+     [
+      "ET-AM",
+      "Amhara"
+     ],
+     [
+      "ET-TI",
+      "Tigray"
+     ],
+     [
+      "ET-BE",
+      "Benshangul-Gumaz"
+     ],
+     [
+      "ET-GA",
+      "Gambela Peoples"
+     ],
+     [
+      "ET-OR",
+      "Oromiya"
+     ],
+     [
+      "ET-DD",
+      "Dire Dawa"
+     ],
+     [
+      "ET-AA",
+      "Addis Ababa"
+     ],
+     [
+      "ET-HA",
+      "Harari People"
+     ]
+    ]
+   }
+  }
+ ]
+}

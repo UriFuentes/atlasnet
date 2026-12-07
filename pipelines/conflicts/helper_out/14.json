@@ -1,0 +1,117 @@
+{
+  "job": 14,
+  "conflicts": [
+    {
+      "ucdp": 218,
+      "drop": false,
+      "dropReason": null,
+      "name": "India-Pakistan conflict (Operation Sindoor, May 2025)",
+      "type": "interstate",
+      "tier": null,
+      "countries": ["India", "Pakistan"],
+      "centre": [74.8, 34.1],
+      "start": {"date": "1948-12-31", "label": "UCDP dates the conflict from 1948 (India-Pakistan dispute over Kashmir)", "src": "https://ucdp.uu.se/conflict/218"},
+      "roots": null,
+      "phase": {"date": "2025-05-07", "label": "India launches Operation Sindoor strikes on Pakistan; fighting lasts until a ceasefire on 2025-05-10", "src": "https://aljazeera.com/news/2025/5/10/india-and-pakistan-agree-ceasefire-what-does-it-mean"},
+      "summary": "India and Pakistan exchanged strikes, shelling and drone attacks from 7 to 10 May 2025 after an attack in Pahalgam that India blamed on Pakistan, which Pakistan denies. A ceasefire took effect on 10 May 2025 after US mediation, and the two governments describe the outcome differently.",
+      "summarySrc": ["https://aljazeera.com/news/2025/5/10/india-and-pakistan-agree-ceasefire-what-does-it-mean", "https://www.tribuneindia.com/news/india/operation-sindoor-a-timeline-of-india-pak-tensions-from-pahalgam-attack-to-modi-trump-call"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "India", "n": "India", "kind": "state", "src": "https://ucdp.uu.se/conflict/218"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Pakistan", "n": "Pakistan", "kind": "state", "src": "https://ucdp.uu.se/conflict/218"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://ucdp.uu.se/conflict/218", "https://aljazeera.com/news/2025/5/10/india-and-pakistan-agree-ceasefire-what-does-it-mean", "https://www.tribuneindia.com/news/india/operation-sindoor-a-timeline-of-india-pak-tensions-from-pahalgam-attack-to-modi-trump-call"],
+      "notes": "Role grey: no UN General Assembly or Security Council resolution names an aggressor, so rule 1 does not apply. Civilian and military deaths not sourced here: Pakistan's figures come from ISPR (military, not UN) and India's from official statements; no OHCHR or UN mission figure was found. No dated admin1 control source found; control left empty. IDMC not checked in this pass. Casualty totals vary by source."
+    },
+    {
+      "ucdp": 13638,
+      "drop": false,
+      "dropReason": null,
+      "name": "Cameroon vs Islamic State (Boko Haram / ISWAP) in the Far North",
+      "type": "internationalized",
+      "tier": null,
+      "countries": ["Cameroon", "Nigeria"],
+      "centre": [14.5, 11.0],
+      "start": {"date": "2015-03-19", "label": "UCDP dates the conflict from 2015-03-19", "src": "https://ucdp.uu.se/conflict/13638"},
+      "roots": null,
+      "phase": null,
+      "summary": "Cameroon's government forces fight Islamic State-affiliated groups (Boko Haram and ISWAP) in the Far North region, with Nigeria's government as a participant in the Multinational Joint Task Force. Attacks continued into 2026, including a 17 September 2026 raid on Madegoua near Makary that killed at least 15 people, according to Reuters reporting.",
+      "summarySrc": ["https://www.aljazeera.com/amp/news/2026/9/22/hundreds-flee-homes-in-far-north-cameroon-after-armed-group-raid-kills-15"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Cameroon", "n": "Cameroon", "kind": "state", "src": "https://ucdp.uu.se/conflict/13638"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Boko Haram / ISWAP (Islamic State West Africa Province)", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/amp/news/2026/9/22/hundreds-flee-homes-in-far-north-cameroon-after-armed-group-raid-kills-15"}]}
+      ],
+      "backers": [
+        {"n": "Nigeria", "side": "a", "kind": "troops", "from": "2015-03-19", "to": null, "src": "https://issafrica.org/iss-today/decades-of-security-cooperation-under-threat-in-lake-chad-basin"}
+      ],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://ucdp.uu.se/conflict/13638", "https://www.aljazeera.com/amp/news/2026/9/22/hundreds-flee-homes-in-far-north-cameroon-after-armed-group-raid-kills-15", "https://issafrica.org/iss-today/decades-of-security-cooperation-under-threat-in-lake-chad-basin", "https://www.thestar.com.my/news/world/2026/02/27/un-says-over-390-killed-in-violence-in-cameroon039s-far-north-region-in-2025"],
+      "notes": "Role grey: not a civil war and no UN finding applies. Backer: Nigeria is listed by UCDP as side_a_2nd; the ISS article (Jan 2025) names Nigeria as an MNJTF member with Cameroon, Chad, Niger and Benin, but its troop deployment in Cameroon is not confirmed by a dated source here, so the backer is marked as UCDP-based. Casualties: a UN figure of over 390 killed in Far North violence in 2025 (The Star, citing UN/OCHA, 2026-02-27) covers all violence in the region, not only this conflict, so it is not entered; a UN civilian-only figure for this conflict was not found. Madegoua raid (Sept 2026) is a single event, no total. No dated admin1 control source found. No IS-specific IDMC figure checked in this pass."
+    },
+    {
+      "ucdp": 374,
+      "drop": false,
+      "dropReason": null,
+      "name": "Rwanda vs FDLR-FOCA (Democratic Forces for the Liberation of Rwanda)",
+      "type": "intrastate",
+      "tier": null,
+      "countries": ["Rwanda", "DR Congo"],
+      "centre": [28.9, -1.7],
+      "start": {"date": "1990-10-01", "label": "UCDP dates the conflict from 1990-10-01", "src": "https://ucdp.uu.se/conflict/374"},
+      "roots": null,
+      "phase": null,
+      "summary": "The Rwandan government and the FDLR, an armed group of former Rwandan forces and Hutu militants based in eastern DR Congo, are in conflict. In 2026 Rwanda's president said the FDLR's presence is Rwanda's main concern, while Kinshasa says Kigali backs M23; Congo has announced a demobilisation plan for the FDLR that is contested by Rwanda.",
+      "summarySrc": ["https://www.aljazeera.com/amp/news/2026/8/25/rwanda-accuses-dr-congo-of-supporting-an-armed-group-on-its-soil", "https://www.criticalthreats.org/briefs/congo-war-security-review/july-31-2026"],
+      "sides": [
+        {"id": "a", "role": "blue", "basis": "Rwanda's UN seat is held by the Rwandan government, whose representative addresses the General Assembly (UNGA 80, 2025)", "basisSrc": "https://gadebate.un.org/sites/default/files/gastatements/80/rw_en.pdf",
+         "parties": [{"name": "Government of Rwanda", "n": "Rwanda", "kind": "state", "src": "https://ucdp.uu.se/conflict/374"}]},
+        {"id": "b", "role": "red", "basis": "Armed group fighting the government that holds the UN seat", "basisSrc": "https://gadebate.un.org/sites/default/files/gastatements/80/rw_en.pdf",
+         "parties": [{"name": "FDLR (Democratic Forces for the Liberation of Rwanda)", "n": null, "kind": "armed group", "src": "https://www.criticalthreats.org/briefs/congo-war-security-review/december-2-2026"}]}
+      ],
+      "backers": [],
+      "support": [
+        {"n": "DR Congo", "side": "b", "kind": "alleged support to the FDLR (denied by Kinshasa's counterpart)", "alleged": true, "src": "https://www.aljazeera.com/amp/news/2026/8/25/rwanda-accuses-dr-congo-of-supporting-an-armed-group-on-its-soil"}
+      ],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://ucdp.uu.se/conflict/374", "https://gadebate.un.org/sites/default/files/gastatements/80/rw_en.pdf", "https://www.aljazeera.com/amp/news/2026/8/25/rwanda-accuses-dr-congo-of-supporting-an-armed-group-on-its-soil", "https://www.criticalthreats.org/briefs/congo-war-security-review/july-31-2026", "https://www.criticalthreats.org/briefs/congo-war-security-review/december-2-2026"],
+      "notes": "Rule 2 applied: Rwanda's government holds the UN seat (UNGA 80 statement by Rwanda, gadebate.un.org). The UN Security Council press item was not found. Support entry is an allegation by Rwanda (per Al Jazeera) and not established. Critical Threats December 2 page returned HTTP 403, so its claims rely on search snippets. Control: no dated admin1 source for the FDLR-held or contested areas was found; the Critical Threats briefs describe Rutshuru, Bwisha and Minembwe fighting but without a dated map. Casualties: none sourced. IDMC and UNHCR not checked in this pass."
+    },
+    {
+      "ucdp": 13637,
+      "drop": false,
+      "dropReason": null,
+      "name": "Afghanistan vs Islamic State (ISKP)",
+      "type": "intrastate",
+      "tier": null,
+      "countries": ["Afghanistan", "Pakistan"],
+      "centre": [69.2, 34.5],
+      "start": {"date": "2015-02-09", "label": "UCDP dates the conflict from 2015-02-09", "src": "https://ucdp.uu.se/conflict/13637"},
+      "roots": null,
+      "phase": null,
+      "summary": "The Taliban-led government of Afghanistan and the Islamic State Khorasan Province (ISKP) are in conflict, with ISKP claiming attacks on Taliban officials. UNAMA's 2026 civilian casualty reporting covers Afghanistan-Pakistan cross-border violence rather than ISKP attacks specifically.",
+      "summarySrc": ["https://dawn.com/news/2019595/islamic-state-khorasan-claims-killing-of-taliban-official-in-afghanistan", "https://unama.unmissions.org/sites/default/files/2026-07/ENGLISH%20-%20Annex%20B%20-%20Cross-border%20civilian%20casualties%20April%20-%20June%202026.pdf"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Taliban government of Afghanistan", "n": "Afghanistan", "kind": "state", "src": "https://ucdp.uu.se/conflict/13637"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Islamic State Khorasan Province (ISKP)", "n": null, "kind": "armed group", "src": "https://dawn.com/news/2019595/islamic-state-khorasan-claims-killing-of-taliban-official-in-afghanistan"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://ucdp.uu.se/conflict/13637", "https://dawn.com/news/2019595/islamic-state-khorasan-claims-killing-of-taliban-official-in-afghanistan", "https://unama.unmissions.org/sites/default/files/2026-07/ENGLISH%20-%20Annex%20B%20-%20Cross-border%20civilian%20casualties%20April%20-%20June%202026.pdf"],
+      "notes": "Role grey: Afghanistan's UN seat is disputed and its credentials were deferred by the UN credentials committee (rule 3); the deferral is reported but its source was not fetched here. The Dawn ISKP claim article is undated in the results, so its date is unknown. UNAMA figures found (372 killed in Q1 2026, 57 killed Apr-Jun 2026) are for the Afghanistan-Pakistan cross-border fighting, not ISKP, so they are not entered. No UN figure for civilian deaths from ISKP was found. No dated admin1 control source found. IDMC not checked in this pass."
+    }
+  ]
+}

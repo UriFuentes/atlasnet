@@ -1,0 +1,653 @@
+{
+ "job": 16,
+ "conflicts": [
+  {
+   "ucdp": 353,
+   "name": "Cameroon: JAS",
+   "type": "internationalized",
+   "countries": [
+    "Cameroon"
+   ],
+   "side_a": "Government of Cameroon",
+   "side_a_2nd": "Government of Chad",
+   "side_b": "JAS",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 49,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "1960-01-31",
+   "src": "https://ucdp.uu.se/conflict/353",
+   "regions": {
+    "CMR": [
+     [
+      "CM-SU",
+      "Sud"
+     ],
+     [
+      "CM-EN",
+      "Extrême-Nord"
+     ],
+     [
+      "CM-NO",
+      "Nord"
+     ],
+     [
+      "CM-AD",
+      "Adamaoua"
+     ],
+     [
+      "CM-NW",
+      "Nord-Ouest"
+     ],
+     [
+      "CM-SW",
+      "Sud-Ouest"
+     ],
+     [
+      "CM-ES",
+      "Est"
+     ],
+     [
+      "CM-LT",
+      "Littoral"
+     ],
+     [
+      "CM-OU",
+      "Ouest"
+     ],
+     [
+      "CM-CE",
+      "Centre"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 303,
+   "name": "Nigeria: IPOB",
+   "type": "intrastate",
+   "countries": [
+    "Nigeria"
+   ],
+   "side_a": "Government of Nigeria",
+   "side_a_2nd": "",
+   "side_b": "IPOB",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 48,
+   "period": "2025",
+   "ucdpStart": "1967-07-06",
+   "src": "https://ucdp.uu.se/conflict/303",
+   "regions": {
+    "NGA": [
+     [
+      "NG-KE",
+      "Kebbi"
+     ],
+     [
+      "NG-NI",
+      "Niger"
+     ],
+     [
+      "NG-KW",
+      "Kwara"
+     ],
+     [
+      "NG-OG",
+      "Ogun"
+     ],
+     [
+      "NG-OY",
+      "Oyo"
+     ],
+     [
+      "NG-LA",
+      "Lagos"
+     ],
+     [
+      "NG-BO",
+      "Borno"
+     ],
+     [
+      "NG-AD",
+      "Adamawa"
+     ],
+     [
+      "NG-TA",
+      "Taraba"
+     ],
+     [
+      "NG-BE",
+      "Benue"
+     ],
+     [
+      "NG-CR",
+      "Cross River"
+     ],
+     [
+      "NG-SO",
+      "Sokoto"
+     ],
+     [
+      "NG-ZA",
+      "Zamfara"
+     ],
+     [
+      "NG-YO",
+      "Yobe"
+     ],
+     [
+      "NG-KT",
+      "Katsina"
+     ],
+     [
+      "NG-JI",
+      "Jigawa"
+     ],
+     [
+      "NG-ON",
+      "Ondo"
+     ],
+     [
+      "NG-DE",
+      "Delta"
+     ],
+     [
+      "NG-BY",
+      "Bayelsa"
+     ],
+     [
+      "NG-RI",
+      "Rivers"
+     ],
+     [
+      "NG-AK",
+      "Akwa Ibom"
+     ],
+     [
+      "NG-AB",
+      "Abia"
+     ],
+     [
+      "NG-EB",
+      "Ebonyi"
+     ],
+     [
+      "NG-AN",
+      "Anambra"
+     ],
+     [
+      "NG-ED",
+      "Edo"
+     ],
+     [
+      "NG-BA",
+      "Bauchi"
+     ],
+     [
+      "NG-PL",
+      "Plateau"
+     ],
+     [
+      "NG-NA",
+      "Nassarawa"
+     ],
+     [
+      "NG-GO",
+      "Gombe"
+     ],
+     [
+      "NG-EN",
+      "Enugu"
+     ],
+     [
+      "NG-KO",
+      "Kogi"
+     ],
+     [
+      "NG-OS",
+      "Osun"
+     ],
+     [
+      "NG-IM",
+      "Imo"
+     ],
+     [
+      "NG-EK",
+      "Ekiti"
+     ],
+     [
+      "NG-KD",
+      "Kaduna"
+     ],
+     [
+      "NG-KN",
+      "Kano"
+     ],
+     [
+      "NG-FC",
+      "Federal Capital Territory"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 423,
+   "name": "Thailand: Patani insurgents",
+   "type": "intrastate",
+   "countries": [
+    "Thailand"
+   ],
+   "side_a": "Government of Thailand",
+   "side_a_2nd": "",
+   "side_b": "Patani insurgents",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 48,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "1965-12-31",
+   "src": "https://ucdp.uu.se/conflict/423",
+   "regions": {
+    "THA": [
+     [
+      "TH-32",
+      "Surin"
+     ],
+     [
+      "TH-33",
+      "Si Sa Ket"
+     ],
+     [
+      "TH-34",
+      "Ubon Ratchathani"
+     ],
+     [
+      "TH-27",
+      "Sa Kaeo"
+     ],
+     [
+      "TH-31",
+      "Buri Ram"
+     ],
+     [
+      "TH-23",
+      "Trat"
+     ],
+     [
+      "TH-22",
+      "Chanthaburi"
+     ],
+     [
+      "TH-91",
+      "Satun"
+     ],
+     [
+      "TH-90",
+      "Songkhla"
+     ],
+     [
+      "TH-95",
+      "Yala"
+     ],
+     [
+      "TH-96",
+      "Narathiwat"
+     ],
+     [
+      "TH-57",
+      "Chiang Rai"
+     ],
+     [
+      "TH-50",
+      "Chiang Mai"
+     ],
+     [
+      "TH-58",
+      "Mae Hong Son"
+     ],
+     [
+      "TH-63",
+      "Tak"
+     ],
+     [
+      "TH-71",
+      "Kanchanaburi"
+     ],
+     [
+      "TH-77",
+      "Prachuap Khiri Khan"
+     ],
+     [
+      "TH-76",
+      "Phetchaburi"
+     ],
+     [
+      "TH-70",
+      "Ratchaburi"
+     ],
+     [
+      "TH-86",
+      "Chumphon"
+     ],
+     [
+      "TH-85",
+      "Ranong"
+     ],
+     [
+      "TH-56",
+      "Phayao"
+     ],
+     [
+      "TH-55",
+      "Nan"
+     ],
+     [
+      "TH-53",
+      "Uttaradit"
+     ],
+     [
+      "TH-65",
+      "Phitsanulok"
+     ],
+     [
+      "TH-42",
+      "Loei"
+     ],
+     [
+      "TH-38",
+      "Bueng Kan"
+     ],
+     [
+      "TH-43",
+      "Nong Khai"
+     ],
+     [
+      "TH-48",
+      "Nakhon Phanom"
+     ],
+     [
+      "TH-49",
+      "Mukdahan"
+     ],
+     [
+      "TH-37",
+      "Amnat Charoen"
+     ],
+     [
+      "TH-82",
+      "Phangnga"
+     ],
+     [
+      "TH-81",
+      "Krabi"
+     ],
+     [
+      "TH-92",
+      "Trang"
+     ],
+     [
+      "TH-94",
+      "Pattani"
+     ],
+     [
+      "TH-93",
+      "Phatthalung"
+     ],
+     [
+      "TH-80",
+      "Nakhon Si Thammarat"
+     ],
+     [
+      "TH-84",
+      "Surat Thani"
+     ],
+     [
+      "TH-75",
+      "Samut Songkhram"
+     ],
+     [
+      "TH-74",
+      "Samut Sakhon"
+     ],
+     [
+      "TH-10",
+      "Bangkok Metropolis"
+     ],
+     [
+      "TH-11",
+      "Samut Prakan"
+     ],
+     [
+      "TH-24",
+      "Chachoengsao"
+     ],
+     [
+      "TH-20",
+      "Chon Buri"
+     ],
+     [
+      "TH-21",
+      "Rayong"
+     ],
+     [
+      "TH-83",
+      "Phuket"
+     ],
+     [
+      "TH-40",
+      "Khon Kaen"
+     ],
+     [
+      "TH-47",
+      "Sakon Nakhon"
+     ],
+     [
+      "TH-72",
+      "Suphan Buri"
+     ],
+     [
+      "TH-17",
+      "Sing Buri"
+     ],
+     [
+      "TH-18",
+      "Chai Nat"
+     ],
+     [
+      "TH-15",
+      "Ang Thong"
+     ],
+     [
+      "TH-19",
+      "Saraburi"
+     ],
+     [
+      "TH-30",
+      "Nakhon Ratchasima"
+     ],
+     [
+      "TH-26",
+      "Nakhon Nayok"
+     ],
+     [
+      "TH-13",
+      "Pathum Thani"
+     ],
+     [
+      "TH-61",
+      "Uthai Thani"
+     ],
+     [
+      "TH-46",
+      "Kalasin"
+     ],
+     [
+      "TH-45",
+      "Roi Et"
+     ],
+     [
+      "TH-44",
+      "Maha Sarakham"
+     ],
+     [
+      "TH-39",
+      "Nong Bua Lam Phu"
+     ],
+     [
+      "TH-16",
+      "Lop Buri"
+     ],
+     [
+      "TH-41",
+      "Udon Thani"
+     ],
+     [
+      "TH-14",
+      "Phra Nakhon Si Ayutthaya"
+     ],
+     [
+      "TH-12",
+      "Nonthaburi"
+     ],
+     [
+      "TH-73",
+      "Nakhon Pathom"
+     ],
+     [
+      "TH-62",
+      "Kamphaeng Phet"
+     ],
+     [
+      "TH-52",
+      "Lampang"
+     ],
+     [
+      "TH-64",
+      "Sukhothai"
+     ],
+     [
+      "TH-60",
+      "Nakhon Sawan"
+     ],
+     [
+      "TH-67",
+      "Phetchabun"
+     ],
+     [
+      "TH-66",
+      "Phichit"
+     ],
+     [
+      "TH-36",
+      "Chaiyaphum"
+     ],
+     [
+      "TH-54",
+      "Phrae"
+     ],
+     [
+      "TH-51",
+      "Lamphun"
+     ],
+     [
+      "TH-25",
+      "Prachin Buri"
+     ],
+     [
+      "TH-35",
+      "Yasothon"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 14275,
+   "name": "Philippines: Islamic State",
+   "type": "intrastate",
+   "countries": [
+    "Philippines"
+   ],
+   "side_a": "Government of Philippines",
+   "side_a_2nd": "",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 48,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": null,
+   "src": "https://ucdp.uu.se/conflict/14275",
+   "regions": {
+    "PHL": [
+     [
+      "PHL-1",
+      "Autonomous Region in Muslim Mindanao (ARMM)"
+     ],
+     [
+      "PHL-2",
+      "Davao (Region XI)"
+     ],
+     [
+      "PHL-3",
+      "Zamboanga Peninsula (Region IX)"
+     ],
+     [
+      "PHL-4",
+      "MIMAROPA (Region IV-B)"
+     ],
+     [
+      "PHL-5",
+      "Dinagat Islands (Region XIII)"
+     ],
+     [
+      "PHL-6",
+      "Northern Mindanao (Region X)"
+     ],
+     [
+      "PHL-7",
+      "SOCCSKSARGEN (Region XII)"
+     ],
+     [
+      "PHL-8",
+      "Eastern Visayas (Region VIII)"
+     ],
+     [
+      "PHL-9",
+      "Central Luzon (Region III)"
+     ],
+     [
+      "PHL-10",
+      "CALABARZON (Region IV-A)"
+     ],
+     [
+      "PHL-11",
+      "Bicol (Region V)"
+     ],
+     [
+      "PHL-12",
+      "National Capital Region"
+     ],
+     [
+      "PHL-13",
+      "Ilocos (Region I)"
+     ],
+     [
+      "PHL-14",
+      "Cagayan Valley (Region II)"
+     ],
+     [
+      "PHL-15",
+      "Central Visayas (Region VII)"
+     ],
+     [
+      "PHL-16",
+      "Western Visayas (Region VI)"
+     ],
+     [
+      "PHL-17",
+      "Cordillera Administrative Region (CAR)"
+     ]
+    ]
+   }
+  }
+ ]
+}

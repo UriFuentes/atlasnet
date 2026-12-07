@@ -1,0 +1,157 @@
+{
+ "job": 5,
+ "conflicts": [
+  {
+   "ucdp": 337,
+   "id": "somalia-al-shabaab",
+   "name": "Somalia: Al-Shabaab",
+   "countries": [
+    "Somalia"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Government of Somalia",
+      "Somali Armed Forces (federal security forces)"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "Al-Shabaab"
+     ]
+    }
+   ],
+   "summary": "Somalia's federal government and allied forces, supported by an African Union mission, are fighting the Al-Shabaab armed group. Al-Shabaab regained ground in central and southern regions after a February 2025 offensive, according to EUAA mapping and analysis. The UN Security Council renewed the Al-Shabaab sanctions regime in late 2026 (Resolution 2839).",
+   "regions": {
+    "Somalia": [
+     [
+      "SO-NU",
+      "Nugaal"
+     ],
+     [
+      "SO-MU",
+      "Mudug"
+     ],
+     [
+      "SO-GA",
+      "Galguduud"
+     ],
+     [
+      "SO-HI",
+      "Hiiraan"
+     ],
+     [
+      "SO-BK",
+      "Bakool"
+     ],
+     [
+      "SO-GE",
+      "Gedo"
+     ],
+     [
+      "SOM-7",
+      "Somaliland"
+     ],
+     [
+      "SO-BR",
+      "Bari"
+     ],
+     [
+      "SO-JH",
+      "Jubbada Hoose"
+     ],
+     [
+      "SO-JD",
+      "Jubbada Dhexe"
+     ],
+     [
+      "SO-SH",
+      "Shabeellaha Hoose"
+     ],
+     [
+      "SO-BN",
+      "Banaadir"
+     ],
+     [
+      "SO-SD",
+      "Shabeellaha Dhexe"
+     ],
+     [
+      "SO-BY",
+      "Bay"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 360,
+   "id": "burkina-faso-jnim",
+   "name": "Burkina Faso: JNIM",
+   "countries": [
+    "Burkina Faso",
+    "Ghana"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Government of Burkina Faso (armed forces and Volunteers for the Defence of the Homeland)"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "JNIM"
+     ]
+    }
+   ],
+   "summary": "Burkina Faso's transitional government and its allied volunteer and army forces are fighting the JNIM jihadist group, which holds influence or control over large rural areas. Rival armed groups have also clashed with each other in 2026, according to Al Jazeera. Estimates of territory differ widely by source and the government claims over 74 percent state control.",
+   "regions": {
+    "Ghana": [
+     [
+      "GH-UE",
+      "Upper East"
+     ],
+     [
+      "GH-NP",
+      "Northern"
+     ],
+     [
+      "GH-TV",
+      "Volta"
+     ],
+     [
+      "GH-BA",
+      "Brong Ahafo"
+     ],
+     [
+      "GH-WP",
+      "Western"
+     ],
+     [
+      "GH-UW",
+      "Upper West"
+     ],
+     [
+      "GH-CP",
+      "Central"
+     ],
+     [
+      "GH-AA",
+      "Greater Accra"
+     ],
+     [
+      "GH-AH",
+      "Ashanti"
+     ],
+     [
+      "GH-EP",
+      "Eastern"
+     ]
+    ]
+   }
+  }
+ ]
+}

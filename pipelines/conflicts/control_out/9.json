@@ -1,0 +1,39 @@
+{
+ "job": 9,
+ "conflicts": [
+  {
+   "ucdp": 11347,
+   "control": {
+    "method": "admin1",
+    "asOf": "2026-05-01",
+    "rest": null,
+    "restSrc": null,
+    "srcName": "Global Initiative Against Transnational Organized Crime, Coordinated attacks in Mali shift territorial control",
+    "src": "https://globalinitiative.net/analysis/coordinated-attacks-in-mali-shift-territorial-control-and-realign-illicit-economies/",
+    "licence": null,
+    "areas": [
+     {"side": null, "kind": "contested", "sides": ["a", "b"], "regions": ["ML-8"]}
+    ],
+    "polygonSource": null
+   },
+   "notes": "Kidal: the article (read in full) says FAMa and Africa Corps negotiated surrender or left Kidal, Tessalit and Tessit after 25 April 2026, and JNIM/FLA claim 80% of Kidal region (claim, unverified). The job summary says government forces retook Kidal on 6 Oct 2026, but I did not open a source for that, so Kidal is marked contested. Al Jazeera 27 Jul 2026 (opened) names fighting at Kidal, Anefis, Gao, Sevare and says neither side has a decisive advantage; it gives no province control. Bamako/Kati attacks were repelled and government held the airport (Global Initiative); JNIM declared a Bamako blockade on 28 April, which is a blockade, not control. No opened source states control of Gao, Timbuktu, Mopti or other provinces, so they are unlisted. The Soufan Center (28 Oct 2026, search snippet only, not opened) describes JNIM aims as attrition rather than territorial control. rest is null: the government is not shown holding unlisted provinces by a dated map."
+  },
+  {
+   "ucdp": 267,
+   "control": {
+    "method": "admin1",
+    "asOf": "2026-10-04",
+    "rest": null,
+    "restSrc": null,
+    "srcName": "Al Jazeera (citing Reuters/AFP), 4 Oct 2026; Al Jazeera 'What to know', 3 Oct 2026",
+    "src": "https://www.aljazeera.com/news/2026/10/4/government-forces-seize-capital-of-ethiopias-tigray-region-from-rebels",
+    "licence": null,
+    "areas": [
+     {"side": null, "kind": "contested", "sides": ["a", "b"], "regions": ["ET-TI"]}
+    ],
+    "polygonSource": null
+   },
+   "notes": "Tigray: federal forces and allied militia hold Mekelle (4 Oct 2026); TPLF said it temporarily moved out to operate elsewhere. Federal-aligned forces also took Alamata and 'several towns' (https://www.aljazeera.com/news/2026/10/3/ethiopian-govt-forces-advance-in-tigray-as-rebels-retreat-what-to-know). Neither article says who holds the rest of Tigray, so the province is contested, not held. No opened source gives control for any other province (Afar, Amhara) or for Eritrea or Sudan; they are unlisted. Newer than 5 Oct 2026 not found. rest is null: the unlisted provinces are not held by a side of this conflict in a mapped sense."
+  }
+ ]
+}

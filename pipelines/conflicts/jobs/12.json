@@ -1,0 +1,601 @@
+{
+ "job": 12,
+ "conflicts": [
+  {
+   "ucdp": 14197,
+   "name": "Somalia: IS",
+   "type": "internationalized",
+   "countries": [
+    "Somalia"
+   ],
+   "side_a": "Government of Somalia",
+   "side_a_2nd": "Government of United States of America",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 106,
+   "period": "2025",
+   "ucdpStart": "2018-02-08",
+   "src": "https://ucdp.uu.se/conflict/14197",
+   "regions": {
+    "SOM": [
+     [
+      "SO-NU",
+      "Nugaal"
+     ],
+     [
+      "SO-MU",
+      "Mudug"
+     ],
+     [
+      "SO-GA",
+      "Galguduud"
+     ],
+     [
+      "SO-HI",
+      "Hiiraan"
+     ],
+     [
+      "SO-BK",
+      "Bakool"
+     ],
+     [
+      "SO-GE",
+      "Gedo"
+     ],
+     [
+      "SOM-7",
+      "Somaliland"
+     ],
+     [
+      "SO-BR",
+      "Bari"
+     ],
+     [
+      "SO-JH",
+      "Jubbada Hoose"
+     ],
+     [
+      "SO-JD",
+      "Jubbada Dhexe"
+     ],
+     [
+      "SO-SH",
+      "Shabeellaha Hoose"
+     ],
+     [
+      "SO-BN",
+      "Banaadir"
+     ],
+     [
+      "SO-SD",
+      "Shabeellaha Dhexe"
+     ],
+     [
+      "SO-BY",
+      "Bay"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 291,
+   "name": "Indonesia: OPM",
+   "type": "intrastate",
+   "countries": [
+    "Indonesia"
+   ],
+   "side_a": "Government of Indonesia",
+   "side_a_2nd": "",
+   "side_b": "OPM",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 104,
+   "period": "2025",
+   "ucdpStart": "1965-07-28",
+   "src": "https://ucdp.uu.se/conflict/291",
+   "regions": {
+    "IDN": [
+     [
+      "ID-KI",
+      "Kalimantan Timur"
+     ],
+     [
+      "ID-NT",
+      "Nusa Tenggara Timur"
+     ],
+     [
+      "ID-KB",
+      "Kalimantan Barat"
+     ],
+     [
+      "ID-PA",
+      "Papua"
+     ],
+     [
+      "ID-JI",
+      "Jawa Timur"
+     ],
+     [
+      "ID-MA",
+      "Maluku"
+     ],
+     [
+      "ID-NB",
+      "Nusa Tenggara Barat"
+     ],
+     [
+      "ID-SN",
+      "Sulawesi Selatan"
+     ],
+     [
+      "ID-JT",
+      "Jawa Tengah"
+     ],
+     [
+      "ID-JB",
+      "Jawa Barat"
+     ],
+     [
+      "ID-JK",
+      "Jakarta Raya"
+     ],
+     [
+      "ID-BT",
+      "Banten"
+     ],
+     [
+      "ID-YO",
+      "Yogyakarta"
+     ],
+     [
+      "ID-SG",
+      "Sulawesi Tenggara"
+     ],
+     [
+      "ID-PB",
+      "Papua Barat"
+     ],
+     [
+      "ID-ST",
+      "Sulawesi Tengah"
+     ],
+     [
+      "ID-MU",
+      "Maluku Utara"
+     ],
+     [
+      "ID-KR",
+      "Kepulauan Riau"
+     ],
+     [
+      "ID-RI",
+      "Riau"
+     ],
+     [
+      "ID-GO",
+      "Gorontalo"
+     ],
+     [
+      "ID-SA",
+      "Sulawesi Utara"
+     ],
+     [
+      "ID-SR",
+      "Sulawesi Barat"
+     ],
+     [
+      "ID-JA",
+      "Jambi"
+     ],
+     [
+      "ID-SS",
+      "Sumatera Selatan"
+     ],
+     [
+      "ID-LA",
+      "Lampung"
+     ],
+     [
+      "ID-BE",
+      "Bengkulu"
+     ],
+     [
+      "ID-SB",
+      "Sumatera Barat"
+     ],
+     [
+      "ID-SU",
+      "Sumatera Utara"
+     ],
+     [
+      "ID-AC",
+      "Aceh"
+     ],
+     [
+      "ID-KT",
+      "Kalimantan Tengah"
+     ],
+     [
+      "ID-KS",
+      "Kalimantan Selatan"
+     ],
+     [
+      "ID-BA",
+      "Bali"
+     ],
+     [
+      "ID-BB",
+      "Bangka-Belitung"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 364,
+   "name": "India: Kashmir insurgents",
+   "type": "intrastate",
+   "countries": [
+    "India"
+   ],
+   "side_a": "Government of India",
+   "side_a_2nd": "",
+   "side_b": "Kashmir insurgents",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 93,
+   "period": "2025",
+   "ucdpStart": "1984-02-06",
+   "src": "https://ucdp.uu.se/conflict/364",
+   "regions": {
+    "IND": [
+     [
+      "IN-LA",
+      "Ladakh"
+     ],
+     [
+      "IN-AR",
+      "Arunachal Pradesh"
+     ],
+     [
+      "IN-SK",
+      "Sikkim"
+     ],
+     [
+      "IN-WB",
+      "West Bengal"
+     ],
+     [
+      "IN-AS",
+      "Assam"
+     ],
+     [
+      "IN-UT",
+      "Uttarakhand"
+     ],
+     [
+      "IN-NL",
+      "Nagaland"
+     ],
+     [
+      "IN-MN",
+      "Manipur"
+     ],
+     [
+      "IN-MZ",
+      "Mizoram"
+     ],
+     [
+      "IN-TR",
+      "Tripura"
+     ],
+     [
+      "IN-ML",
+      "Meghalaya"
+     ],
+     [
+      "IN-PB",
+      "Punjab"
+     ],
+     [
+      "IN-RJ",
+      "Rajasthan"
+     ],
+     [
+      "IN-GJ",
+      "Gujarat"
+     ],
+     [
+      "IN-HP",
+      "Himachal Pradesh"
+     ],
+     [
+      "IN-JK",
+      "Jammu and Kashmir"
+     ],
+     [
+      "IN-BR",
+      "Bihar"
+     ],
+     [
+      "IN-UP",
+      "Uttar Pradesh"
+     ],
+     [
+      "IN-AP",
+      "Andhra Pradesh"
+     ],
+     [
+      "IN-OR",
+      "Odisha"
+     ],
+     [
+      "IN-DH",
+      "Dadra and Nagar Haveli and Daman and Diu"
+     ],
+     [
+      "IN-MH",
+      "Maharashtra"
+     ],
+     [
+      "IN-GA",
+      "Goa"
+     ],
+     [
+      "IN-KA",
+      "Karnataka"
+     ],
+     [
+      "IN-KL",
+      "Kerala"
+     ],
+     [
+      "IN-PY",
+      "Puducherry"
+     ],
+     [
+      "IN-TN",
+      "Tamil Nadu"
+     ],
+     [
+      "IN-LD",
+      "Lakshadweep"
+     ],
+     [
+      "IN-AN",
+      "Andaman and Nicobar"
+     ],
+     [
+      "IN-JH",
+      "Jharkhand"
+     ],
+     [
+      "IN-DL",
+      "Delhi"
+     ],
+     [
+      "IN-CH",
+      "Chandigarh"
+     ],
+     [
+      "IN-MP",
+      "Madhya Pradesh"
+     ],
+     [
+      "IN-CT",
+      "Chhattisgarh"
+     ],
+     [
+      "IN-HR",
+      "Haryana"
+     ],
+     [
+      "IN-TG",
+      "Telangana"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 13840,
+   "name": "Burkina Faso: IS",
+   "type": "internationalized",
+   "countries": [
+    "Burkina Faso"
+   ],
+   "side_a": "Government of Burkina Faso",
+   "side_a_2nd": "Government of Mali, Government of Niger",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 92,
+   "period": "2025",
+   "ucdpStart": "2017-10-23",
+   "src": "https://ucdp.uu.se/conflict/13840",
+   "regions": {
+    "BFA": [
+     [
+      "BF-TAP",
+      "Tapoa"
+     ],
+     [
+      "BF-KMP",
+      "Kompienga"
+     ],
+     [
+      "BF-LER",
+      "Léraba"
+     ],
+     [
+      "BF-COM",
+      "Komoé"
+     ],
+     [
+      "BF-PON",
+      "Poni"
+     ],
+     [
+      "BF-NOU",
+      "Noumbiel"
+     ],
+     [
+      "BF-OUD",
+      "Oudalan"
+     ],
+     [
+      "BF-SOM",
+      "Soum"
+     ],
+     [
+      "BF-LOR",
+      "Loroum"
+     ],
+     [
+      "BF-YAT",
+      "Yatenga"
+     ],
+     [
+      "BF-SOR",
+      "Sourou"
+     ],
+     [
+      "BF-KOS",
+      "Kossi"
+     ],
+     [
+      "BF-BAN",
+      "Banwa"
+     ],
+     [
+      "BF-HOU",
+      "Houet"
+     ],
+     [
+      "BF-KEN",
+      "Kénédougou"
+     ],
+     [
+      "BF-SEN",
+      "Séno"
+     ],
+     [
+      "BF-YAG",
+      "Yagha"
+     ],
+     [
+      "BF-KMD",
+      "Komondjari"
+     ],
+     [
+      "BF-KOP",
+      "Koulpélogo"
+     ],
+     [
+      "BF-BLG",
+      "Boulgou"
+     ],
+     [
+      "BF-NAO",
+      "Nahouri"
+     ],
+     [
+      "BF-SIS",
+      "Sissili"
+     ],
+     [
+      "BF-IOB",
+      "Ioba"
+     ],
+     [
+      "BF-BAL",
+      "Balé"
+     ],
+     [
+      "BF-SNG",
+      "Sanguié"
+     ],
+     [
+      "BF-TUI",
+      "Tuy"
+     ],
+     [
+      "BF-BGR",
+      "Bougouriba"
+     ],
+     [
+      "BF-MOU",
+      "Mou Houn"
+     ],
+     [
+      "BF-KOT",
+      "Kouritenga"
+     ],
+     [
+      "BF-GAN",
+      "Ganzourgou"
+     ],
+     [
+      "BF-ZOU",
+      "Zoundwéogo"
+     ],
+     [
+      "BF-ZIR",
+      "Ziro"
+     ],
+     [
+      "BF-BLK",
+      "Boulkiemdé"
+     ],
+     [
+      "BF-KAD",
+      "Kadiogo"
+     ],
+     [
+      "BF-OUB",
+      "Oubritenga"
+     ],
+     [
+      "BF-GOU",
+      "Gourma"
+     ],
+     [
+      "BF-GNA",
+      "Gnagna"
+     ],
+     [
+      "BF-BAZ",
+      "Bazéga"
+     ],
+     [
+      "BF-KOW",
+      "Kourwéogo"
+     ],
+     [
+      "BF-NAY",
+      "Nayala"
+     ],
+     [
+      "BF-PAS",
+      "Passoré"
+     ],
+     [
+      "BF-ZON",
+      "Zondoma"
+     ],
+     [
+      "BF-NAM",
+      "Namentenga"
+     ],
+     [
+      "BF-SMT",
+      "Sanmatenga"
+     ],
+     [
+      "BF-BAM",
+      "Bam"
+     ]
+    ]
+   }
+  }
+ ]
+}

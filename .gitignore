@@ -6,3 +6,6 @@ raw/
 .DS_Store
 .superpowers/
 pipelines/heraldry/grey/
+
+# conflict pipeline downloads
+pipelines/conflicts/work/

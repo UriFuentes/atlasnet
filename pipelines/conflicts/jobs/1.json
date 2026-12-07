@@ -1,0 +1,1007 @@
+{
+ "job": 1,
+ "conflicts": [
+  {
+   "ucdp": 13243,
+   "name": "Russia (Soviet Union), Ukraine: Government of Ukraine",
+   "type": "interstate",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "side_a": "Government of Russia (Soviet Union)",
+   "side_a_2nd": "Government of North Korea",
+   "side_b": "Government of Ukraine",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 94741,
+   "period": "2025",
+   "ucdpStart": "2014-03-18",
+   "src": "https://ucdp.uu.se/conflict/13243",
+   "regions": {
+    "UKR": [
+     [
+      "UA-74",
+      "Chernihiv"
+     ],
+     [
+      "UA-07",
+      "Volyn"
+     ],
+     [
+      "UA-56",
+      "Rivne"
+     ],
+     [
+      "UA-18",
+      "Zhytomyr"
+     ],
+     [
+      "UA-32",
+      "Kiev"
+     ],
+     [
+      "UA-21",
+      "Transcarpathia"
+     ],
+     [
+      "UA-77",
+      "Chernivtsi"
+     ],
+     [
+      "UA-26",
+      "Ivano-Frankivs'k"
+     ],
+     [
+      "UA-51",
+      "Odessa"
+     ],
+     [
+      "UA-05",
+      "Vinnytsya"
+     ],
+     [
+      "UA-46",
+      "L'viv"
+     ],
+     [
+      "UA-59",
+      "Sumy"
+     ],
+     [
+      "UA-63",
+      "Kharkiv"
+     ],
+     [
+      "UA-09",
+      "Luhans'k"
+     ],
+     [
+      "UA-14",
+      "Donets'k"
+     ],
+     [
+      "UA-65",
+      "Kherson"
+     ],
+     [
+      "UA-23",
+      "Zaporizhzhya"
+     ],
+     [
+      "UA-48",
+      "Mykolayiv"
+     ],
+     [
+      "UA-53",
+      "Poltava"
+     ],
+     [
+      "UA-68",
+      "Khmel'nyts'kyy"
+     ],
+     [
+      "UA-61",
+      "Ternopil'"
+     ],
+     [
+      "UA-12",
+      "Dnipropetrovs'k"
+     ],
+     [
+      "UA-71",
+      "Cherkasy"
+     ],
+     [
+      "UA-35",
+      "Kirovohrad"
+     ],
+     [
+      "UA-30",
+      "Kiev City"
+     ]
+    ],
+    "RUS": [
+     [
+      "RU-AL",
+      "Gorno-Altay"
+     ],
+     [
+      "RU-PSK",
+      "Pskov"
+     ],
+     [
+      "RU-KDA",
+      "Krasnodar"
+     ],
+     [
+      "RU-KC",
+      "Karachay-Cherkess"
+     ],
+     [
+      "RU-KB",
+      "Kabardin-Balkar"
+     ],
+     [
+      "RU-SE",
+      "North Ossetia"
+     ],
+     [
+      "RU-IN",
+      "Ingush"
+     ],
+     [
+      "RU-CE",
+      "Chechnya"
+     ],
+     [
+      "RU-DA",
+      "Dagestan"
+     ],
+     [
+      "RU-MUR",
+      "Murmansk"
+     ],
+     [
+      "RU-KR",
+      "Karelia"
+     ],
+     [
+      "RU-LEN",
+      "Leningrad"
+     ],
+     [
+      "RU-KGD",
+      "Kaliningrad"
+     ],
+     [
+      "RU-SMO",
+      "Smolensk"
+     ],
+     [
+      "RU-BRY",
+      "Bryansk"
+     ],
+     [
+      "RU-KRS",
+      "Kursk"
+     ],
+     [
+      "RU-BEL",
+      "Belgorod"
+     ],
+     [
+      "RU-VOR",
+      "Voronezh"
+     ],
+     [
+      "RU-ROS",
+      "Rostov"
+     ],
+     [
+      "RU-BU",
+      "Buryat"
+     ],
+     [
+      "RU-TY",
+      "Tuva"
+     ],
+     [
+      "RU-ZAB",
+      "Chita"
+     ],
+     [
+      "RU-AMU",
+      "Amur"
+     ],
+     [
+      "RU-YEV",
+      "Yevrey"
+     ],
+     [
+      "RU-KHA",
+      "Khabarovsk"
+     ],
+     [
+      "RU-PRI",
+      "Primor'ye"
+     ],
+     [
+      "RU-TYU",
+      "Tyumen'"
+     ],
+     [
+      "RU-KGN",
+      "Kurgan"
+     ],
+     [
+      "RU-OMS",
+      "Omsk"
+     ],
+     [
+      "RU-NVS",
+      "Novosibirsk"
+     ],
+     [
+      "RU-CHE",
+      "Chelyabinsk"
+     ],
+     [
+      "RU-ALT",
+      "Altay"
+     ],
+     [
+      "RU-ORE",
+      "Orenburg"
+     ],
+     [
+      "RU-SAR",
+      "Saratov"
+     ],
+     [
+      "RU-AST",
+      "Astrakhan'"
+     ],
+     [
+      "RU-VGG",
+      "Volgograd"
+     ],
+     [
+      "UA-43",
+      "Crimea"
+     ],
+     [
+      "RU-MAG",
+      "Maga Buryatdan"
+     ],
+     [
+      "RU-SAK",
+      "Sakhalin"
+     ],
+     [
+      "UA-40",
+      "Sevastopol"
+     ],
+     [
+      "RU-CHU",
+      "Chukchi Autonomous Okrug"
+     ],
+     [
+      "RU-YAN",
+      "Yamal-Nenets"
+     ],
+     [
+      "RU-NEN",
+      "Nenets"
+     ],
+     [
+      "RU-SA",
+      "Sakha (Yakutia)"
+     ],
+     [
+      "RU-SPE",
+      "City of St. Petersburg"
+     ],
+     [
+      "RU-ARK",
+      "Arkhangel'sk"
+     ],
+     [
+      "RU-KYA",
+      "Krasnoyarsk"
+     ],
+     [
+      "RU-KL",
+      "Kalmyk"
+     ],
+     [
+      "RU-KAM",
+      "Kamchatka"
+     ],
+     [
+      "RU-X01~",
+      null
+     ],
+     [
+      "RU-BA",
+      "Bashkortostan"
+     ],
+     [
+      "RU-SVE",
+      "Sverdlovsk"
+     ],
+     [
+      "RU-KHM",
+      "Khanty-Mansiy"
+     ],
+     [
+      "RU-LIP",
+      "Lipetsk"
+     ],
+     [
+      "RU-TAM",
+      "Tambov"
+     ],
+     [
+      "RU-TOM",
+      "Tomsk"
+     ],
+     [
+      "RU-TA",
+      "Tatarstan"
+     ],
+     [
+      "RU-ULY",
+      "Ul'yanovsk"
+     ],
+     [
+      "RU-PNZ",
+      "Penza"
+     ],
+     [
+      "RU-KEM",
+      "Kemerovo"
+     ],
+     [
+      "RU-ORL",
+      "Orel"
+     ],
+     [
+      "RU-IRK",
+      "Irkutsk"
+     ],
+     [
+      "RU-KK",
+      "Khakass"
+     ],
+     [
+      "RU-MO",
+      "Mordovia"
+     ],
+     [
+      "RU-KLU",
+      "Kaluga"
+     ],
+     [
+      "RU-KOS",
+      "Kostroma"
+     ],
+     [
+      "RU-YAR",
+      "Yaroslavl'"
+     ],
+     [
+      "RU-VLA",
+      "Vladimir"
+     ],
+     [
+      "RU-RYA",
+      "Ryazan'"
+     ],
+     [
+      "RU-IVA",
+      "Ivanovo"
+     ],
+     [
+      "RU-NIZ",
+      "Nizhegorod"
+     ],
+     [
+      "RU-TUL",
+      "Tula"
+     ],
+     [
+      "RU-CU",
+      "Chuvash"
+     ],
+     [
+      "RU-VLG",
+      "Vologda"
+     ],
+     [
+      "RU-NGR",
+      "Novgorod"
+     ],
+     [
+      "RU-TVE",
+      "Tver'"
+     ],
+     [
+      "RU-MOW",
+      "Moskovskaya"
+     ],
+     [
+      "RU-MOS",
+      "Moskva"
+     ],
+     [
+      "RU-ME",
+      "Mariy-El"
+     ],
+     [
+      "RU-KIR",
+      "Kirov"
+     ],
+     [
+      "RU-UD",
+      "Udmurt"
+     ],
+     [
+      "RU-KO",
+      "Komi"
+     ],
+     [
+      "RU-PER",
+      "Perm'"
+     ],
+     [
+      "RU-SAM",
+      "Samara"
+     ],
+     [
+      "RU-STA",
+      "Stavropol'"
+     ],
+     [
+      "RU-AD",
+      "Adygey"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 234,
+   "name": "Israel: Hamas, Palestinian Mujahideen Movement, PIJ, PRC",
+   "type": "intrastate",
+   "countries": [
+    "Israel",
+    "Lebanon"
+   ],
+   "side_a": "Government of Israel",
+   "side_a_2nd": "",
+   "side_b": "Hamas, Palestinian Mujahideen Movement, PIJ, PRC",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 14434,
+   "period": "2025",
+   "ucdpStart": "1948-05-15",
+   "src": "https://ucdp.uu.se/conflict/234",
+   "regions": {
+    "ISR": [
+     [
+      "IL-D",
+      "HaDarom"
+     ],
+     [
+      "IL-Z",
+      "HaZafon"
+     ],
+     [
+      "IL-HA",
+      "Haifa"
+     ],
+     [
+      "IL-M",
+      "HaMerkaz"
+     ],
+     [
+      "IL-JM",
+      "Jerusalem"
+     ],
+     [
+      "IL-TA",
+      "Tel Aviv"
+     ]
+    ],
+    "LBN": [
+     [
+      "LB-NA",
+      "An Nabatiyah"
+     ],
+     [
+      "LB-JA",
+      "South Lebanon"
+     ],
+     [
+      "LB-BI",
+      "Beqaa"
+     ],
+     [
+      "LB-AS",
+      "North Lebanon"
+     ],
+     [
+      "LB-JL",
+      "Mount Lebanon"
+     ],
+     [
+      "LB-BA",
+      "Beirut"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 309,
+   "name": "Sudan: RSF, SFA, SPLM/A-North",
+   "type": "intrastate",
+   "countries": [
+    "Sudan",
+    "Ethiopia",
+    "Chad"
+   ],
+   "side_a": "Government of Sudan",
+   "side_a_2nd": "",
+   "side_b": "RSF, SFA, SPLM/A-North",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 12269,
+   "period": "2025",
+   "ucdpStart": "1971-07-22",
+   "src": "https://ucdp.uu.se/conflict/309",
+   "regions": {
+    "SDN": [
+     [
+      "SD-DE",
+      "Central Darfur"
+     ],
+     [
+      "SD-DS",
+      "Southern Darfur"
+     ],
+     [
+      "SD-GD",
+      "Gedarif"
+     ],
+     [
+      "SD-NB",
+      "Blue Nile"
+     ],
+     [
+      "SD-SI",
+      "Sennar"
+     ],
+     [
+      "SD-NO",
+      "Northern"
+     ],
+     [
+      "SD-NR",
+      "River Nile"
+     ],
+     [
+      "SD-DN",
+      "North Darfur"
+     ],
+     [
+      "SD-DW",
+      "Western Darfur"
+     ],
+     [
+      "SD-RS",
+      "Red Sea"
+     ],
+     [
+      "SD-KA",
+      "Kassala"
+     ],
+     [
+      "SD-NW",
+      "White Nile"
+     ],
+     [
+      "SD-KS",
+      "South Kordufan"
+     ],
+     [
+      "SDN-14",
+      "Eastern Darfur"
+     ],
+     [
+      "SD-GZ",
+      "Gezira"
+     ],
+     [
+      "SD-KH",
+      "Khartoum"
+     ],
+     [
+      "SD-KN",
+      "North Kordufan"
+     ]
+    ],
+    "ETH": [
+     [
+      "ET-SN",
+      "Southern Nations, Nationalities and Peoples"
+     ],
+     [
+      "ET-SO",
+      "Somali"
+     ],
+     [
+      "ET-AF",
+      "Afar"
+     ],
+     [
+      "ET-AM",
+      "Amhara"
+     ],
+     [
+      "ET-TI",
+      "Tigray"
+     ],
+     [
+      "ET-BE",
+      "Benshangul-Gumaz"
+     ],
+     [
+      "ET-GA",
+      "Gambela Peoples"
+     ],
+     [
+      "ET-OR",
+      "Oromiya"
+     ],
+     [
+      "ET-DD",
+      "Dire Dawa"
+     ],
+     [
+      "ET-AA",
+      "Addis Ababa"
+     ],
+     [
+      "ET-HA",
+      "Harari People"
+     ]
+    ],
+    "TCD": [
+     [
+      "TD-LC",
+      "Lac"
+     ],
+     [
+      "TD-SI",
+      "Sila"
+     ],
+     [
+      "TD-SA",
+      "Salamat"
+     ],
+     [
+      "TD-MC",
+      "Moyen-Chari"
+     ],
+     [
+      "TD-MA",
+      "Mandoul"
+     ],
+     [
+      "TD-LR",
+      "Logone Oriental"
+     ],
+     [
+      "TD-HL",
+      "Hadjer-Lamis"
+     ],
+     [
+      "TD-CB",
+      "Chari-Baguirmi"
+     ],
+     [
+      "TD-ND",
+      "Ville de N'Djamena"
+     ],
+     [
+      "TD-ME",
+      "Mayo-Kebbi Est"
+     ],
+     [
+      "TD-MO",
+      "Mayo-Kebbi Ouest"
+     ],
+     [
+      "TCD-12",
+      "Ennedi"
+     ],
+     [
+      "TD-BO",
+      "Borkou"
+     ],
+     [
+      "TD-TI",
+      "Tibesti"
+     ],
+     [
+      "TD-KA",
+      "Kanem"
+     ],
+     [
+      "TD-OD",
+      "Ouaddaï"
+     ],
+     [
+      "TD-WF",
+      "Wadi Fira"
+     ],
+     [
+      "TD-BG",
+      "Barh El Gazel"
+     ],
+     [
+      "TD-TA",
+      "Tandjilé"
+     ],
+     [
+      "TD-LO",
+      "Logone Occidental"
+     ],
+     [
+      "TD-GR",
+      "Guéra"
+     ],
+     [
+      "TD-BA",
+      "Batha"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 230,
+   "name": "Yemen (North Yemen): Forces of the Presidential Leadership Council",
+   "type": "internationalized",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia",
+    "Iraq"
+   ],
+   "side_a": "Government of Yemen (North Yemen)",
+   "side_a_2nd": "",
+   "side_b": "Forces of the Presidential Leadership Council",
+   "side_b_2nd": "Government of Bahrain, Government of Saudi Arabia, Government of United Arab Emirates",
+   "tier": "war",
+   "deaths": 6632,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "1948-03-15",
+   "src": "https://ucdp.uu.se/conflict/230",
+   "regions": {
+    "YEM": [
+     [
+      "YE-HD",
+      "Hadramawt"
+     ],
+     [
+      "YE-MR",
+      "Al Mahrah"
+     ],
+     [
+      "YE-SD",
+      "Sa`dah"
+     ],
+     [
+      "YE-HJ",
+      "Hajjah"
+     ],
+     [
+      "YE-JA",
+      "Al Jawf"
+     ],
+     [
+      "YE-HU",
+      "Al Hudaydah"
+     ],
+     [
+      "YE-TA",
+      "Ta`izz"
+     ],
+     [
+      "YE-LA",
+      "Lahij"
+     ],
+     [
+      "YE-AD",
+      "`Adan"
+     ],
+     [
+      "YE-AB",
+      "Abyan"
+     ],
+     [
+      "YE-SH",
+      "Shabwah"
+     ],
+     [
+      "YE-MA",
+      "Ma'rib"
+     ],
+     [
+      "YE-SN",
+      "Sana'a"
+     ],
+     [
+      "YE-RA",
+      "Raymah"
+     ],
+     [
+      "YE-BA",
+      "Al Bayda'"
+     ],
+     [
+      "YE-AM",
+      "Amran"
+     ],
+     [
+      "YE-DA",
+      "Al Dali'"
+     ],
+     [
+      "YE-IB",
+      "Ibb"
+     ],
+     [
+      "YE-MW",
+      "Al Mahwit"
+     ],
+     [
+      "YE-DH",
+      "Dhamar"
+     ],
+     [
+      "YE-SA",
+      "Amanat Al Asimah"
+     ]
+    ],
+    "SAU": [
+     [
+      "SA-04",
+      "Ash Sharqiyah"
+     ],
+     [
+      "SA-08",
+      "Al Hudud ash Shamaliyah"
+     ],
+     [
+      "SA-12",
+      "Al Jawf"
+     ],
+     [
+      "SA-10",
+      "Najran"
+     ],
+     [
+      "SA-14",
+      "`Asir"
+     ],
+     [
+      "SA-09",
+      "Jizan"
+     ],
+     [
+      "SA-07",
+      "Tabuk"
+     ],
+     [
+      "SA-03",
+      "Al Madinah"
+     ],
+     [
+      "SA-02",
+      "Makkah"
+     ],
+     [
+      "SA-01",
+      "Ar Riyad"
+     ],
+     [
+      "SA-05",
+      "Al Quassim"
+     ],
+     [
+      "SA-06",
+      "Ha'il"
+     ],
+     [
+      "SA-11",
+      "Al Bahah"
+     ]
+    ],
+    "IRQ": [
+     [
+      "IQ-DA",
+      "Dihok"
+     ],
+     [
+      "IQ-AR",
+      "Arbil"
+     ],
+     [
+      "IQ-BA",
+      "Al-Basrah"
+     ],
+     [
+      "IQ-MU",
+      "Al-Muthannia"
+     ],
+     [
+      "IQ-SU",
+      "As-Sulaymaniyah"
+     ],
+     [
+      "IQ-DI",
+      "Diyala"
+     ],
+     [
+      "IQ-WA",
+      "Wasit"
+     ],
+     [
+      "IQ-MA",
+      "Maysan"
+     ],
+     [
+      "IQ-AN",
+      "Al-Anbar"
+     ],
+     [
+      "IQ-NA",
+      "An-Najaf"
+     ],
+     [
+      "IQ-NI",
+      "Ninawa"
+     ],
+     [
+      "IQ-SD",
+      "Sala ad-Din"
+     ],
+     [
+      "IQ-TS",
+      "At-Ta'mim"
+     ],
+     [
+      "IQ-BG",
+      "Baghdad"
+     ],
+     [
+      "IQ-BB",
+      "Babil"
+     ],
+     [
+      "IQ-QA",
+      "Al-Qādisiyyah"
+     ],
+     [
+      "IQ-DQ",
+      "Dhi-Qar"
+     ],
+     [
+      "IQ-KA",
+      "Karbala'"
+     ]
+    ]
+   }
+  }
+ ]
+}

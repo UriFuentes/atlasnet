@@ -1,0 +1,289 @@
+{
+ "job": 9,
+ "conflicts": [
+  {
+   "ucdp": 16038,
+   "name": "Mali: FLA",
+   "type": "internationalized",
+   "countries": [
+    "Mali"
+   ],
+   "side_a": "Government of Mali",
+   "side_a_2nd": "Government of Russia (Soviet Union)",
+   "side_b": "FLA",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 209,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "2023-08-04",
+   "src": "https://ucdp.uu.se/conflict/16038",
+   "regions": {
+    "MLI": [
+     [
+      "ML-1",
+      "Kayes"
+     ],
+     [
+      "ML-6",
+      "Timbuktu"
+     ],
+     [
+      "ML-7",
+      "Gao"
+     ],
+     [
+      "ML-5",
+      "Mopti"
+     ],
+     [
+      "ML-4",
+      "Ségou"
+     ],
+     [
+      "ML-3",
+      "Sikasso"
+     ],
+     [
+      "ML-2",
+      "Koulikoro"
+     ],
+     [
+      "ML-8",
+      "Kidal"
+     ],
+     [
+      "ML-BKO",
+      "Bamako"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 416,
+   "name": "Central African Republic: CMSPR, CPC, CPC-F",
+   "type": "internationalized",
+   "countries": [
+    "Central African Republic"
+   ],
+   "side_a": "Government of Central African Republic",
+   "side_a_2nd": "Government of Bangladesh, Government of Bhutan, Government of Burkina Faso, Government of Burundi, Government of Cambodia (Kampuchea), Government of Cameroon, Government of China, Government of Congo, Government of Djibouti, Government of Egypt, Government of France, Government of Gambia, Government of Ghana, Government of Indonesia, Government of Ivory Coast, Government of Jordan, Government of Mali, Government of Mauritania, Government of Mongolia, Government of Morocco, Government of Nepal, Government of Niger, Government of Pakistan, Government of Peru, Government of Portugal, Government of Romania, Government of Russia (Soviet Union), Government of Rwanda, Government of Senegal, Government of Serbia (Yugoslavia), Government of Spain, Government of Sri Lanka, Government of Tanzania, Government of Togo, Government of Tunisia, Government of Turkey, Government of Vietnam (North Vietnam), Government of Zambia",
+   "side_b": "CMSPR, CPC, CPC-F",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 197,
+   "period": "2025",
+   "ucdpStart": "2001-05-27",
+   "src": "https://ucdp.uu.se/conflict/416",
+   "regions": {
+    "CAF": [
+     [
+      "CF-VK",
+      "Vakaga"
+     ],
+     [
+      "CF-HK",
+      "Haute-Kotto"
+     ],
+     [
+      "CF-HM",
+      "Haut-Mbomou"
+     ],
+     [
+      "CF-KG",
+      "Kémo"
+     ],
+     [
+      "CF-UK",
+      "Ouaka"
+     ],
+     [
+      "CF-BK",
+      "Basse-Kotto"
+     ],
+     [
+      "CF-MB",
+      "Mbomou"
+     ],
+     [
+      "CF-MP",
+      "Ombella-M'Poko"
+     ],
+     [
+      "CF-BGF",
+      "Bangui"
+     ],
+     [
+      "CF-LB",
+      "Lobaye"
+     ],
+     [
+      "CF-BB",
+      "Bamingui-Bangoran"
+     ],
+     [
+      "CF-AC",
+      "Ouham"
+     ],
+     [
+      "CF-OP",
+      "Ouham-Pendé"
+     ],
+     [
+      "CF-SE",
+      "Sangha-Mbaéré"
+     ],
+     [
+      "CF-NM",
+      "Nana-Mambéré"
+     ],
+     [
+      "CF-HS",
+      "Mambéré-Kadéï"
+     ],
+     [
+      "CF-KB",
+      "Nana-Grébizi"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 14113,
+   "name": "Mali: IS",
+   "type": "internationalized",
+   "countries": [
+    "Mali"
+   ],
+   "side_a": "Government of Mali",
+   "side_a_2nd": "Government of Burkina Faso, Government of Niger, Government of Russia (Soviet Union)",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 189,
+   "period": "2025",
+   "ucdpStart": "2017-02-04",
+   "src": "https://ucdp.uu.se/conflict/14113",
+   "regions": {
+    "MLI": [
+     [
+      "ML-1",
+      "Kayes"
+     ],
+     [
+      "ML-6",
+      "Timbuktu"
+     ],
+     [
+      "ML-7",
+      "Gao"
+     ],
+     [
+      "ML-5",
+      "Mopti"
+     ],
+     [
+      "ML-4",
+      "Ségou"
+     ],
+     [
+      "ML-3",
+      "Sikasso"
+     ],
+     [
+      "ML-2",
+      "Koulikoro"
+     ],
+     [
+      "ML-8",
+      "Kidal"
+     ],
+     [
+      "ML-BKO",
+      "Bamako"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 13809,
+   "name": "Syria: SDF",
+   "type": "internationalized",
+   "countries": [
+    "Syria"
+   ],
+   "side_a": "Government of Syria",
+   "side_a_2nd": "Government of Turkey",
+   "side_b": "SDF",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 171,
+   "period": "2025",
+   "ucdpStart": "2015-12-06",
+   "src": "https://ucdp.uu.se/conflict/13809",
+   "regions": {
+    "SYR": [
+     [
+      "SYR-1",
+      "UNDOF"
+     ],
+     [
+      "SY-HI",
+      "Homs (Hims)"
+     ],
+     [
+      "SY-TA",
+      "Tartus"
+     ],
+     [
+      "SY-RD",
+      "Rif Dimashq"
+     ],
+     [
+      "SY-HA",
+      "Hasaka (Al Haksa)"
+     ],
+     [
+      "SY-RA",
+      "Ar Raqqah"
+     ],
+     [
+      "SY-HL",
+      "Aleppo"
+     ],
+     [
+      "SY-ID",
+      "Idlib"
+     ],
+     [
+      "SY-LA",
+      "Lattakia"
+     ],
+     [
+      "SY-SU",
+      "As Suwayda'"
+     ],
+     [
+      "SY-DR",
+      "Dar`a"
+     ],
+     [
+      "SY-DY",
+      "Dayr Az Zawr"
+     ],
+     [
+      "SY-QU",
+      "Quneitra"
+     ],
+     [
+      "SY-HM",
+      "Hamah"
+     ],
+     [
+      "SY-DI",
+      "Damascus"
+     ]
+    ]
+   }
+  }
+ ]
+}

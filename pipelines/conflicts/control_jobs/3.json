@@ -1,0 +1,129 @@
+{
+ "job": 3,
+ "conflicts": [
+  {
+   "ucdp": 426,
+   "id": "israel-hezbollah-war",
+   "name": "Israel–Hezbollah war",
+   "countries": [
+    "Lebanon",
+    "Israel"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Israel"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "Hezbollah"
+     ]
+    }
+   ],
+   "summary": "Israel and Hezbollah have fought across Lebanon since the March 2026 escalation. In early June 2026 the UN Security Council met after Israel's deepest advance into Lebanon in over 20 years; UN officials said Israeli forces north of the Blue Line violate Lebanon's sovereignty and Resolution 1701 and called for Hezbollah and other non-state groups to disarm. UNICEF reports a ceasefire framework from 26 June 2026 and a partial decrease in hostilities by mid-year, but the humanitarian situation remains volatile.",
+   "regions": {
+    "Lebanon": [
+     [
+      "LB-NA",
+      "An Nabatiyah"
+     ],
+     [
+      "LB-JA",
+      "South Lebanon"
+     ],
+     [
+      "LB-BI",
+      "Beqaa"
+     ],
+     [
+      "LB-AS",
+      "North Lebanon"
+     ],
+     [
+      "LB-JL",
+      "Mount Lebanon"
+     ],
+     [
+      "LB-BA",
+      "Beirut"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 283,
+   "id": "dr-congo-afc-m23-conflict",
+   "name": "DR Congo: AFC/M23 conflict",
+   "countries": [
+    "DR Congo",
+    "Burundi"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Government of DR Congo"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "AFC/M23"
+     ]
+    }
+   ],
+   "summary": "The Congolese army and allied forces, including Burundian troops and local Wazalendo militias, fight the AFC/M23 rebel coalition in eastern DR Congo. Rebels have held parts of North and South Kivu, including Goma and Bukavu, since early 2025, and fighting moved toward Uvira in December 2025 and into Tshopo Province in March 2026. Peace deals signed in Washington and Doha did not stop the fighting, and UNHCR reports continued insecurity through July 2026.",
+   "regions": {
+    "DR Congo": [
+     [
+      "CD-EQ",
+      "Équateur"
+     ],
+     [
+      "CD-BN",
+      "Bandundu"
+     ],
+     [
+      "CD-KN",
+      "Kinshasa City"
+     ],
+     [
+      "CD-BC",
+      "Bas-Congo"
+     ],
+     [
+      "CD-OR",
+      "Orientale"
+     ],
+     [
+      "CD-SK",
+      "Sud-Kivu"
+     ],
+     [
+      "CD-KA",
+      "Katanga"
+     ],
+     [
+      "CD-NK",
+      "Nord-Kivu"
+     ],
+     [
+      "CD-KW",
+      "Kasaï-Occidental"
+     ],
+     [
+      "CD-KE",
+      "Kasaï-Oriental"
+     ],
+     [
+      "CD-MA",
+      "Maniema"
+     ]
+    ]
+   }
+  }
+ ]
+}

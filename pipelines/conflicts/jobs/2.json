@@ -1,0 +1,896 @@
+{
+ "job": 2,
+ "conflicts": [
+  {
+   "ucdp": 426,
+   "name": "Israel: Hezbollah",
+   "type": "intrastate",
+   "countries": [
+    "Lebanon",
+    "Israel"
+   ],
+   "side_a": "Government of Israel",
+   "side_a_2nd": "",
+   "side_b": "Hezbollah",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 4651,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "1986-09-30",
+   "src": "https://ucdp.uu.se/conflict/426",
+   "regions": {
+    "LBN": [
+     [
+      "LB-NA",
+      "An Nabatiyah"
+     ],
+     [
+      "LB-JA",
+      "South Lebanon"
+     ],
+     [
+      "LB-BI",
+      "Beqaa"
+     ],
+     [
+      "LB-AS",
+      "North Lebanon"
+     ],
+     [
+      "LB-JL",
+      "Mount Lebanon"
+     ],
+     [
+      "LB-BA",
+      "Beirut"
+     ]
+    ],
+    "ISR": [
+     [
+      "IL-D",
+      "HaDarom"
+     ],
+     [
+      "IL-Z",
+      "HaZafon"
+     ],
+     [
+      "IL-HA",
+      "Haifa"
+     ],
+     [
+      "IL-M",
+      "HaMerkaz"
+     ],
+     [
+      "IL-JM",
+      "Jerusalem"
+     ],
+     [
+      "IL-TA",
+      "Tel Aviv"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 283,
+   "name": "DR Congo (Zaire): AFC, CRP",
+   "type": "internationalized",
+   "countries": [
+    "DR Congo",
+    "Burundi"
+   ],
+   "side_a": "Government of DR Congo (Zaire)",
+   "side_a_2nd": " Government of Burundi, Government of Indonesia, Government of Kenya, Government of Malawi, Government of Nepal, Government of South Africa, Government of Tanzania",
+   "side_b": "AFC, CRP",
+   "side_b_2nd": " Government of Rwanda",
+   "tier": "war",
+   "deaths": 4428,
+   "period": "2025",
+   "ucdpStart": "1964-01-03",
+   "src": "https://ucdp.uu.se/conflict/283",
+   "regions": {
+    "COD": [
+     [
+      "CD-EQ",
+      "Équateur"
+     ],
+     [
+      "CD-BN",
+      "Bandundu"
+     ],
+     [
+      "CD-KN",
+      "Kinshasa City"
+     ],
+     [
+      "CD-BC",
+      "Bas-Congo"
+     ],
+     [
+      "CD-OR",
+      "Orientale"
+     ],
+     [
+      "CD-SK",
+      "Sud-Kivu"
+     ],
+     [
+      "CD-KA",
+      "Katanga"
+     ],
+     [
+      "CD-NK",
+      "Nord-Kivu"
+     ],
+     [
+      "CD-KW",
+      "Kasaï-Occidental"
+     ],
+     [
+      "CD-KE",
+      "Kasaï-Oriental"
+     ],
+     [
+      "CD-MA",
+      "Maniema"
+     ]
+    ],
+    "BDI": [
+     [
+      "BI-MY",
+      "Muyinga"
+     ],
+     [
+      "BI-KI",
+      "Kirundo"
+     ],
+     [
+      "BI-NG",
+      "Ngozi"
+     ],
+     [
+      "BI-CI",
+      "Cibitoke"
+     ],
+     [
+      "BI-KY",
+      "Kayanza"
+     ],
+     [
+      "BI-CA",
+      "Cankuzo"
+     ],
+     [
+      "BI-RY",
+      "Ruyigi"
+     ],
+     [
+      "BI-RT",
+      "Rutana"
+     ],
+     [
+      "BI-MA",
+      "Makamba"
+     ],
+     [
+      "BI-BB",
+      "Bubanza"
+     ],
+     [
+      "BI-BL",
+      "Bujumbura Rural"
+     ],
+     [
+      "BI-BM",
+      "Bujumbura Mairie"
+     ],
+     [
+      "BI-BR",
+      "Bururi"
+     ],
+     [
+      "BI-GI",
+      "Gitega"
+     ],
+     [
+      "BI-MU",
+      "Muramvya"
+     ],
+     [
+      "BI-MW",
+      "Mwaro"
+     ],
+     [
+      "BI-KR",
+      "Karuzi"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 16905,
+   "name": "Iran - Israel, United States of America",
+   "type": "interstate",
+   "countries": [
+    "Iran",
+    "United Arab Emirates",
+    "Israel",
+    "Kuwait",
+    "Iraq",
+    "Lebanon",
+    "Bahrain",
+    "Saudi Arabia",
+    "Jordan",
+    "Oman",
+    "Sri Lanka",
+    "Syria"
+   ],
+   "side_a": "Government of Iran",
+   "side_a_2nd": "",
+   "side_b": "Government of Israel, Government of United States of America",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 3859,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": null,
+   "src": "https://ucdp.uu.se/conflict/16905",
+   "regions": {
+    "IRN": [
+     [
+      "IR-02",
+      "West Azarbaijan"
+     ],
+     [
+      "IR-01",
+      "East Azarbaijan"
+     ],
+     [
+      "IR-03",
+      "Ardebil"
+     ],
+     [
+      "IR-19",
+      "Gilan"
+     ],
+     [
+      "IR-16",
+      "Kordestan"
+     ],
+     [
+      "IR-17",
+      "Kermanshah"
+     ],
+     [
+      "IR-05",
+      "Ilam"
+     ],
+     [
+      "IR-10",
+      "Khuzestan"
+     ],
+     [
+      "IR-31",
+      "North Khorasan"
+     ],
+     [
+      "IR-27",
+      "Golestan"
+     ],
+     [
+      "IR-30",
+      "Razavi Khorasan"
+     ],
+     [
+      "IR-29",
+      "South Khorasan"
+     ],
+     [
+      "IR-13",
+      "Sistan and Baluchestan"
+     ],
+     [
+      "IR-06",
+      "Bushehr"
+     ],
+     [
+      "IR-23",
+      "Hormozgan"
+     ],
+     [
+      "IR-21",
+      "Mazandaran"
+     ],
+     [
+      "IR-12",
+      "Semnan"
+     ],
+     [
+      "IR-11",
+      "Zanjan"
+     ],
+     [
+      "IR-28",
+      "Qazvin"
+     ],
+     [
+      "IR-22",
+      "Markazi"
+     ],
+     [
+      "IR-04",
+      "Esfahan"
+     ],
+     [
+      "IR-08",
+      "Chahar Mahall and Bakhtiari"
+     ],
+     [
+      "IR-18",
+      "Kohgiluyeh and Buyer Ahmad"
+     ],
+     [
+      "IR-14",
+      "Fars"
+     ],
+     [
+      "IR-15",
+      "Kerman"
+     ],
+     [
+      "IR-24",
+      "Hamadan"
+     ],
+     [
+      "IR-20",
+      "Lorestan"
+     ],
+     [
+      "IR-25",
+      "Yazd"
+     ],
+     [
+      "IR-26",
+      "Qom"
+     ],
+     [
+      "IR-07",
+      "Tehran"
+     ],
+     [
+      "IRN-31",
+      "Alborz"
+     ]
+    ],
+    "ARE": [
+     [
+      "AE-FU",
+      "Fujayrah"
+     ],
+     [
+      "AE-SH",
+      "Sharjah"
+     ],
+     [
+      "AE-RK",
+      "Ras Al Khaymah"
+     ],
+     [
+      "AE-DU",
+      "Dubay"
+     ],
+     [
+      "ARE-5",
+      "Neutral Zone"
+     ],
+     [
+      "ARE-6",
+      "Neutral Zone"
+     ],
+     [
+      "AE-AZ",
+      "Abu Dhabi"
+     ],
+     [
+      "AE-UQ",
+      "Umm Al Qaywayn"
+     ],
+     [
+      "AE-AJ",
+      "Ajman"
+     ]
+    ],
+    "ISR": [
+     [
+      "IL-D",
+      "HaDarom"
+     ],
+     [
+      "IL-Z",
+      "HaZafon"
+     ],
+     [
+      "IL-HA",
+      "Haifa"
+     ],
+     [
+      "IL-M",
+      "HaMerkaz"
+     ],
+     [
+      "IL-JM",
+      "Jerusalem"
+     ],
+     [
+      "IL-TA",
+      "Tel Aviv"
+     ]
+    ],
+    "KWT": [
+     [
+      "KW-JA",
+      "Al Jahrah"
+     ],
+     [
+      "KW-AH",
+      "Al Ahmadi"
+     ],
+     [
+      "KW-MU",
+      "Mubarak Al-Kabeer"
+     ],
+     [
+      "KW-HA",
+      "Hawalli"
+     ],
+     [
+      "KW-KU",
+      "Al Asimah"
+     ],
+     [
+      "KW-FA",
+      "Al Farwaniyah"
+     ]
+    ],
+    "IRQ": [
+     [
+      "IQ-DA",
+      "Dihok"
+     ],
+     [
+      "IQ-AR",
+      "Arbil"
+     ],
+     [
+      "IQ-BA",
+      "Al-Basrah"
+     ],
+     [
+      "IQ-MU",
+      "Al-Muthannia"
+     ],
+     [
+      "IQ-SU",
+      "As-Sulaymaniyah"
+     ],
+     [
+      "IQ-DI",
+      "Diyala"
+     ],
+     [
+      "IQ-WA",
+      "Wasit"
+     ],
+     [
+      "IQ-MA",
+      "Maysan"
+     ],
+     [
+      "IQ-AN",
+      "Al-Anbar"
+     ],
+     [
+      "IQ-NA",
+      "An-Najaf"
+     ],
+     [
+      "IQ-NI",
+      "Ninawa"
+     ],
+     [
+      "IQ-SD",
+      "Sala ad-Din"
+     ],
+     [
+      "IQ-TS",
+      "At-Ta'mim"
+     ],
+     [
+      "IQ-BG",
+      "Baghdad"
+     ],
+     [
+      "IQ-BB",
+      "Babil"
+     ],
+     [
+      "IQ-QA",
+      "Al-Qādisiyyah"
+     ],
+     [
+      "IQ-DQ",
+      "Dhi-Qar"
+     ],
+     [
+      "IQ-KA",
+      "Karbala'"
+     ]
+    ],
+    "LBN": [
+     [
+      "LB-NA",
+      "An Nabatiyah"
+     ],
+     [
+      "LB-JA",
+      "South Lebanon"
+     ],
+     [
+      "LB-BI",
+      "Beqaa"
+     ],
+     [
+      "LB-AS",
+      "North Lebanon"
+     ],
+     [
+      "LB-JL",
+      "Mount Lebanon"
+     ],
+     [
+      "LB-BA",
+      "Beirut"
+     ]
+    ],
+    "BHR": [
+     [
+      "BH-13",
+      "Al Manāmah"
+     ],
+     [
+      "BH-17",
+      "Ash Shamālīyah"
+     ],
+     [
+      "BH-14",
+      "Al Janūbīyah"
+     ],
+     [
+      "BH-16",
+      "Al Wusţá"
+     ],
+     [
+      "BH-15",
+      "Al Muḩarraq"
+     ]
+    ],
+    "SAU": [
+     [
+      "SA-04",
+      "Ash Sharqiyah"
+     ],
+     [
+      "SA-08",
+      "Al Hudud ash Shamaliyah"
+     ],
+     [
+      "SA-12",
+      "Al Jawf"
+     ],
+     [
+      "SA-10",
+      "Najran"
+     ],
+     [
+      "SA-14",
+      "`Asir"
+     ],
+     [
+      "SA-09",
+      "Jizan"
+     ],
+     [
+      "SA-07",
+      "Tabuk"
+     ],
+     [
+      "SA-03",
+      "Al Madinah"
+     ],
+     [
+      "SA-02",
+      "Makkah"
+     ],
+     [
+      "SA-01",
+      "Ar Riyad"
+     ],
+     [
+      "SA-05",
+      "Al Quassim"
+     ],
+     [
+      "SA-06",
+      "Ha'il"
+     ],
+     [
+      "SA-11",
+      "Al Bahah"
+     ]
+    ],
+    "JOR": [
+     [
+      "JO-IR",
+      "Irbid"
+     ],
+     [
+      "JO-MD",
+      "Madaba"
+     ],
+     [
+      "JO-KA",
+      "Karak"
+     ],
+     [
+      "JO-AT",
+      "Tafilah"
+     ],
+     [
+      "JO-AQ",
+      "Aqaba"
+     ],
+     [
+      "JO-BA",
+      "Balqa"
+     ],
+     [
+      "JO-MA",
+      "Mafraq"
+     ],
+     [
+      "JO-MN",
+      "Ma`an"
+     ],
+     [
+      "JO-AM",
+      "Amman"
+     ],
+     [
+      "JO-AZ",
+      "Zarqa"
+     ],
+     [
+      "JO-AJ",
+      "Ajlun"
+     ],
+     [
+      "JO-JA",
+      "Jarash"
+     ]
+    ],
+    "OMN": [
+     [
+      "OM-MU",
+      "Musandam"
+     ],
+     [
+      "OM-BA",
+      "Al Batnah North"
+     ],
+     [
+      "OM-BU",
+      "Al Buraymi"
+     ],
+     [
+      "OM-ZA",
+      "Al Dhahira"
+     ],
+     [
+      "OM-ZU",
+      "Dhofar"
+     ],
+     [
+      "OM-WU",
+      "Al Wusta"
+     ],
+     [
+      "OM-SH",
+      "Ash Sharqiyah South"
+     ],
+     [
+      "OM-SS",
+      "Ash Sharqiyah North"
+     ],
+     [
+      "OM-MA",
+      "Muscat"
+     ],
+     [
+      "OM-BJ",
+      "Al Batnah South"
+     ],
+     [
+      "OM-DA",
+      "Ad Dakhliyah"
+     ]
+    ],
+    "LKA": [
+     [
+      "LKA-1",
+      "Eastern"
+     ],
+     [
+      "LKA-2",
+      "Northern"
+     ],
+     [
+      "LKA-3",
+      "North Western"
+     ],
+     [
+      "LKA-4",
+      "Western"
+     ],
+     [
+      "LKA-5",
+      "Southern"
+     ],
+     [
+      "LKA-6",
+      "Sabaragamuwa"
+     ],
+     [
+      "LKA-7",
+      "Uva"
+     ],
+     [
+      "LKA-8",
+      "Central"
+     ],
+     [
+      "LKA-9",
+      "North Central"
+     ]
+    ],
+    "SYR": [
+     [
+      "SYR-1",
+      "UNDOF"
+     ],
+     [
+      "SY-HI",
+      "Homs (Hims)"
+     ],
+     [
+      "SY-TA",
+      "Tartus"
+     ],
+     [
+      "SY-RD",
+      "Rif Dimashq"
+     ],
+     [
+      "SY-HA",
+      "Hasaka (Al Haksa)"
+     ],
+     [
+      "SY-RA",
+      "Ar Raqqah"
+     ],
+     [
+      "SY-HL",
+      "Aleppo"
+     ],
+     [
+      "SY-ID",
+      "Idlib"
+     ],
+     [
+      "SY-LA",
+      "Lattakia"
+     ],
+     [
+      "SY-SU",
+      "As Suwayda'"
+     ],
+     [
+      "SY-DR",
+      "Dar`a"
+     ],
+     [
+      "SY-DY",
+      "Dayr Az Zawr"
+     ],
+     [
+      "SY-QU",
+      "Quneitra"
+     ],
+     [
+      "SY-HM",
+      "Hamah"
+     ],
+     [
+      "SY-DI",
+      "Damascus"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 16069,
+   "name": "Ethiopia: Fano",
+   "type": "intrastate",
+   "countries": [
+    "Ethiopia"
+   ],
+   "side_a": "Government of Ethiopia",
+   "side_a_2nd": "",
+   "side_b": "Fano",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 3835,
+   "period": "2025",
+   "ucdpStart": "2023-05-25",
+   "src": "https://ucdp.uu.se/conflict/16069",
+   "regions": {
+    "ETH": [
+     [
+      "ET-SN",
+      "Southern Nations, Nationalities and Peoples"
+     ],
+     [
+      "ET-SO",
+      "Somali"
+     ],
+     [
+      "ET-AF",
+      "Afar"
+     ],
+     [
+      "ET-AM",
+      "Amhara"
+     ],
+     [
+      "ET-TI",
+      "Tigray"
+     ],
+     [
+      "ET-BE",
+      "Benshangul-Gumaz"
+     ],
+     [
+      "ET-GA",
+      "Gambela Peoples"
+     ],
+     [
+      "ET-OR",
+      "Oromiya"
+     ],
+     [
+      "ET-DD",
+      "Dire Dawa"
+     ],
+     [
+      "ET-AA",
+      "Addis Ababa"
+     ],
+     [
+      "ET-HA",
+      "Harari People"
+     ]
+    ]
+   }
+  }
+ ]
+}

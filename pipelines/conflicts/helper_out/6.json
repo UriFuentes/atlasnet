@@ -1,0 +1,273 @@
+{
+  "job": 6,
+  "conflicts": [
+    {
+      "ucdp": 13639,
+      "drop": false,
+      "dropReason": null,
+      "name": "Niger: Islamic State Sahel insurgency",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Niger"],
+      "centre": [1.5, 14.2],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "The Islamic State Sahel Province (ISSP) fights Niger's government and its security forces, mainly in the west (Tillaberi) and north of Niamey. In January 2026 ISSP attacked Diori Hamani airport and Air Base 101 in Niamey, and in January 2026 it killed civilians in Tillaberi, according to Human Rights Watch. ISSP attacks on Nigerien forces continued through 2026.",
+      "summarySrc": [
+        "https://www.hrw.org/news/2026/02/12/niger-islamist-armed-group-massacres-villagers-in-west",
+        "https://www.fdd.org/analysis/2026/02/01/islamic-state-claims-assault-on-airport-in-nigers-capital/",
+        "https://dni.gov/nctc/terrorist_groups/isis_sahel.html"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Government of Niger", "n": "Niger", "kind": "state", "src": "https://www.hrw.org/news/2026/02/12/niger-islamist-armed-group-massacres-villagers-in-west"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Islamic State Sahel Province (ISSP)", "n": null, "kind": "armed group", "src": "https://dni.gov/nctc/terrorist_groups/isis_sahel.html"}
+          ]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [
+        {
+          "type": "civilians_killed",
+          "value": 30,
+          "low": null,
+          "high": null,
+          "period": "2026-01-18 to 2026-01-26 (two attacks in western Niger)",
+          "asOf": "2026-02-12",
+          "srcName": "Human Rights Watch",
+          "src": "https://www.hrw.org/news/2026/02/12/niger-islamist-armed-group-massacres-villagers-in-west"
+        }
+      ],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://www.hrw.org/news/2026/02/12/niger-islamist-armed-group-massacres-villagers-in-west",
+        "https://www.fdd.org/analysis/2026/02/01/islamic-state-claims-assault-on-airport-in-nigers-capital/",
+        "https://dni.gov/nctc/terrorist_groups/isis_sahel.html",
+        "https://thesoufancenter.org/wp-content/uploads/2026/06/TSC-IssueBrief-The-Islamic-States-Growing-Footprint-in-the-Sahel.pdf",
+        "https://www.criticalthreats.org/analysis/jnim-alqaeda-issp-isis-niger"
+      ],
+      "notes": "Start date not sourced (UCDP start 2015-03-26 not verified by an opened page), so start is null. Sides are grey: no UN seat citation was found for Niger in this run, so no rule-2 blue. Burkina Faso, Mali and Nigeria (UCDP side_a_2nd) are not confirmed as backers and are left out. Casualties: the HRW release headline says 30 civilians, but its own Bossieye and Alfaga details add up to about 35 killed (31 plus 4); the headline figure is kept and the discrepancy is noted. Not added: about 57 security personnel killed in two ISSP attacks in September 2026 (reported by wires; not from an official or UN source). IDMC displacement page for Niger returned no figures in this run: displaced_internal gap. No OHCHR or UN mission figure found. No dated control source found (no ISW/CTP or OCHA map for ISSP territory): method none. The ACLED, FDD, Soufan and Critical Threats pages were read only via search results, not opened in full."
+    },
+    {
+      "ucdp": 299,
+      "drop": false,
+      "dropReason": null,
+      "name": "Syria: Military Council for the Liberation of Syria conflict",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Syria"],
+      "centre": [38.5, 35.3],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "The Syrian transitional government fights armed groups, including the group recorded by UCDP as the Military Council for the Liberation of Syria. Government forces took Raqqa governorate in January 2026 in an offensive against the Syrian Democratic Forces (SDF), and the SDF relinquished Raqqa in late January 2026 under an agreement; an SDF-held corner persisted as of February 2026. The Syrian representative reported government progress on transitional justice at the UN Security Council on 15 May 2026.",
+      "summarySrc": [
+        "https://press.un.org/en/2026/sc16358.doc.htm",
+        "https://www.euaa.europa.eu/syria-security-situation/282-territorial-control-and-main-armed-actors",
+        "https://www.aljazeera.com/news/2026/1/20/syria-sdf-ceasefire-hangs-in-balance-after-renewed-clashes-faltering-talks"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "blue",
+          "basis": "Syria's UN seat is held by the transitional government; its representative speaks for Syria at the Security Council",
+          "basisSrc": "https://press.un.org/en/2026/sc16358.doc.htm",
+          "parties": [
+            {"name": "Government of Syria (Syrian Transitional Government)", "n": "Syria", "kind": "state", "src": "https://press.un.org/en/2026/sc16358.doc.htm"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "red",
+          "basis": "Armed group fighting the government that holds the UN seat",
+          "basisSrc": "https://ucdp.uu.se/conflict/299",
+          "parties": [
+            {"name": "Military Council for the Liberation of Syria", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/299"}
+          ]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://press.un.org/en/2026/sc16358.doc.htm",
+        "https://www.euaa.europa.eu/syria-security-situation/282-territorial-control-and-main-armed-actors",
+        "https://www.aljazeera.com/news/2026/1/20/syria-sdf-ceasefire-hangs-in-balance-after-renewed-clashes-faltering-talks",
+        "https://mei.edu/publication/how-damascus-and-the-sdf-came-to-blows-in-aleppo-and-what-might-come-next/",
+        "https://ucdp.uu.se/conflict/299"
+      ],
+      "notes": "The name 'Military Council for the Liberation of Syria' was not found in any source in this run. Searches returned only the Deir ez-Zor Military Council (Wikipedia mirrors, not a primary source), which may be a different group; the armed side is therefore kept as the UCDP name with n null and needs identification. Start not sourced: null. The 2026 fighting found was mainly government vs SDF, which is not the UCDP side b. Control: the EUAA page was opened and covers only Raqqa governorate (ISW/CTP map 16 Feb 2026: transitional government holds all but a small north-western corner held by SDF). Other governorates were not sourced, so no rest/admin1 list is given (method none). The Raqqa data is noted for a later pass. No civilian or killed figures from UN/OHCHR/OCHA found; IDMC Syria page returned no figure in this run (displaced_internal gap). Blue basis is from the 15 May 2026 UN record (press.un.org sc16358), which names only 'the representative of Syria'."
+    },
+    {
+      "ucdp": 413,
+      "drop": false,
+      "dropReason": null,
+      "name": "Ethiopia: Oromo Liberation Army insurgency",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Ethiopia"],
+      "centre": [39.5, 8.0],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "The Oromo Liberation Army (OLA) fights federal and regional forces in Oromia, a conflict the government has fought since 2018 and that the government calls terrorism. In October 2026 at least 48 civilians were reported killed in Shirka woreda, Arsi Zone, according to residents cited by Addis Standard; the regional government blamed the violence on another group. The wider northern conflict escalated in September 2026.",
+      "summarySrc": [
+        "https://allafrica.com/stories/202610260665.html",
+        "https://www.aljazeera.com/news/2026/9/24/ethiopian-army-says-272-tigrayan-fighters-killed-as-conflict-escalates",
+        "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-policy-and-information-note-oromos-the-oromo-liberation-front-and-the-oromo-liberation-army-ethiopia-march-2022-accessible"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Government of Ethiopia", "n": "Ethiopia", "kind": "state", "src": "https://ucdp.uu.se/conflict/413"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Oromo Liberation Army (OLA)", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/413"}
+          ]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [
+        {
+          "type": "civilians_killed",
+          "value": null,
+          "low": null,
+          "high": null,
+          "period": "2026-10-24 to 2026-10-25 (Chole and Birbo kebeles, Shirka woreda, Arsi Zone)",
+          "asOf": "2026-10-26",
+          "srcName": "Addis Standard (via AllAfrica), citing residents; not an official figure",
+          "src": "https://allafrica.com/stories/202610260665.html"
+        }
+      ],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://allafrica.com/stories/202610260665.html",
+        "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-policy-and-information-note-oromos-the-oromo-liberation-front-and-the-oromo-liberation-army-ethiopia-march-2022-accessible",
+        "https://www.cp24.com/news/world/2026/09/24/renewed-fighting-in-northern-ethiopia-effectively-shatters-2022-peace-deal-that-ended-war/",
+        "https://www.ecoi.net/en/file/local/2147614/ACCORD_Oromia_November2026.pdf"
+      ],
+      "notes": "The civilians_killed row is a resident-sourced figure reported by Addis Standard, not an official, UN or health-ministry figure, and the value is null because the 48 figure is only 'at least'; it should be replaced by an OHCHR, UN or government figure. Kenya (UCDP side_a_2nd) was not confirmed in any source and is not listed as a backer. Start not sourced: null. Side roles are grey: no UN seat citation was opened for Ethiopia. The September 2026 OLA coalition claim (globalsecurity) was not opened; the Ethiopian Human Rights Council 432-civilian figure for East Arsi since 2021/22 is from a search snippet and is not a single dated figure, so it is not recorded. The Orthodox Church 60-killed figure (AP, 28 Oct 2026) is not an official source and is not recorded. OCHA 2026 situation reports were not found. IDMC Ethiopia page returned no figure: displaced_internal gap. No dated control source found: method none."
+    },
+    {
+      "ucdp": 227,
+      "drop": false,
+      "dropReason": null,
+      "name": "India: CPI-Maoist insurgency",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["India"],
+      "centre": [81.5, 19.0],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "Indian security forces fight the Communist Party of India (Maoist) (CPI-Maoist) insurgency, concentrated in Chhattisgarh's Bastar region. The government set a 31 March 2026 deadline to end the insurgency, and Andhra Pradesh police declared the state free of CPI-Maoist in March 2026. Security forces killed Maoists in gunfights in Sukma and Bijapur in January 2026 (14 killed, per Scroll.in and Swarajya reports).",
+      "summarySrc": [
+        "https://organiser.org/2025/10/08/319720/bharat/forces-to-intensify-ops-in-bastar-as-union-home-minister-cites-march-26-deadline-rejects-talk-with-maoists/",
+        "https://scroll.in/latest/1089739/scroll_in",
+        "https://www.eurasiareview.com/14042026-india-impending-maoist-collapse-in-andhra-pradesh-analysis/"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Government of India (security forces)", "n": "India", "kind": "state", "src": "https://ucdp.uu.se/conflict/227"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "CPI-Maoist", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/227"}
+          ]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://organiser.org/2025/10/08/319720/bharat/forces-to-intensify-ops-in-bastar-as-union-home-minister-cites-march-26-deadline-rejects-talk-with-maoists/",
+        "https://scroll.in/latest/1089739/scroll_in",
+        "https://www.eurasiareview.com/14042026-india-impending-maoist-collapse-in-andhra-pradesh-analysis/",
+        "https://ucdp.uu.se/conflict/227"
+      ],
+      "notes": "Start not sourced: null. Side roles are grey: India's UN seat was not cited in this run, so no rule-2 blue. No dated control source found (no admin-1 map of CPI-Maoist areas); method none. Casualties not recorded: the SATP 2026 partial count (65 deaths to 22 March 2026) and the 2025 full-year count (477) were seen only in search snippets without a fetched URL, and SATP is not a listed casualty source type; the government-magazine 88% decline claim is unverified and not used. Civilian counts from UN or ministries not found. IDMC India page returned no figure: displaced_internal gap. Sources for the summary are a 2025 Organiser piece, Scroll.in (Jan 2026 gunfight report from a search snippet, not fetched) and an April 2026 Eurasia Review analysis (search snippet). Claims about the 31 March 2026 deadline and the Andhra Pradesh declaration come from search snippets, not opened pages, and should be rechecked. Control and current status after mid-April 2026 are unknown."
+    }
+  ]
+}

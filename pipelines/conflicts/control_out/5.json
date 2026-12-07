@@ -1,0 +1,38 @@
+{
+ "job": 5,
+ "conflicts": [
+  {
+   "ucdp": 337,
+   "control": {
+    "method": "admin1",
+    "asOf": "2026-03-31",
+    "rest": null,
+    "restSrc": null,
+    "srcName": "EUAA, Somalia Security Situation (May 2026), territorial control maps as of 31 March 2026 (PolGeoNow)",
+    "src": "https://www.euaa.europa.eu/somalia-security-situation/121-territorial-control-maps",
+    "licence": null,
+    "areas": [
+     {"side": "b", "kind": "held", "regions": ["SO-JD"]},
+     {"side": null, "kind": "contested", "sides": ["a", "b"], "regions": ["SO-GE", "SO-HI", "SO-JH", "SO-SH", "SO-SD"]}
+    ],
+    "polygonSource": null
+   },
+   "notes": "Middle Juba: https://www.euaa.europa.eu/somalia-security-situation/212-middle-juba (Al-Shabaab controls the entire region, 31 Mar 2026). Contested rests on: Gedo https://www.euaa.europa.eu/somalia-security-situation/211-gedo (fragmented: Al-Shabaab holds much of it, federal-aligned forces hold Garbahaarey, Belet Xaawo, Burdhubo, Jubbaland forces Doolow); Hiraan .../241-hiraan (Al-Shabaab west of Shabelle, mixed rest, small federal area); Lower Juba .../213-lower-juba (Al-Shabaab holds Jamaame, Hagar, Mido, Berhani, Badhaadhe and rural areas; Jubbaland and allied forces hold Kismayo; federal-aligned forces hold none there); Lower Shabelle .../223-lower-shabelle (Al-Shabaab holds most rural areas; federal-aligned coalition holds Marka, Qoryooley, Baraawe, Afgooye, Wanla Weyn etc.); Middle Shabelle .../242-middle-shabelle (Al-Shabaab holds parts of Adan Yabaal and Cadale; federal-aligned holds Jowhar, Balcad, Mahaday). Not listed because no opened source gives province-level control: Bay, Bakool, Galguduud, Mudug, Nugaal, Bari, Banaadir, Somaliland (pages for Bay/Bakool returned 404; the Al-Shabaab control/presence page only gives presence/influence, not control). Rest is null because unlisted provinces are unsourced; Somaliland and Jubbaland forces are not sides of this conflict."
+  },
+  {
+   "ucdp": 360,
+   "control": {
+    "method": "none",
+    "asOf": null,
+    "rest": null,
+    "restSrc": null,
+    "srcName": null,
+    "src": null,
+    "licence": null,
+    "areas": [],
+    "polygonSource": null
+   },
+   "notes": "No dated source that I could open gives province-level control. Al Jazeera, 13 Nov 2026 (https://aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground) only quotes Crisis Group that JNIM holds extensive areas in the north, north-central, west and east, with no provinces and no date, and notes JNIM-ISSP fighting at Ganadaouri (Oudalan) and Kacham. ecoi.net query response on Djibo (https://www.ecoi.net/en/document/2140610.html) shows Soum/Djibo contested, state forces still present in late 2025, but that is a single town and not a province map. The Belgian COI Focus (Jan 2026) PDF could not be read. Estimates of JNIM territory conflict widely by source. Ghana has no front line."
+  }
+ ]
+}

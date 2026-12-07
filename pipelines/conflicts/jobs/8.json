@@ -1,0 +1,628 @@
+{
+ "job": 8,
+ "conflicts": [
+  {
+   "ucdp": 294,
+   "name": "Cambodia (Kampuchea), Thailand: Government of Thailand",
+   "type": "interstate",
+   "countries": [
+    "Thailand",
+    "Cambodia"
+   ],
+   "side_a": "Government of Cambodia (Kampuchea)",
+   "side_a_2nd": "",
+   "side_b": "Government of Thailand",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 252,
+   "period": "2025",
+   "ucdpStart": "1975-12-15",
+   "src": "https://ucdp.uu.se/conflict/294",
+   "regions": {
+    "THA": [
+     [
+      "TH-32",
+      "Surin"
+     ],
+     [
+      "TH-33",
+      "Si Sa Ket"
+     ],
+     [
+      "TH-34",
+      "Ubon Ratchathani"
+     ],
+     [
+      "TH-27",
+      "Sa Kaeo"
+     ],
+     [
+      "TH-31",
+      "Buri Ram"
+     ],
+     [
+      "TH-23",
+      "Trat"
+     ],
+     [
+      "TH-22",
+      "Chanthaburi"
+     ],
+     [
+      "TH-91",
+      "Satun"
+     ],
+     [
+      "TH-90",
+      "Songkhla"
+     ],
+     [
+      "TH-95",
+      "Yala"
+     ],
+     [
+      "TH-96",
+      "Narathiwat"
+     ],
+     [
+      "TH-57",
+      "Chiang Rai"
+     ],
+     [
+      "TH-50",
+      "Chiang Mai"
+     ],
+     [
+      "TH-58",
+      "Mae Hong Son"
+     ],
+     [
+      "TH-63",
+      "Tak"
+     ],
+     [
+      "TH-71",
+      "Kanchanaburi"
+     ],
+     [
+      "TH-77",
+      "Prachuap Khiri Khan"
+     ],
+     [
+      "TH-76",
+      "Phetchaburi"
+     ],
+     [
+      "TH-70",
+      "Ratchaburi"
+     ],
+     [
+      "TH-86",
+      "Chumphon"
+     ],
+     [
+      "TH-85",
+      "Ranong"
+     ],
+     [
+      "TH-56",
+      "Phayao"
+     ],
+     [
+      "TH-55",
+      "Nan"
+     ],
+     [
+      "TH-53",
+      "Uttaradit"
+     ],
+     [
+      "TH-65",
+      "Phitsanulok"
+     ],
+     [
+      "TH-42",
+      "Loei"
+     ],
+     [
+      "TH-38",
+      "Bueng Kan"
+     ],
+     [
+      "TH-43",
+      "Nong Khai"
+     ],
+     [
+      "TH-48",
+      "Nakhon Phanom"
+     ],
+     [
+      "TH-49",
+      "Mukdahan"
+     ],
+     [
+      "TH-37",
+      "Amnat Charoen"
+     ],
+     [
+      "TH-82",
+      "Phangnga"
+     ],
+     [
+      "TH-81",
+      "Krabi"
+     ],
+     [
+      "TH-92",
+      "Trang"
+     ],
+     [
+      "TH-94",
+      "Pattani"
+     ],
+     [
+      "TH-93",
+      "Phatthalung"
+     ],
+     [
+      "TH-80",
+      "Nakhon Si Thammarat"
+     ],
+     [
+      "TH-84",
+      "Surat Thani"
+     ],
+     [
+      "TH-75",
+      "Samut Songkhram"
+     ],
+     [
+      "TH-74",
+      "Samut Sakhon"
+     ],
+     [
+      "TH-10",
+      "Bangkok Metropolis"
+     ],
+     [
+      "TH-11",
+      "Samut Prakan"
+     ],
+     [
+      "TH-24",
+      "Chachoengsao"
+     ],
+     [
+      "TH-20",
+      "Chon Buri"
+     ],
+     [
+      "TH-21",
+      "Rayong"
+     ],
+     [
+      "TH-83",
+      "Phuket"
+     ],
+     [
+      "TH-40",
+      "Khon Kaen"
+     ],
+     [
+      "TH-47",
+      "Sakon Nakhon"
+     ],
+     [
+      "TH-72",
+      "Suphan Buri"
+     ],
+     [
+      "TH-17",
+      "Sing Buri"
+     ],
+     [
+      "TH-18",
+      "Chai Nat"
+     ],
+     [
+      "TH-15",
+      "Ang Thong"
+     ],
+     [
+      "TH-19",
+      "Saraburi"
+     ],
+     [
+      "TH-30",
+      "Nakhon Ratchasima"
+     ],
+     [
+      "TH-26",
+      "Nakhon Nayok"
+     ],
+     [
+      "TH-13",
+      "Pathum Thani"
+     ],
+     [
+      "TH-61",
+      "Uthai Thani"
+     ],
+     [
+      "TH-46",
+      "Kalasin"
+     ],
+     [
+      "TH-45",
+      "Roi Et"
+     ],
+     [
+      "TH-44",
+      "Maha Sarakham"
+     ],
+     [
+      "TH-39",
+      "Nong Bua Lam Phu"
+     ],
+     [
+      "TH-16",
+      "Lop Buri"
+     ],
+     [
+      "TH-41",
+      "Udon Thani"
+     ],
+     [
+      "TH-14",
+      "Phra Nakhon Si Ayutthaya"
+     ],
+     [
+      "TH-12",
+      "Nonthaburi"
+     ],
+     [
+      "TH-73",
+      "Nakhon Pathom"
+     ],
+     [
+      "TH-62",
+      "Kamphaeng Phet"
+     ],
+     [
+      "TH-52",
+      "Lampang"
+     ],
+     [
+      "TH-64",
+      "Sukhothai"
+     ],
+     [
+      "TH-60",
+      "Nakhon Sawan"
+     ],
+     [
+      "TH-67",
+      "Phetchabun"
+     ],
+     [
+      "TH-66",
+      "Phichit"
+     ],
+     [
+      "TH-36",
+      "Chaiyaphum"
+     ],
+     [
+      "TH-54",
+      "Phrae"
+     ],
+     [
+      "TH-51",
+      "Lamphun"
+     ],
+     [
+      "TH-25",
+      "Prachin Buri"
+     ],
+     [
+      "TH-35",
+      "Yasothon"
+     ]
+    ],
+    "KHM": [
+     [
+      "KH-16",
+      "Rôtânôkiri"
+     ],
+     [
+      "KH-11",
+      "Môndól Kiri"
+     ],
+     [
+      "KH-10",
+      "Krâchéh"
+     ],
+     [
+      "KH-3",
+      "Kâmpóng Cham"
+     ],
+     [
+      "KH-20",
+      "Svay Rieng"
+     ],
+     [
+      "KH-14",
+      "Prey Vêng"
+     ],
+     [
+      "KH-8",
+      "Kândal"
+     ],
+     [
+      "KH-21",
+      "Takêv"
+     ],
+     [
+      "KH-7",
+      "Kâmpôt"
+     ],
+     [
+      "KH-22",
+      "Otdar Mean Chey"
+     ],
+     [
+      "KH-13",
+      "Preah Vihéar"
+     ],
+     [
+      "KH-17",
+      "Siemréab"
+     ],
+     [
+      "KH-1",
+      "Bântéay Méanchey"
+     ],
+     [
+      "KH-9",
+      "Kaôh Kong"
+     ],
+     [
+      "KH-15",
+      "Pouthisat"
+     ],
+     [
+      "KH-2",
+      "Batdâmbâng"
+     ],
+     [
+      "KH-24",
+      "Krong Pailin"
+     ],
+     [
+      "KH-19",
+      "Stœng Trêng"
+     ],
+     [
+      "KH-18",
+      "Krong Preah Sihanouk"
+     ],
+     [
+      "KH-23",
+      "Kep"
+     ],
+     [
+      "KH-4",
+      "Kâmpóng Chhnang"
+     ],
+     [
+      "KH-6",
+      "Kâmpóng Thum"
+     ],
+     [
+      "KH-5",
+      "Kâmpóng Spœ"
+     ],
+     [
+      "KH-12",
+      "Phnom Penh"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 14845,
+   "name": "Mozambique: IS",
+   "type": "internationalized",
+   "countries": [
+    "Mozambique"
+   ],
+   "side_a": "Government of Mozambique",
+   "side_a_2nd": "Government of Rwanda, Government of Tanzania",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 245,
+   "period": "2025",
+   "ucdpStart": "2019-06-04",
+   "src": "https://ucdp.uu.se/conflict/14845",
+   "regions": {
+    "MOZ": [
+     [
+      "MZ-L",
+      "Maputo"
+     ],
+     [
+      "MZ-P",
+      "Cabo Delgado"
+     ],
+     [
+      "MZ-A",
+      "Niassa"
+     ],
+     [
+      "MZ-T",
+      "Tete"
+     ],
+     [
+      "MZ-B",
+      "Manica"
+     ],
+     [
+      "MZ-G",
+      "Gaza"
+     ],
+     [
+      "MZ-Q",
+      "Zambezia"
+     ],
+     [
+      "MOZ-8",
+      "Maputo"
+     ],
+     [
+      "MZ-I",
+      "Inhambane"
+     ],
+     [
+      "MZ-S",
+      "Sofala"
+     ],
+     [
+      "MZ-N",
+      "Nampula"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 430,
+   "name": "Niger: JNIM",
+   "type": "intrastate",
+   "countries": [
+    "Niger"
+   ],
+   "side_a": "Government of Niger",
+   "side_a_2nd": "",
+   "side_b": "JNIM",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 237,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "1991-10-25",
+   "src": "https://ucdp.uu.se/conflict/430",
+   "regions": {
+    "NER": [
+     [
+      "NE-5",
+      "Tahoua"
+     ],
+     [
+      "NE-3",
+      "Dosso"
+     ],
+     [
+      "NE-2",
+      "Diffa"
+     ],
+     [
+      "NE-4",
+      "Maradi"
+     ],
+     [
+      "NE-7",
+      "Zinder"
+     ],
+     [
+      "NE-6",
+      "Tillabéri"
+     ],
+     [
+      "NE-1",
+      "Agadez"
+     ],
+     [
+      "NE-8",
+      "Niamey"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 231,
+   "name": "Myanmar (Burma): KIO",
+   "type": "intrastate",
+   "countries": [
+    "Myanmar"
+   ],
+   "side_a": "Government of Myanmar (Burma)",
+   "side_a_2nd": "",
+   "side_b": "KIO",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 220,
+   "period": "2025",
+   "ucdpStart": "1949-12-31",
+   "src": "https://ucdp.uu.se/conflict/231",
+   "regions": {
+    "MMR": [
+     [
+      "MM-16",
+      "Rakhine"
+     ],
+     [
+      "MM-14",
+      "Chin"
+     ],
+     [
+      "MM-11",
+      "Kachin"
+     ],
+     [
+      "MM-01",
+      "Sagaing"
+     ],
+     [
+      "MM-17",
+      "Shan"
+     ],
+     [
+      "MM-12",
+      "Kayah"
+     ],
+     [
+      "MM-13",
+      "Kayin"
+     ],
+     [
+      "MM-15",
+      "Mon"
+     ],
+     [
+      "MM-05",
+      "Tanintharyi"
+     ],
+     [
+      "MM-07",
+      "Ayeyarwady"
+     ],
+     [
+      "MM-06",
+      "Yangon"
+     ],
+     [
+      "MM-02",
+      "Bago"
+     ],
+     [
+      "MM-03",
+      "Magway"
+     ],
+     [
+      "MM-04",
+      "Mandalay"
+     ]
+    ]
+   }
+  }
+ ]
+}

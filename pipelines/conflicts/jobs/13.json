@@ -1,0 +1,341 @@
+{
+ "job": 13,
+ "conflicts": [
+  {
+   "ucdp": 277,
+   "name": "Venezuela: Government",
+   "type": "interstate",
+   "countries": [
+    "Venezuela"
+   ],
+   "side_a": "Government of United States of America",
+   "side_a_2nd": "",
+   "side_b": "Government of Venezuela",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 81,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": null,
+   "src": "https://ucdp.uu.se/conflict/277",
+   "regions": {
+    "VEN": [
+     [
+      "VE-Y",
+      "Delta Amacuro"
+     ],
+     [
+      "VE-F",
+      "Bolívar"
+     ],
+     [
+      "VE-Z",
+      "Amazonas"
+     ],
+     [
+      "VE-V",
+      "Zulia"
+     ],
+     [
+      "VE-S",
+      "Táchira"
+     ],
+     [
+      "VE-C",
+      "Apure"
+     ],
+     [
+      "VE-L",
+      "Mérida"
+     ],
+     [
+      "VE-T",
+      "Trujillo"
+     ],
+     [
+      "VE-I",
+      "Falcón"
+     ],
+     [
+      "VE-U",
+      "Yaracuy"
+     ],
+     [
+      "VE-G",
+      "Carabobo"
+     ],
+     [
+      "VE-D",
+      "Aragua"
+     ],
+     [
+      "VE-X",
+      "Vargas"
+     ],
+     [
+      "VE-M",
+      "Miranda"
+     ],
+     [
+      "VE-B",
+      "Anzoátegui"
+     ],
+     [
+      "VE-R",
+      "Sucre"
+     ],
+     [
+      "VE-N",
+      "Monagas"
+     ],
+     [
+      "VE-O",
+      "Nueva Esparta"
+     ],
+     [
+      "VE-W",
+      "Dependencias Federales"
+     ],
+     [
+      "VEN-20",
+      "VEN-20"
+     ],
+     [
+      "VE-J",
+      "Guárico"
+     ],
+     [
+      "VE-H",
+      "Cojedes"
+     ],
+     [
+      "VE-A",
+      "Distrito Capital"
+     ],
+     [
+      "VE-E",
+      "Barinas"
+     ],
+     [
+      "VE-K",
+      "Lara"
+     ],
+     [
+      "VE-P",
+      "Portuguesa"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 259,
+   "name": "Iraq: IS",
+   "type": "internationalized",
+   "countries": [
+    "Iraq"
+   ],
+   "side_a": "Government of Iraq",
+   "side_a_2nd": "Government of France, Government of United Kingdom, Government of United States of America",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 77,
+   "period": "2025",
+   "ucdpStart": "1958-07-14",
+   "src": "https://ucdp.uu.se/conflict/259",
+   "regions": {
+    "IRQ": [
+     [
+      "IQ-DA",
+      "Dihok"
+     ],
+     [
+      "IQ-AR",
+      "Arbil"
+     ],
+     [
+      "IQ-BA",
+      "Al-Basrah"
+     ],
+     [
+      "IQ-MU",
+      "Al-Muthannia"
+     ],
+     [
+      "IQ-SU",
+      "As-Sulaymaniyah"
+     ],
+     [
+      "IQ-DI",
+      "Diyala"
+     ],
+     [
+      "IQ-WA",
+      "Wasit"
+     ],
+     [
+      "IQ-MA",
+      "Maysan"
+     ],
+     [
+      "IQ-AN",
+      "Al-Anbar"
+     ],
+     [
+      "IQ-NA",
+      "An-Najaf"
+     ],
+     [
+      "IQ-NI",
+      "Ninawa"
+     ],
+     [
+      "IQ-SD",
+      "Sala ad-Din"
+     ],
+     [
+      "IQ-TS",
+      "At-Ta'mim"
+     ],
+     [
+      "IQ-BG",
+      "Baghdad"
+     ],
+     [
+      "IQ-BB",
+      "Babil"
+     ],
+     [
+      "IQ-QA",
+      "Al-Qādisiyyah"
+     ],
+     [
+      "IQ-DQ",
+      "Dhi-Qar"
+     ],
+     [
+      "IQ-KA",
+      "Karbala'"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 253,
+   "name": "Myanmar (Burma): KNPP",
+   "type": "intrastate",
+   "countries": [
+    "Myanmar"
+   ],
+   "side_a": "Government of Myanmar (Burma)",
+   "side_a_2nd": "",
+   "side_b": "KNPP",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 73,
+   "period": "2025",
+   "ucdpStart": "1957-12-31",
+   "src": "https://ucdp.uu.se/conflict/253",
+   "regions": {
+    "MMR": [
+     [
+      "MM-16",
+      "Rakhine"
+     ],
+     [
+      "MM-14",
+      "Chin"
+     ],
+     [
+      "MM-11",
+      "Kachin"
+     ],
+     [
+      "MM-01",
+      "Sagaing"
+     ],
+     [
+      "MM-17",
+      "Shan"
+     ],
+     [
+      "MM-12",
+      "Kayah"
+     ],
+     [
+      "MM-13",
+      "Kayin"
+     ],
+     [
+      "MM-15",
+      "Mon"
+     ],
+     [
+      "MM-05",
+      "Tanintharyi"
+     ],
+     [
+      "MM-07",
+      "Ayeyarwady"
+     ],
+     [
+      "MM-06",
+      "Yangon"
+     ],
+     [
+      "MM-02",
+      "Bago"
+     ],
+     [
+      "MM-03",
+      "Magway"
+     ],
+     [
+      "MM-04",
+      "Mandalay"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 358,
+   "name": "Togo: JNIM",
+   "type": "intrastate",
+   "countries": [
+    "Togo"
+   ],
+   "side_a": "Government of Togo",
+   "side_a_2nd": "",
+   "side_b": "JNIM",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 69,
+   "period": "2025",
+   "ucdpStart": "1986-09-23",
+   "src": "https://ucdp.uu.se/conflict/358",
+   "regions": {
+    "TGO": [
+     [
+      "TG-S",
+      "Savanes"
+     ],
+     [
+      "TG-K",
+      "Kara"
+     ],
+     [
+      "TG-C",
+      "Centre"
+     ],
+     [
+      "TG-P",
+      "Plateaux"
+     ],
+     [
+      "TG-M",
+      "Maritime"
+     ]
+    ]
+   }
+  }
+ ]
+}

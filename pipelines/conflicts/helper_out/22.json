@@ -1,0 +1,215 @@
+{
+  "job": 22,
+  "conflicts": [
+    {
+      "ucdp": null,
+      "drop": false,
+      "dropReason": null,
+      "name": "Western Sahara",
+      "type": "occupation",
+      "tier": "frozen",
+      "frozenBasis": {
+        "text": "UN Security Council resolution 2797 (2025), adopted 31 October 2025 by 11-0-3, on the Western Sahara situation (MINURSO renewal). It is the latest Council resolution on the dispute: the draft to renew MINURSO failed on 30 October 2026, so no later text was adopted. The MINURSO mandate was set to expire on 31 October 2026, so the mission is not clearly current; the basis is the resolution, not the mission.",
+        "src": "https://digitallibrary.un.org/record/4093660"
+      },
+      "countries": ["Western Sahara"],
+      "centre": [-12.0, 24.5],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "Morocco administers most of Western Sahara, and the Frente POLISARIO contests that control. On 30 October 2026 the Security Council failed to adopt a MINURSO renewal, and the mandate was set to expire on 31 October 2026; the future of the mission is uncertain.",
+      "summarySrc": ["https://press.un.org/en/2026/sc16498.doc.htm"],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "Morocco", "n": "Morocco", "kind": "state", "src": null}]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "Frente POLISARIO", "n": null, "kind": "armed group", "src": null}]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://press.un.org/en/2026/sc16498.doc.htm", "https://digitallibrary.un.org/record/4093660"],
+      "notes": "Kept on the Council resolution basis. The MINURSO page on peacekeeping.un.org returned HTTP 403, and the 1975 start of the dispute had no opened source, so start is null. Party src fields are null because no opened page named the parties. No dated control source was found, so control is none (no regions in the job either). Roles are grey because no UN text names an occupying power."
+    },
+    {
+      "ucdp": null,
+      "drop": false,
+      "dropReason": null,
+      "name": "Transnistria (Moldova)",
+      "type": "occupation",
+      "tier": "frozen",
+      "frozenBasis": {
+        "text": "UN General Assembly resolution 72/282, adopted 22 June 2018 (64-15-83), on the complete and unconditional withdrawal of foreign military forces from the Republic of Moldova. It calls on Russia to withdraw the Operational Group of Russian Forces. No later GA resolution on this item was found in the search, so this is the latest text located. The GA record was seen only as a search-result snippet; the undocs page returned HTTP 403.",
+        "src": "https://press.un.org/en/2018/ga12030.doc.htm"
+      },
+      "countries": ["Moldova"],
+      "centre": [29.4, 47.2],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "Russian forces (the Operational Group of Russian Forces) remain in Transnistria, a region of Moldova that its de facto authorities run outside Chisinau's control. In April 2026 Moldova declared the group's senior officers persona non grata; the 2018 General Assembly resolution calls for their withdrawal.",
+      "summarySrc": ["https://www.eurointegration.com.ua/eng/news/2026/04/17/7235667/", "https://press.un.org/en/2018/ga12030.doc.htm"],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "Moldova", "n": "Moldova", "kind": "state", "src": null}]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "Operational Group of Russian Forces", "n": "Russia", "kind": "state", "src": "https://www.eurointegration.com.ua/eng/news/2026/04/17/7235667/"}]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://press.un.org/en/2018/ga12030.doc.htm", "https://www.eurointegration.com.ua/eng/news/2026/04/17/7235667/"],
+      "notes": "Kept on GA 72/282. The GA pages and undocs returned HTTP 403 or errors, so the resolution is cited from a search snippet, not an opened page. The eurointegration page was also seen only as a snippet. The 1992 start and the de facto authorities' status had no opened source, so start is null. No dated control source was found, so control is none. The Russian forces' status is described as a state party, based on the 2018 resolution's wording; the 'occupying power' wording was not verified, so roles stay grey."
+    },
+    {
+      "ucdp": null,
+      "drop": false,
+      "dropReason": null,
+      "name": "Abkhazia and South Ossetia (Georgia)",
+      "type": "occupation",
+      "tier": "frozen",
+      "frozenBasis": {
+        "text": "UN General Assembly resolution on the status of internally displaced persons and refugees from Abkhazia, Georgia, and the Tskhinvali region/South Ossetia, Georgia (draft A/80/L.73, introduced by Georgia), adopted 4 June 2026 by a recorded vote of 107 in favour, 8 against and 55 abstentions. It calls for the return of IDPs and refugees regardless of ethnicity. It supersedes the 3 June 2025 resolution 79/292, and no later text was found. Resolution symbol not confirmed.",
+        "src": "https://transcripts.un.org/en/ga/80/88.txt"
+      },
+      "countries": ["Georgia"],
+      "centre": [41.0, 42.8],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "Abkhazia and the Tskhinvali region (South Ossetia) have been outside Georgian government control since the early 1990s and the 2008 war. The General Assembly resolution adopted on 4 June 2026 concerns the status and return of internally displaced persons and refugees from these regions; Georgia registered nearly 300,000 IDPs in Georgia, per the debate record.",
+      "summarySrc": ["https://transcripts.un.org/en/ga/80/88.txt", "https://press.un.org/en/2026/ga12763.doc.htm"],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "Georgia", "n": "Georgia", "kind": "state", "src": "https://transcripts.un.org/en/ga/80/88.txt"}]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": []
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://transcripts.un.org/en/ga/80/88.txt", "https://press.un.org/en/2026/ga12763.doc.htm", "https://digitallibrary.un.org/record/4084086"],
+      "notes": "Kept on the 2026 GA text. The transcript is auto-generated, not an official record; it gives the date 4 June 2026 and the vote. The press page ga12763 names the text but returned an error when opened, so it is cited from a search snippet. Side b (de facto authorities and any Russian forces) has no opened source, so it is left empty. The 2025 text (79/292, 3 June 2025, 107-9-49) is the earlier version. Start and control are null: no dated source was opened for the 1992-93 or 2008 start, and no dated control map was found."
+    },
+    {
+      "ucdp": null,
+      "drop": false,
+      "dropReason": null,
+      "name": "Kashmir (India-Pakistan Line of Control)",
+      "type": "interstate",
+      "tier": "frozen",
+      "frozenBasis": {
+        "text": "UN Military Observer Group in India and Pakistan (UNMOGIP), a UN observer mission that monitors the ceasefire along the Line of Control. It was still operating in October 2026: the Secretary-General visited its Islamabad headquarters. India says it has outlived its relevance after the 1972 Simla Agreement; Pakistan says its mandate remains valid. Only the Security Council can end it.",
+        "src": "https://peacekeeping.un.org/en/mission/unmogip"
+      },
+      "countries": ["India", "Pakistan"],
+      "centre": [74.8, 34.1],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "India and Pakistan dispute Jammu and Kashmir, and UNMOGIP continues to observe the ceasefire line. India says the mission is no longer relevant; Pakistan says its mandate is valid. Secretary-General Guterres visited the mission in October 2026.",
+      "summarySrc": ["https://menafn.com/1111773459/Guterres-Visits-UN-Kashmir-Monitors-Hails-Essential-Role", "https://news.webindia123.com/news/Articles/World/20261009/4509063.html", "https://theprint.in/india/its-been-our-consistent-position-that-unmogip-outlived-its-relevance-after-simla-agreement-mea/3067240/"],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "India", "n": "India", "kind": "state", "src": "https://theprint.in/india/its-been-our-consistent-position-that-unmogip-outlived-its-relevance-after-simla-agreement-mea/3067240/"}]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "Pakistan", "n": "Pakistan", "kind": "state", "src": "https://menafn.com/1111773459/Guterres-Visits-UN-Kashmir-Monitors-Hails-Essential-Role"}]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://peacekeeping.un.org/en/mission/unmogip", "https://menafn.com/1111773459/Guterres-Visits-UN-Kashmir-Monitors-Hails-Essential-Role", "https://news.webindia123.com/news/Articles/World/20261009/4509063.html", "https://theprint.in/india/its-been-our-consistent-position-that-unmogip-outlived-its-relevance-after-simla-agreement-mea/3067240/"],
+      "notes": "Kept on the UNMOGIP basis. The peacekeeping.un.org page returned HTTP 403; the mission's status and the 1972 and 1971 details come from search snippets and the Pakistani and Indian reports, not from an opened UN page. The menafn and webindia items are not UN sources. The 1949 start had no opened source, so start is null. No dated control source; control none. Roles grey: no UN text names an aggressor or occupying power. The 2026 mandate status was not confirmed by a UN page."
+    },
+    {
+      "ucdp": null,
+      "drop": true,
+      "dropReason": "No qualifying basis. The 1953 armistice is run by the UN Command, a US-led multinational command, not a UN peacekeeping or observer mission. No current GA or SC resolution on the armistice was found. 2026 coverage (Korea Times) concerns armistice violations, not an unresolved UN-monitored conflict.",
+      "name": "Korean Peninsula (armistice)",
+      "type": "interstate",
+      "tier": "frozen",
+      "frozenBasis": null,
+      "countries": ["North Korea", "South Korea"],
+      "centre": [127.0, 38.0],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "",
+      "summarySrc": [],
+      "sides": [],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://www.koreatimes.co.kr/southkorea/defense/20260930/un-command-says-armistice-agreement-violation-occurred-over-dmz-mine-blast"],
+      "notes": "Dropped. The UN Command (UNCMAC) is described as a separate US-led command, not a UN mission, and no resolution naming a current UN mandate was found."
+    },
+    {
+      "ucdp": null,
+      "drop": true,
+      "dropReason": "No qualifying basis. The peace agreement was initialled after the 8 August 2025 White House meeting and its text published; no source found for occupation of Armenian territory, and no current UN mission or GA/SC resolution on this dispute was found.",
+      "name": "Armenia-Azerbaijan border",
+      "type": "interstate",
+      "tier": "frozen",
+      "frozenBasis": null,
+      "countries": ["Armenia", "Azerbaijan"],
+      "centre": [46.0, 40.0],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "",
+      "summarySrc": [],
+      "sides": [],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://www.dawn.com/news/1929655"],
+      "notes": "Dropped. Only a peace agreement in 2025 and its initialling were found; the 2026 status is unclear from the search, and no occupation or UN text was sourced."
+    }
+  ]
+}

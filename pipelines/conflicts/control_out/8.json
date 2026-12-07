@@ -1,0 +1,72 @@
+{
+ "job": 8,
+ "conflicts": [
+  {
+   "ucdp": 14609,
+   "control": {
+    "method": "admin1",
+    "asOf": "2026-10-07",
+    "rest": null,
+    "restSrc": null,
+    "srcName": "FDD Long War Journal, 7 Oct 2026 (IDF forward-defense posture); UNIFIL positions count via The National, 22 Sep 2026",
+    "src": "https://www.longwarjournal.org/archives/2026/10/idf-shifts-southern-lebanon-forces-toward-forward-defense-posture-as-troops-prepare-for-winter.php",
+    "licence": null,
+    "areas": [
+     {
+      "side": null,
+      "kind": "contested",
+      "sides": [
+       "a",
+       "b"
+      ],
+      "regions": [
+       "LB-JA",
+       "LB-NA"
+      ]
+     }
+    ],
+    "polygonSource": null
+   },
+   "notes": "Israeli forces hold a security zone roughly 10-12 km deep along the border (about 30 positions per UNIFIL, 22 Sep 2026, https://thenationalnews.com/news/mena/2026/09/22/unifil-counts-eight-fortified-bases-among-30-israeli-military-positions-in-south-lebanon). FDD names Tyre District (Majdal Zoun, Mansouri; South Lebanon governorate) and the Beaufort ridge southeast of Nabatieh (An Nabatiyah governorate). Neither source names governorates or says either is wholly held, so both are contested, not held. Side a (Iran/Hezbollah) is the opposing side. Mapping districts to governorates is the helper's inference. No source for the rest of Lebanon; no November 2026 map found."
+  },
+  {
+   "ucdp": 381,
+   "control": {
+    "method": "admin1",
+    "asOf": "2026-05-07",
+    "rest": null,
+    "restSrc": null,
+    "srcName": "ACAPS thematic report, Haiti, 7 May 2026 (citing BINUH 30 Jan 2026, EUAA 13 Apr 2026)",
+    "src": "https://www.acaps.org/fileadmin/Data_Product/Main_media/20260507_ACAPS_Haiti_-_____Key_developments_and_humanitarian_impact_of_the_insecurity_in_the_Artibonite__Centre__and_Ouest_departments____.pdf",
+    "licence": null,
+    "areas": [
+     {
+      "side": null,
+      "kind": "contested",
+      "regions": [
+       "HT-OU"
+      ],
+      "sides": [
+       "a",
+       "b"
+      ]
+     },
+     {
+      "side": null,
+      "kind": "contested",
+      "sides": [
+       "a",
+       "b"
+      ],
+      "regions": [
+       "HT-AR",
+       "HT-CE"
+      ]
+     }
+    ],
+    "polygonSource": null
+   },
+   "notes": "ACAPS says gangs have almost complete control over Port-au-Prince, Ouest department (Viv Ansanm ~90% of the metropolitan area per BINUH), and expanded into Centre and Artibonite in late 2025-2026, where the government lacks territorial control over large parts; self-defence groups resist. Ouest 'held' rests on the capital/metro control, rural Ouest not described. Not sourced: other departments (left unlisted, rest null). ACAPS is not in the preferred source list; BINUH site and SG report (S/2026/574, 14 Jul 2026) returned 403; the EUAA Q14 PDF (1 Apr 2026) opened but was not used for any area. Newer than May 2026 (UN Panel of Experts Sept 2026) not opened. [Orchestrator: HT-OU changed from held to contested: the source covers Port-au-Prince, not the whole department.]"
+  }
+ ]
+}

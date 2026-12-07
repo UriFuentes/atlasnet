@@ -1,0 +1,3011 @@
+{
+ "window": [
+  "2025-11",
+  "2026-10"
+ ],
+ "links": {
+  "acd": "https://ucdp.uu.se/downloads/ucdpprio/ucdp-prio-acd-261-csv.zip",
+  "brd": "https://ucdp.uu.se/downloads/brd/ucdp-brd-conf-261-csv.zip",
+  "cand_ytd": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+  "cand_months": [
+   "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv"
+  ]
+ },
+ "conflicts": {
+  "3": {
+   "ucdp": 3,
+   "name": "XXX615",
+   "type": "intrastate",
+   "countries": [
+    "Algeria"
+   ],
+   "side_a": "XXX615",
+   "side_a_2nd": "",
+   "side_b": "XXX615",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 6,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 6,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/3"
+  },
+  "12": {
+   "ucdp": 12,
+   "name": "XXX771",
+   "type": "intrastate",
+   "countries": [
+    "Bangladesh",
+    "Iraq"
+   ],
+   "side_a": "XXX771",
+   "side_a_2nd": "",
+   "side_b": "XXX771",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 6,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 6,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/12"
+  },
+  "16": {
+   "ucdp": 16,
+   "name": "XXX80",
+   "type": "intrastate",
+   "countries": [
+    "Belize"
+   ],
+   "side_a": "XXX80",
+   "side_a_2nd": "",
+   "side_b": "XXX80",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 1,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 1,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/16"
+  },
+  "17": {
+   "ucdp": 17,
+   "name": "XXX434",
+   "type": "intrastate",
+   "countries": [
+    "Benin"
+   ],
+   "side_a": "XXX434",
+   "side_a_2nd": "",
+   "side_b": "XXX434",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 3,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 3,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/17"
+  },
+  "22": {
+   "ucdp": 22,
+   "name": "XXX140",
+   "type": "intrastate",
+   "countries": [
+    "Brazil"
+   ],
+   "side_a": "XXX140",
+   "side_a_2nd": "",
+   "side_b": "XXX140",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 4,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 4,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/22"
+  },
+  "26": {
+   "ucdp": 26,
+   "name": "XXX516",
+   "type": "intrastate",
+   "countries": [
+    "Burundi"
+   ],
+   "side_a": "Government of Burundi",
+   "side_a_2nd": "",
+   "side_b": "Supporters of CNL",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 18,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 18,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/26"
+  },
+  "28": {
+   "ucdp": 28,
+   "name": "XXX471",
+   "type": "intrastate",
+   "countries": [
+    "Cameroon"
+   ],
+   "side_a": "XXX471",
+   "side_a_2nd": "",
+   "side_b": "XXX471",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 2,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 2,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/28"
+  },
+  "31": {
+   "ucdp": 31,
+   "name": "XXX482",
+   "type": "intrastate",
+   "countries": [
+    "Central African Republic"
+   ],
+   "side_a": "XXX482",
+   "side_a_2nd": "",
+   "side_b": "XXX482",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 86,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 86,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/31"
+  },
+  "32": {
+   "ucdp": 32,
+   "name": "XXX483",
+   "type": "intrastate",
+   "countries": [
+    "Chad"
+   ],
+   "side_a": "Government of Chad",
+   "side_a_2nd": "",
+   "side_b": "Lejna wangada",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 2,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 2,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/32"
+  },
+  "35": {
+   "ucdp": 35,
+   "name": "XXX100",
+   "type": "intrastate",
+   "countries": [
+    "Colombia"
+   ],
+   "side_a": "XXX100",
+   "side_a_2nd": "",
+   "side_b": "XXX100",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 47,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 47,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/35"
+  },
+  "38": {
+   "ucdp": 38,
+   "name": "XXX490",
+   "type": "intrastate",
+   "countries": [
+    "DR Congo"
+   ],
+   "side_a": "XXX490",
+   "side_a_2nd": "",
+   "side_b": "XXX490",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 39,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 39,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/38"
+  },
+  "40": {
+   "ucdp": 40,
+   "name": "XXX437",
+   "type": "intrastate",
+   "countries": [
+    "Côte d'Ivoire"
+   ],
+   "side_a": "XXX437",
+   "side_a_2nd": "",
+   "side_b": "XXX437",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 0,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 0,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/40"
+  },
+  "49": {
+   "ucdp": 49,
+   "name": "XXX130",
+   "type": "intrastate",
+   "countries": [
+    "Ecuador"
+   ],
+   "side_a": "XXX130",
+   "side_a_2nd": "",
+   "side_b": "XXX130",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 0,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 0,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/49"
+  },
+  "55": {
+   "ucdp": 55,
+   "name": "XXX530",
+   "type": "intrastate",
+   "countries": [
+    "Ethiopia"
+   ],
+   "side_a": "XXX530",
+   "side_a_2nd": "",
+   "side_b": "XXX530",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 35,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 35,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/55"
+  },
+  "64": {
+   "ucdp": 64,
+   "name": "XXX452",
+   "type": "intrastate",
+   "countries": [
+    "Ghana"
+   ],
+   "side_a": "XXX452",
+   "side_a_2nd": "",
+   "side_b": "XXX452",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 14,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 14,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/64"
+  },
+  "67": {
+   "ucdp": 67,
+   "name": "XXX438",
+   "type": "intrastate",
+   "countries": [
+    "Guinea"
+   ],
+   "side_a": "XXX438",
+   "side_a_2nd": "",
+   "side_b": "XXX438",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 0,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 0,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/67"
+  },
+  "70": {
+   "ucdp": 70,
+   "name": "XXX41",
+   "type": "intrastate",
+   "countries": [
+    "Haiti"
+   ],
+   "side_a": "XXX41",
+   "side_a_2nd": "",
+   "side_b": "XXX41",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 54,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 54,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/70"
+  },
+  "74": {
+   "ucdp": 74,
+   "name": "XXX750",
+   "type": "intrastate",
+   "countries": [
+    "India"
+   ],
+   "side_a": "XXX750",
+   "side_a_2nd": "",
+   "side_b": "XXX750",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 6,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 6,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/74"
+  },
+  "75": {
+   "ucdp": 75,
+   "name": "XXX850",
+   "type": "intrastate",
+   "countries": [
+    "Indonesia"
+   ],
+   "side_a": "XXX850",
+   "side_a_2nd": "",
+   "side_b": "XXX850",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 1,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 1,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/75"
+  },
+  "76": {
+   "ucdp": 76,
+   "name": "XXX630",
+   "type": "intrastate",
+   "countries": [
+    "Iran",
+    "Iraq"
+   ],
+   "side_a": "XXX630",
+   "side_a_2nd": "",
+   "side_b": "XXX630",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 32,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 32,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/76"
+  },
+  "77": {
+   "ucdp": 77,
+   "name": "XXX645",
+   "type": "intrastate",
+   "countries": [
+    "Iraq"
+   ],
+   "side_a": "XXX645",
+   "side_a_2nd": "",
+   "side_b": "XXX645",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 110,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 110,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/77"
+  },
+  "79": {
+   "ucdp": 79,
+   "name": "XXX666",
+   "type": "intrastate",
+   "countries": [
+    "Syria"
+   ],
+   "side_a": "XXX666",
+   "side_a_2nd": "",
+   "side_b": "XXX666",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 15,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 15,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/79"
+  },
+  "85": {
+   "ucdp": 85,
+   "name": "XXX501",
+   "type": "intrastate",
+   "countries": [
+    "Kenya"
+   ],
+   "side_a": "XXX501",
+   "side_a_2nd": "",
+   "side_b": "XXX501",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 15,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 15,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/85"
+  },
+  "95": {
+   "ucdp": 95,
+   "name": "XXX620",
+   "type": "intrastate",
+   "countries": [
+    "Libya"
+   ],
+   "side_a": "XXX620",
+   "side_a_2nd": "",
+   "side_b": "XXX620",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 14,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 14,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/95"
+  },
+  "107": {
+   "ucdp": 107,
+   "name": "XXX70",
+   "type": "intrastate",
+   "countries": [
+    "Mexico"
+   ],
+   "side_a": "XXX70",
+   "side_a_2nd": "",
+   "side_b": "XXX70",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 55,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 55,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/107"
+  },
+  "112": {
+   "ucdp": 112,
+   "name": "XXX775",
+   "type": "intrastate",
+   "countries": [
+    "Myanmar"
+   ],
+   "side_a": "XXX775",
+   "side_a_2nd": "",
+   "side_b": "XXX775",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 5,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 5,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/112"
+  },
+  "118": {
+   "ucdp": 118,
+   "name": "XXX436",
+   "type": "intrastate",
+   "countries": [
+    "Niger"
+   ],
+   "side_a": "XXX436",
+   "side_a_2nd": "",
+   "side_b": "XXX436",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 57,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 57,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/118"
+  },
+  "119": {
+   "ucdp": 119,
+   "name": "XXX475",
+   "type": "intrastate",
+   "countries": [
+    "Nigeria"
+   ],
+   "side_a": "XXX475",
+   "side_a_2nd": "",
+   "side_b": "XXX475",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 2116,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 2116,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/119"
+  },
+  "122": {
+   "ucdp": 122,
+   "name": "XXX770",
+   "type": "intrastate",
+   "countries": [
+    "Pakistan"
+   ],
+   "side_a": "XXX770",
+   "side_a_2nd": "",
+   "side_b": "XXX770",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 66,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 66,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/122"
+  },
+  "126": {
+   "ucdp": 126,
+   "name": "XXX135",
+   "type": "intrastate",
+   "countries": [
+    "Peru"
+   ],
+   "side_a": "XXX135",
+   "side_a_2nd": "",
+   "side_b": "XXX135",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 2,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 2,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/126"
+  },
+  "127": {
+   "ucdp": 127,
+   "name": "XXX840",
+   "type": "intrastate",
+   "countries": [
+    "Philippines"
+   ],
+   "side_a": "XXX840",
+   "side_a_2nd": "",
+   "side_b": "XXX840",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 8,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 8,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/127"
+  },
+  "132": {
+   "ucdp": 132,
+   "name": "XXX365",
+   "type": "intrastate",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "side_a": "XXX365",
+   "side_a_2nd": "",
+   "side_b": "XXX365",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 7,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 7,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/132"
+  },
+  "141": {
+   "ucdp": 141,
+   "name": "XXX520",
+   "type": "intrastate",
+   "countries": [
+    "Somalia"
+   ],
+   "side_a": "XXX520",
+   "side_a_2nd": "",
+   "side_b": "XXX520",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 7,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 7,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/141"
+  },
+  "142": {
+   "ucdp": 142,
+   "name": "XXX560",
+   "type": "intrastate",
+   "countries": [
+    "South Africa"
+   ],
+   "side_a": "XXX560",
+   "side_a_2nd": "",
+   "side_b": "XXX560",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 19,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 19,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/142"
+  },
+  "150": {
+   "ucdp": 150,
+   "name": "XXX652",
+   "type": "intrastate",
+   "countries": [
+    "Syria"
+   ],
+   "side_a": "XXX652",
+   "side_a_2nd": "",
+   "side_b": "XXX652",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 161,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 161,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/150"
+  },
+  "152": {
+   "ucdp": 152,
+   "name": "XXX702",
+   "type": "intrastate",
+   "countries": [
+    "Tajikistan"
+   ],
+   "side_a": "XXX702",
+   "side_a_2nd": "",
+   "side_b": "XXX702",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 5,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 5,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/152"
+  },
+  "157": {
+   "ucdp": 157,
+   "name": "XXX616",
+   "type": "intrastate",
+   "countries": [
+    "Tunisia"
+   ],
+   "side_a": "XXX616",
+   "side_a_2nd": "",
+   "side_b": "XXX616",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 5,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 5,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/157"
+  },
+  "158": {
+   "ucdp": 158,
+   "name": "XXX640",
+   "type": "intrastate",
+   "countries": [
+    "Turkey"
+   ],
+   "side_a": "XXX640",
+   "side_a_2nd": "",
+   "side_b": "XXX640",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 3,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 3,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/158"
+  },
+  "160": {
+   "ucdp": 160,
+   "name": "XXX500",
+   "type": "intrastate",
+   "countries": [
+    "Uganda"
+   ],
+   "side_a": "XXX500",
+   "side_a_2nd": "",
+   "side_b": "XXX500",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 30,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 30,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/160"
+  },
+  "161": {
+   "ucdp": 161,
+   "name": "XXX369",
+   "type": "intrastate",
+   "countries": [
+    "Ukraine"
+   ],
+   "side_a": "XXX369",
+   "side_a_2nd": "",
+   "side_b": "XXX369",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 2,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 2,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/161"
+  },
+  "164": {
+   "ucdp": 164,
+   "name": "XXX2",
+   "type": "intrastate",
+   "countries": [
+    "Colombia",
+    "Venezuela",
+    "United States"
+   ],
+   "side_a": "XXX2",
+   "side_a_2nd": "",
+   "side_b": "XXX2",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 18,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 18,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/164"
+  },
+  "167": {
+   "ucdp": 167,
+   "name": "XXX101",
+   "type": "intrastate",
+   "countries": [
+    "Venezuela"
+   ],
+   "side_a": "Government of Venezuela",
+   "side_a_2nd": "",
+   "side_b": "ELN",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 1,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 1,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/167"
+  },
+  "169": {
+   "ucdp": 169,
+   "name": "XXX678",
+   "type": "intrastate",
+   "countries": [
+    "Yemen"
+   ],
+   "side_a": "XXX678",
+   "side_a_2nd": "",
+   "side_b": "XXX678",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 15,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 15,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/169"
+  },
+  "197": {
+   "ucdp": 197,
+   "name": "XXX626",
+   "type": "intrastate",
+   "countries": [
+    "South Sudan"
+   ],
+   "side_a": "XXX626",
+   "side_a_2nd": "",
+   "side_b": "XXX626",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 16,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 16,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/197"
+  },
+  "205": {
+   "ucdp": 205,
+   "name": "Iran: Kurdistan",
+   "type": "intrastate",
+   "countries": [
+    "Iraq",
+    "Iran"
+   ],
+   "side_a": "Government of Iran",
+   "side_a_2nd": "",
+   "side_b": "KDPI",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 44,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 44,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/205"
+  },
+  "209": {
+   "ucdp": 209,
+   "name": "Philippines: CPP",
+   "type": "intrastate",
+   "countries": [
+    "Philippines"
+   ],
+   "side_a": "Government of Philippines",
+   "side_a_2nd": "",
+   "side_b": "CPP",
+   "side_b_2nd": "",
+   "ucdpStart": "1946-07-31",
+   "ucdpStart2": "1999-06-06",
+   "deaths": 141,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 141
+   },
+   "trailing": 108,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/209"
+  },
+  "218": {
+   "ucdp": 218,
+   "name": "India, Pakistan: Government of Pakistan",
+   "type": "interstate",
+   "countries": [
+    "India"
+   ],
+   "side_a": "Government of India",
+   "side_a_2nd": "",
+   "side_b": "Government of Pakistan",
+   "side_b_2nd": "",
+   "ucdpStart": "1948-12-31",
+   "ucdpStart2": "2025-05-07",
+   "deaths": 67,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 67
+   },
+   "trailing": 8,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/218"
+  },
+  "221": {
+   "ucdp": 221,
+   "name": "Myanmar (Burma): KNU",
+   "type": "intrastate",
+   "countries": [
+    "Myanmar"
+   ],
+   "side_a": "Government of Myanmar (Burma)",
+   "side_a_2nd": "",
+   "side_b": "KNU",
+   "side_b_2nd": "",
+   "ucdpStart": "1948-12-31",
+   "ucdpStart2": "2021-04-27",
+   "deaths": 156,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 151
+   },
+   "trailing": 156,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/221"
+  },
+  "222": {
+   "ucdp": 222,
+   "name": "Myanmar (Burma): NUG, PSLF",
+   "type": "intrastate",
+   "countries": [
+    "Myanmar"
+   ],
+   "side_a": "Government of Myanmar (Burma)",
+   "side_a_2nd": "",
+   "side_b": "NUG, PSLF",
+   "side_b_2nd": "",
+   "ucdpStart": "1948-02-29",
+   "ucdpStart2": "2021-05-03",
+   "deaths": 1353,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 1353
+   },
+   "trailing": 1113,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/222"
+  },
+  "223": {
+   "ucdp": 223,
+   "name": "Myanmar (Burma): ULA",
+   "type": "intrastate",
+   "countries": [
+    "Myanmar"
+   ],
+   "side_a": "Government of Myanmar (Burma)",
+   "side_a_2nd": "",
+   "side_b": "ULA",
+   "side_b_2nd": "",
+   "ucdpStart": "1948-01-31",
+   "ucdpStart2": "2022-08-25",
+   "deaths": 329,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 286
+   },
+   "trailing": 329,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/223"
+  },
+  "227": {
+   "ucdp": 227,
+   "name": "India: CPI-Maoist",
+   "type": "intrastate",
+   "countries": [
+    "India"
+   ],
+   "side_a": "Government of India",
+   "side_a_2nd": "",
+   "side_b": "CPI-Maoist",
+   "side_b_2nd": "",
+   "ucdpStart": "1948-05-01",
+   "ucdpStart2": "1996-04-03",
+   "deaths": 417,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 417
+   },
+   "trailing": 136,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/227"
+  },
+  "230": {
+   "ucdp": 230,
+   "name": "Yemen (North Yemen): Forces of the Presidential Leadership Council",
+   "type": "internationalized",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia",
+    "Iraq"
+   ],
+   "side_a": "Government of Yemen (North Yemen)",
+   "side_a_2nd": "",
+   "side_b": "Forces of the Presidential Leadership Council",
+   "side_b_2nd": "Government of Bahrain, Government of Saudi Arabia, Government of United Arab Emirates",
+   "ucdpStart": "1948-03-15",
+   "ucdpStart2": "2008-07-16",
+   "deaths": 6632,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 444
+   },
+   "trailing": 6632,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/230"
+  },
+  "231": {
+   "ucdp": 231,
+   "name": "Myanmar (Burma): KIO",
+   "type": "intrastate",
+   "countries": [
+    "Myanmar"
+   ],
+   "side_a": "Government of Myanmar (Burma)",
+   "side_a_2nd": "",
+   "side_b": "KIO",
+   "side_b_2nd": "",
+   "ucdpStart": "1949-12-31",
+   "ucdpStart2": "2021-04-10",
+   "deaths": 220,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 220
+   },
+   "trailing": 67,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/231"
+  },
+  "234": {
+   "ucdp": 234,
+   "name": "Israel: Hamas, Palestinian Mujahideen Movement, PIJ, PRC",
+   "type": "intrastate",
+   "countries": [
+    "Israel",
+    "Lebanon"
+   ],
+   "side_a": "Government of Israel",
+   "side_a_2nd": "",
+   "side_b": "Hamas, Palestinian Mujahideen Movement, PIJ, PRC",
+   "side_b_2nd": "",
+   "ucdpStart": "1948-05-15",
+   "ucdpStart2": "2021-05-10",
+   "deaths": 14434,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 14434
+   },
+   "trailing": 1480,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/234"
+  },
+  "251": {
+   "ucdp": 251,
+   "name": "India: Nagaland",
+   "type": "intrastate",
+   "countries": [
+    "India"
+   ],
+   "side_a": "Government of India",
+   "side_a_2nd": "",
+   "side_b": "NSCN-K",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 9,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 9,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/251"
+  },
+  "253": {
+   "ucdp": 253,
+   "name": "Myanmar (Burma): KNPP",
+   "type": "intrastate",
+   "countries": [
+    "Myanmar"
+   ],
+   "side_a": "Government of Myanmar (Burma)",
+   "side_a_2nd": "",
+   "side_b": "KNPP",
+   "side_b_2nd": "",
+   "ucdpStart": "1957-12-31",
+   "ucdpStart2": "2021-11-04",
+   "deaths": 73,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 73
+   },
+   "trailing": 18,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/253"
+  },
+  "259": {
+   "ucdp": 259,
+   "name": "Iraq: IS",
+   "type": "internationalized",
+   "countries": [
+    "Iraq"
+   ],
+   "side_a": "Government of Iraq",
+   "side_a_2nd": "Government of France, Government of United Kingdom, Government of United States of America",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": "1958-07-14",
+   "ucdpStart2": "2004-01-18",
+   "deaths": 77,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 77
+   },
+   "trailing": 55,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/259"
+  },
+  "265": {
+   "ucdp": 265,
+   "name": "DR Congo (Zaire): Katanga",
+   "type": "intrastate",
+   "countries": [
+    "DR Congo"
+   ],
+   "side_a": "Government of DR Congo (Zaire)",
+   "side_a_2nd": "",
+   "side_b": "Kata Katanga",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 27,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 27,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/265"
+  },
+  "267": {
+   "ucdp": 267,
+   "name": "Ethiopia: Government",
+   "type": "intrastate",
+   "countries": [
+    "Ethiopia",
+    "Eritrea",
+    "Sudan"
+   ],
+   "side_a": "Government of Ethiopia",
+   "side_a_2nd": "",
+   "side_b": "TPLF",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 1078,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 1078,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/267"
+  },
+  "277": {
+   "ucdp": 277,
+   "name": "Venezuela: Government",
+   "type": "interstate",
+   "countries": [
+    "Venezuela"
+   ],
+   "side_a": "Government of United States of America",
+   "side_a_2nd": "",
+   "side_b": "Government of Venezuela",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 81,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 81,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/277"
+  },
+  "283": {
+   "ucdp": 283,
+   "name": "DR Congo (Zaire): AFC, CRP",
+   "type": "internationalized",
+   "countries": [
+    "DR Congo",
+    "Burundi"
+   ],
+   "side_a": "Government of DR Congo (Zaire)",
+   "side_a_2nd": " Government of Burundi, Government of Indonesia, Government of Kenya, Government of Malawi, Government of Nepal, Government of South Africa, Government of Tanzania",
+   "side_b": "AFC, CRP",
+   "side_b_2nd": " Government of Rwanda",
+   "ucdpStart": "1964-01-03",
+   "ucdpStart2": "2016-08-08",
+   "deaths": 4428,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 4428
+   },
+   "trailing": 1398,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/283"
+  },
+  "288": {
+   "ucdp": 288,
+   "name": "Chad: Government",
+   "type": "intrastate",
+   "countries": [
+    "Chad",
+    "Niger"
+   ],
+   "side_a": "Government of Chad",
+   "side_a_2nd": "",
+   "side_b": "MPRD",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 8,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 8,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/288"
+  },
+  "289": {
+   "ucdp": 289,
+   "name": "Colombia: ELN, EMBF, FARC-EMC",
+   "type": "intrastate",
+   "countries": [
+    "Colombia"
+   ],
+   "side_a": "Government of Colombia",
+   "side_a_2nd": "",
+   "side_b": "ELN, EMBF, FARC-EMC",
+   "side_b_2nd": "",
+   "ucdpStart": "1964-12-31",
+   "ucdpStart2": "1964-12-31",
+   "deaths": 298,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 298
+   },
+   "trailing": 256,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/289"
+  },
+  "291": {
+   "ucdp": 291,
+   "name": "Indonesia: OPM",
+   "type": "intrastate",
+   "countries": [
+    "Indonesia"
+   ],
+   "side_a": "Government of Indonesia",
+   "side_a_2nd": "",
+   "side_b": "OPM",
+   "side_b_2nd": "",
+   "ucdpStart": "1965-07-28",
+   "ucdpStart2": "2018-12-02",
+   "deaths": 104,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 104
+   },
+   "trailing": 88,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/291"
+  },
+  "294": {
+   "ucdp": 294,
+   "name": "Cambodia (Kampuchea), Thailand: Government of Thailand",
+   "type": "interstate",
+   "countries": [
+    "Thailand",
+    "Cambodia"
+   ],
+   "side_a": "Government of Cambodia (Kampuchea)",
+   "side_a_2nd": "",
+   "side_b": "Government of Thailand",
+   "side_b_2nd": "",
+   "ucdpStart": "1975-12-15",
+   "ucdpStart2": "2025-07-26",
+   "deaths": 252,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 252
+   },
+   "trailing": 101,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/294"
+  },
+  "297": {
+   "ucdp": 297,
+   "name": "Nigeria: JAS",
+   "type": "internationalized",
+   "countries": [
+    "Nigeria",
+    "Chad",
+    "Niger"
+   ],
+   "side_a": "Government of Nigeria",
+   "side_a_2nd": "Government of Chad, Government of Niger",
+   "side_b": "JAS",
+   "side_b_2nd": "",
+   "ucdpStart": "1966-01-15",
+   "ucdpStart2": "2011-03-01",
+   "deaths": 295,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 195
+   },
+   "trailing": 295,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/297"
+  },
+  "299": {
+   "ucdp": 299,
+   "name": "Syria: Military Council for the Liberation of Syria",
+   "type": "intrastate",
+   "countries": [
+    "Syria"
+   ],
+   "side_a": "Government of Syria",
+   "side_a_2nd": "",
+   "side_b": "Military Council for the Liberation of Syria",
+   "side_b_2nd": "",
+   "ucdpStart": "1966-02-23",
+   "ucdpStart2": "2011-08-02",
+   "deaths": 500,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 500
+   },
+   "trailing": 0,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/299"
+  },
+  "302": {
+   "ucdp": 302,
+   "name": "Israel, Syria: Government of Syria",
+   "type": "interstate",
+   "countries": [
+    "Syria"
+   ],
+   "side_a": "Government of Israel",
+   "side_a_2nd": "",
+   "side_b": "Government of Syria",
+   "side_b_2nd": "",
+   "ucdpStart": "1967-06-05",
+   "ucdpStart2": "2025-07-16",
+   "deaths": 35,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 35
+   },
+   "trailing": 3,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/302"
+  },
+  "303": {
+   "ucdp": 303,
+   "name": "Nigeria: IPOB",
+   "type": "intrastate",
+   "countries": [
+    "Nigeria"
+   ],
+   "side_a": "Government of Nigeria",
+   "side_a_2nd": "",
+   "side_b": "IPOB",
+   "side_b_2nd": "",
+   "ucdpStart": "1967-07-06",
+   "ucdpStart2": "2021-04-24",
+   "deaths": 48,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 48
+   },
+   "trailing": 28,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/303"
+  },
+  "309": {
+   "ucdp": 309,
+   "name": "Sudan: RSF, SFA, SPLM/A-North",
+   "type": "intrastate",
+   "countries": [
+    "Sudan",
+    "Ethiopia",
+    "Chad"
+   ],
+   "side_a": "Government of Sudan",
+   "side_a_2nd": "",
+   "side_b": "RSF, SFA, SPLM/A-North",
+   "side_b_2nd": "",
+   "ucdpStart": "1971-07-22",
+   "ucdpStart2": "2020-06-01",
+   "deaths": 12269,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 12269
+   },
+   "trailing": 5043,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/309"
+  },
+  "322": {
+   "ucdp": 322,
+   "name": "Bangladesh: Chittagong Hill Tracts",
+   "type": "intrastate",
+   "countries": [
+    "Bangladesh"
+   ],
+   "side_a": "Government of Bangladesh",
+   "side_a_2nd": "",
+   "side_b": "PCJSS",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 2,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 2,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/322"
+  },
+  "324": {
+   "ucdp": 324,
+   "name": "Iran - Iraq",
+   "type": "interstate",
+   "countries": [
+    "Iraq"
+   ],
+   "side_a": "Government of Iran",
+   "side_a_2nd": "",
+   "side_b": "Government of Iraq",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 7,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 7,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/324"
+  },
+  "325": {
+   "ucdp": 325,
+   "name": "Pakistan: BRAS",
+   "type": "intrastate",
+   "countries": [
+    "Pakistan"
+   ],
+   "side_a": "Government of Pakistan",
+   "side_a_2nd": "",
+   "side_b": "BRAS",
+   "side_b_2nd": "",
+   "ucdpStart": "1973-05-18",
+   "ucdpStart2": "2019-05-11",
+   "deaths": 1634,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 526
+   },
+   "trailing": 1634,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/325"
+  },
+  "331": {
+   "ucdp": 331,
+   "name": "Morocco: Sahrawi Arab Democratic Republic (Western Sahara)",
+   "type": "intrastate",
+   "countries": [
+    "Morocco"
+   ],
+   "side_a": "Government of Morocco",
+   "side_a_2nd": "",
+   "side_b": "POLISARIO",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 3,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 3,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/331"
+  },
+  "332": {
+   "ucdp": 332,
+   "name": "Mozambique: Naparama",
+   "type": "intrastate",
+   "countries": [
+    "Mozambique"
+   ],
+   "side_a": "Government of Mozambique",
+   "side_a_2nd": "",
+   "side_b": "Naparama",
+   "side_b_2nd": "",
+   "ucdpStart": "1977-12-31",
+   "ucdpStart2": "2025-04-16",
+   "deaths": 51,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 51
+   },
+   "trailing": 0,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/332"
+  },
+  "333": {
+   "ucdp": 333,
+   "name": "Afghanistan: NRF",
+   "type": "intrastate",
+   "countries": [
+    "Afghanistan",
+    "Tajikistan"
+   ],
+   "side_a": "Government of Afghanistan",
+   "side_a_2nd": "",
+   "side_b": "NRF",
+   "side_b_2nd": "",
+   "ucdpStart": "1975-07-02",
+   "ucdpStart2": "1978-04-27",
+   "deaths": 115,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 25
+   },
+   "trailing": 115,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/333"
+  },
+  "337": {
+   "ucdp": 337,
+   "name": "Somalia: Al-Shabaab",
+   "type": "internationalized",
+   "countries": [
+    "Somalia"
+   ],
+   "side_a": "Government of Somalia",
+   "side_a_2nd": "Government of Djibouti, Government of Egypt, Government of Ethiopia, Government of Ghana, Government of Kenya, Government of Nigeria, Government of Sierra Leone, Government of Uganda, Government of United States of America, Government of Zambia",
+   "side_b": "Al-Shabaab",
+   "side_b_2nd": "",
+   "ucdpStart": "1982-01-18",
+   "ucdpStart2": "2006-10-24",
+   "deaths": 3409,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 2989
+   },
+   "trailing": 3409,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/337"
+  },
+  "338": {
+   "ucdp": 338,
+   "name": "Iran: Jaish al-Adl",
+   "type": "intrastate",
+   "countries": [
+    "Iran"
+   ],
+   "side_a": "Government of Iran",
+   "side_a_2nd": "",
+   "side_b": "Jaish al-Adl",
+   "side_b_2nd": "",
+   "ucdpStart": "1972-08-13",
+   "ucdpStart2": "2023-12-15",
+   "deaths": 120,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 52
+   },
+   "trailing": 120,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/338"
+  },
+  "347": {
+   "ucdp": 347,
+   "name": "India: Manipur",
+   "type": "intrastate",
+   "countries": [
+    "India"
+   ],
+   "side_a": "Government of India",
+   "side_a_2nd": "",
+   "side_b": "UKNA",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 10,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 10,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/347"
+  },
+  "353": {
+   "ucdp": 353,
+   "name": "Cameroon: JAS",
+   "type": "internationalized",
+   "countries": [
+    "Cameroon"
+   ],
+   "side_a": "Government of Cameroon",
+   "side_a_2nd": "Government of Chad",
+   "side_b": "JAS",
+   "side_b_2nd": "",
+   "ucdpStart": "1960-01-31",
+   "ucdpStart2": "2022-08-04",
+   "deaths": 49,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 45
+   },
+   "trailing": 49,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/353"
+  },
+  "354": {
+   "ucdp": 354,
+   "name": "Turkey: PKK",
+   "type": "intrastate",
+   "countries": [
+    "Turkey"
+   ],
+   "side_a": "Government of Turkey",
+   "side_a_2nd": "",
+   "side_b": "PKK",
+   "side_b_2nd": "",
+   "ucdpStart": "1983-05-01",
+   "ucdpStart2": "2015-07-30",
+   "deaths": 55,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 55
+   },
+   "trailing": 0,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/354"
+  },
+  "358": {
+   "ucdp": 358,
+   "name": "Togo: JNIM",
+   "type": "intrastate",
+   "countries": [
+    "Togo"
+   ],
+   "side_a": "Government of Togo",
+   "side_a_2nd": "",
+   "side_b": "JNIM",
+   "side_b_2nd": "",
+   "ucdpStart": "1986-09-23",
+   "ucdpStart2": "2022-07-10",
+   "deaths": 69,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 69
+   },
+   "trailing": 1,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/358"
+  },
+  "360": {
+   "ucdp": 360,
+   "name": "Burkina Faso: JNIM",
+   "type": "internationalized",
+   "countries": [
+    "Burkina Faso",
+    "Ghana"
+   ],
+   "side_a": "Government of Burkina Faso",
+   "side_a_2nd": "Government of Niger",
+   "side_b": "JNIM",
+   "side_b_2nd": "",
+   "ucdpStart": "1987-10-15",
+   "ucdpStart2": "2018-05-22",
+   "deaths": 2939,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 2939
+   },
+   "trailing": 2125,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/360"
+  },
+  "364": {
+   "ucdp": 364,
+   "name": "India: Kashmir insurgents",
+   "type": "intrastate",
+   "countries": [
+    "India"
+   ],
+   "side_a": "Government of India",
+   "side_a_2nd": "",
+   "side_b": "Kashmir insurgents",
+   "side_b_2nd": "",
+   "ucdpStart": "1984-02-06",
+   "ucdpStart2": "1990-02-12",
+   "deaths": 93,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 93
+   },
+   "trailing": 37,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/364"
+  },
+  "369": {
+   "ucdp": 369,
+   "name": "Papua New Guinea: Bougainville",
+   "type": "intrastate",
+   "countries": [
+    "Papua New Guinea"
+   ],
+   "side_a": "Government of Papua New Guinea",
+   "side_a_2nd": "",
+   "side_b": "BRA",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 1,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 1,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/369"
+  },
+  "374": {
+   "ucdp": 374,
+   "name": "Rwanda: FDLR-FOCA",
+   "type": "intrastate",
+   "countries": [
+    "Rwanda"
+   ],
+   "side_a": "Government of Rwanda",
+   "side_a_2nd": "",
+   "side_b": "FDLR-FOCA",
+   "side_b_2nd": "",
+   "ucdpStart": "1990-10-01",
+   "ucdpStart2": "2022-08-04",
+   "deaths": 60,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 60
+   },
+   "trailing": 0,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/374"
+  },
+  "379": {
+   "ucdp": 379,
+   "name": "Djibouti: Government",
+   "type": "intrastate",
+   "countries": [
+    "Djibouti"
+   ],
+   "side_a": "Government of Djibouti",
+   "side_a_2nd": "",
+   "side_b": "FRUD-C-MK",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 14,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 14,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/379"
+  },
+  "381": {
+   "ucdp": 381,
+   "name": "Haiti: Viv Ansanm",
+   "type": "internationalized",
+   "countries": [
+    "Haiti"
+   ],
+   "side_a": "Government of Haiti",
+   "side_a_2nd": "Government of Bahamas, Government of Belize, Government of El Salvador, Government of Guatemala, Government of Jamaica, Government of Kenya",
+   "side_b": "Viv Ansanm",
+   "side_b_2nd": "",
+   "ucdpStart": "1989-04-03",
+   "ucdpStart2": "2024-03-06",
+   "deaths": 1211,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 1211
+   },
+   "trailing": 195,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/381"
+  },
+  "386": {
+   "ucdp": 386,
+   "name": "Algeria: Government",
+   "type": "intrastate",
+   "countries": [
+    "Algeria"
+   ],
+   "side_a": "Government of Algeria",
+   "side_a_2nd": "",
+   "side_b": "AQIM",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 10,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 10,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/386"
+  },
+  "387": {
+   "ucdp": 387,
+   "name": "Angola: FLEC-FAC-TN",
+   "type": "intrastate",
+   "countries": [
+    "Angola"
+   ],
+   "side_a": "Government of Angola",
+   "side_a_2nd": "",
+   "side_b": "FLEC-FAC-TN",
+   "side_b_2nd": "",
+   "ucdpStart": "1989-08-04",
+   "ucdpStart2": "2024-12-31",
+   "deaths": 25,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 25
+   },
+   "trailing": 0,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/387"
+  },
+  "399": {
+   "ucdp": 399,
+   "name": "Russia (Soviet Union): Government",
+   "type": "intrastate",
+   "countries": [
+    "Russia"
+   ],
+   "side_a": "Government of Russia (Soviet Union)",
+   "side_a_2nd": "",
+   "side_b": "Black Spark",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 29,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 29,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/399"
+  },
+  "402": {
+   "ucdp": 402,
+   "name": "Yemen (North Yemen): STC",
+   "type": "intrastate",
+   "countries": [
+    "Yemen"
+   ],
+   "side_a": "Government of Yemen (North Yemen)",
+   "side_a_2nd": "",
+   "side_b": "STC",
+   "side_b_2nd": "",
+   "ucdpStart": "1994-02-21",
+   "ucdpStart2": "2025-12-27",
+   "deaths": 25,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 25
+   },
+   "trailing": 24,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/402"
+  },
+  "404": {
+   "ucdp": 404,
+   "name": "Pakistan: HGB, IMP, TTP",
+   "type": "intrastate",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ],
+   "side_a": "Government of Pakistan",
+   "side_a_2nd": "",
+   "side_b": "HGB, IMP, TTP",
+   "side_b_2nd": "",
+   "ucdpStart": "1990-02-11",
+   "ucdpStart2": "2007-07-15",
+   "deaths": 2834,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 2511
+   },
+   "trailing": 2834,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/404"
+  },
+  "413": {
+   "ucdp": 413,
+   "name": "Ethiopia: OLA",
+   "type": "internationalized",
+   "countries": [
+    "Ethiopia"
+   ],
+   "side_a": "Government of Ethiopia",
+   "side_a_2nd": "Government of Kenya",
+   "side_b": "OLA",
+   "side_b_2nd": "",
+   "ucdpStart": "1974-08-31",
+   "ucdpStart2": "2019-10-06",
+   "deaths": 477,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 477
+   },
+   "trailing": 374,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/413"
+  },
+  "416": {
+   "ucdp": 416,
+   "name": "Central African Republic: CMSPR, CPC, CPC-F",
+   "type": "internationalized",
+   "countries": [
+    "Central African Republic"
+   ],
+   "side_a": "Government of Central African Republic",
+   "side_a_2nd": "Government of Bangladesh, Government of Bhutan, Government of Burkina Faso, Government of Burundi, Government of Cambodia (Kampuchea), Government of Cameroon, Government of China, Government of Congo, Government of Djibouti, Government of Egypt, Government of France, Government of Gambia, Government of Ghana, Government of Indonesia, Government of Ivory Coast, Government of Jordan, Government of Mali, Government of Mauritania, Government of Mongolia, Government of Morocco, Government of Nepal, Government of Niger, Government of Pakistan, Government of Peru, Government of Portugal, Government of Romania, Government of Russia (Soviet Union), Government of Rwanda, Government of Senegal, Government of Serbia (Yugoslavia), Government of Spain, Government of Sri Lanka, Government of Tanzania, Government of Togo, Government of Tunisia, Government of Turkey, Government of Vietnam (North Vietnam), Government of Zambia",
+   "side_b": "CMSPR, CPC, CPC-F",
+   "side_b_2nd": "",
+   "ucdpStart": "2001-05-27",
+   "ucdpStart2": "2017-11-26",
+   "deaths": 197,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 197
+   },
+   "trailing": 84,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/416"
+  },
+  "423": {
+   "ucdp": 423,
+   "name": "Thailand: Patani insurgents",
+   "type": "intrastate",
+   "countries": [
+    "Thailand"
+   ],
+   "side_a": "Government of Thailand",
+   "side_a_2nd": "",
+   "side_b": "Patani insurgents",
+   "side_b_2nd": "",
+   "ucdpStart": "1965-12-31",
+   "ucdpStart2": "2003-10-27",
+   "deaths": 48,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 36
+   },
+   "trailing": 48,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/423"
+  },
+  "426": {
+   "ucdp": 426,
+   "name": "Israel: Hezbollah",
+   "type": "intrastate",
+   "countries": [
+    "Lebanon",
+    "Israel"
+   ],
+   "side_a": "Government of Israel",
+   "side_a_2nd": "",
+   "side_b": "Hezbollah",
+   "side_b_2nd": "",
+   "ucdpStart": "1986-09-30",
+   "ucdpStart2": "2023-10-18",
+   "deaths": 4651,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 337
+   },
+   "trailing": 4651,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/426"
+  },
+  "430": {
+   "ucdp": 430,
+   "name": "Niger: JNIM",
+   "type": "intrastate",
+   "countries": [
+    "Niger"
+   ],
+   "side_a": "Government of Niger",
+   "side_a_2nd": "",
+   "side_b": "JNIM",
+   "side_b_2nd": "",
+   "ucdpStart": "1991-10-25",
+   "ucdpStart2": "2021-12-09",
+   "deaths": 237,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 167
+   },
+   "trailing": 237,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/430"
+  },
+  "10383": {
+   "ucdp": 10383,
+   "name": "Bangladesh - Myanmar (Burma)",
+   "type": "interstate",
+   "countries": [
+    "Bangladesh"
+   ],
+   "side_a": "Government of Bangladesh",
+   "side_a_2nd": "",
+   "side_b": "Government of Myanmar (Burma)",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 4,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 4,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/10383"
+  },
+  "10771": {
+   "ucdp": 10771,
+   "name": "DR Congo (Zaire) - Rwanda",
+   "type": "interstate",
+   "countries": [
+    "DR Congo"
+   ],
+   "side_a": "Government of DR Congo (Zaire)",
+   "side_a_2nd": "",
+   "side_b": "Government of Rwanda",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 12,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 12,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/10771"
+  },
+  "11345": {
+   "ucdp": 11345,
+   "name": "South Sudan: SPLM/A - IO",
+   "type": "intrastate",
+   "countries": [
+    "South Sudan"
+   ],
+   "side_a": "Government of South Sudan",
+   "side_a_2nd": "",
+   "side_b": "SPLM/A - IO",
+   "side_b_2nd": "",
+   "ucdpStart": "2011-08-20",
+   "ucdpStart2": "2025-04-19",
+   "deaths": 282,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 282
+   },
+   "trailing": 166,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/11345"
+  },
+  "11347": {
+   "ucdp": 11347,
+   "name": "Mali: JNIM",
+   "type": "internationalized",
+   "countries": [
+    "Mali"
+   ],
+   "side_a": "Government of Mali",
+   "side_a_2nd": "Government of Russia (Soviet Union)",
+   "side_b": "JNIM",
+   "side_b_2nd": "",
+   "ucdpStart": "2009-06-10",
+   "ucdpStart2": "2012-01-24",
+   "deaths": 1122,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 1086
+   },
+   "trailing": 1122,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/11347"
+  },
+  "11639": {
+   "ucdp": 11639,
+   "name": "Afghanistan, Pakistan: Government of Pakistan",
+   "type": "interstate",
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ],
+   "side_a": "Government of Afghanistan",
+   "side_a_2nd": "",
+   "side_b": "Government of Pakistan",
+   "side_b_2nd": "",
+   "ucdpStart": "2005-01-03",
+   "ucdpStart2": "2024-08-12",
+   "deaths": 738,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 178
+   },
+   "trailing": 738,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/11639"
+  },
+  "13243": {
+   "ucdp": 13243,
+   "name": "Russia (Soviet Union), Ukraine: Government of Ukraine",
+   "type": "interstate",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "side_a": "Government of Russia (Soviet Union)",
+   "side_a_2nd": "Government of North Korea",
+   "side_b": "Government of Ukraine",
+   "side_b_2nd": "",
+   "ucdpStart": "2014-03-18",
+   "ucdpStart2": "2022-02-24",
+   "deaths": 94741,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 94741
+   },
+   "trailing": 91231,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/13243"
+  },
+  "13588": {
+   "ucdp": 13588,
+   "name": "Russia: Islamic State",
+   "type": "intrastate",
+   "countries": [
+    "Russia"
+   ],
+   "side_a": "Government of Russia (Soviet Union)",
+   "side_a_2nd": "",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 5,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 5,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/13588"
+  },
+  "13604": {
+   "ucdp": 13604,
+   "name": "Syria: IS",
+   "type": "internationalized",
+   "countries": [
+    "Syria"
+   ],
+   "side_a": "Government of Syria",
+   "side_a_2nd": "Government of United States of America",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": "2013-03-26",
+   "ucdpStart2": "2013-07-25",
+   "deaths": 50,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 29
+   },
+   "trailing": 50,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/13604"
+  },
+  "13637": {
+   "ucdp": 13637,
+   "name": "Afghanistan: IS",
+   "type": "intrastate",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ],
+   "side_a": "Government of Afghanistan",
+   "side_a_2nd": "",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": "2015-02-09",
+   "ucdpStart2": "2015-03-03",
+   "deaths": 56,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 56
+   },
+   "trailing": 35,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/13637"
+  },
+  "13638": {
+   "ucdp": 13638,
+   "name": "Cameroon: IS",
+   "type": "internationalized",
+   "countries": [
+    "Cameroon"
+   ],
+   "side_a": "Government of Cameroon",
+   "side_a_2nd": "Government of Nigeria",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": "2015-03-19",
+   "ucdpStart2": "2025-06-08",
+   "deaths": 62,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 62
+   },
+   "trailing": 44,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/13638"
+  },
+  "13639": {
+   "ucdp": 13639,
+   "name": "Niger: IS",
+   "type": "internationalized",
+   "countries": [
+    "Niger"
+   ],
+   "side_a": "Government of Niger",
+   "side_a_2nd": "Government of Burkina Faso, Government of Mali, Government of Nigeria",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": "2015-03-26",
+   "ucdpStart2": "2015-03-30",
+   "deaths": 535,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 535
+   },
+   "trailing": 441,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/13639"
+  },
+  "13640": {
+   "ucdp": 13640,
+   "name": "Chad: Islamic State",
+   "type": "intrastate",
+   "countries": [
+    "Chad"
+   ],
+   "side_a": "Government of Chad",
+   "side_a_2nd": "",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 6,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 6,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/13640"
+  },
+  "13641": {
+   "ucdp": 13641,
+   "name": "Nigeria: IS",
+   "type": "internationalized",
+   "countries": [
+    "Nigeria"
+   ],
+   "side_a": "Government of Nigeria",
+   "side_a_2nd": "Government of Cameroon, Government of Niger, Government of United States of America",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": "2015-03-15",
+   "ucdpStart2": "2015-03-22",
+   "deaths": 2216,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 1662
+   },
+   "trailing": 2216,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/13641"
+  },
+  "13646": {
+   "ucdp": 13646,
+   "name": "Kenya: Al-Shabaab",
+   "type": "intrastate",
+   "countries": [
+    "Kenya",
+    "Somalia"
+   ],
+   "side_a": "Government of Kenya",
+   "side_a_2nd": "",
+   "side_b": "Al-Shabaab",
+   "side_b_2nd": "",
+   "ucdpStart": "2015-03-13",
+   "ucdpStart2": "2015-07-13",
+   "deaths": 44,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 44
+   },
+   "trailing": 21,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/13646"
+  },
+  "13653": {
+   "ucdp": 13653,
+   "name": "India: UNLFW",
+   "type": "intrastate",
+   "countries": [
+    "India"
+   ],
+   "side_a": "Government of India",
+   "side_a_2nd": "",
+   "side_b": "UNLFW",
+   "side_b_2nd": "",
+   "ucdpStart": "2015-04-19",
+   "ucdpStart2": "2025-07-14",
+   "deaths": 27,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 27
+   },
+   "trailing": 0,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/13653"
+  },
+  "13809": {
+   "ucdp": 13809,
+   "name": "Syria: SDF",
+   "type": "internationalized",
+   "countries": [
+    "Syria"
+   ],
+   "side_a": "Government of Syria",
+   "side_a_2nd": "Government of Turkey",
+   "side_b": "SDF",
+   "side_b_2nd": "",
+   "ucdpStart": "2015-12-06",
+   "ucdpStart2": "2023-11-06",
+   "deaths": 171,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 171
+   },
+   "trailing": 81,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/13809"
+  },
+  "13840": {
+   "ucdp": 13840,
+   "name": "Burkina Faso: IS",
+   "type": "internationalized",
+   "countries": [
+    "Burkina Faso"
+   ],
+   "side_a": "Government of Burkina Faso",
+   "side_a_2nd": "Government of Mali, Government of Niger",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": "2017-10-23",
+   "ucdpStart2": "2019-08-19",
+   "deaths": 92,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 92
+   },
+   "trailing": 34,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/13840"
+  },
+  "13874": {
+   "ucdp": 13874,
+   "name": "Burundi - DR Congo",
+   "type": "interstate",
+   "countries": [
+    "DR Congo"
+   ],
+   "side_a": "Government of Burundi",
+   "side_a_2nd": "",
+   "side_b": "Government of DR Congo (Zaire)",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 0,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 0,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/13874"
+  },
+  "13902": {
+   "ucdp": 13902,
+   "name": "Turkey: Islamic State",
+   "type": "intrastate",
+   "countries": [
+    "Turkey"
+   ],
+   "side_a": "Government of Turkey",
+   "side_a_2nd": "",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 11,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 11,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/13902"
+  },
+  "13936": {
+   "ucdp": 13936,
+   "name": "Pakistan: IS",
+   "type": "intrastate",
+   "countries": [
+    "Pakistan"
+   ],
+   "side_a": "Government of Pakistan",
+   "side_a_2nd": "",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": "2016-02-12",
+   "ucdpStart2": "2025-07-02",
+   "deaths": 54,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 54
+   },
+   "trailing": 36,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/13936"
+  },
+  "14113": {
+   "ucdp": 14113,
+   "name": "Mali: IS",
+   "type": "internationalized",
+   "countries": [
+    "Mali"
+   ],
+   "side_a": "Government of Mali",
+   "side_a_2nd": "Government of Burkina Faso, Government of Niger, Government of Russia (Soviet Union)",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": "2017-02-04",
+   "ucdpStart2": "2017-07-09",
+   "deaths": 189,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 189
+   },
+   "trailing": 114,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/14113"
+  },
+  "14129": {
+   "ucdp": 14129,
+   "name": "Cameroon: Ambazonia insurgents",
+   "type": "intrastate",
+   "countries": [
+    "Cameroon"
+   ],
+   "side_a": "Government of Cameroon",
+   "side_a_2nd": "",
+   "side_b": "Ambazonia insurgents",
+   "side_b_2nd": "",
+   "ucdpStart": "2017-09-16",
+   "ucdpStart2": "2017-12-08",
+   "deaths": 170,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 133
+   },
+   "trailing": 170,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/14129"
+  },
+  "14197": {
+   "ucdp": 14197,
+   "name": "Somalia: IS",
+   "type": "internationalized",
+   "countries": [
+    "Somalia"
+   ],
+   "side_a": "Government of Somalia",
+   "side_a_2nd": "Government of United States of America",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": "2018-02-08",
+   "ucdpStart2": "2025-02-01",
+   "deaths": 106,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 106
+   },
+   "trailing": 28,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/14197"
+  },
+  "14268": {
+   "ucdp": 14268,
+   "name": "Iran: Islamic State",
+   "type": "intrastate",
+   "countries": [
+    "Iran"
+   ],
+   "side_a": "Government of Iran",
+   "side_a_2nd": "",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 1,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 1,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/14268"
+  },
+  "14275": {
+   "ucdp": 14275,
+   "name": "Philippines: Islamic State",
+   "type": "intrastate",
+   "countries": [
+    "Philippines"
+   ],
+   "side_a": "Government of Philippines",
+   "side_a_2nd": "",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 48,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 48,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/14275"
+  },
+  "14308": {
+   "ucdp": 14308,
+   "name": "Israel: Islamic State",
+   "type": "intrastate",
+   "countries": [
+    "Turkey",
+    "Serbia"
+   ],
+   "side_a": "Government of Israel",
+   "side_a_2nd": "",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 2,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 2,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/14308"
+  },
+  "14609": {
+   "ucdp": 14609,
+   "name": "Iran, Israel: Government of Israel",
+   "type": "interstate",
+   "countries": [
+    "Lebanon"
+   ],
+   "side_a": "Government of Iran",
+   "side_a_2nd": "",
+   "side_b": "Government of Israel",
+   "side_b_2nd": "Government of United States of America",
+   "ucdpStart": "2017-03-19",
+   "ucdpStart2": "2018-04-29",
+   "deaths": 1222,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 1222
+   },
+   "trailing": 5,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/14609"
+  },
+  "14692": {
+   "ucdp": 14692,
+   "name": "DR Congo (Zaire): IS",
+   "type": "internationalized",
+   "countries": [
+    "DR Congo"
+   ],
+   "side_a": "Government of DR Congo (Zaire)",
+   "side_a_2nd": "Government of Indonesia, Government of Kenya, Government of Nepal, Government of South Africa, Government of Tanzania, Government of Uganda",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": "2017-11-22",
+   "ucdpStart2": "2017-12-08",
+   "deaths": 117,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 36
+   },
+   "trailing": 117,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/14692"
+  },
+  "14845": {
+   "ucdp": 14845,
+   "name": "Mozambique: IS",
+   "type": "internationalized",
+   "countries": [
+    "Mozambique"
+   ],
+   "side_a": "Government of Mozambique",
+   "side_a_2nd": "Government of Rwanda, Government of Tanzania",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "ucdpStart": "2019-06-04",
+   "ucdpStart2": "2019-08-07",
+   "deaths": 245,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 245
+   },
+   "trailing": 229,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/14845"
+  },
+  "15256": {
+   "ucdp": 15256,
+   "name": "Benin: JNIM",
+   "type": "intrastate",
+   "countries": [
+    "Benin",
+    "Burkina Faso"
+   ],
+   "side_a": "Government of Benin",
+   "side_a_2nd": "",
+   "side_b": "JNIM",
+   "side_b_2nd": "",
+   "ucdpStart": "2020-02-09",
+   "ucdpStart2": "2022-10-12",
+   "deaths": 149,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 149
+   },
+   "trailing": 35,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/15256"
+  },
+  "15303": {
+   "ucdp": 15303,
+   "name": "Ethiopia: Gumuz",
+   "type": "intrastate",
+   "countries": [
+    "Ethiopia"
+   ],
+   "side_a": "Government of Ethiopia",
+   "side_a_2nd": "",
+   "side_b": "GPDM",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 0,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 0,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/15303"
+  },
+  "16038": {
+   "ucdp": 16038,
+   "name": "Mali: FLA",
+   "type": "internationalized",
+   "countries": [
+    "Mali"
+   ],
+   "side_a": "Government of Mali",
+   "side_a_2nd": "Government of Russia (Soviet Union)",
+   "side_b": "FLA",
+   "side_b_2nd": "",
+   "ucdpStart": "2023-08-04",
+   "ucdpStart2": "2023-09-12",
+   "deaths": 209,
+   "period": "Nov 2025–Oct 2026",
+   "annual": {
+    "year": "2025",
+    "deaths": 82
+   },
+   "trailing": 209,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/16038"
+  },
+  "16055": {
+   "ucdp": 16055,
+   "name": "Ethiopia: Agew",
+   "type": "intrastate",
+   "countries": [
+    "Ethiopia"
+   ],
+   "side_a": "Government of Ethiopia",
+   "side_a_2nd": "",
+   "side_b": "ALF",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 5,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 5,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/16055"
+  },
+  "16069": {
+   "ucdp": 16069,
+   "name": "Ethiopia: Fano",
+   "type": "intrastate",
+   "countries": [
+    "Ethiopia"
+   ],
+   "side_a": "Government of Ethiopia",
+   "side_a_2nd": "",
+   "side_b": "Fano",
+   "side_b_2nd": "",
+   "ucdpStart": "2023-05-25",
+   "ucdpStart2": "2023-06-27",
+   "deaths": 3835,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 3835
+   },
+   "trailing": 2594,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/16069"
+  },
+  "16099": {
+   "ucdp": 16099,
+   "name": "United Kingdom, United States of America, Yemen (North Yemen): Government of Yemen (North Yemen)",
+   "type": "interstate",
+   "countries": [
+    "Yemen"
+   ],
+   "side_a": "Government of United Kingdom, Government of United States of America",
+   "side_a_2nd": "Government of Australia, Government of Bahrain, Government of Canada, Government of Netherlands, Government of New Zealand, Government of Norway, Government of Singapore, Government of Sri Lanka",
+   "side_b": "Government of Yemen (North Yemen)",
+   "side_b_2nd": "",
+   "ucdpStart": "2023-12-31",
+   "ucdpStart2": "2024-02-03",
+   "deaths": 781,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 781
+   },
+   "trailing": 4,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/16099"
+  },
+  "16470": {
+   "ucdp": 16470,
+   "name": "Israel, Yemen (North Yemen): Government of Yemen (North Yemen)",
+   "type": "interstate",
+   "countries": [
+    "Israel",
+    "Yemen"
+   ],
+   "side_a": "Government of Israel",
+   "side_a_2nd": "",
+   "side_b": "Government of Yemen (North Yemen)",
+   "side_b_2nd": "",
+   "ucdpStart": "2024-12-26",
+   "ucdpStart2": "2025-05-22",
+   "deaths": 164,
+   "period": "2025",
+   "annual": {
+    "year": "2025",
+    "deaths": 164
+   },
+   "trailing": 0,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/16470"
+  },
+  "16732": {
+   "ucdp": 16732,
+   "name": "Syria: Suweida",
+   "type": "intrastate",
+   "countries": [
+    "Syria"
+   ],
+   "side_a": "Government of Syria",
+   "side_a_2nd": "",
+   "side_b": "National Guard",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 23,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 23,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/16732"
+  },
+  "16905": {
+   "ucdp": 16905,
+   "name": "Iran - Israel, United States of America",
+   "type": "interstate",
+   "countries": [
+    "Iran",
+    "United Arab Emirates",
+    "Israel",
+    "Kuwait",
+    "Iraq",
+    "Lebanon",
+    "Bahrain",
+    "Saudi Arabia",
+    "Jordan",
+    "Oman",
+    "Sri Lanka",
+    "Syria"
+   ],
+   "side_a": "Government of Iran",
+   "side_a_2nd": "",
+   "side_b": "Government of Israel, Government of United States of America",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 3859,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 3859,
+   "tier": "war",
+   "src": "https://ucdp.uu.se/conflict/16905"
+  },
+  "16951": {
+   "ucdp": 16951,
+   "name": "Ethiopia: Benishangul-Gumuz",
+   "type": "intrastate",
+   "countries": [
+    "Ethiopia"
+   ],
+   "side_a": "Government of Ethiopia",
+   "side_a_2nd": "",
+   "side_b": "BDF",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 41,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 41,
+   "tier": "minor",
+   "src": "https://ucdp.uu.se/conflict/16951"
+  },
+  "16975": {
+   "ucdp": 16975,
+   "name": "Pakistan: Sindh",
+   "type": "intrastate",
+   "countries": [
+    "Pakistan"
+   ],
+   "side_a": "Government of Pakistan",
+   "side_a_2nd": "",
+   "side_b": "SRA",
+   "side_b_2nd": "",
+   "ucdpStart": null,
+   "ucdpStart2": null,
+   "deaths": 0,
+   "period": "Nov 2025–Oct 2026",
+   "annual": null,
+   "trailing": 0,
+   "tier": null,
+   "src": "https://ucdp.uu.se/conflict/16975"
+  }
+ }
+}

@@ -1,0 +1,210 @@
+{
+  "job": 19,
+  "conflicts": [
+    {
+      "ucdp": 402,
+      "drop": false,
+      "dropReason": null,
+      "name": "Yemen: STC offensive and government counter-offensive (2025-2026)",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Yemen"],
+      "centre": [45.03, 12.79],
+      "start": {
+        "date": "2025-12-02",
+        "label": "UAE-backed STC launches a rapid offensive across southern Yemen",
+        "src": "https://www.rusi.org/explore-our-research/publications/commentary/southern-yemens-power-shift-houthis-and-uae-saudi-rivalry?lang=en"
+      },
+      "roots": null,
+      "phase": {
+        "date": "2026-01-09",
+        "label": "Saudi-backed government forces retake Hadramawt, Al Mahrah and Mukalla; STC announces its dissolution (contested by STC supporters)",
+        "src": "https://www.aljazeera.com/amp/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next"
+      },
+      "summary": "The UAE-backed Southern Transitional Council seized most of Hadramawt and Al Mahrah and parts of Aden in December 2025. Saudi-backed government forces retook the east and south in early January 2026, and the STC announced its dissolution on 9 January 2026, although its supporters continue to protest and organise in Aden and Hadramawt.",
+      "summarySrc": [
+        "https://www.aljazeera.com/amp/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next",
+        "https://www.pbs.org/newshour/world/escalation-in-yemen-threatens-to-reignite-civil-war-and-heighten-gulf-region-tensions",
+        "https://sanaacenter.org/the-yemen-review/april-june-2026/28062"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Government of Yemen (Presidential Leadership Council, Saudi-backed forces)", "n": "Yemen", "kind": "state", "src": "https://www.aljazeera.com/amp/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Southern Transitional Council", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/amp/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next"}
+          ]
+        }
+      ],
+      "backers": [],
+      "support": [
+        {
+          "n": "United Arab Emirates",
+          "side": "b",
+          "kind": "military and financial support",
+          "alleged": true,
+          "src": "https://www.pbs.org/newshour/world/escalation-in-yemen-threatens-to-reignite-civil-war-and-heighten-gulf-region-tensions"
+        },
+        {
+          "n": "Saudi Arabia",
+          "side": "a",
+          "kind": "military support to the government",
+          "alleged": false,
+          "src": "https://www.aljazeera.com/amp/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next"
+        }
+      ],
+      "casualties": [],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://www.rusi.org/explore-our-research/publications/commentary/southern-yemens-power-shift-houthis-and-uae-saudi-rivalry?lang=en",
+        "https://www.pbs.org/newshour/world/escalation-in-yemen-threatens-to-reignite-civil-war-and-heighten-gulf-region-tensions",
+        "https://www.aljazeera.com/amp/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next",
+        "https://sanaacenter.org/the-yemen-review/april-june-2026/28062"
+      ],
+      "notes": "Civil war: roles are grey1/grey2 per the job instruction. The UN seat is held by the internationally recognised Yemeni government (PLC); I did not source this with a UN page, so it is unverified here. Start date is from the RUSI commentary (2 December 2025); the AP/PBS piece says only 'early-to-mid December'. Control: no dated admin1 control map was found. Reporting from 12 January 2026 says the PLC/government controls most of the south and east and Houthis hold the northwest, but no province list is sourced, and 'rest' would wrongly cover Houthi-held provinces, so method is none. Sana'a Center's April-June 2026 review gives no territorial map. Casualties: no sourced civilian or military death figures for this conflict in the sources read (the 24 deaths in Taiz are flood deaths, not conflict). Backers: no dated troop or strike sourcing; the UAE's counter-terrorism units in southern Yemen were withdrawn in January 2026 per Al Jazeera but their dates and role were not sourced. Displacement skipped per instructions. The Saudi-backed coalition's attack on Mukalla is reported without a date or attacker detail, so it is not recorded as a strike."
+    },
+    {
+      "ucdp": null,
+      "drop": false,
+      "dropReason": null,
+      "name": "Cyprus: Turkish military presence in the north",
+      "type": "occupation",
+      "tier": "frozen",
+      "frozenBasis": {
+        "text": "UN Peacekeeping Force in Cyprus (UNFICYP) is a current UN peacekeeping mission. The Security Council extended its mandate until 31 January 2027, condemned violations of the military status quo along the ceasefire lines and called for de-escalation in and around the buffer zone.",
+        "src": "https://cyprus-mail.com/2026/01/31/un-security-council-renews-unficyps-mandate"
+      },
+      "countries": ["Cyprus"],
+      "centre": [33.4, 35.2],
+      "start": {
+        "date": "1974-07-20",
+        "label": "Turkey launches a military operation on the north coast of Cyprus; about 36% of the island comes under Turkish control",
+        "src": "https://www.euronews.com/2025/07/20/cyprus-marks-51-years-since-turkish-invasion-that-led-to-island-nations-partition"
+      },
+      "roots": null,
+      "phase": null,
+      "summary": "Turkish forces have occupied the north of Cyprus since the 1974 military operation, and the island has remained divided along a UN-monitored buffer zone. UNFICYP's mandate was renewed to 31 January 2027 in January 2026, and the UN has renewed efforts to restart peace talks.",
+      "summarySrc": [
+        "https://cyprus-mail.com/2026/01/31/un-security-council-renews-unficyps-mandate",
+        "https://www.euronews.com/2025/07/20/cyprus-marks-51-years-since-turkish-invasion-that-led-to-island-nations-partition"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Republic of Cyprus (government)", "n": "Cyprus", "kind": "state", "src": "https://www.euronews.com/2025/07/20/cyprus-marks-51-years-since-turkish-invasion-that-led-to-island-nations-partition"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Turkish armed forces in northern Cyprus", "n": "Turkey", "kind": "state", "src": "https://www.euronews.com/2025/07/20/cyprus-marks-51-years-since-turkish-invasion-that-led-to-island-nations-partition"}
+          ]
+        }
+      ],
+      "backers": [
+        {"n": "Turkey", "side": "b", "kind": "troops", "from": "1974-07-20", "to": null, "src": "https://www.euronews.com/2025/07/20/cyprus-marks-51-years-since-turkish-invasion-that-led-to-island-nations-partition"}
+      ],
+      "support": [],
+      "casualties": [],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://cyprus-mail.com/2026/01/31/un-security-council-renews-unficyps-mandate",
+        "https://www.euronews.com/2025/07/20/cyprus-marks-51-years-since-turkish-invasion-that-led-to-island-nations-partition",
+        "https://unficyp.unmissions.org/en/node/73113"
+      ],
+      "notes": "Occupation seed. Frozen basis is UNFICYP (current UN mission, mandate to 31 January 2027, Resolution 2815 per the Greek MFA; the Cyprus Mail page does not give the number). The UN press release and the UNFICYP background page returned errors or 403, so the 1974 date rests on Euronews (20 July 1974, about 36%). Colour: no UNGA or UNSC resolution I could read names Turkey as occupying power (Resolutions 541 (1983) and 550 (1984) text not fully read), so grey1/grey2. Control: no dated admin1 control source found; the occupied area cuts through the Nicosia and Famagusta districts, and splitting provinces is not allowed, so method is none. Turkey's troop presence is sourced only to the 1974 start; current troop numbers not sourced. Civilian deaths, displacement and sides' party names beyond the state actors not sourced in this pass; the 1974 displacement figures are not included here."
+    },
+    {
+      "ucdp": null,
+      "drop": true,
+      "dropReason": "Western Sahara: MINURSO's mandate was not renewed (Security Council drafts failed on 30-31 October 2026) and the mission began liquidation on 1 November 2026, so it is no longer a current UN mission monitoring a ceasefire. No RULAC classification was found.",
+      "name": "Western Sahara",
+      "type": "occupation",
+      "tier": "frozen",
+      "frozenBasis": null,
+      "countries": ["Western Sahara"],
+      "centre": [-13.2, 24.5],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": null,
+      "summarySrc": [],
+      "sides": [],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://press.un.org/en/2026/sc16498.doc.htm",
+        "https://newsonair.gov.in/un-peacekeeping-mission-in-western-sahara-ends-after-35-years-says-un-chief-antonio-guterres/",
+        "https://www.aljazeera.com/amp/news/2026/10/31/rival-us-and-russian-resolutions-on-western-sahara-fail-at-un"
+      ],
+      "notes": "Dropped seed. Research stopped at the MINURSO check. Re-check if a successor UN observer mission is created, or a RULAC classification is found on warwatch.ch (the old rulac.org pages now redirect there)."
+    },
+    {
+      "ucdp": null,
+      "drop": true,
+      "dropReason": "Transnistria: no current UN peacekeeping or observer mission monitors the ceasefire (OSCE mission closed, 5+2 talks not active in 2026 sources). The RULAC classification (military occupation of Moldova by Russia) appears in search results only: rulac.org now redirects to warwatch.ch and the classification page could not be opened, so it cannot be cited as read.",
+      "name": "Transnistria (Moldova)",
+      "type": "occupation",
+      "tier": "frozen",
+      "frozenBasis": null,
+      "countries": ["Moldova"],
+      "centre": [29.5, 47.2],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": null,
+      "summarySrc": [],
+      "sides": [],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://www.rulac.org/browse/conflicts/military-occupation-of-moldova-by-russia",
+        "https://www.rulac.org/browse/countries/moldova"
+      ],
+      "notes": "Dropped seed. Re-check: open the RULAC Moldova entry on warwatch.ch and, if it is a classified occupation, reinstate with frozenBasis. Recent sources (April 2026 persona non grata decision on the Russian command; December 2026 joint defence declaration) describe Russian troops in Transnistria, but no UN mission. Troop numbers in 2026 reporting conflict and were not used."
+    }
+  ]
+}

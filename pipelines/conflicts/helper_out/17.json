@@ -1,0 +1,175 @@
+{
+  "job": 17,
+  "conflicts": [
+    {
+      "ucdp": 205,
+      "drop": false,
+      "dropReason": null,
+      "name": "Iran: Kurdistan",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Iraq", "Iran"],
+      "centre": [46.0, 36.5],
+      "start": {"date": "2026-06", "label": "clashes between PJAK and the IRGC erupt in the highlands of western Iran", "src": "https://arhiva.e-laboratorij.carnet.hr/en.wikipedia.org/wiki/Western_Iran_clashes_(2026%e2%80%93present).html"},
+      "roots": null,
+      "phase": null,
+      "summary": "Iranian Kurdish opposition groups have clashed with Iran's Islamic Revolutionary Guard Corps in western Iran since mid-2026, including an ambush near Piranshahr in which KDPI fighters were reported killed. Drone strikes on KDPI positions in Iraq's Kurdistan Region (Erbil province) have been reported. Casualty figures are disputed and unverified.",
+      "summarySrc": ["https://www.foxnews.com/world/six-kurdish-fighters-killed-irgc-ambush-clashes-spread-across-western-iran", "https://www.aljazeera.com/news/2026/9/7/the-domestic-armed-threat-facing-iran", "https://rudaw.net/english/categories/iran/1080434"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Iran (IRGC)", "n": "Iran", "kind": "state", "src": "https://www.foxnews.com/world/six-kurdish-fighters-killed-irgc-ambush-clashes-spread-across-western-iran"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Kurdistan Democratic Party of Iran (KDPI)", "n": null, "kind": "armed group", "src": "https://rudaw.net/english/categories/iran/1080434"},
+           {"name": "Party for a Free Life in Kurdistan (PJAK), armed wing YRK", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/news/2026/9/7/the-domestic-armed-threat-facing-iran"}
+         ]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://www.foxnews.com/world/six-kurdish-fighters-killed-irgc-ambush-clashes-spread-across-western-iran",
+        "https://www.foxnews.com/world/wave-attacks-irans-irgc-raises-questions-about-renewed-kurdish-insurgency",
+        "https://www.aljazeera.com/news/2026/9/7/the-domestic-armed-threat-facing-iran",
+        "https://rudaw.net/english/categories/iran/1080434",
+        "https://euronews.com/2026/09/23/pezeshkian-tells-un-iran-will-not-be-bullied-but-will-negotiate"
+      ],
+      "notes": "Role grey1/grey2, not blue/red: rule 2 needs a UN source for the government's seat, and the only UN item found is Iran's 2026 General Assembly statement (Euronews), which does not establish the seat itself; the government is not a UN-named aggressor, so no rule 1 colour applies. Start date (June 2026) comes from a Wikipedia mirror; no wire article dating the outbreak was opened. Killed figures (five or six KDPI fighters, Piranshahr ambush, July 2026) are disputed by Rudaw and Fars and not included as casualty rows, since only official or UN sources qualify. Strikes on KDPI sites in Erbil are reported without attribution, so no backer row is added. No IDMC or UNHCR figure was retrieved in this run. Control: no dated control map was found; method none. The Wikipedia-style article and Fox pieces are secondary; sources of 2026 Kurdish sources (Rudaw) are party-adjacent."
+    },
+    {
+      "ucdp": 13646,
+      "drop": false,
+      "dropReason": null,
+      "name": "Kenya: Al-Shabaab",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Kenya", "Somalia"],
+      "centre": [40.5, 2.0],
+      "start": {"date": "2015-03-13", "label": "UCDP start date for the Kenya-Al-Shabaab conflict (no wire article confirmed in this run)", "src": "https://ucdp.uu.se/conflict/13646"},
+      "roots": null,
+      "phase": {"date": "2026-07-17", "label": "coordinated Al-Shabaab attacks on Fino and Arabia in Mandera County, Kenya", "src": "https://www.kenyans.co.ke/news/125576-heavily-armed-suspected-al-shabaab-militants-launch-coordinated-attacks-mandera"},
+      "summary": "Al-Shabaab has launched cross-border attacks in northeastern Kenya, including coordinated raids in Mandera County in July 2026 and an ambush that killed five Kenyan security personnel in late July. Somali government and allied forces are fighting Al-Shabaab for control of towns in southern and central Somalia, and Al-Shabaab attacks in Mogadishu rose in early August 2026.",
+      "summarySrc": ["https://www.aljazeera.com/news/2026/7/29/al-shabab-kills-five-kenyan-security-personnel-in-ambush", "https://www.kenyans.co.ke/news/125576-heavily-armed-suspected-al-shabaab-militants-launch-coordinated-attacks-mandera", "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Kenya Defence Forces", "n": "Kenya", "kind": "state", "src": "https://www.garoweonline.com/en/news/somalia/separate-al-shabaab-attacks-leave-kdf-soldiers-dead-in-kenya"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Al-Shabaab", "n": null, "kind": "armed group", "src": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {
+        "method": "admin1",
+        "asOf": "2026-03-31",
+        "rest": null,
+        "restSrc": null,
+        "srcName": "EUAA Somalia security situation (citing PolGeoNow territorial control maps, 31 March 2026)",
+        "src": "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence",
+        "licence": null,
+        "areas": [
+          {"side": "b", "kind": "held", "regions": ["SO-JD"]},
+          {"side": null, "kind": "contested", "sides": ["a", "b"], "regions": ["SO-JH", "SO-SH", "SO-BK", "SO-HI", "SO-SD"]}
+        ],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://www.aljazeera.com/news/2026/7/29/al-shabab-kills-five-kenyan-security-personnel-in-ambush",
+        "https://www.kenyans.co.ke/news/125576-heavily-armed-suspected-al-shabaab-militants-launch-coordinated-attacks-mandera",
+        "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia",
+        "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence",
+        "https://www.garoweonline.com/en/news/somalia/separate-al-shabaab-attacks-leave-kdf-soldiers-dead-in-kenya",
+        "https://ucdp.uu.se/conflict/13646"
+      ],
+      "notes": "Roles grey1/grey2: no UN seat citation for Kenya was retrieved, and this is not an interstate war with a UN-named aggressor. Start: only the UCDP date was taken; no wire article dating the outbreak was opened. Control: only Somalia is mapped (admin1 from EUAA's text summary of PolGeoNow maps as of 31 March 2026; the map graphic itself was not opened); Kenya's admin1 regions have no control data (gap). Banaadir (SO-BN) and the other unlisted Somali regions are left out and rest is null because the text summary does not give a full split. Areas are the regions described in the summary: Middle Juba held; Lower Juba, Lower Shabelle, Bakool, Hiiraan and Middle Shabelle mixed. Casualties: the figures found are security-force deaths reported by media and are not in the civilian/UN categories, so no rows added. No IDMC or UNHCR figure was retrieved in this run."
+    },
+    {
+      "ucdp": 16951,
+      "drop": false,
+      "dropReason": null,
+      "name": "Ethiopia: Benishangul-Gumuz",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Ethiopia"],
+      "centre": [35.0, 10.5],
+      "start": {"date": "2019-04", "label": "Metekel conflict begins with Gumuz-settler tensions in the Gumuz areas (armed conflict in Metekel zone)", "src": "https://en.wikipedia-on-ipfs.org/wiki/Metekel_conflict"},
+      "roots": null,
+      "phase": {"date": "2026-02-17", "label": "clash in Gocher, Metekel, between state security forces and the OLF-OLA, with fatalities", "src": "https://allafrica.com/stories/202611090550.html"},
+      "summary": "Armed groups in Ethiopia's Benishangul-Gumuz Region, mostly in Metekel and Assosa zones, have clashed with government security forces since 2019, with renewed violence in 2026. In November 2026 residents reported an armed attack in Assosa zone that killed more than 65 people; the figure is unverified and the perpetrators are not confirmed in the reports reviewed.",
+      "summarySrc": ["https://allafrica.com/stories/202611090550.html", "https://allafrica.com/stories/202608120409.html", "https://www.ecoi.net/en/file/local/2087734/PRF+Conflict+Trends+Analysis_Benishangul+Gumuz+.pdf"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Ethiopia (regional and federal security forces)", "n": "Ethiopia", "kind": "state", "src": "https://www.thereporterethiopia.com/5841/"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Oromo Liberation Army (OLA, government name OLF-Shane)", "n": null, "kind": "armed group", "src": "https://www.ecoi.net/en/file/local/2087734/PRF+Conflict+Trends+Analysis_Benishangul+Gumuz+.pdf"},
+           {"name": "Benishangul People's Liberation Army (BPLA)", "n": null, "kind": "armed group", "src": "https://www.ecoi.net/en/file/local/2087734/PRF+Conflict+Trends+Analysis_Benishangul+Gumuz+.pdf"}
+         ]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://allafrica.com/stories/202611090550.html",
+        "https://allafrica.com/stories/202608120409.html",
+        "https://www.ecoi.net/en/file/local/2087734/PRF+Conflict+Trends+Analysis_Benishangul+Gumuz+.pdf",
+        "https://en.wikipedia-on-ipfs.org/wiki/Metekel_conflict",
+        "https://epo.acleddata.com/metekel-conflict/"
+      ],
+      "notes": "Side name: the job lists side_b as 'BDF', and no source for that acronym was found in this run, so side b is described by the groups the sources name (OLA and BPLA). Those attributions are reported allegations (the OLA denies involvement), so the group names are provisional. Roles grey1/grey2: no UN seat citation was retrieved for Ethiopia. Start date: the Metekel conflict is dated to 2019 by a Wikipedia mirror and the PRF analysis; not verified against a wire article. Casualties: the 65+ killed figure (Assosa, November 2026) is attributed to residents, not an official or UN source, so it is not added as a row. No OHCHR or UN mission figure was retrieved. Displacement from IDMC not retrieved in this run. Control: no dated control source found; method none."
+    },
+    {
+      "ucdp": 302,
+      "drop": false,
+      "dropReason": null,
+      "name": "Israel, Syria: Government of Syria",
+      "type": "interstate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Syria"],
+      "centre": [35.8, 33.0],
+      "start": {"date": "1967-06-05", "label": "start of the Israel-Syria conflict (UCDP date, 1967 war)", "src": "https://ucdp.uu.se/conflict/302"},
+      "roots": null,
+      "phase": {"date": "2024-12-08", "label": "after the fall of the Assad government, Israeli forces move into the UNDOF buffer zone and beyond", "src": "https://english.aawsat.com/arab-world/5279543-israel-imposes-undeclared-buffer-zone-southern-syria"},
+      "summary": "Israeli forces have remained in and beyond the UN buffer zone on the Golan Heights and in southern Syria since the fall of the Assad government in December 2024, and have carried out ground incursions, mainly in Quneitra and Daraa in 2026. Israel has said it will keep forces in the buffer zone for security reasons; Syria demands full withdrawal and says it remains committed to the 1974 Disengagement Agreement. UNDOF's mandate was renewed through 31 December 2026.",
+      "summarySrc": ["https://www.aa.com.tr/en/middle-east/un-security-council-extends-golan-heights-peacekeeping-mandate-for-6-months/3784332", "https://www.euaa.europa.eu/syria-security-situation/2142-territorial-control-and-main-armed-actors", "https://www.jns.org/un-peacekeeping-force-along-israel-syria-border-renewed-for-six-months/"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Israel Defense Forces", "n": "Israel", "kind": "state", "src": "https://english.aawsat.com/arab-world/5279543-israel-imposes-undeclared-buffer-zone-southern-syria"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Syrian Armed Forces (Government of Syria)", "n": "Syria", "kind": "state", "src": "https://www.euaa.europa.eu/syria-security-situation/2142-territorial-control-and-main-armed-actors"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {
+        "method": "admin1",
+        "asOf": "2026-02-16",
+        "rest": "b",
+        "restSrc": "https://www.euaa.europa.eu/syria-security-situation/2142-territorial-control-and-main-armed-actors",
+        "srcName": "EUAA Syria security situation citing ISW/CTP terrain-control maps (16 February 2026)",
+        "src": "https://www.euaa.europa.eu/syria-security-situation/2142-territorial-control-and-main-armed-actors",
+        "licence": null,
+        "areas": [
+          {"side": null, "kind": "contested", "sides": ["a", "b"], "regions": ["SY-QU", "SY-DR"]},
+          {"side": "a", "kind": "held", "regions": ["SYR-1"]}
+        ],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://www.aa.com.tr/en/middle-east/un-security-council-extends-golan-heights-peacekeeping-mandate-for-6-months/3784332",
+        "https://www.jns.org/un-peacekeeping-force-along-israel-syria-border-renewed-for-six-months/",
+        "https://www.euaa.europa.eu/syria-security-situation/2142-territorial-control-and-main-armed-actors",
+        "https://english.aawsat.com/arab-world/5279543-israel-imposes-undeclared-buffer-zone-southern-syria",
+        "https://www.aljazeera.com/news/2026/2/26/israel-carries-out-military-incursion-into-syrias-quneitra-in-the-golan",
+        "https://ucdp.uu.se/conflict/302"
+      ],
+      "notes": "Roles grey1/grey2: the UN General Assembly and Security Council have called for Israel's withdrawal from the Golan (Security Council resolution 497, 1981, declared Israel's annexation void), but no resolution in this run names Israel as an occupying power in the 2026 buffer-zone incursions; rule 1 and 2 are not applied. Control: the EUAA summary of ISW/CTP maps (16 February 2026) reports no change in Israeli-held territory during the period, and gives no admin1 split; the SYR-1 (UNDOF) entry and the contested Quneitra and Daraa entries are a reading of the buffer-zone reporting (Israeli forces past the Bravo line, nine bases from Hermon to Daraa/Quneitra per ACLED June 2026), not a map cell-by-cell check; the map graphic itself was not opened. Suwayda (SY-SU) and other Syrian provinces are left to rest (side b). Casualty rows: none sourced from UN or official bodies in this run; the ACLED counts (84 incursions, May 2026) are not casualty figures. Displacement from IDMC not retrieved. Phase date 2024-12-08 is from the Anadolu/UN-linked reporting and the aawsat article; not verified against a wire article."
+    }
+  ]
+}

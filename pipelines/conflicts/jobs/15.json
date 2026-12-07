@@ -1,0 +1,549 @@
+{
+ "job": 15,
+ "conflicts": [
+  {
+   "ucdp": 354,
+   "name": "Turkey: PKK",
+   "type": "intrastate",
+   "countries": [
+    "Turkey"
+   ],
+   "side_a": "Government of Turkey",
+   "side_a_2nd": "",
+   "side_b": "PKK",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 55,
+   "period": "2025",
+   "ucdpStart": "1983-05-01",
+   "src": "https://ucdp.uu.se/conflict/354",
+   "regions": {
+    "TUR": [
+     [
+      "TR-75",
+      "Ardahan"
+     ],
+     [
+      "TR-08",
+      "Artvin"
+     ],
+     [
+      "TR-73",
+      "Sirnak"
+     ],
+     [
+      "TR-30",
+      "Hakkari"
+     ],
+     [
+      "TR-76",
+      "Iğdir"
+     ],
+     [
+      "TR-04",
+      "Agri"
+     ],
+     [
+      "TR-65",
+      "Van"
+     ],
+     [
+      "TR-39",
+      "Kirklareli"
+     ],
+     [
+      "TR-22",
+      "Edirne"
+     ],
+     [
+      "TR-36",
+      "Kars"
+     ],
+     [
+      "TR-47",
+      "Mardin"
+     ],
+     [
+      "TR-63",
+      "Sanliurfa"
+     ],
+     [
+      "TR-79",
+      "Kilis"
+     ],
+     [
+      "TR-27",
+      "Gaziantep"
+     ],
+     [
+      "TR-31",
+      "Hatay"
+     ],
+     [
+      "TR-34",
+      "Istanbul"
+     ],
+     [
+      "TR-59",
+      "Tekirdag"
+     ],
+     [
+      "TR-17",
+      "Çanakkale"
+     ],
+     [
+      "TR-53",
+      "Rize"
+     ],
+     [
+      "TR-61",
+      "Trabzon"
+     ],
+     [
+      "TR-28",
+      "Giresun"
+     ],
+     [
+      "TR-52",
+      "Ordu"
+     ],
+     [
+      "TR-55",
+      "Samsun"
+     ],
+     [
+      "TR-57",
+      "Sinop"
+     ],
+     [
+      "TR-37",
+      "Kastamonu"
+     ],
+     [
+      "TR-74",
+      "Bartın"
+     ],
+     [
+      "TR-67",
+      "Zinguldak"
+     ],
+     [
+      "TR-81",
+      "Düzce"
+     ],
+     [
+      "TR-54",
+      "Sakarya"
+     ],
+     [
+      "TR-41",
+      "Kocaeli"
+     ],
+     [
+      "TR-77",
+      "Yalova"
+     ],
+     [
+      "TR-16",
+      "Bursa"
+     ],
+     [
+      "TR-10",
+      "Balikesir"
+     ],
+     [
+      "TR-35",
+      "Izmir"
+     ],
+     [
+      "TR-09",
+      "Aydin"
+     ],
+     [
+      "TR-48",
+      "Mugla"
+     ],
+     [
+      "TR-07",
+      "Antalya"
+     ],
+     [
+      "TR-33",
+      "Mersin"
+     ],
+     [
+      "TR-01",
+      "Adana"
+     ],
+     [
+      "TR-14",
+      "Bolu"
+     ],
+     [
+      "TR-06",
+      "Ankara"
+     ],
+     [
+      "TR-11",
+      "Bilecik"
+     ],
+     [
+      "TR-26",
+      "Eskisehir"
+     ],
+     [
+      "TR-18",
+      "Çankiri"
+     ],
+     [
+      "TR-78",
+      "Karabük"
+     ],
+     [
+      "TR-60",
+      "Tokat"
+     ],
+     [
+      "TR-58",
+      "Sivas"
+     ],
+     [
+      "TR-19",
+      "Çorum"
+     ],
+     [
+      "TR-05",
+      "Amasya"
+     ],
+     [
+      "TR-43",
+      "Kütahya"
+     ],
+     [
+      "TR-42",
+      "Konya"
+     ],
+     [
+      "TR-70",
+      "Karaman"
+     ],
+     [
+      "TR-51",
+      "Nigde"
+     ],
+     [
+      "TR-38",
+      "Kayseri"
+     ],
+     [
+      "TR-32",
+      "Isparta"
+     ],
+     [
+      "TR-45",
+      "Manisa"
+     ],
+     [
+      "TR-20",
+      "Denizli"
+     ],
+     [
+      "TR-15",
+      "Burdur"
+     ],
+     [
+      "TR-68",
+      "Aksaray"
+     ],
+     [
+      "TR-50",
+      "Nevsehir"
+     ],
+     [
+      "TR-66",
+      "Yozgat"
+     ],
+     [
+      "TR-40",
+      "Kirsehir"
+     ],
+     [
+      "TR-64",
+      "Usak"
+     ],
+     [
+      "TR-24",
+      "Erzincan"
+     ],
+     [
+      "TR-62",
+      "Tunceli"
+     ],
+     [
+      "TR-03",
+      "Afyonkarahisar"
+     ],
+     [
+      "TR-71",
+      "Kinkkale"
+     ],
+     [
+      "TR-46",
+      "K. Maras"
+     ],
+     [
+      "TR-49",
+      "Mus"
+     ],
+     [
+      "TR-25",
+      "Erzurum"
+     ],
+     [
+      "TR-44",
+      "Malatya"
+     ],
+     [
+      "TR-23",
+      "Elazig"
+     ],
+     [
+      "TR-13",
+      "Bitlis"
+     ],
+     [
+      "TR-12",
+      "Bingöl"
+     ],
+     [
+      "TR-80",
+      "Osmaniye"
+     ],
+     [
+      "TR-02",
+      "Adiyaman"
+     ],
+     [
+      "TR-21",
+      "Diyarbakir"
+     ],
+     [
+      "TR-72",
+      "Batman"
+     ],
+     [
+      "TR-56",
+      "Siirt"
+     ],
+     [
+      "TR-69",
+      "Bayburt"
+     ],
+     [
+      "TR-29",
+      "Gümüshane"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 13936,
+   "name": "Pakistan: IS",
+   "type": "intrastate",
+   "countries": [
+    "Pakistan"
+   ],
+   "side_a": "Government of Pakistan",
+   "side_a_2nd": "",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 54,
+   "period": "2025",
+   "ucdpStart": "2016-02-12",
+   "src": "https://ucdp.uu.se/conflict/13936",
+   "regions": {
+    "PAK": [
+     [
+      "PK-GB",
+      "Northern Areas"
+     ],
+     [
+      "PK-KP",
+      "K.P."
+     ],
+     [
+      "PK-TA",
+      "F.A.T.A."
+     ],
+     [
+      "PK-BA",
+      "Baluchistan"
+     ],
+     [
+      "PK-PB",
+      "Punjab"
+     ],
+     [
+      "PK-SD",
+      "Sind"
+     ],
+     [
+      "PK-JK",
+      "Azad Kashmir"
+     ],
+     [
+      "PK-IS",
+      "F.C.T."
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 332,
+   "name": "Mozambique: Naparama",
+   "type": "intrastate",
+   "countries": [
+    "Mozambique"
+   ],
+   "side_a": "Government of Mozambique",
+   "side_a_2nd": "",
+   "side_b": "Naparama",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 51,
+   "period": "2025",
+   "ucdpStart": "1977-12-31",
+   "src": "https://ucdp.uu.se/conflict/332",
+   "regions": {
+    "MOZ": [
+     [
+      "MZ-L",
+      "Maputo"
+     ],
+     [
+      "MZ-P",
+      "Cabo Delgado"
+     ],
+     [
+      "MZ-A",
+      "Niassa"
+     ],
+     [
+      "MZ-T",
+      "Tete"
+     ],
+     [
+      "MZ-B",
+      "Manica"
+     ],
+     [
+      "MZ-G",
+      "Gaza"
+     ],
+     [
+      "MZ-Q",
+      "Zambezia"
+     ],
+     [
+      "MOZ-8",
+      "Maputo"
+     ],
+     [
+      "MZ-I",
+      "Inhambane"
+     ],
+     [
+      "MZ-S",
+      "Sofala"
+     ],
+     [
+      "MZ-N",
+      "Nampula"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 13604,
+   "name": "Syria: IS",
+   "type": "internationalized",
+   "countries": [
+    "Syria"
+   ],
+   "side_a": "Government of Syria",
+   "side_a_2nd": "Government of United States of America",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 50,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "2013-03-26",
+   "src": "https://ucdp.uu.se/conflict/13604",
+   "regions": {
+    "SYR": [
+     [
+      "SYR-1",
+      "UNDOF"
+     ],
+     [
+      "SY-HI",
+      "Homs (Hims)"
+     ],
+     [
+      "SY-TA",
+      "Tartus"
+     ],
+     [
+      "SY-RD",
+      "Rif Dimashq"
+     ],
+     [
+      "SY-HA",
+      "Hasaka (Al Haksa)"
+     ],
+     [
+      "SY-RA",
+      "Ar Raqqah"
+     ],
+     [
+      "SY-HL",
+      "Aleppo"
+     ],
+     [
+      "SY-ID",
+      "Idlib"
+     ],
+     [
+      "SY-LA",
+      "Lattakia"
+     ],
+     [
+      "SY-SU",
+      "As Suwayda'"
+     ],
+     [
+      "SY-DR",
+      "Dar`a"
+     ],
+     [
+      "SY-DY",
+      "Dayr Az Zawr"
+     ],
+     [
+      "SY-QU",
+      "Quneitra"
+     ],
+     [
+      "SY-HM",
+      "Hamah"
+     ],
+     [
+      "SY-DI",
+      "Damascus"
+     ]
+    ]
+   }
+  }
+ ]
+}

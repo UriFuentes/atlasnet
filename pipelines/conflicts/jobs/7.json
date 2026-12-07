@@ -1,0 +1,595 @@
+{
+ "job": 7,
+ "conflicts": [
+  {
+   "ucdp": 223,
+   "name": "Myanmar (Burma): ULA",
+   "type": "intrastate",
+   "countries": [
+    "Myanmar"
+   ],
+   "side_a": "Government of Myanmar (Burma)",
+   "side_a_2nd": "",
+   "side_b": "ULA",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 329,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "1948-01-31",
+   "src": "https://ucdp.uu.se/conflict/223",
+   "regions": {
+    "MMR": [
+     [
+      "MM-16",
+      "Rakhine"
+     ],
+     [
+      "MM-14",
+      "Chin"
+     ],
+     [
+      "MM-11",
+      "Kachin"
+     ],
+     [
+      "MM-01",
+      "Sagaing"
+     ],
+     [
+      "MM-17",
+      "Shan"
+     ],
+     [
+      "MM-12",
+      "Kayah"
+     ],
+     [
+      "MM-13",
+      "Kayin"
+     ],
+     [
+      "MM-15",
+      "Mon"
+     ],
+     [
+      "MM-05",
+      "Tanintharyi"
+     ],
+     [
+      "MM-07",
+      "Ayeyarwady"
+     ],
+     [
+      "MM-06",
+      "Yangon"
+     ],
+     [
+      "MM-02",
+      "Bago"
+     ],
+     [
+      "MM-03",
+      "Magway"
+     ],
+     [
+      "MM-04",
+      "Mandalay"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 289,
+   "name": "Colombia: ELN, EMBF, FARC-EMC",
+   "type": "intrastate",
+   "countries": [
+    "Colombia"
+   ],
+   "side_a": "Government of Colombia",
+   "side_a_2nd": "",
+   "side_b": "ELN, EMBF, FARC-EMC",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 298,
+   "period": "2025",
+   "ucdpStart": "1964-12-31",
+   "src": "https://ucdp.uu.se/conflict/289",
+   "regions": {
+    "COL": [
+     [
+      "CO-NAR",
+      "Nariño"
+     ],
+     [
+      "CO-PUT",
+      "Putumayo"
+     ],
+     [
+      "CO-CHO",
+      "Chocó"
+     ],
+     [
+      "CO-GUA",
+      "Guainía"
+     ],
+     [
+      "CO-VAU",
+      "Vaupés"
+     ],
+     [
+      "CO-AMA",
+      "Amazonas"
+     ],
+     [
+      "CO-LAG",
+      "La Guajira"
+     ],
+     [
+      "CO-CES",
+      "Cesar"
+     ],
+     [
+      "CO-NSA",
+      "Norte de Santander"
+     ],
+     [
+      "CO-ARA",
+      "Arauca"
+     ],
+     [
+      "CO-BOY",
+      "Boyacá"
+     ],
+     [
+      "CO-VID",
+      "Vichada"
+     ],
+     [
+      "CO-CAU",
+      "Cauca"
+     ],
+     [
+      "CO-VAC",
+      "Valle del Cauca"
+     ],
+     [
+      "CO-ANT",
+      "Antioquia"
+     ],
+     [
+      "CO-COR",
+      "Córdoba"
+     ],
+     [
+      "CO-SUC",
+      "Sucre"
+     ],
+     [
+      "CO-BOL",
+      "Bolívar"
+     ],
+     [
+      "CO-ATL",
+      "Atlántico"
+     ],
+     [
+      "CO-MAG",
+      "Magdalena"
+     ],
+     [
+      "CO-SAP",
+      "San Andrés y Providencia"
+     ],
+     [
+      "CO-X01~",
+      null
+     ],
+     [
+      "CO-CAQ",
+      "Caquetá"
+     ],
+     [
+      "CO-HUI",
+      "Huila"
+     ],
+     [
+      "CO-GUV",
+      "Guaviare"
+     ],
+     [
+      "CO-CAL",
+      "Caldas"
+     ],
+     [
+      "CO-CAS",
+      "Casanare"
+     ],
+     [
+      "CO-MET",
+      "Meta"
+     ],
+     [
+      "CO-DC",
+      "Bogota"
+     ],
+     [
+      "CO-SAN",
+      "Santander"
+     ],
+     [
+      "CO-TOL",
+      "Tolima"
+     ],
+     [
+      "CO-QUI",
+      "Quindío"
+     ],
+     [
+      "CO-CUN",
+      "Cundinamarca"
+     ],
+     [
+      "CO-RIS",
+      "Risaralda"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 297,
+   "name": "Nigeria: JAS",
+   "type": "internationalized",
+   "countries": [
+    "Nigeria",
+    "Chad",
+    "Niger"
+   ],
+   "side_a": "Government of Nigeria",
+   "side_a_2nd": "Government of Chad, Government of Niger",
+   "side_b": "JAS",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 295,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "1966-01-15",
+   "src": "https://ucdp.uu.se/conflict/297",
+   "regions": {
+    "NGA": [
+     [
+      "NG-KE",
+      "Kebbi"
+     ],
+     [
+      "NG-NI",
+      "Niger"
+     ],
+     [
+      "NG-KW",
+      "Kwara"
+     ],
+     [
+      "NG-OG",
+      "Ogun"
+     ],
+     [
+      "NG-OY",
+      "Oyo"
+     ],
+     [
+      "NG-LA",
+      "Lagos"
+     ],
+     [
+      "NG-BO",
+      "Borno"
+     ],
+     [
+      "NG-AD",
+      "Adamawa"
+     ],
+     [
+      "NG-TA",
+      "Taraba"
+     ],
+     [
+      "NG-BE",
+      "Benue"
+     ],
+     [
+      "NG-CR",
+      "Cross River"
+     ],
+     [
+      "NG-SO",
+      "Sokoto"
+     ],
+     [
+      "NG-ZA",
+      "Zamfara"
+     ],
+     [
+      "NG-YO",
+      "Yobe"
+     ],
+     [
+      "NG-KT",
+      "Katsina"
+     ],
+     [
+      "NG-JI",
+      "Jigawa"
+     ],
+     [
+      "NG-ON",
+      "Ondo"
+     ],
+     [
+      "NG-DE",
+      "Delta"
+     ],
+     [
+      "NG-BY",
+      "Bayelsa"
+     ],
+     [
+      "NG-RI",
+      "Rivers"
+     ],
+     [
+      "NG-AK",
+      "Akwa Ibom"
+     ],
+     [
+      "NG-AB",
+      "Abia"
+     ],
+     [
+      "NG-EB",
+      "Ebonyi"
+     ],
+     [
+      "NG-AN",
+      "Anambra"
+     ],
+     [
+      "NG-ED",
+      "Edo"
+     ],
+     [
+      "NG-BA",
+      "Bauchi"
+     ],
+     [
+      "NG-PL",
+      "Plateau"
+     ],
+     [
+      "NG-NA",
+      "Nassarawa"
+     ],
+     [
+      "NG-GO",
+      "Gombe"
+     ],
+     [
+      "NG-EN",
+      "Enugu"
+     ],
+     [
+      "NG-KO",
+      "Kogi"
+     ],
+     [
+      "NG-OS",
+      "Osun"
+     ],
+     [
+      "NG-IM",
+      "Imo"
+     ],
+     [
+      "NG-EK",
+      "Ekiti"
+     ],
+     [
+      "NG-KD",
+      "Kaduna"
+     ],
+     [
+      "NG-KN",
+      "Kano"
+     ],
+     [
+      "NG-FC",
+      "Federal Capital Territory"
+     ]
+    ],
+    "TCD": [
+     [
+      "TD-LC",
+      "Lac"
+     ],
+     [
+      "TD-SI",
+      "Sila"
+     ],
+     [
+      "TD-SA",
+      "Salamat"
+     ],
+     [
+      "TD-MC",
+      "Moyen-Chari"
+     ],
+     [
+      "TD-MA",
+      "Mandoul"
+     ],
+     [
+      "TD-LR",
+      "Logone Oriental"
+     ],
+     [
+      "TD-HL",
+      "Hadjer-Lamis"
+     ],
+     [
+      "TD-CB",
+      "Chari-Baguirmi"
+     ],
+     [
+      "TD-ND",
+      "Ville de N'Djamena"
+     ],
+     [
+      "TD-ME",
+      "Mayo-Kebbi Est"
+     ],
+     [
+      "TD-MO",
+      "Mayo-Kebbi Ouest"
+     ],
+     [
+      "TCD-12",
+      "Ennedi"
+     ],
+     [
+      "TD-BO",
+      "Borkou"
+     ],
+     [
+      "TD-TI",
+      "Tibesti"
+     ],
+     [
+      "TD-KA",
+      "Kanem"
+     ],
+     [
+      "TD-OD",
+      "Ouaddaï"
+     ],
+     [
+      "TD-WF",
+      "Wadi Fira"
+     ],
+     [
+      "TD-BG",
+      "Barh El Gazel"
+     ],
+     [
+      "TD-TA",
+      "Tandjilé"
+     ],
+     [
+      "TD-LO",
+      "Logone Occidental"
+     ],
+     [
+      "TD-GR",
+      "Guéra"
+     ],
+     [
+      "TD-BA",
+      "Batha"
+     ]
+    ],
+    "NER": [
+     [
+      "NE-5",
+      "Tahoua"
+     ],
+     [
+      "NE-3",
+      "Dosso"
+     ],
+     [
+      "NE-2",
+      "Diffa"
+     ],
+     [
+      "NE-4",
+      "Maradi"
+     ],
+     [
+      "NE-7",
+      "Zinder"
+     ],
+     [
+      "NE-6",
+      "Tillabéri"
+     ],
+     [
+      "NE-1",
+      "Agadez"
+     ],
+     [
+      "NE-8",
+      "Niamey"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 11345,
+   "name": "South Sudan: SPLM/A - IO",
+   "type": "intrastate",
+   "countries": [
+    "South Sudan"
+   ],
+   "side_a": "Government of South Sudan",
+   "side_a_2nd": "",
+   "side_b": "SPLM/A - IO",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 282,
+   "period": "2025",
+   "ucdpStart": "2011-08-20",
+   "src": "https://ucdp.uu.se/conflict/11345",
+   "regions": {
+    "SSD": [
+     [
+      "SS-EE",
+      "Eastern Equatoria"
+     ],
+     [
+      "SS-BW",
+      "Western Bahr el Ghazal"
+     ],
+     [
+      "SS-EW",
+      "Western Equatoria"
+     ],
+     [
+      "SS-EC",
+      "Central Equatoria"
+     ],
+     [
+      "SS-NU",
+      "Upper Nile"
+     ],
+     [
+      "SS-JG",
+      "Jonglei"
+     ],
+     [
+      "SS-UY",
+      "Unity"
+     ],
+     [
+      "SS-BN",
+      "Northern Bahr el Ghazal"
+     ],
+     [
+      "SS-LK",
+      "Lakes"
+     ],
+     [
+      "SS-WR",
+      "Warrap"
+     ]
+    ]
+   }
+  }
+ ]
+}

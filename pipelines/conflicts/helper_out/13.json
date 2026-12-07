@@ -1,0 +1,154 @@
+{
+ "job": 13,
+ "conflicts": [
+  {
+   "ucdp": 277,
+   "drop": false,
+   "dropReason": null,
+   "name": "US intervention in Venezuela",
+   "type": "interstate",
+   "tier": null,
+   "frozenBasis": null,
+   "countries": ["Venezuela"],
+   "centre": [-66.9, 10.5],
+   "start": {"date": "2026-01-03", "label": "US forces strike Caracas and capture Nicolas Maduro (Operation Absolute Resolve)", "src": "https://www.wlrn.org/americas/2026-01-03/a-timeline-of-the-us-militarys-buildup-and-strikes-against-venezuela-leading-to-maduros-capture"},
+   "roots": {"date": "2025-09-02", "label": "first US strike on an alleged drug boat, the start of the US military campaign against Venezuela-linked targets", "src": "https://www.wlrn.org/americas/2026-01-03/a-timeline-of-the-us-militarys-buildup-and-strikes-against-venezuela-leading-to-maduros-capture"},
+   "phase": {"date": "2026-03-05", "label": "US and Venezuela re-establish diplomatic relations; interim president Delcy Rodriguez recognised by the US on 2026-03-08", "src": "https://www.euaa.europa.eu/venezuela-country-focus/18-aftermath-us-intervention"},
+   "summary": "The United States carried out a military operation in Caracas on 3 January 2026 that captured President Nicolas Maduro and his wife, who were flown to New York. Delcy Rodriguez was sworn in as interim president, and the US and Venezuela restored diplomatic relations in March 2026. Elections have not been scheduled; an interim government figure said in April 2026 they would be held when the time is right.",
+   "summarySrc": ["https://www.wlrn.org/americas/2026-01-03/a-timeline-of-the-us-militarys-buildup-and-strikes-against-venezuela-leading-to-maduros-capture", "https://www.euaa.europa.eu/venezuela-country-focus/18-aftermath-us-intervention", "https://www.cfr.org/article/operation-southern-spear-us-military-campaign-targeting-venezuela"],
+   "sides": [
+    {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+     "parties": [{"name": "United States armed forces", "n": "United States", "kind": "state", "src": "https://www.wlrn.org/americas/2026-01-03/a-timeline-of-the-us-militarys-buildup-and-strikes-against-venezuela-leading-to-maduros-capture"}]},
+    {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Venezuelan armed forces and government", "n": "Venezuela", "kind": "state", "src": "https://www.euaa.europa.eu/venezuela-country-focus/18-aftermath-us-intervention"}]}
+   ],
+   "backers": [],
+   "support": [],
+   "casualties": [
+    {"type": "military_killed", "value": 47, "low": null, "high": null, "period": "3 Jan 2026 operation in Caracas", "asOf": "2026-01-16", "srcName": "Venezuelan defence minister, reported 16 Jan 2026 (as relayed by EUAA country focus)", "src": "https://www.euaa.europa.eu/venezuela-country-focus/18-aftermath-us-intervention"}
+   ],
+   "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+   "sources": [
+    "https://www.wlrn.org/americas/2026-01-03/a-timeline-of-the-us-militarys-buildup-and-strikes-against-venezuela-leading-to-maduros-capture",
+    "https://www.cfr.org/article/operation-southern-spear-us-military-campaign-targeting-venezuela",
+    "https://www.euaa.europa.eu/venezuela-country-focus/18-aftermath-us-intervention",
+    "https://www.npr.org/2026/01/06/nx-s1-5667052/u-s-faces-broad-condemnation-for-actions-in-venezuela-during-u-n-emergency-meeting",
+    "https://www.securitycouncilreport.org/whatsinblue/2026/01/venezuela-emergency-meeting.php",
+    "https://www.ungeneva.org/en/news-media/news/2026/01/114552/venezuelas-people-must-be-heard-insists-un-human-rights-chief",
+    "https://airwars.org/civilian-casualties/usven260103c-january-3-2026/"
+   ],
+   "notes": "Roles are grey: the UN Security Council met on 5 Jan 2026 but no UNGA or UNSC resolution naming an aggressor was found (Security Council Report says no draft product followed), so rule 1 does not apply. Control: no dated control map found; the interim government operates the state, but no source maps areas, so method none. Civilian deaths: OHCHR (6 Jan 2026) gave no toll; Airwars reports up to 4 civilians killed (not a UN or ministry figure, so not added as a row) and a senior official's anonymous figure of at least 40 dead was preliminary. The 32 Cuban military deaths were reported without a named source, so not added. Displacement skipped (UNHCR/IDMC step). IDMC Venezuela 2026 figure not found. US strikes on alleged drug boats (at least 160 killed by late March 2026, per the International Crisis Group) took place at sea in the Caribbean and eastern Pacific, not in Venezuela, so not added as a row; the ICG page was not opened directly. Start date: the buildup and boat strikes began Aug-Sep 2025 (roots), the Caracas operation is 3 Jan 2026."
+  },
+  {
+   "ucdp": 259,
+   "drop": false,
+   "dropReason": null,
+   "name": "Islamic State insurgency in Iraq",
+   "type": "internationalized",
+   "tier": null,
+   "frozenBasis": null,
+   "countries": ["Iraq"],
+   "centre": [44.3, 35.5],
+   "start": {"date": "2014-06-10", "label": "Islamic State fighters seize Mosul", "src": "https://www.aljazeera.com/news/2014/06/11/iraqis-flee-mosul-after-fighters-seize-city/"},
+   "roots": null,
+   "phase": {"date": "2026-09-30", "label": "US-led coalition formally concludes Operation Inherent Resolve in Iraq; the US military completes its withdrawal", "src": "https://www.malaymail.com/news/world/2026/09/30/us-formally-ends-iraq-mission-after-more-than-a-decade-fighting-islamic-state/237151"},
+   "summary": "Islamic State continues an insurgency in Iraq after losing its territory in 2017. The Iraqi government declared victory in December 2017. Since the US-led coalition formally ended its mission on 30 September 2026, IS has attacked Iraqi security forces, notably around Kirkuk and in Saladin, and Iraqi officials have warned of a resurgence.",
+   "summarySrc": ["https://www.thenationalnews.com/news/mena/2026/10/06/iraqi-police-officer-killed-in-isis-attack-near-kirkuk/", "https://english.aawsat.com/arab-world/5327271-iraq-warns-isis-resurgence-after-attacks-north-baghdad", "https://www.aa.com.tr/en/world/timeline-us-ends-military-presence-in-iraq-after-23-years/4073521"],
+   "sides": [
+    {"id": "a", "role": "blue", "basis": "Government of Iraq holds Iraq's UN seat; the Council's 5 Aug 2026 ISIL briefing covers the threat, the Iraqi speaker was not confirmed", "basisSrc": "https://press.un.org/en/2026/sc16426.doc.htm",
+     "parties": [{"name": "Iraqi Security Forces", "n": "Iraq", "kind": "state", "src": "https://www.thenationalnews.com/news/mena/2026/10/06/iraqi-police-officer-killed-in-isis-attack-near-kirkuk/"}]},
+    {"id": "b", "role": "red", "basis": "Armed group fighting the government that holds the UN seat", "basisSrc": "https://press.un.org/en/2026/sc16426.doc.htm",
+     "parties": [{"name": "Islamic State (ISIL/Daesh)", "n": null, "kind": "armed group", "src": "https://www.thenationalnews.com/news/mena/2026/10/06/iraqi-police-officer-killed-in-isis-attack-near-kirkuk/"}]}
+   ],
+   "backers": [],
+   "support": [
+    {"n": "United States", "side": "a", "kind": "training/advising", "alleged": false, "src": "https://www.aa.com.tr/en/world/timeline-us-ends-military-presence-in-iraq-after-23-years/4073521"}
+   ],
+   "casualties": [],
+   "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+   "sources": [
+    "https://www.aljazeera.com/news/2014/06/11/iraqis-flee-mosul-after-fighters-seize-city/",
+    "https://www.malaymail.com/news/world/2026/09/30/us-formally-ends-iraq-mission-after-more-than-a-decade-fighting-islamic-state/237151",
+    "https://www.aa.com.tr/en/world/timeline-us-ends-military-presence-in-iraq-after-23-years/4073521",
+    "https://www.thenationalnews.com/news/mena/2026/10/06/iraqi-police-officer-killed-in-isis-attack-near-kirkuk/",
+    "https://english.aawsat.com/arab-world/5327271-iraq-warns-isis-resurgence-after-attacks-north-baghdad",
+    "https://www.rudaw.net/english/categories/iraq/1079542",
+    "https://press.un.org/en/2026/sc16426.doc.htm"
+   ],
+   "notes": "Start: Mosul fell on about 10 June 2014 (Al Jazeera, 11 June); other accounts give an offensive starting 4 or 5 June, so check if it matters. Iraq declared victory on 9 Dec 2017 per NPR and other outlets (NPR page could not be opened; date from search snippets, Dawn and Euronews). Roles: UCDP side_a is the Government of Iraq, so blue under rule 2; the UN seat source is a Council press release that does not name the Iraqi speaker, so basis is weaker than ideal. France and the UK (UCDP side_a_2nd) are not confirmed by any source found, so they are not listed in support. Backers: no 2026 troop or strike sourcing found; US strikes in Iraq after 2021 unverified. Civilian deaths: no UNAMI or OHCHR 2026 figure found; the Oct 2026 Kirkuk operation (2 civilians, Counter-Terrorism Service acknowledgement) is a single incident, not a total. Control: IS holds no territory per any dated source found; no control map, so method none. Displacement skipped."
+  },
+  {
+   "ucdp": 253,
+   "drop": false,
+   "dropReason": null,
+   "name": "Karenni (Kayah) State conflict: junta vs KNPP",
+   "type": "intrastate",
+   "tier": null,
+   "frozenBasis": null,
+   "countries": ["Myanmar"],
+   "centre": [77.0, 19.7],
+   "start": {"date": "2023-11", "label": "Karenni resistance Operation 1111 offensive; Karenni forces take most of Loikaw", "src": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-junta-claims-major-gain-in-karenni-counteroffensive.html"},
+   "roots": null,
+   "phase": null,
+   "summary": "Myanmar's military government fights Karenni resistance forces led by the Karenni National Progressive Party (KNPP) and its Karenni Army in Karenni (Kayah) State. Resistance forces have besieged the state capital Loikaw for about two years, and airstrikes against resistance areas continue, with civilian deaths reported by local groups. Three administrations now operate in parts of the state.",
+   "summarySrc": ["https://www.mappr.co/?p=58391", "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2026-51-the-karenni-model-wartime-governance-in-contested-territory-by-su-mon-thazin-aung/", "https://www.bnionline.net/en/news/35-civilians-killed-karenni-state-within-one-month-due-military-attacks"],
+   "sides": [
+    {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Myanmar Armed Forces (State Administration Council)", "n": "Myanmar", "kind": "state", "src": "https://www.thejakartapost.com/world/2026/09/13/myanmar-says-un-envoy-illegitimate-ahead-of-credentials-decision"}]},
+    {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Karenni National Progressive Party (Karenni Army)", "n": null, "kind": "armed group", "src": "https://www.mappr.co/?p=58391"}]}
+   ],
+   "backers": [],
+   "support": [],
+   "casualties": [],
+   "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+   "sources": [
+    "https://www.thejakartapost.com/world/2026/09/13/myanmar-says-un-envoy-illegitimate-ahead-of-credentials-decision",
+    "https://www.mappr.co/?p=58391",
+    "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2026-51-the-karenni-model-wartime-governance-in-contested-territory-by-su-mon-thazin-aung/",
+    "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-junta-claims-major-gain-in-karenni-counteroffensive.html",
+    "https://www.bnionline.net/en/news/35-civilians-killed-karenni-state-within-one-month-due-military-attacks",
+    "https://www.fortifyrights.org/mya-inv-2026-08-04/"
+   ],
+   "notes": "Roles grey: Myanmar's UN seat is deferred by the Credentials Committee each year since 2021 (GA resolution 80/114), so rule 2 does not apply. Control: no dated, state-wide or township-level control map of Karenni State found; the Mappr interactive map (May 2026) and the DVB Aug 2026 claim (resistance controls five towns and 65 outposts) could not be tied to a dated, checkable map, so method none. Civilian deaths: only local or resistance-linked figures found (KnHRG at least 27 killed and 44 wounded since Jan 2026, to 6 May 2026; BNI and DVB reports); the June 2026 OHCHR report gives national airstrike figures, not Karenni-specific ones, so no civilians_killed row. Start: Operation 1111 date comes from an Irrawaddy report, not a UN or wire article; verify. Historical UCDP conflict from 1957 is not used as the start. Displacement skipped (IDMC step). Loikaw is the centre point."
+  },
+  {
+   "ucdp": 358,
+   "drop": false,
+   "dropReason": null,
+   "name": "Togo: JNIM insurgency in the north",
+   "type": "intrastate",
+   "tier": null,
+   "frozenBasis": null,
+   "countries": ["Togo"],
+   "centre": [0.4, 10.6],
+   "start": {"date": "2022-05-10", "label": "JNIM ambush on a northern army post at Kpekankandi kills eight soldiers (first deadly jihadist attack in Togo)", "src": "https://www.aljazeera.com/amp/news/2022/5/11/togo-eight-soldiers-killed-in-attack-by-suspected-terrorists"},
+   "roots": null,
+   "phase": null,
+   "summary": "Togo's government fights JNIM, the Al Qaeda affiliate, in the northern Savanes and Kara regions along the Burkina Faso border. The government reported 54 civilians and eight soldiers killed by JNIM in the first seven months of 2025, and Togo is reworking its counterinsurgency strategy with forward bases and new aircraft.",
+   "summarySrc": ["https://www.myjoyonline.com/al-qaeda-affiliate-has-killed-dozens-of-civilians-in-togo-this-year-minister-says/", "https://www.aol.com/news/al-qaeda-affiliate-killed-dozens-174208514.html", "https://adf-magazine.com/2026/05/super-tucano-aircraft-to-help-togo-address-terror-threats/", "https://worldview.stratfor.com/situation-report/togo-government-strengthens-counterterrorism-strategy-deepens-security-cooperation"],
+   "sides": [
+    {"id": "a", "role": "blue", "basis": "Government of Togo holds Togo's UN seat; the Togolese foreign minister spoke at the UN General Assembly (80th session)", "basisSrc": "https://press.un.org/en/2025/ga12712.doc.htm",
+     "parties": [{"name": "Togolese Armed Forces", "n": "Togo", "kind": "state", "src": "https://www.myjoyonline.com/al-qaeda-affiliate-has-killed-dozens-of-civilians-in-togo-this-year-minister-says/"}]},
+    {"id": "b", "role": "red", "basis": "Armed group fighting the government that holds the UN seat", "basisSrc": "https://press.un.org/en/2025/ga12712.doc.htm",
+     "parties": [{"name": "JNIM (Jama'at Nusrat al-Islam wal-Muslimin)", "n": null, "kind": "armed group", "src": "https://www.myjoyonline.com/al-qaeda-affiliate-has-killed-dozens-of-civilians-in-togo-this-year-minister-says/"}]}
+   ],
+   "backers": [],
+   "support": [],
+   "casualties": [
+    {"type": "civilians_killed", "value": 54, "low": null, "high": null, "period": "1 Jan to 30 Jul 2025 (northern Togo, 15 JNIM attacks)", "asOf": "2025-07-29", "srcName": "Government of Togo, Foreign Minister Robert Dussey (as reported by Reuters)", "src": "https://www.myjoyonline.com/al-qaeda-affiliate-has-killed-dozens-of-civilians-in-togo-this-year-minister-says/"},
+    {"type": "military_killed", "value": 8, "low": null, "high": null, "period": "1 Jan to 30 Jul 2025 (northern Togo, 15 JNIM attacks)", "asOf": "2025-07-29", "srcName": "Government of Togo, Foreign Minister Robert Dussey (as reported by Reuters)", "src": "https://www.myjoyonline.com/al-qaeda-affiliate-has-killed-dozens-of-civilians-in-togo-this-year-minister-says/"}
+   ],
+   "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+   "sources": [
+    "https://www.aljazeera.com/amp/news/2022/5/11/togo-eight-soldiers-killed-in-attack-by-suspected-terrorists",
+    "https://www.myjoyonline.com/al-qaeda-affiliate-has-killed-dozens-of-civilians-in-togo-this-year-minister-says/",
+    "https://press.un.org/en/2025/ga12712.doc.htm",
+    "https://adf-magazine.com/2026/05/super-tucano-aircraft-to-help-togo-address-terror-threats/",
+    "https://worldview.stratfor.com/situation-report/togo-government-strengthens-counterterrorism-strategy-deepens-security-cooperation",
+    "https://acleddata.com/update/africa-overview-may-2025"
+   ],
+   "notes": "No 2026 JNIM attack figures found in any source; the newest civilian toll is the 2025 government figure (Jan-Jul 2025), which is a ministerial statement rather than a UN or health-ministry figure. Stratfor (July 2026) reports a reworked counterinsurgency strategy with forward bases in Savanes. The UN basis is the Togo foreign minister's 80th-session General Assembly statement; only the gadebate summary of the speech was seen, not the full press release text. Start: first JNIM-claimed deadly attack in Togo, 10 May 2022 (Al Jazeera, 11 May, 'Tuesday night'); a Nov 2021 assault on a northern outpost was repulsed and is not used. A JNIM toll of 70 soldiers from a 2025 claim is not used (unverified). Control: no dated control map found, so method none. Displacement skipped (IDMC step)."
+  }
+ ]
+}

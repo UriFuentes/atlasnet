@@ -1,0 +1,348 @@
+{
+  "job": 2,
+  "conflicts": [
+    {
+      "ucdp": 337,
+      "drop": false,
+      "dropReason": null,
+      "name": "Somalia: Al-Shabaab",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Somalia"],
+      "centre": [45.5, 2.5],
+      "start": {"date": "1982-01-18", "label": "UCDP conflict start date", "src": "https://ucdp.uu.se/conflict/337"},
+      "roots": null,
+      "phase": {"date": "2026-01", "label": "renewed government and allied offensive after AU drawdown; government forces retook Kudhaa in January 2026", "src": "https://www.garoweonline.com/en/news/somalia/somali-forces-and-allies-gear-up-for-offensive-against-al-shabaab-after-losing-ground"},
+      "summary": "The Federal Government of Somalia and allied forces, with US-backed air strikes, are fighting the Al-Shabaab armed group in central and southern Somalia. A renewed offensive began in early 2026 as African Union troops drew down; sources differ on how much territory has changed hands, and Al-Shabaab retains the capacity to operate across broad rural areas.",
+      "summarySrc": ["https://wtop.com/world/2026/02/somalia-renews-its-us-backed-fight-against-al-shabab-militant-group-here-is-why-it-matters/", "https://www.euaa.europa.eu/somalia-security-situation/242-middle-shabelle", "https://www.hudson.org/national-security-defense/al-shabaabs-resilience-how-somalias-political-divisions-sustain"],
+      "sides": [
+        {
+          "id": "a", "role": "blue",
+          "basis": "Somalia's UN seat is held by the Federal Government of Somalia (civil war rule: government holding the UN seat)",
+          "basisSrc": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia",
+          "parties": [{"name": "Government of Somalia (Federal Government and allied forces)", "n": "Somalia", "kind": "state", "src": "https://wtop.com/world/2026/02/somalia-renews-its-us-backed-fight-against-al-shabab-militant-group-here-is-why-it-matters/"}]
+        },
+        {
+          "id": "b", "role": "red",
+          "basis": "Armed group fighting the government that holds the UN seat",
+          "basisSrc": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia",
+          "parties": [{"name": "Al-Shabaab", "n": null, "kind": "armed group", "src": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"}]
+        }
+      ],
+      "backers": [
+        {"n": "United States", "side": "a", "kind": "strikes", "from": "2026-02", "to": null, "src": "https://wtop.com/world/2026/02/somalia-renews-its-us-backed-fight-against-al-shabab-militant-group-here-is-why-it-matters/"}
+      ],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/337",
+        "https://wtop.com/world/2026/02/somalia-renews-its-us-backed-fight-against-al-shabab-militant-group-here-is-why-it-matters/",
+        "https://www.euaa.europa.eu/somalia-security-situation/242-middle-shabelle",
+        "https://www.garoweonline.com/en/news/somalia/somali-forces-and-allies-gear-up-for-offensive-against-al-shabaab-after-losing-ground",
+        "https://www.hudson.org/national-security-defense/al-shabaabs-resilience-how-somalias-political-divisions-sustain",
+        "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+      ],
+      "notes": "UCDP page is JavaScript-rendered and could not be read; UCDP name, side names and battle deaths are taken from the job file. Side a's UN-seat basis is from the CFR tracker, which I did not open in full. No dated, official or research-institute control map for 2026 was found: the EUAA map (31 March 2026, Middle Shabelle only) is an EU agency product and not one of the accepted control sources, so control is method none. No casualty figure from an accepted source (UN, health ministry, official) was found for 2026. Several sides listed by UCDP (Djibouti, Egypt, Ethiopia, Ghana, Kenya, Nigeria, Sierra Leone, Uganda, United States, Zambia) are AU/support contributors; only the US strikes are sourced here as backing."
+    },
+    {
+      "ucdp": 360,
+      "drop": false,
+      "dropReason": null,
+      "name": "Burkina Faso: JNIM",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Burkina Faso", "Ghana"],
+      "centre": [-1.5, 12.0],
+      "start": {"date": "1987-10-15", "label": "UCDP conflict start date", "src": "https://ucdp.uu.se/conflict/360"},
+      "roots": null,
+      "phase": {"date": "2026-02", "label": "JNIM offensive across northern and eastern Burkina Faso", "src": "https://www.thestar.com.my/news/world/2026/02/19/islamist-militants-show-039unprecedented-coordination039-in-burkina-faso-attacks"},
+      "summary": "The Government of Burkina Faso, with Niger listed by UCDP as a second government party, fights the JNIM jihadist armed group in northern and eastern Burkina Faso. A February 2026 JNIM offensive was followed by fewer large-scale attacks from late June, with frequent but less deadly incidents; estimates of territory under militant influence vary widely.",
+      "summarySrc": ["https://www.thestar.com.my/news/world/2026/02/19/islamist-militants-show-039unprecedented-coordination039-in-burkina-faso-attacks", "https://www.aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground"],
+      "sides": [
+        {
+          "id": "a", "role": "blue",
+          "basis": "Burkina Faso's UN seat is held by the government; government side of a civil-war-type internationalized conflict",
+          "basisSrc": "https://ucdp.uu.se/conflict/360",
+          "parties": [{"name": "Government of Burkina Faso", "n": "Burkina Faso", "kind": "state", "src": "https://ucdp.uu.se/conflict/360"}]
+        },
+        {
+          "id": "b", "role": "red",
+          "basis": "Armed group fighting the government that holds the UN seat",
+          "basisSrc": "https://www.aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground",
+          "parties": [{"name": "JNIM (Jama'at Nusrat al-Islam wal-Muslimin)", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground"}]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/360",
+        "https://www.thestar.com.my/news/world/2026/02/19/islamist-militants-show-039unprecedented-coordination039-in-burkina-faso-attacks",
+        "https://www.aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground",
+        "https://www.hrw.org/news/2026/03/12/burkina-faso-islamist-armed-group-commits-new-atrocities"
+      ],
+      "notes": "Control: the army claims 74% of territory, ACLED estimates about 60% under militant influence, and a Washington Examiner piece gives about 40% JNIM control; these are contested, method-dependent figures with no dated accepted control source, so none. Civilian killings: HRW reports at least 38 civilians killed in northeast attacks since late January 2026, but HRW is not an accepted civilian-death source type, so not recorded. The Dec 2025 Ghana entry comes from the job file; no Ghana-specific fighting was sourced. Niger is listed by UCDP as a government party; not sourced in this run. Source JNIM is not a state."
+    },
+    {
+      "ucdp": 404,
+      "drop": false,
+      "dropReason": null,
+      "name": "Pakistan: HGB, IMP, TTP",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Pakistan", "Afghanistan"],
+      "centre": [70.5, 33.5],
+      "start": {"date": "1990-02-11", "label": "UCDP conflict start date", "src": "https://ucdp.uu.se/conflict/404"},
+      "roots": null,
+      "phase": null,
+      "summary": "The Government of Pakistan fights the Tehreek-e-Taliban Pakistan (TTP) and the groups listed by UCDP as HGB and IMP in Khyber Pakhtunkhwa and neighbouring areas. Pakistan says these groups use Afghan soil, which Kabul denies; TTP activity in northern districts was reported rising in 2026.",
+      "summarySrc": ["https://www.aljazeera.com/news/2026/9/9/pakistan-faces-new-frontier-against-attacks-balochistans-pashtun-areas", "https://www.dawn.com/news/amp/1970607"],
+      "sides": [
+        {
+          "id": "a", "role": "blue",
+          "basis": "Pakistan's UN seat is held by the government (civil war rule)",
+          "basisSrc": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia",
+          "parties": [{"name": "Government of Pakistan", "n": "Pakistan", "kind": "state", "src": "https://ucdp.uu.se/conflict/404"}]
+        },
+        {
+          "id": "b", "role": "red",
+          "basis": "Armed groups fighting the government that holds the UN seat",
+          "basisSrc": null,
+          "parties": [
+            {"name": "Tehreek-e-Taliban Pakistan (TTP)", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/news/2026/9/9/pakistan-faces-new-frontier-against-attacks-balochistans-pashtun-areas"},
+            {"name": "HGB, IMP (as listed by UCDP)", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/404"}
+          ]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/404",
+        "https://www.aljazeera.com/news/2026/9/9/pakistan-faces-new-frontier-against-attacks-balochistans-pashtun-areas",
+        "https://www.dawn.com/news/amp/1970607",
+        "https://www.euaa.europa.eu/pakistan-country-focus/42-security-situation-province"
+      ],
+      "notes": "UCDP page could not be read (JavaScript-rendered). Side b's basis is rule 2 but the UN-seat source cited is the CFR Somalia tracker, which does not cover Pakistan; the UN seat of Pakistan still needs a UN source. HGB and IMP are not explained in any source found, so their party rows rest on the job file only. The July 2026 military statement (38 security personnel killed in four days in Balochistan) is attributed to Baloch and TTP groups together and is recorded under conflict 325 only to avoid double counting. No OHCHR or UN casualty figure for 2026 was found. No control source found."
+    },
+    {
+      "ucdp": 13641,
+      "drop": false,
+      "dropReason": null,
+      "name": "Nigeria: IS",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Nigeria"],
+      "centre": [13.0, 11.5],
+      "start": {"date": "2015-03-15", "label": "UCDP conflict start date", "src": "https://ucdp.uu.se/conflict/13641"},
+      "roots": null,
+      "phase": {"date": "2026-05-18", "label": "joint Nigeria-US strikes against ISIL fighters in the northeast", "src": "https://www.aljazeera.com/news/2026/5/18/us-military-carries-out-more-strikes-against-isil-fighters-in-nigeria"},
+      "summary": "The Government of Nigeria, with US forces conducting strikes and advisory support, fights the Islamic State (IS) affiliates in Nigeria. US strikes began on Islamic State camps in Sokoto state on 25 December 2025 and were extended to the northeast in May 2026 alongside Nigerian forces; Boko Haram and ISWAP operate in the northeast.",
+      "summarySrc": ["https://www.pbs.org/newshour/world/what-to-know-about-the-islamic-state-militants-targeted-by-u-s-airstrikes-in-northwest-nigeria", "https://www.aljazeera.com/news/2026/5/18/us-military-carries-out-more-strikes-against-isil-fighters-in-nigeria"],
+      "sides": [
+        {
+          "id": "a", "role": "blue",
+          "basis": "Nigeria's UN seat is held by the federal government (civil war rule)",
+          "basisSrc": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia",
+          "parties": [{"name": "Government of Nigeria", "n": "Nigeria", "kind": "state", "src": "https://ucdp.uu.se/conflict/13641"}]
+        },
+        {
+          "id": "b", "role": "red",
+          "basis": "Armed group fighting the government that holds the UN seat",
+          "basisSrc": null,
+          "parties": [{"name": "Islamic State (IS) affiliates in Nigeria (incl. Lakurawa, as reported)", "n": null, "kind": "armed group", "src": "https://www.pbs.org/newshour/world/what-to-know-about-the-islamic-state-militants-targeted-by-u-s-airstrikes-in-northwest-nigeria"}]
+        }
+      ],
+      "backers": [
+        {"n": "United States", "side": "a", "kind": "strikes", "from": "2025-12-25", "to": null, "src": "https://www.pbs.org/newshour/world/what-to-know-about-the-islamic-state-militants-targeted-by-u-s-airstrikes-in-northwest-nigeria"}
+      ],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/13641",
+        "https://www.pbs.org/newshour/world/what-to-know-about-the-islamic-state-militants-targeted-by-u-s-airstrikes-in-northwest-nigeria",
+        "https://www.aljazeera.com/news/2026/5/18/us-military-carries-out-more-strikes-against-isil-fighters-in-nigeria",
+        "https://www.aljazeera.com/amp/news/2026/5/20/nigeria-says-joint-us-strikes-kill-175-isil-fighters-in-countrys-northeast",
+        "https://www.csis.org/analysis/why-did-united-states-conduct-strikes-nigeria"
+      ],
+      "notes": "The 175 fighters killed in May 2026 is a Nigerian government claim and is not recorded as a casualty row (it is an opposing-fighter figure, not an accepted casualty type). Lakurawa is linked to IS in reporting but its affiliation is analyst-assessed. Cameroon and Niger, listed by UCDP as second government parties, are not sourced here. The 2025-12-25 US strike date is from PBS/AP reporting."
+    },
+    {
+      "ucdp": 119,
+      "drop": false,
+      "dropReason": null,
+      "name": "Nigeria: UCDP 119 (name not resolved)",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Nigeria"],
+      "centre": [7.5, 9.0],
+      "start": {"date": null, "label": "no UCDP start date in the job file; not sourced", "src": "https://ucdp.uu.se/conflict/119"},
+      "roots": null,
+      "phase": null,
+      "summary": "UCDP conflict 119 is listed for Nigeria with battle deaths for Nov 2025 to Oct 2026, but the job file gives only the placeholder name 'XXX475' for both sides. The parties and the nature of the conflict could not be identified from the sources accessible in this run.",
+      "summarySrc": ["https://ucdp.uu.se/conflict/119"],
+      "sides": [
+        {
+          "id": "a", "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "Unresolved (UCDP side a listed as 'XXX475')", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/119"}]
+        },
+        {
+          "id": "b", "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "Unresolved (UCDP side b listed as 'XXX475')", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/119"}]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://ucdp.uu.se/conflict/119"],
+      "notes": "UCDP page is JavaScript-rendered and could not be read. The side names 'XXX475' look like a placeholder in the UCDP export, so the conflict's real name, parties, type and start date are unknown. Do not publish this entry until the UCDP name is confirmed. Its province list is the same as conflict 13641 (all Nigerian states), which is suspicious and may be a data artefact. Battle deaths (2116) come from the job file."
+    },
+    {
+      "ucdp": 325,
+      "drop": false,
+      "dropReason": null,
+      "name": "Pakistan: BRAS",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Pakistan"],
+      "centre": [65.5, 28.5],
+      "start": {"date": "1973-05-18", "label": "UCDP conflict start date", "src": "https://ucdp.uu.se/conflict/325"},
+      "roots": null,
+      "phase": {"date": "2026-01", "label": "coordinated BLA offensive across Balochistan", "src": "https://www.ksat.com/news/world/2026/01/31/coordinated-attacks-by-baloch-separatists-kill-10-security-personnel-in-pakistan/"},
+      "summary": "The Government of Pakistan fights the Baloch Republican Army (BRAS, as listed by UCDP) and related Baloch separatist groups in Balochistan. A coordinated BLA offensive in January 2026 and further attacks in July 2026 killed security personnel and civilians; Balochistan was the most affected province for most of 2026.",
+      "summarySrc": ["https://www.euaa.europa.eu/pakistan-country-focus/421-balochistan", "https://www.aljazeera.com/news/2026/9/9/pakistan-faces-new-frontier-against-attacks-balochistans-pashtun-areas", "https://www.ksat.com/news/world/2026/01/31/coordinated-attacks-by-baloch-separatists-kill-10-security-personnel-in-pakistan/"],
+      "sides": [
+        {
+          "id": "a", "role": "blue",
+          "basis": "Pakistan's UN seat is held by the government (civil war rule)",
+          "basisSrc": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia",
+          "parties": [{"name": "Government of Pakistan", "n": "Pakistan", "kind": "state", "src": "https://ucdp.uu.se/conflict/325"}]
+        },
+        {
+          "id": "b", "role": "red",
+          "basis": "Armed group fighting the government that holds the UN seat",
+          "basisSrc": null,
+          "parties": [{"name": "BRAS (Baloch separatist groups, as listed by UCDP; BLA reported in attacks)", "n": null, "kind": "armed group", "src": "https://www.ksat.com/news/world/2026/01/31/coordinated-attacks-by-baloch-separatists-kill-10-security-personnel-in-pakistan/"}]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [
+        {"type": "military_killed", "value": 38, "low": null, "high": null, "period": "four days, early July 2026", "asOf": "2026-07", "srcName": "Pakistan military (via Arab News)", "src": "https://www.arabnews.com/node/2650117/pakistan"}
+      ],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/325",
+        "https://www.arabnews.com/node/2650117/pakistan",
+        "https://www.ksat.com/news/world/2026/01/31/coordinated-attacks-by-baloch-separatists-kill-10-security-personnel-in-pakistan/",
+        "https://www.euaa.europa.eu/pakistan-country-focus/421-balochistan",
+        "https://www.dawn.com/news/amp/1970607"
+      ],
+      "notes": "The 38 military deaths are the Pakistan military's own statement (with 4 civilians), reported by Arab News; it covers both Baloch and TTP attacks in that period, so it is recorded here only. The January 2026 civilian toll (31 to 33) is from EUAA and AP, which are not accepted civilian-death sources, so not recorded. No OHCHR or UN figure for 2026 found. No control source found."
+    },
+    {
+      "ucdp": 222,
+      "drop": false,
+      "dropReason": null,
+      "name": "Myanmar (Burma): NUG, PSLF",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Myanmar"],
+      "centre": [96.5, 21.5],
+      "start": {"date": "1948-02-29", "label": "UCDP conflict start date", "src": "https://ucdp.uu.se/conflict/222"},
+      "roots": null,
+      "phase": {"date": "2026-04", "label": "junta recaptured Falam; military regaining ground in 2026", "src": "https://warontherocks.com/misreading-myanmars-war-why-the-juntas-recent-gains-dont-mean-imminent-victory"},
+      "summary": "The State Administration Council military government of Myanmar fights the National Unity Government (NUG) and its allied People's Defence Forces and ethnic armed organisations, including the PSLF as listed by UCDP. The junta regained some ground in 2026 (e.g. Falam in April); open-source estimates of territorial control differ widely.",
+      "summarySrc": ["https://www.aljazeera.com/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war", "https://www.cfr.org/blog/myanmars-junta-forces-are-gaining-back-ground-presaging-long-term-quagmire"],
+      "sides": [
+        {
+          "id": "a", "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "Government of Myanmar (Burma) (military government)", "n": "Myanmar", "kind": "state", "src": "https://ucdp.uu.se/conflict/222"}]
+        },
+        {
+          "id": "b", "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "National Unity Government (NUG)", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war"},
+            {"name": "PSLF (as listed by UCDP)", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/222"}
+          ]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/222",
+        "https://www.aljazeera.com/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war",
+        "https://www.cfr.org/blog/myanmars-junta-forces-are-gaining-back-ground-presaging-long-term-quagmire",
+        "https://warontherocks.com/misreading-myanmars-war-why-the-juntas-recent-gains-dont-mean-imminent-victory",
+        "https://www.idea.int/publications/catalogue/html/myanmars-fragmented-future-evolving-governance-and-conflict-dynamics"
+      ],
+      "notes": "Side a is a rival-government case (the UN seat is disputed), so grey per rule 3. Control: the 40% opposition / 35% junta split is from an open-source tally cited by SCEF (an advocacy group), and the 2024 CFR/BBC figures predate the 2026 shifts; neither is an accepted dated control source, so method none. No accepted casualty figure for 2026 found."
+    },
+    {
+      "ucdp": 14609,
+      "drop": false,
+      "dropReason": null,
+      "name": "Iran, Israel: Government of Israel",
+      "type": "interstate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Lebanon"],
+      "centre": [35.5, 33.8],
+      "start": {"date": "2026-02-28", "label": "US and Israeli strikes on Iran begin the war; Hezbollah fires on Israel shortly afterwards", "src": "https://www.nbcdfw.com/news/national-international/iran-war-us-israel-middle-east-april-16/4010963/?amp=1"},
+      "roots": {"date": "2017-03-19", "label": "UCDP conflict start date", "src": "https://ucdp.uu.se/conflict/14609"},
+      "phase": null,
+      "summary": "Iran and Israel (with US forces) are in a war that began with US and Israeli strikes on Iran on 28 February 2026; Hezbollah began firing on Israel shortly afterwards, and Israel-Hezbollah fighting in Lebanon continued under ceasefires announced from 16 April 2026. The Security Council passed a March 2026 resolution demanding an end to Iranian attacks on Gulf states.",
+      "summarySrc": ["https://www.nbcdfw.com/news/national-international/iran-war-us-israel-middle-east-april-16/4010963/?amp=1", "https://unsco.unmissions.org/sites/default/files/2026-07/n2617597.pdf", "https://www.securitycouncilreport.org/monthly-forecast/2026-10/lebanon-40.php"],
+      "sides": [
+        {
+          "id": "a", "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "Government of Iran", "n": "Iran", "kind": "state", "src": "https://ucdp.uu.se/conflict/14609"}]
+        },
+        {
+          "id": "b", "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "Government of Israel", "n": "Israel", "kind": "state", "src": "https://ucdp.uu.se/conflict/14609"}]
+        }
+      ],
+      "backers": [
+        {"n": "United States", "side": "b", "kind": "strikes", "from": "2026-02-28", "to": null, "src": "https://www.nbcdfw.com/news/national-international/iran-war-us-israel-middle-east-april-16/4010963/?amp=1"}
+      ],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/14609",
+        "https://www.nbcdfw.com/news/national-international/iran-war-us-israel-middle-east-april-16/4010963/?amp=1",
+        "https://unsco.unmissions.org/sites/default/files/2026-07/n2617597.pdf",
+        "https://www.securitycouncilreport.org/monthly-forecast/2026-10/lebanon-40.php",
+        "https://dppa.un.org/en/node/135614"
+      ],
+      "notes": "Role: no UNGA/UNSC resolution found naming an aggressor in this interstate war (the March 2026 resolution concerns Iranian attacks on Gulf states, not the Iran-Israel war as such), so grey per rule 3; a UN source should be checked before any red/blue assignment. Countries are the job file's 'Lebanon' only; the war is primarily Iran-Israel with Lebanon as a theatre; a country list (Iran, Israel, Lebanon) should be confirmed by the build owner. Hezbollah is not a UCDP side here but is a party in the Lebanon theatre (not sourced as a formal side). The 'start' date is the 28 Feb 2026 war start, not the UCDP 2017 start, which is in roots. UNIFIL ends 31 Dec 2026 under resolution 2790. Battle deaths (1222) from job file. No accepted casualty or control source found."
+    }
+  ]
+}

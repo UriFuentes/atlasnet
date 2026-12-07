@@ -1,0 +1,95 @@
+{
+  "job": 20,
+  "conflicts": [
+    {
+      "ucdp": null,
+      "drop": true,
+      "dropReason": "Could not open a RULAC page (rulac.org now redirects to warwatch.ch, whose pages were not readable) or a dated UN mission page for this dispute. Only search snippets were available, and snippets are not sources under the rules. Re-check RULAC's Abkhazia/South Ossetia occupation entry and UNOMIG/UN status before re-adding.",
+      "name": "Abkhazia and South Ossetia (Georgia)",
+      "type": "occupation",
+      "tier": "frozen",
+      "countries": ["Georgia"],
+      "sources": [],
+      "notes": "No fetchable RULAC classification (the search snippet described Russia as occupying power, but the page itself was not read). UNOMIG, the former UN observer mission, is not a current mission per the sources reviewed. The OHCHR A/HRC/62/58 report and CoE SG/Inf(2026)33 are candidates for later civilian-casualty work but were not read."
+    },
+    {
+      "ucdp": null,
+      "drop": false,
+      "dropReason": null,
+      "name": "Golan Heights",
+      "type": "occupation",
+      "tier": "frozen",
+      "frozenBasis": {
+        "text": "UN Disengagement Observer Force (UNDOF) maintains the ceasefire between Israel and Syria and supervises the area of separation in the Golan Heights. Its mandate was extended by Security Council resolution 2824 (2026) to 31 December 2026.",
+        "src": "https://news.un.org/en/story/2026/06/1167813"
+      },
+      "countries": ["Syria"],
+      "centre": [35.8, 33.0],
+      "start": {
+        "date": null,
+        "label": "Israeli occupation of the Golan Heights from June 1967 (per RULAC summary; RULAC page not read)",
+        "src": null
+      },
+      "roots": null,
+      "phase": null,
+      "summary": "Israel has held the Syrian Golan Heights since the 1967 war, and the 1981 Golan Heights Law applied Israeli law there, which the Security Council condemned in resolution 497. UNDOF continues to monitor the ceasefire and the area of separation, and its mandate was renewed on 25 June 2026 until 31 December 2026.",
+      "summarySrc": ["https://jns.org/un-peacekeeping-force-along-israel-syria-border-renewed-for-six-months/", "https://news.un.org/en/story/2026/06/1167813"],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "Israel", "n": "Israel", "kind": "state", "src": "https://news.un.org/en/story/2026/06/1167813"}]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [{"name": "Syria", "n": "Syria", "kind": "state", "src": "https://news.un.org/en/story/2026/06/1167813"}]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": []
+      },
+      "sources": [
+        "https://news.un.org/en/story/2026/06/1167813",
+        "https://jns.org/un-peacekeeping-force-along-israel-syria-border-renewed-for-six-months/"
+      ],
+      "notes": "Frozen seed kept on the UNDOF basis (verified from the UN News article dated 25 June 2026). Start date not sourced: the RULAC page (rulac.org, now redirecting to warwatch.ch) could not be read, so start is null. No dated control map or sourced casualty figure was found. Side roles are grey because no UN resolution naming an occupying power was verified. Party names are state names only; no armed party is relevant to this frozen dispute. Gaps: start date source, control map (ISW/UN OCHA), UN OHCHR figures."
+    },
+    {
+      "ucdp": null,
+      "drop": true,
+      "dropReason": "No readable current UN observer mission page or RULAC entry: the UNMOGIP mandate and home pages returned HTTP 403, and only search snippets were available. Re-check UNMOGIP's current status (ceasefire/LoC monitoring, Security Council resolution 307 (1971)) and re-add if sourced.",
+      "name": "Kashmir (India-Pakistan Line of Control)",
+      "type": "interstate",
+      "tier": "frozen",
+      "countries": ["India", "Pakistan"],
+      "sources": [],
+      "notes": "UNMOGIP is a plausible basis (it monitors the ceasefire line, per the UN mission's search snippet) but the page could not be read. Security Council resolution 307 (1971) text could not be fetched either (undocs.org 403)."
+    },
+    {
+      "ucdp": null,
+      "drop": true,
+      "dropReason": "No RULAC classification of an ongoing occupation or armed conflict and no UN peacekeeping/observer mission monitoring a ceasefire line was found. The UN Command for the armistice is not a peacekeeping or observer mission, and RULAC could not be read.",
+      "name": "Korean Peninsula (armistice)",
+      "type": "interstate",
+      "tier": "frozen",
+      "countries": ["North Korea", "South Korea"],
+      "sources": [],
+      "notes": "Not researched further after the basis check. The 1953 armistice (27 July 1953) is the obvious start date if the seed is re-admitted with a source."
+    }
+  ]
+}

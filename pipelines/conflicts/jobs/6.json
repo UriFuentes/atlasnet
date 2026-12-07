@@ -1,0 +1,369 @@
+{
+ "job": 6,
+ "conflicts": [
+  {
+   "ucdp": 13639,
+   "name": "Niger: IS",
+   "type": "internationalized",
+   "countries": [
+    "Niger"
+   ],
+   "side_a": "Government of Niger",
+   "side_a_2nd": "Government of Burkina Faso, Government of Mali, Government of Nigeria",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 535,
+   "period": "2025",
+   "ucdpStart": "2015-03-26",
+   "src": "https://ucdp.uu.se/conflict/13639",
+   "regions": {
+    "NER": [
+     [
+      "NE-5",
+      "Tahoua"
+     ],
+     [
+      "NE-3",
+      "Dosso"
+     ],
+     [
+      "NE-2",
+      "Diffa"
+     ],
+     [
+      "NE-4",
+      "Maradi"
+     ],
+     [
+      "NE-7",
+      "Zinder"
+     ],
+     [
+      "NE-6",
+      "Tillabéri"
+     ],
+     [
+      "NE-1",
+      "Agadez"
+     ],
+     [
+      "NE-8",
+      "Niamey"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 299,
+   "name": "Syria: Military Council for the Liberation of Syria",
+   "type": "intrastate",
+   "countries": [
+    "Syria"
+   ],
+   "side_a": "Government of Syria",
+   "side_a_2nd": "",
+   "side_b": "Military Council for the Liberation of Syria",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 500,
+   "period": "2025",
+   "ucdpStart": "1966-02-23",
+   "src": "https://ucdp.uu.se/conflict/299",
+   "regions": {
+    "SYR": [
+     [
+      "SYR-1",
+      "UNDOF"
+     ],
+     [
+      "SY-HI",
+      "Homs (Hims)"
+     ],
+     [
+      "SY-TA",
+      "Tartus"
+     ],
+     [
+      "SY-RD",
+      "Rif Dimashq"
+     ],
+     [
+      "SY-HA",
+      "Hasaka (Al Haksa)"
+     ],
+     [
+      "SY-RA",
+      "Ar Raqqah"
+     ],
+     [
+      "SY-HL",
+      "Aleppo"
+     ],
+     [
+      "SY-ID",
+      "Idlib"
+     ],
+     [
+      "SY-LA",
+      "Lattakia"
+     ],
+     [
+      "SY-SU",
+      "As Suwayda'"
+     ],
+     [
+      "SY-DR",
+      "Dar`a"
+     ],
+     [
+      "SY-DY",
+      "Dayr Az Zawr"
+     ],
+     [
+      "SY-QU",
+      "Quneitra"
+     ],
+     [
+      "SY-HM",
+      "Hamah"
+     ],
+     [
+      "SY-DI",
+      "Damascus"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 413,
+   "name": "Ethiopia: OLA",
+   "type": "internationalized",
+   "countries": [
+    "Ethiopia"
+   ],
+   "side_a": "Government of Ethiopia",
+   "side_a_2nd": "Government of Kenya",
+   "side_b": "OLA",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 477,
+   "period": "2025",
+   "ucdpStart": "1974-08-31",
+   "src": "https://ucdp.uu.se/conflict/413",
+   "regions": {
+    "ETH": [
+     [
+      "ET-SN",
+      "Southern Nations, Nationalities and Peoples"
+     ],
+     [
+      "ET-SO",
+      "Somali"
+     ],
+     [
+      "ET-AF",
+      "Afar"
+     ],
+     [
+      "ET-AM",
+      "Amhara"
+     ],
+     [
+      "ET-TI",
+      "Tigray"
+     ],
+     [
+      "ET-BE",
+      "Benshangul-Gumaz"
+     ],
+     [
+      "ET-GA",
+      "Gambela Peoples"
+     ],
+     [
+      "ET-OR",
+      "Oromiya"
+     ],
+     [
+      "ET-DD",
+      "Dire Dawa"
+     ],
+     [
+      "ET-AA",
+      "Addis Ababa"
+     ],
+     [
+      "ET-HA",
+      "Harari People"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 227,
+   "name": "India: CPI-Maoist",
+   "type": "intrastate",
+   "countries": [
+    "India"
+   ],
+   "side_a": "Government of India",
+   "side_a_2nd": "",
+   "side_b": "CPI-Maoist",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 417,
+   "period": "2025",
+   "ucdpStart": "1948-05-01",
+   "src": "https://ucdp.uu.se/conflict/227",
+   "regions": {
+    "IND": [
+     [
+      "IN-LA",
+      "Ladakh"
+     ],
+     [
+      "IN-AR",
+      "Arunachal Pradesh"
+     ],
+     [
+      "IN-SK",
+      "Sikkim"
+     ],
+     [
+      "IN-WB",
+      "West Bengal"
+     ],
+     [
+      "IN-AS",
+      "Assam"
+     ],
+     [
+      "IN-UT",
+      "Uttarakhand"
+     ],
+     [
+      "IN-NL",
+      "Nagaland"
+     ],
+     [
+      "IN-MN",
+      "Manipur"
+     ],
+     [
+      "IN-MZ",
+      "Mizoram"
+     ],
+     [
+      "IN-TR",
+      "Tripura"
+     ],
+     [
+      "IN-ML",
+      "Meghalaya"
+     ],
+     [
+      "IN-PB",
+      "Punjab"
+     ],
+     [
+      "IN-RJ",
+      "Rajasthan"
+     ],
+     [
+      "IN-GJ",
+      "Gujarat"
+     ],
+     [
+      "IN-HP",
+      "Himachal Pradesh"
+     ],
+     [
+      "IN-JK",
+      "Jammu and Kashmir"
+     ],
+     [
+      "IN-BR",
+      "Bihar"
+     ],
+     [
+      "IN-UP",
+      "Uttar Pradesh"
+     ],
+     [
+      "IN-AP",
+      "Andhra Pradesh"
+     ],
+     [
+      "IN-OR",
+      "Odisha"
+     ],
+     [
+      "IN-DH",
+      "Dadra and Nagar Haveli and Daman and Diu"
+     ],
+     [
+      "IN-MH",
+      "Maharashtra"
+     ],
+     [
+      "IN-GA",
+      "Goa"
+     ],
+     [
+      "IN-KA",
+      "Karnataka"
+     ],
+     [
+      "IN-KL",
+      "Kerala"
+     ],
+     [
+      "IN-PY",
+      "Puducherry"
+     ],
+     [
+      "IN-TN",
+      "Tamil Nadu"
+     ],
+     [
+      "IN-LD",
+      "Lakshadweep"
+     ],
+     [
+      "IN-AN",
+      "Andaman and Nicobar"
+     ],
+     [
+      "IN-JH",
+      "Jharkhand"
+     ],
+     [
+      "IN-DL",
+      "Delhi"
+     ],
+     [
+      "IN-CH",
+      "Chandigarh"
+     ],
+     [
+      "IN-MP",
+      "Madhya Pradesh"
+     ],
+     [
+      "IN-CT",
+      "Chhattisgarh"
+     ],
+     [
+      "IN-HR",
+      "Haryana"
+     ],
+     [
+      "IN-TG",
+      "Telangana"
+     ]
+    ]
+   }
+  }
+ ]
+}

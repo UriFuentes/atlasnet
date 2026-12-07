@@ -1,0 +1,150 @@
+{
+  "job": 7,
+  "conflicts": [
+    {
+      "ucdp": 223,
+      "drop": false,
+      "dropReason": null,
+      "name": "Myanmar (Burma): Arakan Army / United League of Arakan",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Myanmar"],
+      "centre": [93.6, 19.5],
+      "start": {"date": "1948-01-31", "label": "UCDP conflict start (Myanmar/Burma conflict, id 223, as copied from the job)", "src": "https://ucdp.uu.se/conflict/223"},
+      "roots": null,
+      "phase": null,
+      "summary": "The Arakan Army (AA), the armed wing of the United League of Arakan (ULA), is fighting Myanmar's military government for control of Rakhine State. According to Al Jazeera (Aug 2025) the AA held 14 of Rakhine's 17 townships; later reports (Irrawaddy, 2026) describe the junta still holding Sittwe, Kyaukphyu and Manaung, with fighting near Sittwe.",
+      "summarySrc": ["https://www.aljazeera.com/features/2025/8/23/china-india-watch-as-myanmar-rebels-advance-on-strategic-western-frontier", "https://irrawaddy.com/news/war-against-the-junta/arakan-army-mounts-post-election-battle-for-key-rakhine-towns.html"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Myanmar (Burma) (military authorities)", "n": "Myanmar", "kind": "state", "src": "https://ucdp.uu.se/conflict/223"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Arakan Army (AA) / United League of Arakan (ULA)", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/features/2025/8/23/china-india-watch-as-myanmar-rebels-advance-on-strategic-western-frontier"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null,
+                  "srcName": null, "src": null, "licence": null,
+                  "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/223",
+        "https://www.aljazeera.com/features/2025/8/23/china-india-watch-as-myanmar-rebels-advance-on-strategic-western-frontier",
+        "https://irrawaddy.com/news/war-against-the-junta/arakan-army-mounts-post-election-battle-for-key-rakhine-towns.html",
+        "https://www.irrawaddy.com/?p=154180"
+      ],
+      "notes": "Start date: no source found for the start of the AA/ULA offensive; the UCDP start is copied from the job and is for the broader conflict. Sides: Myanmar's UN seat is disputed, so grey per rule 3; no UN resolution applies. Control: no dated admin-1 control map found (searches returned none; the ANU/TNI/Irrawaddy map pages were not opened). The 14-of-17-townships figure is a township count, not a province list, so areas are left empty. Current 2026 figures from Irrawaddy and Myanmar Now are only search excerpts (not fetched). Casualties: no OHCHR or UN civilian-death figure found for 2026. Summary rests on the Al Jazeera page (fetched) and an Irrawaddy headline (search excerpt)."
+    },
+    {
+      "ucdp": 289,
+      "drop": false,
+      "dropReason": null,
+      "name": "Colombia: ELN, EMBF, FARC-EMC",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Colombia"],
+      "centre": [-73.0, 7.8],
+      "start": {"date": "1964-12-31", "label": "UCDP conflict start (Colombia conflict, id 289, as copied from the job)", "src": "https://ucdp.uu.se/conflict/289"},
+      "roots": null,
+      "phase": null,
+      "summary": "The Colombian government is fighting the ELN and dissident FARC groups (EMBF, FARC-EMC). In 2026 the UN and EUAA report ELN fighting against a rival FARC dissident faction (Frente 33) in Catatumbo, with spread to urban areas such as Cúcuta since April 2026, and OCHA reports about 7 million people in need.",
+      "summarySrc": ["https://www.euaa.europa.eu/colombia-country-focus/312-ejercito-de-liberacion-nacional-eln", "https://reliefweb.int/report/colombia/acaps-briefing-note-colombia-humanitarian-concerns-vichada-anticipated-impacts-2026-05-february-2026"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Colombia", "n": "Colombia", "kind": "state", "src": "https://ucdp.uu.se/conflict/289"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Ejército de Liberación Nacional (ELN)", "n": null, "kind": "armed group", "src": "https://www.euaa.europa.eu/colombia-country-focus/312-ejercito-de-liberacion-nacional-eln"},
+           {"name": "EMBF (FARC dissident group, as named in UCDP)", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/289"},
+           {"name": "FARC-EMC (FARC dissident group, as named in UCDP)", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/289"}
+         ]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null,
+                  "srcName": null, "src": null, "licence": null,
+                  "areas": [], "polygonSource": null},
+      "sources": [
+        "https://www.euaa.europa.eu/colombia-country-focus/312-ejercito-de-liberacion-nacional-eln",
+        "https://reliefweb.int/report/colombia/acaps-briefing-note-colombia-humanitarian-concerns-vichada-anticipated-impacts-2026-05-february-2026",
+        "https://ucdp.uu.se/conflict/289"
+      ],
+      "notes": "Start: no dated outbreak source found for this dyad (ucdpStart copied from job). Sides: grey because no UN resolution or UN-seat source was fetched for Colombia's government; the UN Verification Mission report (colombia.unmissions.org, n2605628.pdf) returned HTTP 403 and was not read. Control: no dated admin-1 control map found, so no areas. Casualties: UN Verification Mission and OHCHR civilian-death figures could not be read (403); none recorded. Several 2026 summary claims come from search excerpts (EUAA, OCHA/ReliefWeb) and were not fully opened. Displacement figures are excluded (handled by IDMC/UNHCR step). Note: the ELN rows in the job list 'EMBF' and 'FARC-EMC' as UCDP names; I did not verify their current status."
+    },
+    {
+      "ucdp": 297,
+      "drop": false,
+      "dropReason": null,
+      "name": "Nigeria: JAS (Boko Haram) in the Lake Chad basin",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Nigeria", "Chad", "Niger"],
+      "centre": [13.2, 11.8],
+      "start": {"date": "1966-01-15", "label": "UCDP conflict start (Nigeria: JAS, id 297, as copied from the job)", "src": "https://ucdp.uu.se/conflict/297"},
+      "roots": null,
+      "phase": null,
+      "summary": "The Nigerian government, with Chad and Niger acting alongside it, is fighting the jihadist group JAS (Boko Haram, Sadiku faction) in northeast Nigeria and the Lake Chad basin. In May 2026 a JAS-attributed attack on a Chadian base at Barka Tolorom killed at least 23 soldiers, and Chad declared a state of emergency and launched Operation Haskanite.",
+      "summarySrc": ["https://aljazeera.com/news/2026/5/7/chad-declares-national-mourning-after-deadly-boko-haram-ambush", "https://www.aljazeera.com/news/2026/5/5/boko-haram-attack-kills-23-soldiers-in-chads-lake-chad-region"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Nigeria", "n": "Nigeria", "kind": "state", "src": "https://ucdp.uu.se/conflict/297"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Jama'atu Ahlis Sunna (JAS, Boko Haram)", "n": null, "kind": "armed group", "src": "https://acleddata.com/update/africa-overview-april-2026"}]}
+      ],
+      "backers": [
+        {"n": "Chad", "side": "a", "kind": "troops", "from": "2026-05", "to": null, "src": "https://aljazeera.com/news/2026/5/7/chad-declares-national-mourning-after-deadly-boko-haram-ambush"}
+      ],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null,
+                  "srcName": null, "src": null, "licence": null,
+                  "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/297",
+        "https://www.aljazeera.com/news/2026/5/5/boko-haram-attack-kills-23-soldiers-in-chads-lake-chad-region",
+        "https://aljazeera.com/news/2026/5/7/chad-declares-national-mourning-after-deadly-boko-haram-ambush",
+        "https://acleddata.com/update/africa-overview-april-2026"
+      ],
+      "notes": "Backers: Chad's troops are cited for Operation Haskanite against Boko Haram after the May 2026 attack (search excerpt of Al Jazeera 7 May 2026, not fully fetched); the 'from' date is approximate. Niger: UCDP lists it as a side_a_2nd, but no source confirming Niger's troops or strikes was found, so it is not added. Sides: grey because no UN seat or resolution source was fetched for Nigeria; Myanmar-style rule 3 applied. JAS vs ISWAP attribution is uncertain for the Barka Tolorom attack (sources say 'JAS or ISWAP'). Start date: no outbreak source found for the 2026 phase (UCDP start copied from the job). Control: no dated admin-1 control map found. Casualties: no OHCHR or UN civilian-death figure for 2026 found; the 23-24 soldiers killed in Chad is a military figure from a government/wire report, not a 'military_killed' row because it is not tied to a specific UN or official tally beyond the Chadian army statement, so it is recorded only here. The africacenter.org PDF returned 403 and was not read."
+    },
+    {
+      "ucdp": 11345,
+      "drop": false,
+      "dropReason": null,
+      "name": "South Sudan: SPLM/A-IO",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["South Sudan"],
+      "centre": [31.6, 9.5],
+      "start": {"date": "2011-08-20", "label": "UCDP conflict start (South Sudan: SPLM/A-IO, id 11345, as copied from the job)", "src": "https://ucdp.uu.se/conflict/11345"},
+      "roots": null,
+      "phase": {"date": "2026-02", "label": "SPLM-IO and White Army offensives in northern Jonglei (e.g. Baliet, garrisons overrun), and escalating fighting in Greater Upper Nile", "src": "https://news.un.org/en/story/2026/02/1166935"},
+      "summary": "Government forces (SSPDF) are fighting the SPLM/A-IO opposition, with the sharpest fighting in Jonglei and Upper Nile. UN reporting in February 2026 warned of a risk of full-scale war, and the Secretary-General's report of 31 July 2026 recorded clashes in Upper Nile with shifting territorial control. Elections are planned for December 2026.",
+      "summarySrc": ["https://news.un.org/en/story/2026/02/1166935", "https://aljazeera.com/news/2026/2/27/south-sudan-at-risk-of-return-to-full-scale-war-un-report-warns"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of South Sudan (SSPDF)", "n": "South Sudan", "kind": "state", "src": "https://ucdp.uu.se/conflict/11345"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "SPLM/A-IO (with allied White Army fighters in Jonglei, per UN reporting)", "n": null, "kind": "armed group", "src": "https://news.un.org/en/story/2026/02/1166935"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null,
+                  "srcName": null, "src": null, "licence": null,
+                  "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/11345",
+        "https://news.un.org/en/story/2026/02/1166935",
+        "https://aljazeera.com/news/2026/2/27/south-sudan-at-risk-of-return-to-full-scale-war-un-report-warns",
+        "https://reliefweb.int/report/south-sudan/south-sudan-conflict-jonglei-state-flash-update-no-12-13-march-2026"
+      ],
+      "notes": "Sides: grey because no UN seat or resolution source was fetched for South Sudan's government; the UN SG report (unsco.unmissions.org, 31 July 2026) returned HTTP 403, so its figures are not used. Casualties: the SG report figures seen in search excerpts (14 killed in Maban/Tonga/Longochuk; 152 killed in Upper Nile across 29 incidents; 23 killed in 8 SSPDF/militia incidents) are not recorded because the report could not be opened and snippets are not sources; the same report should be read directly. Control: no dated admin-1 control map found, so no areas. Start: 2011-08-20 is the UCDP conflict start; the 2026 phase is from UN News (Feb 2026). Three humanitarian workers killed in Feb 2026 (OCHA, search excerpt) are not recorded as casualties (not a listed type). Displacement is excluded (handled in the UNHCR/IDMC step)."
+    }
+  ]
+}

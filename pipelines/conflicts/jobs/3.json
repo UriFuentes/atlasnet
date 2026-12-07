@@ -1,0 +1,687 @@
+{
+ "job": 3,
+ "conflicts": [
+  {
+   "ucdp": 337,
+   "name": "Somalia: Al-Shabaab",
+   "type": "internationalized",
+   "countries": [
+    "Somalia"
+   ],
+   "side_a": "Government of Somalia",
+   "side_a_2nd": "Government of Djibouti, Government of Egypt, Government of Ethiopia, Government of Ghana, Government of Kenya, Government of Nigeria, Government of Sierra Leone, Government of Uganda, Government of United States of America, Government of Zambia",
+   "side_b": "Al-Shabaab",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 3409,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "1982-01-18",
+   "src": "https://ucdp.uu.se/conflict/337",
+   "regions": {
+    "SOM": [
+     [
+      "SO-NU",
+      "Nugaal"
+     ],
+     [
+      "SO-MU",
+      "Mudug"
+     ],
+     [
+      "SO-GA",
+      "Galguduud"
+     ],
+     [
+      "SO-HI",
+      "Hiiraan"
+     ],
+     [
+      "SO-BK",
+      "Bakool"
+     ],
+     [
+      "SO-GE",
+      "Gedo"
+     ],
+     [
+      "SOM-7",
+      "Somaliland"
+     ],
+     [
+      "SO-BR",
+      "Bari"
+     ],
+     [
+      "SO-JH",
+      "Jubbada Hoose"
+     ],
+     [
+      "SO-JD",
+      "Jubbada Dhexe"
+     ],
+     [
+      "SO-SH",
+      "Shabeellaha Hoose"
+     ],
+     [
+      "SO-BN",
+      "Banaadir"
+     ],
+     [
+      "SO-SD",
+      "Shabeellaha Dhexe"
+     ],
+     [
+      "SO-BY",
+      "Bay"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 360,
+   "name": "Burkina Faso: JNIM",
+   "type": "internationalized",
+   "countries": [
+    "Burkina Faso",
+    "Ghana"
+   ],
+   "side_a": "Government of Burkina Faso",
+   "side_a_2nd": "Government of Niger",
+   "side_b": "JNIM",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 2939,
+   "period": "2025",
+   "ucdpStart": "1987-10-15",
+   "src": "https://ucdp.uu.se/conflict/360",
+   "regions": {
+    "BFA": [
+     [
+      "BF-TAP",
+      "Tapoa"
+     ],
+     [
+      "BF-KMP",
+      "Kompienga"
+     ],
+     [
+      "BF-LER",
+      "Léraba"
+     ],
+     [
+      "BF-COM",
+      "Komoé"
+     ],
+     [
+      "BF-PON",
+      "Poni"
+     ],
+     [
+      "BF-NOU",
+      "Noumbiel"
+     ],
+     [
+      "BF-OUD",
+      "Oudalan"
+     ],
+     [
+      "BF-SOM",
+      "Soum"
+     ],
+     [
+      "BF-LOR",
+      "Loroum"
+     ],
+     [
+      "BF-YAT",
+      "Yatenga"
+     ],
+     [
+      "BF-SOR",
+      "Sourou"
+     ],
+     [
+      "BF-KOS",
+      "Kossi"
+     ],
+     [
+      "BF-BAN",
+      "Banwa"
+     ],
+     [
+      "BF-HOU",
+      "Houet"
+     ],
+     [
+      "BF-KEN",
+      "Kénédougou"
+     ],
+     [
+      "BF-SEN",
+      "Séno"
+     ],
+     [
+      "BF-YAG",
+      "Yagha"
+     ],
+     [
+      "BF-KMD",
+      "Komondjari"
+     ],
+     [
+      "BF-KOP",
+      "Koulpélogo"
+     ],
+     [
+      "BF-BLG",
+      "Boulgou"
+     ],
+     [
+      "BF-NAO",
+      "Nahouri"
+     ],
+     [
+      "BF-SIS",
+      "Sissili"
+     ],
+     [
+      "BF-IOB",
+      "Ioba"
+     ],
+     [
+      "BF-BAL",
+      "Balé"
+     ],
+     [
+      "BF-SNG",
+      "Sanguié"
+     ],
+     [
+      "BF-TUI",
+      "Tuy"
+     ],
+     [
+      "BF-BGR",
+      "Bougouriba"
+     ],
+     [
+      "BF-MOU",
+      "Mou Houn"
+     ],
+     [
+      "BF-KOT",
+      "Kouritenga"
+     ],
+     [
+      "BF-GAN",
+      "Ganzourgou"
+     ],
+     [
+      "BF-ZOU",
+      "Zoundwéogo"
+     ],
+     [
+      "BF-ZIR",
+      "Ziro"
+     ],
+     [
+      "BF-BLK",
+      "Boulkiemdé"
+     ],
+     [
+      "BF-KAD",
+      "Kadiogo"
+     ],
+     [
+      "BF-OUB",
+      "Oubritenga"
+     ],
+     [
+      "BF-GOU",
+      "Gourma"
+     ],
+     [
+      "BF-GNA",
+      "Gnagna"
+     ],
+     [
+      "BF-BAZ",
+      "Bazéga"
+     ],
+     [
+      "BF-KOW",
+      "Kourwéogo"
+     ],
+     [
+      "BF-NAY",
+      "Nayala"
+     ],
+     [
+      "BF-PAS",
+      "Passoré"
+     ],
+     [
+      "BF-ZON",
+      "Zondoma"
+     ],
+     [
+      "BF-NAM",
+      "Namentenga"
+     ],
+     [
+      "BF-SMT",
+      "Sanmatenga"
+     ],
+     [
+      "BF-BAM",
+      "Bam"
+     ]
+    ],
+    "GHA": [
+     [
+      "GH-UE",
+      "Upper East"
+     ],
+     [
+      "GH-NP",
+      "Northern"
+     ],
+     [
+      "GH-TV",
+      "Volta"
+     ],
+     [
+      "GH-BA",
+      "Brong Ahafo"
+     ],
+     [
+      "GH-WP",
+      "Western"
+     ],
+     [
+      "GH-UW",
+      "Upper West"
+     ],
+     [
+      "GH-CP",
+      "Central"
+     ],
+     [
+      "GH-AA",
+      "Greater Accra"
+     ],
+     [
+      "GH-AH",
+      "Ashanti"
+     ],
+     [
+      "GH-EP",
+      "Eastern"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 404,
+   "name": "Pakistan: HGB, IMP, TTP",
+   "type": "intrastate",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ],
+   "side_a": "Government of Pakistan",
+   "side_a_2nd": "",
+   "side_b": "HGB, IMP, TTP",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 2834,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "1990-02-11",
+   "src": "https://ucdp.uu.se/conflict/404",
+   "regions": {
+    "PAK": [
+     [
+      "PK-GB",
+      "Northern Areas"
+     ],
+     [
+      "PK-KP",
+      "K.P."
+     ],
+     [
+      "PK-TA",
+      "F.A.T.A."
+     ],
+     [
+      "PK-BA",
+      "Baluchistan"
+     ],
+     [
+      "PK-PB",
+      "Punjab"
+     ],
+     [
+      "PK-SD",
+      "Sind"
+     ],
+     [
+      "PK-JK",
+      "Azad Kashmir"
+     ],
+     [
+      "PK-IS",
+      "F.C.T."
+     ]
+    ],
+    "AFG": [
+     [
+      "AF-BDS",
+      "Badakhshan"
+     ],
+     [
+      "AF-TAK",
+      "Takhar"
+     ],
+     [
+      "AF-KDZ",
+      "Kunduz"
+     ],
+     [
+      "AF-BAL",
+      "Balkh"
+     ],
+     [
+      "AF-JOW",
+      "Jawzjan"
+     ],
+     [
+      "AF-FYB",
+      "Faryab"
+     ],
+     [
+      "AF-BDG",
+      "Badghis"
+     ],
+     [
+      "AF-HER",
+      "Hirat"
+     ],
+     [
+      "AF-NIM",
+      "Nimroz"
+     ],
+     [
+      "AF-FRA",
+      "Farah"
+     ],
+     [
+      "AF-KNR",
+      "Kunar"
+     ],
+     [
+      "AF-NUR",
+      "Nuristan"
+     ],
+     [
+      "AF-NAN",
+      "Nangarhar"
+     ],
+     [
+      "AF-KHO",
+      "Khost"
+     ],
+     [
+      "AF-PKA",
+      "Paktya"
+     ],
+     [
+      "AF-PIA",
+      "Paktika"
+     ],
+     [
+      "AF-ZAB",
+      "Zabul"
+     ],
+     [
+      "AF-KAN",
+      "Kandahar"
+     ],
+     [
+      "AF-HEL",
+      "Hilmand"
+     ],
+     [
+      "AF-URU",
+      "Uruzgan"
+     ],
+     [
+      "AF-GHA",
+      "Ghazni"
+     ],
+     [
+      "AF-PAR",
+      "Parwan"
+     ],
+     [
+      "AF-KAB",
+      "Kabul"
+     ],
+     [
+      "AF-LAG",
+      "Laghman"
+     ],
+     [
+      "AF-LOG",
+      "Logar"
+     ],
+     [
+      "AF-KAP",
+      "Kapisa"
+     ],
+     [
+      "AF-WAR",
+      "Wardak"
+     ],
+     [
+      "AF-BAM",
+      "Bamyan"
+     ],
+     [
+      "AFG-29",
+      "Parwan"
+     ],
+     [
+      "AF-SAR",
+      "Sari Pul"
+     ],
+     [
+      "AF-GHO",
+      "Ghor"
+     ],
+     [
+      "AF-BGL",
+      "Baghlan"
+     ],
+     [
+      "AF-SAM",
+      "Samangan"
+     ],
+     [
+      "AFG-34",
+      "Uruzgan"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 13641,
+   "name": "Nigeria: IS",
+   "type": "internationalized",
+   "countries": [
+    "Nigeria"
+   ],
+   "side_a": "Government of Nigeria",
+   "side_a_2nd": "Government of Cameroon, Government of Niger, Government of United States of America",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 2216,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "2015-03-15",
+   "src": "https://ucdp.uu.se/conflict/13641",
+   "regions": {
+    "NGA": [
+     [
+      "NG-KE",
+      "Kebbi"
+     ],
+     [
+      "NG-NI",
+      "Niger"
+     ],
+     [
+      "NG-KW",
+      "Kwara"
+     ],
+     [
+      "NG-OG",
+      "Ogun"
+     ],
+     [
+      "NG-OY",
+      "Oyo"
+     ],
+     [
+      "NG-LA",
+      "Lagos"
+     ],
+     [
+      "NG-BO",
+      "Borno"
+     ],
+     [
+      "NG-AD",
+      "Adamawa"
+     ],
+     [
+      "NG-TA",
+      "Taraba"
+     ],
+     [
+      "NG-BE",
+      "Benue"
+     ],
+     [
+      "NG-CR",
+      "Cross River"
+     ],
+     [
+      "NG-SO",
+      "Sokoto"
+     ],
+     [
+      "NG-ZA",
+      "Zamfara"
+     ],
+     [
+      "NG-YO",
+      "Yobe"
+     ],
+     [
+      "NG-KT",
+      "Katsina"
+     ],
+     [
+      "NG-JI",
+      "Jigawa"
+     ],
+     [
+      "NG-ON",
+      "Ondo"
+     ],
+     [
+      "NG-DE",
+      "Delta"
+     ],
+     [
+      "NG-BY",
+      "Bayelsa"
+     ],
+     [
+      "NG-RI",
+      "Rivers"
+     ],
+     [
+      "NG-AK",
+      "Akwa Ibom"
+     ],
+     [
+      "NG-AB",
+      "Abia"
+     ],
+     [
+      "NG-EB",
+      "Ebonyi"
+     ],
+     [
+      "NG-AN",
+      "Anambra"
+     ],
+     [
+      "NG-ED",
+      "Edo"
+     ],
+     [
+      "NG-BA",
+      "Bauchi"
+     ],
+     [
+      "NG-PL",
+      "Plateau"
+     ],
+     [
+      "NG-NA",
+      "Nassarawa"
+     ],
+     [
+      "NG-GO",
+      "Gombe"
+     ],
+     [
+      "NG-EN",
+      "Enugu"
+     ],
+     [
+      "NG-KO",
+      "Kogi"
+     ],
+     [
+      "NG-OS",
+      "Osun"
+     ],
+     [
+      "NG-IM",
+      "Imo"
+     ],
+     [
+      "NG-EK",
+      "Ekiti"
+     ],
+     [
+      "NG-KD",
+      "Kaduna"
+     ],
+     [
+      "NG-KN",
+      "Kano"
+     ],
+     [
+      "NG-FC",
+      "Federal Capital Territory"
+     ]
+    ]
+   }
+  }
+ ]
+}

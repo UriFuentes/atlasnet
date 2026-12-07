@@ -1,0 +1,164 @@
+{
+  "job": 8,
+  "conflicts": [
+    {
+      "ucdp": 294,
+      "drop": false,
+      "dropReason": null,
+      "name": "Cambodia–Thailand border conflict",
+      "type": "interstate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Thailand", "Cambodia"],
+      "centre": [103.6, 14.3],
+      "start": {"date": "2025-07-24", "label": "clashes near the Ta Moan Thom temple area on the disputed border", "src": "https://www.aljazeera.com/news/2025/7/24/thai-military-reports-clash-with-cambodian-troops-at-disputed-border-area"},
+      "roots": {"date": "1975-12-15", "label": "UCDP-recorded start of the dispute", "src": "https://ucdp.uu.se/conflict/294"},
+      "phase": {"date": "2025-12-08", "label": "fighting resumes; Thailand launches air strikes along the border", "src": "https://www.aljazeera.com/news/2025/12/8/thailand-launches-air-raids-along-border-with-cambodia-after-deadly-clashes"},
+      "summary": "Thailand and Cambodia fight over undemarcated sections of their 817 km land border, with clashes and Thai air strikes in 2025. A ceasefire was agreed on 27 December 2025 under which both sides keep current troop positions. Military officials held talks in late November 2026, and the ceasefire was reported to be holding, though ASEAN has warned it is fragile.",
+      "summarySrc": [
+        "https://www.aljazeera.com/news/2025/12/27/thailand-and-cambodia-agree-on-ceasefire-cambodia-defence-ministry-says",
+        "https://www.yahoo.com/news/articles/thailand-cambodia-agree-immediate-ceasefire-071022911.html",
+        "https://www.csis.org/blogs/latest-southeast-asia/latest-southeast-asia-thailand-cambodia-disputes-ongoing-one-year-after"
+      ],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Cambodia", "n": "Cambodia", "kind": "state", "src": "https://ucdp.uu.se/conflict/294"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Thailand", "n": "Thailand", "kind": "state", "src": "https://ucdp.uu.se/conflict/294"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [
+        {"type": "killed_total", "value": 12, "low": null, "high": null, "period": "July 2025 clashes (initial round)", "asOf": "2025-07-28", "srcName": "PBS NewsHour", "src": "https://www.pbs.org/newshour/world/a-mine-exploded-along-the-thailand-cambodia-border-now-border-clashes-have-killed-at-least-12-people"}
+      ],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/294",
+        "https://www.aljazeera.com/news/2025/7/24/thai-military-reports-clash-with-cambodian-troops-at-disputed-border-area",
+        "https://www.aljazeera.com/news/2025/12/8/thailand-launches-air-raids-along-border-with-cambodia-after-deadly-clashes",
+        "https://www.aljazeera.com/news/2025/12/27/thailand-and-cambodia-agree-on-ceasefire-cambodia-defence-ministry-says",
+        "https://www.csis.org/blogs/latest-southeast-asia/latest-southeast-asia-thailand-cambodia-disputes-ongoing-one-year-after",
+        "https://www.ecoi.net/en/file/local/2145939/359-cambodia-thailand-thaw.pdf"
+      ],
+      "notes": "Grey: no UN GA/SC resolution or ICJ ruling names an aggressor, so rule 1 does not apply. Civilian and military death totals from official or UN sources not found; the 12-killed figure is a 2025 press count for the initial round and is not a cumulative total. No dated control source (map) found, so method none. Several search results carry 2026 dates for 2025 events; the status summary relies on late-2026 reporting (Crisis Group 9 Oct 2026, military talks 27 Nov 2026) that I could not open directly. No state backers identified. Displacement figures skipped per instructions."
+    },
+    {
+      "ucdp": 14845,
+      "drop": false,
+      "dropReason": null,
+      "name": "Mozambique: Islamic State insurgency in Cabo Delgado",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Mozambique"],
+      "centre": [40.0, -12.3],
+      "start": {"date": "2019-06-04", "label": "UCDP-recorded start of the conflict", "src": "https://ucdp.uu.se/conflict/14845"},
+      "roots": null,
+      "phase": null,
+      "summary": "The Islamic State affiliate in Mozambique (ISM) continues attacks in Cabo Delgado, which in 2026 spread to all 17 districts of the province and into western Niassa. Mozambican government forces, with Rwandan forces deployed in the province, respond to the attacks, and civilians are targeted and displaced.",
+      "summarySrc": [
+        "https://acleddata.com/update/mozambique-conflict-monitor-update-october-2026",
+        "https://aljazeera.com/news/2026/8/26/why-northern-mozambiques-surging-violence-is-worsening-displacement-crisis"
+      ],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Mozambique", "n": "Mozambique", "kind": "state", "src": "https://ucdp.uu.se/conflict/14845"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Islamic State Mozambique", "n": null, "kind": "armed group", "src": "https://acleddata.com/report/preaching-coercion-and-sectarianism-how-islamic-state-building-stronghold-mozambique"}]}
+      ],
+      "backers": [
+        {"n": "Rwanda", "side": "a", "kind": "troops", "from": null, "to": null, "src": "https://acleddata.com/update/mozambique-conflict-monitor-update-6-may-2026"}
+      ],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/14845",
+        "https://acleddata.com/update/mozambique-conflict-monitor-update-october-2026",
+        "https://acleddata.com/update/mozambique-conflict-monitor-update-6-may-2026",
+        "https://acleddata.com/update/mozambique-conflict-monitor-update-17-june-2026",
+        "https://aljazeera.com/news/2026/8/26/why-northern-mozambiques-surging-violence-is-worsening-displacement-crisis",
+        "https://acleddata.com/expert-comment/why-islamic-state-mozambique-expanding-its-reach-niassa"
+      ],
+      "notes": "Grey: type is internationalized, not a civil war, and no UN resolution names a side; rule 2 was not applied. UCDP lists Tanzania as a side_a supporter; I found no source confirming Tanzanian troops, so it is omitted. Rwanda is listed from the ACLED June/May 2026 updates, which mention Rwandan forces (ACLED's update does not give a deployment date; left null). Civilian and military death totals from UN or official sources not found; ACLED figures were not used per rules. No dated admin-1 control source found, so method none. Displacement skipped per instructions."
+    },
+    {
+      "ucdp": 430,
+      "drop": false,
+      "dropReason": null,
+      "name": "Niger: JNIM insurgency and Islamic State Sahel attacks",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Niger"],
+      "centre": [1.5, 14.2],
+      "start": {"date": "1991-10-25", "label": "UCDP-recorded start of the conflict", "src": "https://ucdp.uu.se/conflict/430"},
+      "roots": null,
+      "phase": {"date": "2026-01-18", "label": "Islamic State Sahel attacks on Bossieye and Alfaga villages in Tillaberi", "src": "https://www.hrw.org/news/2026/02/12/niger-islamist-armed-group-massacres-villagers-in-west"},
+      "summary": "Armed Islamist groups fight the Niger government, mainly in the western Tillaberi and Tahoua regions. In 2026 the Islamic State Sahel and JNIM both carried out major attacks, including on army bases and a June 2026 attack on Niamey airport. Villagers are targeted in attacks attributed to IS Sahel.",
+      "summarySrc": [
+        "https://www.hrw.org/news/2026/02/12/niger-islamist-armed-group-massacres-villagers-in-west",
+        "https://www.criticalthreats.org/analysis/jnim-alqaeda-issp-isis-niger",
+        "https://www.africanews.com/2026/03/13/nearly-1300-killed-in-nigers-tillaberi-as-jihadist-attacks-surge/"
+      ],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Niger", "n": "Niger", "kind": "state", "src": "https://ucdp.uu.se/conflict/430"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "JNIM", "n": null, "kind": "armed group", "src": "https://www.criticalthreats.org/analysis/jnim-alqaeda-issp-isis-niger"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [
+        {"type": "civilians_killed", "value": 30, "low": null, "high": null, "period": "2026-01-18 to 2026-01-26 (two village attacks)", "asOf": "2026-02-12", "srcName": "Human Rights Watch", "src": "https://www.hrw.org/news/2026/02/12/niger-islamist-armed-group-massacres-villagers-in-west"}
+      ],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/430",
+        "https://www.hrw.org/news/2026/02/12/niger-islamist-armed-group-massacres-villagers-in-west",
+        "https://www.criticalthreats.org/analysis/jnim-alqaeda-issp-isis-niger",
+        "https://www.africanews.com/2026/03/13/nearly-1300-killed-in-nigers-tillaberi-as-jihadist-attacks-surge/",
+        "https://www.acaps.org/fileadmin/Data_Product/Main_media/20260312_ACAPS_Niger_-_Violence_against_civilians_in_western_regions_.pdf"
+      ],
+      "notes": "Grey: I could not open a 2025 or 2026 UN press release in which Niger's representative speaks at the UN Security Council or General Assembly, so rule 2 (blue for the UN-seat government) is not met by a source. HRW says the 30 civilians are a summary figure, but its own description implies 35 killed; I used the summary figure of 30 and flag the mismatch. The HRW piece attributes the attacks to IS Sahel, which is not UCDP's side_b (JNIM); IS Sahel is noted here but not added as a side. ACLED totals (417 incidents, 1,597 deaths June 2025 to Feb 2026, cited via EUAA) were not used as no ACLED figures are allowed. No dated admin-1 control source found, so method none. Displacement skipped per instructions."
+    },
+    {
+      "ucdp": 231,
+      "drop": false,
+      "dropReason": null,
+      "name": "Myanmar: Kachin Independence Organisation fighting the military government",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Myanmar"],
+      "centre": [97.2, 24.3],
+      "start": {"date": "1949-12-31", "label": "UCDP-recorded start of the conflict", "src": "https://ucdp.uu.se/conflict/231"},
+      "roots": null,
+      "phase": null,
+      "summary": "The Kachin Independence Army (KIA) fights the military government across Kachin and northern Shan states. In 2026 the fighting concentrates on Bhamo, Waingmaw, Hpakant and Shwegu, with junta airstrikes reaching Laiza, the KIA headquarters, and renewed fighting in Mongmit Township in August.",
+      "summarySrc": [
+        "https://www.irrawaddy.com/news/burma/heavy-fighting-in-kachin-as-regime-pushes-toward-bhamo.html",
+        "https://www.bnionline.net/en/news/clashes-erupt-four-kachin-state-townships-within-week",
+        "https://www.irrawaddy.com/news/war-against-the-junta/kia-announces-shift-to-defensive-strategy-as-regime-troops-pour-into-kachin-state.html"
+      ],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Myanmar (military council)", "n": "Myanmar", "kind": "state", "src": "https://ucdp.uu.se/conflict/231"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Kachin Independence Army", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/231"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/231",
+        "https://www.irrawaddy.com/news/burma/heavy-fighting-in-kachin-as-regime-pushes-toward-bhamo.html",
+        "https://www.bnionline.net/en/news/clashes-erupt-four-kachin-state-townships-within-week",
+        "https://www.irrawaddy.com/news/war-against-the-junta/kia-announces-shift-to-defensive-strategy-as-regime-troops-pour-into-kachin-state.html",
+        "https://english.dvb.no/kachin-independence-army-resumes-offensive-as-regime-sends-reinforcements-into-kachin-state/"
+      ],
+      "notes": "Grey: Myanmar's UN seat is disputed, so rule 2 does not apply (see CONFLICTS.md rule 3). Most reporting comes from the KIA, local sources and Myanmar media, and the article dates in search results are inconsistent; the timeline is approximate. No UN civilian-casualty figure for 2026 found (OHCHR not reached), and no dated admin-1 control map found, so method none. Displacement skipped per instructions."
+    }
+  ]
+}

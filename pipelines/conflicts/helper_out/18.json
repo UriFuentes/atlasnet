@@ -1,0 +1,131 @@
+{
+  "job": 18,
+  "conflicts": [
+    {
+      "ucdp": 399,
+      "drop": false,
+      "dropReason": null,
+      "name": "Black Spark sabotage campaign in Russia",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Russia"],
+      "centre": [39.7, 47.2],
+      "start": {"date": "2025-09-07", "label": "Ukraine's Special Operations Forces credit a Krasnodar cell with helping strike the Ilsky refinery; the group first becomes public", "src": "https://meduza.io/en/feature/2026/08/13/an-underground-network-of-russians-says-it-s-helped-ukraine-hit-nine-refineries-almost-everything-we-know-about-the-group-comes-from-one-man-a-former-gazprom-executive"},
+      "roots": null,
+      "phase": null,
+      "summary": "Black Spark (also rendered Chernaya Iskra), an underground group that says its members are Russian citizens inside Russia, claims sabotage against oil refineries, gas pipelines and rail, including torched locomotives. Its aim, as stated by its spokesman, is to weaken the Russian government; the Russian authorities have not commented in the cited reporting. The group's claims are not independently verified, and Ukraine's military reportedly cooperates with it, which the group's spokesman says does not amount to command.",
+      "summarySrc": ["https://meduza.io/en/feature/2026/08/13/an-underground-network-of-russians-says-it-s-helped-ukraine-hit-nine-refineries-almost-everything-we-know-about-the-group-comes-from-one-man-a-former-gazprom-executive"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Russia", "n": "Russia", "kind": "state", "src": "https://ucdp.uu.se/conflict/399"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Black Spark", "n": null, "kind": "armed group", "src": "https://meduza.io/en/feature/2026/08/13/an-underground-network-of-russians-says-it-s-helped-ukraine-hit-nine-refineries-almost-everything-we-know-about-the-group-comes-from-one-man-a-former-gazprom-executive"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/399",
+        "https://meduza.io/en/feature/2026/08/13/an-underground-network-of-russians-says-it-s-helped-ukraine-hit-nine-refineries-almost-everything-we-know-about-the-group-comes-from-one-man-a-former-gazprom-executive"
+      ],
+      "notes": "Civil-type conflict: roles set to grey1/grey2 per job instructions. The Russian government holds Russia's UN seat; that UN source is added by another step. Backing: the Ukrainian military's cooperation is reported by Meduza (citing Ukrainian General Staff sources and the group's spokesman) but no backer or support row was added because the kind and extent are not independently confirmed. Control: Meduza reports no territorial control by Black Spark; method none. Sabotage and hacking claims (refinery strikes, Alabuga drone plant, school assessments) are the group's own claims; the Alabuga and school claims were seen only in search snippets and were not opened. No civilian casualty figures found. Search snippets referred to refinery strikes in Omsk and elsewhere; no dated source opened for them, so none recorded."
+    },
+    {
+      "ucdp": 265,
+      "drop": false,
+      "dropReason": null,
+      "name": "Katanga Mai-Mai insurgency (DR Congo)",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["DR Congo"],
+      "centre": [26.5, -9.5],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "Government forces of the DR Congo fight Mai-Mai militias in Katanga, a loose network of militias that UCDP describes as advocating an independent Katanga. In 2026 militia attacks were reported in Haut-Katanga and Haut-Lomami, including an attack on the Upemba National Park headquarters at Lusinga (Mitwaba) in March, and the government reported a resurgence of Mai-Mai attacks in September 2026.",
+      "summarySrc": ["https://actualite.cd/2026/09/12/grand-katanga-le-spectre-mai-mai-ressurgit-mitwaba-et-malemba-nkulu-alerte-le"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of DR Congo (FARDC)", "n": "DR Congo", "kind": "state", "src": "https://actualite.cd/2026/10/27/haut-katanga-les-fardc-saisissent-un-arsenal-dans-des-campements-mai-mai"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Mai Mai Kata Katanga", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/265"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/265",
+        "https://actualite.cd/2026/09/12/grand-katanga-le-spectre-mai-mai-ressurgit-mitwaba-et-malemba-nkulu-alerte-le",
+        "https://actualite.cd/2026/10/27/haut-katanga-les-fardc-saisissent-un-arsenal-dans-des-campements-mai-mai",
+        "https://mining.com/at-least-35-killed-in-attack-to-mining-hub-in-congo-75540/"
+      ],
+      "notes": "Civil-type conflict: roles set to grey1/grey2. The DR Congo government holds the UN seat; the UN source is added by another step. Start: no wire or UN article dating the outbreak was found; UCDP gives no onset date for this record, so start is null. Control: no dated control map found; method none. Civilian deaths: the Lusinga attack (3 March 2026, five park staff killed, per a search snippet of a Congolese report) and a mining.com headline on an attack killing at least 35 in a Congolese mining hub were seen only in search results; the mining.com page returned HTTP 403 and the location and attribution of the 35 deaths could not be confirmed, so neither is recorded. Civilian death totals from OHCHR/MONUSCO not found. Search results mentioned Mai-Mai activity in Haut-Katanga and Haut-Lomami; the Kasai Katanga name in the job did not return any 2026 reporting. Displacement is left to the UNHCR/IDMC step. The latest reporting found is from October 2026."
+    },
+    {
+      "ucdp": 13653,
+      "drop": false,
+      "dropReason": null,
+      "name": "UNLFW insurgency (India)",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["India"],
+      "centre": [93.9, 24.8],
+      "start": {"date": "2015-04-19", "label": "UCDP start date for the UNLFW conflict record", "src": "https://ucdp.uu.se/conflict/13653"},
+      "roots": null,
+      "phase": null,
+      "summary": "The Government of India faces the United Liberation Front of Western Southeast Asia (UNLFW), an umbrella of separatist armed groups in Northeast India and West Bengal. Reporting from 2026 found arrests and weapons seizures in Manipur, but these concern separate UNLF factions (UNLF-P, Koireng-led UNLF), not confirmed UNLFW operations.",
+      "summarySrc": ["https://ucdp.uu.se/conflict/13653", "https://www.thesangaiexpress.com/Encyc/2026/2/9/by-our-staff-reporter-imphal-feb-8-the-military-affairs-committee-mac-of-koireng-led-unlf-has-claimed-that-the.html"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of India", "n": "India", "kind": "state", "src": "https://ucdp.uu.se/conflict/13653"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "United Liberation Front of Western Southeast Asia (UNLFW)", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/13653"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/13653",
+        "https://www.thesangaiexpress.com/Encyc/2026/2/9/by-our-staff-reporter-imphal-feb-8-the-military-affairs-committee-mac-of-koireng-led-unlf-has-claimed-that-the.html"
+      ],
+      "notes": "Civil-type conflict: roles set to grey1/grey2. The Indian government holds the UN seat; the UN source is added by another step. Start: the UCDP date is used; no wire article on the 2015 start was opened. Group membership (ULFA, NSCN, KLO, NDFB) was seen only in a search snippet of an encyclopedia entry and is not recorded as a sourced claim. Search results for 2026 concern UNLF factions in Manipur and their arrests (March and May 2026) and could not be tied to the UNLFW; no 2026 UNLFW attack or statement was found. Control: no dated control source; method none. No civilian casualty figures found. Displacement is left to the UNHCR/IDMC step."
+    },
+    {
+      "ucdp": 387,
+      "drop": false,
+      "dropReason": null,
+      "name": "Cabinda separatist conflict (FLEC-FAC)",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Angola"],
+      "centre": [12.0, -5.3],
+      "start": {"date": "1989-08-04", "label": "UCDP start date for the Cabinda conflict record", "src": "https://ucdp.uu.se/conflict/387"},
+      "roots": null,
+      "phase": null,
+      "summary": "The Angolan armed forces fight the separatist Front for the Liberation of the Enclave of Cabinda (FLEC-FAC) in the Cabinda exclave. Clashes were reported in 2025, including in May, when FLEC claimed the deaths of soldiers and civilians that the Angolan authorities have not publicly confirmed. No 2026 clashes were confirmed in the sources found.",
+      "summarySrc": ["https://www.ecoi.net/en/document/2136185.html", "https://ucdp.uu.se/conflict/387"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Angola (Angolan Armed Forces)", "n": "Angola", "kind": "state", "src": "https://ucdp.uu.se/conflict/387"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "FLEC-FAC", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/387"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/387",
+        "https://www.ecoi.net/en/document/2136185.html"
+      ],
+      "notes": "Civil-type conflict: roles set to grey1/grey2. The Angolan government holds the UN seat; the UN source is added by another step. Start: the UCDP onset date (1989) is used; no wire article on it was opened. Casualty claims by FLEC-FAC (for example 11 soldiers and at least six civilians in May 2025, per World Report 2026) are unverified; the Angolan government has not commented, so none recorded as figures. No 2026 reporting was found; the latest source is the 2025 coverage in World Report 2026, opened only as a search snippet. Lusa and other Portuguese-language 2026 coverage did not surface. Control: no dated control source; method none. Displacement is left to the UNHCR/IDMC step."
+    }
+  ]
+}

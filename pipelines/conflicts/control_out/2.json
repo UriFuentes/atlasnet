@@ -1,0 +1,103 @@
+{
+ "job": 2,
+ "conflicts": [
+  {
+   "ucdp": 309,
+   "control": {
+    "method": "admin1",
+    "asOf": "2026-11-14",
+    "rest": null,
+    "restSrc": null,
+    "srcName": "Al Jazeera, 14 Nov 2026 (Kordofan/Darfur); Anadolu Agency, 30-31 Jul 2026 (state-by-state list)",
+    "src": "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf",
+    "licence": null,
+    "areas": [
+     {
+      "side": "a",
+      "kind": "held",
+      "regions": [
+       "SD-NR",
+       "SD-RS",
+       "SD-KA",
+       "SD-GD",
+       "SD-NW",
+       "SD-SI",
+       "SD-GZ",
+       "SD-KH"
+      ]
+     },
+     {
+      "side": "b",
+      "kind": "held",
+      "regions": [
+       "SD-DE",
+       "SD-DS",
+       "SD-DW",
+       "SD-DN",
+       "SDN-14"
+      ]
+     },
+     {
+      "side": null,
+      "kind": "contested",
+      "sides": [
+       "a",
+       "b"
+      ],
+      "regions": [
+       "SD-KN",
+       "SD-KS",
+       "SD-NB"
+      ]
+     }
+    ],
+    "polygonSource": null
+   },
+   "notes": "Darfur (all five states) RSF-held and Kordofan fronts per Al Jazeera 14 Nov 2026 (SAF broke the siege of El Obeid, took al-Khuwai in West Kordofan; RSF and SPLM-N al-Hilu still hold parts of South Kordofan). SAF-held list (Khartoum, Gezira, White Nile, Sennar, Kassala, Gedaref, River Nile, Red Sea) rests on the Anadolu 30-31 Jul 2026 article https://www.aa.com.tr/en/middle-east/mapping-sudan-s-war-who-controls-what/4014218 (older, and Anadolu is not a preferred source); Al Jazeera does not state them explicitly. Northern state is not named in either article; listed as SAF by inference from the north being SAF-held, so weakest. Blue Nile marked contested because Anadolu reports an RSF offensive there and the summary says Tasis/SPLM-N hold parts. Anadolu lists North Kordofan and South Kordofan as SAF but with continuing clashes; marked contested. West Kordofan is not in the region list. No ISW/CTP or OCHA map of Nov 2026 could be opened; no machine-readable map found. [Orchestrator: removed SD-NO (inferred, not in a source) and YE-HU (snippet only).]"
+  },
+  {
+   "ucdp": 230,
+   "control": {
+    "method": "admin1",
+    "asOf": "2026-10-20",
+    "rest": null,
+    "restSrc": null,
+    "srcName": "Al Jazeera, Yemen: Maps show 10 years of changing control, 20 Oct 2026 (map dated 13 Oct); Al Jazeera 5 Oct 2026; Al Jazeera 14 Jan 2026",
+    "src": "https://www.aljazeera.com/news/2026/10/20/yemen-maps-show-10-years-of-changing-control",
+    "licence": null,
+    "areas": [
+     {
+      "side": "a",
+      "kind": "held",
+      "regions": [
+       "YE-SA"
+      ]
+     },
+     {
+      "side": "b",
+      "kind": "held",
+      "regions": [
+       "YE-HD",
+       "YE-MR",
+       "YE-AD"
+      ]
+     },
+     {
+      "side": null,
+      "kind": "contested",
+      "sides": [
+       "a",
+       "b"
+      ],
+      "regions": [
+       "YE-TA",
+       "YE-MA"
+      ]
+     }
+    ],
+    "polygonSource": null
+   },
+   "notes": "Only provinces named in opened articles are mapped; the articles' control maps are images with no governorate list, so other provinces are left unlisted rather than guessed. Sanaa city (Amanat Al Asimah): Houthi-held (AJ 5 Oct and 14 Jan 2026). Hadramawt and Al Mahrah: regained by the government from the STC in Jan 2026 (AJ 20 Oct 2026, 14 Jan 2026). Aden: government base, though AJ 14 Jan says STC forces remain in some areas and gives no explicit Oct status. Taiz: fighting, Houthis hold the main road, government claims gains (AJ 20 Oct, 5 Oct). Marib: fighting, control unconfirmed (AJ 5 and 20 Oct). Hodeidah: AJ search snippet of Aug 2026 said largely Houthi-held with fighting near Hays and al-Khawkhah, and AJ 5 Oct reports Houthi gains along the Red Sea coast with disputed claims; marked contested, weakly sourced (that Aug article was not opened). Not sourced and left unlisted: Sa'dah, Hajjah, Al Jawf, Amran, Sana'a governorate, Raymah, Al Mahwit, Dhamar, Ibb, Al Bayda' (likely Houthi), Shabwah, Abyan, Lahij, Al Dali' (likely government/STC). Socotra not in region list. No OCHA/Crisis Group map opened; rest is null because the unlisted split is unsourced. [Orchestrator: removed SD-NO (inferred, not in a source) and YE-HU (snippet only).]"
+  }
+ ]
+}

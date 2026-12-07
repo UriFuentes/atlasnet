@@ -1,0 +1,251 @@
+{
+  "job": 9,
+  "conflicts": [
+    {
+      "ucdp": 16038,
+      "drop": false,
+      "dropReason": null,
+      "name": "Mali: FLA (Azawad conflict)",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Mali"],
+      "centre": [-1.5, 18.0],
+      "start": {"date": "2023-08-04", "label": "UCDP conflict start (FLA vs government of Mali)", "src": "https://ucdp.uu.se/conflict/16038"},
+      "roots": null,
+      "phase": {"date": "2026-04-25", "label": "joint FLA and JNIM offensive: coordinated attacks across northern and central Mali; defence minister Sadio Camara killed", "src": "https://www.pbs.org/newshour/world/malian-defense-minister-killed-in-attack-as-jihadi-and-rebel-forces-seized-towns-and-military-bases"},
+      "summary": "The Azawad Liberation Front (FLA), a separatist movement seeking independence for Azawad in northern Mali, fights the government of Mali, which is supported by Russia's Africa Corps. A joint FLA and JNIM offensive from 25 April 2026 seized towns in the north. In early October 2026 the army said it had taken Kidal with Russian help, while the FLA described a 'strategic and controlled withdrawal'.",
+      "summarySrc": [
+        "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali",
+        "https://www.aljazeera.com/news/2026/7/27/why-malis-northern-conflict-has-entered-a-dangerous-new-phase"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Government of Mali (Malian Armed Forces)", "n": "Mali", "kind": "state", "src": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Azawad Liberation Front (FLA)", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/amp/news/2026/4/28/what-is-the-azawad-liberation-front-part-of-the-mali-attacks"}
+          ]
+        }
+      ],
+      "backers": [
+        {"n": "Russia", "side": "a", "kind": "troops", "from": null, "to": null, "src": "https://www.aljazeera.com/news/2026/7/27/why-malis-northern-conflict-has-entered-a-dangerous-new-phase"}
+      ],
+      "support": [],
+      "casualties": [],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali",
+        "https://www.aljazeera.com/news/2026/7/27/why-malis-northern-conflict-has-entered-a-dangerous-new-phase",
+        "https://www.pbs.org/newshour/world/malian-defense-minister-killed-in-attack-as-jihadi-and-rebel-forces-seized-towns-and-military-bases",
+        "https://www.aljazeera.com/amp/news/2026/4/28/what-is-the-azawad-liberation-front-part-of-the-mali-attacks"
+      ],
+      "notes": "Sides are grey: the Malian government's UN seat is not confirmed with a UN source in this run, so rule 2 was not applied. Control: no dated admin-1 control map found (the Al Jazeera 27 Jul article says no side has a decisive advantage; Kidal control changed 6 Oct 2026, based on the army's statement and FLA's account of a withdrawal); method none. Start date is UCDP's, not a wire outbreak article. The Kati/Kita location of the defence minister's killing is unresolved between sources. Casualties: no OHCHR or UN civilian figure specific to FLA fighting found; HRW (19 Oct 2026, https://hrw.org/news/2026/10/19/mali-military-attacks-on-civilians-insurgent-abuses) reports 134 civilians killed by JNIM 30 Jul to 20 Sep 2026 across Mali, which is not specific to this conflict, so not entered. Backers: Russia's role per Al Jazeera 27 Jul (Africa Corps backing mainly with air power) is recorded as troops, because the Oct article says 'Russian partners' were present with the army; the kind is uncertain. Support from Burkina Faso and Niger (UCDP side_a_2nd) not sourced. Displacement skipped (IDMC page not readable). No ACLED figures used."
+    },
+    {
+      "ucdp": 416,
+      "drop": false,
+      "dropReason": null,
+      "name": "Central African Republic: CPC (Coalition of Patriots for Change)",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Central African Republic"],
+      "centre": [17.45, 6.5],
+      "start": {"date": "2001-05-27", "label": "UCDP conflict start (CMSPR, CPC, CPC-F vs government)", "src": "https://ucdp.uu.se/conflict/416"},
+      "roots": {"date": "2020-12-15", "label": "CPC formed by six armed groups led by François Bozizé", "src": "https://en.wikipedia.org/wiki/Coalition_of_Patriots_for_Change"},
+      "phase": null,
+      "summary": "The Coalition of Patriots for Change (CPC), an alliance of armed groups led by former president François Bozizé, fights the government of the Central African Republic, which is supported by Russian forces. A breakaway faction, CPC-F, formed in August 2024. Fighting in the north-west and centre-east continued into 2025 and 2026, and the Human Rights Division of the UN mission reported CPC-affiliated attacks in Ouham in March 2026.",
+      "summarySrc": [
+        "https://www.hrw.org/world-report/2026/country-chapters/central-african-republic",
+        "https://unsco.unmissions.org/sites/default/files/2026-06/HRD%20-%20Monthly%20Report%20-%20March%202026.pdf"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Government of the Central African Republic", "n": "Central African Republic", "kind": "state", "src": "https://www.hrw.org/world-report/2026/country-chapters/central-african-republic"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Coalition of Patriots for Change (CPC)", "n": null, "kind": "armed group", "src": "https://en.wikipedia.org/wiki/Coalition_of_Patriots_for_Change"},
+            {"name": "CPC-F (Coalition of Patriots for Change - Fundamental)", "n": null, "kind": "armed group", "src": "https://en.wikipedia.org/wiki/Coalition_of_Patriots_for_Change"}
+          ]
+        }
+      ],
+      "backers": [
+        {"n": "Russia", "side": "a", "kind": "troops", "from": null, "to": null, "src": "https://africanarguments.org/?p=48110"}
+      ],
+      "support": [],
+      "casualties": [],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://www.hrw.org/world-report/2026/country-chapters/central-african-republic",
+        "https://unsco.unmissions.org/sites/default/files/2026-03/HRD%20-%20Monthly%20Report%20-%20January%202026.pdf",
+        "https://africanarguments.org/?p=48110",
+        "https://en.wikipedia.org/wiki/Coalition_of_Patriots_for_Change"
+      ],
+      "notes": "Sides are grey: the Central African government's UN seat was not confirmed with a UN source in this run. Start: UCDP's 2001 date is used because no wire article for a current outbreak was found; the 2020 CPC formation is recorded as root, from Wikipedia (primary source not retrieved). Control: no dated control map found; the reported recaptures of Beloko, Kembe, Dimbi, Poumbolo and Gambo come from government or allied-side claims and are undated, so they are not entered; method none. Casualties: no 2026 OHCHR, UN mission or health ministry civilian figure attributed to CPC was found; the UN HRD report for March 2026 (monthly report) names CPC-affiliated attacks in Ouham but the casualty text was not retrieved. The UN HRD monthly reports (Jan to Mar 2026) are the next source to read. Backers: Russian forces (Africa Corps, Wagner) recorded as troops per the African Arguments analysis (a 2026 analysis; not a UN source). Rwanda and other states listed in UCDP side_a_2nd are not entered: the 2020 Rwandan deployment is historical and no current source was read. Displacement skipped (IDMC page not readable; ACAPS reports about 433,600 IDPs by Sept 2026 but ACAPS is not a listed displacement source). ACLED not used."
+    },
+    {
+      "ucdp": 14113,
+      "drop": false,
+      "dropReason": null,
+      "name": "Mali: IS (Islamic State Sahel Province)",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Mali"],
+      "centre": [1.1, 15.9],
+      "start": {"date": "2017-02-04", "label": "UCDP conflict start (government of Mali vs IS)", "src": "https://ucdp.uu.se/conflict/14113"},
+      "roots": null,
+      "phase": {"date": "2026-10-18", "label": "retaliatory attacks in Menaka region killed at least 48 civilians (provisional; Reuters)", "src": "https://www.thestar.com.my/news/world/2026/10/20/islamic-state-linked-militants-kill-at-least-48-civilians-in-eastern-mali-sources-say"},
+      "summary": "The Islamic State Sahel Province (ISSP) fights the government of Mali, which is supported by Russia's Africa Corps and allied militias. ISSP joined the wider April 2026 offensive in Mali and, in October 2026, carried out attacks in at least five localities in the Menaka region that Reuters reported killed at least 48 civilians, according to four sources; the group has not claimed the attacks.",
+      "summarySrc": [
+        "https://www.thestar.com.my/news/world/2026/10/20/islamic-state-linked-militants-kill-at-least-48-civilians-in-eastern-mali-sources-say",
+        "https://www.thestar.com.my/news/world/2026/04/29/islamic-state-linked-insurgents-leave-mali-town-as-army-tries-to-reassert-control"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Government of Mali (Malian Armed Forces)", "n": "Mali", "kind": "state", "src": "https://www.thestar.com.my/news/world/2026/10/20/islamic-state-linked-militants-kill-at-least-48-civilians-in-eastern-mali-sources-say"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Islamic State Sahel Province (ISSP)", "n": null, "kind": "armed group", "src": "https://www.thestar.com.my/news/world/2026/10/20/islamic-state-linked-militants-kill-at-least-48-civilians-in-eastern-mali-sources-say"}
+          ]
+        }
+      ],
+      "backers": [
+        {"n": "Russia", "side": "a", "kind": "troops", "from": null, "to": null, "src": "https://www.thestar.com.my/news/world/2026/10/20/islamic-state-linked-militants-kill-at-least-48-civilians-in-eastern-mali-sources-say"}
+      ],
+      "support": [],
+      "casualties": [],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://www.thestar.com.my/news/world/2026/10/20/islamic-state-linked-militants-kill-at-least-48-civilians-in-eastern-mali-sources-say",
+        "https://www.thestar.com.my/news/world/2026/04/29/islamic-state-linked-insurgents-leave-mali-town-as-army-tries-to-reassert-control"
+      ],
+      "notes": "Sides are grey: the Malian government's UN seat was not confirmed with a UN source. Phase date 18 Oct 2026 is the reported retaliation weekend (Reuters dateline 20 Oct says the raids were on Sunday, which is 18 Oct); the wire text was read through The Star's reprint. Casualties: the 48 civilians (range 48 to more than 70, provisional, Reuters sources) are not entered because the rules allow civilian figures only from OHCHR, a UN mission or a health ministry; re-check when an official toll is published. Control: no dated control map found; method none. Backers: Russia per Reuters (pro-government forces 'including members of Russia's Africa Corps', alleged). Burkina Faso and Niger (UCDP side_a_2nd) are not entered: no source read. The ISSP attacks were also described as part of the April 2026 FLA and JNIM offensive; the IS vs government line is kept separate as UCDP lists it. Displacement skipped. ACLED not used."
+    },
+    {
+      "ucdp": 13809,
+      "drop": false,
+      "dropReason": null,
+      "name": "Syria: SDF",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Syria"],
+      "centre": [40.8, 36.5],
+      "start": {"date": "2015-12-06", "label": "UCDP conflict start (government of Syria vs SDF)", "src": "https://ucdp.uu.se/conflict/13809"},
+      "roots": null,
+      "phase": {"date": "2026-01-30", "label": "after a government offensive in January 2026 and ceasefires, the government and the SDF agreed a phased integration of SDF forces and institutions into the state", "src": "https://www.aljazeera.com/news/2026/1/30/kurdish-led-sdf-agrees-integration-with-syrian-government-forces"},
+      "summary": "The Syrian government and the Kurdish-led Syrian Democratic Forces (SDF) have been in conflict in north-east Syria. In January 2026 government forces took most of the territory the SDF held; a ceasefire followed and, on 30 January 2026, the two sides agreed a phased integration of SDF forces and institutions into the state. The UN Security Council welcomed the agreement on 13 February 2026, and implementation was reported as ongoing in mid-2026.",
+      "summarySrc": [
+        "https://www.aljazeera.com/news/2026/1/30/kurdish-led-sdf-agrees-integration-with-syrian-government-forces",
+        "https://www.euaa.europa.eu/syria-country-focus/113-developments-relationship-between-transitional-government-and-sdf",
+        "https://qna.org.qa/en/News-Area/News/2026-2/13/security-council-welcomes-comprehensive-syrian-government-sdf-agreement"
+      ],
+      "sides": [
+        {
+          "id": "a",
+          "role": "grey1",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Government of Syria (Syrian Armed Forces)", "n": "Syria", "kind": "state", "src": "https://www.aljazeera.com/news/2026/1/30/kurdish-led-sdf-agrees-integration-with-syrian-government-forces"}
+          ]
+        },
+        {
+          "id": "b",
+          "role": "grey2",
+          "basis": null,
+          "basisSrc": null,
+          "parties": [
+            {"name": "Syrian Democratic Forces (SDF)", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/news/2026/1/30/kurdish-led-sdf-agrees-integration-with-syrian-government-forces"}
+          ]
+        }
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {
+        "method": "none",
+        "asOf": null,
+        "rest": null,
+        "restSrc": null,
+        "srcName": null,
+        "src": null,
+        "licence": null,
+        "areas": [],
+        "polygonSource": null
+      },
+      "sources": [
+        "https://www.aljazeera.com/news/2026/1/30/kurdish-led-sdf-agrees-integration-with-syrian-government-forces",
+        "https://www.euaa.europa.eu/syria-country-focus/113-developments-relationship-between-transitional-government-and-sdf",
+        "https://qna.org.qa/en/News-Area/News/2026-2/13/security-council-welcomes-comprehensive-syrian-government-sdf-agreement",
+        "https://www.euaa.europa.eu/syria-country-focus/111-territorial-control"
+      ],
+      "notes": "Sides are grey: the UN seat holder (Syrian government) is not confirmed with a UN press source; the Security Council statement was read only through Qatar News Agency, so it is not used as basisSrc. Control: the EUAA summary describes the January 2026 takeover (SDF lost about 80% of its territory on 17 to 18 Jan per one report; government control of most of Hasakah by mid-February; government took the US-base sites in April), but the dated control maps (ISW/CTP 10 Nov 2025 and 16 Feb 2026) were not retrieved, so no admin-1 areas are entered. Method none, and the gap is marked for the next run. Backers: Turkey (UCDP side_a_2nd) not entered: no source read. Casualties: none from OHCHR or a UN mission found in this run. Displacement skipped (IDMC page not readable). The integration status after May 2026 is not confirmed; the EUAA cites a 2 May 2026 report of SDF brigades joining the Defence Ministry. ACLED not used."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+ "job": 1,
+ "conflicts": [
+  {
+   "ucdp": 13243,
+   "control": {
+    "method": "admin1",
+    "asOf": "2026-11-15",
+    "rest": null,
+    "restSrc": null,
+    "srcName": "Al Jazeera, 15 Nov 2026 (Donbas) and 6 Nov 2026 (Oleshky, Kherson region)",
+    "src": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia",
+    "licence": null,
+    "areas": [
+     {
+      "side": "a",
+      "kind": "held",
+      "regions": [
+       "UA-09"
+      ]
+     },
+     {
+      "side": null,
+      "kind": "contested",
+      "sides": [
+       "a",
+       "b"
+      ],
+      "regions": [
+       "UA-14",
+       "UA-23",
+       "UA-65"
+      ]
+     },
+     {
+      "side": "a",
+      "kind": "held",
+      "regions": [
+       "UA-43",
+       "UA-40"
+      ]
+     }
+    ],
+    "polygonSource": null
+   },
+   "notes": "Luhansk: Al Jazeera 15 Nov 2026 says Russia has occupied almost all of Luhansk (the 'about 88 percent of Donbas' figure is in the outlet's own voice). Donetsk: most is Russian-held but Kramatorsk and Sloviansk remain Ukrainian (same article; ua.news 14 Nov 2026 quotes the Donetsk military administration at about 26.3 percent Ukrainian-held in early November). Zaporizhzhia and Kherson: the 15 Nov article says Russia occupies parts of both; Al Jazeera 6 Nov 2026 lists Oleshky as occupied and Komyshuvakha (Zaporizhzhia) as frontline. Neither gives a percentage, so both are contested. Not mapped: Crimea (UA-43) and Sevastopol (UA-40), which no article I could open describes for 2026; small Russian infiltration or Ukrainian-held pockets in Kharkiv, Sumy, Dnipropetrovsk, Kursk and Belgorod (ISW 1-4 Dec 2026 report only advances, not provincial control). ISW/Critical Threats pages returned HTTP 403, so only Kyiv Post mirrors of ISW were readable and they carry no control table. rest is null because no side is reliably sourced for the unlisted provinces. [Orchestrator: Crimea and Sevastopol held by side a (Russia) per the UN Secretary-General report A/HRC/62/59 on \"the temporarily occupied territories of Ukraine, including the Autonomous Republic of Crimea and the city of Sevastopol\", presented to the Human Rights Council on 3 July 2026: https://docs.un.org/en/A/HRC/62/59 .]"
+  },
+  {
+   "ucdp": 234,
+   "control": {
+    "method": "admin1",
+    "asOf": "2026-10-12",
+    "rest": null,
+    "restSrc": null,
+    "srcName": "Al Jazeera, 'Maps show how Israel's Yellow Line keeps squeezing Palestinians in Gaza', 12 Oct 2026 (citing OCHA)",
+    "src": "https://aljazeera.com/news/2026/10/12/maps-show-how-israels-yellow-line-keeps-squeezing-palestinians-in-gaza",
+    "licence": null,
+    "areas": [
+     {
+      "side": null,
+      "kind": "contested",
+      "sides": [
+       "a",
+       "b"
+      ],
+      "regions": [
+       "PS-GZZ"
+      ]
+     }
+    ],
+    "polygonSource": null
+   },
+   "notes": "Gaza Strip is split: the article says nearly two-thirds of Gaza is under Israeli military control or access restrictions (OCHA, about 65 percent); Israel originally held about 53 percent at the Oct 2025 yellow line, and about 35 percent remains where 2.1 million people live. The strip is a single province so it is contested. Israeli provinces and the West Bank are not held by either side in this conflict, so rest is null. The article does not say who governs the remaining area, so Hamas control of it is not claimed."
+  }
+ ]
+}

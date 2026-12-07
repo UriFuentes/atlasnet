@@ -1,0 +1,12 @@
+{"job": 4, "conflicts": [
+ {"ucdp": 16905,
+  "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+  "notes": "Air, missile and strike war between Iran and the US/Israel with no ground front line or territorial control to map; no search spent on it."},
+ {"ucdp": 16069,
+  "control": {"method": "admin1", "asOf": "2026-11-25", "rest": null, "restSrc": null,
+   "srcName": "ACCORD (Austrian Red Cross) COI report: Ethiopia - Amhara, Nov 2026, section 2.3 Territorial Control",
+   "src": "https://www.ecoi.net/en/file/local/2147615/ACCORD_Amhara_November2026.pdf", "licence": null,
+   "areas": [{"side": null, "kind": "contested", "sides": ["a", "b"], "regions": ["ET-AM"]}],
+   "polygonSource": null},
+  "notes": "Control is split inside Amhara, so it is contested. The report cites a zone-level map by Aldebaran Threat Consultants as of 8 July 2026 (via the Netherlands foreign ministry, Aug 2026): most zones 'Fano Presence', ENDF control of Bahir Dar, northern North Gondar and West Gondar, Oromiya Zone and a pocket of South Wello. It also cites the Netherlands report (Aug 2026) that Bahir Dar, Dessie, Gondar and Weldiya and the main highways stay under the ENDF and regional authorities while Fano operates in rural areas. The report has no control map newer than July 2026; Critical Threats 2026 reviews (e.g. 17 Nov) could not be opened (403), so late-November changes such as ENDF retaking Wuchale and Girana on the A2 road are not used. No other province is listed: northern Wag Hamra is described as held by the Tigray Defense Forces, which is not a party to this conflict, and no source assigns other regions to either side."}
+]}

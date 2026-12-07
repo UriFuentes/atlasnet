@@ -1,0 +1,159 @@
+{
+  "job": 5,
+  "conflicts": [
+    {
+      "ucdp": 11347,
+      "drop": false,
+      "dropReason": null,
+      "name": "Mali: JNIM insurgency",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Mali"],
+      "centre": [-4.0, 16.0],
+      "start": {"date": "2026-04-25", "label": "JNIM and the FLA launch coordinated attacks across Mali; the FLA takes Kidal in late April", "src": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"},
+      "roots": {"date": "2025-09", "label": "JNIM announces an economic and transport blockade of Mali's main cities (per Critical Threats/Africa Index summaries; primary source not opened)", "src": "https://www.criticalthreats.org/analysis/mali-jnim-fla-somalia-shabaab-houthi-sudan-rsf-saf-nile-mozambique-prc-drc-m23-africa-file-april-30-2026"},
+      "phase": {"date": "2026-04-28", "label": "JNIM declares a blockade of Bamako", "src": "https://en.wikipedia.org/wiki/2026_Mali_offensives"},
+      "summary": "JNIM, an al-Qaeda affiliate, is fighting the Malian government and its Russian partners, with a fuel and transport blockade around Bamako since 2025 and a coordinated offensive from late April 2026 with the Tuareg-led Azawad Liberation Front (FLA). Malian forces and Russia's Africa Corps retook Kidal on 6 October 2026 after the FLA withdrew. Human rights groups report abuses by all sides.",
+      "summarySrc": ["https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali", "https://www.hrw.org/news/2026/10/19/mali-military-attacks-on-civilians-insurgent-abuses"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Mali", "n": "Mali", "kind": "state", "src": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"}
+         ]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "JNIM", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"}
+         ]}
+      ],
+      "backers": [
+        {"n": "Russia", "side": "a", "kind": "troops", "from": null, "to": null, "src": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"},
+        {"n": "Russia", "side": "a", "kind": "strikes", "from": "2026-04", "to": "2026-08", "src": "https://www.hrw.org/news/2026/10/19/mali-military-attacks-on-civilians-insurgent-abuses"}
+      ],
+      "support": [],
+      "casualties": [
+        {"type": "civilians_killed", "value": 89, "low": null, "high": null, "period": "2026-04 to 2026-08 (air strikes by Malian forces and Africa Corps)", "asOf": "2026-10-19", "srcName": "Human Rights Watch", "src": "https://www.hrw.org/news/2026/10/19/mali-military-attacks-on-civilians-insurgent-abuses"}
+      ],
+      "control": {"method": "admin1", "asOf": "2026-10-06", "rest": null, "restSrc": null, "srcName": "Al Jazeera (AFP/Reuters)", "src": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali", "licence": null, "areas": [{"side": "a", "kind": "held", "regions": ["ML-8"]}], "polygonSource": null},
+      "sources": [
+        "https://www.criticalthreats.org/analysis/mali-jnim-fla-somalia-shabaab-houthi-sudan-rsf-saf-nile-mozambique-prc-drc-m23-africa-file-april-30-2026",
+        "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali",
+        "https://www.hrw.org/news/2026/10/19/mali-military-attacks-on-civilians-insurgent-abuses",
+        "https://en.wikipedia.org/wiki/2026_Mali_offensives"
+      ],
+      "notes": "Side roles are grey: the UN seat citation for the Malian government was not found, so rule 2 was not applied. Control: only Kidal (ML-8) is sourced, as held by the army on 6 Oct 2026 per AFP/Reuters; no dated map of the other regions was opened (Critical Threats Africa File returned HTTP 403; Wikipedia not used for control). rest is null for that reason. JNIM claims over Mopti, Sevare and Gao were not verified and are not recorded. The FLA is a second armed party in the northern fighting but is not in the UCDP sides; not added. Casualties: only the HRW air-strike figure (89 civilians killed by Malian forces and Africa Corps, Apr-Aug 2026) is recorded; HRW's 134 civilians killed by JNIM comes from ACLED and is excluded (no ACLED figures). The Africa Corps strike backer row is from the same HRW analysis. No Russian casualty figure was found. Displacement skipped per instructions. IDMC page returned no figure."
+    },
+    {
+      "ucdp": 267,
+      "drop": false,
+      "dropReason": null,
+      "name": "Ethiopia: Tigray conflict (federal government vs TPLF)",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Ethiopia", "Eritrea", "Sudan"],
+      "centre": [39.5, 13.5],
+      "start": {"date": "2026-08-01", "label": "heavy fighting resumes between federal forces and Tigrayan forces near the Sudan border", "src": "https://www.hrw.org/news/2026/09/25/ethiopia-indiscriminate-airstrike-in-tigray"},
+      "roots": null,
+      "phase": {"date": "2026-09-23", "label": "wider federal offensive reported in Tigray (AP date via secondary summary; not verified in a primary text)", "src": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"},
+      "summary": "Ethiopia's federal forces and allied Tigray Peace Force are fighting the TPLF and Tigray Defence Forces in Tigray. Federal forces recaptured Mekelle in October 2026 according to the UK government bulletin, but control in parts of Tigray remains fluid and contested. A government airstrike on a residential compound in Mekelle on 20 August 2026 wounded 13 civilians, according to Human Rights Watch.",
+      "summarySrc": ["https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-security-situation-in-tigray-october-2026-accessible", "https://www.hrw.org/news/2026/09/25/ethiopia-indiscriminate-airstrike-in-tigray"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Ethiopia", "n": "Ethiopia", "kind": "state", "src": "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-security-situation-in-tigray-october-2026-accessible"},
+           {"name": "Tigray Peace Force", "n": null, "kind": "armed group", "src": "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-security-situation-in-tigray-october-2026-accessible"}
+         ]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Tigray People's Liberation Front (TPLF) / Tigray Defence Forces", "n": null, "kind": "armed group", "src": "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-security-situation-in-tigray-october-2026-accessible"}
+         ]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "admin1", "asOf": "2026-10-28", "rest": null, "restSrc": null, "srcName": "UK Home Office country bulletin: Ethiopia security situation in Tigray (Oct 2026, updated 17 Nov 2026)", "src": "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-security-situation-in-tigray-october-2026-accessible", "licence": null, "areas": [{"side": null, "kind": "contested", "sides": ["a", "b"], "regions": ["ET-TI"]}], "polygonSource": null},
+      "sources": [
+        "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-security-situation-in-tigray-october-2026-accessible",
+        "https://www.hrw.org/news/2026/09/25/ethiopia-indiscriminate-airstrike-in-tigray",
+        "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"
+      ],
+      "notes": "Side roles are grey: no UN source for the Ethiopian government's UN seat was opened, so rule 2 was not applied. Control: Tigray (ET-TI) is marked contested because the UK bulletin says control is fluid and contested; it names ENDF and TPF holding Mekelle, TPLF withdrawal from Axum, and contested areas near Rama and Sheraro. The bulletin's Frontlines.et count (28 Oct 2026: 53 woredas ENDF, 19 TDF, 6 contested) is not converted to regions. Eritrea border: the bulletin says control is contested and Eritrean forces are in border areas per Africa Confidential; not recorded as areas. Allegations that Eritrea led the TPLF offensive and that Egypt supplied logistics (Ethiopian army chief, 14 Nov 2026) are unverified and not recorded in support; no source opened. Casualties: no UN or health-ministry death figure was found; the HRW figure (13 civilians wounded in one strike) is not a killed figure and is not recorded. The OHCHR statement of Sept 2026 gives no total. Start date: HRW gives 1 Aug 2026; the 23 Sep date comes from a secondary search summary and is a phase, not verified. Displacement skipped per instructions; IDMC page returned no figure."
+    },
+    {
+      "ucdp": 16099,
+      "drop": false,
+      "dropReason": null,
+      "name": "United Kingdom and United States vs Houthi-run Government of Yemen (North Yemen)",
+      "type": "interstate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Yemen"],
+      "centre": [44.2, 15.35],
+      "start": {"date": "2023-12-31", "label": "UCDP conflict start: US and UK strikes on Houthi targets", "src": "https://ucdp.uu.se/conflict/16099"},
+      "roots": null,
+      "phase": null,
+      "summary": "UCDP records a 2025 interstate conflict between the United Kingdom and the United States, with allies listed as second-party supporters, and the Houthi-run Government of Yemen (North Yemen). Houthi attacks on Saudi Arabia and shipping resumed in 2026, and government forces and a Saudi-led coalition have struck Houthi-held areas since autumn 2026. These 2026 events are not confirmed as part of this UCDP entry.",
+      "summarySrc": ["https://www.usnews.com/news/world/articles/2026-10-03/yemens-armed-forces-say-it-is-conducting-strikes-against-houthis-in-sanaa", "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": []},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Houthis (Ansar Allah)", "n": null, "kind": "armed group", "src": "https://www.thestar.com.my/news/world/2026/09/24/un-rights-chief-says-civilians-are-bearing-the-brunt-of-fighting-in-yemen"}
+         ]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/16099",
+        "https://www.thestar.com.my/news/world/2026/09/24/un-rights-chief-says-civilians-are-bearing-the-brunt-of-fighting-in-yemen",
+        "https://www.usnews.com/news/world/articles/2026-10-03/yemens-armed-forces-say-it-is-conducting-strikes-against-houthis-in-sanaa",
+        "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis"
+      ],
+      "notes": "Side roles are grey (interstate, but no UNGA/UNSC resolution or ICJ ruling naming an aggressor was found). Side a has no parties or sources: no 2025 source for US or UK strikes was opened; the only US/UK strike reports found were from January 2024, and no 2026 US or UK strikes were found. The 2026 fighting reported in searches is mainly Saudi-coalition and government-forces strikes on Houthi areas, Houthi attacks on Saudi Arabia, and Houthi attacks on displaced sites; this is a different dispute from the UCDP 2025 US/UK entry, so it is not recorded here. Casualties: the UN human rights office's 32 civilians killed from August to late September 2026 (15 children, 3 women; statement 24 Sep 2026) concerns the 2026 escalation and is not recorded as a casualty row for this entry; the Houthi-attributed 55 deaths figure is contested and not used. No control source was opened for Yemen (control method none). Displacement skipped per instructions."
+    },
+    {
+      "ucdp": 11639,
+      "drop": false,
+      "dropReason": null,
+      "name": "Afghanistan-Pakistan border conflict",
+      "type": "interstate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Afghanistan", "Pakistan"],
+      "centre": [69.2, 34.5],
+      "start": {"date": "2026-02", "label": "cross-border clashes and Pakistani airstrikes escalate in late February 2026; Pakistan's defence minister calls it 'open war'", "src": "https://www.aljazeera.com/news/2026/2/24/fresh-afghan-pakistani-border-clashes-follow-deadly-strikes"},
+      "roots": {"date": "2025-10", "label": "earlier clashes and an October 2025 ceasefire welcomed by the UN", "src": "https://news.un.org/en/story/2025/10/1166118"},
+      "phase": null,
+      "summary": "Afghan and Pakistani forces have fought cross-border clashes and airstrikes since late February 2026; Pakistan describes its strikes as targeting militants sheltering in Afghanistan. UNAMA reported at least 372 Afghan civilians killed in January to March 2026. Ceasefire talks in China in early April 2026 reportedly led both sides to avoid escalation.",
+      "summarySrc": ["https://news.un.org/en/story/2026/02/1167040", "https://www.aljazeera.com/news/2026/5/12/over-370-afghans-killed-in-pakistan-conflict-in-first-3-months-of-2026-un"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Afghanistan (Taliban de facto authorities)", "n": "Afghanistan", "kind": "state", "src": "https://news.un.org/en/story/2026/02/1167040"}
+         ]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Pakistan (military)", "n": "Pakistan", "kind": "state", "src": "https://news.un.org/en/story/2026/02/1167040"}
+         ]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [
+        {"type": "civilians_killed", "value": 372, "low": null, "high": null, "period": "2026-01 to 2026-03", "asOf": "2026-03-31", "srcName": "UNAMA (as reported by Al Jazeera, 12 May 2026)", "src": "https://www.aljazeera.com/news/2026/5/12/over-370-afghans-killed-in-pakistan-conflict-in-first-3-months-of-2026-un"}
+      ],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://news.un.org/en/story/2026/02/1167040",
+        "https://www.aljazeera.com/news/2026/5/12/over-370-afghans-killed-in-pakistan-conflict-in-first-3-months-of-2026-un",
+        "https://www.aljazeera.com/news/2026/2/24/fresh-afghan-pakistani-border-clashes-follow-deadly-strikes",
+        "https://news.un.org/en/story/2025/10/1166118",
+        "https://news.un.org/en/story/2026/03/1167080"
+      ],
+      "notes": "Side roles are grey: the Taliban authorities' UN seat is disputed and no UNGA/UNSC resolution names an aggressor. Control: no dated front-line map was found or opened, so method none. The UNAMA figure of 70 civilians killed in Q4 2025 (cited in the UN News Feb 2026 article) is superseded by the newer 372 figure for the same source. Pakistan-side casualties were not reported with a figure by the sources opened. The exact start date of the late-February clashes was not given in the UN article; 2026-02 is used. Displacement skipped per instructions."
+    }
+  ]
+}

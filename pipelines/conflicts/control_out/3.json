@@ -1,0 +1,20 @@
+{
+ "job": 3,
+ "conflicts": [
+  {
+   "ucdp": 426,
+   "control": {
+    "method": "none",
+    "asOf": null,
+    "rest": null,
+    "restSrc": null,
+    "srcName": null,
+    "src": null,
+    "licence": null,
+    "areas": [],
+    "polygonSource": null
+   },
+   "notes": "Opened Al Jazeera 14 Oct 2026 (https://www.aljazeera.com/news/2026/10/14/how-israels-yellow-line-is-reshaping-southern-lebanon), Long War Journal Oct 2026 and Dawn 20 Apr 2026: all describe an Israeli-held zone up to 10-12 km deep along the border (the Yellow Line) in 'southern Lebanon', naming villages (Khiam, Bint Jbeil, Mansouri, Majdal Zoun) but none names a governorate (LB-NA / LB-JA), and the line is a strip, not whole provinces. No opened source assigns a whole province to a side, so nothing is listed. No OCHA/ISW map could be opened."
+  }
+ ]
+}

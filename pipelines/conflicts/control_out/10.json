@@ -1,0 +1,22 @@
+{
+ "job": 10,
+ "conflicts": [
+  {
+   "ucdp": 283,
+   "control": {
+    "method": "admin1",
+    "asOf": "2026-06-25",
+    "rest": null,
+    "restSrc": null,
+    "srcName": "IPIS, Shifting frontlines in 2026 (25 Jun 2026; events to late May 2026); HRW report, 10 Jun 2026",
+    "src": "https://ipisresearch.be/publication/shifting-frontlines-in-2026-new-year-old-challenges-hostilities-in-eastern-drc-continue-amid-increased-diplomatic-efforts/",
+    "licence": null,
+    "areas": [
+     {"side": null, "kind": "contested", "sides": ["a", "b"], "regions": ["CD-NK", "CD-SK"]}
+    ],
+    "polygonSource": null
+   },
+   "notes": "North Kivu: AFC/M23 holds the provincial capital Goma (HRW 10 Jun 2026; Univ. Bayreuth press release 6 Aug 2026, https://www.uni-bayreuth.de/en/press-relase/eastern-congo, describes its administration of Goma) and, per HRW, expanded control across Rutshuru, Nyiragongo and much of Masisi; IPIS says it retains the Rubaya coltan mines while FARDC/Wazalendo advanced toward Rubaya and took villages in Katoyi in late May 2026, and M23 withdrew from some positions on the Masisi-Walikale border in March. South Kivu: AFC/M23 holds the provincial capital Bukavu (HRW 10 Jun 2026) and Minembwe area (IPIS), but withdrew from Uvira in mid-January 2026 and FARDC regained it (IPIS); fighting continued in Ruzizi plain, Kalehe (Ziralo) and Fizi. Both provinces are therefore split, so contested, not held. Not mapped: the rest of DR Congo and Burundi are left unlisted with rest null because no opened source states government control of each remaining province (IPIS only implies FARDC holds Kisangani/Tshopo; it does not state it). No province outside the two Kivus was named as M23-held in any opened source. Newest dated control statement found is June 2026; the Critical Threats Congo War Security Review pages (Oct and Nov 2026, which mention clashes in the Bukavu-Uvira-Baraka axis and Ziralo in Kalehe) returned HTTP 403, so were not read and not cited. Searches did not surface a certified OCHA or UN map dated later than the first half of 2026."
+  }
+ ]
+}

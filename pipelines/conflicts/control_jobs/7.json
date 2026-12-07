@@ -1,0 +1,112 @@
+{
+ "job": 7,
+ "conflicts": [
+  {
+   "ucdp": 325,
+   "id": "balochistan-insurgency-bras",
+   "name": "Balochistan insurgency (BRAS)",
+   "countries": [
+    "Pakistan"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Pakistan Armed Forces"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "Balochistan Liberation Army"
+     ]
+    }
+   ],
+   "summary": "Baloch separatist groups, mainly the Balochistan Liberation Army, are fighting Pakistan's security forces in Balochistan. Violence rose through 2026, and July 2026 was the deadliest month of the year nationally according to PICSS.",
+   "regions": {}
+  },
+  {
+   "ucdp": 222,
+   "id": "myanmar-civil-war-nug-pslf",
+   "name": "Myanmar civil war (NUG, PSLF)",
+   "countries": [
+    "Myanmar"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Myanmar Armed Forces (military government)"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "National Unity Government People's Defense Forces"
+     ]
+    }
+   ],
+   "summary": "Myanmar's military government fights the National Unity Government's People's Defense Forces and allied ethnic armed organisations across much of the country. No single authoritative control source was found; the NUG claims it controls more than half the country, a claim not independently verified, while a 2026 UN Security Council briefing cited a junta footprint of about 21 percent.",
+   "regions": {
+    "Myanmar": [
+     [
+      "MM-16",
+      "Rakhine"
+     ],
+     [
+      "MM-14",
+      "Chin"
+     ],
+     [
+      "MM-11",
+      "Kachin"
+     ],
+     [
+      "MM-01",
+      "Sagaing"
+     ],
+     [
+      "MM-17",
+      "Shan"
+     ],
+     [
+      "MM-12",
+      "Kayah"
+     ],
+     [
+      "MM-13",
+      "Kayin"
+     ],
+     [
+      "MM-15",
+      "Mon"
+     ],
+     [
+      "MM-05",
+      "Tanintharyi"
+     ],
+     [
+      "MM-07",
+      "Ayeyarwady"
+     ],
+     [
+      "MM-06",
+      "Yangon"
+     ],
+     [
+      "MM-02",
+      "Bago"
+     ],
+     [
+      "MM-03",
+      "Magway"
+     ],
+     [
+      "MM-04",
+      "Mandalay"
+     ]
+    ]
+   }
+  }
+ ]
+}

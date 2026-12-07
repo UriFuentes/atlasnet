@@ -1,0 +1,213 @@
+{
+ "job": 2,
+ "conflicts": [
+  {
+   "ucdp": 309,
+   "id": "sudan-civil-war-saf-vs-rsf",
+   "name": "Sudan civil war (SAF vs RSF)",
+   "countries": [
+    "Sudan"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Sudanese Armed Forces"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "Rapid Support Forces",
+      "Sudan Founding Alliance (Tasis)",
+      "SPLM/A-North"
+     ]
+    }
+   ],
+   "summary": "The army (SAF) and the Rapid Support Forces (RSF) remain at war. The SAF holds most of the north, east and centre, including Khartoum, while the RSF dominates much of Darfur after taking El Fasher in October 2025; Kordofan is the main contested zone, where the SAF gained ground in late 2026, and the RSF-linked Tasis coalition with SPLM-North holds parts of Blue Nile.",
+   "regions": {
+    "Sudan": [
+     [
+      "SD-DE",
+      "Central Darfur"
+     ],
+     [
+      "SD-DS",
+      "Southern Darfur"
+     ],
+     [
+      "SD-GD",
+      "Gedarif"
+     ],
+     [
+      "SD-NB",
+      "Blue Nile"
+     ],
+     [
+      "SD-SI",
+      "Sennar"
+     ],
+     [
+      "SD-NO",
+      "Northern"
+     ],
+     [
+      "SD-NR",
+      "River Nile"
+     ],
+     [
+      "SD-DN",
+      "North Darfur"
+     ],
+     [
+      "SD-DW",
+      "Western Darfur"
+     ],
+     [
+      "SD-RS",
+      "Red Sea"
+     ],
+     [
+      "SD-KA",
+      "Kassala"
+     ],
+     [
+      "SD-NW",
+      "White Nile"
+     ],
+     [
+      "SD-KS",
+      "South Kordufan"
+     ],
+     [
+      "SDN-14",
+      "Eastern Darfur"
+     ],
+     [
+      "SD-GZ",
+      "Gezira"
+     ],
+     [
+      "SD-KH",
+      "Khartoum"
+     ],
+     [
+      "SD-KN",
+      "North Kordufan"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 230,
+   "id": "yemen-houthis-vs-government-plc-forces",
+   "name": "Yemen: Houthis vs government (PLC) forces",
+   "countries": [
+    "Yemen"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Houthi authorities (Ansar Allah), coded by UCDP as Government of Yemen (North Yemen)"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "Forces of the Presidential Leadership Council"
+     ]
+    }
+   ],
+   "summary": "The internationally recognised government and its Presidential Leadership Council (PLC) fight the Houthis (Ansar Allah), who hold the northwest including Sanaa, and the Southern Transitional Council (STC), whose seizure of Hadramawt and al-Mahra in December 2025 led to a Saudi-backed government counter-offensive in January 2026. Reporting in August and October 2026 describes renewed Houthi strikes and a Saudi-led air campaign against Houthi positions.",
+   "regions": {
+    "Yemen": [
+     [
+      "YE-HD",
+      "Hadramawt"
+     ],
+     [
+      "YE-MR",
+      "Al Mahrah"
+     ],
+     [
+      "YE-SD",
+      "Sa`dah"
+     ],
+     [
+      "YE-HJ",
+      "Hajjah"
+     ],
+     [
+      "YE-JA",
+      "Al Jawf"
+     ],
+     [
+      "YE-HU",
+      "Al Hudaydah"
+     ],
+     [
+      "YE-TA",
+      "Ta`izz"
+     ],
+     [
+      "YE-LA",
+      "Lahij"
+     ],
+     [
+      "YE-AD",
+      "`Adan"
+     ],
+     [
+      "YE-AB",
+      "Abyan"
+     ],
+     [
+      "YE-SH",
+      "Shabwah"
+     ],
+     [
+      "YE-MA",
+      "Ma'rib"
+     ],
+     [
+      "YE-SN",
+      "Sana'a"
+     ],
+     [
+      "YE-RA",
+      "Raymah"
+     ],
+     [
+      "YE-BA",
+      "Al Bayda'"
+     ],
+     [
+      "YE-AM",
+      "Amran"
+     ],
+     [
+      "YE-DA",
+      "Al Dali'"
+     ],
+     [
+      "YE-IB",
+      "Ibb"
+     ],
+     [
+      "YE-MW",
+      "Al Mahwit"
+     ],
+     [
+      "YE-DH",
+      "Dhamar"
+     ],
+     [
+      "YE-SA",
+      "Amanat Al Asimah"
+     ]
+    ]
+   }
+  }
+ ]
+}

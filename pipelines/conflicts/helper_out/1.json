@@ -1,0 +1,173 @@
+{
+  "job": 1,
+  "conflicts": [
+    {
+      "ucdp": 13243,
+      "drop": false,
+      "dropReason": null,
+      "name": "Russia–Ukraine war",
+      "type": "interstate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Ukraine", "Russia"],
+      "centre": [37.8, 48.0],
+      "start": {"date": "2014-03-18", "label": "UCDP-recorded start of the conflict (Crimea and Donbas); full-scale invasion began 2022-02-24 (source not opened this session)", "src": "https://ucdp.uu.se/conflict/13243"},
+      "roots": null,
+      "phase": null,
+      "summary": "Russia and Ukraine remain at war along a long front in eastern and southern Ukraine. In late 2026 Russia runs a long-range strike campaign against Ukrainian cities while ground gains have slowed; ISW assessed that Russian forces consolidated or seized about 196.5 sq km in November 2026.",
+      "summarySrc": ["https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026", "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-3-2026"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Russian Armed Forces", "n": "Russia", "kind": "state", "src": "https://ucdp.uu.se/conflict/13243"}
+         ]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Ukrainian Armed Forces", "n": "Ukraine", "kind": "state", "src": "https://ucdp.uu.se/conflict/13243"}
+         ]}
+      ],
+      "backers": [
+        {"n": "North Korea", "side": "a", "kind": "troops", "from": "North Korea", "to": "Russia", "src": "https://www.npr.org/2025/04/28/nx-s1-5379436/north-korea-russia-ukraine-troops-putin-kim"}
+      ],
+      "support": [],
+      "casualties": [
+        {"type": "civilians_killed", "value": 2957, "low": null, "high": null, "period": "2026-01-01 to 2026-10-31", "asOf": "2026-11-17", "srcName": "OHCHR HRMMU (UN human rights monitoring mission), as reported by Ukrainska Pravda", "src": "https://www.pravda.com.ua/eng/news/2026/11/17/8063349/"}
+      ],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/13243",
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-3-2026",
+        "https://www.pravda.com.ua/eng/news/2026/11/17/8063349/",
+        "https://www.npr.org/2025/04/28/nx-s1-5379436/north-korea-russia-ukraine-troops-putin-kim"
+      ],
+      "notes": "Roles are grey: the UNGA resolution naming Russia as aggressor was not opened and verified this session (a Feb 2025 UNGA vote was found but its resolution number and text were not checked), so rule 1 could not be applied; set red/blue once an undocs.org link is confirmed. Control: no dated province-level control source was retrieved. Critical Threats pages returned HTTP 403 when fetched directly (content taken from search snippets only) and the ISW 3D control-of-terrain map was not accessible; no oblast-level list was produced, so method is none. Casualties: only the HRMMU October 2026 civilian toll was found; cited via a secondary outlet, the OHCHR page itself was not opened. displaced_internal and refugees not retrieved (IDMC and UNHCR Ukraine pages not opened). Start date is the UCDP date, not a wire article. North Korea troop backing is sourced to a 2025 NPR report; no 2026 confirmation was checked. Strikes or support rows for other states not searched."
+    },
+    {
+      "ucdp": 234,
+      "drop": false,
+      "dropReason": null,
+      "name": "Israel–Hamas war (Gaza)",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Israel", "Palestine"],
+      "centre": [34.4, 31.4],
+      "start": {"date": null, "label": "not sourced this session; the 2023-10-07 attack and war start was not checked against a UN or wire article", "src": null},
+      "roots": {"date": "1948-05-15", "label": "UCDP-recorded start of the wider Israeli-Palestinian conflict", "src": "https://ucdp.uu.se/conflict/234"},
+      "phase": {"date": "2025-10", "label": "US-mediated ceasefire in Gaza takes effect (month only; exact date not checked); strikes continued after it", "src": "https://www.khaleejtimes.com/mena/foreign-peacekeepers-gaza-january-sources-say"},
+      "summary": "Israel and Hamas and allied Palestinian armed groups remain in a fragile US-mediated ceasefire in Gaza that is nominally in place. Israeli strikes continue, Israel has not accepted the US-backed agreement and Israel wants Hamas disarmed first; a foreign stabilisation force is expected to be considered from January 2027.",
+      "summarySrc": ["https://www.khaleejtimes.com/mena/foreign-peacekeepers-gaza-january-sources-say", "https://www.ajc.com/news/2026/11/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news/"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Israel Defense Forces", "n": "Israel", "kind": "state", "src": "https://ucdp.uu.se/conflict/234"}
+         ]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Hamas, Palestinian Mujahideen Movement, PIJ, PRC", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/234"}
+         ]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [
+        {"type": "killed_total", "value": 1471, "low": null, "high": null, "period": "since the October 2025 ceasefire", "asOf": "2026-10-08", "srcName": "Gaza Ministry of Health, as reported by Al Jazeera", "src": "https://aljazeera.com/news/2026/10/8/israel-kills-or-wounds-palestinian-every-90-minutes-in-gaza-since-ceasefire"},
+        {"type": "civilians_killed", "value": 1076, "low": null, "high": null, "period": "October 2025 ceasefire to end of July 2026", "asOf": "2026-07-31", "srcName": "UN Human Rights Office (verified deaths), as reported by QNA", "src": "https://qna.org.qa/en/News-Area/News/2026-10/12/un-documents-deaths-of-1076-palestinians-in-gaza-since-ceasefire-last-october"}
+      ],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/234",
+        "https://www.khaleejtimes.com/mena/foreign-peacekeepers-gaza-january-sources-say",
+        "https://www.ajc.com/news/2026/11/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news/",
+        "https://aljazeera.com/news/2026/10/8/israel-kills-or-wounds-palestinian-every-90-minutes-in-gaza-since-ceasefire",
+        "https://qna.org.qa/en/News-Area/News/2026-10/12/un-documents-deaths-of-1076-palestinians-in-gaza-since-ceasefire-last-october"
+      ],
+      "notes": "Countries changed from UCDP's Israel and Lebanon to Israel and Palestine: Gaza is the theatre, and no Lebanon fighting was checked. Gaza is not in the job's regions list, so no admin1 control; method none. Roles are grey: this is an intrastate conflict in UCDP's terms, but the Israeli UN seat and its speakers were not checked, and the occupation of Gaza makes rule 2 conflict with rule 4. Start date not sourced. Health Ministry figure is the latest found (October 2026); no OCHA update from late 2026 was retrieved. IDMC and UNHCR figures for Palestine not retrieved. The UN count is verified deaths only and is lower than the Ministry count. Backers not searched."
+    },
+    {
+      "ucdp": 309,
+      "drop": false,
+      "dropReason": null,
+      "name": "Sudan civil war (SAF vs RSF)",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Sudan"],
+      "centre": [30.2, 15.5],
+      "start": {"date": "2023-04", "label": "fighting erupts between the army and the RSF over plans to merge their forces (day not confirmed)", "src": "https://www.aljazeera.com/news/2025/10/27/concerns-for-civilians-high-after-rsf-claims-control-of-sudans-el-fasher"},
+      "roots": null,
+      "phase": null,
+      "summary": "The army (SAF) and the Rapid Support Forces (RSF) remain at war. The SAF holds most of the north, east and centre, including Khartoum, while the RSF dominates much of Darfur after taking El Fasher in October 2025; Kordofan is the main contested zone, where the SAF gained ground in late 2026, and the RSF-linked Tasis coalition with SPLM-North holds parts of Blue Nile.",
+      "summarySrc": ["https://www.aljazeera.com/news/2026/10/4/is-the-sudanese-army-gaining-momentum-against-the-rsf", "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf", "https://sudanspost.com/territorial-control-map-sudan-conflict-as-of-june-21-2026"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Sudanese Armed Forces", "n": "Sudan", "kind": "state", "src": "https://www.aljazeera.com/news/2026/10/4/is-the-sudanese-army-gaining-momentum-against-the-rsf"}
+         ]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Rapid Support Forces", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/news/2026/10/4/is-the-sudanese-army-gaining-momentum-against-the-rsf"},
+           {"name": "Sudan Founding Alliance (Tasis)", "n": null, "kind": "armed group", "src": "https://sudanspost.com/territorial-control-map-sudan-conflict-as-of-june-21-2026"},
+           {"name": "SPLM/A-North", "n": null, "kind": "armed group", "src": "https://sudanspost.com/territorial-control-map-sudan-conflict-as-of-june-21-2026"}
+         ]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [
+        {"type": "refugees", "value": 921476, "low": null, "high": null, "period": "refugees and asylum-seekers in Sudan (count of people in Sudan)", "asOf": "2026-10-31", "srcName": "UNHCR data portal", "src": "https://data.unhcr.org/en/country/sdn"},
+        {"type": "displaced_internal", "value": 8585611, "low": null, "high": null, "period": "internally displaced people as of the date", "asOf": "2026-10-31", "srcName": "UNHCR data portal (drawn from the Humanitarian Needs Overview)", "src": "https://data.unhcr.org/en/country/sdn"}
+      ],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/309",
+        "https://www.aljazeera.com/news/2026/10/4/is-the-sudanese-army-gaining-momentum-against-the-rsf",
+        "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf",
+        "https://sudanspost.com/territorial-control-map-sudan-conflict-as-of-june-21-2026",
+        "https://www.aljazeera.com/news/2025/10/27/concerns-for-civilians-high-after-rsf-claims-control-of-sudans-el-fasher",
+        "https://data.unhcr.org/en/country/sdn"
+      ],
+      "notes": "UCDP lists Ethiopia and Chad as countries; no fighting in those states was checked, so they are left out. Roles are grey: no UN seat or UN resolution was checked for the rule 2 blue side. Control: the Sudans Post map of 21 June 2026 gives only general statements (SAF holds most of north, east and centre; RSF dominates large parts of Darfur; Tasis holds extensive territory in Blue Nile), with no state-by-state split that can be cited as admin1 areas, so method is none. The Al Jazeera November 2026 report on SAF gains in West Kordofan was not opened. Civilian death figures were not found for 2026 (OHCHR and OCHA not opened). Refugee and IDP figures are UNHCR portal totals (refugees in Sudan, 921,476; IDPs 8,585,611); the IDMC page was not accessible. Start day is unconfirmed. Armed-group parties are named from the job and the Sudans Post map. Backers and support not searched."
+    },
+    {
+      "ucdp": 230,
+      "drop": false,
+      "dropReason": null,
+      "name": "Yemen: government vs Southern Transitional Council forces, Houthi war",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Yemen"],
+      "centre": [45.0, 15.5],
+      "start": {"date": "2025-12", "label": "STC seizes Hadramawt and al-Mahra provinces", "src": "https://www.aljazeera.com/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next"},
+      "roots": {"date": "1948-03-15", "label": "UCDP-recorded start of the Yemen conflict", "src": "https://ucdp.uu.se/conflict/230"},
+      "phase": {"date": "2026-01-07", "label": "PLC expels STC leadership; government forces retake Hadramawt and al-Mahra", "src": "https://www.aljazeera.com/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next"},
+      "summary": "The internationally recognised government and its Presidential Leadership Council (PLC) fight the Houthis (Ansar Allah), who hold the northwest including Sanaa, and the Southern Transitional Council (STC), whose seizure of Hadramawt and al-Mahra in December 2025 led to a Saudi-backed government counter-offensive in January 2026. Reporting in August and October 2026 describes renewed Houthi strikes and a Saudi-led air campaign against Houthi positions.",
+      "summarySrc": ["https://www.aljazeera.com/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next", "https://www.aljazeera.com/news/2026/6/9/mapping-who-controls-what-in-yemen-in-2026", "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-carried-out-strikes-in-yemen/3791857"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Government of Yemen (Presidential Leadership Council)", "n": "Yemen", "kind": "state", "src": "https://www.aljazeera.com/news/2026/6/9/mapping-who-controls-what-in-yemen-in-2026"}
+         ]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Forces of the Presidential Leadership Council (as named in UCDP; the STC is a separate party in press reports)", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/230"}
+         ]}
+      ],
+      "backers": [
+        {"n": "Saudi Arabia", "side": "a", "kind": "strikes", "from": "Saudi Arabia", "to": "Yemen", "src": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-carried-out-strikes-in-yemen/3791857"},
+        {"n": "United Arab Emirates", "side": "b", "kind": "troops", "from": "United Arab Emirates", "to": "Yemen", "src": "https://www.dawn.com/news/1964103"}
+      ],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/230",
+        "https://www.aljazeera.com/news/2026/1/12/yemens-saudi-backed-government-retakes-southern-areas-from-stc-what-next",
+        "https://www.aljazeera.com/news/2026/6/9/mapping-who-controls-what-in-yemen-in-2026",
+        "https://www.dawn.com/news/1964103",
+        "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-carried-out-strikes-in-yemen/3791857"
+      ],
+      "notes": "Roles are grey: Yemen's UN seat and speakers were not checked, and rival authorities split the field. UCDP's side labels (side_b being the PLC forces, with Bahrain, Saudi Arabia and UAE as side_b_2nd) do not match the press account in which the PLC removed the STC leadership in January 2026; the side_b party name is kept as in the job and flagged for review. Backers: the Saudi entry is strikes on the STC-linked and Houthi targets as reported; its side (a) is an inference from which side the Saudi-backed offensive supported, and the UAE troop row is its withdrawal announcement from late December 2025, so its current status is unverified. Control: no governorate-level dated source was found (the Al Jazeera June 2026 map was not readable in text; it gives only broad control, dated 14 January 2026), so method is none. Casualties: no death figures were found for the 2026 fighting; the Al Jazeera humanitarian figures (17 million facing acute food shortage; about 4.8 million displaced since 2015) are not an IDMC/UNHCR/OCHA type row and were left out. The 2026 timeline after January is thin and two sources carry inconsistent dates. Houthi-Saudi and Houthi-government fighting in 2026 not fully sourced."
+    }
+  ]
+}

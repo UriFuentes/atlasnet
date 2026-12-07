@@ -1,0 +1,527 @@
+{
+ "job": 10,
+ "conflicts": [
+  {
+   "ucdp": 14129,
+   "name": "Cameroon: Ambazonia insurgents",
+   "type": "intrastate",
+   "countries": [
+    "Cameroon"
+   ],
+   "side_a": "Government of Cameroon",
+   "side_a_2nd": "",
+   "side_b": "Ambazonia insurgents",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 170,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "2017-09-16",
+   "src": "https://ucdp.uu.se/conflict/14129",
+   "regions": {
+    "CMR": [
+     [
+      "CM-SU",
+      "Sud"
+     ],
+     [
+      "CM-EN",
+      "Extrême-Nord"
+     ],
+     [
+      "CM-NO",
+      "Nord"
+     ],
+     [
+      "CM-AD",
+      "Adamaoua"
+     ],
+     [
+      "CM-NW",
+      "Nord-Ouest"
+     ],
+     [
+      "CM-SW",
+      "Sud-Ouest"
+     ],
+     [
+      "CM-ES",
+      "Est"
+     ],
+     [
+      "CM-LT",
+      "Littoral"
+     ],
+     [
+      "CM-OU",
+      "Ouest"
+     ],
+     [
+      "CM-CE",
+      "Centre"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 16470,
+   "name": "Israel, Yemen (North Yemen): Government of Yemen (North Yemen)",
+   "type": "interstate",
+   "countries": [
+    "Israel",
+    "Yemen"
+   ],
+   "side_a": "Government of Israel",
+   "side_a_2nd": "",
+   "side_b": "Government of Yemen (North Yemen)",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 164,
+   "period": "2025",
+   "ucdpStart": "2024-12-26",
+   "src": "https://ucdp.uu.se/conflict/16470",
+   "regions": {
+    "ISR": [
+     [
+      "IL-D",
+      "HaDarom"
+     ],
+     [
+      "IL-Z",
+      "HaZafon"
+     ],
+     [
+      "IL-HA",
+      "Haifa"
+     ],
+     [
+      "IL-M",
+      "HaMerkaz"
+     ],
+     [
+      "IL-JM",
+      "Jerusalem"
+     ],
+     [
+      "IL-TA",
+      "Tel Aviv"
+     ]
+    ],
+    "YEM": [
+     [
+      "YE-HD",
+      "Hadramawt"
+     ],
+     [
+      "YE-MR",
+      "Al Mahrah"
+     ],
+     [
+      "YE-SD",
+      "Sa`dah"
+     ],
+     [
+      "YE-HJ",
+      "Hajjah"
+     ],
+     [
+      "YE-JA",
+      "Al Jawf"
+     ],
+     [
+      "YE-HU",
+      "Al Hudaydah"
+     ],
+     [
+      "YE-TA",
+      "Ta`izz"
+     ],
+     [
+      "YE-LA",
+      "Lahij"
+     ],
+     [
+      "YE-AD",
+      "`Adan"
+     ],
+     [
+      "YE-AB",
+      "Abyan"
+     ],
+     [
+      "YE-SH",
+      "Shabwah"
+     ],
+     [
+      "YE-MA",
+      "Ma'rib"
+     ],
+     [
+      "YE-SN",
+      "Sana'a"
+     ],
+     [
+      "YE-RA",
+      "Raymah"
+     ],
+     [
+      "YE-BA",
+      "Al Bayda'"
+     ],
+     [
+      "YE-AM",
+      "Amran"
+     ],
+     [
+      "YE-DA",
+      "Al Dali'"
+     ],
+     [
+      "YE-IB",
+      "Ibb"
+     ],
+     [
+      "YE-MW",
+      "Al Mahwit"
+     ],
+     [
+      "YE-DH",
+      "Dhamar"
+     ],
+     [
+      "YE-SA",
+      "Amanat Al Asimah"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 221,
+   "name": "Myanmar (Burma): KNU",
+   "type": "intrastate",
+   "countries": [
+    "Myanmar"
+   ],
+   "side_a": "Government of Myanmar (Burma)",
+   "side_a_2nd": "",
+   "side_b": "KNU",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 156,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "1948-12-31",
+   "src": "https://ucdp.uu.se/conflict/221",
+   "regions": {
+    "MMR": [
+     [
+      "MM-16",
+      "Rakhine"
+     ],
+     [
+      "MM-14",
+      "Chin"
+     ],
+     [
+      "MM-11",
+      "Kachin"
+     ],
+     [
+      "MM-01",
+      "Sagaing"
+     ],
+     [
+      "MM-17",
+      "Shan"
+     ],
+     [
+      "MM-12",
+      "Kayah"
+     ],
+     [
+      "MM-13",
+      "Kayin"
+     ],
+     [
+      "MM-15",
+      "Mon"
+     ],
+     [
+      "MM-05",
+      "Tanintharyi"
+     ],
+     [
+      "MM-07",
+      "Ayeyarwady"
+     ],
+     [
+      "MM-06",
+      "Yangon"
+     ],
+     [
+      "MM-02",
+      "Bago"
+     ],
+     [
+      "MM-03",
+      "Magway"
+     ],
+     [
+      "MM-04",
+      "Mandalay"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 15256,
+   "name": "Benin: JNIM",
+   "type": "intrastate",
+   "countries": [
+    "Benin",
+    "Burkina Faso"
+   ],
+   "side_a": "Government of Benin",
+   "side_a_2nd": "",
+   "side_b": "JNIM",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 149,
+   "period": "2025",
+   "ucdpStart": "2020-02-09",
+   "src": "https://ucdp.uu.se/conflict/15256",
+   "regions": {
+    "BEN": [
+     [
+      "BJ-AL",
+      "Alibori"
+     ],
+     [
+      "BJ-BO",
+      "Borgou"
+     ],
+     [
+      "BJ-PL",
+      "Plateau"
+     ],
+     [
+      "BJ-CO",
+      "Collines"
+     ],
+     [
+      "BJ-OU",
+      "Ouémé"
+     ],
+     [
+      "BJ-AK",
+      "Atakora"
+     ],
+     [
+      "BJ-DO",
+      "Donga"
+     ],
+     [
+      "BJ-ZO",
+      "Zou"
+     ],
+     [
+      "BJ-KO",
+      "Kouffo"
+     ],
+     [
+      "BJ-MO",
+      "Mono"
+     ],
+     [
+      "BJ-AQ",
+      "Atlantique"
+     ],
+     [
+      "BJ-LI",
+      "Littoral"
+     ]
+    ],
+    "BFA": [
+     [
+      "BF-TAP",
+      "Tapoa"
+     ],
+     [
+      "BF-KMP",
+      "Kompienga"
+     ],
+     [
+      "BF-LER",
+      "Léraba"
+     ],
+     [
+      "BF-COM",
+      "Komoé"
+     ],
+     [
+      "BF-PON",
+      "Poni"
+     ],
+     [
+      "BF-NOU",
+      "Noumbiel"
+     ],
+     [
+      "BF-OUD",
+      "Oudalan"
+     ],
+     [
+      "BF-SOM",
+      "Soum"
+     ],
+     [
+      "BF-LOR",
+      "Loroum"
+     ],
+     [
+      "BF-YAT",
+      "Yatenga"
+     ],
+     [
+      "BF-SOR",
+      "Sourou"
+     ],
+     [
+      "BF-KOS",
+      "Kossi"
+     ],
+     [
+      "BF-BAN",
+      "Banwa"
+     ],
+     [
+      "BF-HOU",
+      "Houet"
+     ],
+     [
+      "BF-KEN",
+      "Kénédougou"
+     ],
+     [
+      "BF-SEN",
+      "Séno"
+     ],
+     [
+      "BF-YAG",
+      "Yagha"
+     ],
+     [
+      "BF-KMD",
+      "Komondjari"
+     ],
+     [
+      "BF-KOP",
+      "Koulpélogo"
+     ],
+     [
+      "BF-BLG",
+      "Boulgou"
+     ],
+     [
+      "BF-NAO",
+      "Nahouri"
+     ],
+     [
+      "BF-SIS",
+      "Sissili"
+     ],
+     [
+      "BF-IOB",
+      "Ioba"
+     ],
+     [
+      "BF-BAL",
+      "Balé"
+     ],
+     [
+      "BF-SNG",
+      "Sanguié"
+     ],
+     [
+      "BF-TUI",
+      "Tuy"
+     ],
+     [
+      "BF-BGR",
+      "Bougouriba"
+     ],
+     [
+      "BF-MOU",
+      "Mou Houn"
+     ],
+     [
+      "BF-KOT",
+      "Kouritenga"
+     ],
+     [
+      "BF-GAN",
+      "Ganzourgou"
+     ],
+     [
+      "BF-ZOU",
+      "Zoundwéogo"
+     ],
+     [
+      "BF-ZIR",
+      "Ziro"
+     ],
+     [
+      "BF-BLK",
+      "Boulkiemdé"
+     ],
+     [
+      "BF-KAD",
+      "Kadiogo"
+     ],
+     [
+      "BF-OUB",
+      "Oubritenga"
+     ],
+     [
+      "BF-GOU",
+      "Gourma"
+     ],
+     [
+      "BF-GNA",
+      "Gnagna"
+     ],
+     [
+      "BF-BAZ",
+      "Bazéga"
+     ],
+     [
+      "BF-KOW",
+      "Kourwéogo"
+     ],
+     [
+      "BF-NAY",
+      "Nayala"
+     ],
+     [
+      "BF-PAS",
+      "Passoré"
+     ],
+     [
+      "BF-ZON",
+      "Zondoma"
+     ],
+     [
+      "BF-NAM",
+      "Namentenga"
+     ],
+     [
+      "BF-SMT",
+      "Sanmatenga"
+     ],
+     [
+      "BF-BAM",
+      "Bam"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,491 @@
+{
+ "job": 20,
+ "conflicts": [
+  {
+   "ucdp": null,
+   "name": "Abkhazia and South Ossetia (Georgia)",
+   "type": "occupation",
+   "countries": [
+    "Georgia"
+   ],
+   "side_a": null,
+   "side_a_2nd": null,
+   "side_b": null,
+   "side_b_2nd": null,
+   "tier": "frozen",
+   "deaths": null,
+   "period": null,
+   "ucdpStart": null,
+   "src": null,
+   "regions": {
+    "GEO": [
+     [
+      "GE-AB",
+      "Abkhazia"
+     ],
+     [
+      "GE-SZ",
+      "Samegrelo-Zemo Svaneti"
+     ],
+     [
+      "GE-SK",
+      "Shida Kartli"
+     ],
+     [
+      "GE-RL",
+      "Racha-Lechkhumi-Kvemo Svaneti"
+     ],
+     [
+      "GE-MM",
+      "Mtskheta-Mtianeti"
+     ],
+     [
+      "GE-KA",
+      "Kakheti"
+     ],
+     [
+      "GE-SJ",
+      "Samtskhe-Javakheti"
+     ],
+     [
+      "GE-AJ",
+      "Ajaria"
+     ],
+     [
+      "GE-KK",
+      "Kvemo Kartli"
+     ],
+     [
+      "GE-GU",
+      "Guria"
+     ],
+     [
+      "GE-TB",
+      "Tbilisi"
+     ],
+     [
+      "GE-IM",
+      "Imereti"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": null,
+   "name": "Golan Heights",
+   "type": "occupation",
+   "countries": [
+    "Syria"
+   ],
+   "side_a": null,
+   "side_a_2nd": null,
+   "side_b": null,
+   "side_b_2nd": null,
+   "tier": "frozen",
+   "deaths": null,
+   "period": null,
+   "ucdpStart": null,
+   "src": null,
+   "regions": {
+    "SYR": [
+     [
+      "SYR-1",
+      "UNDOF"
+     ],
+     [
+      "SY-HI",
+      "Homs (Hims)"
+     ],
+     [
+      "SY-TA",
+      "Tartus"
+     ],
+     [
+      "SY-RD",
+      "Rif Dimashq"
+     ],
+     [
+      "SY-HA",
+      "Hasaka (Al Haksa)"
+     ],
+     [
+      "SY-RA",
+      "Ar Raqqah"
+     ],
+     [
+      "SY-HL",
+      "Aleppo"
+     ],
+     [
+      "SY-ID",
+      "Idlib"
+     ],
+     [
+      "SY-LA",
+      "Lattakia"
+     ],
+     [
+      "SY-SU",
+      "As Suwayda'"
+     ],
+     [
+      "SY-DR",
+      "Dar`a"
+     ],
+     [
+      "SY-DY",
+      "Dayr Az Zawr"
+     ],
+     [
+      "SY-QU",
+      "Quneitra"
+     ],
+     [
+      "SY-HM",
+      "Hamah"
+     ],
+     [
+      "SY-DI",
+      "Damascus"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": null,
+   "name": "Kashmir (India-Pakistan Line of Control)",
+   "type": "interstate",
+   "countries": [
+    "India",
+    "Pakistan"
+   ],
+   "side_a": null,
+   "side_a_2nd": null,
+   "side_b": null,
+   "side_b_2nd": null,
+   "tier": "frozen",
+   "deaths": null,
+   "period": null,
+   "ucdpStart": null,
+   "src": null,
+   "regions": {
+    "IND": [
+     [
+      "IN-LA",
+      "Ladakh"
+     ],
+     [
+      "IN-AR",
+      "Arunachal Pradesh"
+     ],
+     [
+      "IN-SK",
+      "Sikkim"
+     ],
+     [
+      "IN-WB",
+      "West Bengal"
+     ],
+     [
+      "IN-AS",
+      "Assam"
+     ],
+     [
+      "IN-UT",
+      "Uttarakhand"
+     ],
+     [
+      "IN-NL",
+      "Nagaland"
+     ],
+     [
+      "IN-MN",
+      "Manipur"
+     ],
+     [
+      "IN-MZ",
+      "Mizoram"
+     ],
+     [
+      "IN-TR",
+      "Tripura"
+     ],
+     [
+      "IN-ML",
+      "Meghalaya"
+     ],
+     [
+      "IN-PB",
+      "Punjab"
+     ],
+     [
+      "IN-RJ",
+      "Rajasthan"
+     ],
+     [
+      "IN-GJ",
+      "Gujarat"
+     ],
+     [
+      "IN-HP",
+      "Himachal Pradesh"
+     ],
+     [
+      "IN-JK",
+      "Jammu and Kashmir"
+     ],
+     [
+      "IN-BR",
+      "Bihar"
+     ],
+     [
+      "IN-UP",
+      "Uttar Pradesh"
+     ],
+     [
+      "IN-AP",
+      "Andhra Pradesh"
+     ],
+     [
+      "IN-OR",
+      "Odisha"
+     ],
+     [
+      "IN-DH",
+      "Dadra and Nagar Haveli and Daman and Diu"
+     ],
+     [
+      "IN-MH",
+      "Maharashtra"
+     ],
+     [
+      "IN-GA",
+      "Goa"
+     ],
+     [
+      "IN-KA",
+      "Karnataka"
+     ],
+     [
+      "IN-KL",
+      "Kerala"
+     ],
+     [
+      "IN-PY",
+      "Puducherry"
+     ],
+     [
+      "IN-TN",
+      "Tamil Nadu"
+     ],
+     [
+      "IN-LD",
+      "Lakshadweep"
+     ],
+     [
+      "IN-AN",
+      "Andaman and Nicobar"
+     ],
+     [
+      "IN-JH",
+      "Jharkhand"
+     ],
+     [
+      "IN-DL",
+      "Delhi"
+     ],
+     [
+      "IN-CH",
+      "Chandigarh"
+     ],
+     [
+      "IN-MP",
+      "Madhya Pradesh"
+     ],
+     [
+      "IN-CT",
+      "Chhattisgarh"
+     ],
+     [
+      "IN-HR",
+      "Haryana"
+     ],
+     [
+      "IN-TG",
+      "Telangana"
+     ]
+    ],
+    "PAK": [
+     [
+      "PK-GB",
+      "Northern Areas"
+     ],
+     [
+      "PK-KP",
+      "K.P."
+     ],
+     [
+      "PK-TA",
+      "F.A.T.A."
+     ],
+     [
+      "PK-BA",
+      "Baluchistan"
+     ],
+     [
+      "PK-PB",
+      "Punjab"
+     ],
+     [
+      "PK-SD",
+      "Sind"
+     ],
+     [
+      "PK-JK",
+      "Azad Kashmir"
+     ],
+     [
+      "PK-IS",
+      "F.C.T."
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": null,
+   "name": "Korean Peninsula (armistice)",
+   "type": "interstate",
+   "countries": [
+    "North Korea",
+    "South Korea"
+   ],
+   "side_a": null,
+   "side_a_2nd": null,
+   "side_b": null,
+   "side_b_2nd": null,
+   "tier": "frozen",
+   "deaths": null,
+   "period": null,
+   "ucdpStart": null,
+   "src": null,
+   "regions": {
+    "PRK": [
+     [
+      "KP-07",
+      "Kangwŏn-do"
+     ],
+     [
+      "KP-06",
+      "Hwanghae-bukto"
+     ],
+     [
+      "KP-09",
+      "Hamgyŏng-bukto"
+     ],
+     [
+      "KP-13",
+      "Rasŏn"
+     ],
+     [
+      "KP-10",
+      "Ryanggang"
+     ],
+     [
+      "KP-04",
+      "Chagang-do"
+     ],
+     [
+      "KP-03",
+      "P'yŏngan-bukto"
+     ],
+     [
+      "KP-02",
+      "P'yŏngan-namdo"
+     ],
+     [
+      "KP-05",
+      "Hwanghae-namdo"
+     ],
+     [
+      "KP-08",
+      "Hamgyŏng-namdo"
+     ],
+     [
+      "KP-01",
+      "P'yŏngyang"
+     ]
+    ],
+    "KOR": [
+     [
+      "KR-42",
+      "Gangwon"
+     ],
+     [
+      "KR-41",
+      "Gyeonggi"
+     ],
+     [
+      "KR-44",
+      "South Chungcheong"
+     ],
+     [
+      "KR-28",
+      "Incheon"
+     ],
+     [
+      "KR-45",
+      "North Jeolla"
+     ],
+     [
+      "KR-46",
+      "South Jeolla"
+     ],
+     [
+      "KR-48",
+      "South Gyeongsang"
+     ],
+     [
+      "KR-26",
+      "Busan"
+     ],
+     [
+      "KR-31",
+      "Ulsan"
+     ],
+     [
+      "KR-47",
+      "North Gyeongsang"
+     ],
+     [
+      "KR-49",
+      "Jeju"
+     ],
+     [
+      "KR-11",
+      "Seoul"
+     ],
+     [
+      "KR-30",
+      "Daejeon"
+     ],
+     [
+      "KR-50",
+      "Sejong"
+     ],
+     [
+      "KR-43",
+      "North Chungcheong"
+     ],
+     [
+      "KR-29",
+      "Gwangju"
+     ],
+     [
+      "KR-27",
+      "Daegu"
+     ]
+    ]
+   }
+  }
+ ]
+}

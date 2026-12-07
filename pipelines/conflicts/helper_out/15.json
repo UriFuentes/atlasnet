@@ -1,0 +1,158 @@
+{
+ "job": 15,
+ "conflicts": [
+  {
+   "ucdp": 354,
+   "drop": false,
+   "dropReason": null,
+   "name": "Turkey: PKK",
+   "type": "intrastate",
+   "tier": null,
+   "countries": ["Turkey"],
+   "centre": [41.0, 37.5],
+   "start": {"date": "1983-05-01", "label": "UCDP start date for the PKK conflict with the Government of Turkey", "src": "https://ucdp.uu.se/conflict/354"},
+   "roots": null,
+   "phase": {"date": "2025-07-11", "label": "PKK begins disarmament after 40 years of armed struggle; weapons burning in Iraq (July 2025)", "src": "https://www.aljazeera.com/news/2025/7/11/pkk-begins-disarmament-process-after-40-years-of-armed-struggle-in-turkiye"},
+   "summary": "The Turkish government and the Kurdistan Workers' Party (PKK) have fought since the 1980s. The PKK announced its dissolution in May 2025 and began disarming in July 2025, and by late 2025 it had withdrawn fighters from Turkey. In August 2026 parliament passed a framework law with conditional amnesty, and a monitoring body began working on verification of disarmament.",
+   "summarySrc": [
+    "https://al-monitor.com/originals/2026/08/turkeys-kurdish-peace-process-moves-implementation-what-know-and-whats-next",
+    "https://www.aljazeera.com/news/2025/7/11/pkk-begins-disarmament-process-after-40-years-of-armed-struggle-in-turkiye",
+    "https://www.thenationalnews.com/news/mena/2025/10/26/pkk-withdraws-all-forces-from-turkey-to-advance-peace-process-with-ankara"
+   ],
+   "sides": [
+    {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Government of Turkey", "n": "Turkey", "kind": "state", "src": "https://ucdp.uu.se/conflict/354"}]},
+    {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+     "parties": [{"name": "PKK", "n": null, "kind": "armed group", "src": "https://al-monitor.com/originals/2026/08/turkeys-kurdish-peace-process-moves-implementation-what-know-and-whats-next"}]}
+   ],
+   "backers": [],
+   "support": [],
+   "casualties": [],
+   "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null,
+     "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+   "sources": [
+    "https://ucdp.uu.se/conflict/354",
+    "https://al-monitor.com/originals/2026/08/turkeys-kurdish-peace-process-moves-implementation-what-know-and-whats-next",
+    "https://www.aljazeera.com/news/2025/7/11/pkk-begins-disarmament-process-after-40-years-of-armed-struggle-in-turkiye",
+    "https://www.thenationalnews.com/news/mena/2025/10/26/pkk-withdraws-all-forces-from-turkey-to-advance-peace-process-with-ankara",
+    "https://www.pbs.org/newshour/world/kurdish-rebel-group-pkk-says-it-is-withdrawing-its-fighters-from-turkey-as-part-of-peace-effort"
+   ],
+   "notes": "Roles are grey: no UN General Assembly/Security Council finding applies, and I did not open a UN source for Turkey's seat, so rule 2 was not applied. No dated territorial control source: the PKK holds no territory to map and no dated map was found, so method none. Casualties: no sourced civilian or total death figures found in this pass (the UCDP 55 battle deaths for 2025 are added by the build). Phase is the disarmament start; the weapons handover and withdrawal are described in press reports, but no official completion date was found. The Al-Monitor article (25 Aug 2026) gives no weapons-handover date and says verification was due within two months, with the National Security Council expected to report in October. Displacement and refugees are skipped per the job rules. The PKK-begins-disarmament date in phase is from the Al Jazeera article title (July 2025); the exact weapons-burning date was not opened."
+  },
+  {
+   "ucdp": 13936,
+   "drop": false,
+   "dropReason": null,
+   "name": "Pakistan: IS",
+   "type": "intrastate",
+   "tier": null,
+   "countries": ["Pakistan"],
+   "centre": [69.3, 30.4],
+   "start": {"date": "2016-02-12", "label": "UCDP start date for Islamic State attacks in Pakistan", "src": "https://ucdp.uu.se/conflict/13936"},
+   "roots": null,
+   "phase": null,
+   "summary": "The Islamic State's Pakistan affiliate (IS-Khorasan) carries out attacks in Pakistan against state targets and religious minorities. Its most recent major attack in this research was a suicide bombing at a Shia mosque in Islamabad on 6 February 2026, which killed at least 31 people, and which the group claimed. Pakistani authorities announced arrests of suspects linked to the attack.",
+   "summarySrc": [
+    "https://www.ksat.com/news/world/2026/02/07/islamic-state-affiliate-claims-suicide-bombing-that-killed-31-at-shiite-mosque-in-pakistani-capital/",
+    "https://www.dawn.com/news/1975792"
+   ],
+   "sides": [
+    {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Government of Pakistan", "n": "Pakistan", "kind": "state", "src": "https://ucdp.uu.se/conflict/13936"}]},
+    {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Islamic State Khorasan Province (Islamic State in Pakistan)", "n": null, "kind": "armed group", "src": "https://www.ksat.com/news/world/2026/02/07/islamic-state-affiliate-claims-suicide-bombing-that-killed-31-at-shiite-mosque-in-pakistani-capital/"}]}
+   ],
+   "backers": [],
+   "support": [],
+   "casualties": [],
+   "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null,
+     "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+   "sources": [
+    "https://ucdp.uu.se/conflict/13936",
+    "https://www.ksat.com/news/world/2026/02/07/islamic-state-affiliate-claims-suicide-bombing-that-killed-31-at-shiite-mosque-in-pakistani-capital/",
+    "https://www.dawn.com/news/1975792",
+    "https://www.dawn.com/news/2004555"
+   ],
+   "notes": "Grey roles: a non-state group against a state with no UN finding. Control: IS-Khorasan holds no territory in Pakistan and no dated control map was found, so method none. Casualties: the Islamabad mosque bombing death toll (31, AFP via KSAT) is a press count, not a UN or health-ministry figure, so it is not entered as a casualty row; a UN or health-ministry civilian figure for this conflict is still a gap. The PICSS monthly reports (Dawn, May and July 2026) give total militant violence in Pakistan, not IS-only figures, and are not a permitted civilian source, so they are cited only as context. The NPR article could not be opened (no response), so the 6 February date and 31 death toll come from the KSAT/AFP text. The Dawn article 1975792 describes IS-Khorasan in Bajaur as a bigger and more entrenched threat than the TTP; I did not confirm the exact wording. No 2026 IS attacks after February were found in searches, so this search does not cover the full year. Start date is the UCDP date; no UN or wire article dating the start was found."
+  },
+  {
+   "ucdp": 332,
+   "drop": false,
+   "dropReason": null,
+   "name": "Mozambique: Naparama",
+   "type": "intrastate",
+   "tier": null,
+   "countries": ["Mozambique"],
+   "centre": [40.0, -12.9],
+   "start": {"date": "2024-10", "label": "protest movement against electoral fraud begins; Naparama identity mobilises, government relations deteriorate (per UCDP summary)", "src": "https://ucdp.uu.se/conflict/332"},
+   "roots": {"date": "1977-12-31", "label": "UCDP start date for this conflict record", "src": "https://ucdp.uu.se/conflict/332"},
+   "phase": null,
+   "summary": "Naparama is a local self-defence militia identity in northern Mozambique, whose members were in conflict with the government after the 2024 protest movement against electoral fraud. In 2026 Naparama militia have fought Islamic State Mozambique (ISM) in Cabo Delgado and the south, in clashes that are reported with differing casualty figures. The ISM advance into Ancuabe and Chiure in May 2026 displaced large numbers of people.",
+   "summarySrc": [
+    "https://adf-magazine.com/2026/06/mozambican-militia-confronts-islamic-state-group/",
+    "https://acleddata.com/update/mozambique-conflict-monitor-update-17-june-2026"
+   ],
+   "sides": [
+    {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Government of Mozambique", "n": "Mozambique", "kind": "state", "src": "https://ucdp.uu.se/conflict/332"}]},
+    {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Naparama", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/nonstate/17327"}]}
+   ],
+   "backers": [],
+   "support": [],
+   "casualties": [],
+   "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null,
+     "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+   "sources": [
+    "https://ucdp.uu.se/conflict/332",
+    "https://ucdp.uu.se/nonstate/17327",
+    "https://adf-magazine.com/2026/06/mozambican-militia-confronts-islamic-state-group/",
+    "https://acleddata.com/update/mozambique-conflict-monitor-update-17-june-2026",
+    "https://acleddata.com/report/preaching-coercion-and-sectarianism-how-islamic-state-building-stronghold-mozambique"
+   ],
+   "notes": "Important: UCDP codes this record as government vs Naparama, but the 2026 reporting describes Naparama fighting Islamic State Mozambique alongside the FADM and Rwandan forces. The grey roles reflect that UCDP's framing and the fact that the sides are not simply government vs insurgent; I did not open the UCDP page (it returned no content), so the start date and dispute description come from search summaries of the UCDP page and ADF, not a full read. Control: ACLED (June 2026) reports ISM outside its Macomia, Mocimboa da Praia and Muidumbe heartland and displacing over 21,000 people in Ancuabe, Chiure and Montepuez; a mapping aggregator says FADM and Rwandan troops hold Mocimboa da Praia town, but this is not an official or dated control map. No dated admin1 control source found, so method none. Casualties: ADF says dozens of Naparama died in mid-May 2026, while ACLED's local count is much lower and ISM claims 26 Naparama killed; these conflict and no official or UN figure was found, so no casualty row. No civilian toll from OHCHR or a health ministry found. Displacement skipped per the job rules. ISM is a separate UCDP conflict (ucdp 14845) and is not covered here."
+  },
+  {
+   "ucdp": 13604,
+   "drop": false,
+   "dropReason": null,
+   "name": "Syria: IS",
+   "type": "internationalized",
+   "tier": null,
+   "countries": ["Syria"],
+   "centre": [40.5, 35.0],
+   "start": {"date": "2013-03-26", "label": "UCDP start date for the conflict between the Government of Syria and IS", "src": "https://ucdp.uu.se/conflict/13604"},
+   "roots": null,
+   "phase": null,
+   "summary": "The Syrian government, supported by a US-led coalition, is fighting Islamic State in Syria. After the 13 December 2025 Palmyra ambush that killed two US soldiers and a US civilian, US forces carried out strike waves in Syria through February 2026, with the Syrian government cooperating. IS remains active mainly in the eastern desert around Deir ez-Zor and in other governorates, and government forces took control of the former SDF areas in January to February 2026.",
+   "summarySrc": [
+    "https://www.pbs.org/newshour/world/u-s-targets-islamic-state-in-syria-with-series-of-airstrikes",
+    "https://www.npr.org/2026/01/10/nx-s1-5673346/us-syria-isis-retaliatory-strikes",
+    "https://www.euaa.europa.eu/syria-security-situation/292-territorial-control-and-main-armed-actors"
+   ],
+   "sides": [
+    {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Government of Syria", "n": "Syria", "kind": "state", "src": "https://ucdp.uu.se/conflict/13604"}]},
+    {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+     "parties": [{"name": "Islamic State", "n": null, "kind": "armed group", "src": "https://www.pbs.org/newshour/world/u-s-targets-islamic-state-in-syria-with-series-of-airstrikes"}]}
+   ],
+   "backers": [
+    {"n": "United States of America", "side": "a", "kind": "strikes", "from": "2025-12-19", "to": "2026-02-14", "src": "https://www.pbs.org/newshour/world/u-s-targets-islamic-state-in-syria-with-series-of-airstrikes"},
+    {"n": "Jordan", "side": "a", "kind": "strikes", "from": "2026-01-10", "to": "2026-01-10", "src": "https://www.aljazeera.com/news/2026/1/10/us-launches-large-scale-attacks-against-isil-in-syria-after-deadly-ambush"}
+   ],
+   "support": [],
+   "casualties": [],
+   "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null,
+     "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+   "sources": [
+    "https://ucdp.uu.se/conflict/13604",
+    "https://www.pbs.org/newshour/world/u-s-targets-islamic-state-in-syria-with-series-of-airstrikes",
+    "https://www.npr.org/2026/01/10/nx-s1-5673346/us-syria-isis-retaliatory-strikes",
+    "https://www.aljazeera.com/news/2026/1/10/us-launches-large-scale-attacks-against-isil-in-syria-after-deadly-ambush",
+    "https://www.euaa.europa.eu/syria-security-situation/292-territorial-control-and-main-armed-actors",
+    "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4397247/us-forces-strike-isis-targets-in-syria-as-partners-sustain-pressure/"
+  ],
+  "notes": "Grey roles: the Syrian government's UN seat representation was not checked against a UN source, and no UN finding applies, so rule 2 was not applied. The US is entered as a strike backer on side a. The Jordan entry comes from a search result for the 10 January 2026 strikes; I did not open that article, so verify it before publishing. CENTCOM said on 14 Feb 2026 that 10 strikes hit 30+ IS targets between 3 and 12 Feb (PBS). The Palmyra ambush attribution is disputed: CENTCOM says an IS member carried it out, while the Long War Journal reads it as the work of a Syrian security-service member; both are not resolved here. Control: no dated IS territory map for 2026 was found. The EUAA summary (citing ISW/CTP maps dated Feb 2026) says the government holds most of Syria, the SDF lost most territory in January 2026, Sweida is Druze-held, and the Golan, parts of Quneitra and Dar'a are Israeli-occupied. This is a secondary summary, not a map that covers IS areas, so method none. Casualties: no OHCHR, UN or health-ministry civilian or IS-specific figure found in this pass. The 2026 reports mention 50 IS members killed or captured in the Feb strike series (CENTCOM via PBS); this is a US claim, not an official UN figure, so it is not entered as a casualty row. Displacement skipped per the job rules."
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+  "job": 11,
+  "conflicts": [
+    {
+      "ucdp": 209,
+      "drop": false,
+      "dropReason": null,
+      "name": "Philippines CPP-NPA insurgency",
+      "type": "intrastate",
+      "tier": null,
+      "countries": ["Philippines"],
+      "centre": [121.0, 12.9],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "Government forces and units of the New People's Army (NPA), the armed wing of the Communist Party of the Philippines (CPP), continued small armed clashes through 2026 in Mindoro, Samar, Abra, Negros and Camarines Norte. Clashes reported in 2026 were mostly local engagements with few casualties per incident, and the Armed Forces of the Philippines describes the NPA as weakened.",
+      "summarySrc": ["https://mb.com.ph/2026/01/02/troops-communist-rebels-clash-in-occidental-mindoro", "https://tribune.net.ph/2026/10/31/2-rebels-killed-in-eastern-samar-clash", "https://mb.com.ph/2026/02/18/evacuees-return-home-after-weekend-clashes-between-npa-army"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Philippines", "n": "Philippines", "kind": "state", "src": "https://mb.com.ph/2026/01/02/troops-communist-rebels-clash-in-occidental-mindoro"}, {"name": "Armed Forces of the Philippines", "n": null, "kind": "state", "src": "https://mb.com.ph/2026/07/29/2-npa-rebels-killed-another-captured-in-oriental-mindoro-clash-military"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "New People's Army (Communist Party of the Philippines)", "n": null, "kind": "armed group", "src": "https://newsinfo.inquirer.net/2277305/3-suspected-rebels-killed-in-abra-clash"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://mb.com.ph/2026/01/02/troops-communist-rebels-clash-in-occidental-mindoro",
+        "https://mb.com.ph/2026/01/03/afp-defends-anti-communist-insurgency-operation-in-occidental-mindoro-on-new-years-day",
+        "https://newsinfo.inquirer.net/2277305/3-suspected-rebels-killed-in-abra-clash",
+        "https://tribune.net.ph/2026/07/30/2-npas-killed-1-captured-in-oriental-mindoro-clash",
+        "https://mb.com.ph/2026/07/29/2-npa-rebels-killed-another-captured-in-oriental-mindoro-clash-military",
+        "https://tribune.net.ph/2026/10/31/2-rebels-killed-in-eastern-samar-clash",
+        "https://mb.com.ph/2026/02/18/evacuees-return-home-after-weekend-clashes-between-npa-army",
+        "https://mb.com.ph/2026/02/11/npa-leader-killed-in-camarines-norte-clash"
+      ],
+      "notes": "Start date not sourced: UCDP lists 1946-07-31 but I found no wire or UN article dating this outbreak, so start is null. Sides are grey because no UN seat source could be fetched (un.org returned 403); the Philippines seat is not disputed, so blue/red can be applied once a UN source is added. No control map found: control method none. No sourced civilian or military tallies for 2026 (individual clash reports give initial, unverified counts). Displacement skipped per job rules. Single-event death counts were not summed."
+    },
+    {
+      "ucdp": 338,
+      "drop": false,
+      "dropReason": null,
+      "name": "Iran Sistan and Baluchestan insurgency (Jaish al-Adl)",
+      "type": "intrastate",
+      "tier": null,
+      "countries": ["Iran"],
+      "centre": [60.9, 29.5],
+      "start": null,
+      "roots": null,
+      "phase": {"date": "2025-12", "label": "Jaish al-Adl joins the Baluch coalition JMM, formed with three other groups", "src": "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php"},
+      "summary": "Jaish al-Adl, now part of the Baluch insurgent coalition JMM, and Ansar al-Furqan have carried out armed attacks against Iranian police, IRGC and border guard personnel in Sistan and Baluchestan through 2026. Long War Journal counted at least 37 armed incidents in the province since January 2026, many against police in Saravan, Rask, Iranshahr and Zahedan.",
+      "summarySrc": ["https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php", "https://www.dawn.com/news/1934149/five-iran-police-killed-in-ambush-in-southeast"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Iran (security forces, police, IRGC)", "n": "Iran", "kind": "state", "src": "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [
+           {"name": "Jaish al-Adl", "n": null, "kind": "armed group", "src": "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php"},
+           {"name": "Ansar al-Furqan", "n": null, "kind": "armed group", "src": "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php"}
+         ]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php",
+        "https://www.dawn.com/news/1934149/five-iran-police-killed-in-ambush-in-southeast",
+        "https://www.dawn.com/news/1926710/6-killed-in-courthouse-attack-in-irans-sistan-baluchestan-province-report"
+      ],
+      "notes": "Start not sourced (UCDP lists 1972-08-13 for the wider conflict; no dated outbreak article found). Sides are grey: no UN seat source could be fetched. Security-force death tallies (Long War Journal, Oct 2026) are mostly from Iranian media, IRGC or JMM claims and are not official or UN figures, so they are not entered as casualty rows; the per-incident list is in the research notes. No civilian figures found. No control map found. Jaish al-Adl incidents in 2026 include claims by JMM, which is not separate from Jaish al-Adl in every report. Displacement skipped per job rules."
+    },
+    {
+      "ucdp": 14692,
+      "drop": false,
+      "dropReason": null,
+      "name": "DR Congo ADF (Islamic State) insurgency",
+      "type": "internationalized",
+      "tier": null,
+      "countries": ["DR Congo"],
+      "centre": [29.5, 1.5],
+      "start": {"date": "2017-11-22", "label": "UCDP's recorded start of the conflict (Islamic State-linked ADF attacks in Ituri and North Kivu)", "src": "https://ucdp.uu.se/conflict/14692"},
+      "roots": null,
+      "phase": null,
+      "summary": "The Allied Democratic Forces (ADF), which has pledged allegiance to the Islamic State, continued massacres of civilians in Ituri and North Kivu through 2026. Human Rights Watch documented many ADF massacres in 2025 and early 2026, and the Congolese army attributed a 1 April 2026 attack in Bafwakoa, Mambasa territory, to the ADF.",
+      "summarySrc": ["https://www.aljazeera.com/news/2026/4/2/at-least-43-people-killed-in-adf-attack-in-northeast-dr-congo-army-says", "https://www.hrw.org/fr/news/2026/12/02/rd-congo-vague-de-meurtres-perpetres-par-un-groupe-arme-islamiste"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Armed Forces of the DR Congo (FARDC)", "n": "DR Congo", "kind": "state", "src": "https://www.aljazeera.com/news/2026/4/2/at-least-43-people-killed-in-adf-attack-in-northeast-dr-congo-army-says"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Allied Democratic Forces (ADF)", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/news/2026/4/2/at-least-43-people-killed-in-adf-attack-in-northeast-dr-congo-army-says"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [
+        {"type": "civilians_killed", "value": 61, "low": null, "high": null, "period": "2026-05-30 to 2026-07-15", "asOf": "2026-07-15", "srcName": "Human Rights Watch", "src": "https://www.hrw.org/fr/news/2026/12/02/rd-congo-vague-de-meurtres-perpetres-par-un-groupe-arme-islamiste"},
+        {"type": "civilians_killed", "value": 66, "low": null, "high": null, "period": "2026-11-05", "asOf": "2026-11-05", "srcName": "World Health Organization (cited by Human Rights Watch)", "src": "https://www.hrw.org/fr/news/2026/12/02/rd-congo-vague-de-meurtres-perpetres-par-un-groupe-arme-islamiste"},
+        {"type": "killed_total", "value": 43, "low": null, "high": null, "period": "2026-04-01 (Bafwakoa attack)", "asOf": "2026-04-02", "srcName": "Congolese army spokesperson (via Al Jazeera)", "src": "https://www.aljazeera.com/news/2026/4/2/at-least-43-people-killed-in-adf-attack-in-northeast-dr-congo-army-says"}
+      ],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://www.aljazeera.com/news/2026/4/2/at-least-43-people-killed-in-adf-attack-in-northeast-dr-congo-army-says",
+        "https://www.hrw.org/fr/news/2026/12/02/rd-congo-vague-de-meurtres-perpetres-par-un-groupe-arme-islamiste",
+        "https://www.africanews.com/amp/2026/11/14/dr-congo-at-least-44-dead-in-attack-by-islamic-state-linked-gunmen/",
+        "https://ucdp.uu.se/conflict/14692"
+      ],
+      "notes": "UCDP lists Indonesia, Kenya, Nepal, South Africa, Tanzania and Uganda as side_a allies; none verified in my sources, so no backers entered. Sides are grey: no UN seat source could be fetched. Civilian figures are from HRW and WHO for specific periods (no full-year tally). The 43 figure is the army's count for one attack and is not a civilian count. Other 2026 tolls (Africanews Nov 2026: 44; AP May 2026: 40) are not entered because I did not open those pages. No control map found. Start date uses UCDP's recorded start, not an outbreak article. Displacement skipped per job rules."
+    },
+    {
+      "ucdp": 333,
+      "drop": false,
+      "dropReason": null,
+      "name": "Afghanistan National Resistance Front insurgency",
+      "type": "intrastate",
+      "tier": null,
+      "countries": ["Afghanistan"],
+      "centre": [69.2, 35.0],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "The National Resistance Front (NRF), led by Ahmad Massoud, continues to fight Taliban forces in northern and central Afghanistan, alongside the Afghanistan Freedom Front and the Afghan United Front. In August 2026 Taliban forces killed a senior NRF commander, Hasib Panjshiri, in the Salang area of Parwan province, according to FDD's Long War Journal.",
+      "summarySrc": ["https://www.fdd.org/analysis/2026/08/24/taliban-force-surrender-of-dissident-commander-kill-senior-anti-taliban-resistance-leader/", "https://www.fdd.org/analysis/2026/08/20/resistance-to-taliban-rule-persists-in-afghanistan/"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Taliban (de facto authorities of Afghanistan)", "n": "Afghanistan", "kind": "state", "src": "https://www.fdd.org/analysis/2026/08/24/taliban-force-surrender-of-dissident-commander-kill-senior-anti-taliban-resistance-leader/"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "National Resistance Front (NRF)", "n": null, "kind": "armed group", "src": "https://www.fdd.org/analysis/2026/08/20/resistance-to-taliban-rule-persists-in-afghanistan/"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://www.fdd.org/analysis/2026/08/24/taliban-force-surrender-of-dissident-commander-kill-senior-anti-taliban-resistance-leader/",
+        "https://www.fdd.org/analysis/2026/08/20/resistance-to-taliban-rule-persists-in-afghanistan/",
+        "https://www.longwarjournal.org/archives/2026/08/taliban-force-surrender-of-dissident-commander-kill-senior-anti-taliban-resistance-leader.php"
+      ],
+      "notes": "Afghanistan's UN seat is disputed (Taliban not seated), so sides are grey per rule 3; the UN source for this was not fetched. Tajikistan is listed in the UCDP job but I found no 2026 fighting there in my sources, so countries lists Afghanistan only. Panjshir-specific 2026 clashes not found (results were 2021-2022). No sourced 2026 casualty totals; the NRF and Taliban claims conflict and are not entered. Start not sourced. No control map found. Displacement skipped per job rules. Sources are FDD/Long War Journal analysis, not a wire or UN report."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+ {"name": "Cyprus (Turkish military presence in the north)", "type": "occupation", "tier": "frozen", "countries": ["Cyprus"], "hint": "UNFICYP; RULAC military occupation of Cyprus by Turkey"},
+ {"name": "Western Sahara", "type": "occupation", "tier": "frozen", "countries": ["Western Sahara"], "hint": "MINURSO; RULAC military occupation of Western Sahara by Morocco; check UCDP for active fighting (Polisario)"},
+ {"name": "Transnistria (Moldova)", "type": "occupation", "tier": "frozen", "countries": ["Moldova"], "hint": "RULAC military occupation of Moldova by Russia"},
+ {"name": "Abkhazia and South Ossetia (Georgia)", "type": "occupation", "tier": "frozen", "countries": ["Georgia"], "hint": "RULAC military occupation of Georgia by Russia"},
+ {"name": "Golan Heights", "type": "occupation", "tier": "frozen", "countries": ["Syria"], "hint": "UNDOF; RULAC military occupation of Syria by Israel; check overlap with any active UCDP Israel-Syria conflict"},
+ {"name": "Kashmir (India-Pakistan Line of Control)", "type": "interstate", "tier": "frozen", "countries": ["India", "Pakistan"], "hint": "UNMOGIP; drop if UCDP already lists an active India-Pakistan conflict in the job list"},
+ {"name": "Korean Peninsula (armistice)", "type": "interstate", "tier": "frozen", "countries": ["North Korea", "South Korea"], "hint": "1953 armistice, no peace treaty; keep only if RULAC classifies an ongoing armed conflict or a UN mission monitors the line; otherwise drop"},
+ {"name": "Armenia-Azerbaijan border", "type": "interstate", "tier": "frozen", "countries": ["Armenia", "Azerbaijan"], "hint": "RULAC: check for a military occupation of Armenian territory; drop if none sourced or if a 2025-2026 peace agreement ended it"}
+]

@@ -1,0 +1,35 @@
+{
+ "job": 7,
+ "conflicts": [
+  {
+   "ucdp": 325,
+   "control": {
+    "method": "none",
+    "asOf": "2026-06",
+    "rest": null,
+    "restSrc": null,
+    "srcName": "EUAA Pakistan Country Focus, 4.2.1 Balochistan (June 2026)",
+    "src": "https://www.euaa.europa.eu/pakistan-country-focus/421-balochistan",
+    "licence": null,
+    "areas": [],
+    "polygonSource": null
+   },
+   "notes": "Insurgency without a front line. The opened EUAA page (dated June 2026) describes BLA activity in central, southern and south-western Balochistan and cites PIPS (Jan 2026) on 'temporarily taking control of territory', but names no province or district as held by either side. No area is mapped."
+  },
+  {
+   "ucdp": 222,
+   "control": {
+    "method": "none",
+    "asOf": null,
+    "rest": null,
+    "restSrc": null,
+    "srcName": "none: no opened source gives dated province-level control",
+    "src": null,
+    "licence": null,
+    "areas": [],
+    "polygonSource": null
+   },
+   "notes": "No dated province-level control source could be opened. Al Jazeera (30 Aug 2026, opened) only says the military retook 22 of the 101 towns it lost and claimed northern Chin State by late May 2026; it gives no province-by-province control. Crisis Group pages (Sittwe explainer, CrisisWatch Oct 2026) and the ReliefWeb OCHA analysis returned HTTP 403, so they were not read and nothing from their search snippets is used. Rakhine (largely Arakan Army, which is not a listed party of side b) and other provinces are left unlisted."
+  }
+ ]
+}

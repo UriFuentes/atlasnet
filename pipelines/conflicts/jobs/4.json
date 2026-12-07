@@ -1,0 +1,241 @@
+{
+ "job": 4,
+ "conflicts": [
+  {
+   "ucdp": 325,
+   "name": "Pakistan: BRAS",
+   "type": "intrastate",
+   "countries": [
+    "Pakistan"
+   ],
+   "side_a": "Government of Pakistan",
+   "side_a_2nd": "",
+   "side_b": "BRAS",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 1634,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "1973-05-18",
+   "src": "https://ucdp.uu.se/conflict/325",
+   "regions": {
+    "PAK": [
+     [
+      "PK-GB",
+      "Northern Areas"
+     ],
+     [
+      "PK-KP",
+      "K.P."
+     ],
+     [
+      "PK-TA",
+      "F.A.T.A."
+     ],
+     [
+      "PK-BA",
+      "Baluchistan"
+     ],
+     [
+      "PK-PB",
+      "Punjab"
+     ],
+     [
+      "PK-SD",
+      "Sind"
+     ],
+     [
+      "PK-JK",
+      "Azad Kashmir"
+     ],
+     [
+      "PK-IS",
+      "F.C.T."
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 222,
+   "name": "Myanmar (Burma): NUG, PSLF",
+   "type": "intrastate",
+   "countries": [
+    "Myanmar"
+   ],
+   "side_a": "Government of Myanmar (Burma)",
+   "side_a_2nd": "",
+   "side_b": "NUG, PSLF",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 1353,
+   "period": "2025",
+   "ucdpStart": "1948-02-29",
+   "src": "https://ucdp.uu.se/conflict/222",
+   "regions": {
+    "MMR": [
+     [
+      "MM-16",
+      "Rakhine"
+     ],
+     [
+      "MM-14",
+      "Chin"
+     ],
+     [
+      "MM-11",
+      "Kachin"
+     ],
+     [
+      "MM-01",
+      "Sagaing"
+     ],
+     [
+      "MM-17",
+      "Shan"
+     ],
+     [
+      "MM-12",
+      "Kayah"
+     ],
+     [
+      "MM-13",
+      "Kayin"
+     ],
+     [
+      "MM-15",
+      "Mon"
+     ],
+     [
+      "MM-05",
+      "Tanintharyi"
+     ],
+     [
+      "MM-07",
+      "Ayeyarwady"
+     ],
+     [
+      "MM-06",
+      "Yangon"
+     ],
+     [
+      "MM-02",
+      "Bago"
+     ],
+     [
+      "MM-03",
+      "Magway"
+     ],
+     [
+      "MM-04",
+      "Mandalay"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 14609,
+   "name": "Iran, Israel: Government of Israel",
+   "type": "interstate",
+   "countries": [
+    "Lebanon"
+   ],
+   "side_a": "Government of Iran",
+   "side_a_2nd": "",
+   "side_b": "Government of Israel",
+   "side_b_2nd": "Government of United States of America",
+   "tier": "war",
+   "deaths": 1222,
+   "period": "2025",
+   "ucdpStart": "2017-03-19",
+   "src": "https://ucdp.uu.se/conflict/14609",
+   "regions": {
+    "LBN": [
+     [
+      "LB-NA",
+      "An Nabatiyah"
+     ],
+     [
+      "LB-JA",
+      "South Lebanon"
+     ],
+     [
+      "LB-BI",
+      "Beqaa"
+     ],
+     [
+      "LB-AS",
+      "North Lebanon"
+     ],
+     [
+      "LB-JL",
+      "Mount Lebanon"
+     ],
+     [
+      "LB-BA",
+      "Beirut"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 381,
+   "name": "Haiti: Viv Ansanm",
+   "type": "internationalized",
+   "countries": [
+    "Haiti"
+   ],
+   "side_a": "Government of Haiti",
+   "side_a_2nd": "Government of Bahamas, Government of Belize, Government of El Salvador, Government of Guatemala, Government of Jamaica, Government of Kenya",
+   "side_b": "Viv Ansanm",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 1211,
+   "period": "2025",
+   "ucdpStart": "1989-04-03",
+   "src": "https://ucdp.uu.se/conflict/381",
+   "regions": {
+    "HTI": [
+     [
+      "HT-NE",
+      "Nord-Est"
+     ],
+     [
+      "HT-CE",
+      "Centre"
+     ],
+     [
+      "HT-OU",
+      "Ouest"
+     ],
+     [
+      "HT-SE",
+      "Sud-Est"
+     ],
+     [
+      "HT-SD",
+      "Sud"
+     ],
+     [
+      "HT-GA",
+      "Grand'Anse"
+     ],
+     [
+      "HT-NO",
+      "Nord-Ouest"
+     ],
+     [
+      "HT-ND",
+      "Nord"
+     ],
+     [
+      "HT-AR",
+      "L'Artibonite"
+     ],
+     [
+      "HT-NI",
+      "Nippes"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "job": 3,
+ "conflicts": [
+  {
+   "ucdp": 337,
+   "drop": false,
+   "dropReason": null,
+   "name": "Somalia: Al-Shabaab",
+   "type": "internationalized",
+   "tier": null,
+   "frozenBasis": null,
+   "countries": ["Somalia"],
+   "centre": [45.5, 2.5],
+   "start": null,
+   "roots": null,
+   "phase": {"date": "2025-02", "label": "Al-Shabaab offensive in Hiraan and Middle Shabelle regains territory lost since 2022", "src": "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence"},
+   "summary": "Somalia's federal government and allied forces, supported by an African Union mission, are fighting the Al-Shabaab armed group. Al-Shabaab regained ground in central and southern regions after a February 2025 offensive, according to EUAA mapping and analysis. The UN Security Council renewed the Al-Shabaab sanctions regime in late 2026 (Resolution 2839).",
+   "summarySrc": [
+    "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence",
+    "https://www.wtop.com/world/2026/02/somalia-renews-its-us-backed-fight-against-al-shabab-militant-group-here-is-why-it-matters/",
+    "https://press.un.org/en/2026/sc16521.doc.htm"
+   ],
+   "sides": [
+    {
+     "id": "a", "role": "blue",
+     "basis": "Somalia's Federal Government holds the UN seat; its delegate speaks for the country in the Security Council (civil war rule)",
+     "basisSrc": "https://press.un.org/en/2025/sc16270.doc.htm",
+     "parties": [
+      {"name": "Government of Somalia", "n": "Somalia", "kind": "state", "src": "https://press.un.org/en/2026/sc16521.doc.htm"},
+      {"name": "Somali Armed Forces (federal security forces)", "n": null, "kind": "armed group", "src": "https://press.un.org/en/2026/sc16521.doc.htm"}
+     ]
+    },
+    {
+     "id": "b", "role": "red",
+     "basis": "Armed group fighting the government that holds the UN seat",
+     "basisSrc": "https://press.un.org/en/2026/sc16521.doc.htm",
+     "parties": [
+      {"name": "Al-Shabaab", "n": null, "kind": "armed group", "src": "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence"}
+     ]
+    }
+   ],
+   "backers": [],
+   "support": [],
+   "casualties": [],
+   "control": {
+    "method": "none", "asOf": null, "rest": null, "restSrc": null,
+    "srcName": null, "src": null, "licence": null,
+    "areas": [],
+    "polygonSource": null
+   },
+   "sources": [
+    "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence",
+    "https://press.un.org/en/2025/sc16262.doc.htm",
+    "https://press.un.org/en/2026/sc16521.doc.htm",
+    "https://press.un.org/en/2025/sc16270.doc.htm",
+    "https://www.wtop.com/world/2026/02/somalia-renews-its-us-backed-fight-against-al-shabab-militant-group-here-is-why-it-matters/"
+   ],
+   "notes": "Start date not sourced: no wire or UN article dating the current phase was opened; UCDP gives 1982-01-18 (not used as a sourced claim). Phase date 2025-02 is from EUAA's description of the February 2025 offensive. Control: EUAA cites PolGeoNow territorial control maps (31 Mar 2025 and 31 Mar 2026) but the map graphics were not readable and no admin1 mapping was verified, so areas are empty (method none). Backers: UCDP lists Djibouti, Egypt, Ethiopia, Ghana, Kenya, Nigeria, Sierra Leone, Uganda, United States, Zambia as states fighting alongside the government; none was confirmed with a source during this run (AUSSOM mandate at press.un.org/en/2025/sc16262.doc.htm exists, but contributor list and US strike sources were not opened). Displacement: IDMC country page did not render a figure; not recorded. Civilian deaths: none sourced. The Somali delegate speech cited in basisSrc is a 2025 Council meeting on Israel's recognition of Somaliland; it shows the government speaking for the country at the UN."
+  },
+  {
+   "ucdp": 360,
+   "drop": false,
+   "dropReason": null,
+   "name": "Burkina Faso: JNIM",
+   "type": "internationalized",
+   "tier": null,
+   "frozenBasis": null,
+   "countries": ["Burkina Faso", "Ghana"],
+   "centre": [-1.5, 12.3],
+   "start": null,
+   "roots": null,
+   "phase": null,
+   "summary": "Burkina Faso's transitional government and its allied volunteer and army forces are fighting the JNIM jihadist group, which holds influence or control over large rural areas. Rival armed groups have also clashed with each other in 2026, according to Al Jazeera. Estimates of territory differ widely by source and the government claims over 74 percent state control.",
+   "summarySrc": [
+    "https://aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground",
+    "https://www.acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel"
+   ],
+   "sides": [
+    {
+     "id": "a", "role": "grey1",
+     "basis": null, "basisSrc": null,
+     "parties": [
+      {"name": "Government of Burkina Faso (armed forces and Volunteers for the Defence of the Homeland)", "n": "Burkina Faso", "kind": "state", "src": "https://aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground"}
+     ]
+    },
+    {
+     "id": "b", "role": "grey2",
+     "basis": null, "basisSrc": null,
+     "parties": [
+      {"name": "JNIM", "n": null, "kind": "armed group", "src": "https://aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground"}
+     ]
+    }
+   ],
+   "backers": [],
+   "support": [],
+   "casualties": [
+    {"type": "displaced_internal", "value": 2100000, "low": null, "high": null, "period": "as of 2026-04-29", "asOf": "2026-04-29", "srcName": "OCHA regional overview (Burkina Faso, Mali and western Niger)", "src": "https://reliefweb.int/report/burkina-faso/burkina-faso-mali-and-western-niger-humanitarian-overview-29-april-2026"}
+   ],
+   "control": {
+    "method": "none", "asOf": null, "rest": null, "restSrc": null,
+    "srcName": null, "src": null, "licence": null,
+    "areas": [],
+    "polygonSource": null
+   },
+   "sources": [
+    "https://aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground",
+    "https://reliefweb.int/report/burkina-faso/burkina-faso-mali-and-western-niger-humanitarian-overview-29-april-2026",
+    "https://www.acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel",
+    "https://www.washingtonexaminer.com/?p=4560447"
+  ],
+  "notes": "Side roles are grey: no UN GA/SC resolution or ICJ ruling covers this and the Burkina Faso seat-holder statement at the Security Council (2025) was not located with a source, so rule 2 could not be applied. Ghana is listed as a country because UCDP places fighting there; no Ghana-specific source was opened. Start date not sourced (the 2016 Ouagadougou attack was by al-Qaeda affiliates before JNIM was formed; the 2017 merger is not yet cited). Control: no dated admin1 source found. Estimates conflict: ACLED says militants have influence or control over about 60 percent; Washington Examiner says about 40 percent; the government claims 74 percent. These are not comparable and none is an admin1 map. Displacement: 2.1 million from OCHA's regional overview (UNHCR's end-2025 count is 2,062,534 per its factsheet search snippet, not opened); IDMC country page did not render a figure. Backers: UCDP lists Niger as a state fighting alongside the government; not confirmed with a source. Civilian deaths: none sourced."
+  },
+  {
+   "ucdp": 404,
+   "drop": false,
+   "dropReason": null,
+   "name": "Pakistan: HGB, IMP, TTP",
+   "type": "intrastate",
+   "tier": null,
+   "frozenBasis": null,
+   "countries": ["Pakistan", "Afghanistan"],
+   "centre": [66.5, 29.0],
+   "start": null,
+   "roots": null,
+   "phase": null,
+   "summary": "Pakistan's government is fighting Baloch and Pashtun militant groups, mainly the Balochistan Liberation Army and the Tehreek-e-Taliban Pakistan. Balochistan has been the most affected province through most of 2026, according to PICSS data reported by Dawn and Al Jazeera. The January 2026 coordinated attacks in Balochistan killed dozens of people, including civilians.",
+   "summarySrc": [
+    "https://www.dawn.com/news/1970607",
+    "https://www.aljazeera.com/news/2026/9/9/pakistan-faces-new-frontier-against-attacks-balochistans-pashtun-areas",
+    "https://press.un.org/en/2026/sc16287.doc.htm"
+   ],
+   "sides": [
+    {
+     "id": "a", "role": "blue",
+     "basis": "Pakistan holds the UN seat; its representative speaks for the country at the Security Council on terrorism (civil war rule)",
+     "basisSrc": "https://press.un.org/en/2026/sc16288.doc.htm",
+     "parties": [
+      {"name": "Government of Pakistan", "n": "Pakistan", "kind": "state", "src": "https://press.un.org/en/2026/sc16288.doc.htm"}
+     ]
+    },
+    {
+     "id": "b", "role": "red",
+     "basis": "Armed groups fighting the government that holds the UN seat",
+     "basisSrc": "https://press.un.org/en/2026/sc16288.doc.htm",
+     "parties": [
+      {"name": "Balochistan Liberation Army", "n": null, "kind": "armed group", "src": "https://www.dawn.com/news/amp/1970314"},
+      {"name": "Tehreek-e-Taliban Pakistan", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/news/2026/9/9/pakistan-faces-new-frontier-against-attacks-balochistans-pashtun-areas"}
+     ]
+    }
+   ],
+   "backers": [],
+   "support": [],
+   "casualties": [
+    {"type": "civilians_killed", "value": null, "low": null, "high": null, "period": "Jan 2026", "asOf": "2026-02", "srcName": "PICSS (via Dawn)", "src": "https://www.dawn.com/news/1970607"}
+   ],
+   "control": {
+    "method": "none", "asOf": null, "rest": null, "restSrc": null,
+    "srcName": null, "src": null, "licence": null,
+    "areas": [],
+    "polygonSource": null
+   },
+   "sources": [
+    "https://www.dawn.com/news/1970607",
+    "https://www.aljazeera.com/news/2026/9/9/pakistan-faces-new-frontier-against-attacks-balochistans-pashtun-areas",
+    "https://www.aljazeera.com/news/2026/7/8/pakistan-military-says-42-killed-in-fighter-attacks-in-balochistan",
+    "https://press.un.org/en/2026/sc16287.doc.htm",
+    "https://press.un.org/en/2026/sc16288.doc.htm"
+  ],
+  "notes": "Start date not sourced: the BLA's origins and the 2000/2004 revival are in a News Minute piece, but no UN or wire article dating the current conflict was pinned to a date; the TTP start is also unsourced. Basis for blue: the press.un.org/en/2026/sc16288 link is the Council counter-terrorism briefing where a Pakistani representative spoke about proxy groups; the exact speaking line was taken from a search summary, not from the full page, so re-check before publishing. Civilian figure is a PICSS count for January 2026 reported as a rise of 143 percent on December, with no absolute total shown in the snippet, so value is null and the row is a placeholder for the build to review (consider deleting). Control: no dated admin1 map found. Displacement: IDMC page did not render a figure; no source found. The Pakistani military's own tallies are lower than PICSS and are not used. Afghanistan is listed as a country because UCDP places TTP cross-border activity there; no Afghanistan-specific source was opened. Backers: none. The 2026 Quetta and Balochistan Security Council press statements are at press.un.org/en/2026/sc16371.doc.htm and sc16287.doc.htm."
+  },
+  {
+   "ucdp": 13641,
+   "drop": false,
+   "dropReason": null,
+   "name": "Nigeria: IS",
+   "type": "internationalized",
+   "tier": null,
+   "frozenBasis": null,
+   "countries": ["Nigeria"],
+   "centre": [13.2, 11.8],
+   "start": {"date": "2015-03-07", "label": "Boko Haram leader pledges allegiance to Islamic State; faction becomes ISWAP", "src": "https://acleddata.com/methodology/acled-methodology-coding-boko-haram-and-iswap-factions"},
+   "roots": null,
+   "phase": null,
+   "summary": "Nigeria's government, with support from Cameroon, Niger and the United States, is fighting the Islamic State West Africa Province (ISWAP) in the northeast, mainly Borno State. In 2026 ISWAP raided military bases in Borno, with large attacks in February, March and October. Nigeria and the US say they killed ISWAP fighters in a joint operation.",
+   "summarySrc": [
+    "https://www.africanews.com/2026/10/18/nigerias-army-chief-of-staff-visits-troops-in-borno-after-deaths-of-15-soliders/",
+    "https://www.africanews.com/amp/2026/03/10/jihadist-attacks-hit-nigerian-military-bases-in-northeast/",
+    "https://www.africanews.com/amp/2026/02/18/iswap-raid-kills-eight-nigerian-soldiers-as-jihadist-attacks-intensify-in-northeast"
+   ],
+   "sides": [
+    {
+     "id": "a", "role": "grey1",
+     "basis": null, "basisSrc": null,
+     "parties": [
+      {"name": "Government of Nigeria (Nigerian Armed Forces)", "n": "Nigeria", "kind": "state", "src": "https://www.africanews.com/2026/10/18/nigerias-army-chief-of-staff-visits-troops-in-borno-after-deaths-of-15-soliders/"}
+     ]
+    },
+    {
+     "id": "b", "role": "grey2",
+     "basis": null, "basisSrc": null,
+     "parties": [
+      {"name": "Islamic State West Africa Province", "n": null, "kind": "armed group", "src": "https://www.africanews.com/amp/2026/03/10/jihadist-attacks-hit-nigerian-military-bases-in-northeast/"}
+     ]
+    }
+   ],
+   "backers": [
+    {"n": "Cameroon", "side": "a", "kind": "troops", "from": null, "to": null, "src": "https://www.unicef.org/media/180106/file/2026-HAC-Nigeria.pdf"},
+    {"n": "Niger", "side": "a", "kind": "troops", "from": null, "to": null, "src": "https://www.unicef.org/media/180106/file/2026-HAC-Nigeria.pdf"}
+   ],
+   "support": [],
+   "casualties": [
+    {"type": "displaced_internal", "value": 2300000, "low": null, "high": null, "period": "Borno, Adamawa and Yobe states", "asOf": "2026", "srcName": "UNICEF 2026 Humanitarian Appraisal (based on 2026 HNRP and IOM July 2025 matrix)", "src": "https://www.unicef.org/media/180106/file/2026-HAC-Nigeria.pdf"}
+   ],
+   "control": {
+    "method": "none", "asOf": null, "rest": null, "restSrc": null,
+    "srcName": null, "src": null, "licence": null,
+    "areas": [],
+    "polygonSource": null
+   },
+   "sources": [
+    "https://acleddata.com/methodology/acled-methodology-coding-boko-haram-and-iswap-factions",
+    "https://www.africanews.com/2026/10/18/nigerias-army-chief-of-staff-visits-troops-in-borno-after-deaths-of-15-soliders/",
+    "https://www.africanews.com/amp/2026/03/10/jihadist-attacks-hit-nigerian-military-bases-in-northeast/",
+    "https://www.africanews.com/amp/2026/02/18/iswap-raid-kills-eight-nigerian-soldiers-as-jihadist-attacks-intensify-in-northeast",
+    "https://www.unicef.org/media/180106/file/2026-HAC-Nigeria.pdf",
+    "https://www.arabnews.com/world/jihadists-kill-15-troops-five-militia-members-in-nigeria-3006408"
+  ],
+  "notes": "Side roles are grey: no UN resolution or ICJ ruling applies, and a Nigerian seat-holder statement at the Security Council (11 Dec 2025) was reported in a search summary but its press.un.org page was not located, so rule 2 could not be cited. Backers: Cameroon and Niger are listed as in UCDP's side_a_2nd; the UNICEF appraisal link does not itself confirm troop deployment, so re-check before publishing and set from/to dates if available. United States: the Africa Command statement that about 200 US troops are being deployed for technical and training support is reported in a 2026 article (no URL recorded here), so it is not listed as a backer. Casualties: 2.3 million is for Borno, Adamawa and Yobe only (not nationwide; WFP March 2026 gives 3.6 million for northeast, northwest and northcentral combined). Control: no dated admin1 control map found. Civilian deaths: no UN OHCHR or OCHA figure found for 2026. The 2026 attack counts in the summary are from news reports that often rely on anonymous security sources or ISWAP claims. The Nigeria government claimed 175 ISWAP fighters killed in a joint operation with the US; not verified and not used as a figure."
+  }
+ ]
+}

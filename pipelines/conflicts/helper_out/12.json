@@ -1,0 +1,153 @@
+{
+  "job": 12,
+  "conflicts": [
+    {
+      "ucdp": 14197,
+      "drop": false,
+      "dropReason": null,
+      "name": "Somalia: Islamic State (Puntland)",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Somalia"],
+      "centre": [48.5, 9.3],
+      "start": {"date": "2018-02-08", "label": "UCDP conflict start date (no wire article found for the outbreak)", "src": "https://ucdp.uu.se/conflict/14197"},
+      "roots": null,
+      "phase": null,
+      "summary": "Puntland's forces, with US special operations support in some operations, are fighting Islamic State remnants in the Cal Miskaad mountains of Bari region. Puntland is a federal member state; the operations have been pursued without federal government support according to reports from March 2026. The control picture is not verified for this run.",
+      "summarySrc": ["https://garoweonline.com/en/news/somalia/somalia-us-puntland-joint-operation-hits-isis-stronghold-senior-militants-killed-and-captured", "https://airwars.org/?p=424362"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Somalia", "n": "Somalia", "kind": "state", "src": "https://ucdp.uu.se/conflict/14197"},
+                     {"name": "Puntland Counter-Terrorism Forces (Puntland State)", "n": null, "kind": "armed group", "src": "https://garoweonline.com/en/news/somalia/somalia-us-puntland-joint-operation-hits-isis-stronghold-senior-militants-killed-and-captured"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Islamic State in Somalia", "n": null, "kind": "armed group", "src": "https://airwars.org/?p=424362"}]}
+      ],
+      "backers": [
+        {"n": "United States", "side": "a", "kind": "strikes", "from": "2025-11-25", "to": null, "src": "https://garoweonline.com/en/news/somalia/somalia-us-puntland-joint-operation-hits-isis-stronghold-senior-militants-killed-and-captured"}
+      ],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null,
+                  "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/14197",
+        "https://garoweonline.com/en/news/somalia/somalia-us-puntland-joint-operation-hits-isis-stronghold-senior-militants-killed-and-captured",
+        "https://airwars.org/?p=424362",
+        "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence",
+        "https://press.un.org/en/2026/260102_sc.doc.htm"
+      ],
+      "notes": "Civil-war-type conflict: roles set to grey1/grey2 per instruction. UN seat: Somalia (its Permanent Representative Abukar Dahir Osman presided over the Security Council in January 2026, per the press.un.org press conference page; the page itself failed to load on fetch, so the citation rests on the search snippet). Backer: the 25 Nov 2025 Garowe article describes a US special operations raid with Puntland forces (Baallade valley, Cal-Miskaad); the search also mentions a March 2026 AFRICOM airstrike in Cal Miskaad (Airwars) which I did not open, so it is not listed. Control: dated maps exist (EUAA Map 3, as of 31 Mar 2026, built on PolGeoNow; Hiraal Institute map Feb 2026) but the admin1 mapping could not be read from the image or reliably translated, so method is none. No civilian death figures from OHCHR/UN found. The UCDP start date is used; no wire article dating the outbreak was found. Displacement skipped by instruction."
+    },
+    {
+      "ucdp": 291,
+      "drop": false,
+      "dropReason": null,
+      "name": "Indonesia: OPM (Papua conflict)",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Indonesia"],
+      "centre": [137.0, -4.0],
+      "start": {"date": "1965-07-28", "label": "UCDP conflict start date (no wire article found for the outbreak)", "src": "https://ucdp.uu.se/conflict/291"},
+      "roots": null,
+      "phase": null,
+      "summary": "Indonesian security forces are fighting the West Papua National Liberation Army (TPNPB, the armed wing of the OPM) in Papua provinces. Through 2026, reported incidents include killings of gold miners and road workers in the Highlands, an attack on an American pilot, and operations in Yahukimo and Kembru. Casualty figures differ between the military and the TPNPB.",
+      "summarySrc": ["https://www.thejakartapost.com/indonesia/2026/05/21/rebels-in-papua-region-kill-8-military-says", "https://nit.com.au/09-09-2026/26368/west-papua-national-liberation-army-soldiers-killed-in-gunfire-with-indonesian-forces", "https://www.thejakartapost.com/indonesia/2026/07/03/tni-recovers-body-of-american-pilot-killed-by-rebels-in-papua"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Indonesia (TNI and police)", "n": "Indonesia", "kind": "state", "src": "https://ucdp.uu.se/conflict/291"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "West Papua National Liberation Army (TPNPB, OPM)", "n": null, "kind": "armed group", "src": "https://nit.com.au/09-09-2026/26368/west-papua-national-liberation-army-soldiers-killed-in-gunfire-with-indonesian-forces"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null,
+                  "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/291",
+        "https://www.thejakartapost.com/indonesia/2026/05/21/rebels-in-papua-region-kill-8-military-says",
+        "https://nit.com.au/09-09-2026/26368/west-papua-national-liberation-army-soldiers-killed-in-gunfire-with-indonesian-forces",
+        "https://www.thejakartapost.com/indonesia/2026/07/03/tni-recovers-body-of-american-pilot-killed-by-rebels-in-papua",
+        "https://www.thejakartapost.com/indonesia/2026/07/24/opm-rebels-kill-three-indigenous-papuans",
+        "https://nit.com.au/22-04-2026/23841/more-deaths-following-latest-military-action-in-west-papua",
+        "https://www.thejakartapost.com/indonesia/2026/04/21/rights-body-suspects-soldiers-behind-killing-of-civilians-in-papua"
+      ],
+      "notes": "Intrastate conflict: roles grey1/grey2 per instruction. UN seat: Indonesia (no press.un.org record opened; Indonesian Permanent Representative Umar Hadi spoke at the Security Council on 31 Mar 2026 per RRI news coverage). Casualties not added: the figures found are from news reports, the TPNPB, or unverified counts (8 gold miners killed in May 2026, 16 TPNPB deaths and 26 civilians killed by security forces reported in an NIT article, and a claimed 3 indigenous Papuans killed in July). None come from OHCHR, a UN body, a health ministry, or an official military statement, so none meet the casualty rules. Control: no dated control source found; method none. Latest dated report found is 9 Sep 2026. The 1965 start is the UCDP date; no wire article found for an outbreak date. Displacement skipped by instruction."
+    },
+    {
+      "ucdp": 364,
+      "drop": false,
+      "dropReason": null,
+      "name": "India: Kashmir insurgency",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["India"],
+      "centre": [75.0, 33.8],
+      "start": {"date": "1984-02-06", "label": "UCDP conflict start date (no wire article found for the outbreak)", "src": "https://ucdp.uu.se/conflict/364"},
+      "roots": null,
+      "phase": null,
+      "summary": "Indian security forces continue counter-insurgency operations against militants in Jammu and Kashmir. Reported 2026 encounters include Kishtwar (Jaish-e-Mohammad, January and February), Shopian (Lashkar, July), Udhampur (two Pakistani militants killed, September) and Kulgam (November). The sources reviewed give militant and soldier casualties but no civilian death figures for 2026.",
+      "summarySrc": ["https://m.thewire.in/article/security/kishtwar-jammu-kashmir-militant-encounter-jaish-e-mohammad-soldiers-injured", "https://www.ibtimes.co.in/two-pakistani-jem-terrorists-killed-udhampur-encounter-jk-search-operation-continues-906014", "https://m.thewire.in/article/government/let-commander-killed-shopian-security-forces-jammu-and-kashmir"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of India (security forces)", "n": "India", "kind": "state", "src": "https://ucdp.uu.se/conflict/364"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Kashmir militant groups (including Jaish-e-Mohammad and Lashkar-e-Taiba)", "n": null, "kind": "armed group", "src": "https://m.thewire.in/article/security/kishtwar-jammu-kashmir-militant-encounter-jaish-e-mohammad-soldiers-injured"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null,
+                  "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/364",
+        "https://m.thewire.in/article/security/kishtwar-jammu-kashmir-militant-encounter-jaish-e-mohammad-soldiers-injured",
+        "https://www.deccanherald.com/amp/story/india%2Fjammu-and-kashmir%2F7-soldiers-injured-in-jks-kishtwar-encounter-jaish-terrorist-holed-up-3866617",
+        "https://theprint.in/india/3-jem-terrorists-killed-in-kishtwar-encounter-army-reaffirms-resolve-for-terror-free-jk/2860965",
+        "https://www.ibtimes.co.in/two-pakistani-jem-terrorists-killed-udhampur-encounter-jk-search-operation-continues-906014",
+        "https://m.thewire.in/article/government/let-commander-killed-shopian-security-forces-jammu-and-kashmir"
+      ],
+      "notes": "Intrastate conflict: roles grey1/grey2 per instruction. UN seat: India (its Permanent Representative Harish Parvathaneni spoke at the UN in 2026 per India's mission page; the press.un.org record was not found). Encounter and casualty reports are from Indian media, not UN or OHCHR; no civilian death figure meets the rules. The search results contained some inconsistent dates (one indiatvnews item is a 2024 story). Control: no dated control source; method none. Pakistan support is alleged in public debate but no source was opened and no UCDP support row exists, so none is listed. Displacement skipped by instruction."
+    },
+    {
+      "ucdp": 13840,
+      "drop": false,
+      "dropReason": null,
+      "name": "Burkina Faso: jihadist insurgency (IS and JNIM)",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Burkina Faso"],
+      "centre": [-0.5, 13.0],
+      "start": {"date": "2017-10-23", "label": "UCDP conflict start date (no wire article found for the outbreak)", "src": "https://ucdp.uu.se/conflict/13840"},
+      "roots": null,
+      "phase": null,
+      "summary": "Burkina Faso's armed forces and state-backed volunteer militias are fighting jihadist groups, mainly JNIM and Islamic State Sahel Province, in the north and east. A February-March 2026 offensive by JNIM killed more than 120 soldiers, forest guards and militia members according to ACLED as cited by HRW. Al Jazeera (Nov 2026) reports the two jihadist groups compete for territory while the state loses ground.",
+      "summarySrc": ["https://www.hrw.org/news/2026/03/12/burkina-faso-islamist-armed-group-commits-new-atrocities", "https://aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Government of Burkina Faso (armed forces and VDP militias)", "n": "Burkina Faso", "kind": "state", "src": "https://ucdp.uu.se/conflict/13840"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Islamic State Sahel Province", "n": null, "kind": "armed group", "src": "https://ucdp.uu.se/conflict/13840"},
+                     {"name": "JNIM (Jama'at Nusrat al-Islam wal-Muslimin)", "n": null, "kind": "armed group", "src": "https://www.hrw.org/news/2026/03/12/burkina-faso-islamist-armed-group-commits-new-atrocities"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null,
+                  "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://ucdp.uu.se/conflict/13840",
+        "https://www.hrw.org/news/2026/03/12/burkina-faso-islamist-armed-group-commits-new-atrocities",
+        "https://www.hrw.org/news/2026/11/04/burkina-faso-islamist-armed-group-targets-civilians",
+        "https://aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground",
+        "https://press.un.org/en/2026/sc16413.doc.htm",
+        "https://www.riotimesonline.com/burkina-faso-territory-control-claim-2026/"
+      ],
+      "notes": "Internationalized intrastate conflict: roles grey1/grey2 per instruction. UN seat: Burkina Faso (Permanent Representative Saïdou Zongo spoke at the Security Council meeting of 14 July 2026, S/2026/537 meeting 10195; the press.un.org page failed to load on fetch, so the citation rests on the search snippet). Backers: UCDP lists Mali and Niger as side_a_2nd (Alliance of Sahel States); no source opened confirmed their troops or strikes in 2026, so none are listed. Civilians: HRW (4 Nov 2026) reports 188 civilians killed by JNIM Jan-Aug 2026 citing ACLED; this is not an OHCHR/UN/health figure, so it is not added as a casualty row. Control: the junta claims 74.5% state control as of 30 Jun 2026 and independent estimates range from about 40% to 60% contested (ACLED via Reuters, reported by The Rio Times); none is a dated admin1 map, so method is none. Note: UCDP lists IS as side b, but 2026 reporting centres on JNIM, so both are listed. Start date is the UCDP date. Displacement skipped by instruction."
+    }
+  ]
+}

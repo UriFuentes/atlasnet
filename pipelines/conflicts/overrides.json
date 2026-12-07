@@ -1,0 +1,219 @@
+{
+ "_note": "Orchestrator corrections applied by build.py after the helpers and the UN-seat rule (keys: UCDP id or name:<slug>; see apply_overrides). Every value needs its own source.",
+ "13243": {
+  "_why": "Spec §6 rule 1: UNGA resolution ES-11/1 (2 Mar 2022) deplores the aggression by the Russian Federation against Ukraine. Full-scale invasion date from the same resolution.",
+  "start": {
+   "date": "2022-02-24",
+   "label": "Russia announces a \"special military operation\" and invades Ukraine",
+   "src": "https://undocs.org/A/RES/ES-11/1"
+  },
+  "roots": {
+   "date": "2014",
+   "label": "UCDP records armed conflict between the two governments from 2014 (Crimea and Donbas)",
+   "src": "https://ucdp.uu.se/conflict/13243"
+  },
+  "sides": {
+   "a": {
+    "role": "red",
+    "basis": "UN General Assembly resolution ES-11/1 deplores the aggression by the Russian Federation against Ukraine",
+    "basisSrc": "https://undocs.org/A/RES/ES-11/1"
+   },
+   "b": {
+    "role": "blue",
+    "basis": "The state named as the target of aggression in UN General Assembly resolution ES-11/1",
+    "basisSrc": "https://undocs.org/A/RES/ES-11/1"
+   }
+  },
+  "backers": [
+   {
+    "n": "North Korea",
+    "side": "a",
+    "kind": "troops",
+    "from": null,
+    "to": null,
+    "src": "https://www.npr.org/2025/04/28/nx-s1-5379436/north-korea-russia-ukraine-troops-putin-kim"
+   }
+  ]
+ },
+ "234": {
+  "_why": "Spec §6 rule 4: the ICJ advisory opinion of 19 July 2024 finds Israel's presence in the Occupied Palestinian Territory unlawful (occupying power), while rule 2 would make Israel blue: the rules point opposite ways, so grey. The fighting is in Gaza, so Palestine is the main theatre.",
+  "countries": [
+   "Palestine",
+   "Israel"
+  ],
+  "sides": {
+   "a": {
+    "role": "grey1",
+    "basis": null,
+    "basisSrc": null
+   },
+   "b": {
+    "role": "grey2",
+    "basis": null,
+    "basisSrc": null
+   }
+  }
+ },
+ "302": {
+  "_why": "Helper control rested on an EUAA text summary and invented a non-side holder (UNDOF); not a dated map read.",
+  "control": {
+   "method": "none",
+   "asOf": null,
+   "rest": null,
+   "restSrc": null,
+   "srcName": null,
+   "src": null,
+   "licence": null,
+   "areas": [],
+   "polygonSource": null
+  }
+ },
+ "13646": {
+  "_why": "Helper mapped Somali provinces from search snippets of an EUAA summary; the Somalia: Al-Shabaab entry covers that territory.",
+  "control": {
+   "method": "none",
+   "asOf": null,
+   "rest": null,
+   "restSrc": null,
+   "srcName": null,
+   "src": null,
+   "licence": null,
+   "areas": [],
+   "polygonSource": null
+  }
+ },
+ "205": {
+  "_why": "Helper start date came from a Wikipedia mirror; fall back to UCDP's recorded start.",
+  "start": null
+ },
+ "230": {
+  "_why": "UCDP's 'Government of Yemen (North Yemen)' is the Houthi authority (same coding as UCDP 16099/16470); the other side is the PLC government's forces. Helper misread it as the STC conflict.",
+  "name": "Yemen: Houthis vs government (PLC) forces",
+  "sides": {
+   "a": {
+    "role": "grey1",
+    "basis": null,
+    "basisSrc": null,
+    "parties": [
+     {
+      "name": "Houthi authorities (Ansar Allah), coded by UCDP as Government of Yemen (North Yemen)",
+      "n": null,
+      "kind": "armed group",
+      "src": "https://ucdp.uu.se/conflict/230"
+     }
+    ]
+   },
+   "b": {
+    "role": "grey2",
+    "basis": null,
+    "basisSrc": null,
+    "parties": [
+     {
+      "name": "Forces of the Presidential Leadership Council",
+      "n": null,
+      "kind": "armed group",
+      "src": "https://ucdp.uu.se/conflict/230"
+     }
+    ]
+   }
+  }
+ },
+ "16099": {
+  "_why": "Helper left side a without parties; UCDP names the two governments.",
+  "sides": {
+   "a": {
+    "parties": [
+     {
+      "name": "United Kingdom",
+      "n": "United Kingdom",
+      "kind": "state",
+      "src": "https://ucdp.uu.se/conflict/16099"
+     },
+     {
+      "name": "United States",
+      "n": "United States",
+      "kind": "state",
+      "src": "https://ucdp.uu.se/conflict/16099"
+     }
+    ]
+   }
+  }
+ },
+ "14609": {
+  "_why": "UCDP 14609 is Iran vs Israel (with the US) fought in Lebanon; the helper's name suggested a Hezbollah entry and duplicated UCDP 426.",
+  "name": "Iran–Israel conflict: Lebanon front"
+ },
+ "11347": {
+  "_why": "Helper's control row (government holds Kidal) cites an article on the FLA rebels leaving Kidal, i.e. the Mali: FLA conflict, not JNIM.",
+  "control": {
+   "method": "none",
+   "asOf": null,
+   "rest": null,
+   "restSrc": null,
+   "srcName": null,
+   "src": null,
+   "licence": null,
+   "areas": [],
+   "polygonSource": null
+  }
+ },
+ "name:kashmir-india-pakistan-line-of-control": {
+  "_why": "Covered by UCDP 218 (India-Pakistan, active in the latest year); a frozen seed would duplicate it (CONFLICTS.md drop rule).",
+  "drop": true
+ },
+ "name:abkhazia-and-south-ossetia-georgia": {
+  "_why": "Helper left side b without parties; the GA resolution names the two regions.",
+  "sides": {
+   "b": {
+    "parties": [
+     {
+      "name": "De facto authorities of Abkhazia and the Tskhinvali region/South Ossetia",
+      "n": null,
+      "kind": "armed group",
+      "src": "https://press.un.org/en/2026/ga12763.doc.htm"
+     }
+    ]
+   }
+  }
+ },
+ "name:western-sahara": {
+  "_why": "Helper left party sources empty; the Council texts on Western Sahara name both parties.",
+  "sides": {
+   "a": {
+    "parties": [
+     {
+      "name": "Morocco",
+      "n": "Morocco",
+      "kind": "state",
+      "src": "https://press.un.org/en/2026/sc16498.doc.htm"
+     }
+    ]
+   },
+   "b": {
+    "parties": [
+     {
+      "name": "Frente POLISARIO",
+      "n": null,
+      "kind": "armed group",
+      "src": "https://press.un.org/en/2026/sc16498.doc.htm"
+     }
+    ]
+   }
+  }
+ },
+ "name:transnistria-moldova": {
+  "_why": "Helper left Moldova's party source empty; GA 72/282 names the Republic of Moldova.",
+  "sides": {
+   "a": {
+    "parties": [
+     {
+      "name": "Moldova",
+      "n": "Moldova",
+      "kind": "state",
+      "src": "https://press.un.org/en/2018/ga12030.doc.htm"
+     }
+    ]
+   }
+  }
+ }
+}

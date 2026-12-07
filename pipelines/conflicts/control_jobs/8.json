@@ -1,0 +1,123 @@
+{
+ "job": 8,
+ "conflicts": [
+  {
+   "ucdp": 14609,
+   "id": "iran-israel-conflict-lebanon-front",
+   "name": "Iran–Israel conflict: Lebanon front",
+   "countries": [
+    "Lebanon"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Iran"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "Israel Defense Forces"
+     ]
+    }
+   ],
+   "summary": "Israel and Hezbollah are fighting in southern Lebanon and across Lebanon, within a wider conflict involving Iran and the United States. Israeli strikes and ground operations continued into June 2026 despite a reported US-Iran deal, and Lebanon and Israel have held direct talks in Washington since April.",
+   "regions": {
+    "Lebanon": [
+     [
+      "LB-NA",
+      "An Nabatiyah"
+     ],
+     [
+      "LB-JA",
+      "South Lebanon"
+     ],
+     [
+      "LB-BI",
+      "Beqaa"
+     ],
+     [
+      "LB-AS",
+      "North Lebanon"
+     ],
+     [
+      "LB-JL",
+      "Mount Lebanon"
+     ],
+     [
+      "LB-BA",
+      "Beirut"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 381,
+   "id": "haiti-gang-conflict-viv-ansanm",
+   "name": "Haiti gang conflict (Viv Ansanm)",
+   "countries": [
+    "Haiti"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Haitian National Police"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "Viv Ansanm"
+     ]
+    }
+   ],
+   "summary": "Haiti's government and national police fight the Viv Ansanm gang coalition, which dominates much of Port-au-Prince and has spread into the Centre and Artibonite departments. A UN Panel of Experts letter from September 2026 reported violent fractures within the coalition.",
+   "regions": {
+    "Haiti": [
+     [
+      "HT-NE",
+      "Nord-Est"
+     ],
+     [
+      "HT-CE",
+      "Centre"
+     ],
+     [
+      "HT-OU",
+      "Ouest"
+     ],
+     [
+      "HT-SE",
+      "Sud-Est"
+     ],
+     [
+      "HT-SD",
+      "Sud"
+     ],
+     [
+      "HT-GA",
+      "Grand'Anse"
+     ],
+     [
+      "HT-NO",
+      "Nord-Ouest"
+     ],
+     [
+      "HT-ND",
+      "Nord"
+     ],
+     [
+      "HT-AR",
+      "L'Artibonite"
+     ],
+     [
+      "HT-NI",
+      "Nippes"
+     ]
+    ]
+   }
+  }
+ ]
+}

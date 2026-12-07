@@ -1,0 +1,124 @@
+{
+  "job": 4,
+  "conflicts": [
+    {
+      "ucdp": 325,
+      "drop": false,
+      "dropReason": null,
+      "name": "Balochistan insurgency (BRAS)",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Pakistan"],
+      "centre": [66.9, 28.5],
+      "start": null,
+      "roots": null,
+      "phase": {"date": "2026-01-31", "label": "BLA-led coordinated attacks across southern Balochistan; Pakistan's military reports at least 145 militants killed in the response", "src": "https://www.aljazeera.com/news/2026/1/31/suspected-separatists-kill-8-pakistani-policemen-in-coordinated-attacks"},
+      "summary": "Baloch separatist groups, mainly the Balochistan Liberation Army, are fighting Pakistan's security forces in Balochistan. Violence rose through 2026, and July 2026 was the deadliest month of the year nationally according to PICSS.",
+      "summarySrc": ["https://www.dawn.com/news/2019937", "https://www.aljazeera.com/news/2026/1/31/suspected-separatists-kill-8-pakistani-policemen-in-coordinated-attacks"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Pakistan Armed Forces", "n": "Pakistan", "kind": "state", "src": "https://www.dawn.com/news/2019937"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Balochistan Liberation Army", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/news/2026/1/31/suspected-separatists-kill-8-pakistani-policemen-in-coordinated-attacks"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [
+        {"type": "civilians_killed", "value": 54, "low": null, "high": null, "period": "July 2026 (Balochistan)", "asOf": "2026-07-31", "srcName": "PICSS, reported by Dawn", "src": "https://www.dawn.com/news/2019937"},
+        {"type": "killed_total", "value": 372, "low": null, "high": null, "period": "July 2026 (Balochistan; 62 security personnel, 238 militants, 54 civilians, 18 peace committee members)", "asOf": "2026-07-31", "srcName": "PICSS, reported by Dawn", "src": "https://www.dawn.com/news/2019937"}
+      ],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://www.dawn.com/news/2019937", "https://www.aljazeera.com/news/2026/1/31/suspected-separatists-kill-8-pakistani-policemen-in-coordinated-attacks", "https://www.aljazeera.com/news/2026/7/8/pakistan-military-says-42-killed-in-fighter-attacks-in-balochistan"],
+      "notes": "Gaps: no dated control map found. Start date not sourced: UCDP's 1973 start is not an outbreak date for the current phase and no wire dating of the current escalation was opened, so start is null. Side a UN seat not verified from a UN source (Pakistan mission statements found on pakun.org are not UN documents), so both sides are grey. No official UN or OHCHR civilian toll for Balochistan found; the PICSS monthly figures are a Pakistani monitor's count. The PICSS Jan-Jul 2026 national civilian total (463) appeared only in a search summary and was not opened, so it is not used. Displacement not searched (done by UNHCR/IDMC step)."
+    },
+    {
+      "ucdp": 222,
+      "drop": false,
+      "dropReason": null,
+      "name": "Myanmar civil war (NUG, PSLF)",
+      "type": "intrastate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Myanmar"],
+      "centre": [96.0, 21.0],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "Myanmar's military government fights the National Unity Government's People's Defense Forces and allied ethnic armed organisations across much of the country. No single authoritative control source was found; the NUG claims it controls more than half the country, a claim not independently verified, while a 2026 UN Security Council briefing cited a junta footprint of about 21 percent.",
+      "summarySrc": ["https://www.aljazeera.com/amp/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war", "https://asiatimes.com/2026/05/myanmars-political-makeover-unmasked-by-revolutionary-reality/"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Myanmar Armed Forces (military government)", "n": "Myanmar", "kind": "state", "src": "https://www.aljazeera.com/amp/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "National Unity Government People's Defense Forces", "n": null, "kind": "armed group", "src": "https://www.aljazeera.com/amp/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://www.aljazeera.com/amp/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war", "https://asiatimes.com/2026/05/myanmars-political-makeover-unmasked-by-revolutionary-reality/", "https://www.mappr.co/?p=58391"],
+      "notes": "Gaps: the start date of the post-2021 phase was not sourced in this session, so start is null (UCDP 1948 is not used). Control: no dated map from ISPMyanmar, IISS or ACLED was opened, so no areas listed; the only figures found were conflicting claims (NUG, a UN briefing). Side seats: Myanmar's UN seat is disputed, so both sides are grey. PSLF (Pa-O/Palaung-related) party identity not verified; left out of parties. Civilian death totals not found from OHCHR or UN missions. Displacement skipped (UNHCR/IDMC step)."
+    },
+    {
+      "ucdp": 14609,
+      "drop": false,
+      "dropReason": null,
+      "name": "Israel–Hezbollah war (Lebanon front of the Iran–Israel–US conflict)",
+      "type": "interstate",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Lebanon"],
+      "centre": [35.5, 33.9],
+      "start": {"date": "2026-03-02", "label": "Hezbollah joins the wider conflict; escalation in Lebanon begins (Lebanon's health ministry dates the escalation from March 2)", "src": "https://www.vaticannews.va/en/world/news/2026-05/lebanon-israel-war-attacks-displacement-humanitarian-iran-us.print.html"},
+      "roots": null,
+      "phase": null,
+      "summary": "Israel and Hezbollah are fighting in southern Lebanon and across Lebanon, within a wider conflict involving Iran and the United States. Israeli strikes and ground operations continued into June 2026 despite a reported US-Iran deal, and Lebanon and Israel have held direct talks in Washington since April.",
+      "summarySrc": ["https://www.aljazeera.com/news/2026/6/18/israeli-attacks-on-southern-lebanon-kill-three-despite-us-iran-deal", "https://www.vaticannews.va/en/world/news/2026-05/lebanon-israel-war-attacks-displacement-humanitarian-iran-us.print.html"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Iran", "n": "Iran", "kind": "state", "src": "https://www.vaticannews.va/en/world/news/2026-05/lebanon-israel-war-attacks-displacement-humanitarian-iran-us.print.html"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Israel Defense Forces", "n": "Israel", "kind": "state", "src": "https://www.aljazeera.com/news/2026/6/18/israeli-attacks-on-southern-lebanon-kill-three-despite-us-iran-deal"}]}
+      ],
+      "backers": [
+        {"n": "United States", "side": "b", "kind": "strikes", "from": null, "to": null, "src": "https://www.vaticannews.va/en/world/news/2026-05/lebanon-israel-war-attacks-displacement-humanitarian-iran-us.print.html"}
+      ],
+      "support": [],
+      "casualties": [
+        {"type": "killed_total", "value": 3213, "low": null, "high": null, "period": "since the start of the war (escalation from 2026-03-02)", "asOf": "2026-05-28", "srcName": "Lebanon Health Ministry, reported by Vatican News", "src": "https://www.vaticannews.va/en/world/news/2026-05/lebanon-israel-war-attacks-displacement-humanitarian-iran-us.print.html"}
+      ],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://www.vaticannews.va/en/world/news/2026-05/lebanon-israel-war-attacks-displacement-humanitarian-iran-us.print.html", "https://www.aljazeera.com/news/2026/6/18/israeli-attacks-on-southern-lebanon-kill-three-despite-us-iran-deal"],
+      "notes": "Gaps: the latest dated coverage found is June 2026; nothing from late 2026 was verified, so the current state is not stated. No UN resolution naming an aggressor was found, so both sides are grey. Israel's UCDP side_b_2nd (US) is recorded as a backer by strikes on Iran, from one source only. The casualty figure is a national total for the whole war, not split by civilians or fighters, and its exact date is the article date. Control: no dated map found. The Lebanon health ministry figure is not dated by the source. UCDP's 2017 start is not used. Hezbollah is not yet listed as a party (its side and the UCDP side assignment need checking). Displacement skipped (IDMC step); the article's 'nearly 1 million displaced' has no named source, so it is not recorded."
+    },
+    {
+      "ucdp": 381,
+      "drop": false,
+      "dropReason": null,
+      "name": "Haiti gang conflict (Viv Ansanm)",
+      "type": "internationalized",
+      "tier": null,
+      "frozenBasis": null,
+      "countries": ["Haiti"],
+      "centre": [-72.3, 18.9],
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": "Haiti's government and national police fight the Viv Ansanm gang coalition, which dominates much of Port-au-Prince and has spread into the Centre and Artibonite departments. A UN Panel of Experts letter from September 2026 reported violent fractures within the coalition.",
+      "summarySrc": ["https://www.acaps.org/fileadmin/Data_Product/Main_media/20260507_ACAPS_Haiti_-_____Key_developments_and_humanitarian_impact_of_the_insecurity_in_the_Artibonite__Centre__and_Ouest_departments____.pdf", "https://documents.un.org/doc/undoc/gen/n25/368/65/pdf/n2536865.pdf"],
+      "sides": [
+        {"id": "a", "role": "grey1", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Haitian National Police", "n": "Haiti", "kind": "state", "src": "https://www.acaps.org/fileadmin/Data_Product/Main_media/20260507_ACAPS_Haiti_-_____Key_developments_and_humanitarian_impact_of_the_insecurity_in_the_Artibonite__Centre__and_Ouest_departments____.pdf"}]},
+        {"id": "b", "role": "grey2", "basis": null, "basisSrc": null,
+         "parties": [{"name": "Viv Ansanm", "n": null, "kind": "armed group", "src": "https://www.dni.gov/nctc/terrorist_groups/viv_ansanm.html"}]}
+      ],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": ["https://www.acaps.org/fileadmin/Data_Product/Main_media/20260507_ACAPS_Haiti_-_____Key_developments_and_humanitarian_impact_of_the_insecurity_in_the_Artibonite__Centre__and_Ouest_departments____.pdf", "https://documents.un.org/doc/undoc/gen/n25/368/65/pdf/n2536865.pdf", "https://www.dni.gov/nctc/terrorist_groups/viv_ansanm.html"],
+      "notes": "Gaps: the ACAPS May 2026 PDF could not be read by the fetch tool (binary), so its control estimate (about 90% of Port-au-Prince) is not recorded as a source-checked figure; a police chief's April 2026 figure of about 72% for the metro area (Le Nouvelliste) conflicts with it and is also unrecorded. Start date not sourced, so null. No dated control map found, so no areas. Haiti's UN seat is not confirmed from a UN source, so both sides are grey. The UCDP side_a_2nd states (Bahamas, Belize, El Salvador, Guatemala, Jamaica, Kenya) are not confirmed by a source opened here and are not listed as backers; Kenya-led mission support needs a UN source. No civilian death totals from OHCHR, BINUH or OCHA opened. Displacement skipped (IDMC step)."
+    }
+  ]
+}

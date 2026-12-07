@@ -1,0 +1,464 @@
+{
+ "job": 14,
+ "conflicts": [
+  {
+   "ucdp": 218,
+   "name": "India, Pakistan: Government of Pakistan",
+   "type": "interstate",
+   "countries": [
+    "India"
+   ],
+   "side_a": "Government of India",
+   "side_a_2nd": "",
+   "side_b": "Government of Pakistan",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 67,
+   "period": "2025",
+   "ucdpStart": "1948-12-31",
+   "src": "https://ucdp.uu.se/conflict/218",
+   "regions": {
+    "IND": [
+     [
+      "IN-LA",
+      "Ladakh"
+     ],
+     [
+      "IN-AR",
+      "Arunachal Pradesh"
+     ],
+     [
+      "IN-SK",
+      "Sikkim"
+     ],
+     [
+      "IN-WB",
+      "West Bengal"
+     ],
+     [
+      "IN-AS",
+      "Assam"
+     ],
+     [
+      "IN-UT",
+      "Uttarakhand"
+     ],
+     [
+      "IN-NL",
+      "Nagaland"
+     ],
+     [
+      "IN-MN",
+      "Manipur"
+     ],
+     [
+      "IN-MZ",
+      "Mizoram"
+     ],
+     [
+      "IN-TR",
+      "Tripura"
+     ],
+     [
+      "IN-ML",
+      "Meghalaya"
+     ],
+     [
+      "IN-PB",
+      "Punjab"
+     ],
+     [
+      "IN-RJ",
+      "Rajasthan"
+     ],
+     [
+      "IN-GJ",
+      "Gujarat"
+     ],
+     [
+      "IN-HP",
+      "Himachal Pradesh"
+     ],
+     [
+      "IN-JK",
+      "Jammu and Kashmir"
+     ],
+     [
+      "IN-BR",
+      "Bihar"
+     ],
+     [
+      "IN-UP",
+      "Uttar Pradesh"
+     ],
+     [
+      "IN-AP",
+      "Andhra Pradesh"
+     ],
+     [
+      "IN-OR",
+      "Odisha"
+     ],
+     [
+      "IN-DH",
+      "Dadra and Nagar Haveli and Daman and Diu"
+     ],
+     [
+      "IN-MH",
+      "Maharashtra"
+     ],
+     [
+      "IN-GA",
+      "Goa"
+     ],
+     [
+      "IN-KA",
+      "Karnataka"
+     ],
+     [
+      "IN-KL",
+      "Kerala"
+     ],
+     [
+      "IN-PY",
+      "Puducherry"
+     ],
+     [
+      "IN-TN",
+      "Tamil Nadu"
+     ],
+     [
+      "IN-LD",
+      "Lakshadweep"
+     ],
+     [
+      "IN-AN",
+      "Andaman and Nicobar"
+     ],
+     [
+      "IN-JH",
+      "Jharkhand"
+     ],
+     [
+      "IN-DL",
+      "Delhi"
+     ],
+     [
+      "IN-CH",
+      "Chandigarh"
+     ],
+     [
+      "IN-MP",
+      "Madhya Pradesh"
+     ],
+     [
+      "IN-CT",
+      "Chhattisgarh"
+     ],
+     [
+      "IN-HR",
+      "Haryana"
+     ],
+     [
+      "IN-TG",
+      "Telangana"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 13638,
+   "name": "Cameroon: IS",
+   "type": "internationalized",
+   "countries": [
+    "Cameroon"
+   ],
+   "side_a": "Government of Cameroon",
+   "side_a_2nd": "Government of Nigeria",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 62,
+   "period": "2025",
+   "ucdpStart": "2015-03-19",
+   "src": "https://ucdp.uu.se/conflict/13638",
+   "regions": {
+    "CMR": [
+     [
+      "CM-SU",
+      "Sud"
+     ],
+     [
+      "CM-EN",
+      "Extrême-Nord"
+     ],
+     [
+      "CM-NO",
+      "Nord"
+     ],
+     [
+      "CM-AD",
+      "Adamaoua"
+     ],
+     [
+      "CM-NW",
+      "Nord-Ouest"
+     ],
+     [
+      "CM-SW",
+      "Sud-Ouest"
+     ],
+     [
+      "CM-ES",
+      "Est"
+     ],
+     [
+      "CM-LT",
+      "Littoral"
+     ],
+     [
+      "CM-OU",
+      "Ouest"
+     ],
+     [
+      "CM-CE",
+      "Centre"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 374,
+   "name": "Rwanda: FDLR-FOCA",
+   "type": "intrastate",
+   "countries": [
+    "Rwanda"
+   ],
+   "side_a": "Government of Rwanda",
+   "side_a_2nd": "",
+   "side_b": "FDLR-FOCA",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 60,
+   "period": "2025",
+   "ucdpStart": "1990-10-01",
+   "src": "https://ucdp.uu.se/conflict/374",
+   "regions": {
+    "RWA": [
+     [
+      "RW-02",
+      "Eastern"
+     ],
+     [
+      "RW-05",
+      "Southern"
+     ],
+     [
+      "RW-04",
+      "Western"
+     ],
+     [
+      "RW-03",
+      "Northern"
+     ],
+     [
+      "RW-01",
+      "Kigali City"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 13637,
+   "name": "Afghanistan: IS",
+   "type": "intrastate",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ],
+   "side_a": "Government of Afghanistan",
+   "side_a_2nd": "",
+   "side_b": "IS",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 56,
+   "period": "2025",
+   "ucdpStart": "2015-02-09",
+   "src": "https://ucdp.uu.se/conflict/13637",
+   "regions": {
+    "PAK": [
+     [
+      "PK-GB",
+      "Northern Areas"
+     ],
+     [
+      "PK-KP",
+      "K.P."
+     ],
+     [
+      "PK-TA",
+      "F.A.T.A."
+     ],
+     [
+      "PK-BA",
+      "Baluchistan"
+     ],
+     [
+      "PK-PB",
+      "Punjab"
+     ],
+     [
+      "PK-SD",
+      "Sind"
+     ],
+     [
+      "PK-JK",
+      "Azad Kashmir"
+     ],
+     [
+      "PK-IS",
+      "F.C.T."
+     ]
+    ],
+    "AFG": [
+     [
+      "AF-BDS",
+      "Badakhshan"
+     ],
+     [
+      "AF-TAK",
+      "Takhar"
+     ],
+     [
+      "AF-KDZ",
+      "Kunduz"
+     ],
+     [
+      "AF-BAL",
+      "Balkh"
+     ],
+     [
+      "AF-JOW",
+      "Jawzjan"
+     ],
+     [
+      "AF-FYB",
+      "Faryab"
+     ],
+     [
+      "AF-BDG",
+      "Badghis"
+     ],
+     [
+      "AF-HER",
+      "Hirat"
+     ],
+     [
+      "AF-NIM",
+      "Nimroz"
+     ],
+     [
+      "AF-FRA",
+      "Farah"
+     ],
+     [
+      "AF-KNR",
+      "Kunar"
+     ],
+     [
+      "AF-NUR",
+      "Nuristan"
+     ],
+     [
+      "AF-NAN",
+      "Nangarhar"
+     ],
+     [
+      "AF-KHO",
+      "Khost"
+     ],
+     [
+      "AF-PKA",
+      "Paktya"
+     ],
+     [
+      "AF-PIA",
+      "Paktika"
+     ],
+     [
+      "AF-ZAB",
+      "Zabul"
+     ],
+     [
+      "AF-KAN",
+      "Kandahar"
+     ],
+     [
+      "AF-HEL",
+      "Hilmand"
+     ],
+     [
+      "AF-URU",
+      "Uruzgan"
+     ],
+     [
+      "AF-GHA",
+      "Ghazni"
+     ],
+     [
+      "AF-PAR",
+      "Parwan"
+     ],
+     [
+      "AF-KAB",
+      "Kabul"
+     ],
+     [
+      "AF-LAG",
+      "Laghman"
+     ],
+     [
+      "AF-LOG",
+      "Logar"
+     ],
+     [
+      "AF-KAP",
+      "Kapisa"
+     ],
+     [
+      "AF-WAR",
+      "Wardak"
+     ],
+     [
+      "AF-BAM",
+      "Bamyan"
+     ],
+     [
+      "AFG-29",
+      "Parwan"
+     ],
+     [
+      "AF-SAR",
+      "Sari Pul"
+     ],
+     [
+      "AF-GHO",
+      "Ghor"
+     ],
+     [
+      "AF-BGL",
+      "Baghlan"
+     ],
+     [
+      "AF-SAM",
+      "Samangan"
+     ],
+     [
+      "AFG-34",
+      "Uruzgan"
+     ]
+    ]
+   }
+  }
+ ]
+}

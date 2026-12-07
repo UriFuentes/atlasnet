@@ -1,0 +1,206 @@
+{
+ "job": 6,
+ "conflicts": [
+  {
+   "ucdp": 404,
+   "id": "pakistan-hgb-imp-ttp",
+   "name": "Pakistan: HGB, IMP, TTP",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Government of Pakistan"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "Balochistan Liberation Army",
+      "Tehreek-e-Taliban Pakistan"
+     ]
+    }
+   ],
+   "summary": "Pakistan's government is fighting Baloch and Pashtun militant groups, mainly the Balochistan Liberation Army and the Tehreek-e-Taliban Pakistan. Balochistan has been the most affected province through most of 2026, according to PICSS data reported by Dawn and Al Jazeera. The January 2026 coordinated attacks in Balochistan killed dozens of people, including civilians.",
+   "regions": {}
+  },
+  {
+   "ucdp": 13641,
+   "id": "nigeria-is",
+   "name": "Nigeria: IS",
+   "countries": [
+    "Nigeria"
+   ],
+   "sides": [
+    {
+     "id": "a",
+     "parties": [
+      "Government of Nigeria (Nigerian Armed Forces)"
+     ]
+    },
+    {
+     "id": "b",
+     "parties": [
+      "Islamic State West Africa Province"
+     ]
+    }
+   ],
+   "summary": "Nigeria's government, with support from Cameroon, Niger and the United States, is fighting the Islamic State West Africa Province (ISWAP) in the northeast, mainly Borno State. In 2026 ISWAP raided military bases in Borno, with large attacks in February, March and October. Nigeria and the US say they killed ISWAP fighters in a joint operation.",
+   "regions": {
+    "Nigeria": [
+     [
+      "NG-KE",
+      "Kebbi"
+     ],
+     [
+      "NG-NI",
+      "Niger"
+     ],
+     [
+      "NG-KW",
+      "Kwara"
+     ],
+     [
+      "NG-OG",
+      "Ogun"
+     ],
+     [
+      "NG-OY",
+      "Oyo"
+     ],
+     [
+      "NG-LA",
+      "Lagos"
+     ],
+     [
+      "NG-BO",
+      "Borno"
+     ],
+     [
+      "NG-AD",
+      "Adamawa"
+     ],
+     [
+      "NG-TA",
+      "Taraba"
+     ],
+     [
+      "NG-BE",
+      "Benue"
+     ],
+     [
+      "NG-CR",
+      "Cross River"
+     ],
+     [
+      "NG-SO",
+      "Sokoto"
+     ],
+     [
+      "NG-ZA",
+      "Zamfara"
+     ],
+     [
+      "NG-YO",
+      "Yobe"
+     ],
+     [
+      "NG-KT",
+      "Katsina"
+     ],
+     [
+      "NG-JI",
+      "Jigawa"
+     ],
+     [
+      "NG-ON",
+      "Ondo"
+     ],
+     [
+      "NG-DE",
+      "Delta"
+     ],
+     [
+      "NG-BY",
+      "Bayelsa"
+     ],
+     [
+      "NG-RI",
+      "Rivers"
+     ],
+     [
+      "NG-AK",
+      "Akwa Ibom"
+     ],
+     [
+      "NG-AB",
+      "Abia"
+     ],
+     [
+      "NG-EB",
+      "Ebonyi"
+     ],
+     [
+      "NG-AN",
+      "Anambra"
+     ],
+     [
+      "NG-ED",
+      "Edo"
+     ],
+     [
+      "NG-BA",
+      "Bauchi"
+     ],
+     [
+      "NG-PL",
+      "Plateau"
+     ],
+     [
+      "NG-NA",
+      "Nassarawa"
+     ],
+     [
+      "NG-GO",
+      "Gombe"
+     ],
+     [
+      "NG-EN",
+      "Enugu"
+     ],
+     [
+      "NG-KO",
+      "Kogi"
+     ],
+     [
+      "NG-OS",
+      "Osun"
+     ],
+     [
+      "NG-IM",
+      "Imo"
+     ],
+     [
+      "NG-EK",
+      "Ekiti"
+     ],
+     [
+      "NG-KD",
+      "Kaduna"
+     ],
+     [
+      "NG-KN",
+      "Kano"
+     ],
+     [
+      "NG-FC",
+      "Federal Capital Territory"
+     ]
+    ]
+   }
+  }
+ ]
+}

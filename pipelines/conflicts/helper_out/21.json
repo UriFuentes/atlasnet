@@ -1,0 +1,32 @@
+{
+  "job": 21,
+  "conflicts": [
+    {
+      "ucdp": null,
+      "drop": true,
+      "dropReason": "No qualifying frozen basis found. RULAC lists 'Military occupation of Azerbaijan by Armenia' (https://www.rulac.org/browse/conflicts/military-occupation-of-azerbaijan-by-armenia, redirects to https://warwatch.ch/), but the RULAC page could not be read in full, so it could not be confirmed as ongoing. UCDP reports no organized violence in Azerbaijan in 2025 after the Artsakh conflict ended (https://ucdp.uu.se/conflict/388). No current UN peacekeeping or observer mission monitors an Armenia-Azerbaijan ceasefire line. Peace deal initialed, not signed, as of August 2026 (https://www.trend.az/azerbaijan/politics/4213439.html).",
+      "name": "Armenia-Azerbaijan border",
+      "type": "interstate",
+      "tier": "frozen",
+      "frozenBasis": null,
+      "countries": ["Armenia", "Azerbaijan"],
+      "centre": null,
+      "start": null,
+      "roots": null,
+      "phase": null,
+      "summary": null,
+      "summarySrc": [],
+      "sides": [],
+      "backers": [],
+      "support": [],
+      "casualties": [],
+      "control": {"method": "none", "asOf": null, "rest": null, "restSrc": null, "srcName": null, "src": null, "licence": null, "areas": [], "polygonSource": null},
+      "sources": [
+        "https://www.rulac.org/browse/conflicts/military-occupation-of-azerbaijan-by-armenia",
+        "https://ucdp.uu.se/conflict/388",
+        "https://www.trend.az/azerbaijan/politics/4213439.html"
+      ],
+      "notes": "Dropped. Only candidate is a RULAC occupation entry whose current status could not be verified (the RULAC page redirects to warwatch.ch and the homepage did not show the entry). Peace process: agreement initialed at Washington summit 2025, border delimitation work reported April-May 2026, treaty unsigned as of August 2026; no reporting found for September-December 2026. Reopen if RULAC confirms an ongoing occupation or a UN mission is established on the line."
+    }
+  ]
+}

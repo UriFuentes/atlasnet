@@ -1,0 +1,693 @@
+{
+ "job": 18,
+ "conflicts": [
+  {
+   "ucdp": 399,
+   "name": "Russia (Soviet Union): Government",
+   "type": "intrastate",
+   "countries": [
+    "Russia"
+   ],
+   "side_a": "Government of Russia (Soviet Union)",
+   "side_a_2nd": "",
+   "side_b": "Black Spark",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 29,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": null,
+   "src": "https://ucdp.uu.se/conflict/399",
+   "regions": {
+    "RUS": [
+     [
+      "RU-AL",
+      "Gorno-Altay"
+     ],
+     [
+      "RU-PSK",
+      "Pskov"
+     ],
+     [
+      "RU-KDA",
+      "Krasnodar"
+     ],
+     [
+      "RU-KC",
+      "Karachay-Cherkess"
+     ],
+     [
+      "RU-KB",
+      "Kabardin-Balkar"
+     ],
+     [
+      "RU-SE",
+      "North Ossetia"
+     ],
+     [
+      "RU-IN",
+      "Ingush"
+     ],
+     [
+      "RU-CE",
+      "Chechnya"
+     ],
+     [
+      "RU-DA",
+      "Dagestan"
+     ],
+     [
+      "RU-MUR",
+      "Murmansk"
+     ],
+     [
+      "RU-KR",
+      "Karelia"
+     ],
+     [
+      "RU-LEN",
+      "Leningrad"
+     ],
+     [
+      "RU-KGD",
+      "Kaliningrad"
+     ],
+     [
+      "RU-SMO",
+      "Smolensk"
+     ],
+     [
+      "RU-BRY",
+      "Bryansk"
+     ],
+     [
+      "RU-KRS",
+      "Kursk"
+     ],
+     [
+      "RU-BEL",
+      "Belgorod"
+     ],
+     [
+      "RU-VOR",
+      "Voronezh"
+     ],
+     [
+      "RU-ROS",
+      "Rostov"
+     ],
+     [
+      "RU-BU",
+      "Buryat"
+     ],
+     [
+      "RU-TY",
+      "Tuva"
+     ],
+     [
+      "RU-ZAB",
+      "Chita"
+     ],
+     [
+      "RU-AMU",
+      "Amur"
+     ],
+     [
+      "RU-YEV",
+      "Yevrey"
+     ],
+     [
+      "RU-KHA",
+      "Khabarovsk"
+     ],
+     [
+      "RU-PRI",
+      "Primor'ye"
+     ],
+     [
+      "RU-TYU",
+      "Tyumen'"
+     ],
+     [
+      "RU-KGN",
+      "Kurgan"
+     ],
+     [
+      "RU-OMS",
+      "Omsk"
+     ],
+     [
+      "RU-NVS",
+      "Novosibirsk"
+     ],
+     [
+      "RU-CHE",
+      "Chelyabinsk"
+     ],
+     [
+      "RU-ALT",
+      "Altay"
+     ],
+     [
+      "RU-ORE",
+      "Orenburg"
+     ],
+     [
+      "RU-SAR",
+      "Saratov"
+     ],
+     [
+      "RU-AST",
+      "Astrakhan'"
+     ],
+     [
+      "RU-VGG",
+      "Volgograd"
+     ],
+     [
+      "UA-43",
+      "Crimea"
+     ],
+     [
+      "RU-MAG",
+      "Maga Buryatdan"
+     ],
+     [
+      "RU-SAK",
+      "Sakhalin"
+     ],
+     [
+      "UA-40",
+      "Sevastopol"
+     ],
+     [
+      "RU-CHU",
+      "Chukchi Autonomous Okrug"
+     ],
+     [
+      "RU-YAN",
+      "Yamal-Nenets"
+     ],
+     [
+      "RU-NEN",
+      "Nenets"
+     ],
+     [
+      "RU-SA",
+      "Sakha (Yakutia)"
+     ],
+     [
+      "RU-SPE",
+      "City of St. Petersburg"
+     ],
+     [
+      "RU-ARK",
+      "Arkhangel'sk"
+     ],
+     [
+      "RU-KYA",
+      "Krasnoyarsk"
+     ],
+     [
+      "RU-KL",
+      "Kalmyk"
+     ],
+     [
+      "RU-KAM",
+      "Kamchatka"
+     ],
+     [
+      "RU-X01~",
+      null
+     ],
+     [
+      "RU-BA",
+      "Bashkortostan"
+     ],
+     [
+      "RU-SVE",
+      "Sverdlovsk"
+     ],
+     [
+      "RU-KHM",
+      "Khanty-Mansiy"
+     ],
+     [
+      "RU-LIP",
+      "Lipetsk"
+     ],
+     [
+      "RU-TAM",
+      "Tambov"
+     ],
+     [
+      "RU-TOM",
+      "Tomsk"
+     ],
+     [
+      "RU-TA",
+      "Tatarstan"
+     ],
+     [
+      "RU-ULY",
+      "Ul'yanovsk"
+     ],
+     [
+      "RU-PNZ",
+      "Penza"
+     ],
+     [
+      "RU-KEM",
+      "Kemerovo"
+     ],
+     [
+      "RU-ORL",
+      "Orel"
+     ],
+     [
+      "RU-IRK",
+      "Irkutsk"
+     ],
+     [
+      "RU-KK",
+      "Khakass"
+     ],
+     [
+      "RU-MO",
+      "Mordovia"
+     ],
+     [
+      "RU-KLU",
+      "Kaluga"
+     ],
+     [
+      "RU-KOS",
+      "Kostroma"
+     ],
+     [
+      "RU-YAR",
+      "Yaroslavl'"
+     ],
+     [
+      "RU-VLA",
+      "Vladimir"
+     ],
+     [
+      "RU-RYA",
+      "Ryazan'"
+     ],
+     [
+      "RU-IVA",
+      "Ivanovo"
+     ],
+     [
+      "RU-NIZ",
+      "Nizhegorod"
+     ],
+     [
+      "RU-TUL",
+      "Tula"
+     ],
+     [
+      "RU-CU",
+      "Chuvash"
+     ],
+     [
+      "RU-VLG",
+      "Vologda"
+     ],
+     [
+      "RU-NGR",
+      "Novgorod"
+     ],
+     [
+      "RU-TVE",
+      "Tver'"
+     ],
+     [
+      "RU-MOW",
+      "Moskovskaya"
+     ],
+     [
+      "RU-MOS",
+      "Moskva"
+     ],
+     [
+      "RU-ME",
+      "Mariy-El"
+     ],
+     [
+      "RU-KIR",
+      "Kirov"
+     ],
+     [
+      "RU-UD",
+      "Udmurt"
+     ],
+     [
+      "RU-KO",
+      "Komi"
+     ],
+     [
+      "RU-PER",
+      "Perm'"
+     ],
+     [
+      "RU-SAM",
+      "Samara"
+     ],
+     [
+      "RU-STA",
+      "Stavropol'"
+     ],
+     [
+      "RU-AD",
+      "Adygey"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 265,
+   "name": "DR Congo (Zaire): Katanga",
+   "type": "intrastate",
+   "countries": [
+    "DR Congo"
+   ],
+   "side_a": "Government of DR Congo (Zaire)",
+   "side_a_2nd": "",
+   "side_b": "Kata Katanga",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 27,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": null,
+   "src": "https://ucdp.uu.se/conflict/265",
+   "regions": {
+    "COD": [
+     [
+      "CD-EQ",
+      "Équateur"
+     ],
+     [
+      "CD-BN",
+      "Bandundu"
+     ],
+     [
+      "CD-KN",
+      "Kinshasa City"
+     ],
+     [
+      "CD-BC",
+      "Bas-Congo"
+     ],
+     [
+      "CD-OR",
+      "Orientale"
+     ],
+     [
+      "CD-SK",
+      "Sud-Kivu"
+     ],
+     [
+      "CD-KA",
+      "Katanga"
+     ],
+     [
+      "CD-NK",
+      "Nord-Kivu"
+     ],
+     [
+      "CD-KW",
+      "Kasaï-Occidental"
+     ],
+     [
+      "CD-KE",
+      "Kasaï-Oriental"
+     ],
+     [
+      "CD-MA",
+      "Maniema"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 13653,
+   "name": "India: UNLFW",
+   "type": "intrastate",
+   "countries": [
+    "India"
+   ],
+   "side_a": "Government of India",
+   "side_a_2nd": "",
+   "side_b": "UNLFW",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 27,
+   "period": "2025",
+   "ucdpStart": "2015-04-19",
+   "src": "https://ucdp.uu.se/conflict/13653",
+   "regions": {
+    "IND": [
+     [
+      "IN-LA",
+      "Ladakh"
+     ],
+     [
+      "IN-AR",
+      "Arunachal Pradesh"
+     ],
+     [
+      "IN-SK",
+      "Sikkim"
+     ],
+     [
+      "IN-WB",
+      "West Bengal"
+     ],
+     [
+      "IN-AS",
+      "Assam"
+     ],
+     [
+      "IN-UT",
+      "Uttarakhand"
+     ],
+     [
+      "IN-NL",
+      "Nagaland"
+     ],
+     [
+      "IN-MN",
+      "Manipur"
+     ],
+     [
+      "IN-MZ",
+      "Mizoram"
+     ],
+     [
+      "IN-TR",
+      "Tripura"
+     ],
+     [
+      "IN-ML",
+      "Meghalaya"
+     ],
+     [
+      "IN-PB",
+      "Punjab"
+     ],
+     [
+      "IN-RJ",
+      "Rajasthan"
+     ],
+     [
+      "IN-GJ",
+      "Gujarat"
+     ],
+     [
+      "IN-HP",
+      "Himachal Pradesh"
+     ],
+     [
+      "IN-JK",
+      "Jammu and Kashmir"
+     ],
+     [
+      "IN-BR",
+      "Bihar"
+     ],
+     [
+      "IN-UP",
+      "Uttar Pradesh"
+     ],
+     [
+      "IN-AP",
+      "Andhra Pradesh"
+     ],
+     [
+      "IN-OR",
+      "Odisha"
+     ],
+     [
+      "IN-DH",
+      "Dadra and Nagar Haveli and Daman and Diu"
+     ],
+     [
+      "IN-MH",
+      "Maharashtra"
+     ],
+     [
+      "IN-GA",
+      "Goa"
+     ],
+     [
+      "IN-KA",
+      "Karnataka"
+     ],
+     [
+      "IN-KL",
+      "Kerala"
+     ],
+     [
+      "IN-PY",
+      "Puducherry"
+     ],
+     [
+      "IN-TN",
+      "Tamil Nadu"
+     ],
+     [
+      "IN-LD",
+      "Lakshadweep"
+     ],
+     [
+      "IN-AN",
+      "Andaman and Nicobar"
+     ],
+     [
+      "IN-JH",
+      "Jharkhand"
+     ],
+     [
+      "IN-DL",
+      "Delhi"
+     ],
+     [
+      "IN-CH",
+      "Chandigarh"
+     ],
+     [
+      "IN-MP",
+      "Madhya Pradesh"
+     ],
+     [
+      "IN-CT",
+      "Chhattisgarh"
+     ],
+     [
+      "IN-HR",
+      "Haryana"
+     ],
+     [
+      "IN-TG",
+      "Telangana"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 387,
+   "name": "Angola: FLEC-FAC-TN",
+   "type": "intrastate",
+   "countries": [
+    "Angola"
+   ],
+   "side_a": "Government of Angola",
+   "side_a_2nd": "",
+   "side_b": "FLEC-FAC-TN",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 25,
+   "period": "2025",
+   "ucdpStart": "1989-08-04",
+   "src": "https://ucdp.uu.se/conflict/387",
+   "regions": {
+    "AGO": [
+     [
+      "AO-CAB",
+      "Cabinda"
+     ],
+     [
+      "AO-CCU",
+      "Cuando Cubango"
+     ],
+     [
+      "AO-MOX",
+      "Moxico"
+     ],
+     [
+      "AO-NAM",
+      "Namibe"
+     ],
+     [
+      "AO-CNN",
+      "Cunene"
+     ],
+     [
+      "AO-ZAI",
+      "Zaire"
+     ],
+     [
+      "AO-UIG",
+      "Uíge"
+     ],
+     [
+      "AO-LNO",
+      "Lunda Norte"
+     ],
+     [
+      "AO-MAL",
+      "Malanje"
+     ],
+     [
+      "AO-LSU",
+      "Lunda Sul"
+     ],
+     [
+      "AO-CUS",
+      "Cuanza Sul"
+     ],
+     [
+      "AO-BGU",
+      "Benguela"
+     ],
+     [
+      "AO-BGO",
+      "Bengo"
+     ],
+     [
+      "AO-LUA",
+      "Luanda"
+     ],
+     [
+      "AO-BIE",
+      "Bié"
+     ],
+     [
+      "AO-CNO",
+      "Cuanza Norte"
+     ],
+     [
+      "AO-HUI",
+      "Huíla"
+     ],
+     [
+      "AO-HUA",
+      "Huambo"
+     ]
+    ]
+   }
+  }
+ ]
+}

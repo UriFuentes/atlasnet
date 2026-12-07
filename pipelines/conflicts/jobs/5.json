@@ -1,0 +1,522 @@
+{
+ "job": 5,
+ "conflicts": [
+  {
+   "ucdp": 11347,
+   "name": "Mali: JNIM",
+   "type": "internationalized",
+   "countries": [
+    "Mali"
+   ],
+   "side_a": "Government of Mali",
+   "side_a_2nd": "Government of Russia (Soviet Union)",
+   "side_b": "JNIM",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 1122,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "2009-06-10",
+   "src": "https://ucdp.uu.se/conflict/11347",
+   "regions": {
+    "MLI": [
+     [
+      "ML-1",
+      "Kayes"
+     ],
+     [
+      "ML-6",
+      "Timbuktu"
+     ],
+     [
+      "ML-7",
+      "Gao"
+     ],
+     [
+      "ML-5",
+      "Mopti"
+     ],
+     [
+      "ML-4",
+      "Ségou"
+     ],
+     [
+      "ML-3",
+      "Sikasso"
+     ],
+     [
+      "ML-2",
+      "Koulikoro"
+     ],
+     [
+      "ML-8",
+      "Kidal"
+     ],
+     [
+      "ML-BKO",
+      "Bamako"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 267,
+   "name": "Ethiopia: Government",
+   "type": "intrastate",
+   "countries": [
+    "Ethiopia",
+    "Eritrea",
+    "Sudan"
+   ],
+   "side_a": "Government of Ethiopia",
+   "side_a_2nd": "",
+   "side_b": "TPLF",
+   "side_b_2nd": "",
+   "tier": "war",
+   "deaths": 1078,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": null,
+   "src": "https://ucdp.uu.se/conflict/267",
+   "regions": {
+    "ETH": [
+     [
+      "ET-SN",
+      "Southern Nations, Nationalities and Peoples"
+     ],
+     [
+      "ET-SO",
+      "Somali"
+     ],
+     [
+      "ET-AF",
+      "Afar"
+     ],
+     [
+      "ET-AM",
+      "Amhara"
+     ],
+     [
+      "ET-TI",
+      "Tigray"
+     ],
+     [
+      "ET-BE",
+      "Benshangul-Gumaz"
+     ],
+     [
+      "ET-GA",
+      "Gambela Peoples"
+     ],
+     [
+      "ET-OR",
+      "Oromiya"
+     ],
+     [
+      "ET-DD",
+      "Dire Dawa"
+     ],
+     [
+      "ET-AA",
+      "Addis Ababa"
+     ],
+     [
+      "ET-HA",
+      "Harari People"
+     ]
+    ],
+    "ERI": [
+     [
+      "ER-DK",
+      "Debubawi Keyih Bahri"
+     ],
+     [
+      "ER-DU",
+      "Debub"
+     ],
+     [
+      "ER-SK",
+      "Semenawi Keyih Bahri"
+     ],
+     [
+      "ER-GB",
+      "Gash Barka"
+     ],
+     [
+      "ER-MA",
+      "Maekel"
+     ],
+     [
+      "ER-AN",
+      "Anseba"
+     ]
+    ],
+    "SDN": [
+     [
+      "SD-DE",
+      "Central Darfur"
+     ],
+     [
+      "SD-DS",
+      "Southern Darfur"
+     ],
+     [
+      "SD-GD",
+      "Gedarif"
+     ],
+     [
+      "SD-NB",
+      "Blue Nile"
+     ],
+     [
+      "SD-SI",
+      "Sennar"
+     ],
+     [
+      "SD-NO",
+      "Northern"
+     ],
+     [
+      "SD-NR",
+      "River Nile"
+     ],
+     [
+      "SD-DN",
+      "North Darfur"
+     ],
+     [
+      "SD-DW",
+      "Western Darfur"
+     ],
+     [
+      "SD-RS",
+      "Red Sea"
+     ],
+     [
+      "SD-KA",
+      "Kassala"
+     ],
+     [
+      "SD-NW",
+      "White Nile"
+     ],
+     [
+      "SD-KS",
+      "South Kordufan"
+     ],
+     [
+      "SDN-14",
+      "Eastern Darfur"
+     ],
+     [
+      "SD-GZ",
+      "Gezira"
+     ],
+     [
+      "SD-KH",
+      "Khartoum"
+     ],
+     [
+      "SD-KN",
+      "North Kordufan"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 16099,
+   "name": "United Kingdom, United States of America, Yemen (North Yemen): Government of Yemen (North Yemen)",
+   "type": "interstate",
+   "countries": [
+    "Yemen"
+   ],
+   "side_a": "Government of United Kingdom, Government of United States of America",
+   "side_a_2nd": "Government of Australia, Government of Bahrain, Government of Canada, Government of Netherlands, Government of New Zealand, Government of Norway, Government of Singapore, Government of Sri Lanka",
+   "side_b": "Government of Yemen (North Yemen)",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 781,
+   "period": "2025",
+   "ucdpStart": "2023-12-31",
+   "src": "https://ucdp.uu.se/conflict/16099",
+   "regions": {
+    "YEM": [
+     [
+      "YE-HD",
+      "Hadramawt"
+     ],
+     [
+      "YE-MR",
+      "Al Mahrah"
+     ],
+     [
+      "YE-SD",
+      "Sa`dah"
+     ],
+     [
+      "YE-HJ",
+      "Hajjah"
+     ],
+     [
+      "YE-JA",
+      "Al Jawf"
+     ],
+     [
+      "YE-HU",
+      "Al Hudaydah"
+     ],
+     [
+      "YE-TA",
+      "Ta`izz"
+     ],
+     [
+      "YE-LA",
+      "Lahij"
+     ],
+     [
+      "YE-AD",
+      "`Adan"
+     ],
+     [
+      "YE-AB",
+      "Abyan"
+     ],
+     [
+      "YE-SH",
+      "Shabwah"
+     ],
+     [
+      "YE-MA",
+      "Ma'rib"
+     ],
+     [
+      "YE-SN",
+      "Sana'a"
+     ],
+     [
+      "YE-RA",
+      "Raymah"
+     ],
+     [
+      "YE-BA",
+      "Al Bayda'"
+     ],
+     [
+      "YE-AM",
+      "Amran"
+     ],
+     [
+      "YE-DA",
+      "Al Dali'"
+     ],
+     [
+      "YE-IB",
+      "Ibb"
+     ],
+     [
+      "YE-MW",
+      "Al Mahwit"
+     ],
+     [
+      "YE-DH",
+      "Dhamar"
+     ],
+     [
+      "YE-SA",
+      "Amanat Al Asimah"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 11639,
+   "name": "Afghanistan, Pakistan: Government of Pakistan",
+   "type": "interstate",
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ],
+   "side_a": "Government of Afghanistan",
+   "side_a_2nd": "",
+   "side_b": "Government of Pakistan",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 738,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": "2005-01-03",
+   "src": "https://ucdp.uu.se/conflict/11639",
+   "regions": {
+    "AFG": [
+     [
+      "AF-BDS",
+      "Badakhshan"
+     ],
+     [
+      "AF-TAK",
+      "Takhar"
+     ],
+     [
+      "AF-KDZ",
+      "Kunduz"
+     ],
+     [
+      "AF-BAL",
+      "Balkh"
+     ],
+     [
+      "AF-JOW",
+      "Jawzjan"
+     ],
+     [
+      "AF-FYB",
+      "Faryab"
+     ],
+     [
+      "AF-BDG",
+      "Badghis"
+     ],
+     [
+      "AF-HER",
+      "Hirat"
+     ],
+     [
+      "AF-NIM",
+      "Nimroz"
+     ],
+     [
+      "AF-FRA",
+      "Farah"
+     ],
+     [
+      "AF-KNR",
+      "Kunar"
+     ],
+     [
+      "AF-NUR",
+      "Nuristan"
+     ],
+     [
+      "AF-NAN",
+      "Nangarhar"
+     ],
+     [
+      "AF-KHO",
+      "Khost"
+     ],
+     [
+      "AF-PKA",
+      "Paktya"
+     ],
+     [
+      "AF-PIA",
+      "Paktika"
+     ],
+     [
+      "AF-ZAB",
+      "Zabul"
+     ],
+     [
+      "AF-KAN",
+      "Kandahar"
+     ],
+     [
+      "AF-HEL",
+      "Hilmand"
+     ],
+     [
+      "AF-URU",
+      "Uruzgan"
+     ],
+     [
+      "AF-GHA",
+      "Ghazni"
+     ],
+     [
+      "AF-PAR",
+      "Parwan"
+     ],
+     [
+      "AF-KAB",
+      "Kabul"
+     ],
+     [
+      "AF-LAG",
+      "Laghman"
+     ],
+     [
+      "AF-LOG",
+      "Logar"
+     ],
+     [
+      "AF-KAP",
+      "Kapisa"
+     ],
+     [
+      "AF-WAR",
+      "Wardak"
+     ],
+     [
+      "AF-BAM",
+      "Bamyan"
+     ],
+     [
+      "AFG-29",
+      "Parwan"
+     ],
+     [
+      "AF-SAR",
+      "Sari Pul"
+     ],
+     [
+      "AF-GHO",
+      "Ghor"
+     ],
+     [
+      "AF-BGL",
+      "Baghlan"
+     ],
+     [
+      "AF-SAM",
+      "Samangan"
+     ],
+     [
+      "AFG-34",
+      "Uruzgan"
+     ]
+    ],
+    "PAK": [
+     [
+      "PK-GB",
+      "Northern Areas"
+     ],
+     [
+      "PK-KP",
+      "K.P."
+     ],
+     [
+      "PK-TA",
+      "F.A.T.A."
+     ],
+     [
+      "PK-BA",
+      "Baluchistan"
+     ],
+     [
+      "PK-PB",
+      "Punjab"
+     ],
+     [
+      "PK-SD",
+      "Sind"
+     ],
+     [
+      "PK-JK",
+      "Azad Kashmir"
+     ],
+     [
+      "PK-IS",
+      "F.C.T."
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "job": 19,
+ "conflicts": [
+  {
+   "ucdp": 402,
+   "name": "Yemen (North Yemen): STC",
+   "type": "intrastate",
+   "countries": [
+    "Yemen"
+   ],
+   "side_a": "Government of Yemen (North Yemen)",
+   "side_a_2nd": "",
+   "side_b": "STC",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 25,
+   "period": "2025",
+   "ucdpStart": "1994-02-21",
+   "src": "https://ucdp.uu.se/conflict/402",
+   "regions": {
+    "YEM": [
+     [
+      "YE-HD",
+      "Hadramawt"
+     ],
+     [
+      "YE-MR",
+      "Al Mahrah"
+     ],
+     [
+      "YE-SD",
+      "Sa`dah"
+     ],
+     [
+      "YE-HJ",
+      "Hajjah"
+     ],
+     [
+      "YE-JA",
+      "Al Jawf"
+     ],
+     [
+      "YE-HU",
+      "Al Hudaydah"
+     ],
+     [
+      "YE-TA",
+      "Ta`izz"
+     ],
+     [
+      "YE-LA",
+      "Lahij"
+     ],
+     [
+      "YE-AD",
+      "`Adan"
+     ],
+     [
+      "YE-AB",
+      "Abyan"
+     ],
+     [
+      "YE-SH",
+      "Shabwah"
+     ],
+     [
+      "YE-MA",
+      "Ma'rib"
+     ],
+     [
+      "YE-SN",
+      "Sana'a"
+     ],
+     [
+      "YE-RA",
+      "Raymah"
+     ],
+     [
+      "YE-BA",
+      "Al Bayda'"
+     ],
+     [
+      "YE-AM",
+      "Amran"
+     ],
+     [
+      "YE-DA",
+      "Al Dali'"
+     ],
+     [
+      "YE-IB",
+      "Ibb"
+     ],
+     [
+      "YE-MW",
+      "Al Mahwit"
+     ],
+     [
+      "YE-DH",
+      "Dhamar"
+     ],
+     [
+      "YE-SA",
+      "Amanat Al Asimah"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": null,
+   "name": "Cyprus (Turkish military presence in the north)",
+   "type": "occupation",
+   "countries": [
+    "Cyprus"
+   ],
+   "side_a": null,
+   "side_a_2nd": null,
+   "side_b": null,
+   "side_b_2nd": null,
+   "tier": "frozen",
+   "deaths": null,
+   "period": null,
+   "ucdpStart": null,
+   "src": null,
+   "regions": {
+    "CYP": [
+     [
+      "CY-03",
+      "Larnaca"
+     ],
+     [
+      "CY-04",
+      "Famagusta"
+     ],
+     [
+      "CY-01",
+      "Nicosia"
+     ],
+     [
+      "CY-02",
+      "Limassol"
+     ],
+     [
+      "CY-05",
+      "Paphos"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": null,
+   "name": "Western Sahara",
+   "type": "occupation",
+   "countries": [
+    "Western Sahara"
+   ],
+   "side_a": null,
+   "side_a_2nd": null,
+   "side_b": null,
+   "side_b_2nd": null,
+   "tier": "frozen",
+   "deaths": null,
+   "period": null,
+   "ucdpStart": null,
+   "src": null,
+   "regions": {}
+  },
+  {
+   "ucdp": null,
+   "name": "Transnistria (Moldova)",
+   "type": "occupation",
+   "countries": [
+    "Moldova"
+   ],
+   "side_a": null,
+   "side_a_2nd": null,
+   "side_b": null,
+   "side_b_2nd": null,
+   "tier": "frozen",
+   "deaths": null,
+   "period": null,
+   "ucdpStart": null,
+   "src": null,
+   "regions": {
+    "MDA": [
+     [
+      "MD-BR",
+      "Briceni"
+     ],
+     [
+      "MD-ED",
+      "Edineţ"
+     ],
+     [
+      "MD-RI",
+      "Rîşcani"
+     ],
+     [
+      "MD-GL",
+      "Glodeni"
+     ],
+     [
+      "MD-FA",
+      "Făleşti"
+     ],
+     [
+      "MD-UN",
+      "Ungheni"
+     ],
+     [
+      "MD-NI",
+      "Nisporeni"
+     ],
+     [
+      "MD-HI",
+      "Hîncesti"
+     ],
+     [
+      "MD-LE",
+      "Leova"
+     ],
+     [
+      "MD-CT",
+      "Cantemir"
+     ],
+     [
+      "MD-CA",
+      "Cahul"
+     ],
+     [
+      "MD-OC",
+      "Ocniţa"
+     ],
+     [
+      "MD-DO",
+      "Donduseni"
+     ],
+     [
+      "MD-SO",
+      "Soroca"
+     ],
+     [
+      "MD-CAM",
+      "Camenca"
+     ],
+     [
+      "MDA-16",
+      "Rezina"
+     ],
+     [
+      "MD-SN",
+      "Stîngă Nistrului"
+     ],
+     [
+      "MD-GRI",
+      "Grigoriopol"
+     ],
+     [
+      "MD-BD",
+      "Bender"
+     ],
+     [
+      "MD-SV",
+      "Ștefan Vodă"
+     ],
+     [
+      "MD-CS",
+      "Causeni"
+     ],
+     [
+      "MD-CM",
+      "Cimişlia"
+     ],
+     [
+      "MD-BS",
+      "Basarabeasca"
+     ],
+     [
+      "MD-TA",
+      "Taraclia"
+     ],
+     [
+      "MD-GA",
+      "Comrat"
+     ],
+     [
+      "MD-CR",
+      "Criuleni"
+     ],
+     [
+      "MD-ST",
+      "Străşeni"
+     ],
+     [
+      "MD-AN",
+      "Anenii Noi"
+     ],
+     [
+      "MD-OR",
+      "Orhei"
+     ],
+     [
+      "MDA-30",
+      "Transnistria"
+     ],
+     [
+      "MD-CU",
+      "Chişinău"
+     ],
+     [
+      "MD-TE",
+      "Teleneşti"
+     ],
+     [
+      "MD-SD",
+      "Şoldăneşti"
+     ],
+     [
+      "MD-FL",
+      "Floreşti"
+     ],
+     [
+      "MD-IA",
+      "Ialoveni"
+     ],
+     [
+      "MD-CL",
+      "Călărași"
+     ],
+     [
+      "MD-DR",
+      "Drochia"
+     ],
+     [
+      "MD-SI",
+      "Sîngerei"
+     ],
+     [
+      "MD-BA",
+      "Bălţi"
+     ]
+    ]
+   }
+  }
+ ]
+}

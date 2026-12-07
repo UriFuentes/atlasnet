@@ -1,0 +1,483 @@
+{
+ "job": 17,
+ "conflicts": [
+  {
+   "ucdp": 205,
+   "name": "Iran: Kurdistan",
+   "type": "intrastate",
+   "countries": [
+    "Iraq",
+    "Iran"
+   ],
+   "side_a": "Government of Iran",
+   "side_a_2nd": "",
+   "side_b": "KDPI",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 44,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": null,
+   "src": "https://ucdp.uu.se/conflict/205",
+   "regions": {
+    "IRQ": [
+     [
+      "IQ-DA",
+      "Dihok"
+     ],
+     [
+      "IQ-AR",
+      "Arbil"
+     ],
+     [
+      "IQ-BA",
+      "Al-Basrah"
+     ],
+     [
+      "IQ-MU",
+      "Al-Muthannia"
+     ],
+     [
+      "IQ-SU",
+      "As-Sulaymaniyah"
+     ],
+     [
+      "IQ-DI",
+      "Diyala"
+     ],
+     [
+      "IQ-WA",
+      "Wasit"
+     ],
+     [
+      "IQ-MA",
+      "Maysan"
+     ],
+     [
+      "IQ-AN",
+      "Al-Anbar"
+     ],
+     [
+      "IQ-NA",
+      "An-Najaf"
+     ],
+     [
+      "IQ-NI",
+      "Ninawa"
+     ],
+     [
+      "IQ-SD",
+      "Sala ad-Din"
+     ],
+     [
+      "IQ-TS",
+      "At-Ta'mim"
+     ],
+     [
+      "IQ-BG",
+      "Baghdad"
+     ],
+     [
+      "IQ-BB",
+      "Babil"
+     ],
+     [
+      "IQ-QA",
+      "Al-Qādisiyyah"
+     ],
+     [
+      "IQ-DQ",
+      "Dhi-Qar"
+     ],
+     [
+      "IQ-KA",
+      "Karbala'"
+     ]
+    ],
+    "IRN": [
+     [
+      "IR-02",
+      "West Azarbaijan"
+     ],
+     [
+      "IR-01",
+      "East Azarbaijan"
+     ],
+     [
+      "IR-03",
+      "Ardebil"
+     ],
+     [
+      "IR-19",
+      "Gilan"
+     ],
+     [
+      "IR-16",
+      "Kordestan"
+     ],
+     [
+      "IR-17",
+      "Kermanshah"
+     ],
+     [
+      "IR-05",
+      "Ilam"
+     ],
+     [
+      "IR-10",
+      "Khuzestan"
+     ],
+     [
+      "IR-31",
+      "North Khorasan"
+     ],
+     [
+      "IR-27",
+      "Golestan"
+     ],
+     [
+      "IR-30",
+      "Razavi Khorasan"
+     ],
+     [
+      "IR-29",
+      "South Khorasan"
+     ],
+     [
+      "IR-13",
+      "Sistan and Baluchestan"
+     ],
+     [
+      "IR-06",
+      "Bushehr"
+     ],
+     [
+      "IR-23",
+      "Hormozgan"
+     ],
+     [
+      "IR-21",
+      "Mazandaran"
+     ],
+     [
+      "IR-12",
+      "Semnan"
+     ],
+     [
+      "IR-11",
+      "Zanjan"
+     ],
+     [
+      "IR-28",
+      "Qazvin"
+     ],
+     [
+      "IR-22",
+      "Markazi"
+     ],
+     [
+      "IR-04",
+      "Esfahan"
+     ],
+     [
+      "IR-08",
+      "Chahar Mahall and Bakhtiari"
+     ],
+     [
+      "IR-18",
+      "Kohgiluyeh and Buyer Ahmad"
+     ],
+     [
+      "IR-14",
+      "Fars"
+     ],
+     [
+      "IR-15",
+      "Kerman"
+     ],
+     [
+      "IR-24",
+      "Hamadan"
+     ],
+     [
+      "IR-20",
+      "Lorestan"
+     ],
+     [
+      "IR-25",
+      "Yazd"
+     ],
+     [
+      "IR-26",
+      "Qom"
+     ],
+     [
+      "IR-07",
+      "Tehran"
+     ],
+     [
+      "IRN-31",
+      "Alborz"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 13646,
+   "name": "Kenya: Al-Shabaab",
+   "type": "intrastate",
+   "countries": [
+    "Kenya",
+    "Somalia"
+   ],
+   "side_a": "Government of Kenya",
+   "side_a_2nd": "",
+   "side_b": "Al-Shabaab",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 44,
+   "period": "2025",
+   "ucdpStart": "2015-03-13",
+   "src": "https://ucdp.uu.se/conflict/13646",
+   "regions": {
+    "KEN": [
+     [
+      "KE-700",
+      "Rift Valley"
+     ],
+     [
+      "KE-400",
+      "Eastern"
+     ],
+     [
+      "KE-500",
+      "North-Eastern"
+     ],
+     [
+      "KE-300",
+      "Coast"
+     ],
+     [
+      "KE-600",
+      "Nyanza"
+     ],
+     [
+      "KE-800",
+      "Western"
+     ],
+     [
+      "KE-110",
+      "Nairobi"
+     ],
+     [
+      "KE-200",
+      "Central"
+     ]
+    ],
+    "SOM": [
+     [
+      "SO-NU",
+      "Nugaal"
+     ],
+     [
+      "SO-MU",
+      "Mudug"
+     ],
+     [
+      "SO-GA",
+      "Galguduud"
+     ],
+     [
+      "SO-HI",
+      "Hiiraan"
+     ],
+     [
+      "SO-BK",
+      "Bakool"
+     ],
+     [
+      "SO-GE",
+      "Gedo"
+     ],
+     [
+      "SOM-7",
+      "Somaliland"
+     ],
+     [
+      "SO-BR",
+      "Bari"
+     ],
+     [
+      "SO-JH",
+      "Jubbada Hoose"
+     ],
+     [
+      "SO-JD",
+      "Jubbada Dhexe"
+     ],
+     [
+      "SO-SH",
+      "Shabeellaha Hoose"
+     ],
+     [
+      "SO-BN",
+      "Banaadir"
+     ],
+     [
+      "SO-SD",
+      "Shabeellaha Dhexe"
+     ],
+     [
+      "SO-BY",
+      "Bay"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 16951,
+   "name": "Ethiopia: Benishangul-Gumuz",
+   "type": "intrastate",
+   "countries": [
+    "Ethiopia"
+   ],
+   "side_a": "Government of Ethiopia",
+   "side_a_2nd": "",
+   "side_b": "BDF",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 41,
+   "period": "Nov 2025–Oct 2026",
+   "ucdpStart": null,
+   "src": "https://ucdp.uu.se/conflict/16951",
+   "regions": {
+    "ETH": [
+     [
+      "ET-SN",
+      "Southern Nations, Nationalities and Peoples"
+     ],
+     [
+      "ET-SO",
+      "Somali"
+     ],
+     [
+      "ET-AF",
+      "Afar"
+     ],
+     [
+      "ET-AM",
+      "Amhara"
+     ],
+     [
+      "ET-TI",
+      "Tigray"
+     ],
+     [
+      "ET-BE",
+      "Benshangul-Gumaz"
+     ],
+     [
+      "ET-GA",
+      "Gambela Peoples"
+     ],
+     [
+      "ET-OR",
+      "Oromiya"
+     ],
+     [
+      "ET-DD",
+      "Dire Dawa"
+     ],
+     [
+      "ET-AA",
+      "Addis Ababa"
+     ],
+     [
+      "ET-HA",
+      "Harari People"
+     ]
+    ]
+   }
+  },
+  {
+   "ucdp": 302,
+   "name": "Israel, Syria: Government of Syria",
+   "type": "interstate",
+   "countries": [
+    "Syria"
+   ],
+   "side_a": "Government of Israel",
+   "side_a_2nd": "",
+   "side_b": "Government of Syria",
+   "side_b_2nd": "",
+   "tier": "minor",
+   "deaths": 35,
+   "period": "2025",
+   "ucdpStart": "1967-06-05",
+   "src": "https://ucdp.uu.se/conflict/302",
+   "regions": {
+    "SYR": [
+     [
+      "SYR-1",
+      "UNDOF"
+     ],
+     [
+      "SY-HI",
+      "Homs (Hims)"
+     ],
+     [
+      "SY-TA",
+      "Tartus"
+     ],
+     [
+      "SY-RD",
+      "Rif Dimashq"
+     ],
+     [
+      "SY-HA",
+      "Hasaka (Al Haksa)"
+     ],
+     [
+      "SY-RA",
+      "Ar Raqqah"
+     ],
+     [
+      "SY-HL",
+      "Aleppo"
+     ],
+     [
+      "SY-ID",
+      "Idlib"
+     ],
+     [
+      "SY-LA",
+      "Lattakia"
+     ],
+     [
+      "SY-SU",
+      "As Suwayda'"
+     ],
+     [
+      "SY-DR",
+      "Dar`a"
+     ],
+     [
+      "SY-DY",
+      "Dayr Az Zawr"
+     ],
+     [
+      "SY-QU",
+      "Quneitra"
+     ],
+     [
+      "SY-HM",
+      "Hamah"
+     ],
+     [
+      "SY-DI",
+      "Damascus"
+     ]
+    ]
+   }
+  }
+ ]
+}
