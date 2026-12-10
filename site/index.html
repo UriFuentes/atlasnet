@@ -205,8 +205,7 @@ footer:hover .track{animation-play-state:paused}
 @keyframes tick{to{transform:translateX(-50%)}}
 /* legend + tag */
 .legend{position:fixed;right:16px;bottom:calc(var(--tick) + 14px);z-index:10;display:flex;align-items:center;gap:12px;font:11px "IBM Plex Mono",monospace;color:var(--dim);transition:right .35s}
-body.sideopen .legend{right:calc(var(--right) + 30px)}
-.legend span{display:inline-flex;align-items:center;gap:5px}.legend i{width:7px;height:7px;border-radius:50%;background:var(--c)}
+body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inline-flex;align-items:center;gap:5px}.legend i{width:7px;height:7px;border-radius:50%;background:var(--c)}
 .tag{pointer-events:none;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:flex-start;gap:2px;font-family:"IBM Plex Mono",monospace}
 .tag .c{background:#0b0d10;color:#fff;font-size:11px;padding:2px 6px;border:1px solid rgba(255,255,255,.5)}
 .tag .n{background:var(--c,#fff);color:#05070a;font-weight:600;font-size:12px;padding:2px 6px;letter-spacing:.06em}
@@ -275,6 +274,10 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}
    <div class="srow" id="setwheel"><span>Cycle stacked stories</span>
     <label><input type="radio" name="stackwheel" value="wheel" checked> Scroll wheel</label>
     <label><input type="radio" name="stackwheel" value="shift"> Shift + scroll wheel</label></div>
+   <div class="srow" id="setselanim"><span>Selected story animation</span>
+    <label><input type="radio" name="selanim" value="2" checked> Wide dot field</label>
+    <label><input type="radio" name="selanim" value="1"> Dots in the brackets</label>
+    <label><input type="radio" name="selanim" value="3"> Scanning dots</label></div>
   </div>
  </div>
 </header>
@@ -589,8 +592,8 @@ function arcsFor(list){const out=[];
    - ripple: flat on the surface, spreading from the story's location (sized in screen pixels via uU = world units per pixel);
    - brackets: screen-facing lock-on brackets. Each frame a short loop over the stories finds which are in view (front side of the
      globe, on screen); a story coming into view locks on (staggered), one leaving plays the lock-on backwards and disappears.
-     The selected story shows a slow scan line inside its box. three's classes are borrowed from the globe's own objects. */
-const MK={L:[],DIM:.3,R:[0,16.1,20.7,26.45],RIP:[0,40,52,66],PER:[0,3.4,2.3,1.2],T0:performance.now(),GAP:.2,next:0,U:{uT:{value:0},uU:{value:.25},uV:{value:[1,1]}},sel:undefined};
+     The selected story shows a halftone dot field (style from Settings, uS). City names touching a marker are left out (drawLabels). three's classes are borrowed from the globe's own objects. */
+const MK={L:[],DIM:.3,R:[0,16.1,20.7,26.45],RIP:[0,40,52,66],PER:[0,3.4,2.3,1.2],T0:performance.now(),GAP:.2,next:0,U:{uT:{value:0},uU:{value:.25},uV:{value:[1,1]},uS:{value:(()=>{try{const v=+localStorage.getItem('atlas-selanim');return v>=1&&v<=3?v:2}catch(x){return 2}})()}},sel:undefined};
 MK.ll=(lat,lng,r)=>{const D=Math.PI/180,ph=(90-lat)*D,th=(90-lng)*D;return [r*Math.sin(ph)*Math.cos(th),r*Math.cos(ph),r*Math.sin(ph)*Math.sin(th)]};
 MK.now=()=>(performance.now()-MK.T0)/1000;
 MK.mat=(vs,fs,key)=>{const m=new MK.Mat({transparent:true,depthWrite:false,side:2});
@@ -605,14 +608,22 @@ void main(){float f=vF.w>.5?smoothstep(vF.x+.66,vF.x+.96,uT):vF.z*(1.-clamp((uT-
  float r=length(vP),aa=max(fwidth(r),.75),p=fract(uT/vL.z+vL.w),a=f*.85*(1.-p)*band(r-vL.y*p,.9,aa)*vD;if(a<.01)discard;gl_FragColor=vec4(vC,a);}`,'atlas-mk-rip'));
  const bm=MK.mat(`uniform vec2 uV;attribute vec2 aO;attribute vec3 aC;attribute vec4 aK;attribute float aD;varying vec2 vP;varying vec3 vC;varying vec4 vK;varying float vD;
 void main(){float h=aK.x*2.4+6.;vP=aO*h;vC=aC;vK=aK;vD=aD;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_Position.xy+=aO*h*2./uV*gl_Position.w;}`,
- `uniform float uT;varying vec2 vP;varying vec3 vC;varying vec4 vK;varying float vD;${band}
+ `uniform float uT,uS;varying vec2 vP;varying vec3 vC;varying vec4 vK;varying float vD;${band}
+/* selected-story dot field (uS, Settings: 1 dots in the brackets, 2 wide round field, 3 scanning dots): a halftone grid whose dots grow
+   and brighten under a drifting glow (dglow) or a downward sweep (dscan); q = the dot's cell centre in -1..1 */
+float dglow(vec2 q,float t){vec2 a=.55*vec2(sin(1.1*t),sin(.83*t+1.)),b=.55*vec2(cos(.71*t+2.),sin(.97*t+.5));
+ return min(1.,max(exp(-dot(q-a,q-a)/.22),.8*exp(-dot(q-b,q-b)/.22)));}
+float dscan(vec2 q,float t){float y=1.2-2.4*fract(t/2.6);return exp(-(q.y-y)*(q.y-y)/.06)*(.75+.25*sin(q.x*3.+t*2.));}
 float br(vec2 p,float b,float arm,float aa){vec2 q=abs(p);
  return max(band(q.x-b,1.,aa)*smoothstep(b-arm-aa,b-arm,q.y)*(1.-smoothstep(b+1.,b+1.+aa,q.y)),band(q.y-b,1.,aa)*smoothstep(b-arm-aa,b-arm,q.x)*(1.-smoothstep(b+1.,b+1.+aa,q.x)));}
 void main(){float R=vK.x,e=uT-vK.y,t=vK.z>.5?min(e,.66):.66-e;if(t<=0.)discard;
  float aa=.75,k=clamp(t/.4,0.,1.),ez=1.-pow(1.-k,3.),b=R*(2.4-1.4*ez),al=.3+.7*ez;
  float a=al*max(br(vP,b,R*.45,aa),1.-smoothstep(2.5,2.5+aa,length(vP)));
  if(t>.4&&t<.66&&mod(floor(t*18.),2.)>.5)a=max(a,.5*br(vP,R+4.,R*.45,aa));
- if(vK.w>.5&&k>=1.){float y=R-2.*R*fract(uT/2.6);if(abs(vP.x)<R-3.){a=max(a,.85*band(vP.y-y,.75,aa));if(vP.y>y&&vP.y<y+10.)a=max(a,.12);}}
+ if(vK.w>.5&&k>=1.){bool wide=uS>1.5&&uS<2.5;float H=wide?R*2.1:R-3.,P=wide?3.5:3.;vec2 c=floor(vP/P+.5)*P,q=c/H;
+  float ed=wide?1.-pow(min(length(q),1.),4.):step(max(abs(q.x),abs(q.y)),1.);
+  if(ed>0.){float g=uS>2.5?dscan(q,uT):dglow(q,uT),r=.28+.85*g,d=length(vP-c);
+   a=max(a,(.14+.8*g)*ed*clamp(r+.5-d,0.,1.)*min(1.,3.14*r*r));}}
  a*=vD;if(a<.01)discard;gl_FragColor=vec4(vC,a);}`,'atlas-mk-br');bm.depthTest=false;
  MK.br=new gl.constructor(new Geo(),bm);
  for(const m of [MK.rip,MK.br]){m.frustumCulled=false;m.renderOrder=20;world.scene().add(m)}MK.br.renderOrder=21;
@@ -637,7 +648,7 @@ MK.track=cam=>{const K=MK.K;if(!K)return;const o=cam.position,v=o.clone(),now=MK
   if(m.ri>=0){const F=MK.F,was=MK.rf(m,now),fd=Math.max(.05,on?1:.66-(now-t0)),row=on?[t0,1,0,1]:[now,fd,was,0];
    if(!on){m.fx=now;m.fd=fd;m.rf=was}for(let k=0;k<4;k++)F.set(row,(m.ri*4+k)*4);MK.rip.geometry.attributes.aF.needsUpdate=true}
   m.on=on;m.t0=t0;for(let k=0;k<4;k++){const j=(i*4+k)*4;K[j+1]=t0;K[j+2]=on?1:0}});
- if(ch)MK.br.geometry.attributes.aK.needsUpdate=true};
+ if(ch){MK.br.geometry.attributes.aK.needsUpdate=true;lastCam=''}};/* lastCam='': city names redraw around the markers now in view */
 MK.set=list=>{if(!MK.init()){setTimeout(()=>MK.set(list),150);return}
  const n=list.length,P=new Float32Array(n*12),Q=new Float32Array(n*12),O=new Float32Array(n*8),E=new Float32Array(n*12),N=new Float32Array(n*12),L=new Float32Array(n*16),K=new Float32Array(n*16),I=[],J=[];
  const old=new Map(MK.L.map(m=>[m.s,m]));let r=0;
@@ -656,7 +667,7 @@ MK.set=list=>{if(!MK.init()){setTimeout(()=>MK.set(list),150);return}
  const g=MK.rip.geometry,A=MK.Attr;g.setAttribute('position',new A(P.slice(0,r*12),3));g.setAttribute('aO',new A(RO,2));g.setAttribute('aE',new A(E.slice(0,r*12),3));
  g.setAttribute('aN',new A(N.slice(0,r*12),3));g.setAttribute('aC',new A(RC,3));g.setAttribute('aL',new A(L.slice(0,r*16),4));g.setAttribute('aF',new A(RF,4));MK.F=g.attributes.aF.array;g.setAttribute('aD',new A(new Float32Array(r*4).fill(1),1));MK.RD=g.attributes.aD.array;g.setIndex(J);MK.rip.visible=r>0;
  const b=MK.br.geometry;b.setAttribute('position',new A(Q,3));b.setAttribute('aO',new A(O,2));b.setAttribute('aC',new A(new Float32Array(list.flatMap(s=>{const h=CATS[s.cat].c,col=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);return [...col,...col,...col,...col]})),3));
- b.setAttribute('aK',new A(K,4));b.setAttribute('aD',new A(new Float32Array(n*4).fill(1),1));b.setIndex(I);MK.K=b.attributes.aK.array;if(MK.stkReset)MK.stkReset();MK.D=b.attributes.aD.array;/* aD: per-marker dim (stacks), 1 = full *//* the attribute class copies its array: write to its own */MK.sel=S.story;MK.br.visible=n>0};
+ b.setAttribute('aK',new A(K,4));b.setAttribute('aD',new A(new Float32Array(n*4).fill(1),1));b.setIndex(I);MK.K=b.attributes.aK.array;if(MK.stkReset)MK.stkReset();MK.D=b.attributes.aD.array;/* aD: per-marker dim (stacks), 1 = full *//* the attribute class copies its array: write to its own */MK.sel=S.story;MK.br.visible=n>0;lastCam=''};
 /* the story under a screen point: nearest marker that is in view, within its bracket box (a little more on touch screens) */
 MK.at=(cx,cy)=>{if(!MK.L.length||!MK.br||!MK.br.visible)return null;const cam=world.camera(),r=world.renderer().domElement.getBoundingClientRect(),v=cam.position.clone();
  let best=null,bd=1e9;for(const m of MK.L){if(!m.on)continue;v.set(...m.c).project(cam);const sx=r.left+(v.x+1)/2*r.width,sy=r.top+(1-v.y)/2*r.height,d=Math.hypot(sx-cx,sy-cy),lim=Math.max(m.R*1.3,mobile()?22:14);
@@ -872,11 +883,15 @@ function drawLabels(){requestAnimationFrame(drawLabels);if(!S.cities.length)retu
  const cam=world.camera().position,key=cam.x.toFixed(2)+','+cam.y.toFixed(2)+','+cam.z.toFixed(2);if(key===lastCam)return;lastCam=key;
  const alt=cam.length()/100-1;if(alt>1.15&&LC.blank)return;/* zoomed out there are no labels: clear once, not every frame of a rotation */
  LX.setTransform(LD,0,0,LD,0,0);LX.clearRect(0,0,innerWidth,innerHeight);LC.blank=alt>1.15;if(LC.blank)return;
- const all=alt<.6,boxes=[];let drawn=0;LX.font='500 11px "IBM Plex Mono",monospace';LX.textBaseline='middle';LX.lineJoin='round';
+ const all=alt<.6,boxes=[],mb=[];let drawn=0;
+ /* story markers win: a name (dot included) touching an in-view marker's bracket box is left out (MK.track asks for a redraw when one locks on or off) */
+ if(MK.br&&MK.br.visible)for(const m of MK.L){if(!m.on)continue;const [x,y]=MK.scr(m),h=m.R+2;mb.push([x-h,y-h,x+h,y+h])}
+ LX.font='500 11px "IBM Plex Mono",monospace';LX.textBaseline='middle';LX.lineJoin='round';
  for(const c of S.cities){if(!all&&!c.cap)continue;
   if(c.u[0]*cam.x+c.u[1]*cam.y+c.u[2]*cam.z<103)continue;/* behind the horizon (globe radius 100) */
   const p=world.getScreenCoords(c.lat,c.lng,.004);if(!p||p.x<0||p.y<0||p.x>innerWidth||p.y>innerHeight)continue;
-  const w=c.w||(c.w=LX.measureText(c.n).width),b=[p.x+4,p.y-8,p.x+10+w,p.y+8];if(boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]))continue;boxes.push(b);
+  const w=c.w||(c.w=LX.measureText(c.n).width),b=[p.x+4,p.y-8,p.x+10+w,p.y+8];if(boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]))continue;
+  if(mb.some(o=>p.x-3<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]))continue;boxes.push(b);
   LX.fillStyle=c.cap?'rgba(230,234,238,.88)':'rgba(190,196,202,.62)';LX.beginPath();LX.arc(p.x,p.y,c.cap?2:1.5,0,7);LX.fill();
   LX.strokeStyle='rgba(5,7,10,.85)';LX.lineWidth=3;LX.strokeText(c.n,p.x+7,p.y);LX.fillText(c.n,p.x+7,p.y);if(++drawn>=120)break}}
 /* ---------- UI ---------- */
@@ -1509,6 +1524,9 @@ $('#gear').addEventListener('click',()=>{setOpen($('#settings').hidden);blip(820
 addEventListener('pointerdown',e=>{if(!$('#settings').hidden&&!e.target.closest('#settings,#gear'))setOpen(false)},{passive:true});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#settings').hidden)setOpen(false)});
 document.querySelectorAll('input[name=stackwheel]').forEach(r=>r.addEventListener('change',()=>{S.wheel=r.value;try{localStorage.setItem('atlas-stackwheel',S.wheel)}catch(e){}blip(820,.04)}));
+/* selected-story animation (MK.U.uS, atlas-selanim): 2 wide dot field (default), 1 dots in the brackets, 3 scanning dots; a uniform, no rebuild */
+document.querySelector(`input[name=selanim][value="${MK.U.uS.value}"]`).checked=true;
+document.querySelectorAll('input[name=selanim]').forEach(r=>r.addEventListener('change',()=>{MK.U.uS.value=+r.value;try{localStorage.setItem('atlas-selanim',r.value)}catch(e){}blip(820,.04)}));
 MK.stkReset=()=>{if(STK.card){STK.card=false;mkCard.hidden=true}STK.list=null;STK.key='';STK.i=0;STK.acc=0;mkKey='';mkCur=null;mkTip.hidden=true};/* MK.set rebuilt the markers (all undimmed) */
 function mkTipShow(){const f=STK.list?STK.list[STK.i]:mkCur;mkTip.hidden=!f;if(!f){mkKey='';return}
  const key=f.id+'#'+STK.key+'#'+STK.i+'#'+S.wheel;if(key===mkKey)return;mkKey=key;
