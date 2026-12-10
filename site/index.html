@@ -1584,9 +1584,22 @@ $('#day').addEventListener('change',e=>setDay(+e.target.value));
 function setDay(i){S.day=i;$('#day').value=i;closeSide();const d=S.news.days[i];$('#bdate').textContent=fmtDate(d.date);renderFilters();renderList();drawLayers(true)}
 function fmtDate(s){const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}).toUpperCase()}
 
+/* ---------- live feed ----------
+   The nightly update writes each day to the artifact database ("news/<date>", plus "news_meta/feed"). Those days replace or
+   add to the ones in data/news.json (newest 7 kept); if the database can't be reached in time, the saved file is used as is. */
+async function liveNews(){const wait=(ms,v)=>new Promise(r=>setTimeout(()=>r(v),ms));
+ try{const use=window.claude&&window.claude.use;if(!use)return;log('Checking live feed');
+  const db=await Promise.race([use.call(window.claude,'db'),wait(5000,null)]);if(!db)throw 0;
+  const got=await Promise.race([Promise.all([db.collection('news').orderBy('date','desc').limit(7).get(),db.doc('news_meta/feed').get().catch(()=>null)]),wait(8000,null)]);if(!got)throw 0;
+  const [q,m]=got,by={};for(const d of S.news.days)by[d.date]=d;let n=0;
+  for(const s of q.docs){const d=s.data();if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d.date)&&Array.isArray(d.stories)){by[d.date]=JSON.parse(JSON.stringify(d));n++}}
+  S.news.days=Object.values(by).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0).slice(0,7);
+  const md=m&&m.exists!==false?m.data():null;if(md&&md.updated&&!(new Date(md.updated)<new Date(S.news.updated)))S.news.updated=md.updated;
+  log('Live feed · '+n+' days',true)}catch(e){log('Live feed unavailable · using saved feed')}}
 /* ---------- load ---------- */
 (async()=>{try{
  log('Loading news feed');bar(.1);S.news=await getJSON('data/news.json','news feed');log('News feed',true);bar(.3);
+ await liveNews();
  log('Loading borders');const C=await getJSON('data/countries.json','borders');log('Borders · '+C.features.length+' countries & territories',true);bar(.7);
  for(const f of C.features){f.bb=bbox(f.geometry);S.byName[f.properties.n]=f}S.countries=C.features;buildPaths();
  log('Painting map');const img=new Image();img.crossOrigin='anonymous';/* same request mode as globe.gl's loader, so the file is fetched once */img.src='img/earth-gray.jpg';await Promise.all([img.decode(),hiLoad()]);buildBase(img);log('Map',true);attachTex();
