@@ -58,7 +58,7 @@ select,.btn{white-space:nowrap;height:34px;border:1px solid var(--line);backgrou
 #side{top:calc(var(--top) + 12px);right:12px;bottom:calc(var(--tick) + 12px);width:var(--right);border-radius:10px;transform:translateX(calc(100% + 24px));transition:transform .35s ease}
 #side.open{transform:none}
 .ph{display:flex;align-items:center;justify-content:space-between;padding:12px 14px 8px;font:500 11px/1.2 "IBM Plex Mono",monospace;color:var(--dim);letter-spacing:.08em}
-.handle{display:none}
+.handle{display:none}.grab{display:none}
 .filters{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 10px;border-bottom:1px solid var(--line)}
 .chip{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 10px;border-radius:15px;border:1px solid var(--line);font-size:12px;color:var(--ink);background:rgba(255,255,255,.03)}
 .chip i{width:8px;height:8px;border-radius:50%;background:var(--c)}
@@ -232,7 +232,11 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}
  #brief.up{transform:none}
  .handle{display:block;width:40px;height:4px;border-radius:2px;background:rgba(255,255,255,.25);margin:8px auto 0}
  #brief .ph{min-height:46px}
- #side{left:0;right:0;width:auto;top:auto;bottom:var(--tick);height:72vh;border-radius:14px 14px 0 0;transform:translateY(110%);z-index:16}
+ #side{left:0;right:0;width:auto;top:auto;bottom:var(--tick);height:var(--sideh,38vh);border-radius:14px 14px 0 0;transform:translateY(110%);z-index:16}
+ .grab{display:block;flex:none;height:26px;margin-bottom:-6px;cursor:ns-resize;touch-action:none;-webkit-tap-highlight-color:transparent}
+ .grab .handle{margin:10px auto 0}.grab:focus-visible .handle,body.sheetdrag .grab .handle{background:var(--diplomacy)}
+ #side .ph{touch-action:none}
+ body.sheetdrag{user-select:none;-webkit-user-select:none}
  #side.open{transform:none}
  .legend{display:none}
  .card h2{font-size:20px}
@@ -283,6 +287,7 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}
 </aside>
 
 <section class="panel" id="side" aria-live="polite">
+ <div class="grab" id="grab" role="separator" aria-orientation="horizontal" aria-label="Resize panel" tabindex="0"><div class="handle" aria-hidden="true"></div></div>
  <div class="ph"><span id="sidehead">STORY</span><button class="close" id="close" aria-label="Close">×</button></div>
  <div class="card" id="card"></div>
 </section>
@@ -335,7 +340,20 @@ let idleT;ctr.addEventListener('start',()=>{ctr.autoRotate=false;clearTimeout(id
 function size(){world.width(innerWidth).height(innerHeight);sizeLabels();offset()}
 /* the side panel is open for a story, a country or an alliance group's dashboard */
 const sideOn=()=>!!(S.story||S.country||S.ally&&S.ally.sel||S.conf&&S.conf.sel);
-function offset(){let x=0,y=0;if(mobile()){if(sideOn())y=-innerHeight*.22}else{x=(($('#brief').offsetWidth||0)+12)/2;if(sideOn())x-=(($('#side').offsetWidth||0)+12)/2}
+/* phone: the card is a bottom sheet; its height (a share of the screen, remembered) is set by dragging its top edge */
+const SH={f:.38};try{const v=+localStorage.getItem('atlas-sheet');if(v>.1&&v<1)SH.f=v}catch(e){}
+SH.lo=()=>110;SH.hi=()=>Math.max(SH.lo(),innerHeight-$('footer').offsetHeight-$('header').offsetHeight-48);
+SH.px=()=>Math.min(SH.hi(),Math.max(SH.lo(),SH.f*innerHeight));
+SH.apply=()=>{const el=$('#side');if(!mobile()){el.style.removeProperty('--sideh');return 0}const px=SH.px();el.style.setProperty('--sideh',px+'px');return px};
+SH.set=px=>{SH.f=Math.min(SH.hi(),Math.max(SH.lo(),px))/innerHeight;offset()};
+{let y0=0,h0=0,id=null,raf=0;const side=$('#side');
+ const down=e=>{if(!mobile()||e.target.closest('button')||(e.button&&e.pointerType==='mouse'))return;id=e.pointerId;y0=e.clientY;h0=SH.px();document.body.classList.add('sheetdrag');try{side.setPointerCapture(id)}catch(_){}e.preventDefault()};
+ const move=e=>{if(e.pointerId!==id)return;SH.f=Math.min(SH.hi(),Math.max(SH.lo(),h0+y0-e.clientY))/innerHeight;if(!raf)raf=requestAnimationFrame(()=>{raf=0;offset()})};
+ const up=e=>{if(e.pointerId!==id)return;id=null;document.body.classList.remove('sheetdrag');try{localStorage.setItem('atlas-sheet',SH.f.toFixed(4))}catch(_){}};
+ for(const el of [$('#grab'),side.querySelector('.ph')])el.addEventListener('pointerdown',down);
+ side.addEventListener('pointermove',move);side.addEventListener('pointerup',up);side.addEventListener('pointercancel',up);
+ $('#grab').addEventListener('keydown',e=>{const d=e.key==='ArrowUp'?1:e.key==='ArrowDown'?-1:0;if(!d)return;e.preventDefault();SH.set(SH.px()+d*40);try{localStorage.setItem('atlas-sheet',SH.f.toFixed(4))}catch(_){}})}
+function offset(){let x=0,y=0;const sh=SH.apply();if(mobile()){if(sideOn())y=($('header').offsetHeight+innerHeight-$('footer').offsetHeight-sh)/2-innerHeight/2}else{x=(($('#brief').offsetWidth||0)+12)/2;if(sideOn())x-=(($('#side').offsetWidth||0)+12)/2}
  try{world.globeOffset([x,y])}catch(e){}lastCam=''}
 addEventListener('resize',size);
 
