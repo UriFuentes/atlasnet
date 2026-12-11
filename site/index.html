@@ -916,6 +916,21 @@ function renderList(){if(S.mode==='conf'){$('#bdate').textContent=CONF&&!CONF.fa
  $('#list').innerHTML=v.length?v.map(s=>`<button class="item${S.story===s?' on':''}" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty" style="padding:18px 14px">No stories match these filters.</div>';
  const t=sorted(visible());const items=t.map(s=>`<button data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><i></i>${esc(s.headline)}</button>`).join('');$('#track').innerHTML=items+items}
 function find(id){return stories().find(s=>s.id===id)}
+/* fitAlt: camera altitude that makes a country's main land fill about FIT of the view. Land = the largest piece, or every piece
+   when none holds half the land (the coat-of-arms rule), so Alaska, the Aleutians or overseas departments don't zoom the US/France out.
+   The camera looks at the globe centre: a point theta (arc) from the view centre shows at tan(phi) = sin(theta)/(1+alt-cos(theta)). */
+const FIT=.62;
+function landBox(f){if(f._lb)return f._lb;const g=f.geometry,P=g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:[],D=Math.PI/180;
+ const pc=P.map(p=>{const r=p[0];let a=0;for(let i=0,j=r.length-1;i<r.length;j=i++)a+=(r[j][0]-r[i][0])*(r[j][1]+r[i][1]);const la=r.reduce((t,q)=>t+q[1],0)/r.length;return {r,a:Math.abs(a/2)*Math.cos(la*D)}});
+ if(!pc.length)return f._lb=null;const tot=pc.reduce((t,q)=>t+q.a,0),big=pc.reduce((m,q)=>q.a>m.a?q:m),use=big.a>=tot/2?[big]:pc,ref=big.r[0][0];
+ const b=[1e9,1e9,-1e9,-1e9];for(const q of use)for(const [x,y] of q.r){const l=((x-ref+540)%360)-180;b[0]=Math.min(b[0],l);b[2]=Math.max(b[2],l);b[1]=Math.min(b[1],y);b[3]=Math.max(b[3],y)}
+ return f._lb={w:(b[2]-b[0])/2*Math.cos((b[1]+b[3])/2*D)*D,h:(b[3]-b[1])/2*D}}/* half width / half height, radians of arc */
+function fitAlt(f){const lb=landBox(f);if(!lb)return Math.min(S.alt,1.8);const tv=Math.tan(world.camera().fov*Math.PI/360),H=Math.max(1,world.renderer().domElement.clientHeight),
+ bar=$('header').offsetHeight+$('footer').offsetHeight,
+ vw=mobile()?innerWidth:innerWidth-(($('#brief').offsetWidth||0)+12)-(($('#side').offsetWidth||0)+12),/* the map left uncovered by the panels (offset() centres the globe in it) */
+ vh=innerHeight-bar-(mobile()?SH.px():0),
+ alt=(t,T)=>{t=Math.min(Math.max(t,.0005),1.4);return Math.sin(t)/(FIT*T)-1+Math.cos(t)};
+ return Math.min(3,Math.max(.15,alt(lb.w,tv*Math.max(120,vw)/H),alt(lb.h,tv*Math.max(120,vh)/H)))}/* .15 = controls.minDistance 115 */
 function fly(lat,lng,alt=1.55){ctr.autoRotate=false;world.pointOfView({lat,lng,altitude:alt},1300)}
 function openStory(s,go){ARMS.hide();if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel)confLeave();const prev=S.country;S.story=s;drawPolys();if(newsMode())newsArcs();S.country=null;world.htmlElementsData([]);blip(980,.07);
  const c=CATS[s.cat].c;$('#sidehead').textContent=s.space?'STORY · ORBIT':'STORY';
@@ -1036,7 +1051,7 @@ function openCountry(name,go){const f=S.byName[name];if(!f)return;if(S.ally)S.al
  $('#card').innerHTML=`<h2>${esc(name)}</h2><div class="coord">${fmtLL(lat,lng)}</div>
  <div class="tabs" role="tablist"><button class="tab" role="tab" data-tab="news" aria-selected="${t==='news'}">News</button><button class="tab" role="tab" data-tab="economy" aria-selected="${t==='economy'}">Economy</button><button class="tab" role="tab" data-tab="politics" aria-selected="${t==='politics'}">Politics</button><button class="tab" role="tab" data-tab="alliances" aria-selected="${t==='alliances'}">Alliances</button><button class="tab" role="tab" data-tab="conflict" aria-selected="${t==='conflict'}">Conflict</button></div>
  ${t==='conflict'?confCountryHTML(name):t==='alliances'?allyHTML(name):t==='politics'?polHTML(name):t==='economy'?ecoHTML(name):news}${ARMS.credit(name)}`;
- if(!same||go){openSide();renderList();hlRedraw(prev,name)}if(go)fly(clat,clng,Math.min(S.alt,1.8))}
+ if(!same||go){openSide();renderList();hlRedraw(prev,name)}if(go)fly(clat,clng,fitAlt(f))}
 function openSide(){$('#side').classList.add('open');document.body.classList.add('sideopen');if(mobile())$('#brief').classList.remove('up');offset()}
 function closeSide(){ARMS.hide();if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}const prev=S.country,hadS=S.story;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}S.country=null;world.htmlElementsData([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();hlRedraw(prev,null);offset();blip(420,.05)}
 $('#close').addEventListener('click',closeSide);
@@ -1376,13 +1391,19 @@ function paintConf(x,k){const sel=CONF&&!CONF.failed&&S.conf.sel&&CONF.byId[S.co
 function confLegend(){if(!CONF||CONF.failed)return '';
  return `<div class="alg"><div class="alk"><span><i class="sw" style="background:${CONF_FILL.war}"></i>war</span><span><i class="sw" style="background:${CONF_FILL.minor}"></i>minor armed conflict</span><span><i class="sw" style="background:repeating-linear-gradient(45deg,${CONF_GREY} 0 3px,transparent 3px 6px)"></i>frozen / occupation</span></div></div>`}
 /* ---------- a selected conflict: sides, control areas, backer arcs ---------- */
-const CONF_COL={blue:'#3d8bff',red:'#ff4d4d',grey1:'#c8ced6',grey2:'#7d8792'},CONF_STATS={full:0,region:0,last:null,rects:0};
+const CONF_COL={blue:'#3d8bff',red:'#ff4d4d',grey1:'#c8ced6',grey2:'#7d8792'},
+ /* sides with no sourced aggressor/defender (roles grey1/grey2) get a colour pair picked from the conflict id, so it is the same
+    on every visit; red and blue mean aggressor/defender here, so no pair uses them (Uriel, 11 Dec 2026). Grey = listed, not fighting */
+ CONF_PAIRS=[['#ffd23f','#a86bff'],['#4cd97b','#ff6fb5'],['#ff9f1c','#20c9a6'],['#c6f04a','#8f5bff'],['#20c9a6','#ffd23f']],CONF_STATS={full:0,region:0,last:null,rects:0};
 let CONF_CTL=null,confCtlLoading=null;const CONF_REG={},CONF_AREAS={};
 function loadConfControl(){if(CONF_CTL)return Promise.resolve(CONF_CTL);if(confCtlLoading)return confCtlLoading;
  confCtlLoading=fetch('data/conflicts/control.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>({failed:true})).then(d=>{CONF_CTL=d;confCtlLoading=null;return d});return confCtlLoading}
 const confSide=(c,id)=>(c.sides||[]).find(s=>s.id===id);
-/* a side's fill: its role colour; the second grey is hatched so the two greys stay apart */
-function confFill(x,k,c,id,a){const s=confSide(c,id);if(!s)return null;const col=rgba(CONF_COL[s.role]||CONF_COL.grey1,a);return s.role==='grey2'?confPattern(x,k,[col,null]):col}
+function confPair(c){let h=0;for(const ch of String(c.id||''))h=(h*31+ch.charCodeAt(0))>>>0;return CONF_PAIRS[h%CONF_PAIRS.length]}
+function confSideCol(c,s){if(!s)return '#ffffff';if(s.role==='blue'||s.role==='red')return CONF_COL[s.role];
+ const P=confPair(c);return s.role==='grey2'?P[1]:s.role==='grey1'?P[0]:'#ffffff'}
+/* a side's fill: red/blue by the sourced rule, else the conflict's colour pair */
+function confFill(x,k,c,id,a){const s=confSide(c,id);return s?rgba(confSideCol(c,s),a):null}
 /* delta-encoded rings (1/q degree) -> one painted feature; shells and holes fill even-odd */
 function confRingFeat(R,q){return elFeat({type:'Feature',properties:{},geometry:{type:'Polygon',coordinates:R.map(r=>{let x=r[0],y=r[1];const o=[[x/q,y/q]];for(let i=2;i<r.length;i+=2){x+=r[i];y+=r[i+1];o.push([x/q,y/q])}o.push(o[0]);return o})}})}
 /* the conflict's areas as [{a, f}]; [] when it has none, null when control.json couldn't load */
@@ -1396,12 +1417,12 @@ async function confAreas(c){if(!c.control||c.control.method==='none')return [];i
 /* bottom to top: each conflict country in its own side's colour (a state party) or the side holding the rest; areas held by a side;
    contested areas hatched in their sides' colours. Unknown control (no rest side, method none, or no control file) is neutral */
 function confPaintSel(x,k,c){const A=S.conf.areas,ct=c.control||{},known=!!A&&ct.method!=='none',rest=known?ct.rest:null,own={};
- /* side colours only where control is sourced; otherwise a neutral fill + outline (Uriel, Dec 2026) */
- if(known)for(const s of c.sides||[])for(const p of s.parties||[])if(p.kind==='state'&&p.n)own[p.n]=s.id;
+ /* a fighting state always shows its side colour; a listed country that isn't fighting is grey unless sourced control gives it a side (Uriel, 11 Dec 2026) */
+ for(const s of c.sides||[])for(const p of s.parties||[])if(p.kind==='state'&&p.n)own[p.n]=s.id;
  for(const n of c.countries||[]){const f=S.byName[n];if(!f)continue;const sd=own[n]||rest;
-  each(x,f,()=>{x.fillStyle=sd&&confFill(x,k,c,sd,.35)||'rgba(255,255,255,.12)';x.fill(f.path,'evenodd');x.strokeStyle=sd?rgba(CONF_COL[(confSide(c,sd)||{}).role]||'#ffffff',.9):'rgba(255,255,255,.55)';x.lineWidth=1.5*k;x.stroke(f.path)})}
+  each(x,f,()=>{x.fillStyle=sd&&confFill(x,k,c,sd,.35)||'rgba(200,206,214,.3)';x.fill(f.path,'evenodd');x.strokeStyle=sd?rgba(confSideCol(c,confSide(c,sd)),.9):'rgba(200,206,214,.75)';x.lineWidth=1.5*k;x.stroke(f.path)})}
  for(const {a,f} of A||[])each(x,f,()=>{if(a.kind==='held')x.fillStyle=confFill(x,k,c,a.side,.62)||'rgba(255,255,255,.2)';
-   else x.fillStyle=confPattern(x,k,(a.sides||[]).map(id=>rgba(CONF_COL[(confSide(c,id)||{}).role]||'#ffffff',.62)));
+   else x.fillStyle=confPattern(x,k,(a.sides||[]).map(id=>rgba(confSideCol(c,confSide(c,id)),.62)));
    x.fill(f.path,'evenodd');x.strokeStyle='rgba(255,255,255,.35)';x.lineWidth=.8*k;x.stroke(f.path)})}
 /* repaint only the conflict's countries and areas, or everything when one wraps the antimeridian */
 function confPatch(c){const fs=[...(c.countries||[]).map(n=>S.byName[n]).filter(Boolean),...(S.conf.areas||[]).map(o=>o.f)];
@@ -1411,7 +1432,7 @@ function confPatch(c){const fs=[...(c.countries||[]).map(n=>S.byName[n]).filter(
  CONF_STATS.rects=u?1:0;if(u)drawPolysRegion(u)}
 function confArcs(c){const A=[];if(!c||!c.centre)return A;const [el,ea]=c.centre;
  for(const b of c.backers||[]){const f=S.byName[b.n];if(!f)continue;const P=PLACES.D&&PLACES.D[b.n],[l,a]=P&&(P.k||P.g)||f.properties.c,s=confSide(c,b.side),p=s&&s.parties&&s.parties[0];
-  A.push({startLat:a,startLng:l,endLat:ea,endLng:el,col:CONF_COL[s&&s.role]||'#ffffff',alpha:.9,conf:true,id:c.id,lbl:`${b.n} → ${p?p.name:'side '+b.side} (${b.kind})`})}return A}
+  A.push({startLat:a,startLng:l,endLat:ea,endLng:el,col:confSideCol(c,s),alpha:.9,conf:true,id:c.id,lbl:`${b.n} → ${p?p.name:'side '+b.side} (${b.kind})`})}return A}
 function confSetArcs(c){const A=c?confArcs(c):[];world.arcsData(A);ARC.set(A)}
 async function openConflict(id,go=true){await loadConf();const c=CONF&&CONF.byId&&CONF.byId[id];if(!c)return;
  const prev=S.country,hadS=S.story;ARMS.hide();if(S.ally)S.ally.sel=null;S.country=null;S.story=null;world.htmlElementsData([]);
@@ -1440,9 +1461,9 @@ function confCardHTML(c){const now=new Date(),ct=c.control||{},col=c.tier==='fro
  for(const [k,l] of [['phase','Current phase'],['roots','Roots']])if(c[k]&&c[k].date)h+=`<div class="dim">${l}: ${esc(confDate(c[k].date))}${c[k].label?' · '+esc(c[k].label):''}${confLnk(c[k].src)}</div>`;
  if(c.summary)h+=`<p>${esc(c.summary)}${confLnk((c.summarySrc||[])[0])}</p>`;
  h+=`<div class="lbl">SIDES</div>`;
- if(c.sides&&c.sides.length){h+=`<div class="csides">`+c.sides.map(s=>`<div class="cside" style="--c:${s.role==='grey2'?'repeating-linear-gradient(90deg,#7d8792 0 4px,transparent 4px 7px)':CONF_COL[s.role]||'#fff'};border-top-color:${CONF_COL[s.role]||'#fff'}"><b>${(s.parties||[]).map(p=>esc(p.name)).join('<br>')||'No information'}</b>${(c.backers||[]).filter(b=>b.side===s.id).map(b=>`<small>+ ${esc(b.n)} (${esc(b.kind)})</small>`).join('')}</div>`).join('')+`</div>`;
+ if(c.sides&&c.sides.length){h+=`<div class="csides">`+c.sides.map(s=>`<div class="cside" style="--c:${confSideCol(c,s)};border-top-color:${confSideCol(c,s)}"><b>${(s.parties||[]).map(p=>esc(p.name)).join('<br>')||'No information'}</b>${(c.backers||[]).filter(b=>b.side===s.id).map(b=>`<small>+ ${esc(b.n)} (${esc(b.kind)})</small>`).join('')}</div>`).join('')+`</div>`;
   const bs=c.sides.filter(s=>(s.role==='red'||s.role==='blue')&&s.basis);
-  h+=bs.length?bs.map(s=>`<div class="dim">Colours · ${esc(confSideName(c,s.id))}: ${esc(s.basis)}${confLnk(s.basisSrc)}</div>`).join(''):`<div class="dim">Grey sides: no UN finding or undisputed UN seat settles a defender and an aggressor here.</div>`}
+  h+=bs.length?bs.map(s=>`<div class="dim">Colours · ${esc(confSideName(c,s.id))}: ${esc(s.basis)}${confLnk(s.basisSrc)}</div>`).join(''):`<div class="dim">Colours only tell the sides apart: no UN finding or undisputed UN seat settles a defender and an aggressor here. Grey countries are listed in the conflict but not fighting.</div>`}
  else h+=NOINFO;
  h+=`<div class="lbl">CONTROL${ct.asOf&&ct.method!=='none'?' · AS OF '+esc(confDate(ct.asOf).toUpperCase()):''}</div>`;
  if(ct.method==='none'||!ct.method||S.conf.areas===null)h+=NOINFO;
@@ -1607,7 +1628,7 @@ $('#globe').addEventListener('wheel',e=>{if(e.ctrlKey||!STK.list||mobile()||!stk
 addEventListener('keydown',e=>{if(!STK.list||mobile()||(e.key!=='ArrowDown'&&e.key!=='ArrowUp')||/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;
  e.preventDefault();stkStep(e.key==='ArrowDown'?1:-1)});
 $('#globe').addEventListener('click',e=>{if(!mkDown||Math.hypot(e.clientX-mkDown[0],e.clientY-mkDown[1])>6||screenLL(e.clientX,e.clientY))return;mkTap(e.clientX,e.clientY)});
-window.__atlas={S,FIND,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,sideOn,STK,openStory,openCountry,conf:{loaded:()=>!!CONF,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
+window.__atlas={S,FIND,fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,sideOn,STK,openStory,openCountry,conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
 function stopEl(){if(!S.el)return;S.el=null;ARMS.suspend(false);hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;x.lineJoin='round';
