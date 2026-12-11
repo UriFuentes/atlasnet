@@ -45,6 +45,15 @@ header{position:fixed;top:0;left:0;right:0;height:var(--top);display:flex;align-
 .status span b{color:var(--ink);font-weight:500}
 .ctrl{display:flex;gap:8px;align-items:center}
 #gear{width:34px;padding:0;font-size:16px}
+/* country search (FIND) */
+.find{position:relative}
+#find{width:190px;height:34px;border:1px solid var(--line);background:rgba(255,255,255,.04) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='none' stroke='%238a96a8' stroke-width='1.6'%3E%3Ccircle cx='6' cy='6' r='4.5'/%3E%3Cpath d='M9.5 9.5 13 13'/%3E%3C/svg%3E") no-repeat 10px 50%;color:var(--ink);border-radius:6px;padding:0 10px 0 30px;font:12px "IBM Plex Mono",monospace;outline:none}
+#find:focus{border-color:var(--diplomacy)}#find::placeholder{color:var(--dim)}#find::-webkit-search-cancel-button{filter:grayscale(1)}
+#findl{position:absolute;top:calc(100% + 6px);left:0;right:0;min-width:220px;max-height:min(60vh,340px);overflow-y:auto;margin:0;padding:4px;list-style:none;background:rgba(10,13,18,.97);border:1px solid var(--line);border-radius:6px;font:12px "IBM Plex Mono",monospace;z-index:30}
+#findl[hidden]{display:none}#findl li{padding:7px 9px;border-radius:4px;cursor:pointer;color:var(--ink)}#findl li small{color:var(--dim);margin-left:6px}
+#findl li[aria-selected=true]{background:rgba(53,208,230,.14);color:var(--diplomacy)}#findl .none{color:var(--dim);cursor:default}
+@media (max-width:760px){#find{width:34px;padding:0;background-position:50% 50%;color:transparent;cursor:pointer}#find::placeholder{color:transparent}
+ .find.open{position:fixed;top:7px;left:8px;right:8px;z-index:31}.find.open #find{width:100%;padding:0 10px 0 30px;background-position:10px 50%;color:var(--ink);background-color:rgba(10,13,18,.98)}.find.open #find::placeholder{color:var(--dim)}}
 .armscr{margin-top:14px;font-size:10px;line-height:1.4}.armscr a{color:inherit;text-decoration:underline}
 #settings{position:fixed;top:calc(var(--top) + 6px);right:12px;min-width:250px;display:flex;flex-direction:column;gap:12px;padding:12px 14px;background:rgba(10,13,18,.97);border:1px solid var(--line);border-radius:6px;font:12px "IBM Plex Mono",monospace;color:var(--ink)}
 #settings[hidden]{display:none}#settings>b{font-weight:600;letter-spacing:.1em;color:var(--dim)}
@@ -226,7 +235,7 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
  :root{--top:48px;--tick:36px}
  .brand small,.status .x{display:none}
  .btn,select{padding:0 8px;font-size:11px}
- .status{visibility:hidden}
+ .status{display:none}.ctrl{margin-left:auto}
  #brief{left:0;right:0;width:auto;top:auto;bottom:var(--tick);height:58vh;border-radius:14px 14px 0 0;transform:translateY(calc(100% - 58px));transition:transform .35s ease}
  #brief.up{transform:none}
  .handle{display:block;width:40px;height:4px;border-radius:2px;background:rgba(255,255,255,.25);margin:8px auto 0}
@@ -264,6 +273,7 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
  </div>
  <div class="ctrl">
   <label class="mono" for="day" style="position:absolute;left:-9999px">Day</label>
+  <div class="find"><input id="find" type="search" placeholder="Search country" aria-label="Search for a country" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="findl" aria-autocomplete="list"><ul id="findl" role="listbox" aria-label="Matching countries" hidden></ul></div>
   <select id="mode" aria-label="Globe mode"><option value="news">News</option><option value="econ">Economy</option><option value="ally">Alliances</option><option value="conf">Conflict</option></select>
   <select id="ind" aria-label="Economy indicator" hidden></select>
   <select id="day" aria-label="Choose a day from the last 7 days"></select>
@@ -1523,6 +1533,28 @@ function setOpen(on){$('#settings').hidden=!on;$('#gear').setAttribute('aria-exp
 $('#gear').addEventListener('click',()=>{setOpen($('#settings').hidden);blip(820,.04)});
 addEventListener('pointerdown',e=>{if(!$('#settings').hidden&&!e.target.closest('#settings,#gear'))setOpen(false)},{passive:true});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#settings').hidden)setOpen(false)});
+/* FIND: header country search; matches names accent/case-insensitively, plus common aliases */
+const FIND={i:-1,hits:[],
+ AKA:{'United States':'USA|US|America|United States of America','United Kingdom':'UK|Britain|Great Britain|England|Scotland|Wales','United Arab Emirates':'UAE|Emirates','DR Congo':'DRC|Democratic Republic of the Congo|Congo-Kinshasa|Zaire','Congo':'Republic of the Congo|Congo-Brazzaville',"Côte d'Ivoire":'Ivory Coast','Czechia':'Czech Republic','Myanmar':'Burma','Eswatini':'Swaziland','Turkey':'Türkiye','Timor-Leste':'East Timor','Cabo Verde':'Cape Verde','Netherlands':'Holland','North Macedonia':'Macedonia','Vatican':'Holy See','South Korea':'Republic of Korea','North Korea':'DPRK','Russia':'Russian Federation','Laos':'Lao PDR','Falkland Islands':'Malvinas'},
+ norm:s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\bst\.\s*/g,'saint ').replace(/\bis\.$/,'islands').replace(/[^a-z0-9]+/g,' ').trim(),
+ idx:null,
+ build(){FIND.idx=S.countries.map(f=>{const n=f.properties.n,raw=[n,...(FIND.AKA[n]?FIND.AKA[n].split('|'):[])],keys=[],lab=[];raw.forEach((r,j)=>{const k=FIND.norm(r);for(const v of k.includes('saint ')?[k,k.replace(/saint /g,'st ')]:[k]){keys.push(v);lab.push(j?r:'')}});return {n,keys,lab}})},
+ score(e,q){let b=0,a='';e.keys.forEach((k,j)=>{let v=k===q?100:k.startsWith(q)?80:(' '+k).includes(' '+q)?60:k.includes(q)?30:0;if(e.lab[j]&&v)v-=5;if(v>b){b=v;a=e.lab[j]}});return [b,a]},/* [score, alias that matched or ''] */
+ search(q){if(!FIND.idx)FIND.build();q=FIND.norm(q);if(!q)return [];return FIND.idx.map(e=>[...FIND.score(e,q),e.n]).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]||a[2].localeCompare(b[2])).slice(0,8).map(x=>({n:x[2],a:x[1]}))},
+ render(){const L=$('#findl'),inp=$('#find'),q=inp.value.trim();FIND.hits=FIND.search(q);if(FIND.i>=FIND.hits.length)FIND.i=FIND.hits.length-1;
+  if(!q){L.hidden=true;inp.setAttribute('aria-expanded','false');return}
+  L.innerHTML=FIND.hits.length?FIND.hits.map((h,i)=>`<li role="option" id="findo${i}" data-find="${esc(h.n)}" aria-selected="${i===FIND.i}">${esc(h.n)}${h.a?`<small>${esc(h.a)}</small>`:''}</li>`).join(''):'<li class="none" role="option" aria-disabled="true">No match</li>';
+  L.hidden=false;inp.setAttribute('aria-expanded','true');if(FIND.i>=0){inp.setAttribute('aria-activedescendant','findo'+FIND.i);const o=$('#findo'+FIND.i);o&&o.scrollIntoView({block:'nearest'})}else inp.removeAttribute('aria-activedescendant')},
+ close(){$('#findl').hidden=true;$('#find').setAttribute('aria-expanded','false');FIND.i=-1;$('.find').classList.remove('open')},
+ pick(n){if(!n||!S.byName[n])return;const inp=$('#find');inp.value='';FIND.close();inp.blur();openCountry(n,true)}};
+{const inp=$('#find');
+ inp.addEventListener('focus',()=>{$('.find').classList.add('open');FIND.render()});
+ inp.addEventListener('input',()=>{FIND.i=inp.value.trim()?0:-1;FIND.render()});
+ inp.addEventListener('keydown',e=>{const k=e.key;if(k==='ArrowDown'||k==='ArrowUp'){e.preventDefault();e.stopPropagation();const n=FIND.hits.length;if(!n)return;FIND.i=(FIND.i+(k==='ArrowDown'?1:-1)+n)%n;FIND.render()}
+  else if(k==='Enter'){e.preventDefault();{const h=FIND.hits[Math.max(0,FIND.i)];h&&FIND.pick(h.n)}}
+  else if(k==='Escape'){e.stopPropagation();if(inp.value){inp.value='';FIND.render()}else{FIND.close();inp.blur()}}});
+ inp.addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement!==inp)FIND.close()},150));
+ $('#findl').addEventListener('pointerdown',e=>{const li=e.target.closest('[data-find]');if(!li)return;e.preventDefault();FIND.pick(li.dataset.find)})}
 document.querySelectorAll('input[name=stackwheel]').forEach(r=>r.addEventListener('change',()=>{S.wheel=r.value;try{localStorage.setItem('atlas-stackwheel',S.wheel)}catch(e){}blip(820,.04)}));
 /* selected-story animation (MK.U.uS, atlas-selanim): 2 wide dot field (default), 1 dots in the brackets, 3 scanning dots; a uniform, no rebuild */
 document.querySelector(`input[name=selanim][value="${MK.U.uS.value}"]`).checked=true;
@@ -1575,7 +1607,7 @@ $('#globe').addEventListener('wheel',e=>{if(e.ctrlKey||!STK.list||mobile()||!stk
 addEventListener('keydown',e=>{if(!STK.list||mobile()||(e.key!=='ArrowDown'&&e.key!=='ArrowUp')||/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;
  e.preventDefault();stkStep(e.key==='ArrowDown'?1:-1)});
 $('#globe').addEventListener('click',e=>{if(!mkDown||Math.hypot(e.clientX-mkDown[0],e.clientY-mkDown[1])>6||screenLL(e.clientX,e.clientY))return;mkTap(e.clientX,e.clientY)});
-window.__atlas={S,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,sideOn,STK,openStory,openCountry,conf:{loaded:()=>!!CONF,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
+window.__atlas={S,FIND,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,sideOn,STK,openStory,openCountry,conf:{loaded:()=>!!CONF,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
 function stopEl(){if(!S.el)return;S.el=null;ARMS.suspend(false);hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;x.lineJoin='round';
