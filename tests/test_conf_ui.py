@@ -291,20 +291,41 @@ def test_alleged_marked(page):
     assert '(alleged)' in card(page)
 
 
-def test_unknown_control_is_neutral(browser):
-    """Without a sourced control map, a state party's country is not painted in its side colour (Uriel, Dec 2026)."""
+def test_party_state_keeps_side_colour_without_control(browser):
+    """Fighting states always show their side colour, even with no sourced control map (Uriel, 11 Dec 2026)."""
     import copy
     fx = copy.deepcopy(FIX)
     ru = next(c for c in fx['conflicts'] if c['id'] == 'russia-ukraine')
     ru['control'] = {'method': 'none', 'asOf': None, 'rest': None, 'restSrc': None, 'srcName': None, 'src': None, 'licence': None, 'shares': []}
+    ru['countries'] = ['Ukraine', 'Russia', 'Belarus']  # Belarus: listed, not fighting
     ctl = {k: v for k, v in CTL.items() if k != 'russia-ukraine'}
     pg = boot(browser, conf=fx, ctl=ctl)
     mode(pg, 'conf')
     select(pg, 'russia-ukraine')
-    for lng, lat in ((31.0, 49.0), (40.0, 55.0)):  # Ukraine, Russia
-        p = px(pg, lng, lat)
-        assert not blueish(p) and not redish(p) and p[3] > 10, p
+    assert blueish(px(pg, 31.0, 49.0))   # Ukraine
+    assert redish(px(pg, 40.0, 55.0))    # Russia
+    p = px(pg, 28.0, 53.5)               # Belarus: grey
+    assert abs(p[0] - p[2]) < 20 and p[3] > 10, p
     pg.context.close()
+
+
+def test_unknown_roles_get_a_fixed_colour_pair(page):
+    mode(page, 'conf')
+    cols = page.evaluate("""()=>{const c=__atlas.conf.data().byId['nigeria-is'];
+      return [__atlas.conf.sideCol(c,c.sides[0]),__atlas.conf.sideCol(c,c.sides[1]),__atlas.conf.sideCol(c,c.sides[0])]}""")
+    a, b, again = cols
+    assert a != b and a == again
+    # red and blue mean aggressor/defender in this mode: an unknown-role side never uses either
+    used = page.evaluate("""()=>{const o=new Set();for(let i=0;i<60;i++){const c={id:'c'+i,sides:[{role:'grey1'},{role:'grey2'}]};
+      o.add(__atlas.conf.sideCol(c,c.sides[0]));o.add(__atlas.conf.sideCol(c,c.sides[1]))}return [...o]}""")
+    assert not {x.lower() for x in used} & {'#ff4d4d', '#3d8bff'}, used
+    assert all(x.lower() not in ('#c8ced6', '#7d8792') for x in (a, b))  # not grey
+    select(page, 'nigeria-is')
+    tops = page.evaluate('[...document.querySelectorAll("#card .cside")].map(e=>getComputedStyle(e).borderTopColor)')
+    hexrgb = lambda h: 'rgb(%d, %d, %d)' % tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
+    assert tops == [hexrgb(a), hexrgb(b)]
+    p = px(page, 8.0, 10.0)  # Nigeria: the fixture's parties are not states, so it is listed but not fighting -> grey
+    assert abs(p[0] - p[2]) < 20 and p[3] > 10, p
 
 
 def test_dossier_counts_as_open_side_and_escape_closes(page):

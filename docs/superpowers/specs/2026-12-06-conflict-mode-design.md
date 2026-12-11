@@ -239,7 +239,8 @@ Also considered for the globe: hotspot markers (B) and always-on control areas (
 |---|---|
 | Scope: wars, minor armed conflicts and frozen conflicts/occupations | Uriel |
 | Province control for the wars from a Sonnet pass (CONTROL.md, control_out/) | Uriel (Phase A checkpoint) |
-| Unknown control: neutral fill + outline, side colours only where control is sourced | Uriel (Phase A checkpoint) |
+| ~~Unknown control: neutral fill + outline, side colours only where control is sourced~~ replaced 11 Dec 2026: fighting states always show their side colour; grey only for listed countries that aren't fighting | Uriel |
+| Sides with no sourced aggressor/defender: a fixed colour pair per conflict (picked from its id), never red or blue | Uriel (11 Dec 2026; red/blue excluded from the pairs: my call, they mean aggressor/defender) |
 | UN-seat rule kept as is (Sudan, Kashmir blue/red) | Uriel (Phase A checkpoint) |
 | Frozen basis broadened to the latest UN GA/SC resolution on the situation | Uriel (Phase A checkpoint) |
 | Territory: detailed polygons where sourced and licensed, province-level elsewhere | Uriel |
@@ -247,7 +248,7 @@ Also considered for the globe: hotspot markers (B) and always-on control areas (
 | Parties: fighters + direct backers (arcs); other support listed | Uriel |
 | History: snapshot + monthly archive, timeline later | Uriel |
 | Globe: tier fill (A); card: one scrolling dossier (A) | Uriel |
-| Blue defenders / red aggressors by a sourced rule, greys when unclear | Uriel |
+| Blue defenders / red aggressors by a sourced rule; a colour pair when unclear (was greys) | Uriel |
 | Own pipeline + task; news tagged by the news task | Uriel |
 | UCDP thresholds; RULAC/UN missions for frozen; state-based only | my call |
 | ACLED excluded pending licence check | my call |
