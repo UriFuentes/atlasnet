@@ -1463,7 +1463,7 @@ function confCardHTML(c){const now=new Date(),ct=c.control||{},col=c.tier==='fro
  h+=`<div class="lbl">SIDES</div>`;
  if(c.sides&&c.sides.length){h+=`<div class="csides">`+c.sides.map(s=>`<div class="cside" style="--c:${confSideCol(c,s)};border-top-color:${confSideCol(c,s)}"><b>${(s.parties||[]).map(p=>esc(p.name)).join('<br>')||'No information'}</b>${(c.backers||[]).filter(b=>b.side===s.id).map(b=>`<small>+ ${esc(b.n)} (${esc(b.kind)})</small>`).join('')}</div>`).join('')+`</div>`;
   const bs=c.sides.filter(s=>(s.role==='red'||s.role==='blue')&&s.basis);
-  h+=bs.length?bs.map(s=>`<div class="dim">Colours · ${esc(confSideName(c,s.id))}: ${esc(s.basis)}${confLnk(s.basisSrc)}</div>`).join(''):`<div class="dim">Colours only tell the sides apart: no UN finding or undisputed UN seat settles a defender and an aggressor here. Grey countries are listed in the conflict but not fighting.</div>`}
+  h+=bs.length?bs.map(s=>`<div class="dim">Colours · ${esc(confSideName(c,s.id))}: ${esc(s.basis)}${confLnk(s.basisSrc)}</div>`).join(''):''}
  else h+=NOINFO;
  h+=`<div class="lbl">CONTROL${ct.asOf&&ct.method!=='none'?' · AS OF '+esc(confDate(ct.asOf).toUpperCase()):''}</div>`;
  if(ct.method==='none'||!ct.method||S.conf.areas===null)h+=NOINFO;
