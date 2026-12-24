@@ -45,7 +45,7 @@ def test_dependence_shares():
 
 
 def test_shipped_files_agree():
-    t, tr, l = load('trade.json'), load('trade-traffic.json'), load('trade-lanes.json')
+    t, tr, l = load('chokepoints.json'), load('trade-traffic.json'), load('trade-lanes.json')
     ids = [p['id'] for p in t['points']]
     assert len(ids) == len(set(ids)) == 24 and set(ids) == set(l['ids']) == set(tr['points'])
     names = {f['properties']['n'] for f in load('countries.json')['features']}

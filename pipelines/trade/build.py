@@ -1,4 +1,4 @@
-"""Chokepoint facts -> site/data/trade.json (Trade routes mode; the traffic figures are in traffic.py, the lanes in lanes.mjs).
+"""Chokepoint facts -> site/data/chokepoints.json (Trade routes mode; the traffic figures are in traffic.py, the lanes in lanes.mjs).
 
   python3 pipelines/trade/build.py        (from the repo root; sources are cached in raw/trade/, delete to fetch again)
 
@@ -85,7 +85,7 @@ def main():
                      {'name': 'Oil and gas: US EIA, March 2026', 'url': EIA},
                      {'name': 'Lanes: Eurostat searoute (EUPL-1.2)', 'url': 'https://github.com/eurostat/searoute'}],
          'points': pts}
-    out = os.path.join(ROOT, 'site/data/trade.json')
+    out = os.path.join(ROOT, 'site/data/chokepoints.json')
     with open(out, 'w', encoding='utf-8') as f:
         json.dump(d, f, ensure_ascii=False, separators=(',', ':'))
     for p in pts:

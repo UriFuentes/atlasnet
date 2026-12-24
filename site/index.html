@@ -1679,7 +1679,7 @@ $('#card').addEventListener('click',e=>{const g=e.target.closest('[data-conf-go]
  if(g.dataset.confStory){const [d,id]=g.dataset.confStory.split('|');confOpenStory(d,id);return}confFocus(g.dataset.confGo||g.dataset.conf)});
 
 /* ---------- TRADE ROUTES ---------- */
-/* Mode id "trade". Three files, loaded on demand: data/trade.json (24 chokepoints: share of sea trade, oil and LNG flows, main cargo and
+/* Mode id "trade". Three files, loaded on demand: data/chokepoints.json (24 chokepoints: share of sea trade, oil and LNG flows, main cargo and
    each country's dependence, with sources), data/trade-traffic.json (IMF PortWatch ships per day: last 7 days, 2023 average, 53 weeks;
    refreshed on its own) and data/trade-lanes.json (shortest sea routes between major ports, each piece with the chokepoints of the routes
    using it; not traffic counts). A selected chokepoint lights its lanes, with pulses running outwards from it, and shades countries by
