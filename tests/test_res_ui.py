@@ -14,7 +14,7 @@ for c in D['commodities']:
     c.pop('t', None)
 COBALT = next(c for c in D['commodities'] if c['id'] == 'cobalt')
 COBALT['t'] = {'China': [4000, 80, 2025, [['DR Congo', 90], ['Indonesia', 6]]], 'Finland': [600, 12, 2025, [['DR Congo', 40], ['Russia', 30]]],
-               'Japan': [400, 8, 2024, [['Philippines', 55], ['Finland', 20], ['DR Congo', 3]]]}
+               'Japan': [400, 8, 2024, [['Philippines', 55], ['Finland', 20], ['DR Congo', 3]]], 'Germany': [90, 1.8, 2024, [], 100]}
 
 
 def new_page(b, vp, **k):
@@ -91,12 +91,14 @@ def test_selecting_a_producer_shows_its_buyers(page):
 
 def test_selecting_an_importer_shows_its_suppliers(page):
     reset(page, v='imp')
-    assert set(page.evaluate('__atlas.res.map()')) == {'China', 'Finland', 'Japan'}
+    assert set(page.evaluate('__atlas.res.map()')) == {'China', 'Finland', 'Japan', 'Germany'}
+    page.evaluate("__atlas.openCountry('Germany',false)")  # keeps its suppliers confidential
+    assert 'Germany doesn’t state' in page.inner_text('#legend') and 'origin not stated 100%' in page.inner_text('#card')
     page.evaluate("__atlas.openCountry('Japan',false)")
     assert set(page.evaluate('__atlas.res.map()')) == {'Japan', 'Philippines', 'Finland', 'DR Congo'}
     assert [x['to'] for x in page.evaluate('__atlas.res.arcs()')] == ['Philippines', 'Finland', 'DR Congo']
     page.evaluate('__atlas.closeSide()')
-    assert set(page.evaluate('__atlas.res.map()')) == {'China', 'Finland', 'Japan'}
+    assert set(page.evaluate('__atlas.res.map()')) == {'China', 'Finland', 'Japan', 'Germany'}
     assert page.evaluate('__atlas.ARC.list.length') == 0
 
 
@@ -203,5 +205,22 @@ def test_phone(browser):
     shot(pg, 'phone')
     pg.evaluate("__atlas.openCountry('DR Congo',true)")
     shot(pg, 'phone-country')
+    assert pg.errors == []
+    pg.context.close()
+
+
+def test_shipped_data(browser):  # the real file: every country's tab and every overview, both views
+    d = json.loads((ROOT / 'site/data/resources.json').read_text(encoding='utf-8'))
+    pg = new_page(browser, {'width': 1440, 'height': 900})
+    pg.evaluate('d=>__atlas.res._setData(d)', d)
+    bad = pg.evaluate("""()=>{const out=[],R=__atlas.res,X=/undefined|NaN|>null/;for(const c of R.data().commodities)for(const v of ['prod','imp']){R.set(c.id,v);R.open();
+      if(X.test(document.querySelector('#card').innerHTML+document.querySelector('#list').innerHTML+document.querySelector('#legend').innerHTML))out.push(c.id+v)}
+      for(const n in __atlas.S.byName)if(X.test(resCountryHTML(n)))out.push(n);return out}""")
+    assert bad == []
+    for i, v, n, name in (('cobalt', 'prod', 'DR Congo', 'real-cobalt'), ('gas', 'imp', 'Japan', 'real-gas-japan'), ('gas', 'imp', 'Germany', 'real-gas-germany'), ('oil', 'prod', 'Russia', 'real-oil-russia')):
+        pg.evaluate('([i,v,n])=>{__atlas.closeSide();__atlas.res.set(i,v);__atlas.openCountry(n,true)}', [i, v, n])
+        shot(pg, name)
+    pg.evaluate("()=>{__atlas.closeSide();__atlas.res.set('oil','imp')}")
+    shot(pg, 'real-importers')
     assert pg.errors == []
     pg.context.close()

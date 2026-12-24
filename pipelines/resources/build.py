@@ -14,6 +14,12 @@ Y0 = 2000
 AGG = {'World'}
 
 
+def share(a, b, nd=2):
+    """a as % of b; a share too small for nd decimals keeps two digits, so a small producer never reads as zero."""
+    x = 100 * a / b
+    return round(x, nd) or float(f'{x:.2g}')
+
+
 def sig(v, n=4):
     if v is None or v == 0:
         return v
@@ -48,7 +54,7 @@ def shares(C, W, y):
         for k in (y, y - 1):
             if k in s:
                 if s[k] > 0:
-                    out[n] = [sig(s[k]), round(100 * s[k] / W[k], 2) if W.get(k) else None, k]
+                    out[n] = [sig(s[k]), share(s[k], W[k]) if W.get(k) else None, k]
                 break
     return dict(sorted(out.items(), key=lambda t: -(t[1][1] or 0)))
 
@@ -61,7 +67,7 @@ def fuel_use(P, U):
     for n, s in U.items():
         y = next((k for k in (last, last - 1) if k in s and k in P.get(n, {})), None)
         if y and s[y] > 0:
-            out[n] = [sig(s[y]), y, round(100 * P[n][y] / s[y], 1)]
+            out[n] = [sig(s[y]), y, share(P[n][y], s[y], 1)]
     return dict(sorted(out.items(), key=lambda t: -t[1][0]))
 
 
@@ -100,11 +106,11 @@ def commodity(c, raw, names, dropped):
 
 
 def add_trade(d, T, names):
-    """imports: {importer: [US$ million, share % of all reported imports, year, [[supplier, share %], ...]]}"""
+    """imports: {importer: [US$ million, share % of all reported imports, year, [[supplier, share %], ...], share % without a stated origin (only when 1% or more)]}"""
     if not T:
         return
     tot = sum(r['usd'] for r in T.values())
-    d['t'] = {names[i]: [sig(r['usd'] / 1e6), round(100 * r['usd'] / tot, 2), r['y'], [[names.get(s, s), v] for s, v in r['s']]]
+    d['t'] = {names[i]: [sig(r['usd'] / 1e6), share(r['usd'], tot), r['y'], [[names.get(s, s), v] for s, v in r['s']], *([r['u']] if r.get('u') else [])]
               for i, r in sorted(T.items(), key=lambda t: -t[1]['usd']) if i in names}
 
 

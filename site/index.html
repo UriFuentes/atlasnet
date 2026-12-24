@@ -1374,7 +1374,7 @@ $('#globe').addEventListener('pointermove',e=>{if(S.mode!=='wp'||S.el||e.pointer
 
 /* ---------- RESOURCES ---------- */
 /* data/resources.json (pipelines/resources): per commodity the producers p {name: [value, % of world, year]}, reserves r, refined output f,
-   fuels' own output as % of use (use), history h from y0, and imports t {name: [US$ million, % of all reported imports, year, [[supplier, %]...]]}.
+   fuels' own output as % of use (use), history h from y0, and imports t {name: [US$ million, % of all reported imports, year, [[supplier, %]...], % without a stated origin]}.
    With a country selected the map shows its trade links instead: a producer's buyers (cyan, by how much of their imports it supplies)
    or an importer's suppliers (amber, by their share), with arcs along the flow. */
 let RES=null,resLoading=null;
@@ -1385,7 +1385,7 @@ const RES_BIN=[1,5,10,25,50,1e9],RES_BINL=['Under 1%','1–5%','5–10%','10–2
 const resBin=v=>RES_BIN.findIndex(b=>v<b),resC=id=>RES&&RES.byId&&(RES.byId[id||S.res.id]);
 const resPct=v=>v==null?'—':v>0&&v<.1?'<0.1%':nf(v,v<10?1:0)+'%';
 const resUsd=m=>m<1?'<$1M':fBn(m/1000);
-const resVal=(c,v)=>v==null?'—':c.unit==='TWh'?nf(v,v<10?1:0)+' TWh':v>=1e6?nf(v/1e6,v<1e8?1:0)+' Mt':v>=1e4?nf(v/1e3,0)+' kt':nf(v,v<10?1:0)+' t';
+const resVal=(c,v)=>v==null?'—':v>0&&v<.1?'<0.1 '+c.unit:c.unit==='TWh'?nf(v,v<10?1:0)+' TWh':v>=1e6?nf(v/1e6,v<1e8?1:0)+' Mt':v>=1e4?nf(v/1e3,0)+' kt':nf(v,v<10?1:0)+' t';
 const resRsv=(c,v)=>c.g!=='fuel'?resVal(c,v):v>=1e12?nf(v/1e12,1)+' tn m³':nf(v/1e9,1)+' bn m³';
 const resRank=(o,n)=>Object.keys(o).indexOf(n)+1;/* rows are stored largest first */
 function loadRes(){if(RES)return Promise.resolve();if(resLoading)return resLoading;
@@ -1394,6 +1394,8 @@ function loadRes(){if(RES)return Promise.resolve();if(resLoading)return resLoadi
 function resUse(d){RES=d;d.byId=Object.fromEntries(d.commodities.map(c=>[c.id,c]));if(!d.byId[S.res.id])S.res.id=d.commodities.length?d.commodities[0].id:'oil';RESM.key=null;
  $('#resc').innerHTML=Object.entries(d.groups).map(([g,l])=>`<optgroup label="${esc(l)}">${d.commodities.filter(c=>c.g===g).map(c=>`<option value="${esc(c.id)}">${esc(c.n)}</option>`).join('')}</optgroup>`).join('');$('#resc').value=S.res.id}
 /* the selected country's links for the commodity on the map: {kind, n, m: Map(country -> %), v: Map(country -> US$ million)}, or null */
+/* an importer that keeps its suppliers confidential (Germany's gas) */
+const resHid=(c,n)=>!!(c&&c.t&&c.t[n]&&c.t[n][4]>=50);
 function resLinks(n,c=resC(),view=S.res.view){if(!n||!c||!c.t)return null;const m=new Map(),v=new Map();
  if(view==='imp'){const r=c.t[n];if(!r)return null;for(const [s,p] of r[3]){m.set(s,p);v.set(s,r[0]*p/100)}}
  else for(const [k,r] of Object.entries(c.t)){const s=r[3].find(q=>q[0]===n);if(s){m.set(k,s[1]);v.set(k,r[0]*s[1]/100)}}
@@ -1443,10 +1445,10 @@ function resLegend(){if(!RES)return '';const c=resC();if(!c)return `<div class="
  const cap=L?(imp?`${L.n}’s suppliers: share of its imports`:`${L.n}’s buyers: share of their imports it supplies`):imp?'Share of all reported imports, by value':`Share of world output, ${c.y}`;
  return `<div class="elg resl"><b>${esc(c.n)}</b><div class="seg" role="group" aria-label="Show"><button data-resv="prod" aria-pressed="${!imp}">Producers</button><button data-resv="imp" aria-pressed="${imp}">Importers</button></div>
   ${none?NOINFO:`<div class="rescap">${esc(cap)}</div><div class="resk">${RES_BINL.map((l,i)=>`<span style="--c:${R[i]}"><i></i>${l}</span>`).join('')}</div>`}
-  <div class="wpn">${esc(imp||L?c.hsn:c.stage)}.${!L&&c.t&&!none?' Select a country to see its '+(imp?'suppliers':'buyers')+'.':''}</div></div>`}
+  <div class="wpn">${esc(imp||L?c.hsn:c.stage)}.${L||!c.t||none?'':imp&&resHid(c,S.country)?` <b>${esc(S.country)} doesn’t state the origin of most of these imports.</b>`:' Select a country to see its '+(imp?'suppliers':'buyers')+'.'}</div></div>`}
 function resList(){if(!RES){loadRes();return '<div class="empty">Loading resources data…</div>'}const c=resC();if(!c)return NOINFO;const imp=S.res.view==='imp',src=imp?c.t:c.p,R=imp?RES_CYA:RES_AMB;
  return `<button class="item resov" data-resdash><span class="bar"></span><span class="ert">${esc(c.n)} overview<small>Output over time, reserves, buyers</small></span><b>›</b></button>`+(!src?NOINFO+`<div class="empty">${esc(c.hsn)}.</div>`:
-  Object.entries(src).map(([n,v],i)=>`<button class="item er" data-country="${esc(n)}" style="--c:${R[resBin(v[1]||0)]}"><span class="bar"></span><span class="ern">${i+1}</span><span class="ert">${esc(n)}${imp&&v[3].length?`<small>${resPct(v[3][0][1])} from ${esc(v[3][0][0])}</small>`:!imp&&v[2]!==c.y?`<small>${v[2]} figure</small>`:''}</span><b>${resPct(v[1])}</b></button>`).join(''))}
+  Object.entries(src).map(([n,v],i)=>`<button class="item er" data-country="${esc(n)}" style="--c:${R[resBin(v[1]||0)]}"><span class="bar"></span><span class="ern">${i+1}</span><span class="ert">${esc(n)}${imp&&v[3].length?`<small>${resPct(v[3][0][1])} from ${esc(v[3][0][0])}</small>`:imp?'<small>Origin not stated</small>':!imp&&v[2]!==c.y?`<small>${v[2]} figure</small>`:''}</span><b>${resPct(v[1])}</b></button>`).join(''))}
 $('#list').addEventListener('click',e=>{if(S.mode==='res'&&e.target.closest('[data-resdash]'))openRes()});
 /* desktop hover, as in Politics mode */
 const RESH={q:false,n:null};
@@ -1454,7 +1456,7 @@ function resTip(n){const c=resC(),p=c.p[n],t=c.t&&c.t[n],L=resMap().L,row=(k,v)=
  let h=`<b>${esc(n)}</b><small>${esc(c.n)}</small>`;
  if(L&&L.m.has(n)&&n!==L.n)h+=row(L.kind==='buyers'?`Imports from ${L.n}`:`Share of ${L.n}’s imports`,resPct(L.m.get(n)));
  if(S.res.view==='prod'||p)h+=p?row(`Output ${p[2]}`,resVal(c,p[0]))+row('Share of world',`${resPct(p[1])} · #${resRank(c.p,n)}`):`<small class="rn">${(c.wh||[]).includes(n)?'Has output, but USGS withholds the figure':'No output reported'}</small>`;
- if(t)h+=row(`Imports ${t[2]}`,resUsd(t[0]))+t[3].slice(0,3).map(s=>row('from '+s[0],resPct(s[1]))).join('');else if(S.res.view==='imp')h+='<small class="rn">Imports: no information</small>';
+ if(t)h+=row(`Imports ${t[2]}`,resUsd(t[0]))+t[3].slice(0,3).map(s=>row('from '+s[0],resPct(s[1]))).join('')+(t[4]?row('origin not stated',resPct(t[4])):'');else if(S.res.view==='imp')h+='<small class="rn">Imports: no information</small>';
  return h}
 function resPick(){RESH.q=false;if(S.mode!=='res'||S.el||mobile()||!resC())return;const ll=screenLL(PTR[0],PTR[1]),f=ll&&countryAt(ll.lat,ll.lng),n=f?f.properties.n:null;
  if(n!==RESH.n){RESH.n=n;if(n)tip.innerHTML=resTip(n)}if(n){tip.hidden=false;showTipPos(PTR[0],PTR[1])}else hideTip()}
@@ -1481,7 +1483,7 @@ function resDashHTML(){const c=resC(),P=Object.entries(c.p),top=P.slice(0,3).red
  h+=`<div class="lbl">PRODUCERS · ${c.y}</div>`+resBars(P.slice(0,10).map(([n,v])=>[n,v[1],resVal(c,v[0]),v[2]!==c.y?v[2]+' figure':'']),'#ffb93f')+(c.other?`<div class="soon">${resPct(c.other)} comes from countries the source doesn’t name.</div>`:'')+(old?`<div class="soon">${old} smaller producer${old>1?'s have':' has'} no ${c.y} figure yet; ${old>1?'their':'its'} ${c.y-1} output is compared with that year’s world total.</div>`:'');
  if(c.wh)h+=`<div class="soon">USGS withholds ${esc(c.wh.join(', '))} output to protect company data; the world total leaves it out.</div>`;
  if(P.reduce((a,[,v])=>a+(v[1]||0),0)>100.5)h+='<div class="soon">The source rounds its figures, so shares can add up to slightly more than 100%.</div>';
- h+=`<div class="lbl">LARGEST IMPORTERS</div>`+(c.t?resBars(Object.entries(c.t).slice(0,10).map(([n,v])=>[n,v[1],resUsd(v[0]),v[3].length?`${v[2]} · ${resPct(v[3][0][1])} from ${v[3][0][0]}`:String(v[2])]),'#45d3e8')+`<div class="soon">Share of all reported imports by value. ${esc(c.hsn)}. Origins are as declared to customs, so goods shipped through a third country can appear under it.</div>`:NOINFO+`<div class="soon">${esc(c.hsn)}.</div>`);
+ h+=`<div class="lbl">LARGEST IMPORTERS</div>`+(c.t?resBars(Object.entries(c.t).slice(0,10).map(([n,v])=>[n,v[1],resUsd(v[0]),v[3].length?`${v[2]} · ${resPct(v[3][0][1])} from ${v[3][0][0]}`:`${v[2]} · origin not stated`]),'#45d3e8')+`<div class="soon">Share of all reported imports by value, each country’s latest year (${Math.min(...Object.values(c.t).map(v=>v[2]))}–${Math.max(...Object.values(c.t).map(v=>v[2]))}). ${esc(c.hsn)}. Origins are as declared to customs, so goods shipped through a third country can appear under it.</div>`:NOINFO+`<div class="soon">${esc(c.hsn)}.</div>`);
  if(c.use)h+=`<div class="lbl">LARGEST CONSUMERS</div><table class="ptab rest"><tr><th></th><th>Use</th><th>Own output</th></tr>${Object.entries(c.use).slice(0,10).map(([n,v])=>`<tr><td>${resName(n)}<small>${v[1]}</small></td><td>${esc(resVal(c,v[0]))}</td><td>${nf(v[2],0)}%</td></tr>`).join('')}</table><div class="soon">Own output as a share of the country’s use. Below 100% the rest comes from imports or stocks.</div>`;
  if(c.f)h+=`<div class="lbl">REFINED OUTPUT · ${c.fy}</div>`+resBars(Object.entries(c.f).slice(0,6).map(([n,v])=>[n,v[1],resVal(c,v[0]),v[2]!==c.fy?v[2]+' figure':'']),'#d99322')+(c.fsum?'<div class="soon">Shares of the listed countries’ total: the source gives no world total.</div>':'');
  if(c.r&&Object.keys(c.r).length)h+=`<div class="lbl">RESERVES · ${c.ry}</div>`+resBars(Object.entries(c.r).slice(0,6).map(([n,v])=>[n,v[1],resRsv(c,v[0]),'']),'#8b939c');
@@ -1495,7 +1497,7 @@ function resCountryHTML(n){if(!RES){loadRes();return '<div class="empty">Loading
  const more=(rows,k)=>`<table class="ptab rest">${rows.slice(0,k).join('')}</table>`+(rows.length>k?`<details class="resd"><summary>Show ${rows.length-k} more</summary><table class="ptab rest">${rows.slice(k).join('')}</table></details>`:'');
  let h=`<div class="lbl">PRODUCES · SHARE OF WORLD OUTPUT</div>`+(pr.length?more(pr.map(c=>{const p=c.p[n];return `<tr><td>${go(c,'prod')}<small>${esc(resVal(c,p[0]))} · ${p[2]}</small></td><td>${resSpark(c.h.c[n]||[],c)}</td><td>${resPct(p[1])}<small>#${resRank(c.p,n)}</small></td></tr>`}),8):`<div class="soon">No output of the ${RES.commodities.length} tracked commodities is reported.</div>`);
  if(wh.length)h+=`<div class="soon">Also produces ${wh.map(c=>esc(c.n.toLowerCase())).join(' and ')}, but USGS withholds the figures to protect company data.</div>`;
- h+=`<div class="lbl">IMPORTS · WHO SUPPLIES THEM</div>`+(im.length?more(im.map(c=>{const t=c.t[n];return `<tr><td>${go(c,'imp')}<small>${t[3].slice(0,3).map(s=>`${esc(s[0])} ${resPct(s[1])}`).join(' · ')||'Supplier not stated'}</small></td><td>${resUsd(t[0])}<small>${t[2]}</small></td></tr>`}),10):NOINFO);
+ h+=`<div class="lbl">IMPORTS · WHO SUPPLIES THEM</div>`+(im.length?more(im.map(c=>{const t=c.t[n];return `<tr><td>${go(c,'imp')}<small>${[...t[3].slice(0,3).map(s=>`${esc(s[0])} ${resPct(s[1])}`),...(t[4]>=10||!t[3].length?[`origin not stated${t[4]?' '+resPct(t[4]):''}`]:[])].join(' · ')}</small></td><td>${resUsd(t[0])}<small>${t[2]}</small></td></tr>`}),10):NOINFO);
  if(us.length)h+=`<div class="lbl">OWN OUTPUT AS A SHARE OF USE</div><div class="tiles">${us.map(c=>tile(c.n,nf(c.use[n][2],0)+'%',`${resVal(c,c.use[n][0])} used · ${c.use[n][1]}`)).join('')}</div>`;
  return h+`<div class="lbl">SOURCES</div><div class="soon">Energy Institute, US EIA, USGS and British Geological Survey, via <a href="https://ourworldindata.org/metals-minerals" target="_blank" rel="noopener">Our World in Data</a>${im.length?' · imports by value: <a href="https://comtradeplus.un.org" target="_blank" rel="noopener">UN Comtrade</a>, as this country reports them':''}. Commodity names show them on the map.</div>`}
 $('#card').addEventListener('click',e=>{const b=e.target.closest('[data-resgo]');if(!b)return;if(S.mode!=='res')setMode('res');loadRes().then(()=>resSet(b.dataset.resgo,b.dataset.resgov))});
