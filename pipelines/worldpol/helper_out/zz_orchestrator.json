@@ -1,0 +1,81 @@
+{
+ "Chile": {
+  "why": "Independent since 2026 (leader article); see fixes.json"
+ },
+ "Afghanistan": {
+  "pos": "far-right",
+  "posText": "Far-right",
+  "posSrc": "https://en.wikipedia.org/wiki/Taliban",
+  "party": "Taliban"
+ },
+ "North Korea": {
+  "why": "Only an unreferenced Wikidata statement gives a position; not used"
+ },
+ "Cuba": {
+  "why": "Only an unreferenced Wikidata statement gives a position; not used"
+ },
+ "Vietnam": {
+  "why": "Only an unreferenced Wikidata statement gives a position; not used"
+ },
+ "Laos": {
+  "why": "Only an unreferenced Wikidata statement gives a position; not used"
+ },
+ "Zimbabwe": {
+  "why": "Only an unreferenced Wikidata statement gives a position; not used"
+ },
+ "Papua New Guinea": {
+  "why": "Only an unreferenced Wikidata statement gives a position; not used"
+ },
+ "Saint Lucia": {
+  "why": "Only an unreferenced Wikidata statement gives a position; not used"
+ },
+ "Suriname": {
+  "why": "Only an unreferenced Wikidata statement gives a position; not used"
+ },
+ "Åland": {
+  "why": "Only an unreferenced Wikidata statement gives a position; not used"
+ },
+ "Falkland Islands": {
+  "pos": "none",
+  "posText": "No political parties",
+  "posSrc": "https://en.wikipedia.org/wiki/Politics_of_the_Falkland_Islands"
+ },
+ "Pitcairn Is.": {
+  "pos": "none",
+  "posText": "No political parties",
+  "posSrc": "https://en.wikipedia.org/wiki/Politics_of_the_Pitcairn_Islands"
+ },
+ "Saint Helena": {
+  "pos": "none",
+  "posText": "Non-partisan",
+  "posSrc": "https://en.wikipedia.org/wiki/Politics_of_Saint_Helena"
+ },
+ "Micronesia": {
+  "pos": "none",
+  "posText": "Independent",
+  "posSrc": "https://en.wikipedia.org/wiki/Politics_of_the_Federated_States_of_Micronesia"
+ },
+ "Hong Kong": {
+  "pos": "none",
+  "posText": "Nonpartisan",
+  "posSrc": "https://en.wikipedia.org/wiki/Chief_Executive_of_Hong_Kong"
+ },
+ "Macao": {
+  "pos": "none",
+  "posText": "Nonpartisan",
+  "posSrc": "https://en.wikipedia.org/wiki/Chief_Executive_of_Macau"
+ },
+ "Moldova": {
+  "pos": "none",
+  "posText": "Independent",
+  "posSrc": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+ },
+ "Kyrgyzstan": {
+  "why": "Mekenchil's position is tagged 'citation needed' on Wikipedia"
+ },
+ "Côte d'Ivoire": {
+  "pos": "centre-right",
+  "posText": "Centre-right to right-wing",
+  "posSrc": "https://en.wikipedia.org/wiki/Rally_of_Houphou%C3%ABtists_for_Democracy_and_Peace"
+ }
+}

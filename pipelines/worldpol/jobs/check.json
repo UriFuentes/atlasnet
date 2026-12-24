@@ -1,0 +1,272 @@
+{
+ "Indonesia": {
+  "name": "Prabowo Subianto",
+  "since": "2024-10-20",
+  "party": "Gerindra Party",
+  "pos": "far-right",
+  "posText": "Far-right",
+  "note": null,
+  "office": "President"
+ },
+ "Russia": {
+  "name": "Vladimir Putin",
+  "since": "1999-08-09",
+  "party": "United Russia",
+  "pos": "big-tent",
+  "posText": "Centre to right-wing",
+  "note": "Prime minister 1999, president 2000-2008, prime minister 2008-2012, president since 2012",
+  "office": "President"
+ },
+ "Uzbekistan": {
+  "name": "Shavkat Mirziyoyev",
+  "since": "2003-12-12",
+  "party": "New Uzbekistan Party",
+  "pos": "centre",
+  "posText": "Centre to centre-right",
+  "note": "In the current post since 2016; head of state or government without a break since 2003",
+  "office": "President"
+ },
+ "Cameroon": {
+  "name": "Paul Biya",
+  "since": "1975-06-30",
+  "party": "Cameroon People's Democratic Movement",
+  "pos": "big-tent",
+  "posText": "Big tent",
+  "note": "In the current post since 1982; head of state or government without a break since 1975",
+  "office": "President"
+ },
+ "Laos": {
+  "name": "Thongloun Sisoulith",
+  "since": "2016-04-20",
+  "party": "Lao People's Revolutionary Party",
+  "pos": null,
+  "posText": null,
+  "note": "In the current post since 2021; head of state or government without a break since 2016",
+  "office": "President"
+ },
+ "Syria": {
+  "name": "Ahmed al-Sharaa",
+  "since": "2024-12-08",
+  "party": "Independent",
+  "pos": "none",
+  "posText": null,
+  "note": "De facto leader from December 2024, president since January 2025",
+  "office": "President"
+ },
+ "Sudan": {
+  "name": "Abdel Fattah al-Burhan",
+  "since": "2019-04-12",
+  "party": "Independent",
+  "pos": "none",
+  "posText": null,
+  "note": "Led the military council, then the Sovereignty Council",
+  "office": "Chairman of the Transitional Sovereignty Council"
+ },
+ "Greece": {
+  "name": "Kyriakos Mitsotakis",
+  "since": "2019-07-08",
+  "party": "New Democracy",
+  "pos": "centre-right",
+  "posText": "Centre-right to right-wing",
+  "note": "A caretaker cabinet served for a month between the 2023 elections",
+  "office": "Prime Minister"
+ },
+ "Tajikistan": {
+  "name": "Emomali Rahmon",
+  "since": "1992-11-20",
+  "party": "People's Democratic Party of Tajikistan",
+  "pos": "centre-right",
+  "posText": "Centre-right",
+  "note": "Head of state as chairman of the Supreme Soviet from 1992, president since 1994",
+  "office": "President"
+ },
+ "Côte d'Ivoire": {
+  "name": "Alassane Ouattara",
+  "since": "2010-12-04",
+  "party": "Democratic Party of Ivory Coast – African Democratic Rally",
+  "pos": "centre-right",
+  "posText": "Centre-right",
+  "note": null,
+  "office": "President"
+ },
+ "Canada": {
+  "name": "Mark Carney",
+  "since": "2025-03-14",
+  "party": "Liberal Party of Canada",
+  "pos": "centre",
+  "posText": "Centre to centre-left",
+  "note": null,
+  "office": "Prime Minister"
+ },
+ "Antigua and Barbuda": {
+  "name": "Gaston Browne",
+  "since": "2014-06-13",
+  "party": "Antigua and Barbuda Labour Party",
+  "pos": "centre-right",
+  "posText": "Centre-right",
+  "note": null,
+  "office": "Prime Minister"
+ },
+ "Marshall Islands": {
+  "name": "Hilda Heine",
+  "since": "2024-01",
+  "party": "Independent",
+  "pos": "none",
+  "posText": null,
+  "note": null,
+  "office": "President"
+ },
+ "St. Vincent and the Grenadines": {
+  "name": "Godwin Friday",
+  "since": "2025-11-28",
+  "party": "New Democratic Party",
+  "pos": "centre-right",
+  "posText": "Centre-right",
+  "note": null,
+  "office": "Prime Minister"
+ },
+ "Ecuador": {
+  "name": "Daniel Noboa",
+  "since": "2023-11-23",
+  "party": "National Democratic Action",
+  "pos": "right",
+  "posText": "Right-wing",
+  "note": null,
+  "office": "President"
+ },
+ "Fiji": {
+  "name": "Sitiveni Rabuka",
+  "since": "2022-12-24",
+  "party": "People's Alliance",
+  "pos": "centre-right",
+  "posText": "Centre-right",
+  "note": null,
+  "office": "Prime Minister"
+ },
+ "Denmark": {
+  "name": "Mette Frederiksen",
+  "since": "2019-06-27",
+  "party": "Social Democrats",
+  "pos": "centre-left",
+  "posText": "Centre-left",
+  "note": null,
+  "office": "Prime Minister"
+ },
+ "Equatorial Guinea": {
+  "name": "Teodoro Obiang Nguema Mbasogo",
+  "since": "1979-08-03",
+  "party": "Democratic Party of Equatorial Guinea",
+  "pos": "right",
+  "posText": "Right-wing to far-right",
+  "note": "Head of state since the 1979 coup",
+  "office": "President"
+ },
+ "Djibouti": {
+  "name": "Ismaïl Omar Guelleh",
+  "since": "1999-05-08",
+  "party": "People's Rally for Progress",
+  "pos": "centre-left",
+  "posText": "Centre-left to left-wing",
+  "note": null,
+  "office": "President"
+ },
+ "Venezuela": {
+  "name": "Delcy Rodríguez",
+  "since": "2026-01-05",
+  "party": "United Socialist Party of Venezuela",
+  "pos": "left",
+  "posText": "Left-wing to far-left",
+  "note": null,
+  "office": "Acting President"
+ },
+ "Bosnia and Herzegovina": {
+  "name": "Borjana Krišto",
+  "since": "2023-01-25",
+  "party": "Croatian Democratic Union of Bosnia and Herzegovina",
+  "pos": "centre-right",
+  "posText": "Centre-right to right-wing",
+  "note": null,
+  "office": "Chairwoman of the Council of Ministers"
+ },
+ "Curaçao": {
+  "name": "Gilmar Pisas",
+  "since": "2021-06-14",
+  "party": "Movement for the Future of Curaçao",
+  "pos": "centre",
+  "posText": "Centre to centre-right",
+  "note": null,
+  "office": "Prime Minister"
+ },
+ "Iceland": {
+  "name": "Kristrún Frostadóttir",
+  "since": "2024-12-21",
+  "party": "Social Democratic Alliance",
+  "pos": "centre-left",
+  "posText": "Centre-left",
+  "note": null,
+  "office": "Prime Minister"
+ },
+ "Andorra": {
+  "name": "Xavier Espot Zamora",
+  "since": "2019-05-16",
+  "party": "Democrats for Andorra",
+  "pos": "centre-right",
+  "posText": "Centre-right",
+  "note": null,
+  "office": "Prime Minister"
+ },
+ "New Zealand": {
+  "name": "Christopher Luxon",
+  "since": "2023-11-27",
+  "party": "New Zealand National Party",
+  "pos": "centre-right",
+  "posText": "Centre-right",
+  "note": null,
+  "office": "Prime Minister"
+ },
+ "Oman": {
+  "name": "Haitham bin Tariq",
+  "since": "2020-01-11",
+  "party": null,
+  "pos": "none",
+  "posText": "Monarch, no party",
+  "note": null,
+  "office": "Sultan"
+ },
+ "Turks and Caicos Islands": {
+  "name": "Washington Misick",
+  "since": "2021-02-20",
+  "party": "Progressive National Party",
+  "pos": "centre-left",
+  "posText": "Centre-left",
+  "note": null,
+  "office": "Premier"
+ },
+ "Cabo Verde": {
+  "name": "Francisco Carvalho",
+  "since": "2026-06-19",
+  "party": "African Party for the Independence of Cape Verde",
+  "pos": "centre-left",
+  "posText": "Centre-left to left-wing",
+  "note": null,
+  "office": "Prime Minister"
+ },
+ "Armenia": {
+  "name": "Nikol Pashinyan",
+  "since": "2018-05-08",
+  "party": "Civil Contract",
+  "pos": "centre",
+  "posText": "Centre",
+  "note": null,
+  "office": "Prime Minister"
+ },
+ "Saudi Arabia": {
+  "name": "Salman",
+  "since": "2015-01-23",
+  "party": null,
+  "pos": "none",
+  "posText": "Monarch, no party",
+  "note": null,
+  "office": "King"
+ }
+}

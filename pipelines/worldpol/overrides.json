@@ -1,0 +1,39 @@
+{
+ "_about": "Orchestrator decisions the rules in build.py cannot make. Each has a reason; 'form' = constitutional form, 'power' = which office leads the executive (hos/hog/none).",
+ "form": {
+  "Switzerland": ["council", "Seven-member Federal Council governs collectively"],
+  "Western Sahara": [null, "Disputed territory with no single government"],
+  "Cook Islands": ["const_mon", "Self-governing state in free association, not a dependent territory"],
+  "Niue": ["const_mon", "Self-governing state in free association, not a dependent territory"],
+  "Andorra": ["const_mon", "Parliamentary co-principality with two co-princes"],
+  "Guinea": ["presidential", "Military transition ended in January 2026"],
+  "Gabon": ["presidential", "Transition ended"],
+  "Kuwait": ["ruling_mon", "Emir governs; parliament suspended"],
+  "Kazakhstan": ["presidential", "2026 constitution"],
+  "Haiti": ["transitional", "Interim government; presidency vacant"],
+  "Yemen": ["transitional", "Presidential Leadership Council amid civil war"]
+ },
+ "power": {
+  "Bahrain": ["hos", "V-Dem splits power evenly; the king appoints the government"],
+  "France": ["hos", "V-Dem splits power evenly; shown by the president"],
+  "Haiti": ["hog", "Presidency vacant; the prime minister is the sole executive"],
+  "Iran": ["hos", "V-Dem splits power evenly; the Supreme Leader is the highest office"],
+  "Laos": ["hos", "V-Dem splits power evenly; shown by the president"],
+  "Lebanon": ["hog", "V-Dem splits power evenly; shown by the prime minister, who heads the cabinet"],
+  "Mauritania": ["hos", "V-Dem splits power evenly; shown by the president"],
+  "Ukraine": ["hos", "V-Dem splits power evenly; shown by the president"],
+  "Taiwan": ["hos", "The president appoints the premier directly"],
+  "Vietnam": ["hos", "The president is also general secretary of the ruling Communist Party"],
+  "United Arab Emirates": ["hos", "Shown by the president, as in the other ruling monarchies; the prime minister heads the cabinet"],
+  "Hong Kong": ["hog", "Territory: shown by its own chief executive"],
+  "Switzerland": ["none", "Collective executive: seven Federal Councillors share power and the presidency rotates every year"],
+  "San Marino": ["none", "Collective executive: two Captains Regent serve six-month terms beside the Congress of State"],
+  "Western Sahara": ["none", "Disputed territory with no single government"],
+  "Brunei": ["hos", "The sultan is also prime minister"],
+  "Liechtenstein": ["hog", "Shown by the prime minister, who heads the government; the reigning prince keeps a veto"],
+  "Vatican": ["hos", "The pope is the sovereign"],
+  "Palestine": ["hos", "President of the Palestinian Authority"],
+  "Monaco": ["hos", "The prince holds executive power; the minister of state acts under him"],
+  "Falkland Islands": ["hog", "Territory: shown by the governor"]
+ }
+}

@@ -165,6 +165,13 @@ body.conf #count{opacity:.4}
 .crow{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}.crow small{display:block;color:var(--faint);font:11px "IBM Plex Mono",monospace}.crow b{font:500 13px "IBM Plex Mono",monospace;text-align:right}.crow a{grid-column:2;text-align:right;font:11px "IBM Plex Mono",monospace;color:var(--dim)}
 .cfgo{margin-top:12px}.cfl{--c:#ff4d4d}
 .item.cf .bar.frozen{background:repeating-linear-gradient(45deg,rgba(200,206,214,.8) 0 2px,transparent 2px 4px)}
+/* world politics mode: legend, grouped list */
+body.wp #count{opacity:.4}
+body.wp .elg{background:rgba(8,11,15,.88)}.wpk{display:grid;grid-template-columns:1fr auto;gap:4px 14px}.legend .wpk span{gap:7px}.legend .wpk i{width:12px;height:10px;border-radius:2px}.wpk em{font-style:normal;color:var(--faint);text-align:right}
+.elg .seg{margin:0 0 2px}.wpn{max-width:270px;line-height:1.45;color:var(--faint)}.wpn a{color:var(--dim)}
+.wph{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:14px 14px 5px;font:500 11px "IBM Plex Mono",monospace;color:var(--ink)}.wph span{display:flex;align-items:center;gap:8px}.wph i{width:10px;height:10px;border-radius:2px;background:var(--c)}.wph b{font-weight:400;color:var(--faint)}
+.item.wpi{grid-template-columns:4px 1fr auto;padding:6px 14px}.wpi small{display:block;color:var(--dim);font-size:12px;margin-top:1px}
+@media (max-width:760px){body.wp .legend{display:flex;left:12px;right:12px;bottom:calc(var(--tick) + 66px)}body.wp #brief.up~.legend,body.wp.sideopen .legend{display:none}body.wp .elg{min-width:0;width:100%}body.wp .legend .wpk span{display:inline-flex}.wpk{grid-template-columns:1fr auto 1fr auto}.wpn{max-width:none}body.wp #mode{min-width:92px;max-width:none}#wpv{max-width:29vw}}
 /* alliances mode: group list, timeline legend */
 body.ally #count{opacity:.4}
 .allyhd{display:flex;justify-content:space-between;align-items:center;padding:6px 14px 2px;font:500 10.5px "IBM Plex Mono",monospace;color:var(--faint);letter-spacing:.08em}
@@ -251,7 +258,7 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
 }
 @media (prefers-reduced-motion:reduce){.track{animation:none}.live i{animation:none}}
 .ovsw{height:24px;padding:0 8px;font-size:11px}
-@media (max-width:760px){body:not(.econ):not(.elon):not(.ally) .legend{display:flex;left:12px;right:auto;bottom:calc(var(--tick) + 66px)}body:not(.econ):not(.elon):not(.ally) .legend span{display:none}body:not(.econ):not(.elon):not(.ally) #brief.up~.legend,body:not(.econ):not(.elon):not(.ally).sideopen .legend{display:none}}
+@media (max-width:760px){body:not(.econ):not(.elon):not(.ally):not(.wp) .legend{display:flex;left:12px;right:auto;bottom:calc(var(--tick) + 66px)}body:not(.econ):not(.elon):not(.ally):not(.wp) .legend span{display:none}body:not(.econ):not(.elon):not(.ally):not(.wp) #brief.up~.legend,body:not(.econ):not(.elon):not(.ally):not(.wp).sideopen .legend{display:none}}
 </style>
 </head>
 <body>
@@ -274,8 +281,9 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
  <div class="ctrl">
   <label class="mono" for="day" style="position:absolute;left:-9999px">Day</label>
   <div class="find"><input id="find" type="search" placeholder="Search country" aria-label="Search for a country" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="findl" aria-autocomplete="list"><ul id="findl" role="listbox" aria-label="Matching countries" hidden></ul></div>
-  <select id="mode" aria-label="Globe mode"><option value="news">News</option><option value="econ">Economy</option><option value="ally">Alliances</option><option value="conf">Conflict</option></select>
+  <select id="mode" aria-label="Globe mode"><option value="news">News</option><option value="econ">Economy</option><option value="ally">Alliances</option><option value="conf">Conflict</option><option value="wp">Politics</option></select>
   <select id="ind" aria-label="Economy indicator" hidden></select>
+  <select id="wpv" aria-label="World politics view" hidden><option value="align">Alignment</option><option value="gov">Government type</option><option value="years">Years in office</option></select>
   <select id="day" aria-label="Choose a day from the last 7 days"></select>
   <button class="btn" id="gear" aria-label="Settings" aria-expanded="false" aria-controls="settings">⚙</button>
   <div id="settings" role="dialog" aria-label="Settings" hidden>
@@ -435,6 +443,7 @@ function hlRedraw(a,b){if(a===b)return;for(const n of [a,b]){if(!n)continue;cons
 function paintPolys(x,k){const H=S.heat;x.lineJoin='round';
  if(S.mode==='conf'){paintConf(x,k);return}
  if(S.mode==='ally'){paintAlly(x,k);return}
+ if(S.mode==='wp'){paintWP(x,k);return}
  if(S.mode==='econ'){if(ECO)for(const f of S.countries){const n=f.properties.n,e=ECO.countries[n],v=e?IND[S.ind].g(e):null,c=indColor(S.ind,v);
    each(x,f,()=>{if(c){x.fillStyle=rgba(c,.62);x.fill(f.path,'evenodd');x.strokeStyle=rgba(c,.95);x.lineWidth=1.2*k;x.stroke(f.path)}
     if(n===S.country){x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
@@ -923,12 +932,12 @@ function drawLabels(){requestAnimationFrame(drawLabels);if(!S.cities.length)retu
 /* ---------- UI ---------- */
 function pips(l,c){return `<span class="pips" style="--c:${c}" title="Hotspot level ${l} of 3">${[1,2,3].map(i=>`<i class="${i<=l?'f':''}"></i>`).join('')}</span>`}
 function renderFilters(){_renderFilters();if(S.el)$('#legend').innerHTML=elLegend()}
-function _renderFilters(){if(S.mode==='conf'){$('#filters').innerHTML='';$('#legend').innerHTML=confLegend();return}if(S.mode==='ally'){$('#filters').innerHTML='';$('#legend').innerHTML=allyLegend();return}if(S.mode==='econ'){$('#filters').innerHTML='';$('#legend').innerHTML=ecoLegend();return}const all=stories();
+function _renderFilters(){if(S.mode==='wp'){$('#filters').innerHTML='';$('#legend').innerHTML=wpLegend();return}if(S.mode==='conf'){$('#filters').innerHTML='';$('#legend').innerHTML=confLegend();return}if(S.mode==='ally'){$('#filters').innerHTML='';$('#legend').innerHTML=allyLegend();return}if(S.mode==='econ'){$('#filters').innerHTML='';$('#legend').innerHTML=ecoLegend();return}const all=stories();
  $('#filters').innerHTML=Object.entries(CATS).map(([k,v])=>`<button class="chip" style="--c:${v.c}" data-k="${k}" aria-pressed="${S.on.has(k)}"><i></i>${esc(v.n)} <small>${all.filter(s=>s.cat===k).length}</small></button>`).join('');
  $('#legend').innerHTML=`<button class="btn ovsw" data-ov aria-pressed="${S.ov}" title="Shade countries by their stories' main topic">COUNTRY OVERLAY ${S.ov?'ON':'OFF'}</button>`+Object.entries(CATS).map(([k,v])=>`<span style="--c:${v.c}"><i></i>${esc(v.n.split(' ')[0].replace(',',''))}</span>`).join('')}
 $('#legend').addEventListener('click',e=>{if(!e.target.closest('[data-ov]'))return;S.ov=!S.ov;renderFilters();drawPolys();newsArcs();blip(S.ov?900:500,.05)});
 function sorted(list){return [...list].sort((a,b)=>b.level-a.level||(a.cat==='other')-(b.cat==='other'))}
-function renderList(){if(S.mode==='conf'){$('#bdate').textContent=CONF&&!CONF.failed?confHead():'';$('#bcount').textContent='';$('#list').innerHTML=renderConfList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='CONFLICT · ';return}if(S.mode==='ally'){$('#bdate').textContent=ALLY&&!ALLY.failed?S.ally.shown.size+' SHOWN':'';$('#bcount').textContent='';allyPut($('#list'),renderAllyList());const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ALLIANCES · ';return}if(S.mode==='econ'){$('#bdate').textContent=ECO?IND[S.ind].n.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=ecoRankList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ECONOMY · ';return}{const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='DAILY BRIEFING · ';if(S.news&&S.news.days[S.day])$('#bdate').textContent=fmtDate(S.news.days[S.day].date)}const v=sorted(visible());$('#bcount').textContent=v.length+' / '+stories().length;$('#count').textContent=v.length;
+function renderList(){if(S.mode==='wp'){$('#bdate').textContent=WP_VIEWS[S.wp.view].toUpperCase();$('#bcount').textContent='';$('#list').innerHTML=wpList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='POLITICS · ';return}if(S.mode==='conf'){$('#bdate').textContent=CONF&&!CONF.failed?confHead():'';$('#bcount').textContent='';$('#list').innerHTML=renderConfList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='CONFLICT · ';return}if(S.mode==='ally'){$('#bdate').textContent=ALLY&&!ALLY.failed?S.ally.shown.size+' SHOWN':'';$('#bcount').textContent='';allyPut($('#list'),renderAllyList());const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ALLIANCES · ';return}if(S.mode==='econ'){$('#bdate').textContent=ECO?IND[S.ind].n.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=ecoRankList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ECONOMY · ';return}{const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='DAILY BRIEFING · ';if(S.news&&S.news.days[S.day])$('#bdate').textContent=fmtDate(S.news.days[S.day].date)}const v=sorted(visible());$('#bcount').textContent=v.length+' / '+stories().length;$('#count').textContent=v.length;
  $('#list').innerHTML=v.length?v.map(s=>`<button class="item${S.story===s?' on':''}" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty" style="padding:18px 14px">No stories match these filters.</div>';
  const t=sorted(visible());const items=t.map(s=>`<button data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><i></i>${esc(s.headline)}</button>`).join('');$('#track').innerHTML=items+items}
 function find(id){return stories().find(s=>s.id===id)}
@@ -965,7 +974,7 @@ const POS=['far-left','left','centre-left','centre','centre-right','right','far-
 const SPEC={'far-left':'#8b1a2b','left':'#d7263d','centre-left':'#f08a6c','centre':'#e6d27c','centre-right':'#86b6e8','right':'#3f7fd0','far-right':'#20407e','big-tent':'#a194cc'};
 let POL=null,polLoading=false;try{S.polMode=({gov:'bloc',overview:'bloc',official:'party',spectrum:'align'})[localStorage.getItem('atlas-polmode')]||localStorage.getItem('atlas-polmode')||'bloc'}catch(e){S.polMode='bloc'}if(!['party','bloc','overlay','align'].includes(S.polMode))S.polMode='bloc';try{S.ovl=localStorage.getItem('atlas-ovl')==='1'||S.polMode==='overlay'||S.polMode==='align'}catch(e){S.ovl=false}if(S.ovl&&S.polMode==='party')S.polMode='align';if(S.ovl&&S.polMode==='bloc')S.polMode='overlay';if(!S.ovl&&S.polMode==='align')S.polMode='party';if(!S.ovl&&S.polMode==='overlay')S.polMode='bloc';
 S.ctab='news';
-async function loadPol(){if(POL||polLoading)return;polLoading=true;try{const r=await fetch('data/politics.json');POL=r.ok?await r.json():{countries:{}}}catch(e){POL={countries:{}}}polLoading=false;if(S.country&&S.ctab==='politics')openCountry(S.country,false)}
+async function loadPol(){if(POL||polLoading)return;polLoading=true;try{const r=await fetch('data/politics.json');POL=r.ok?await r.json():{countries:{}}}catch(e){POL={countries:{}}}polLoading=false;loadWP();wpRefresh();if(S.country&&S.ctab==='politics')openCountry(S.country,false)}
 function pOrder(p){const i=POS.indexOf(p.position);return p.position==='big-tent'?3:i<0?7:i}
 function pColor(p,mode){if((mode==='overview'||mode==='official'||mode==='gov')&&/^#[0-9a-f]{6}$/i.test(p.color||''))return p.color;return SPEC[p.position]||'#6b737b'}
 const SIDES=[['gov','GOVERNMENT','#eef3f7',1],['support','SUPPORTS GOVT','#eef3f7',.75],['opp','OPPOSITION','#6f7b88',.4],['none','OTHER / UNPLACED','#3a4149',.4]];
@@ -1036,7 +1045,7 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  const d=POL.countries[name];if(!d)return NOINFO;
  const L=d.leaders||{},row=(k,v)=>v?`<div class="kv"><span>${esc(k)}</span><b style="font-weight:500">${esc(v)}</b></div>`:'';
  const ldr=x=>x&&x.name?(x.title?x.title+': ':'')+x.name:null,m=S.polMode;
- let h=row('System',d.system)+row('Head of state',ldr(L.headOfState))+row('Head of government',ldr(L.headOfGovernment))+row('Governing',d.ruling);
+ let h=row('System',d.system)+row('Head of state',ldr(L.headOfState))+row('Head of government',ldr(L.headOfGovernment))+row('Governing',d.ruling)+wpRows(name,row);
  {const ei=ELX&&ELX[name];if(!ELX)loadElIndex();if(ei){h+=`<div class="lbl">RESULTS MAP</div><div class="elbtns">${['legislative','presidential'].filter(k=>ei[k]).map(k=>`<button data-elmap="${k}" aria-pressed="${!!(S.el&&S.el.country===name&&S.el.kind===k)}"><b>${elLabel(ei.iso3,k)}</b><small>${esc(ei[k].name)}</small></button>`).join('')}</div><div class="soon">Shows the latest certified result on the globe, coloured by the leading ${ei.presidential?'party or candidate':'party'} in each region.</div>`}}
  if(d.chambers&&d.chambers.length){h+=`<div class="seg" role="group" aria-label="Chamber view"><button data-polmode="party" aria-pressed="${!GSEAT(m)}">Party</button><button data-polmode="bloc" aria-pressed="${GSEAT(m)}">Governing Bloc</button></div><button class="ovl" data-ovl aria-pressed="${OVL(m)}" title="Colour seats by left–right position"><i></i>Overlay</button>`;
   for(const ch of d.chambers){const hs=hasSides(ch),ps=[...ch.parties].sort(hs?((a,b)=>sideI(a)-sideI(b)||b.seats-a.seats):((a,b)=>b.seats-a.seats));
@@ -1192,16 +1201,84 @@ function ecoHTML(name){if(!ECO){loadEco();return '<div class="empty">Loading eco
 function ecoRankList(){if(!ECO){loadEco();return '<div class="empty">Loading economy data…</div>'}const I=IND[S.ind];
  const v=Object.entries(ECO.countries).map(([n,e])=>[n,I.g(e)]).filter(([n,x])=>x!=null&&S.byName[n]).sort((a,b)=>b[1]-a[1]);
  return v.map(([n,x],i)=>`<button class="item er" data-country="${esc(n)}" style="--c:${indColor(S.ind,x)}"><span class="bar"></span><span class="ern">${i+1}</span><span class="ert">${esc(n)}</span><b>${esc(I.f(x))}</b></button>`).join('')}
-function setMode(m){S.mode=m;document.body.classList.toggle('econ',m==='econ');document.body.classList.toggle('ally',m==='ally');document.body.classList.toggle('conf',m==='conf');$('#mode').value=m;$('#ind').hidden=m!=='econ';$('#day').hidden=m!=='news';
+function setMode(m){const was=S.mode;S.mode=m;document.body.classList.toggle('econ',m==='econ');document.body.classList.toggle('ally',m==='ally');document.body.classList.toggle('conf',m==='conf');document.body.classList.toggle('wp',m==='wp');$('#mode').value=m;$('#wpv').hidden=m!=='wp';hideTip();$('#ind').hidden=m!=='econ';$('#day').hidden=m!=='news';
  if(m!=='ally')allyStop();
  if(m==='econ'){loadEco();S.ctab='economy'}else if(S.ctab==='economy')S.ctab='news';
  if(m==='ally'){loadAlly();S.ctab='alliances'}else if(S.ctab==='alliances')S.ctab='news';
+ if(m==='wp'){loadWP();S.ctab='politics'}else if(was==='wp'&&S.ctab==='politics')S.ctab='news';
  if(m==='conf'){loadConf();S.ctab='conflict'}else{if(S.ctab==='conflict')S.ctab='news';if(S.conf.sel){confLeave();if($('#sidehead').textContent==='CONFLICT')closeSide()}}
  try{localStorage.setItem('atlas-mode',m)}catch(e){}drawLayers(false);renderFilters();renderList();if(S.country)openCountry(S.country,false);blip(m==='econ'?700:600,.05)}
 $('#ind').innerHTML=Object.entries(IND).map(([k,v])=>`<option value="${k}">${esc(v.n)}</option>`).join('');$('#ind').value=S.ind;
 $('#mode').addEventListener('change',e=>setMode(e.target.value));
 $('#ind').addEventListener('change',e=>{S.ind=e.target.value;try{localStorage.setItem('atlas-ind',S.ind)}catch(x){}drawPolys();renderFilters();renderList();blip(880,.04)});
 try{const i=localStorage.getItem('atlas-ind');if(i&&IND[i]){S.ind=i;$('#ind').value=i}}catch(e){}
+
+/* ---------- WORLD POLITICS ---------- */
+/* data/worldpol.json: one row per country: form (constitutional), rating (V-Dem Regimes of the World), and who holds power
+   (who/title/name) with a sourced start date (since) and a sourced position of that leader's party (pos). */
+let WP=null,wpLoading=null;
+const WP_VIEWS={align:'Political alignment',gov:'Government type',years:'Years in office'};
+const WP_POS={'far-left':'Far left','left':'Left','centre-left':'Centre-left','centre':'Centre','centre-right':'Centre-right','right':'Right','far-right':'Far right',grey:'Big tent or no party'};
+const WP_FORM={presidential:['Presidential republic','#4f8fd9'],semi:['Semi-presidential republic','#35b8b0'],parl_rep:['Parliamentary republic','#7ac74f'],const_mon:['Constitutional monarchy','#b48ae0'],
+ ruling_mon:['Absolute or ruling monarchy','#e574b4'],one_party:['One-party state','#e5533d'],theocratic:['Theocratic','#f0c419'],transitional:['Military or transitional','#b07a45'],council:['Directorial republic','#e8e3d3'],territory:['Dependent territory','#7b8590']};
+const WP_RATE=[['Liberal democracy','#2f7fd6',3],['Electoral democracy','#8cc0ee',2],['Electoral autocracy','#f2a35e',1],['Closed autocracy','#c2402f',0]];
+const WP_YRS=[['Under 2 years','#f7e7a1',2],['2–5 years','#f3b562',5],['5–10 years','#e8743b',10],['10–20 years','#c23b52',20],['20 years or more','#8d3a96',1e9]];
+S.wp={view:'align',rate:'form'};
+try{const v=localStorage.getItem('atlas-wpview'),r=localStorage.getItem('atlas-wprate');if(WP_VIEWS[v])S.wp.view=v;if(r==='rating')S.wp.rate=r}catch(e){}
+$('#wpv').value=S.wp.view;
+function loadWP(){if(!POL)loadPol();if(WP)return Promise.resolve();if(wpLoading)return wpLoading;
+ return wpLoading=fetch('data/worldpol.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>({failed:true,countries:{}})).then(d=>{WP=d;wpLoading=null;wpRefresh();if(S.country&&S.ctab==='politics')openCountry(S.country,false)})}
+function wpRefresh(){WPH.n=null;if(S.mode!=='wp')return;renderList();renderFilters();drawPolys()}
+/* politics.json is refreshed on its own schedule: when its leader is no longer the one researched here, the start date and
+   the party position belong to someone else and are left out */
+function wpRow(n){const r=WP&&WP.countries[n];if(!r)return null;const d=POL&&POL.countries[n],L=d&&d.leaders&&d.leaders[r.who==='hos'?'headOfState':'headOfGovernment'];
+ if(r.who==='none'||!L||!L.name||L.name===r.name)return r;return {form:r.form,formNote:r.formNote,rating:r.rating,who:r.who,basis:r.basis,whoNote:r.whoNote,name:L.name,title:L.title}}
+function wpYears(r){if(!r||!r.since)return null;const [y,m,d]=r.since.split('-').map(Number);return Math.max(0,(Date.now()-Date.UTC(y,(m||7)-1,d||1))/31557600000)}
+/* the current view's categories: [key, label, colour] in legend order, and a country's key (null = no information) */
+function wpCats(){const v=S.wp.view;return v==='align'?Object.entries(WP_POS).map(([k,l])=>[k,l,k==='grey'?'#8b939c':SPEC[k]]):v==='years'?WP_YRS.map(([l,c],i)=>[i,l,c]):S.wp.rate==='rating'?WP_RATE.map(([l,c,k])=>[k,l,c]):Object.entries(WP_FORM).map(([k,[l,c]])=>[k,l,c])}
+function wpKey(n){const r=wpRow(n);if(!r)return null;const v=S.wp.view;
+ if(v==='align')return !r.pos?null:WP_POS[r.pos]?r.pos:'grey';
+ if(v==='years'){const y=wpYears(r);return y==null?null:WP_YRS.findIndex(b=>y<b[2])}
+ return S.wp.rate==='rating'?r.rating:r.form}
+function paintWP(x,k){const C=new Map(WP&&POL?wpCats().map(c=>[c[0],c[2]]):[]);
+ for(const f of S.countries){const n=f.properties.n,c=C.size?C.get(wpKey(n)):null,sel=n===S.country;if(!C.size&&!sel)continue;
+  each(x,f,()=>{if(!c&&C.size){x.fillStyle='rgba(16,20,26,.72)';x.fill(f.path,'evenodd');x.strokeStyle='rgba(120,130,140,.5)';x.lineWidth=k;x.stroke(f.path)}/* no information: dark, so it can't be read as the grey category */
+   if(c){x.fillStyle=rgba(c,.62);x.fill(f.path,'evenodd');x.strokeStyle=rgba(c,.95);x.lineWidth=1.2*k;x.stroke(f.path)}
+   if(sel){x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
+ drawEl(x,k)}
+const WP_NOTE={align:'Party of whoever leads the executive, placed as its source describes it. Sources are in each country’s Politics tab.',years:'Unbroken time as head of state or government, for whoever leads the executive. Breaks of up to 45 days are ignored.',
+ form:'What the system formally is, not how it works in practice.'};
+function wpGroups(){const g=new Map(wpCats().map(c=>[c[0],[]]));let none=0;for(const n in WP.countries){if(!S.byName[n])continue;const k=wpKey(n);if(g.has(k))g.get(k).push(n);else none++}return {g,none}}
+function wpLegend(){if(!WP||!POL)return '';if(WP.failed)return `<div class="elg">${NOINFO}</div>`;const v=S.wp.view,{g,none}=wpGroups(),rt=S.wp.rate==='rating';
+ return `<div class="elg"><b>${esc(WP_VIEWS[v])}</b>${v==='gov'?`<div class="seg" role="group" aria-label="Government type by"><button data-wprate="form" aria-pressed="${!rt}">Form</button><button data-wprate="rating" aria-pressed="${rt}">Rating</button></div>`:''}
+  <div class="wpk">${wpCats().map(([k,l,c])=>`<span style="--c:${c}"><i></i>${esc(l)}</span><em>${g.get(k).length}</em>`).join('')}<span style="--c:#2b323a"><i></i>No information</span><em>${none}</em></div>
+  <div class="wpn">${v==='gov'&&rt?`Regimes of the World, <a href="${esc(WP.rating.doi)}" target="_blank" rel="noopener">V-Dem ${esc(WP.rating.version)}</a>, for ${esc(WP.rating.year)}. An outside rating.`:esc(WP_NOTE[v==='gov'?'form':v])}</div></div>`}
+/* the source's own wording (e.g. "Centre to centre-right"), else the category */
+const wpPosText=r=>r.posText||(r.pos==='none'?'No party':r.pos==='big-tent'?'Big tent':WP_POS[r.pos]);
+const wpDur=y=>y<1?Math.max(1,Math.floor(y*12))+' mo':Math.floor(y)+' yr';
+function wpList(){if(!WP||!POL){loadWP();return '<div class="empty">Loading politics data…</div>'}if(WP.failed)return NOINFO;const yrs=S.wp.view==='years';
+ const it=(n,c)=>{const r=wpRow(n);return `<button class="item wpi" data-country="${esc(n)}" style="--c:${c}"><span class="bar"></span><span class="ert">${esc(n)}<small>${esc(r.name||'')}</small></span>${yrs?`<b class="mono">${wpDur(wpYears(r))}</b>`:''}</button>`};
+ const {g}=wpGroups(),cs=wpCats();if(yrs)cs.reverse();
+ return cs.filter(c=>g.get(c[0]).length).map(([k,l,c])=>`<div class="wph" style="--c:${c}"><span><i></i>${esc(l)}</span><b>${g.get(k).length}</b></div>`+g.get(k).sort(yrs?(a,b)=>wpYears(wpRow(b))-wpYears(wpRow(a)):(a,b)=>a.localeCompare(b)).map(n=>it(n,c)).join('')).join('')||NOINFO}
+/* governing parties of the main chamber, for the alignment hover */
+function wpPartners(n){const d=POL&&POL.countries[n],cs=(d&&d.chambers||[]).filter(c=>c.parties&&c.parties.length),ch=cs.find(c=>c.type==='lower'||c.type==='unicameral')||cs[0];
+ return ch?ch.parties.filter(p=>p.side==='gov').sort((a,b)=>b.seats-a.seats).slice(0,6):[]}
+function wpTipHTML(n){const r=wpRow(n);if(!r)return '';const v=S.wp.view,k=wpKey(n),c=wpCats().find(q=>q[0]===k),head=`<b>${esc(n)}</b>`+(r.who!=='none'&&r.name?`<small>${esc(r.title||'')}: ${esc(r.name)}${r.party&&v==='align'?' ('+esc(r.party)+')':''}</small>`:'');
+ let h=head+(c?`<div class="wpt" style="display:flex;align-items:center;gap:7px;margin-top:6px"><i style="width:10px;height:10px;border-radius:2px;background:${c[2]}"></i>${esc(v==='years'?wpDur(wpYears(r))+' · since '+r.since:v==='align'?wpPosText(r):c[1])}</div>`:`<div class="noinfo" style="margin:6px 0 0">No information</div>`);
+ if(v==='align'){const ps=wpPartners(n);if(ps.length>1)h+=`<small style="margin-top:7px">Governing parties</small>`+ps.map(p=>`<div style="display:flex;align-items:center;gap:7px;font-size:12px"><i style="width:7px;height:7px;border-radius:50%;background:${SPEC[p.position]||'#6b737b'}"></i>${esc(p.short||p.name)}</div>`).join('')}
+ const note=v==='gov'?(S.wp.rate==='form'?r.formNote:null):r.whoNote||r.note;if(note)h+=`<small style="margin-top:7px;max-width:260px;white-space:normal">${esc(note)}</small>`;return h}
+/* the same facts in the country panel's Politics tab */
+function wpRows(n,row){const r=wpRow(n);if(!r)return '';const y=wpYears(r),src=u=>u?` <a href="${esc(u)}" target="_blank" rel="noopener">source ↗</a>`:'',kv=(k,v,u)=>v?`<div class="kv"><span>${esc(k)}</span><b style="font-weight:500">${esc(v)}${src(u)}</b></div>`:'';
+ return kv('Leads the executive',r.who==='none'?r.whoNote:r.name)+kv('In office',y==null?null:`${wpDur(y)}, since ${r.since}`,r.sinceSrc)+kv('Leader’s party',r.party&&r.pos?`${r.party} · ${wpPosText(r)}`:r.party,r.posSrc)
+  +kv('Constitutional form',WP_FORM[r.form]&&WP_FORM[r.form][0])+(r.rating!=null&&WP.rating?kv(`V-Dem rating, ${WP.rating.year}`,WP_RATE.find(q=>q[2]===r.rating)[0],WP.rating.doi):'')}
+function wpSetView(v,rate){if(WP_VIEWS[v])S.wp.view=v;if(rate)S.wp.rate=rate;$('#wpv').value=S.wp.view;try{localStorage.setItem('atlas-wpview',S.wp.view);localStorage.setItem('atlas-wprate',S.wp.rate)}catch(e){}hideTip();wpRefresh();blip(880,.04)}
+$('#wpv').addEventListener('change',e=>wpSetView(e.target.value));
+$('#legend').addEventListener('click',e=>{const b=e.target.closest('[data-wprate]');if(b)wpSetView('gov',b.dataset.wprate)});
+/* desktop hover: at most one country hit test per frame; the text is rebuilt only when the country changes */
+const WPH={q:false,n:null};
+function wpPick(){WPH.q=false;if(S.mode!=='wp'||S.el||mobile()||!WP||!POL)return;const ll=screenLL(PTR[0],PTR[1]),f=ll&&countryAt(ll.lat,ll.lng),n=f&&WP.countries[f.properties.n]?f.properties.n:null;
+ if(n!==WPH.n){WPH.n=n;if(n)tip.innerHTML=wpTipHTML(n)}if(n){tip.hidden=false;showTipPos(PTR[0],PTR[1])}else hideTip()}
+$('#globe').addEventListener('pointermove',e=>{if(S.mode!=='wp'||S.el||e.pointerType==='touch'||e.buttons||WPH.q)return;WPH.q=true;requestAnimationFrame(wpPick)},{passive:true});
 
 /* ---------- ALLIANCES ---------- */
 /* data/alliances.json: groups with one row per status period (member / observer / partner / suspended), plus a
@@ -1646,7 +1723,7 @@ $('#globe').addEventListener('wheel',e=>{if(e.ctrlKey||!STK.list||mobile()||!stk
 addEventListener('keydown',e=>{if(!STK.list||mobile()||(e.key!=='ArrowDown'&&e.key!=='ArrowUp')||/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;
  e.preventDefault();stkStep(e.key==='ArrowDown'?1:-1)});
 $('#globe').addEventListener('click',e=>{if(!mkDown||Math.hypot(e.clientX-mkDown[0],e.clientY-mkDown[1])>6||screenLL(e.clientX,e.clientY))return;mkTap(e.clientX,e.clientY)});
-window.__atlas={S,FIND,fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,sideOn,STK,openStory,openCountry,conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
+window.__atlas={S,FIND,fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,sideOn,STK,openStory,openCountry,wp:{loaded:()=>!!(WP&&POL),row:wpRow,key:wpKey,years:wpYears,tipHTML:wpTipHTML,setView:wpSetView,_setData:d=>{WP=JSON.parse(JSON.stringify(d));wpRefresh()}},conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
 function stopEl(){if(!S.el)return;S.el=null;ARMS.suspend(false);hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;x.lineJoin='round';
@@ -1673,7 +1750,7 @@ function showTip(g,cx,cy){const E=S.el;if(!g||!E){hideTip();return}const n=g.f.p
    return `<div class="tr" title="${esc(N.party||p.short)}"><i style="background:${esc(c)}"></i><span>${esc(N.candidate||p.short)}${N.candidate?` <em>${esc(p.short)}</em>`:''}</span>${p.votes!=null?`<small>${nf(p.votes)}</small>`:'<small></small>'}<b>${nf(p.pct,1)}%</b><u style="width:${Math.min(100,p.pct)}%;background:${esc(c)}"></u></div>`}).join('')}
  tip.hidden=false;showTipPos(cx,cy)}
 function showTipPos(cx,cy){const W=innerWidth,H=innerHeight,r=tip.getBoundingClientRect();let x=cx+16,y=cy+12;if(x+r.width>W-8)x=cx-r.width-16;if(y+r.height>H-8)y=Math.max(8,H-r.height-8);tip.style.left=Math.max(8,x)+'px';tip.style.top=y+'px'}
-$('#globe').addEventListener('pointerleave',()=>{if(S.el&&S.el.hover)elHover(null);hideTip()});
+$('#globe').addEventListener('pointerleave',()=>{if(S.el&&S.el.hover)elHover(null);WPH.n=null;hideTip()});
 
 document.addEventListener('click',e=>{const t=e.target.closest('[data-id],[data-k],[data-country],[data-day],[data-tab],[data-polmode],[data-eco],[data-ovl],[data-elmap],[data-elexit]');if(!t)return;
  if(t.dataset.elmap){startEl(S.country,t.dataset.elmap);return}
@@ -1714,7 +1791,7 @@ async function liveNews(){const wait=(ms,v)=>new Promise(r=>setTimeout(()=>r(v),
  $('#day').innerHTML=S.news.days.map((d,i)=>`<option value="${i}">${esc(fmtDate(d.date))}</option>`).join('');
  const u=new Date(S.news.updated);$('#upd').textContent=isNaN(u)?'—':u.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/Puerto_Rico'})+' AST';
  log('Rendering globe');bar(1);size();
- setTimeout(()=>{$('#boot').classList.add('gone');loadElIndex();setDay(0);try{const m=localStorage.getItem('atlas-mode');if(m==='econ'||m==='ally'||m==='conf')setMode(m)}catch(e){}world.pointOfView({lat:24,lng:-30,altitude:2.4},0);world.pointOfView({lat:30,lng:20,altitude:2.2},2600)},500);
+ setTimeout(()=>{$('#boot').classList.add('gone');loadElIndex();setDay(0);try{const m=localStorage.getItem('atlas-mode');if(m==='econ'||m==='ally'||m==='conf'||m==='wp')setMode(m)}catch(e){}world.pointOfView({lat:24,lng:-30,altitude:2.4},0);world.pointOfView({lat:30,lng:20,altitude:2.2},2600)},500);
 }catch(err){log('Error: '+err.message)}})();
 function bbox(g){let a=[180,90,-180,-90];const walk=c=>{if(typeof c[0]==='number'){a[0]=Math.min(a[0],c[0]);a[1]=Math.min(a[1],c[1]);a[2]=Math.max(a[2],c[0]);a[3]=Math.max(a[3],c[1])}else c.forEach(walk)};walk(g.coordinates);return a}
 }

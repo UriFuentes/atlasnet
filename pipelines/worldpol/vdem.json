@@ -1,0 +1,883 @@
+{
+"version": "v16",
+"year": 2025,
+"source": "https://github.com/vdeminstitute/vdemdata",
+"doi": "https://doi.org/10.23696/vdemds26",
+"countries": {
+"Afghanistan": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Albania": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Algeria": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Angola": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Argentina": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Armenia": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Australia": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Austria": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Azerbaijan": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Bahrain": {
+"rating": 0,
+"hos": 0.5,
+"hog": 0.5
+},
+"Bangladesh": {
+"rating": 0,
+"hos": 0.0,
+"hog": 1.0
+},
+"Barbados": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Belarus": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Belgium": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Benin": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Bhutan": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Bolivia": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Bosnia and Herzegovina": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Botswana": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Brazil": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Bulgaria": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Burkina Faso": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Burundi": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Cabo Verde": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Cambodia": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Cameroon": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Canada": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Central African Republic": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Chad": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Chile": {
+"rating": 3,
+"hos": 1.0,
+"hog": 0.0
+},
+"China": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Colombia": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Comoros": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Congo": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Costa Rica": {
+"rating": 3,
+"hos": 1.0,
+"hog": 0.0
+},
+"Croatia": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Cuba": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Cyprus": {
+"rating": 3,
+"hos": 1.0,
+"hog": 0.0
+},
+"Czechia": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Côte d'Ivoire": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"DR Congo": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Denmark": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Djibouti": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Dominican Republic": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Ecuador": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Egypt": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"El Salvador": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Equatorial Guinea": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Eritrea": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Estonia": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Eswatini": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Ethiopia": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Fiji": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Finland": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"France": {
+"rating": 3,
+"hos": 0.5,
+"hog": 0.5
+},
+"Gabon": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Gambia": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Georgia": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Germany": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Ghana": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Greece": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Guatemala": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Guinea": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Guinea-Bissau": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Guyana": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Haiti": {
+"rating": 0,
+"hos": 0.5,
+"hog": 0.5
+},
+"Honduras": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Hong Kong": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Hungary": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Iceland": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"India": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Indonesia": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Iran": {
+"rating": 1,
+"hos": 0.5,
+"hog": 0.5
+},
+"Iraq": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Ireland": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Israel": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Italy": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Jamaica": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Japan": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Jordan": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Kazakhstan": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Kenya": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Kosovo": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Kuwait": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Kyrgyzstan": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Laos": {
+"rating": 0,
+"hos": 0.5,
+"hog": 0.5
+},
+"Latvia": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Lebanon": {
+"rating": 1,
+"hos": 0.5,
+"hog": 0.5
+},
+"Lesotho": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Liberia": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Libya": {
+"rating": 0,
+"hos": 0.0,
+"hog": 1.0
+},
+"Lithuania": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Luxembourg": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Madagascar": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Malawi": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Malaysia": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Maldives": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Mali": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Malta": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Mauritania": {
+"rating": 1,
+"hos": 0.5,
+"hog": 0.5
+},
+"Mauritius": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Mexico": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Moldova": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Mongolia": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Montenegro": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Morocco": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Mozambique": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Myanmar": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Namibia": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Nepal": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Netherlands": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"New Zealand": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Nicaragua": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Niger": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Nigeria": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"North Korea": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"North Macedonia": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Norway": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Oman": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Pakistan": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Panama": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Papua New Guinea": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Paraguay": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Peru": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Philippines": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Poland": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Portugal": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Qatar": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Romania": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Russia": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Rwanda": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Saudi Arabia": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Senegal": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Serbia": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Seychelles": {
+"rating": 3,
+"hos": 1.0,
+"hog": 0.0
+},
+"Sierra Leone": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Singapore": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Slovakia": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Slovenia": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Solomon Islands": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Somalia": {
+"rating": 0,
+"hos": 0.0,
+"hog": 1.0
+},
+"South Africa": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"South Korea": {
+"rating": 3,
+"hos": 1.0,
+"hog": 0.0
+},
+"South Sudan": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Spain": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Sri Lanka": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Sudan": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Suriname": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Sweden": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Switzerland": {
+"rating": 3,
+"hos": 1.0,
+"hog": 0.0
+},
+"Syria": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"São Tomé and Príncipe": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Taiwan": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Tajikistan": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Tanzania": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Thailand": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Timor-Leste": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Togo": {
+"rating": 1,
+"hos": 0.0,
+"hog": 1.0
+},
+"Trinidad and Tobago": {
+"rating": 3,
+"hos": 0.0,
+"hog": 1.0
+},
+"Tunisia": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Turkey": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Turkmenistan": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Uganda": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Ukraine": {
+"rating": 1,
+"hos": 0.5,
+"hog": 0.5
+},
+"United Arab Emirates": {
+"rating": 0,
+"hos": 0.0,
+"hog": 1.0
+},
+"United Kingdom": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"United States": {
+"rating": 2,
+"hos": 1.0,
+"hog": 0.0
+},
+"Uruguay": {
+"rating": 3,
+"hos": 1.0,
+"hog": 0.0
+},
+"Uzbekistan": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Vanuatu": {
+"rating": 2,
+"hos": 0.0,
+"hog": 1.0
+},
+"Venezuela": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Vietnam": {
+"rating": 0,
+"hos": 0.0,
+"hog": 1.0
+},
+"Yemen": {
+"rating": 0,
+"hos": 1.0,
+"hog": 0.0
+},
+"Zambia": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+},
+"Zimbabwe": {
+"rating": 1,
+"hos": 1.0,
+"hog": 0.0
+}
+}
+}

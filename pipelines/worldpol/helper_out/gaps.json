@@ -1,0 +1,380 @@
+{
+ "Afghanistan": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
+ },
+ "British Virgin Islands": {
+  "party": "Virgin Islands Party",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article gives no explicit position; cited news source in HTML comment not opened"
+ },
+ "Burkina Faso": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
+ },
+ "Cayman Islands": {
+  "party": "Caymanian Community Party",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
+ },
+ "Central African Republic": {
+  "party": "United Hearts Movement",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
+ },
+ "Chile": {
+  "party": "Republican Party",
+  "pos": "far-right",
+  "posText": "Far-right politics (infobox political_position)",
+  "posSrc": "https://en.wikipedia.org/wiki/Republican_Party_of_Chile",
+  "since": null,
+  "sinceSrc": null,
+  "why": null
+ },
+ "China": {
+  "party": "Chinese Communist Party",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox political_position not set; body gives no current position statement"
+ },
+ "Cuba": {
+  "party": "Communist Party of Cuba",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article body has no current position; Wikipedia only categorises it as far-left"
+ },
+ "Falkland Islands": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
+ },
+ "French Polynesia": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
+ },
+ "Guinea": {
+  "party": "Generation for Modernity and Development",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
+ },
+ "Guinea-Bissau": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
+ },
+ "Hong Kong": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "No party; not checked for a non-partisan statement in this run"
+ },
+ "Kiribati": {
+  "party": "Tobwaan Kiribati Party",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
+ },
+ "Kyrgyzstan": {
+  "party": "Mekenchil",
+  "pos": "right-wing",
+  "posText": "Right-wing politics (infobox; cn-tagged)",
+  "posSrc": "https://en.wikipedia.org/wiki/Mekenchil",
+  "since": null,
+  "sinceSrc": null,
+  "why": null
+ },
+ "Laos": {
+  "party": "Lao People's Revolutionary Party",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
+ },
+ "Lesotho": {
+  "party": "Revolution for Prosperity",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
+ },
+ "Libya": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
+ },
+ "Macao": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
+ },
+ "Madagascar": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
+ },
+ "Mauritania": {
+  "party": "Equity Party",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
+ },
+ "Micronesia": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
+ },
+ "Moldova": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
+ },
+ "Montserrat": {
+  "party": "United Alliance",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
+ },
+ "Niger": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
+ },
+ "Norfolk Island": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "since not researched in this run; pos not researched; no party named"
+ },
+ "North Korea": {
+  "party": "Workers' Party of Korea",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Infobox position blank by RfC consensus; only category far-left"
+ },
+ "Papua New Guinea": {
+  "party": "Pangu Pati",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
+ },
+ "Pitcairn Is.": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "since not researched in this run; pos not researched; no party named"
+ },
+ "Romania": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
+ },
+ "Saint Helena": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
+ },
+ "Saint Lucia": {
+  "party": "Saint Lucia Labour Party",
+  "pos": "centre-left",
+  "posText": "Centre-left (infobox; cn-tagged)",
+  "posSrc": "https://en.wikipedia.org/wiki/Saint_Lucia_Labour_Party",
+  "since": null,
+  "sinceSrc": null,
+  "why": null
+ },
+ "Samoa": {
+  "party": "Faʻatuatua i le Atua Samoa ua Tasi",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
+ },
+ "Sint Maarten": {
+  "party": "Unified Resilient St. Maarten Movement",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
+ },
+ "St-Barthélemy": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "since not researched in this run; pos not researched; no party named"
+ },
+ "St-Martin": {
+  "party": "Saint-Martinois Rally",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article (Saint-Martinois Rally) infobox gives only historical left-wing position"
+ },
+ "Suriname": {
+  "party": "National Democratic Party",
+  "pos": "centre-left",
+  "posText": "Centre-left (infobox; cn-tagged)",
+  "posSrc": "https://en.wikipedia.org/wiki/National_Democratic_Party_(Suriname)",
+  "since": null,
+  "sinceSrc": null,
+  "why": null
+ },
+ "Vanuatu": {
+  "party": "Leaders Party of Vanuatu",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
+ },
+ "Vietnam": {
+  "party": "Communist Party of Vietnam",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article gives no explicit left-right position"
+ },
+ "Wallis and Futuna": {
+  "party": null,
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "since not researched in this run; pos not researched; no party named"
+ },
+ "Zimbabwe": {
+  "party": "ZANU–PF",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article gives only historical left-wing populism wording"
+ },
+ "Åland": {
+  "party": "Liberals for Åland",
+  "pos": null,
+  "posText": null,
+  "posSrc": null,
+  "since": null,
+  "sinceSrc": null,
+  "why": "Party article infobox blank; no position stated"
+ }
+}
