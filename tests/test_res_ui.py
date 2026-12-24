@@ -204,6 +204,24 @@ def test_overview_replaces_a_conflict_and_leaves_for_other_modes(page):
     assert page.errors == []
 
 
+def test_comparison_takes_over_the_globe_and_gives_it_back(page):
+    reset(page)
+    page.evaluate("()=>{for(const n of ['DR Congo','China'])__atlas.cmp.add(n);openCountry('DR Congo',true)}")
+    settled(page)
+    assert page.evaluate('()=>__atlas.res.arcs().length') > 0
+    page.evaluate('()=>__atlas.cmp.open()')
+    assert page.evaluate('()=>[__atlas.S.cmp.open,__atlas.res.arcs().length,__atlas.world.arcsData().length]') == [True, 0, 0]
+    page.evaluate("()=>openCountry('DR Congo',false)")
+    settled(page)
+    assert page.evaluate('()=>[__atlas.S.cmp.open,__atlas.res.arcs().length===__atlas.world.arcsData().length,__atlas.world.arcsData().length>0]') == [False, True, True]
+    page.evaluate("()=>{__atlas.closeSide();__atlas.cmp.open()}")
+    page.select_option('#resc', 'oil')
+    settled(page)
+    assert page.evaluate('()=>[__atlas.S.cmp.open,__atlas.S.res.id]') == [False, 'oil']
+    page.evaluate("()=>{for(const n of ['DR Congo','China'])__atlas.cmp.remove(n)}")
+    assert page.errors == []
+
+
 def test_every_commodity_and_country_renders(page):
     bad = page.evaluate("""()=>{const out=[],R=__atlas.res;for(const c of R.data().commodities){R.set(c.id,'prod');R.open();if(/undefined|NaN|null/.test(document.querySelector('#card').innerText))out.push(c.id)}
       for(const n in __atlas.S.byName){const h=resCountryHTML(n);if(/undefined|NaN|>null/.test(h))out.push(n)}return out}""")
