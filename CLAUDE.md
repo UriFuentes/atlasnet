@@ -40,12 +40,13 @@ site/                       exactly what the artifact serves
   data/regions/<ISO3>.json  state/province shapes for the election overlay (only countries whose results have regions)
   data/elections/<ISO3>.json + index.json   certified results (187 countries/territories; regions {} = national only)
   data/election-calendar.json               every country's votes with last and next date (redone 2026-12-23; see Election calendar)
-  tools/ (artifact only)    economy scripts + calendar_status.py copied here for scheduled runs
+  tools/ (artifact only)    economy scripts + calendar_status.py copied here for scheduled runs; politics/state.json = scripts and research files of the monthly politics refresh (pipelines/politics/state_bundle.py)
 pipelines/
   politics/   build.py (merges helper outputs, official colours from Wikipedia Module:Political_party, side overrides)
               wiki_sync.py + WIKI_SYNC.md: agent-free check of every chamber against its Wikipedia infobox (sides, seats); report in wiki_sync/report.md
-  worldpol/   Politics mode: vdem_extract.py (V-Dem .RData from their GitHub -> vdem.json) ; leaders_fetch.py -> leaders_parse.py -> leaders_merge.py <work dir> (Wikipedia infoboxes + Wikidata -> leaders.json; fixes.json = date/party decisions with reasons;
+  worldpol/   Politics mode: vdem_extract.py (V-Dem .RData from their GitHub -> vdem.json) ; refresh.py <work dir> after politics.json changes: runs leaders_fetch.py -> leaders_parse.py -> leaders_merge.py (Wikipedia infoboxes + Wikidata) and updates leaders.json: new leaders get a new row, changes for leaders who stayed are only listed (CHECK) until --accept; fixes.json = date/party decisions with reasons, used only while the leader in `for` holds office;
               helper_out/ = gap fills, later files win; LEADERS.md = helper rules, checks/ = spot-check) ; build.py -> site/data/worldpol.json (overrides.json = form / power-holder exceptions with reasons). Rebuild after every politics.json change
+  politics/state_bundle.py   pack / unpack worldpol + calendar v2 state as the artifact's tools/politics/state.json. After a monthly run, unpack the live copy and copy the live data files here, so the repo matches
   economy/    econ_fetch.py → econ_build.py; make_rate_jobs.py + RATES.md (Haiku policy-rate helpers); comtrade.py
   elections/  build_regions.py (Natural Earth admin-1 → regions), ELECTIONS.md (helper rules), validate.py, build.py  [pilot, 29 countries]
               build_regions_world.py, ELECTIONS_WORLD.md, validate_world.py, build_world.py, helper_out_world/  [all other countries, Dec 2026]
@@ -63,7 +64,7 @@ pipelines/
 tests/        Playwright screenshot + frame-timing scripts (headless Chrome + SwiftShader); perf_tiles.py compares an old index.html with the current one; perf_fly.py times camera flights between selected countries (frame times, createImageBitmap, unpainted-tile frames; `gpu` uses the real GPU);
               pytest suites: test_ally_ui.py (Alliances, needs the :8765 server), test_arms_ui.py + test_arms_pipeline.py (coat of arms; perf_arms.py times it), test_stack_ui.py (stacked markers; perf_stack.py times cycling), test_alliances_pipeline.py, test_mil_merge.py; perf_ally.py times timeline play;
               test_conflicts_pipeline.py + test_conf_ui.py (Conflict mode; perf_conf.py times enter/select/deselect); test_patch_ui.py (selection and timeline patches instead of full repaints); test_calendar_ui.py (briefing calendar in the header, with a fake database; GLOBE_GL=<globe.gl.min.js> serves a local globe.gl where jsDelivr is blocked);
-              test_wp_ui.py + test_worldpol_pipeline.py (Politics mode);
+              test_wp_ui.py + test_worldpol_pipeline.py (Politics mode); test_monthly_politics.py (leader changes, state bundle and calendar build in a fresh folder);
               test_regions_world.py (region builder: Crimea/Sevastopol in UKR); test_calendar_status.py (calendar_status rules); test_election_calendar_ui.py (upcoming-elections panel and NEXT ELECTIONS block with a made-up calendar on desktop and phone, plus the shipped calendar for every country; run `-k desktop`, `-k phone` and `-k real` as separate processes); perf_conf.py, perf_ally.py and perf_fly.py take `gpu` to use the real GPU
 ```
 
@@ -112,9 +113,9 @@ Use the claude-artifacts tools (`publish_files`, mode `"patch"`, only the change
 | --- | --- | --- |
 | ATLAS nightly news update | daily 7:34 PM | the artifact database's news docs only (adds today, never deletes older days: the calendar reads them); tags each story's `conflict` ids from data/conflicts.json (only when the story names a party or place; tags with no shared country dropped) |
 | ATLAS monthly conflict refresh | 2nd of month, 9:17 PM | data/conflicts.json, data/conflicts/*, new data/regions/*, tools/conflicts/state.json; Opus orchestrator, Haiku conflict helpers, Sonnet control pass (2 at a time); UCDP/UNHCR/control failures keep last month's values. First run 2 Jan 2027 (issue #19) |
-| ATLAS monthly politics refresh | 1st of month, 9:13 PM | `data/politics.json` only; Opus orchestrator + Haiku scrapers; seats only from certified results; recompute gov/opp sides after elections or coalition changes |
+| ATLAS monthly politics refresh | 1st of month, 9:13 PM | `data/politics.json`, `data/worldpol.json`, `data/election-calendar.json`, `tools/politics/state.json`; Opus orchestrator + Haiku scrapers; seats only from certified results; recompute gov/opp sides after elections or coalition changes; new leaders' dates and positions; held, moved and newly dated votes. A failed step keeps last month's data. First run with all of this: 1 Jan 2027 |
 
-Not yet set up (Uriel was asked, no answer yet): a monthly **economy** refresh (scripts are in `pipelines/economy` and the artifact's `tools/`), and wiring the **election calendar** into the monthly politics refresh.
+Not yet set up (Uriel was asked, no answer yet): a monthly **economy** refresh (scripts are in `pipelines/economy` and the artifact's `tools/`). Results maps are not rebuilt by any task; the politics refresh only names the ones that are out of date.
 
 ## Election calendar
 
@@ -124,12 +125,12 @@ Not yet set up (Uriel was asked, no answer yet): a monthly **economy** refresh (
 
 ## Known gaps
 
-- Election calendar (redone 2026-12-23): some dates rest on the press, Wikipedia or older copies of a law, some deadlines are only the end of the term, and several are likely to move soon. Not yet in a scheduled refresh.
+- Election calendar (redone 2026-12-23): some dates rest on the press, Wikipedia or older copies of a law, some deadlines are only the end of the term, and several are likely to move soon. Checked by the monthly politics refresh.
 - Results map: about half the elections are national only (whole country coloured by the winner, hover shows national shares) because no official regional figures could be sourced or the constituencies don't nest in admin-1 regions. No data (left as gaps on purpose): Venezuela (2024 result disputed, no tally sheets), Ethiopia/Egypt/Pakistan-style seat-only legislatures, provisional-only counts (DR Congo legislative, Chad legislative, Aruba, Cayman, St-Barthélemy, Zambia 2026 presidential), non-partisan legislatures (Gulf states, Pacific islands, Channel Islands). Each helper file's notes/sources explain its gaps.
 - Results map: South Africa is national only (no provincial national-ballot data). Mexico, Peru and Kenya have presidential only. France legislative misses the overseas departments and shows coalitions only; Chile legislative has 11/16 regions; Italy lacks Valle d'Aosta; Russia presidential lacks Perm.
 - Results waiting on certification: Brazil 2026 (due Dec 18, 2026), Spain Nov 29, 2026, US House 2026. The map shows the previous certified elections for these.
 - Economy: trade partners cover ~127 countries (UN Comtrade is slow); some policy rates come from secondary sources; ILO wage figures can be several years old.
 - Alliances: several rows rest on Wikipedia because official sites blocked the helpers; AU Peace and Security Council seats show No information (names unverified) and AU suspensions before 2020 are missing; SCO partners Bahrain, Maldives, Myanmar, UAE and Rio's Cuba are left out (dates/status unsourced); Thailand's post-1977 Manila Pact standing and the Russia–North Korea dates need a working source. Each group's `gaps` field in pipelines/alliances/helper_out says what is missing; GitHub issues track them. Not yet in a scheduled refresh.
 - Conflict mode: no province-level control source for Myanmar, Burkina Faso, Mali JNIM, Pakistan, Balochistan (#14); UCDP 402 grey (#16); XXX-actor candidates skipped (#17); frozen tier rests on UN missions and resolutions since RULAC moved (#23); civilian deaths are sparse (most conflicts have no UN figure). Timeline slider and non-state conflicts are planned (#20, #21).
-- Politics mode: no sourced party position for 32 leaders (Vietnam, Laos, North Korea, several juntas and small states) and no start date for four territories. China is grey ("mixed") because its sources disagree. Unreferenced Wikidata positions and Wikipedia ones tagged "citation needed" are not used. Not yet in a scheduled refresh.
+- Politics mode: no sourced party position for 32 leaders (Vietnam, Laos, North Korea, several juntas and small states) and no start date for four territories. China is grey ("mixed") because its sources disagree. Unreferenced Wikidata positions and Wikipedia ones tagged "citation needed" are not used. Kept current by the monthly politics refresh.
 - Planned phase still to build: Economic organisations globe mode (reuse the Alliances engine: members light up, stripes, dashboard, timeline).

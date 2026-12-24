@@ -51,6 +51,7 @@ def articles(titles, prop='revisions|pageprops', rv=True):
 if __name__ == '__main__':
     wp = json.load(open(HERE.parent.parent / 'site/data/worldpol.json', encoding='utf-8'))['countries']
     who = {n: r['name'] for n, r in wp.items() if r['who'] != 'none' and r.get('name')}
+    TITLES.update(json.load(open(HERE / 'fixes.json', encoding='utf-8')).get('titles', {}))  # {leader name: article title}, added by monthly runs
     got = articles(sorted({TITLES.get(x, x) for x in who.values()}))
     art = {x: got[TITLES.get(x, x)] for x in who.values() if TITLES.get(x, x) in got}
     # party articles: links in each infobox's party field

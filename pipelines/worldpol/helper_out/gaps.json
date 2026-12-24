@@ -1,5 +1,6 @@
 {
  "Afghanistan": {
+  "leader": "Hibatullah Akhundzada",
   "party": null,
   "pos": null,
   "posText": null,
@@ -9,6 +10,7 @@
   "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
  },
  "British Virgin Islands": {
+  "leader": "Natalio Wheatley",
   "party": "Virgin Islands Party",
   "pos": null,
   "posText": null,
@@ -18,6 +20,7 @@
   "why": "Party article gives no explicit position; cited news source in HTML comment not opened"
  },
  "Burkina Faso": {
+  "leader": "Ibrahim Traoré",
   "party": null,
   "pos": null,
   "posText": null,
@@ -27,6 +30,7 @@
   "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
  },
  "Cayman Islands": {
+  "leader": "André Ebanks",
   "party": "Caymanian Community Party",
   "pos": null,
   "posText": null,
@@ -36,6 +40,7 @@
   "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
  },
  "Central African Republic": {
+  "leader": "Faustin-Archange Touadéra",
   "party": "United Hearts Movement",
   "pos": null,
   "posText": null,
@@ -45,6 +50,7 @@
   "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
  },
  "Chile": {
+  "leader": "José Antonio Kast",
   "party": "Republican Party",
   "pos": "far-right",
   "posText": "Far-right politics (infobox political_position)",
@@ -54,6 +60,7 @@
   "why": null
  },
  "China": {
+  "leader": "Xi Jinping",
   "party": "Chinese Communist Party",
   "pos": null,
   "posText": null,
@@ -63,6 +70,7 @@
   "why": "Party article infobox political_position not set; body gives no current position statement"
  },
  "Cuba": {
+  "leader": "Miguel Díaz-Canel",
   "party": "Communist Party of Cuba",
   "pos": null,
   "posText": null,
@@ -72,6 +80,7 @@
   "why": "Party article body has no current position; Wikipedia only categorises it as far-left"
  },
  "Falkland Islands": {
+  "leader": "Colin Martin-Reynolds",
   "party": null,
   "pos": null,
   "posText": null,
@@ -81,6 +90,7 @@
   "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
  },
  "French Polynesia": {
+  "leader": "Moetai Brotherson",
   "party": null,
   "pos": null,
   "posText": null,
@@ -90,6 +100,7 @@
   "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
  },
  "Guinea": {
+  "leader": "Mamady Doumbouya",
   "party": "Generation for Modernity and Development",
   "pos": null,
   "posText": null,
@@ -99,6 +110,7 @@
   "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
  },
  "Guinea-Bissau": {
+  "leader": "Horta Inta-A Na Man",
   "party": null,
   "pos": null,
   "posText": null,
@@ -108,6 +120,7 @@
   "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
  },
  "Hong Kong": {
+  "leader": "John Lee",
   "party": null,
   "pos": null,
   "posText": null,
@@ -117,6 +130,7 @@
   "why": "No party; not checked for a non-partisan statement in this run"
  },
  "Kiribati": {
+  "leader": "Taneti Maamau",
   "party": "Tobwaan Kiribati Party",
   "pos": null,
   "posText": null,
@@ -126,6 +140,7 @@
   "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
  },
  "Kyrgyzstan": {
+  "leader": "Sadyr Japarov",
   "party": "Mekenchil",
   "pos": "right-wing",
   "posText": "Right-wing politics (infobox; cn-tagged)",
@@ -135,6 +150,7 @@
   "why": null
  },
  "Laos": {
+  "leader": "Thongloun Sisoulith",
   "party": "Lao People's Revolutionary Party",
   "pos": null,
   "posText": null,
@@ -144,6 +160,7 @@
   "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
  },
  "Lesotho": {
+  "leader": "Sam Matekane",
   "party": "Revolution for Prosperity",
   "pos": null,
   "posText": null,
@@ -153,6 +170,7 @@
   "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
  },
  "Libya": {
+  "leader": "Abdul Hamid Dbeibeh",
   "party": null,
   "pos": null,
   "posText": null,
@@ -162,6 +180,7 @@
   "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
  },
  "Macao": {
+  "leader": "Sam Hou Fai",
   "party": null,
   "pos": null,
   "posText": null,
@@ -171,6 +190,7 @@
   "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
  },
  "Madagascar": {
+  "leader": "Michael Randrianirina",
   "party": null,
   "pos": null,
   "posText": null,
@@ -180,6 +200,7 @@
   "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
  },
  "Mauritania": {
+  "leader": "Mohamed Ould Ghazouani",
   "party": "Equity Party",
   "pos": null,
   "posText": null,
@@ -189,6 +210,7 @@
   "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
  },
  "Micronesia": {
+  "leader": "Wesley Simina",
   "party": null,
   "pos": null,
   "posText": null,
@@ -198,6 +220,7 @@
   "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
  },
  "Moldova": {
+  "leader": "Vasile Tofan",
   "party": null,
   "pos": null,
   "posText": null,
@@ -207,6 +230,7 @@
   "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
  },
  "Montserrat": {
+  "leader": "Reuben Meade",
   "party": "United Alliance",
   "pos": null,
   "posText": null,
@@ -216,6 +240,7 @@
   "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
  },
  "Niger": {
+  "leader": "Abdourahamane Tiani",
   "party": null,
   "pos": null,
   "posText": null,
@@ -225,6 +250,7 @@
   "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
  },
  "Norfolk Island": {
+  "leader": "Scott Mason",
   "party": null,
   "pos": null,
   "posText": null,
@@ -234,6 +260,7 @@
   "why": "since not researched in this run; pos not researched; no party named"
  },
  "North Korea": {
+  "leader": "Kim Jong Un",
   "party": "Workers' Party of Korea",
   "pos": null,
   "posText": null,
@@ -243,6 +270,7 @@
   "why": "Infobox position blank by RfC consensus; only category far-left"
  },
  "Papua New Guinea": {
+  "leader": "James Marape",
   "party": "Pangu Pati",
   "pos": null,
   "posText": null,
@@ -252,6 +280,7 @@
   "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
  },
  "Pitcairn Is.": {
+  "leader": "Shawn Christian",
   "party": null,
   "pos": null,
   "posText": null,
@@ -261,6 +290,7 @@
   "why": "since not researched in this run; pos not researched; no party named"
  },
  "Romania": {
+  "leader": "Luca Niculescu",
   "party": null,
   "pos": null,
   "posText": null,
@@ -270,6 +300,7 @@
   "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
  },
  "Saint Helena": {
+  "leader": "Rebecca Cairns-Wicks",
   "party": null,
   "pos": null,
   "posText": null,
@@ -279,6 +310,7 @@
   "why": "Party null in job; no source opened for a non-partisan or no-party statement in this run"
  },
  "Saint Lucia": {
+  "leader": "Philip J. Pierre",
   "party": "Saint Lucia Labour Party",
   "pos": "centre-left",
   "posText": "Centre-left (infobox; cn-tagged)",
@@ -288,6 +320,7 @@
   "why": null
  },
  "Samoa": {
+  "leader": "Laʻauli Leuatea Schmidt",
   "party": "Faʻatuatua i le Atua Samoa ua Tasi",
   "pos": null,
   "posText": null,
@@ -297,6 +330,7 @@
   "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
  },
  "Sint Maarten": {
+  "leader": "Luc Mercelina",
   "party": "Unified Resilient St. Maarten Movement",
   "pos": null,
   "posText": null,
@@ -306,6 +340,7 @@
   "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
  },
  "St-Barthélemy": {
+  "leader": "Xavier Lédée",
   "party": null,
   "pos": null,
   "posText": null,
@@ -315,6 +350,7 @@
   "why": "since not researched in this run; pos not researched; no party named"
  },
  "St-Martin": {
+  "leader": "Louis Mussington",
   "party": "Saint-Martinois Rally",
   "pos": null,
   "posText": null,
@@ -324,6 +360,7 @@
   "why": "Party article (Saint-Martinois Rally) infobox gives only historical left-wing position"
  },
  "Suriname": {
+  "leader": "Jennifer Geerlings-Simons",
   "party": "National Democratic Party",
   "pos": "centre-left",
   "posText": "Centre-left (infobox; cn-tagged)",
@@ -333,6 +370,7 @@
   "why": null
  },
  "Vanuatu": {
+  "leader": "Jotham Napat",
   "party": "Leaders Party of Vanuatu",
   "pos": null,
   "posText": null,
@@ -342,6 +380,7 @@
   "why": "Party article infobox political_position blank and no explicit current position in body text (Wikipedia article fetched)"
  },
  "Vietnam": {
+  "leader": "Tô Lâm",
   "party": "Communist Party of Vietnam",
   "pos": null,
   "posText": null,
@@ -351,6 +390,7 @@
   "why": "Party article gives no explicit left-right position"
  },
  "Wallis and Futuna": {
+  "leader": "Blaise Gourtay",
   "party": null,
   "pos": null,
   "posText": null,
@@ -360,6 +400,7 @@
   "why": "since not researched in this run; pos not researched; no party named"
  },
  "Zimbabwe": {
+  "leader": "Emmerson Mnangagwa",
   "party": "ZANU–PF",
   "pos": null,
   "posText": null,
@@ -369,6 +410,7 @@
   "why": "Party article gives only historical left-wing populism wording"
  },
  "Åland": {
+  "leader": "Katrin Sjögren",
   "party": "Liberals for Åland",
   "pos": null,
   "posText": null,

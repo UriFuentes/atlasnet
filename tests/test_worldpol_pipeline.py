@@ -1,4 +1,5 @@
 """World politics data: rules and invariants of pipelines/worldpol/build.py."""
+import datetime
 import importlib.util
 import json
 import pathlib
@@ -30,7 +31,7 @@ def test_every_researched_fact_has_a_source():
         for a, s in (('since', 'sinceSrc'), ('pos', 'posSrc')):
             assert (a in r) == (s in r), n
             if a in r: assert re.match(r'https?://', r[s]), n
-        if 'since' in r: assert re.fullmatch(r'\d{4}(-\d\d(-\d\d)?)?', r['since']) and '1950' < r['since'] <= '2026-12-31', n
+        if 'since' in r: assert re.fullmatch(r'\d{4}(-\d\d(-\d\d)?)?', r['since']) and '1950' < r['since'] <= datetime.date.today().isoformat(), n
 
 
 def test_built_file_is_current():
