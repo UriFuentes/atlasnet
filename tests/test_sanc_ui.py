@@ -192,3 +192,20 @@ def test_shipped_data_draws_every_programme(browser):
         assert 'undefined' not in t and 'null' not in t
     assert pg.errors == [], pg.errors
     pg.context.close()
+
+
+def test_switching_with_the_other_arc_modes(browser):
+    pg = boot(browser)
+    pg.evaluate('__atlas.sanc.open("us")')
+    for m, cls in (('res', 'res'), ('sanc', 'sanc'), ('ally', 'ally'), ('sanc', 'sanc'), ('trade', 'trade'), ('rel', 'rel'), ('sanc', 'sanc')):
+        pg.select_option('#mode', m)
+        pg.wait_for_function(f'document.body.classList.contains("{cls}")')
+        pg.wait_for_timeout(600)
+        assert pg.evaluate('__atlas.S.sanc.sel') is None
+        a = pg.evaluate('__atlas.world.arcsData().map(a=>!!a.sanc)')
+        assert all(a) and len(a) == pg.evaluate('__atlas.sanc.arcs().length') if m == 'sanc' else not any(a), (m, a[:5])
+    pg.evaluate('__atlas.openCountry("Iran",true)')
+    tabs = pg.eval_on_selector_all('#card [data-tab]', 'e=>e.map(x=>[x.dataset.tab,x.scrollWidth<=x.clientWidth+1])')
+    assert len(tabs) == 8 and all(ok for _, ok in tabs), tabs
+    assert pg.errors == [], pg.errors
+    pg.context.close()
