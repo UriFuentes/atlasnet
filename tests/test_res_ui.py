@@ -147,6 +147,7 @@ def test_overview(page):
     for s in ('World output', 'DR Congo', 'LARGEST IMPORTERS', 'REFINED OUTPUT', 'RESERVES', 'SOURCES'):
         assert s.lower() in t.lower()
     shot(page, 'overview')
+    assert page.evaluate('__atlas.sideOn()') is True  # Escape closes it and the globe makes room
     page.evaluate("__atlas.res.set('oil')")  # the open overview follows the picker
     assert 'LARGEST CONSUMERS' in page.inner_text('#card')
     shot(page, 'overview-oil')

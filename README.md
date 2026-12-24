@@ -29,6 +29,7 @@ tests/                Playwright screenshot and frame-timing scripts used during
 
 - **News**: stories as pulsing points and arcs, countries shaded by dominant story category.
 - **Economy**: globe recoloured by an indicator; Economy tab with 10-year charts, IMF forecasts (dotted), regional/world comparison, world ranks.
+- **Resources**: who produces and who imports 31 energy and mineral commodities; select a country to see its buyers or suppliers.
 - **Politics**: chamber seat charts with Party, Bloc (with an Overlay switch) and Alignment views; seats orbit between seatings.
 
 ## Data refresh
