@@ -252,3 +252,39 @@ def test_phone_swipe_sections(phone):
     pg.click('#close')
     pg.wait_for_timeout(500)
     assert pg.is_visible('#cmptray')
+
+
+def test_desktop_relations_pair_returns_after_compare(desk):
+    """Compare opened over a Relations pair hides the pair's arc and tags, and closing it brings the pair back"""
+    pin(desk, 'France', 'Brazil', open=False)
+    desk.evaluate("()=>{__atlas.setMode('rel');__atlas.rel.set('Germany','Italy')}")
+    desk.wait_for_function('document.querySelector("#sidehead").textContent==="RELATIONS"')
+    desk.click('#cmptray [data-cmpo]')
+    st = '''()=>({open:__atlas.S.cmp.open,head:document.querySelector('#sidehead').textContent,b:__atlas.S.rel.b,tags:__atlas.world.htmlElementsData().length,arcs:__atlas.world.arcsData().length})'''
+    s = desk.evaluate(st)
+    assert s['open'] and s['head'] == 'COMPARE' and s['b'] == 'Italy' and s['arcs'] == 0 and s['tags'] == 2
+    desk.click('#close')
+    s = desk.evaluate(st)
+    assert not s['open'] and s['head'] == 'RELATIONS' and s['b'] == 'Italy' and s['tags'] == 2 and s['arcs'] == 1
+    assert desk.evaluate("document.querySelector('#side').offsetWidth") < 600
+
+
+def test_desktop_relations_pick_leaves_compare(desk):
+    pin(desk, 'France', 'Brazil', open=False)
+    desk.evaluate("()=>{__atlas.setMode('rel');__atlas.rel.set('Germany',null)}")
+    desk.click('#cmptray [data-cmpo]')
+    desk.evaluate("()=>__atlas.rel.pick('Spain')")
+    assert desk.evaluate("()=>[__atlas.S.cmp.open,__atlas.S.rel.a,__atlas.S.rel.b,document.querySelector('#sidehead').textContent,document.body.classList.contains('cmp')]") == [False, 'Germany', 'Spain', 'RELATIONS', False]
+    desk.evaluate("()=>{__atlas.rel.set(null,null);__atlas.setMode('news')}")
+    assert desk.evaluate("()=>__atlas.sideOn()") is False
+
+
+def test_desktop_neighbour_tags_do_not_overlap(desk):
+    for names in (('Portugal', 'Spain', 'China'), ('Belgium', 'Netherlands', 'Luxembourg', 'France')):
+        pin(desk, *names)
+        desk.wait_for_timeout(2500)
+        r = desk.evaluate("()=>__atlas.world.htmlElementsData().map(d=>{const q=d.el.querySelector('.n').getBoundingClientRect();return [q.left,q.top,q.right,q.bottom]})")
+        assert len(r) == len(names)
+        for i, a in enumerate(r):
+            for b in r[i + 1:]:
+                assert a[2] <= b[0] or b[2] <= a[0] or a[3] <= b[1] or b[3] <= a[1], (names, r)
