@@ -1,0 +1,342 @@
+{
+ "Afghanistan": {
+  "leader": "Hibatullah Akhundzada",
+  "office": "Supreme Leader",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "British Virgin Islands": {
+  "leader": "Natalio Wheatley",
+  "office": "Premier",
+  "party": "Virgin Islands Party",
+  "need": [
+   "pos"
+  ]
+ },
+ "Burkina Faso": {
+  "leader": "Ibrahim Traoré",
+  "office": "President of the Patriotic Movement for Safeguard and Restoration",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "Cayman Islands": {
+  "leader": "André Ebanks",
+  "office": "Premier",
+  "party": "Caymanian Community Party",
+  "need": [
+   "pos"
+  ]
+ },
+ "Central African Republic": {
+  "leader": "Faustin-Archange Touadéra",
+  "office": "President",
+  "party": "United Hearts Movement",
+  "need": [
+   "pos"
+  ]
+ },
+ "Chile": {
+  "leader": "José Antonio Kast",
+  "office": "President",
+  "party": "Republican Party",
+  "need": [
+   "pos"
+  ]
+ },
+ "China": {
+  "leader": "Xi Jinping",
+  "office": "President",
+  "party": "Chinese Communist Party",
+  "need": [
+   "pos"
+  ]
+ },
+ "Cuba": {
+  "leader": "Miguel Díaz-Canel",
+  "office": "President",
+  "party": "Communist Party of Cuba",
+  "need": [
+   "pos"
+  ]
+ },
+ "Falkland Islands": {
+  "leader": "Colin Martin-Reynolds",
+  "office": "Governor (represents the King; Chief Executive Andrea Clausen heads the administration)",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "French Polynesia": {
+  "leader": "Moetai Brotherson",
+  "office": "President of French Polynesia",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "Guinea": {
+  "leader": "Mamady Doumbouya",
+  "office": "President",
+  "party": "Generation for Modernity and Development",
+  "need": [
+   "pos"
+  ]
+ },
+ "Guinea-Bissau": {
+  "leader": "Horta Inta-A Na Man",
+  "office": "Transitional President",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "Hong Kong": {
+  "leader": "John Lee",
+  "office": "Chief Executive",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "Kiribati": {
+  "leader": "Taneti Maamau",
+  "office": "President",
+  "party": "Tobwaan Kiribati Party",
+  "need": [
+   "pos"
+  ]
+ },
+ "Kyrgyzstan": {
+  "leader": "Sadyr Japarov",
+  "office": "President",
+  "party": "Mekenchil",
+  "need": [
+   "pos"
+  ]
+ },
+ "Laos": {
+  "leader": "Thongloun Sisoulith",
+  "office": "President",
+  "party": "Lao People's Revolutionary Party",
+  "need": [
+   "pos"
+  ]
+ },
+ "Lesotho": {
+  "leader": "Sam Matekane",
+  "office": "Prime Minister",
+  "party": "Revolution for Prosperity",
+  "need": [
+   "pos"
+  ]
+ },
+ "Libya": {
+  "leader": "Abdul Hamid Dbeibeh",
+  "office": "Prime Minister (GNU)",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "Macao": {
+  "leader": "Sam Hou Fai",
+  "office": "Chief Executive",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "Madagascar": {
+  "leader": "Michael Randrianirina",
+  "office": "President",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "Mauritania": {
+  "leader": "Mohamed Ould Ghazouani",
+  "office": "President",
+  "party": "Equity Party",
+  "need": [
+   "pos"
+  ]
+ },
+ "Micronesia": {
+  "leader": "Wesley Simina",
+  "office": "President",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "Moldova": {
+  "leader": "Vasile Tofan",
+  "office": "Prime Minister",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "Montserrat": {
+  "leader": "Reuben Meade",
+  "office": "Premier",
+  "party": "United Alliance",
+  "need": [
+   "pos"
+  ]
+ },
+ "Niger": {
+  "leader": "Abdourahamane Tiani",
+  "office": "Transitional President",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "Norfolk Island": {
+  "leader": "Scott Mason",
+  "office": "Lead Administrator, Norfolk Island Regional Council",
+  "party": null,
+  "need": [
+   "pos",
+   "since"
+  ]
+ },
+ "North Korea": {
+  "leader": "Kim Jong Un",
+  "office": "President of the State Affairs Commission",
+  "party": "Workers' Party of Korea",
+  "need": [
+   "pos"
+  ]
+ },
+ "Papua New Guinea": {
+  "leader": "James Marape",
+  "office": "Prime Minister",
+  "party": "Pangu Pati",
+  "need": [
+   "pos"
+  ]
+ },
+ "Pitcairn Is.": {
+  "leader": "Shawn Christian",
+  "office": "Mayor",
+  "party": null,
+  "need": [
+   "pos",
+   "since"
+  ]
+ },
+ "Romania": {
+  "leader": "Luca Niculescu",
+  "office": "Prime Minister",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "Saint Helena": {
+  "leader": "Rebecca Cairns-Wicks",
+  "office": "Chief Minister",
+  "party": null,
+  "need": [
+   "pos"
+  ]
+ },
+ "Saint Lucia": {
+  "leader": "Philip J. Pierre",
+  "office": "Prime Minister",
+  "party": "Saint Lucia Labour Party",
+  "need": [
+   "pos"
+  ]
+ },
+ "Samoa": {
+  "leader": "Laʻauli Leuatea Schmidt",
+  "office": "Prime Minister",
+  "party": "Faʻatuatua i le Atua Samoa ua Tasi",
+  "need": [
+   "pos"
+  ]
+ },
+ "Sint Maarten": {
+  "leader": "Luc Mercelina",
+  "office": "Prime Minister",
+  "party": "Unified Resilient St. Maarten Movement",
+  "need": [
+   "pos"
+  ]
+ },
+ "St-Barthélemy": {
+  "leader": "Xavier Lédée",
+  "office": "President of the Territorial Council",
+  "party": null,
+  "need": [
+   "pos",
+   "since"
+  ]
+ },
+ "St-Martin": {
+  "leader": "Louis Mussington",
+  "office": "President of the Territorial Council",
+  "party": "Saint-Martinois Rally",
+  "need": [
+   "pos"
+  ]
+ },
+ "Suriname": {
+  "leader": "Jennifer Geerlings-Simons",
+  "office": "President",
+  "party": "National Democratic Party",
+  "need": [
+   "pos"
+  ]
+ },
+ "Vanuatu": {
+  "leader": "Jotham Napat",
+  "office": "Prime Minister",
+  "party": "Leaders Party of Vanuatu",
+  "need": [
+   "pos"
+  ]
+ },
+ "Vietnam": {
+  "leader": "Tô Lâm",
+  "office": "President",
+  "party": "Communist Party of Vietnam",
+  "need": [
+   "pos"
+  ]
+ },
+ "Wallis and Futuna": {
+  "leader": "Blaise Gourtay",
+  "office": "Prefect-Administrator Superior",
+  "party": null,
+  "need": [
+   "pos",
+   "since"
+  ]
+ },
+ "Zimbabwe": {
+  "leader": "Emmerson Mnangagwa",
+  "office": "President",
+  "party": "ZANU–PF",
+  "need": [
+   "pos"
+  ]
+ },
+ "Åland": {
+  "leader": "Katrin Sjögren",
+  "office": "Premier (Lantråd)",
+  "party": "Liberals for Åland",
+  "need": [
+   "pos"
+  ]
+ }
+}

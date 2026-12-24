@@ -1,0 +1,178 @@
+{
+ "_about": "Orchestrator decisions for leaders_merge.py, each with its reason. tenure: start of the unbroken spell as head of state or government where the two sources differ by more than 31 days or one of them misreads it ('wp' = the leader's Wikipedia article, 'wd' = the Wikidata item states it). party: article to use when the first link in the infobox is not the current party. research: filled by the helper pass (helper_out/).",
+ "tenure": {
+  "Argentina": [
+   "2023-12-10",
+   "wp",
+   "Wikidata's earlier row is a party post"
+  ],
+  "Bahrain": [
+   "1999-03-06",
+   "wp",
+   "Emir from 1999, king since 2002"
+  ],
+  "Brunei": [
+   "1967-10-05",
+   "wd",
+   "Sultan since 1967; also prime minister since 1984"
+  ],
+  "Comoros": [
+   "2019-04-03",
+   "wp",
+   "Handed over power from February to April 2019 for the election"
+  ],
+  "Croatia": [
+   "2016-10-19",
+   "wp",
+   "Earlier row is a party post"
+  ],
+  "Equatorial Guinea": [
+   "1979-08-03",
+   "wd",
+   "Head of state since the 1979 coup"
+  ],
+  "Gabon": [
+   "2023-08-30",
+   "wd",
+   "Transitional president from 2023, elected president in 2025"
+  ],
+  "Greece": [
+   "2019-07-08",
+   "wd",
+   "A caretaker cabinet served for a month between the two 2023 elections"
+  ],
+  "Italy": [
+   "2022-10-22",
+   "wp",
+   "Earlier row is a party post"
+  ],
+  "Kazakhstan": [
+   "2019-03-20",
+   "wd",
+   "Acting president from March 2019"
+  ],
+  "Myanmar": [
+   "2021-08-01",
+   "wp",
+   "Prime minister from August 2021, president since 2026"
+  ],
+  "Niger": [
+   "2023-07-28",
+   "wd",
+   "Head of the junta from July 2023, president since 2025"
+  ],
+  "Northern Mariana Islands": [
+   "2025-07-23",
+   "wd",
+   "Earlier row is lieutenant governor"
+  ],
+  "Russia": [
+   "1999-08-09",
+   "wd",
+   "Prime minister 1999, president 2000-2008, prime minister 2008-2012, president since 2012"
+  ],
+  "South Sudan": [
+   "2011-07-09",
+   "wp",
+   "President since independence; led the autonomous region from 2005"
+  ],
+  "Spain": [
+   "2018-06-02",
+   "wp",
+   "Wikidata's row is the current term only"
+  ],
+  "Sudan": [
+   "2019-04-12",
+   "wp",
+   "Led the military council, then the Sovereignty Council"
+  ],
+  "Syria": [
+   "2024-12-08",
+   "wp",
+   "De facto leader from December 2024, president since January 2025"
+  ],
+  "Tajikistan": [
+   "1992-11-20",
+   "wp",
+   "Head of state as chairman of the Supreme Soviet from 1992, president since 1994"
+  ],
+  "United Kingdom": [
+   "2026-07-20",
+   "wd",
+   null
+  ],
+  "Vietnam": [
+   "2026-04-07",
+   "wp",
+   "President since April 2026 (and from May to October 2024); Communist Party leader since August 2024"
+  ],
+  "Yemen": [
+   "2022-04-07",
+   "wp",
+   null
+  ],
+  "Macao": [
+   "2024-12-20",
+   "wp",
+   null
+  ],
+  "Guernsey": [
+   "2025-07-01",
+   "wp",
+   null
+  ],
+  "Nauru": [
+   "2023-10-30",
+   "wp",
+   null
+  ],
+  "Guinea-Bissau": [
+   "2025-11-27",
+   "wp",
+   null
+  ],
+  "Côte d'Ivoire": [
+   "2011-04-11",
+   "wp",
+   "Disputed with Laurent Gbagbo from 4 December 2010 to 11 April 2011"
+  ]
+ },
+ "skip": {
+  "Israel": "Netanyahu's term ended on 10 December 2026; politics.json (3 December) still names him"
+ },
+ "party": {
+  "Argentina": "La Libertad Avanza",
+  "Cayman Islands": "Caymanian Community Party",
+  "Myanmar": "Union Solidarity and Development Party",
+  "Cyprus": "Independent politician",
+  "Northern Mariana Islands": "Independent politician",
+  "Sint Maarten": "Unified Resilient St. Maarten Movement",
+  "French Polynesia": null,
+  "Chile": "Independent politician",
+  "Guinea": "Generation for Modernity and Development",
+  "Côte d'Ivoire": "Rally of Houphouëtists for Democracy and Peace",
+  "Algeria": null
+ },
+ "partyNote": {
+  "Chile": "Elected as the Republican Party candidate; independent since 2026",
+  "Guatemala": "Left Movimiento Semilla in 2026",
+  "Senegal": "Left PASTEF in 2026",
+  "Algeria": "National Liberation Front membership is listed as 1991 to 2019; no current party is given",
+  "French Polynesia": "Tāvini Huiraʻatira membership is listed as 2004 to 2026; no current party is given"
+ },
+ "lead": {
+  "_about": "explicit placement in the article's opening text, for party articles without a usable position field",
+  "Bharatiya Janata Party": [
+   "right",
+   "Right-wing to far-right"
+  ],
+  "Gerindra Party": [
+   "right",
+   "Right-wing populist"
+  ],
+  "Social Democratic Alliance": [
+   "centre-left",
+   "Centre-left"
+  ]
+ }
+}

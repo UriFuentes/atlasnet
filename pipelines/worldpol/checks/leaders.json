@@ -1,0 +1,298 @@
+{
+ "Indonesia": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Prabowo_Subianto",
+   "https://en.wikipedia.org/wiki/Gerindra_Party"
+  ]
+ },
+ "Russia": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "Infobox: party 'non-partisan, affiliated since 2001'. Head of government unbroken from 9 Aug 1999.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Vladimir_Putin",
+   "https://en.wikipedia.org/wiki/United_Russia"
+  ]
+ },
+ "Uzbekistan": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "Infobox lists UzLiDeP (2016-present); lead says he is a member of New Uzbekistan Party. Party article: 'centre to centre-right', changed to self-proclaimed centrism at 2026 congress. PM from 12 Dec 2003, unbroken.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Shavkat_Mirziyoyev",
+   "https://en.wikipedia.org/wiki/New_Uzbekistan_Party"
+  ]
+ },
+ "Cameroon": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Paul_Biya",
+   "https://en.wikipedia.org/wiki/Cameroon_People's_Democratic_Movement"
+  ]
+ },
+ "Laos": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "PM from 20 Apr 2016, President from 22 Mar 2021, unbroken. LPRP article gives no political position (null is consistent).",
+  "src": [
+   "https://en.wikipedia.org/wiki/Thongloun_Sisoulith",
+   "https://en.wikipedia.org/wiki/Lao_People's_Revolutionary_Party"
+  ]
+ },
+ "Syria": {
+  "holder": "ok",
+  "since": "unsure",
+  "pos": "ok",
+  "detail": "Infobox: 'Leader of Syria' (de facto) from 8 Dec 2024, 'President of Syria' from 29 Jan 2025. Stored since 2024-12-08 is the de facto start; the formal presidency starts 2025-01-29. Stored office is 'President'. Independent per infobox.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ahmed_al-Sharaa"
+  ]
+ },
+ "Sudan": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "Leader of Sudan from 12 Apr 2019 (infobox); party Independent.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Abdel_Fattah_al-Burhan"
+  ]
+ },
+ "Greece": {
+  "holder": "ok",
+  "since": "wrong",
+  "pos": "ok",
+  "detail": "Infobox: PM 8 Jul 2019 to 25 May 2023, then caretaker (Ioannis Sarmas) until 26 Jun 2023, PM again from 26 Jun 2023. Unbroken current spell starts 2023-06-26, not 2019-07-08. New Democracy: centre-right.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kyriakos_Mitsotakis",
+   "https://en.wikipedia.org/wiki/New_Democracy_(Greece)"
+  ]
+ },
+ "Tajikistan": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "De facto leader from 20 Nov 1992 (chairman of Supreme Soviet), president from 16 Nov 1994; unbroken.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Emomali_Rahmon",
+   "https://en.wikipedia.org/wiki/People's_Democratic_Party_of_Tajikistan"
+  ]
+ },
+ "Côte d'Ivoire": {
+  "holder": "ok",
+  "since": "unsure",
+  "pos": "wrong",
+  "detail": "Infobox: president term start 11 Apr 2011, disputed with Gbagbo from 4 Dec 2010. Party: infobox lists PDCI-RDA only 'before 1994'; current party is Rally of the Republicans (1994-present), position 'Centre' (not centre-right).",
+  "src": [
+   "https://en.wikipedia.org/wiki/Alassane_Ouattara",
+   "https://en.wikipedia.org/wiki/Democratic_Party_of_Ivory_Coast_–_African_Democratic_Rally",
+   "https://en.wikipedia.org/wiki/Rally_of_the_Republicans"
+  ]
+ },
+ "Canada": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "Liberal Party article: 'centre to centre-left'; first step = centre, as stored.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mark_Carney",
+   "https://en.wikipedia.org/wiki/Liberal_Party_of_Canada"
+  ]
+ },
+ "Antigua and Barbuda": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Gaston_Browne",
+   "https://en.wikipedia.org/wiki/Antigua_and_Barbuda_Labour_Party"
+  ]
+ },
+ "Marshall Islands": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "Infobox term start 3 Jan 2024 (stored month 2024-01 is consistent); party Independent.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Hilda_Heine"
+  ]
+ },
+ "St. Vincent and the Grenadines": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Godwin_Friday",
+   "https://en.wikipedia.org/wiki/New_Democratic_Party_(Saint_Vincent_and_the_Grenadines)"
+  ]
+ },
+ "Ecuador": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Daniel_Noboa",
+   "https://en.wikipedia.org/wiki/National_Democratic_Action_(Ecuador)"
+  ]
+ },
+ "Fiji": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Sitiveni_Rabuka",
+   "https://en.wikipedia.org/wiki/People's_Alliance_(Fiji)"
+  ]
+ },
+ "Denmark": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Mette_Frederiksen",
+   "https://en.wikipedia.org/wiki/Social_Democrats_(Denmark)"
+  ]
+ },
+ "Equatorial Guinea": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "Chairman of Supreme Military Council from 3 Aug 1979, unbroken into presidency.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Teodoro_Obiang_Nguema_Mbasogo",
+   "https://en.wikipedia.org/wiki/Democratic_Party_of_Equatorial_Guinea"
+  ]
+ },
+ "Djibouti": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "Party article: 'centre-left to left-wing'; first step = centre-left, as stored.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ismaïl_Omar_Guelleh",
+   "https://en.wikipedia.org/wiki/People's_Rally_for_Progress"
+  ]
+ },
+ "Venezuela": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "Acting president from 5 Jan 2026 (infobox); also still vice president per infobox.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Delcy_Rodríguez",
+   "https://en.wikipedia.org/wiki/United_Socialist_Party_of_Venezuela"
+  ]
+ },
+ "Bosnia and Herzegovina": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Borjana_Krišto",
+   "https://en.wikipedia.org/wiki/Croatian_Democratic_Union_of_Bosnia_and_Herzegovina"
+  ]
+ },
+ "Curaçao": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Gilmar_Pisas",
+   "https://en.wikipedia.org/wiki/Movement_for_the_Future_of_Curaçao"
+  ]
+ },
+ "Iceland": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Kristrún_Frostadóttir",
+   "https://en.wikipedia.org/wiki/Social_Democratic_Alliance"
+  ]
+ },
+ "Andorra": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Xavier_Espot_Zamora",
+   "https://en.wikipedia.org/wiki/Democrats_for_Andorra"
+  ]
+ },
+ "New Zealand": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "Infobox notes caretaker status since 7 Nov 2026 (footnote); still PM, so the stored date stands.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Christopher_Luxon",
+   "https://en.wikipedia.org/wiki/New_Zealand_National_Party"
+  ]
+ },
+ "Oman": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "Reign from 11 Jan 2020. Article: 'Political parties are banned'.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Haitham_bin_Tariq"
+  ]
+ },
+ "Turks and Caicos Islands": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Washington_Misick",
+   "https://en.wikipedia.org/wiki/Progressive_National_Party_(Turks_and_Caicos_Islands)"
+  ]
+ },
+ "Cabo Verde": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Francisco_Carvalho",
+   "https://en.wikipedia.org/wiki/African_Party_for_the_Independence_of_Cape_Verde"
+  ]
+ },
+ "Armenia": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "ok",
+  "detail": "",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nikol_Pashinyan",
+   "https://en.wikipedia.org/wiki/Civil_Contract_(Armenia)"
+  ]
+ },
+ "Saudi Arabia": {
+  "holder": "ok",
+  "since": "ok",
+  "pos": "unsure",
+  "detail": "Reign from 23 Jan 2015 (infobox). The article text opened does not state that there are no political parties, so the 'none' position is not confirmed from that source.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia"
+  ]
+ }
+}
