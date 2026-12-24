@@ -1,86 +1,107 @@
 {
  "Chile": {
+  "leader": "José Antonio Kast",
   "why": "Independent since 2026 (leader article); see fixes.json"
  },
  "Afghanistan": {
+  "leader": "Hibatullah Akhundzada",
   "pos": "far-right",
   "posText": "Far-right",
   "posSrc": "https://en.wikipedia.org/wiki/Taliban",
   "party": "Taliban"
  },
  "North Korea": {
+  "leader": "Kim Jong Un",
   "why": "Only an unreferenced Wikidata statement gives a position; not used"
  },
  "Cuba": {
+  "leader": "Miguel Díaz-Canel",
   "pos": "far-left",
   "posText": "Far-left",
   "posSrc": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Cuba"
  },
  "Vietnam": {
+  "leader": "Tô Lâm",
   "why": "Only an unreferenced Wikidata statement gives a position; not used"
  },
  "Laos": {
+  "leader": "Thongloun Sisoulith",
   "why": "Only an unreferenced Wikidata statement gives a position; not used"
  },
  "Zimbabwe": {
+  "leader": "Emmerson Mnangagwa",
   "why": "Only an unreferenced Wikidata statement gives a position; not used"
  },
  "Papua New Guinea": {
+  "leader": "James Marape",
   "why": "Only an unreferenced Wikidata statement gives a position; not used"
  },
  "Saint Lucia": {
+  "leader": "Philip J. Pierre",
   "why": "Only an unreferenced Wikidata statement gives a position; not used"
  },
  "Suriname": {
+  "leader": "Jennifer Geerlings-Simons",
   "why": "Only an unreferenced Wikidata statement gives a position; not used"
  },
  "Åland": {
+  "leader": "Katrin Sjögren",
   "why": "Only an unreferenced Wikidata statement gives a position; not used"
  },
  "Falkland Islands": {
+  "leader": "Colin Martin-Reynolds",
   "pos": "none",
   "posText": "No political parties",
   "posSrc": "https://en.wikipedia.org/wiki/Politics_of_the_Falkland_Islands"
  },
  "Pitcairn Is.": {
+  "leader": "Shawn Christian",
   "pos": "none",
   "posText": "No political parties",
   "posSrc": "https://en.wikipedia.org/wiki/Politics_of_the_Pitcairn_Islands"
  },
  "Saint Helena": {
+  "leader": "Rebecca Cairns-Wicks",
   "pos": "none",
   "posText": "Non-partisan",
   "posSrc": "https://en.wikipedia.org/wiki/Politics_of_Saint_Helena"
  },
  "Micronesia": {
+  "leader": "Wesley Simina",
   "pos": "none",
   "posText": "Independent",
   "posSrc": "https://en.wikipedia.org/wiki/Politics_of_the_Federated_States_of_Micronesia"
  },
  "Hong Kong": {
+  "leader": "John Lee",
   "pos": "none",
   "posText": "Nonpartisan",
   "posSrc": "https://en.wikipedia.org/wiki/Chief_Executive_of_Hong_Kong"
  },
  "Macao": {
+  "leader": "Sam Hou Fai",
   "pos": "none",
   "posText": "Nonpartisan",
   "posSrc": "https://en.wikipedia.org/wiki/Chief_Executive_of_Macau"
  },
  "Moldova": {
+  "leader": "Vasile Tofan",
   "pos": "none",
   "posText": "Independent",
   "posSrc": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
  },
  "Kyrgyzstan": {
+  "leader": "Sadyr Japarov",
   "why": "Mekenchil's position is tagged 'citation needed' on Wikipedia"
  },
  "Côte d'Ivoire": {
+  "leader": "Alassane Ouattara",
   "pos": "centre-right",
   "posText": "Centre-right to right-wing",
   "posSrc": "https://en.wikipedia.org/wiki/Rally_of_Houphou%C3%ABtists_for_Democracy_and_Peace"
  },
  "China": {
+  "leader": "Xi Jinping",
   "pos": "big-tent",
   "posText": "Mixed: sources disagree, many say it fits neither side",
   "posSrc": "https://en.wikipedia.org/wiki/Ideology_of_the_Chinese_Communist_Party#Political_positions"

@@ -67,6 +67,7 @@ def main(argv):
         got.setdefault(n, {'iso3': old.get(n, {}).get('iso3'), 'system': 'Uninhabited territory', 'elections': [], 'sources': [], 'none_reason': NOBODY, 'checked': today.isoformat()})
     missing = sorted(names - set(got))
     if partial:
+        print('\n'.join(['kept the old entry: ' + m for m in bad]))
         got.update({n: old[n] for n in missing if n in old})
     elif bad or missing:
         print('\n'.join(bad))

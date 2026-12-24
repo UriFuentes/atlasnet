@@ -1,6 +1,6 @@
 # Helper rules: leaders' start dates and party positions
 
-You fill or check facts for the ATLAS "Politics" globe mode. Today is 24 December 2026.
+You fill or check facts for the ATLAS "Politics" globe mode. The orchestrator tells you today's date.
 
 General rules
 - Every fact needs a source URL you actually opened and that states it. Never answer from memory. If you can't source it, use null.
@@ -9,7 +9,7 @@ General rules
 - Don't create reminders or scheduled tasks, don't start other agents, don't edit any file except your output file, don't use git.
 - Be neutral: record what the source says.
 
-## Job A: fill gaps (jobs/gaps.json -> helper_out/gaps.json)
+## Job A: fill gaps (jobs/<name>.json -> helper_out/<name>.json)
 For each country the job gives the leader, their party (may be null) and what is needed.
 - `pos`: the party's CURRENT left-right position exactly as a source states it. Allowed: far-left, left, centre-left, centre, centre-right, right, far-right, big-tent, none.
   - "Left-wing" = left, "right-wing" = right. A range ("centre to centre-right"): use the first one. A range spanning more than one step ("centre to right-wing"), "syncretic" or "catch-all" = big-tent.
@@ -18,7 +18,7 @@ For each country the job gives the leader, their party (may be null) and what is
 - `posText`: the source's own wording, max 60 characters. `posSrc`: the URL.
 - `party`: the leader's current party if the job has null and a source names one.
 - `since` / `sinceSrc` where the job asks: date the leader took this office without a break (YYYY-MM-DD, YYYY-MM or YYYY).
-Output: {"<country>": {"party": ..., "pos": ..., "posText": ..., "posSrc": ..., "since": ..., "sinceSrc": ..., "why": "one short line, required when something stays null"}}
+Output (`leader` = the name exactly as in the job; entries without it are ignored): {"<country>": {"leader": ..., "party": ..., "pos": ..., "posText": ..., "posSrc": ..., "since": ..., "sinceSrc": ..., "why": "one short line, required when something stays null"}}
 
 ## Job B: independent spot-check (jobs/check.json -> checks/leaders.json)
 For each country the job gives our stored values. Open the leader's article and the party's article yourself and test:
