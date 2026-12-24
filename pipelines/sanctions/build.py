@@ -1,4 +1,4 @@
-"""Merges senders.json and helper_out/<sender>.json into site/data/sanctions.json (validated)."""
+"""Merges senders.json and helper_out/<sender>-<part>.json (a sender's parts add up) into site/data/sanctions.json (validated)."""
 import json, pathlib, sys
 
 try:
@@ -13,15 +13,16 @@ ROW = ('id', 'n', 'title', 'from', 'to', 'measures', 'legal', 'note', 'src', 'en
 
 
 def merge(senders, parts):
-    by = {p['sender']: p for p in parts}
     out = {'asOf': min((p['asOf'] for p in parts), default=None), 'senders': [], 'regimes': [], 'themes': [], 'gaps': {}}
     for s in senders:
-        p = by.get(s['id'], {})
-        out['senders'].append({**s, 'purpose': p.get('purpose'), 'purposeSrc': p.get('purposeSrc')})
-        out['regimes'] += [{'by': s['id'], **{k: r.get(k) for k in ROW}} for r in sorted(p.get('regimes', []), key=lambda r: (r['n'], r['from']))]
-        out['themes'] += [{'by': s['id'], **t} for t in p.get('themes', [])]
-        if p.get('gaps'):
-            out['gaps'][s['id']] = p['gaps']
+        P = [p for p in parts if p['sender'] == s['id']]
+        first = lambda k: next((p[k] for p in P if p.get(k)), None)
+        out['senders'].append({**s, 'purpose': first('purpose'), 'purposeSrc': first('purposeSrc')})
+        out['regimes'] += [{'by': s['id'], **{k: r.get(k) for k in ROW}} for r in sorted((r for p in P for r in p.get('regimes', [])), key=lambda r: (r['n'], r['from']))]
+        out['themes'] += [{'by': s['id'], **t} for p in P for t in p.get('themes', [])]
+        gaps = ' '.join(p['gaps'] for p in P if p.get('gaps'))
+        if gaps:
+            out['gaps'][s['id']] = gaps
     return out
 
 

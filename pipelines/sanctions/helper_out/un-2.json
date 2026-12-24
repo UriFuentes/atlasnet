@@ -1,0 +1,22 @@
+{
+ "sender": "un",
+ "asOf": "2026-12-24",
+ "purpose": "",
+ "purposeSrc": null,
+ "regimes": [
+  {
+   "id": "un-iran",
+   "n": "Iran",
+   "title": "UN Security Council sanctions on Iran (resolutions 1737 and successors, reimposed by snapback)",
+   "from": "2025-09",
+   "to": null,
+   "measures": [],
+   "legal": "Resolution 1737 (2006) and successors, reimposed under resolution 2231 paragraph 11 (snapback)",
+   "note": "Reimposition dated 27 September 2025 in some sources and 28 September 2025 in others (the E3 cite 28 September). Iran, Russia and China dispute the snapback as lacking standing and say resolution 2231 expired on 18 October 2025; the E3 say sanctions were reimposed and that resolution 2231 expired, ending the sanctions it set out. Measures not sourced.",
+   "src": "https://www.jurist.org/news/2025/09/un-security-council-revives-iran-sanctions-after-breaches-of-nuclear-non-proliferation-treaty/",
+   "endSrc": null
+  }
+ ],
+ "themes": [],
+ "gaps": "Not sourced: the UN regime pages (main.un.org, www.un.org, press.un.org, digitallibrary.un.org, securitycouncilreport.org) could not be reached from this session (DNS failure), so only one row rests on a search result. Iraq (1990 and post-2003/2010 residue), Yugoslavia 1991-1996 arms embargo and 1992-1996 / 1998-2001 FRY measures, Haiti 1993-1994 and 2022-, Afghanistan (1999- and 1988 regime), Lebanon (1636), North Korea, Yemen and Iran 2006-2016 are not listed: no source was opened for their dates or measures. ISIL/Al-Qaida (1267) theme not added for the same reason. The Iran row is from a news search result, not an official UN page; its measures are unsourced and it is a single snapshot, to be checked on the UN pages once reachable. Iran dispute wording is from search summaries."
+}

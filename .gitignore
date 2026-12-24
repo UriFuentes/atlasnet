@@ -9,3 +9,6 @@ pipelines/heraldry/grey/
 
 # conflict pipeline downloads
 pipelines/conflicts/work/
+
+# screenshots written by the tests
+tests/shots/
