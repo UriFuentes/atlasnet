@@ -1,5 +1,5 @@
-"""raw.json + parsed.json + fixes.json + helper_out/*.json -> leaders.json (every start date and position with its source).
-Usage: python leaders_merge.py <work dir>"""
+"""raw.json + parsed.json + fixes.json + helper_out/*.json -> rows for leaders.json (every start date and position with its source).
+Only used by refresh.py, which keeps the rows of leaders who stayed."""
 import datetime as D, json, pathlib, re, sys, urllib.parse
 HERE = pathlib.Path(__file__).resolve().parent
 W = pathlib.Path(sys.argv[1])
@@ -30,16 +30,23 @@ def position(text):
     return 'big-tent' if wide else hits[0][1], (w[0].upper() + w[1:].lower()).replace('Center', 'Centre').replace('center', 'centre')
 
 
-def main():
+def rows():
+    """-> ({country: row}, gaps). A decision in fixes.json or helper_out/ is about one person: it is used only while that leader is still the
+    power holder (fixes.json `for`, or the entry's own `leader`)."""
     raw, par, fx = load(W / 'raw.json'), load(W / 'parsed.json'), load(HERE / 'fixes.json')
     arts = {v['title']: v['text'] for v in load(W / 'articles.json').values()}
     wp = load(HERE.parent.parent / 'site/data/worldpol.json')['countries']
     helper = {}
     for f in sorted((HERE / 'helper_out').glob('*.json')): helper.update(load(f))
     out, gap = {}, {'since': [], 'pos': []}
+    same = lambda n, who: who == raw[n]['name']
+    helper = {n: h for n, h in helper.items() if n in raw and same(n, h.get('leader'))}
+    for k in ('tenure', 'skip', 'party', 'partyNote'): fx[k] = {n: v for n, v in fx[k].items() if n in raw and same(n, fx['for'].get(n))}
     for n, r in raw.items():
         if n in fx['skip']: continue
         p, o = par[n], {'name': r['name']}
+        if n not in fx['tenure'] and not (p['wp'] or p['wd']):  # the article doesn't show this office: maybe a namesake, so nothing is taken from it
+            r = {**r, 'art': None, 'qid': None, 'parties': [], 'text': ''}
         lsrc, wsrc = wiki(r['art']) if r.get('art') else None, 'https://www.wikidata.org/wiki/' + r['qid'] if r.get('qid') else None
         # start of the unbroken spell
         if n in fx['tenure']:
@@ -49,6 +56,7 @@ def main():
         elif p['wp'] or p['wd']:
             a, b = p['wp'] and p['wp'][1], p['wd'] and p['wd'][1]
             if a and b and a != b and abs((full(a) - full(b)).days) > 31: gap['since'].append((n, a, b))
+            elif any(x and x[0] != x[1] for x in (p['wp'], p['wd'])): gap['since'].append((n, a, b))  # an earlier post was joined on: often a party or lesser post, so a person or helper decides
             else:
                 o['since'], o['sinceSrc'] = (a or b), (lsrc if a else wsrc)
                 if a and b and a != b and a[:7] == b[:7]: o['since'] = a[:7]  # they differ by days: only the month is certain
@@ -75,10 +83,4 @@ def main():
         if 'since' not in o and n not in [g[0] for g in gap['since']]: gap['since'].append(n)
         if 'pos' not in o: gap['pos'].append(n)
         out[n] = o
-    json.dump(out, open(HERE / 'leaders.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print(len(out), 'since', sum('since' in o for o in out.values()), 'pos', sum('pos' in o for o in out.values()))
-    print('no since:', gap['since']); print('no pos:', [(n, out[n]['name'], out[n].get('party')) for n in gap['pos']])
-    return out
-
-
-if __name__ == '__main__': main()
+    return out, gap
