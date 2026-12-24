@@ -1,0 +1,94 @@
+{
+ "country": "Philippines",
+ "iso3": "PHL",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President and Vice President",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "Plurality, no runoff; the President cannot be re-elected.",
+   "last": {
+    "date": "2022-05-09",
+    "name": "2022 Philippine presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-05-08",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Philippine presidential election",
+    "rule": "Constitution: unless a law provides otherwise, the regular election is held on the second Monday of May.",
+    "source": "https://www.constituteproject.org/constitution/Philippines_1987?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 3,
+   "system_note": "District seats plus party-list seats.",
+   "last": {
+    "date": "2025-05-12",
+    "name": "2025 Philippine House of Representatives election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-05-08",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Philippine House of Representatives election",
+    "rule": "Constitution: unless a law provides otherwise, the regular election is held on the second Monday of May.",
+    "source": "https://www.constituteproject.org/constitution/Philippines_1987?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "Elected nationwide; half of the 24 seats every three years.",
+   "last": {
+    "date": "2025-05-12",
+    "name": "2025 Philippine Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-05-08",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Philippine Senate election",
+    "rule": "Constitution: unless a law provides otherwise, the regular election is held on the second Monday of May.",
+    "source": "https://www.constituteproject.org/constitution/Philippines_1987?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "A 13th seat will be filled in 2028 if Senator Sotto is confirmed as Vice President, the election commission says."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Philippines_1987?lang=en",
+  "https://www.philstar.com/headlines/2026/12/21/2578275/filipinos-elect-13-senators-2028-sottos-vacancy",
+  "https://en.wikipedia.org/wiki/2028_Philippine_general_election"
+ ],
+ "review": [
+  "comelec.gov.ph and mb.com.ph refused (403).",
+  "Vice President Sara Duterte was removed by the impeachment court (17 December 2026); Sotto's nomination awaits confirmation by Congress, which is not listed as a vote. Recheck the Senate note after confirmation.",
+  "Bangsamoro parliament (regional) is left out."
+ ],
+ "checked": "2026-12-23"
+}

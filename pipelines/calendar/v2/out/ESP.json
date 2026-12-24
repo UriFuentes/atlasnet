@@ -1,0 +1,69 @@
+{
+ "country": "Spain",
+ "iso3": "ESP",
+ "system": "Parliamentary monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Congress of Deputies",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Closed-list proportional representation by province.",
+   "last": {
+    "date": "2026-11-29",
+    "name": "2026 Spanish general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-12-29",
+    "status": "due by",
+    "name": "Next Spanish general election",
+    "rule": "Constitution arts. 68-69 and electoral law (LOREG) art. 42: four-year term from election day; the decree is issued 25 days before it ends and voting is 54 days after the call.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Held early on 29 November 2026. An earlier dissolution is possible."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Most senators are directly elected; regional parliaments appoint the rest.",
+   "last": {
+    "date": "2026-11-29",
+    "name": "2026 Spanish general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-12-29",
+    "status": "due by",
+    "name": "Next Spanish general election",
+    "rule": "Constitution arts. 68-69 and electoral law (LOREG) art. 42: four-year term from election day; the decree is issued 25 days before it ends and voting is 54 days after the call.",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Held early on 29 November 2026. An earlier dissolution is possible."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+  "https://www.constituteproject.org/constitution/Spain_2011?lang=en",
+  "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+  "https://en.wikipedia.org/wiki/Next_Spanish_general_election"
+ ],
+ "review": [
+  "The constitution alone allows voting up to 60 days after the term ends (28 January 2031); the LOREG timetable gives 29 December 2030, as Wikipedia also says.",
+  "The new Cortes were due to convene today, 23 December (diarimes.com); investiture still pending."
+ ],
+ "checked": "2026-12-23"
+}

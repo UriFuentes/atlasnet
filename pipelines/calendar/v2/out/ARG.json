@@ -1,0 +1,93 @@
+{
+ "country": "Argentina",
+ "iso3": "ARG",
+ "system": "Federal presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "A runoff follows if no ticket wins outright in the first round.",
+   "last": {
+    "date": "2023-11-19",
+    "name": "2023 Argentine general election (runoff)",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-10-24",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Argentine general election",
+    "rule": "National Electoral Code (Law 19,945), art. 53: national offices are elected on the fourth Sunday of October immediately before the terms end.",
+    "source": "https://www.argentina.gob.ar/normativa/nacional/ley-19945-19442/actualizacion",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.argentina.gob.ar/dine/resultados-electorales",
+   "note": "Open primaries (PASO) are suspended for 2027."
+  },
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Half of the seats are renewed every two years.",
+   "last": {
+    "date": "2025-10-26",
+    "name": "2025 Argentine legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-10-24",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Argentine general election",
+    "rule": "National Electoral Code (Law 19,945), art. 53: national offices are elected on the fourth Sunday of October immediately before the terms end.",
+    "source": "https://www.argentina.gob.ar/normativa/nacional/ley-19945-19442/actualizacion",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.argentina.gob.ar/dine/resultados-electorales",
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "A third of the seats are renewed every two years.",
+   "last": {
+    "date": "2025-10-26",
+    "name": "2025 Argentine Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-10-24",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Argentine general election",
+    "rule": "National Electoral Code (Law 19,945), art. 53: national offices are elected on the fourth Sunday of October immediately before the terms end.",
+    "source": "https://www.argentina.gob.ar/normativa/nacional/ley-19945-19442/actualizacion",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.argentina.gob.ar/dine/resultados-electorales",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.argentina.gob.ar/normativa/nacional/ley-19945-19442/actualizacion",
+  "https://www.pausa.com.ar/2026/12/no-habra-paso-en-2027-el-congreso-aprobo-la-reforma-electoral-impulsada-por-milei/",
+  "https://en.wikipedia.org/wiki/2027_Argentine_general_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Congress passed an electoral reform on 16 Dec 2026 suspending the PASO for 2027 (Pausa); it was not confirmed as published in the official gazette, and the Electoral Code page does not yet show it. It does not move the election date. A presidential runoff would be about 21 November 2027.",
+  "infoleg refused the fetch (403); the argentina.gob.ar text of the Code was used."
+ ]
+}

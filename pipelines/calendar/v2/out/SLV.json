@@ -1,0 +1,67 @@
+{
+ "country": "El Salvador",
+ "iso3": "SLV",
+ "system": "Unitary presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 6,
+   "system_note": null,
+   "last": {
+    "date": "2024-02-04",
+    "name": "2024 Salvadoran presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-02-28",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Salvadoran presidential election",
+    "rule": "Supreme Electoral Tribunal decree of 30 September 2026 calling the elections for 28 February 2027.",
+    "source": "https://diario.elmundo.sv/politica/tse-convoca-a-6-5-millones-de-salvadorenos-a-elegir-582-cargos-de-eleccion-popular-en-2027",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "A July 2025 constitutional reform brought this election forward from 2029 and lengthened presidential terms from five to six years."
+  },
+  {
+   "type": "legislative",
+   "body": "Legislative Assembly",
+   "direct": true,
+   "term_years": 3,
+   "system_note": "60 seats elected by department.",
+   "last": {
+    "date": "2024-02-04",
+    "name": "2024 Salvadoran legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-02-28",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Salvadoran legislative election",
+    "rule": "Supreme Electoral Tribunal decree of 30 September 2026 calling the elections for 28 February 2027.",
+    "source": "https://diario.elmundo.sv/politica/tse-convoca-a-6-5-millones-de-salvadorenos-a-elegir-582-cargos-de-eleccion-popular-en-2027",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://diario.elmundo.sv/politica/tse-convoca-a-6-5-millones-de-salvadorenos-a-elegir-582-cargos-de-eleccion-popular-en-2027",
+  "https://en.wikipedia.org/wiki/2027_Salvadoran_presidential_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "www.tse.gob.sv returned 403, so the convocation decree was not read officially; source is Diario El Mundo's report of it.",
+  "Constitution text on disk (2014 file) predates the 2025 reform (5-year presidential term); the newer reform wins. Central American Parliament and municipal votes left out."
+ ]
+}

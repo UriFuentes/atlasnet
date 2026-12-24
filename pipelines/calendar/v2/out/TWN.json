@@ -1,0 +1,68 @@
+{
+ "country": "Taiwan",
+ "iso3": "TWN",
+ "system": "Semi-presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Legislative Yuan",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "District seats plus party-list seats.",
+   "last": {
+    "date": "2024-01-13",
+    "name": "2024 Taiwanese legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-01-31",
+    "status": "due by",
+    "name": "2028 Taiwanese legislative election",
+    "rule": "Constitution, Additional Articles art. 4: election completed within three months before the four-year term expires.",
+    "source": "https://www.constituteproject.org/constitution/Taiwan_2005?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.cec.gov.tw/",
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Single round, most votes wins.",
+   "last": {
+    "date": "2024-01-13",
+    "name": "2024 Taiwanese presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-04-20",
+    "status": "due by",
+    "name": "2028 Taiwanese presidential election",
+    "rule": "Presidential and Vice Presidential Election and Recall Act: voting completed 30 days before the incumbent's term expires.",
+    "source": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=D0020053",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.cec.gov.tw/",
+   "note": "Counted from a term ending on 20 May 2028."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Taiwan_2005?lang=en",
+  "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=D0020053",
+  "https://en.wikipedia.org/wiki/2028_Taiwanese_presidential_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "No CEC date yet; press reports expect an announcement in 2027 and a joint vote in January 2028. The Yuan term is taken as ending 31 January 2028.",
+  "No national referendum has a date set."
+ ]
+}

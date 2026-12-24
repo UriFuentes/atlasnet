@@ -1,0 +1,42 @@
+{
+ "country": "Saint Lucia",
+ "iso3": "LCA",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-12-01",
+    "name": "2025 Saint Lucian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-03-16",
+    "status": "due by",
+    "name": "Next Saint Lucian general election",
+    "rule": "Constitution: Parliament ends five years after the first sitting of the House; election within three months of dissolution.",
+    "source": "https://www.constituteproject.org/constitution/St_Lucia_1978?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The prime minister can advise an early election."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/St_Lucia_1978?lang=en",
+  "https://thevoiceslu.com/2025/12/17/",
+  "https://en.wikipedia.org/wiki/House_of_Assembly_of_Saint_Lucia"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "First sitting 16 Dec 2025 + 5 years + 3 months = 16 Mar 2031. Wikipedia's House of Assembly page shows 1 December 2030."
+ ]
+}

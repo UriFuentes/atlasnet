@@ -1,0 +1,69 @@
+{
+ "country": "Australia",
+ "iso3": "AUS",
+ "system": "Federal parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 3,
+   "system_note": null,
+   "last": {
+    "date": "2025-05-03",
+    "name": "2025 Australian federal election",
+    "certified": "2025-06-12"
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-09-23",
+    "status": "due by",
+    "name": "Next Australian federal election (House of Representatives)",
+    "rule": "Constitution ss. 28 and 32: the House lasts three years from its first meeting (22 July 2025) and writs issue within 10 days of expiry; with the Electoral Act timetable and Saturday polling, the last day is 23 September 2028.",
+    "source": "https://en.wikipedia.org/wiki/Next_Australian_federal_election",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": 40,
+   "results_url": "https://www.aec.gov.au/media/2025/06-12.htm",
+   "note": "The government may call the election earlier. A vote held together with the half-Senate election must be by 20 May 2028."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "Half of the state senators are renewed each time.",
+   "last": {
+    "date": "2025-05-03",
+    "name": "2025 Australian half-Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-05-20",
+    "status": "due by",
+    "name": "Next Australian half-Senate election",
+    "rule": "Constitution s. 13: the election for places falling vacant is held within the year before (terms end 30 June 2028); allowing for the return of writs, the last polling day is 20 May 2028.",
+    "source": "https://en.wikipedia.org/wiki/Next_Australian_federal_election",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "A simultaneous dissolution of both houses would replace this with a full Senate election."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Australia_1985?lang=en",
+  "https://en.wikipedia.org/wiki/Next_Australian_federal_election",
+  "https://www.aec.gov.au/media/2025/06-12.htm"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Parliamentary Library (aph.gov.au FlagPost, August 2025) returned 403 to curl and WebFetch; a search summary of it gave the same 20 May 2028 and 23 September 2028, but it was not read, so Wikipedia is cited.",
+  "certified 2025-06-12 is the day the AEC returned the House and territory Senate writs; state Senate writs were returned on earlier days not looked up, so the Senate is null.",
+  "No dated referendum found (one news search)."
+ ]
+}

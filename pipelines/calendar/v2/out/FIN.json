@@ -1,0 +1,66 @@
+{
+ "country": "Finland",
+ "iso3": "FIN",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament (Eduskunta)",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Open-list proportional representation by constituency (D'Hondt).",
+   "last": {
+    "date": "2023-04-02",
+    "name": "2023 Finnish parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-04-18",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Finnish parliamentary election",
+    "rule": "Election Act (714/1998): parliamentary election day is the third Sunday of April.",
+    "source": "https://www.finlex.fi/fi/lainsaadanto/1998/714",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "A second round two weeks later if no candidate has a majority.",
+   "last": {
+    "date": "2024-02-11",
+    "name": "2024 Finnish presidential election (second round)",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-01-27",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Finnish presidential election",
+    "rule": "Election Act: the first round is on the fourth Sunday of January in the sixth year after the year the President last took office.",
+    "source": "https://www.finlex.fi/fi/lainsaadanto/1998/714",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.finlex.fi/fi/lainsaadanto/1998/714",
+  "https://www.constituteproject.org/constitution/Finland_2018?lang=en"
+ ],
+ "review": [
+  "vaalit.fi refused (403), so the statute on finlex.fi was used. The President can order an early parliamentary election."
+ ],
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,66 @@
+{
+ "country": "Zambia",
+ "iso3": "ZMB",
+ "system": "Unitary presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-08-13",
+    "name": "2026 Zambian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2031-08-14",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2031 Zambian general election",
+    "rule": "Constitution art. 56(1): a general election is held every five years on the second Thursday of August.",
+    "source": "https://www.constituteproject.org/constitution/Zambia_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-08-13",
+    "name": "2026 Zambian general election (National Assembly)",
+    "certified": null
+   },
+   "next": {
+    "date": "2031-08-14",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2031 Zambian general election",
+    "rule": "Constitution art. 56(1): a general election is held every five years on the second Thursday of August.",
+    "source": "https://www.constituteproject.org/constitution/Zambia_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Zambia_2016?lang=en"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The text on disk (2016) predates the Constitution (Amendment) Act 13 of 2025 (assented 18 Dec 2025). Search summaries show changes to art. 81 and none to art. 56, but the amended text was not read: zambialii.org returned 403 and parliament.gov.zm failed (certificate).",
+  "Certification date of the 13 Aug 2026 vote not looked up."
+ ]
+}

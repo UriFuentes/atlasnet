@@ -1,0 +1,42 @@
+{
+ "country": "St-Martin",
+ "iso3": "MAF",
+ "system": "Overseas collectivity of France",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Territorial Council",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "List election in two rounds; the second on 21 March 2027 if needed.",
+   "last": {
+    "date": "2022-03-27",
+    "name": "2022 Saint Martin Territorial Council election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-03-14",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Saint Martin Territorial Council election",
+    "rule": "Decree no. 2026-913 of 28 September 2026 calls voters for 14 March 2027, with a second round on 21 March.",
+    "source": "https://www.maire-info.com/article.php?id=31132",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.maire-info.com/article.php?id=31132",
+  "https://blog.landot-avocats.net/2026/10/01/elections-dans-certaines-collectivites-ultramarines-au-jo-de-ce-matin/"
+ ],
+ "review": [
+  "Legifrance refused the request (403); the decree number comes from the Landot Avocats blog, the dates from Maire-info.",
+  "The territory's French Senate seat and National Assembly delegate are left out (owner rule on delegates)."
+ ],
+ "checked": "2026-12-23"
+}

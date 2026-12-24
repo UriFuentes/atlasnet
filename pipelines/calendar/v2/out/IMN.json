@@ -1,0 +1,70 @@
+{
+ "country": "Isle of Man",
+ "iso3": "IMN",
+ "system": "Parliamentary Crown Dependency",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Keys",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-09-24",
+    "name": "2026 Manx general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2031-09-25",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2031 Manx general election",
+    "rule": "Elections (Keys and Local Authorities) law: general election on the fourth Thursday of every fifth year from 2021; an Order can move it to another September date.",
+    "source": "https://tynwald.org.im/spfile?file=%2Fbusiness%2Fbills%2FBills%2FElections_%28Keys_and_Local_Authorities%29_Bill_2020_Explanatory_Notes.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Keys can be dissolved early."
+  },
+  {
+   "type": "upper house",
+   "body": "Legislative Council",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Eight members are elected by the House of Keys, four at a time; the others sit by virtue of their office.",
+   "last": {
+    "date": "2025-03-04",
+    "name": "2025 Isle of Man Legislative Council election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-02-29",
+    "status": "due by",
+    "name": "2028 Isle of Man Legislative Council election",
+    "rule": "Members' terms end at the end of February before the fifth anniversary of their election; the next four terms end in February 2028.",
+    "source": "https://en.wikipedia.org/wiki/Legislative_Council_of_the_Isle_of_Man",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The date shown is the day the terms end; the 2023 and 2025 votes were held in early or mid-March, after that day."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://tynwald.org.im/spfile?file=%2Fbusiness%2Fbills%2FBills%2FElections_%28Keys_and_Local_Authorities%29_Bill_2020_Explanatory_Notes.pdf",
+  "https://en.wikipedia.org/wiki/House_of_Keys",
+  "https://tynwald.org.im/learn/House-of-Keys",
+  "https://en.wikipedia.org/wiki/Legislative_Council_of_the_Isle_of_Man"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The rule was read in the explanatory notes to the 2020 Bill, not in the Act as passed (the gov.im PDF of the older Act rejected the request).",
+  "Certification date of the September 2026 vote not looked up.",
+  "Legislative Council listed under the owner's rule for upper houses renewed together (halves with a common date, like Pakistan's Senate). Terms and past votes (14 March 2023, 4 March 2025) are from Wikipedia; no legal election date was found."
+ ]
+}

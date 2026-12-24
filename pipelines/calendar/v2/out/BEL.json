@@ -1,0 +1,72 @@
+{
+ "country": "Belgium",
+ "iso3": "BEL",
+ "system": "Federal parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Chamber of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-06-09",
+    "name": "2024 Belgian federal election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-06-10",
+    "status": "due by",
+    "name": "Next Belgian federal election",
+    "rule": "Constitution, art. 65: the House is elected for five years, on the same day as the European Parliament; art. 46: an early dissolution gives a new parliament only until the next European election.",
+    "source": "https://www.constituteproject.org/constitution/Belgium_2025?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The government resigned on 12 December 2026 and an early election is possible; no date is set."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Appointed by the community and regional parliaments after their elections; ten members are co-opted by the other senators.",
+   "last": {
+    "date": "2024-06-09",
+    "name": "2024 Belgian elections (basis of the current Senate)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-06-10",
+    "status": "due by",
+    "name": "Senate renewal after the 2029 regional elections",
+    "rule": "Constitution, arts. 67-70 and 117: senators are appointed by the community and regional parliaments, elected every five years on European election day; their mandate ends when the renewed parliament opens.",
+    "source": "https://www.constituteproject.org/constitution/Belgium_2025?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The date shown is the regional election day; senators are appointed afterwards. A process to abolish the Senate has been started."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Belgium_2025?lang=en",
+  "https://en.wikipedia.org/wiki/2029_European_Parliament_election",
+  "https://brusselssignal.eu/2026/12/french-speaking-parties-rule-out-belgian-state-reform-amid-deadlock",
+  "https://www.brusselstimes.com/belgium/2447480/elections-alone-will-not-be-enough-belgian-political-parties-react-to-pm-de-wevers-resignation/",
+  "https://belgashare.be/newsrooms/70/press-releases/34334/belgium-is-about-to-close-down-its-senate/"
+ ],
+ "review": [
+  "10 June 2029 = the Sunday of the default European election window (7-10 June 2029, per the Wikipedia article on the 2029 European Parliament election); no Council decision or royal decree fixing the Belgian day was found. EUR-Lex returned an empty page, europarl.europa.eu 403.",
+  "Early election: per Brussels Signal (22 Dec 2026) an Article 195 revision declaration would dissolve both chambers with a vote within 40 days; mid-March 2027 was floated in one search result. Constitution committee meets 6 January. Recheck in January.",
+  "Senate: no last day for the appointments was found (senate.be and data.ipu.org returned 403), so latest is the regional election day; kept, the note explains it. The government plans to abolish the Senate before 2029.",
+  "Certification (validation of credentials) dates of 2024 not recorded."
+ ],
+ "checked": "2026-12-23"
+}

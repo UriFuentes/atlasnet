@@ -1,0 +1,44 @@
+{
+ "country": "Andorra",
+ "iso3": "AND",
+ "system": "Parliamentary co-principality",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "General Council",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2023-04-02",
+    "name": "2023 Andorran parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-06-07",
+    "status": "due by",
+    "name": "Next Andorran parliamentary election",
+    "rule": "Llei 44/2022, art. 51: the term ends four years after the election unless dissolved earlier; if it simply expires, the call is signed within 5 working days and the vote falls 30 to 40 working days later.",
+    "source": "https://www.consellgeneral.ad/ca/activitat-parlamentaria/lleis-aprovades/llei-44-2022-del-12-de-desembre-de-text-consolidat-qualificada-del-regim-electoral-i-del-referendum/at_download/PDF",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The vote can come earlier if the head of government dissolves the General Council."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.consellgeneral.ad/ca/activitat-parlamentaria/lleis-aprovades/llei-44-2022-del-12-de-desembre-de-text-consolidat-qualificada-del-regim-electoral-i-del-referendum/at_download/PDF",
+  "https://www.constituteproject.org/constitution/Andorra_1993?lang=en",
+  "https://www.vilaweb.cat/noticies/espot-referendum-acord-ue/"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "latest = term ends 2027-04-02; call by 04-09 (5 working days); 40th working day after that = 2027-06-07, counting weekends and Whit Monday (17 May) as non-working (my count, holidays not checked against an official list). Wikipedia says 5 June 2027.",
+  "Constitution art. 51 (English translation) says 30 to 40 days after dissolution; the electoral law says working days.",
+  "EU association agreement referendum: promised, no date; the head of government suggested it may wait until after the 2027 election, so not listed. A 2025 bill to amend Llei 44/2022 was not checked."
+ ]
+}

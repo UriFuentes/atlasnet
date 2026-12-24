@@ -1,0 +1,70 @@
+{
+ "country": "Maldives",
+ "iso3": "MDV",
+ "system": "Unitary presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "A run-off is held if no candidate wins a majority.",
+   "last": {
+    "date": "2023-09-30",
+    "name": "2023 Maldivian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-10-18",
+    "status": "due by",
+    "name": "2028 Maldivian presidential election",
+    "rule": "Constitution art. 110: the election is held 120 to 30 days before the presidential term expires; a run-off follows within 21 days.",
+    "source": "https://www.constituteproject.org/constitution/Maldives_2008?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "People's Majlis",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-04-21",
+    "name": "2024 Maldivian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-05-27",
+    "status": "due by",
+    "name": "Next Maldivian parliamentary election",
+    "rule": "Constitution art. 79: the Majlis continues for five years from its first sitting, then stands dissolved; the new one first sits immediately after.",
+    "source": "https://www.constituteproject.org/constitution/Maldives_2008?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Voters rejected a 2026 amendment that would have held parliamentary and presidential elections together in 2028."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Maldives_2008?lang=en",
+  "https://en.wikipedia.org/wiki/2026_Maldivian_constitutional_referendum",
+  "https://raajje.mv/153804",
+  "https://en.wikipedia.org/wiki/Mohamed_Muizzu"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "elections.gov.mv and majlis.gov.mv returned 403. Constitution read from the constituteproject text on disk.",
+  "Presidential latest: term began 17 November 2023, so 30 days before expiry on 17 November 2028 is 18 October 2028. Majlis first sat 28 May 2024, so the last day before dissolution is 27 May 2029.",
+  "Art. 80 allows a one-year extension of the Majlis in a state of emergency."
+ ]
+}

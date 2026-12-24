@@ -1,0 +1,69 @@
+{
+ "country": "Israel",
+ "iso3": "ISR",
+ "system": "Unitary parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Knesset",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "National party-list proportional representation",
+   "last": {
+    "date": "2026-10-27",
+    "name": "2026 Israeli legislative election",
+    "certified": "2026-11-04"
+   },
+   "next": {
+    "date": "2030-10-29",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Israeli legislative election",
+    "rule": "Basic Law: The Knesset, ss.8 and 9: four-year term; elections on the third Tuesday of Cheshvan of the year the term ends, or the first Tuesday if the year before was a leap year.",
+    "source": "https://www.constituteproject.org/constitution/Israel_2013?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 8,
+   "results_url": null,
+   "note": "The Knesset can be dissolved early."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 7,
+   "system_note": "Elected by the Knesset by secret ballot, for a single term.",
+   "last": {
+    "date": "2021-06-02",
+    "name": "2021 Israeli presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-06-06",
+    "status": "due by",
+    "name": "Next Israeli presidential election",
+    "rule": "Basic Law: The President of the State: seven-year term; the Knesset elects a successor not later than 30 days before it ends.",
+    "source": "https://www.constituteproject.org/constitution/Israel_2013?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Israel_2013?lang=en",
+  "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election",
+  "https://en.wikipedia.org/wiki/2021_Israeli_presidential_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "29 Oct 2030: 5790 is a Hebrew leap year, so the first Tuesday of Cheshvan 5791 applies (date checked with https://www.hebcal.com/converter?cfg=json&gy=2030&gm=10&gd=29&g2h=1).",
+  "Presidential latest: Herzog took office 7 July 2021, term ends about 6 July 2028, minus 30 days.",
+  "The Eisenkot government (approved 10 Dec 2026) is a minority one; an early election is possible but none is set. A reported idea to elect the next president early was seen only in a search summary."
+ ]
+}

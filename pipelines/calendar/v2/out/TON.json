@@ -1,0 +1,42 @@
+{
+ "country": "Tonga",
+ "iso3": "TON",
+ "system": "Unitary semi-constitutional monarchy",
+ "none_reason": null,
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Legislative Assembly of Tonga",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "17 people's representatives are elected directly; 9 nobles' representatives are elected by the nobility.",
+   "last": {
+    "date": "2025-11-20",
+    "name": "2025 Tongan general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-11-20",
+    "status": "due by",
+    "name": "Next Tongan general election",
+    "rule": "Constitution clause 77: elections are ordinarily held every four years and the Assembly stands dissolved four years after the last general election; the King then fixes the date.",
+    "source": "https://www.constituteproject.org/constitution/Tonga_2025?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from the 20 November 2025 election. The constitution sets no last day for the vote after dissolution, and the King may dissolve the Assembly early."
+  }
+ ],
+ "sources": [
+  "https://www.constituteproject.org/constitution/Tonga_2025?lang=en",
+  "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Tonga",
+  "https://en.wikipedia.org/wiki/2025_Tongan_general_election"
+ ],
+ "review": [
+  "No statutory deadline for the vote after dissolution was found (Electoral Act not readable: pacliirms did not connect, ago.gov.to link 404). Owner may prefer showing only the year 2029."
+ ],
+ "checked": "2026-12-23"
+}

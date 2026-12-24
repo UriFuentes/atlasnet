@@ -1,0 +1,68 @@
+{
+ "country": "Micronesia",
+ "iso3": "FSM",
+ "system": "Federal republic with a President chosen by Congress",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Congress of the Federated States of Micronesia",
+   "direct": true,
+   "term_years": 2,
+   "system_note": "Ten members serve 2-year terms and four (one per state) 4-year terms; all 14 are up in 2027.",
+   "last": {
+    "date": "2025-03-04",
+    "name": "2025 Micronesian general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-03-02",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Micronesian general election",
+    "rule": "Constitution art. IX: congressional elections are held every two years as provided by statute.",
+    "source": "https://en.wikipedia.org/wiki/2027_Micronesian_general_election",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 4,
+   "system_note": "Congress elects the President from among its four-year members.",
+   "last": {
+    "date": "2023-05-11",
+    "name": "2023 Micronesian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-05-11",
+    "status": "due by",
+    "name": "Next Micronesian presidential election",
+    "rule": "Constitution art. X s. 1: Congress elects the President for a term of four years by a majority of all members.",
+    "source": "https://www.constituteproject.org/constitution/Micronesia_1990?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The new Congress chooses the President after the March 2027 election; the date shown is four years after the last choice."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_Micronesian_general_election",
+  "https://www.constituteproject.org/constitution/Micronesia_1990?lang=en",
+  "https://www.cfsm.gov.fm/category/this-week-in-congress/",
+  "https://www.fsmned.fm/PDF/NominationPetitionForm_322027_CongressionalGeneralElection.pdf"
+ ],
+ "review": [
+  "The 2 March 2027 date comes from Wikipedia. The National Election Office nomination form (file name 322027) and the Congress site confirm a 2027 election, but the text read did not state the day; fsmned.fm/news.htm shows its notice as images and fsmlaw.org refused (406), so the election statute was not read."
+ ],
+ "checked": "2026-12-23"
+}

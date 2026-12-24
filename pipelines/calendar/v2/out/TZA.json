@@ -1,0 +1,69 @@
+{
+ "country": "Tanzania",
+ "iso3": "TZA",
+ "system": "Unitary presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-10-29",
+    "name": "2025 Tanzanian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-11-11",
+    "status": "due by",
+    "name": "Next Tanzanian presidential election",
+    "rule": "Constitution arts. 41, 65 and 90: Parliament lasts five years from the day it was first summoned; general elections for Parliament and President follow its dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Tanzania_2005?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Deadline shown is the end of the five-year Parliament first summoned on 11 November 2025."
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-10-29",
+    "name": "2025 Tanzanian general election (National Assembly)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-11-11",
+    "status": "due by",
+    "name": "Next Tanzanian general election",
+    "rule": "Constitution arts. 41, 65 and 90: Parliament lasts five years from the day it was first summoned; general elections for Parliament and President follow its dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Tanzania_2005?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Deadline shown is the end of the five-year Parliament first summoned on 11 November 2025."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Tanzania_2005?lang=en",
+  "https://www.thecitizen.co.tz/tanzania/news/national/tanzania-s-parliament-to-convene-without-official-opposition-10506458"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "First sitting on 11 Nov 2025 comes from a search summary of press reports; the Citizen page opened (7 Nov 2025, https://www.thecitizen.co.tz/tanzania/news/national/tanzania-s-parliament-to-convene-without-official-opposition-10506458) concerns the coming sitting but its text as read does not give the day. allafrica.com returned 403 (a second allafrica page was requested after the first refusal). Please confirm the day.",
+  "The constitution sets no number of days after dissolution for the vote (date appointed by the Electoral Commission), so 2030-11-11 is the end of the Parliament, not a legal polling deadline; elections are customarily in October. The President's own five years run from about 1 Nov 2030 (holds office until a successor is sworn).",
+  "A new constitution is being discussed (reported target 2028-2029); it could change the dates.",
+  "First sitting on 11 November 2025 confirmed 2026-12-23 in search results (The Citizen, Daily News, The Chanzo)."
+ ]
+}

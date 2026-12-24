@@ -1,0 +1,99 @@
+{
+ "country": "Iran",
+ "iso3": "IRN",
+ "system": "Islamic republic with an elected president and parliament under a Supreme Leader",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Islamic Consultative Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Candidates are vetted by the Guardian Council.",
+   "last": {
+    "date": "2024-05-10",
+    "name": "2024 Iranian legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-05-26",
+    "status": "due by",
+    "name": "Next Iranian legislative election",
+    "rule": "Constitution, art. 63: members serve four years and the next election must be held before the term ends.",
+    "source": "https://www.constituteproject.org/constitution/Iran_1989?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Term counted from the opening of parliament on 27 May 2024. A merger with the 2028 presidential vote has been proposed."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Two rounds; candidates are vetted by the Guardian Council.",
+   "last": {
+    "date": "2024-07-05",
+    "name": "2024 Iranian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-06-28",
+    "status": "due by",
+    "name": "Next Iranian presidential election",
+    "rule": "Constitution, arts. 114 and 119: a four-year term, with the new President elected no later than one month before it ends.",
+    "source": "https://www.constituteproject.org/constitution/Iran_1989?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Term counted from 28 July 2024. A merger with the 2028 parliamentary vote has been proposed."
+  },
+  {
+   "type": "other body",
+   "body": "Assembly of Experts",
+   "direct": true,
+   "term_years": 8,
+   "system_note": "It chooses, and can remove, the Supreme Leader.",
+   "last": {
+    "date": "2024-03-01",
+    "name": "2024 Iranian Assembly of Experts election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2032-02-21",
+    "status": "due by",
+    "name": "Next Iranian Assembly of Experts election",
+    "rule": "Assembly of Experts Election Law, art. 3: members serve eight years, and the next election must be completed three months before the term ends.",
+    "source": "https://www.shora-gc.ir/fa/news/5922/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85%D8%AC%D9%84%D8%B3-%D8%AE%D8%A8%D8%B1%DA%AF%D8%A7%D9%86-%D8%B1%D9%87%D8%A8%D8%B1%DB%8C",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Term counted from the first sitting on 21 May 2024. The 2028 merger proposal names only the parliamentary and presidential votes."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Iran_1989?lang=en",
+  "https://newspaper.irandaily.ir/8217/2/26679",
+  "https://news.az/news/iran-weighs-simultaneous-parliamentary-presidential-elections",
+  "https://en.wikipedia.org/wiki/Masoud_Pezeshkian",
+  "https://www.shora-gc.ir/fa/news/5922/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85%D8%AC%D9%84%D8%B3-%D8%AE%D8%A8%D8%B1%DA%AF%D8%A7%D9%86-%D8%B1%D9%87%D8%A8%D8%B1%DB%8C",
+  "https://shafaq.com/en/World/Iran-s-Assembly-of-Experts-for-leadership-convenes-sixth-session",
+  "https://en.wikipedia.org/wiki/2024_Iranian_Assembly_of_Experts_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "The government has proposed holding the parliamentary and presidential votes together in April or May 2028; no law doing so was found. (Interior Ministry spokesman, September 2026, irandaily and news.az). Recheck.",
+  "The 27 May 2024 opening date comes from search results (Tehran Times, TASS headlines); those pages were not opened.",
+  "DECIDED 2026-12-23: the directly elected Assembly of Experts is listed (type 'other body'). Local council elections postponed by the war are out of scope.",
+  "Assembly of Experts latest = 21 May 2032 (eight years from the first sitting) less three months. The law (art. 4, note 1) lets the Assembly combine its vote with another general election."
+ ]
+}

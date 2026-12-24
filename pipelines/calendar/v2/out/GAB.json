@@ -1,0 +1,95 @@
+{
+ "country": "Gabon",
+ "iso3": "GAB",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 7,
+   "system_note": null,
+   "last": {
+    "date": "2025-04-12",
+    "name": "2025 Gabonese presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2032-05-02",
+    "status": "due by",
+    "name": "2032 Gabonese presidential election",
+    "rule": "Constitution (2024) art. 44: held at most three months before the term ends; the term is seven years from the oath.",
+    "source": "https://mjp.univ-perp.fr/constit/ga2024.htm",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-10-11",
+    "name": "2025 Gabonese parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-10-17",
+    "status": "due by",
+    "name": "2030 Gabonese parliamentary election",
+    "rule": "Constitution (2024) art. 76: renewed one to six months before the legislature ends, five years after the chamber bureaux are elected.",
+    "source": "https://mjp.univ-perp.fr/constit/ga2024.htm",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Indirectly elected to represent local authorities.",
+   "last": {
+    "date": "2025-11-29",
+    "name": "2025 Gabonese Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-11-17",
+    "status": "due by",
+    "name": "2030 Gabonese Senate election",
+    "rule": "Constitution (2024) art. 76: renewed one to six months before the legislature ends, five years after the chamber bureaux are elected.",
+    "source": "https://mjp.univ-perp.fr/constit/ga2024.htm",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://mjp.univ-perp.fr/constit/ga2024.htm",
+  "https://fr.allafrica.com/stories/202511190178.html"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Counting days: president sworn 3 May 2025, so the term ends 3 May 2032. National Assembly bureau elected 17 Nov 2025 and Senate bureau 17 Dec 2025 (17 Nov from the allAfrica article; 17 Dec from a search result, the allAfrica page answered 403); art. 76 speaks of the bureaux of both chambers, so the Assembly deadline could also be read as 17 Nov 2030.",
+  "Senate term is 5 years in the 2024 constitution, not 6 as in the older data.",
+  "Last votes: 11 Oct 2025 is the main second round (some seats were re-run later, to 6 Dec); the Senate date 2025-11-29 is our older data's and was not confirmed (one search result gave 22 Nov). A Wikipedia fetch meant to check both was blocked by auto mode (the command had set an empty user agent) and was not retried.",
+  "The constitution text is on mjp.univ-perp.fr (not an official site); none is in raw/cal/const.",
+  "Senate vote confirmed 2026-12-23 from search results (IDEA Democracy Tracker and APA News): rounds on 8 and 29 November 2025."
+ ]
+}

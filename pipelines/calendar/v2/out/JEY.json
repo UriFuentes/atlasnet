@@ -1,0 +1,42 @@
+{
+ "country": "Jersey",
+ "iso3": "JEY",
+ "system": "Parliamentary constitutional monarchy (Crown Dependency)",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "States Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2026-06-07",
+    "name": "2026 Jersey general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-06-07",
+    "status": "due by",
+    "name": "2030 Jersey general election",
+    "rule": "Elections to the States Assembly are held every four years.",
+    "source": "https://www.vote.je/elections-in-jersey/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Deadline counted from election day."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.vote.je/elections-in-jersey/"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "www.jerseylaw.je blocked the request (Public Elections (Jersey) Law 2002) and statesassembly.je returned 403; neither was worked around.",
+  "A search summary (page not opened) says P.56/2025, adopted 11 Sep 2025, provides for an ordinary election in 2030 on a date to be appointed by a States Act; recheck when the date is appointed (it could differ from 7 June by some days).",
+  "Certification date not looked up."
+ ]
+}

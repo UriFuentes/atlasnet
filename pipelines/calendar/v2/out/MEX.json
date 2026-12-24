@@ -1,0 +1,97 @@
+{
+ "country": "Mexico",
+ "iso3": "MEX",
+ "system": "Federal presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 3,
+   "system_note": "300 single-member districts and 200 proportional seats.",
+   "last": {
+    "date": "2024-06-02",
+    "name": "2024 Mexican Chamber of Deputies election",
+    "certified": "2024-08-23"
+   },
+   "next": {
+    "date": "2027-06-06",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Mexican legislative election",
+    "rule": "General Law of Electoral Institutions and Procedures, art. 22: first Sunday of June; deputies every three years.",
+    "source": "https://ine.mx/voto-y-elecciones/elecciones-2027/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://ine.mx/voto-y-elecciones/elecciones-2027/",
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "Single round; no re-election.",
+   "last": {
+    "date": "2024-06-02",
+    "name": "2024 Mexican presidential election",
+    "certified": "2024-08-14"
+   },
+   "next": {
+    "date": "2030-06-02",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Mexican presidential election",
+    "rule": "General Law of Electoral Institutions and Procedures, art. 22: first Sunday of June; the president every six years.",
+    "source": "https://mley.mx/LGIPE/articulo/22/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate of the Republic",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "96 seats by state and 32 proportional seats, all renewed together.",
+   "last": {
+    "date": "2024-06-02",
+    "name": "2024 Mexican Senate election",
+    "certified": "2024-08-23"
+   },
+   "next": {
+    "date": "2030-06-02",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Mexican Senate election",
+    "rule": "General Law of Electoral Institutions and Procedures, art. 22: first Sunday of June; senators every six years.",
+    "source": "https://mley.mx/LGIPE/articulo/22/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://ine.mx/voto-y-elecciones/elecciones-2027/",
+  "https://mley.mx/LGIPE/articulo/22/",
+  "https://www.constituteproject.org/constitution/Mexico_2015?lang=en",
+  "https://elfinanciero.com.mx/nacional/2024/08/23/morena-ganando-como-siempre-al-menos-en-la-camara-de-diputados-que-pasara-ahora/",
+  "https://www.nmas.com.mx/nacional/politica/claudia-sheinbaum-recibe-constancia-como-primera-presidenta-electa-de-mexico-dia-historico/",
+  "https://politica.expansion.mx/elecciones/2024/08/23/morena-y-aliados-consiguen-mayoria-en-diputados-y-control-en-senado"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "LGIPE art. 22 read on a private mirror (mley.mx); the diputados.gob.mx copy did not answer and Justia refused (403).",
+  "Recall vote (revocacion de mandato): a 2026 reform reportedly moved it to 2028, but it is held only if citizens request it, so it is not listed. Judicial elections are not a listed type.",
+  "Certification dates: 14 Aug 2024 (TEPJF, president), 23 Aug 2024 (INE proportional allocation, later open to court challenge). The te.gob.mx bulletin answered with a browser check, so the 14 Aug date rests on N+."
+ ]
+}

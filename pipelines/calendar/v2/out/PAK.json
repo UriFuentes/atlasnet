@@ -1,0 +1,95 @@
+{
+ "country": "Pakistan",
+ "iso3": "PAK",
+ "system": "Federal parliamentary Islamic republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-02-08",
+    "name": "2024 Pakistani general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-04-29",
+    "status": "due by",
+    "name": "Next Pakistani general election",
+    "rule": "Constitution, arts. 52 and 224(1): the Assembly lasts five years from its first meeting (29 February 2024); the election is held within sixty days after the day the term is due to expire.",
+    "source": "https://www.constituteproject.org/constitution/Pakistan_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "An early dissolution would bring the election forward."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 6,
+   "system_note": "Elected by the provincial assemblies (the Islamabad seats by the National Assembly); half the Senate is renewed every three years.",
+   "last": {
+    "date": "2024-04-02",
+    "name": "2024 Pakistani Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-03-11",
+    "status": "due by",
+    "name": "2027 Pakistani Senate election",
+    "rule": "Constitution, arts. 59 and 224(3): terms are six years; seats falling vacant are filled no earlier than thirty days before the vacancy. The current half-Senate terms end on 11 March 2027.",
+    "source": "https://minutemirror.com.pk/48-senators-including-gillani-to-retire-in-march-2027-626144/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The date shown is the day the terms end; the 2024 round was held after that day."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by an electoral college of both houses of Parliament and the four provincial assemblies.",
+   "last": {
+    "date": "2024-03-09",
+    "name": "2024 Pakistani presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-02-07",
+    "status": "due by",
+    "name": "Next Pakistani presidential election",
+    "rule": "Constitution, art. 41(4): held not earlier than sixty and not later than thirty days before the term expires (five years from 10 March 2024).",
+    "source": "https://www.constituteproject.org/constitution/Pakistan_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Pakistan_2018?lang=en",
+  "https://en.wikipedia.org/wiki/List_of_members_of_the_16th_National_Assembly_of_Pakistan",
+  "https://en.wikipedia.org/wiki/Asif_Ali_Zardari",
+  "https://minutemirror.com.pk/48-senators-including-gillani-to-retire-in-march-2027-626144/"
+ ],
+ "review": [
+  "Wikipedia and the old record give 28 February 2029 (end of the Assembly term); art. 224(1) in the constitute text allows the vote up to sixty days later, so 29 April 2029 is used.",
+  "Constitution text is the 2018 revision; the 27th amendment (2025) coverage found did not mention these articles.",
+  "Senate: the constitution gives the earliest day, not a clear last day. A Tribune report (30 Oct 2026, seen in search only) warns Governor's Rule in Khyber Pakhtunkhwa could delay the March 2027 vote."
+ ],
+ "checked": "2026-12-23"
+}

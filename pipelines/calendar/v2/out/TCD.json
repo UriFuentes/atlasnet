@@ -1,0 +1,98 @@
+{
+ "country": "Chad",
+ "iso3": "TCD",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": true,
+   "term_years": 7,
+   "system_note": "Two rounds",
+   "last": {
+    "date": "2024-05-06",
+    "name": "2024 Chadian presidential election",
+    "certified": "2024-05-16"
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-04-18",
+    "status": "due by",
+    "name": "Next Chadian presidential election",
+    "rule": "Constitution, art. 70: the election is held at least 35 days before the current mandate expires (May 2029, five years after the 23 May 2024 inauguration).",
+    "source": "https://mjp.univ-perp.fr/constit/td2023.htm",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": 10,
+   "results_url": null,
+   "note": "The October 2025 revision raised the presidential term from five to seven years from the next election, so the current mandate still ends in 2029."
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-12-29",
+    "name": "2024 Chadian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-12-29",
+    "status": "due by",
+    "name": "Next Chadian parliamentary election",
+    "rule": "Deputies elected for a five-year term (counted here from election day).",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Chad)",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "An October 2025 revision raised deputies' terms to six years; it is not confirmed that this covers the Assembly elected in December 2024."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 6,
+   "system_note": "Two thirds elected by communal and provincial councillors; one third appointed by the President.",
+   "last": {
+    "date": "2025-02-25",
+    "name": "2025 Chadian Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-02-25",
+    "status": "due by",
+    "name": "Next Chadian Senate election",
+    "rule": "Constitution, art. 116: senators serve a six-year renewable term (counted here from the 2025 election).",
+    "source": "https://mjp.univ-perp.fr/constit/td2023.htm",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://mjp.univ-perp.fr/constit/td2023.htm",
+  "https://en.wikipedia.org/wiki/National_Assembly_(Chad)",
+  "https://en.wikipedia.org/wiki/2024_Chadian_presidential_election",
+  "https://www.idea.int/democracytracker/report/chad/october-2025",
+  "https://constitutionnet.org/news/voices/new-constitution-chad-sowing-seeds-personalised-and-dynastic-political-regime",
+  "https://fr.wikipedia.org/wiki/%C3%89lections_s%C3%A9natoriales_tchadiennes_de_2025"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Settled as for Nauru: National Assembly deadline. The constitution in force since 8 October 2025 gives six years (art. 113, art. 285 immediate effect, no transitional clause), but no source says whether the current Assembly is covered; shown as December 2029 (as decided for Nauru). The alternative is about early 2031.",
+  "Senate renewal: the constitution (art. 116) says six years; English Wikipedia and Alwihda say one third every two years (based on the 2020 text), French Wikipedia says full renewal every six years. The organic law was not found; if thirds apply, a partial vote could fall in 2027.",
+  "ange.td answered 406 (commission site and electoral code), data.ipu.org 403, constituteproject Chad_2023 404; constitution read from MJP's consolidated 8 October 2025 version (cites the Journal officiel, October 2025, no. 10).",
+  "Recent news checked: only by-elections (June and December 2026); no early general vote announced."
+ ]
+}

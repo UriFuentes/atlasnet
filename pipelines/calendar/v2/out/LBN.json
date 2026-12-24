@@ -1,0 +1,76 @@
+{
+ "country": "Lebanon",
+ "iso3": "LBN",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament of Lebanon",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2022-05-15",
+    "name": "2022 Lebanese general election",
+    "certified": "2022-05-17"
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-05-31",
+    "status": "due by",
+    "name": "2028 Lebanese general election",
+    "rule": "Constitution art. 42: the election is held in the 60 days before the term ends; the term was extended by law to 31 May 2028.",
+    "source": "https://legal-agenda.com/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D9%91-%D9%8A%D9%82%D8%B1%D9%91-%D8%A7%D9%84%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D9%88%D9%8A%D8%AA%D9%85%D9%86%D9%89/",
+    "sourceType": "other",
+    "postponed": [
+     {
+      "from": "2026-05",
+      "source": "https://www.idea.int/democracytracker/report/lebanon/march-2026"
+     }
+    ]
+   },
+   "cert_lag_days": 2,
+   "results_url": null,
+   "note": "Parliament postponed the May 2026 election by two years on 9 March 2026, citing the war; the Constitutional Council upheld the extension."
+  },
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": false,
+   "term_years": 6,
+   "system_note": "Elected by the Parliament.",
+   "last": {
+    "date": "2025-01-09",
+    "name": "2025 Lebanese presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-12-09",
+    "status": "due by",
+    "name": "Next Lebanese presidential election",
+    "rule": "Constitution arts. 49 and 73: six-year term; Parliament is convened to elect one to two months before it ends.",
+    "source": "https://www.constituteproject.org/constitution/Lebanon_2004?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Lebanon_2004?lang=en",
+  "https://legal-agenda.com/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D9%91-%D9%8A%D9%82%D8%B1%D9%91-%D8%A7%D9%84%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D9%88%D9%8A%D8%AA%D9%85%D9%86%D9%89/",
+  "https://www.idea.int/democracytracker/report/lebanon/march-2026",
+  "https://en.wikipedia.org/wiki/2022_Lebanese_general_election",
+  "https://en.wikipedia.org/wiki/Joseph_Aoun",
+  "https://en.wikipedia.org/wiki/2028_Lebanese_general_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "The extension law's own text and gazette number were not found; the 31 May 2028 end date comes from Legal Agenda.",
+  "17 May 2022 = Interior Minister's announcement of results (Wikipedia)."
+ ]
+}

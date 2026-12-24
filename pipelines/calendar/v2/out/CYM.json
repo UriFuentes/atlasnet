@@ -1,0 +1,42 @@
+{
+ "country": "Cayman Islands",
+ "iso3": "CYM",
+ "system": "British Overseas Territory with a parliamentary government",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2025-04-30",
+    "name": "2025 Caymanian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-07-06",
+    "status": "due by",
+    "name": "Next Caymanian general election",
+    "rule": "Constitution Order 2009, ss. 84 and 86: dissolution four years after Parliament first meets (6 May 2025), election within two months of dissolution.",
+    "source": "https://www.legislation.gov.uk/uksi/2009/1379/schedule/2/made",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Parliament can be dissolved early."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.legislation.gov.uk/uksi/2009/1379/schedule/2/made",
+  "https://parliament.ky/wp-content/uploads/2025/05/Swearing-In-Ceremony-6th-May-2025.pdf"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Constitution read as made in 2009; the 2020 amendment order (uksi/2020/1283) was opened and no change to ss. 84 or 86 was seen.",
+  "No future referendum with a date found (one web search)."
+ ]
+}

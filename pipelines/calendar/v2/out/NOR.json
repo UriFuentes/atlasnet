@@ -1,0 +1,42 @@
+{
+ "country": "Norway",
+ "iso3": "NOR",
+ "system": "Unitary parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Storting",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Party-list proportional representation in 19 constituencies.",
+   "last": {
+    "date": "2025-09-08",
+    "name": "2025 Norwegian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-09-24",
+    "status": "due by",
+    "name": "2029 Norwegian parliamentary election",
+    "rule": "Constitution art. 54: every fourth year, concluded by the end of September. Election Act § 9-1: on a Monday in September, the day set by the King in Council.",
+    "source": "https://lovdata.no/dokument/NL/lov/2023-06-16-62",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://lovdata.no/dokument/NL/lov/2023-06-16-62",
+  "https://www.constituteproject.org/constitution/Norway_2016?lang=en",
+  "https://en.wikipedia.org/wiki/Next_Norwegian_parliamentary_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "latest = last Monday of September 2029. Wikipedia expects 10 or 17 September 2029. The Storting cannot be dissolved early."
+ ]
+}

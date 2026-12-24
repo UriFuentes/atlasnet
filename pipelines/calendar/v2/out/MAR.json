@@ -1,0 +1,68 @@
+{
+ "country": "Morocco",
+ "iso3": "MAR",
+ "system": "Constitutional monarchy with a bicameral parliament",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "List proportional representation in local and regional constituencies.",
+   "last": {
+    "date": "2026-09-23",
+    "name": "2026 Moroccan general election",
+    "certified": "2026-09-25"
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-10-10",
+    "status": "due by",
+    "name": "Next Moroccan general election",
+    "rule": "Constitution art. 62: the legislature ends at the opening of the October session of the fifth year after the election (second Friday of October, art. 65).",
+    "source": "https://www.constituteproject.org/constitution/Morocco_2011?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.elections.ma/",
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "House of Councillors",
+   "direct": false,
+   "term_years": 6,
+   "system_note": "Elected by local and regional councillors, professional chambers, employers and employee representatives.",
+   "last": {
+    "date": "2021-10-05",
+    "name": "2021 Moroccan House of Councillors election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-10-07",
+    "status": "due by",
+    "name": "2027 Moroccan House of Councillors election",
+    "rule": "Six-year mandate (Constitution art. 63); the Interior Minister said on 2 December 2026 the vote will be before the second Friday of October 2027.",
+    "source": "https://fr.madar.mr/actualites/maghreb/morocco-laftit-2027-local-elections-september-professional-chambers-july-councillors-october-20261203",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Morocco_2011?lang=en",
+  "https://maroc.ma/en/news/2026-elections-final-results-perfectly-match-previously-announced-preliminary-results-interior",
+  "https://fr.madar.mr/actualites/maghreb/morocco-laftit-2027-local-elections-september-professional-chambers-july-councillors-october-20261203"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "2026 certified = census commissions proclaimed final results (Interior Ministry, 25 Sep).",
+  "Organic law 28.11 not reached (sgg.gov.ma did not respond)."
+ ]
+}

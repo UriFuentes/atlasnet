@@ -1,0 +1,52 @@
+{
+ "country": "Mali",
+ "iso3": "MLI",
+ "system": "Unitary presidential republic under a military junta",
+ "elections": [
+  {
+   "type": "transition",
+   "body": "President and National Assembly",
+   "direct": true,
+   "term_years": null,
+   "system_note": null,
+   "last": {
+    "date": "2020-04-19",
+    "name": "2020 Malian parliamentary election (second round)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Return to elected government",
+    "rule": null,
+    "source": null,
+    "sourceType": null,
+    "postponed": [
+     {
+      "from": "2022-02-27",
+      "source": "https://www.voanews.com/a/mali-conference-recommends-election-delay-of-up-to-5-years-/6376142.html"
+     },
+     {
+      "from": "2024-02-04",
+      "source": "https://constitutionnet.org/news/mali-transitional-government-postpones-presidential-election-intended-restore-civilian-rule"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No election date is set. Since July 2025 Goïta holds a five-year mandate, renewable without elections."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://fr.wikipedia.org/wiki/Assimi_Go%C3%AFta",
+  "https://24heureinfo.com/flash-info/mali-revision-des-listes-electorales-sans-calendrier-pour-une-prochaine-election/",
+  "https://en.wikipedia.org/wiki/Next_Malian_presidential_election"
+ ],
+ "review": [
+  "Pages tried: https://en.wikipedia.org/wiki/Next_Malian_presidential_election , https://en.wikipedia.org/wiki/Elections_in_Mali , https://fr.wikipedia.org/wiki/Prochaine_%C3%A9lection_pr%C3%A9sidentielle_malienne , https://fr.wikipedia.org/wiki/Assimi_Go%C3%AFta , https://24heureinfo.com/flash-info/mali-revision-des-listes-electorales-sans-calendrier-pour-une-prochaine-election/ ; aige.ml did not respond.",
+  "The 2023 constitution (five-year presidential term) is on disk, but the transition charter as revised in July 2025 suspends the cycle. Government still lists elections among priorities and the 2027 budget funds election administration (search results)."
+ ],
+ "checked": "2026-12-23"
+}

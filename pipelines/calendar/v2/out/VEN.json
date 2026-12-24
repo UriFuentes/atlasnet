@@ -1,0 +1,68 @@
+{
+ "country": "Venezuela",
+ "iso3": "VEN",
+ "system": "Federal presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-05-25",
+    "name": "2025 Venezuelan parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-01-04",
+    "status": "due by",
+    "name": "Next Venezuelan parliamentary election",
+    "rule": "Constitution, arts. 192 and 219: deputies serve five years; the Assembly’s sessions begin on 5 January.",
+    "source": "https://www.constituteproject.org/constitution/Venezuela_2009?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 6,
+   "system_note": null,
+   "last": {
+    "date": "2024-07-28",
+    "name": "2024 Venezuelan presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-01-09",
+    "status": "due by",
+    "name": "Next Venezuelan presidential election",
+    "rule": "Constitution, arts. 230 and 231: six-year term; the elected President takes office on 10 January of its first year.",
+    "source": "https://www.constituteproject.org/constitution/Venezuela_2009?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "An acting president is in office. If the presidency is declared permanently vacant before the term's last two years, the constitution requires a new election within 30 days."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Venezuela_2009?lang=en",
+  "https://www.lanacion.com.ar/estados-unidos/washington/marco-rubio-sobre-las-elecciones-en-venezuela-nuestra-expectativa-es-que-delcy-declare-la-vacancia-nid17122026/"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Presidential: 2031-01-09 is the end of the 2025–31 constitutional term. The government has said (29 Oct 2026, search summary) it will hold the elections the constitution provides, with a renewed CNE, no date. DECIDED 2026-12-23: end of term with the note (30-day rule from the constitution on disk, article on permanent unavailability).",
+  "La Nación, 17 Dec 2026 (https://www.lanacion.com.ar/estados-unidos/washington/marco-rubio-sobre-las-elecciones-en-venezuela-nuestra-expectativa-es-que-delcy-declare-la-vacancia-nid17122026/): US expects a vacancy declaration and a vote within six months once a new TSJ and CNE are in place; opposition speaks of late 2027. newsdigitales.com refused (403).",
+  "2024 result is disputed. Legislative latest = five years from the Assembly installed 5 Jan 2026, minus a day."
+ ]
+}

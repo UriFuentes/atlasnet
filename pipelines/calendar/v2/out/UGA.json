@@ -1,0 +1,71 @@
+{
+ "country": "Uganda",
+ "iso3": "UGA",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-01-15",
+    "name": "2026 Ugandan presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-02-08",
+    "status": "due by",
+    "name": "2031 Ugandan general election",
+    "rule": "Constitution art. 61(2): elections are held in the first 30 days of the last 122 days before the term expires. Art. 105: the President's term is five years.",
+    "source": "https://www.constituteproject.org/constitution/Uganda_2017?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "Parliament of Uganda",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-01-15",
+    "name": "2026 Ugandan general election (Parliament)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-02-09",
+    "status": "due by",
+    "name": "2031 Ugandan general election",
+    "rule": "Constitution art. 61(2): elections are held in the first 30 days of the last 122 days before the term expires. Parliament's term is five years from its first sitting (13 May 2026).",
+    "source": "https://www.constituteproject.org/constitution/Uganda_2017?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "A government proposal to lengthen terms to seven years was under consideration in April 2026."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Uganda_2017?lang=en",
+  "https://allafrica.com/stories/202605140148.html",
+  "https://ict.go.ug/media/news/uganda-begins-a-new-chapter-as-president-museveni-takes-oath-for-20262031-term",
+  "https://africanlii.org/article/20180810/judges-stress-sanctity-constitution-tension-mounts-over-rule-law",
+  "https://allafrica.com/stories/202604140639.html"
+ ],
+ "review": [
+  "President: sworn 12 May 2026, window 10 Jan to 8 Feb 2031. Parliament: first sitting 13 May 2026, window 11 Jan to 9 Feb 2031. Both are normally held the same day.",
+  "The constitution copy still shows a seven-year Parliament term (2017 amendment, struck down by the courts; africanlii article). nation.africa refused (403).",
+  "The April 2026 seven-year proposal is from allafrica 202604140639; no later news found."
+ ],
+ "checked": "2026-12-23"
+}

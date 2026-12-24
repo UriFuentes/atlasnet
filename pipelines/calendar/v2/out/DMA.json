@@ -1,0 +1,68 @@
+{
+ "country": "Dominica",
+ "iso3": "DMA",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "21 single-member constituencies; other members are appointed or ex officio.",
+   "last": {
+    "date": "2026-12-16",
+    "name": "2026 Dominican general election",
+    "certified": "2026-12-18"
+   },
+   "next": {
+    "date": null,
+    "latest": "2032-03-16",
+    "status": "due by",
+    "name": "Next Dominican general election",
+    "rule": "Constitution s. 54: Parliament lasts five years from the first sitting after a dissolution unless dissolved sooner; s. 55: election within three months of dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Dominica_2014?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://results2026.electoraloffice.gov.dm/",
+   "note": "Counted from the 16 December 2026 election because no first sitting of the new House was found; the legal deadline falls slightly later. An early election can be called."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "A joint nominee of the Prime Minister and opposition leader is declared elected; otherwise the House of Assembly votes.",
+   "last": {
+    "date": "2023-09-27",
+    "name": "2023 Dominican presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-09-27",
+    "status": "due by",
+    "name": "Next Dominican presidential election",
+    "rule": "Constitution s. 23: the President leaves office five years after being declared elected; Parliament may extend the term by up to six months around a dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Dominica_2014?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Dominica_2014?lang=en",
+  "https://antigua.news/on-live/dominica-general-election-2026-live-results",
+  "https://en.wikipedia.org/wiki/2023_Dominican_presidential_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "certified 2026-12-18 is the day the returning officers' writs reached the President (antigua.news, citing the Electoral Office); that site said it had not verified every declaration. The results portal is a script page whose content could not be read.",
+  "No first sitting of the new House found (searches; news.gov.dm front page shows old items). Recheck and recount the deadline from that date. dominicanewsonline and caribbean360 refused requests."
+ ]
+}

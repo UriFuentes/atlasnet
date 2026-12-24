@@ -1,0 +1,69 @@
+{
+ "country": "Japan",
+ "iso3": "JPN",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Mixed system: single-member districts and proportional blocs.",
+   "last": {
+    "date": "2026-02-08",
+    "name": "2026 Japanese general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-03-09",
+    "status": "due by",
+    "name": "Next Japanese general election",
+    "rule": "Public Offices Election Act arts. 31 and 256: the four-year term runs from election day; if the Diet is in session near its end, the vote is held 24 to 30 days after the session closes (Diet Act art. 10: it closes when the term ends).",
+    "source": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000100?response_format=xml",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The House can be dissolved at any time. The term ends on 7 February 2030; with the Diet in session then, the vote can be as late as 9 March 2030."
+  },
+  {
+   "type": "upper house",
+   "body": "House of Councillors",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "Half of the seats are renewed every three years.",
+   "last": {
+    "date": "2025-07-20",
+    "name": "2025 Japanese House of Councillors election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-07-25",
+    "status": "due by",
+    "name": "2028 Japanese House of Councillors election",
+    "rule": "Public Offices Election Act art. 32: within the 30 days before the term ends; if the Diet is in session then or closed less than 23 days before, 24 to 30 days after it closes.",
+    "source": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000100?response_format=xml",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Half of the seats. The term of those elected in 2022 ends on 25 July 2028; a Diet session running late into the term could move the vote."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000100?response_format=xml",
+  "https://laws.e-gov.go.jp/api/2/law_data/322AC1000000079?response_format=xml",
+  "https://en.wikipedia.org/wiki/2022_Japanese_House_of_Councillors_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "HoR: 7 Feb 2030 + art. 31(2) (session closes on expiry, Diet Act art. 10) gives 9 March 2030, assuming the ordinary session has been convened; politics.json and old data say 8 Feb 2030.",
+  "HoC: 25 July 2028 assumes the usual calendar (ordinary session ends mid-June); an extended session could in theory push the vote into August 2028. Term end computed from the 10 July 2022 election (art. 257).",
+  "Certification dates for 2025 and 2026 not looked up."
+ ]
+}

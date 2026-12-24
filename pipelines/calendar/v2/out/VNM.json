@@ -1,0 +1,66 @@
+{
+ "country": "Vietnam",
+ "iso3": "VNM",
+ "system": "One-party socialist republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-03-15",
+    "name": "2026 Vietnamese legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-02-05",
+    "status": "due by",
+    "name": "Next Vietnamese legislative election",
+    "rule": "Constitution art. 71: five-year term; the new Assembly is elected 60 days before it ends.",
+    "source": "https://www.constituteproject.org/constitution/Socialist_Republic_of_Vietnam_2013?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "State President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the National Assembly from among its members.",
+   "last": {
+    "date": "2026-04-07",
+    "name": "2026 Vietnamese presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-04-06",
+    "status": "due by",
+    "name": "Next Vietnamese presidential election",
+    "rule": "Constitution arts 83 and 87: elected by each new National Assembly, which first meets within 60 days of its election.",
+    "source": "https://www.constituteproject.org/constitution/Socialist_Republic_of_Vietnam_2013?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Socialist_Republic_of_Vietnam_2013?lang=en",
+  "https://vietnamnet.vn/en/16th-national-assembly-convenes-first-session-2503727.html"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Counted from the first session of 6 April 2026 (vietnamnet). The Assembly can shorten or extend its own term, as it did before the 2026 vote."
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "country": "Gambia",
+ "iso3": "GMB",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Constituency seats; a few further members are appointed.",
+   "last": {
+    "date": "2022-04-09",
+    "name": "2022 Gambian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-04-10",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Gambian parliamentary election",
+    "rule": null,
+    "source": "https://iec.gm/wp-content/uploads/2025/10/ELECTORALCALENDAR2026-2027.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://iec.gm/",
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Single round, most votes wins.",
+   "last": {
+    "date": "2026-12-05",
+    "name": "2026 Gambian presidential election",
+    "certified": "2026-12-06"
+   },
+   "next": {
+    "date": null,
+    "latest": "2032-01-18",
+    "status": "due by",
+    "name": "Next Gambian presidential election",
+    "rule": "Constitution, ss. 46 and 63: election in the three months before the incumbent's five-year term expires.",
+    "source": "https://www.constituteproject.org/constitution/Gambia_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://iec.gm/",
+   "note": "Counted from a new term starting on 19 January 2027."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://iec.gm/wp-content/uploads/2025/10/ELECTORALCALENDAR2026-2027.pdf",
+  "https://www.constituteproject.org/constitution/Gambia_2018?lang=en",
+  "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The 19 January term start is inferred from the 2022 inauguration cycle; I did not open a page stating it.",
+  "certified = IEC declaration of 6 December (Wikipedia). I found no reporting on whether a 2026 election petition was filed.",
+  "Constitution s. 96(1) as on disk says the Assembly election is three months after the presidential one; the IEC calendar (citing s. 96(1)) sets 10 April 2027."
+ ]
+}

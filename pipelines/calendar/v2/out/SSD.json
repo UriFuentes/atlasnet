@@ -1,0 +1,106 @@
+{
+ "country": "South Sudan",
+ "iso3": "SSD",
+ "system": "Presidential republic under a transitional power-sharing government (RTGoNU)",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2010-04-15",
+    "name": "2010 Southern Sudanese general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-02-11",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 South Sudanese general election",
+    "rule": "National Elections Commission timetable: polling on 11 February 2027.",
+    "source": "https://nec.gov.ss/en/elections/calendar/export/pdf",
+    "sourceType": "official",
+    "postponed": [
+     {
+      "from": "2026-12-22",
+      "source": "https://www.timeslive.co.za/news/africa/2026-11-16-south-sudan-delays-election-to-february-2027/"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Moved from 22 December 2026; a challenge to the new date is before the Supreme Court."
+  },
+  {
+   "type": "legislative",
+   "body": "National Legislative Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2010-04-15",
+    "name": "2010 Southern Sudanese general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-02-11",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 South Sudanese general election",
+    "rule": "National Elections Commission timetable: polling on 11 February 2027.",
+    "source": "https://nec.gov.ss/en/elections/calendar/export/pdf",
+    "sourceType": "official",
+    "postponed": [
+     {
+      "from": "2026-12-22",
+      "source": "https://www.timeslive.co.za/news/africa/2026-11-16-south-sudan-delays-election-to-february-2027/"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Moved from 22 December 2026; a challenge to the new date is before the Supreme Court."
+  },
+  {
+   "type": "upper house",
+   "body": "Council of States",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Members are chosen by the state assemblies and administrative area councils.",
+   "last": {
+    "date": null,
+    "name": null,
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Council of States election",
+    "rule": null,
+    "source": null,
+    "sourceType": null,
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The assemblies that choose its members are due to be elected in the 2027 general election; no date for the choice is set."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://nec.gov.ss/en/elections/calendar/export/pdf",
+  "https://nec.gov.ss/en/elections/types",
+  "https://www.constituteproject.org/constitution/South_Sudan_2013?lang=en",
+  "https://en.wikipedia.org/wiki/2027_South_Sudanese_general_election",
+  "https://www.radiotamazuj.org/en/news/article/supreme-court-allows-challenge-to-february-election-date-to-proceed"
+ ],
+ "review": [
+  "Pages tried for the Council of States: https://nec.gov.ss/en/elections/types , https://nec.gov.ss/en/elections/calendar/export/pdf , https://en.wikipedia.org/wiki/Council_of_States_(South_Sudan) , https://en.wikipedia.org/wiki/2027_South_Sudanese_general_election , and the constitution (art. 58). The NEC types page groups it with the parliamentary election but art. 58 and Wikipedia say state assemblies elect it.",
+  "Supreme Court case (National Alliance, filed 23 Nov 2026) seen in search results only (Radio Tamazuj, Eye Radio); written arguments due 30 December. Recheck.",
+  "Governors and state assemblies are also on the NEC list for 2027; subnational, so left out."
+ ],
+ "checked": "2026-12-23"
+}

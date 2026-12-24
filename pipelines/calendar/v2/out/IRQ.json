@@ -1,0 +1,70 @@
+{
+ "country": "Iraq",
+ "iso3": "IRQ",
+ "system": "Federal parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Council of Representatives",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2025-11-11",
+    "name": "2025 Iraqi parliamentary election",
+    "certified": "2025-12-14"
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-11-14",
+    "status": "due by",
+    "name": "Next Iraqi parliamentary election",
+    "rule": "Constitution art. 56: four calendar years from the first session (29 December 2025); the new Council is elected 45 days before the term ends.",
+    "source": "https://www.constituteproject.org/constitution/Iraq_2005?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 4,
+   "system_note": "Chosen by the Council of Representatives.",
+   "last": {
+    "date": "2026-04-11",
+    "name": "2026 Iraqi presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-01-28",
+    "status": "due by",
+    "name": "Next Iraqi presidential election",
+    "rule": "Constitution art. 72: four-year term; the President stays on until a new Council meets and elects a successor within 30 days of first convening.",
+    "source": "https://www.constituteproject.org/constitution/Iraq_2005?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The date depends on when the next parliament first meets; the deadline given counts 30 days from the end of the current one."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Iraq_2005?lang=en",
+  "https://www.aljazeera.com/news/2025/12/29/new-iraqi-parliament-holds-first-session-elects-speaker",
+  "https://en.wikipedia.org/wiki/2025_Iraqi_parliamentary_election",
+  "https://en.wikipedia.org/wiki/2026_Iraqi_presidential_election"
+ ],
+ "review": [
+  "Presidential latest is an estimate: the new Council could first sit later than 29 Dec 2029. Older files left the indirect presidential vote out.",
+  "Certification date (14 Dec 2025) is from the older politics file and search results.",
+  "A search showed an undated-looking call by al-Sadr for dissolution; no early election has been called as far as found."
+ ],
+ "checked": "2026-12-23"
+}

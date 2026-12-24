@@ -1,0 +1,95 @@
+{
+ "country": "Tajikistan",
+ "iso3": "TJK",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 7,
+   "system_note": "Two rounds if needed; turnout must exceed half.",
+   "last": {
+    "date": "2020-10-11",
+    "name": "2020 Tajikistani presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-10-30",
+    "status": "due by",
+    "name": "2027 Tajikistani presidential election",
+    "rule": "Constitution art. 65: seven-year term (from the oath of 30 October 2020); election law art. 6: parliament calls the vote at least two months before the term ends.",
+    "source": "https://aceproject.org/ero-en/regions/asia/TJ/tajikistan-law-on-presidential-elections-1994-2006/at_download/file",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "Assembly of Representatives (Majlisi Namoyandagon)",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Single-member constituencies and national party lists.",
+   "last": {
+    "date": "2025-03-02",
+    "name": "2025 Tajik parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-03-19",
+    "status": "due by",
+    "name": "Next Tajik parliamentary election",
+    "rule": "Constitution art. 48 and election law art. 27: five-year term (first sitting 19 March 2025); the President calls the vote at least 75 days before it ends.",
+    "source": "https://www.ecoi.net/en/file/local/1300179/1226_1417173939_const-law-on-elections-majlisi-oli-1999-am2014-en.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "National Assembly (Majlisi Milli)",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Three quarters chosen by local deputies, the rest appointed by the President.",
+   "last": {
+    "date": "2025-03-28",
+    "name": "2025 Tajik National Assembly election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-04-11",
+    "status": "due by",
+    "name": "Next Tajik National Assembly election",
+    "rule": "Constitution art. 48: five-year term (first sitting 11 April 2025); election law art. 27: held 25 days after the lower house elections.",
+    "source": "https://www.ecoi.net/en/file/local/1300179/1226_1417173939_const-law-on-elections-majlisi-oli-1999-am2014-en.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Tajikistan_2016?lang=en",
+  "https://aceproject.org/ero-en/regions/asia/TJ/tajikistan-law-on-presidential-elections-1994-2006/at_download/file",
+  "https://www.ecoi.net/en/file/local/1300179/1226_1417173939_const-law-on-elections-majlisi-oli-1999-am2014-en.pdf",
+  "https://asiaplus.news/en/2025/03/18/the-first-session-of-tajikistans-lower-chamber-of-parliament-of-the-new-convocation-to-open-tomorrow/",
+  "https://iacis.ru/News/Parliaments/Rustami_Emomali_Elected_Chair_of_Majlisi_Milli_of_Majlisi_Oli_of_Republic_of_Tajikistan"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Election laws read from unofficial English copies (aceproject 1994-2006 text; ecoi 2014 text); Tajik official sites unreachable, so later amendments not checked.",
+  "The law does not state a last voting day: latest = end of term. Practice suggests votes in Oct 2027 and early March 2030."
+ ]
+}

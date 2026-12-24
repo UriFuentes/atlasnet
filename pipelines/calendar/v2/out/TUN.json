@@ -1,0 +1,98 @@
+{
+ "country": "Tunisia",
+ "iso3": "TUN",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "A second round follows if no candidate has an absolute majority.",
+   "last": {
+    "date": "2024-10-06",
+    "name": "2024 Tunisian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-10-20",
+    "status": "due by",
+    "name": "Next Tunisian presidential election",
+    "rule": "Constitution art. 90: five-year term; the election is held during its last three months.",
+    "source": "https://www.constituteproject.org/constitution/Tunisia_2022?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from the oath of 21 October 2024."
+  },
+  {
+   "type": "legislative",
+   "body": "Assembly of the Representatives of the People",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Single-member seats, two rounds.",
+   "last": {
+    "date": "2023-01-29",
+    "name": "2022–23 Tunisian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-03-12",
+    "status": "due by",
+    "name": "Next Tunisian legislative election",
+    "rule": "Constitution art. 60: five-year term; the election is held during its last three months.",
+    "source": "https://www.constituteproject.org/constitution/Tunisia_2022?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The election authority said in November 2026 that it expects the vote in November or December 2027. The legal deadline is counted from the first sitting on 13 March 2023."
+  },
+  {
+   "type": "upper house",
+   "body": "National Council of Regions and Districts",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the members of the regional and district councils.",
+   "last": {
+    "date": "2024-03-28",
+    "name": "2024 Tunisian National Council of Regions and Districts election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-04-19",
+    "status": "due by",
+    "name": "Next National Council of Regions and Districts election",
+    "rule": "Five-year term (IPU Parline), counted from the first sitting on 19 April 2024.",
+    "source": "https://api.data.ipu.org/v1/chambers/TN-UC01",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No rule on the voting day was found; date is the end of the five-year term."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Tunisia_2022?lang=en",
+  "https://www.lapresse.tn/2026/11/25/legislatives-2027-lisie-fixe-la-periode-les-municipales-dependent-de-lexecutif/",
+  "https://api.data.ipu.org/v1/chambers/TN-UC01",
+  "https://api.data.ipu.org/v1/chambers/TN-LC01",
+  "https://en.wikipedia.org/wiki/2022%E2%80%9323_Tunisian_parliamentary_election",
+  "https://en.wikipedia.org/wiki/2024_Tunisian_presidential_election",
+  "https://en.wikipedia.org/wiki/2024_Tunisian_National_Council_of_Regions_and_Districts_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Some press reports say the Assembly's term ends in March 2027; the first sitting on 13 March 2023 (IPU, Wikipedia) and the five-year term give March 2028. The election authority's Nov-Dec 2027 window conflicts with art. 60 ('last three months').",
+  "Oath of 21 October 2024 from press coverage (africanews).",
+  "The final results dates for the 2023 and 2024 Tunisian votes were not verified (certified null)."
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "country": "Burundi",
+ "iso3": "BDI",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 7,
+   "system_note": "Two rounds: a runoff if no candidate has an absolute majority.",
+   "last": {
+    "date": "2020-05-20",
+    "name": "2020 Burundian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-05-03",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Burundian presidential election",
+    "rule": "Set by presidential decree; a runoff on 1 June 2027 if no candidate has an absolute majority.",
+    "source": "https://africa24tv.com/burundi-presidential-election-set-for-may-3-2027-by-presidential-decree/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Proportional representation; some members are co-opted.",
+   "last": {
+    "date": "2025-06-05",
+    "name": "2025 Burundian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-06-05",
+    "status": "due by",
+    "name": "Next Burundian parliamentary election",
+    "rule": "Constitution art. 169: deputies are elected by direct universal suffrage for a term of 5 years.",
+    "source": "https://www.constituteproject.org/constitution/Burundi_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The date shown is five years counted from election day; no day has been set."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Chosen by an electoral college of communal councillors; Twa members are added.",
+   "last": {
+    "date": "2025-07-23",
+    "name": "2025 Burundian Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-07-23",
+    "status": "due by",
+    "name": "Next Burundian Senate election",
+    "rule": "Senators serve 5-year terms (Wikipedia, Senate of Burundi).",
+    "source": "https://en.wikipedia.org/wiki/Senate_of_Burundi",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The date shown is five years counted from the last Senate election; no day has been set."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Burundi_2018?lang=en",
+  "https://africa24tv.com/burundi-presidential-election-set-for-may-3-2027-by-presidential-decree/",
+  "https://en.wikipedia.org/wiki/Senate_of_Burundi",
+  "https://www.ceniburundi.bi/",
+  "https://senat.bi/ouverture-solennelle-de-la-legislature-2025-2030/"
+ ],
+ "review": [
+  "Presidential date: the decree was read only as reported by Africa24; ceniburundi.bi (opened) shows preparations for the 2027 presidential election but the pages read gave no date.",
+  "The 2024 electoral code could not be read (ILO NATLEX refused with 403), so any rule tying the legislative/Senate vote to the end of term is unchecked; the Assembly first sat around late July 2025, so a count from first sitting would give a later date than the one shown.",
+  "The old entry had Wikipedia month July 2030 for both chambers."
+ ],
+ "checked": "2026-12-23"
+}

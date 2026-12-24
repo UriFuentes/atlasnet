@@ -1,0 +1,71 @@
+{
+ "country": "Austria",
+ "iso3": "AUT",
+ "system": "Federal parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Council",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-09-29",
+    "name": "2024 Austrian legislative election",
+    "certified": "2024-10-16"
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-10-23",
+    "status": "due by",
+    "name": "Next Austrian legislative election",
+    "rule": "Federal Constitution art. 27: the National Council sits five years from its first meeting, and the election must let the new one meet the day after the fifth year ends. It first met on 24 October 2024.",
+    "source": "https://www.constituteproject.org/constitution/Austria_2013?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 17,
+   "results_url": "https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_2024/",
+   "note": "The vote can come earlier if the National Council is dissolved."
+  },
+  {
+   "type": "presidential",
+   "body": "Federal President",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "Two rounds if no candidate wins more than half of the valid votes.",
+   "last": {
+    "date": "2022-10-09",
+    "name": "2022 Austrian presidential election",
+    "certified": "2022-10-17"
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-01-25",
+    "status": "due by",
+    "name": "Next Austrian presidential election",
+    "rule": "The term lasts six years; the federal government sets the election day in time before it ends. The current term began on 26 January 2023.",
+    "source": "https://www.bmi.gv.at/412/Bundespraesidentenwahlen/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 8,
+   "results_url": "https://www.bmi.gv.at/412/Bundespraesidentenwahlen/",
+   "note": "No day has been set; the election is expected in 2028."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Austria_2013?lang=en",
+  "https://www.bmi.gv.at/412/Bundespraesidentenwahlen/",
+  "https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_2024/",
+  "https://www.bmi.gv.at/412/Bundespraesidentenwahlen/Bundespraesidentenwahl_2022/start.aspx",
+  "https://www.parlament.gv.at/aktuelles/pk/jahr_2024/pk1003",
+  "https://en.wikipedia.org/wiki/2022_Austrian_presidential_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "RIS (Bundespräsidentenwahlgesetz, Nationalrats-Wahlordnung) answered 503, so the election laws were not read.",
+  "Presidential: latest is the day before the six-year term ends; a real first round must be weeks earlier to leave room for a runoff. The 26 January date is from the Wikipedia 2022 article (swearing-in deadline); the BMI page gives the term and who sets the date."
+ ]
+}

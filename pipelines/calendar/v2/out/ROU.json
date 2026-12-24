@@ -1,0 +1,95 @@
+{
+ "country": "Romania",
+ "iso3": "ROU",
+ "system": "Semi-presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Proportional representation.",
+   "last": {
+    "date": "2024-12-01",
+    "name": "2024 Romanian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-03-20",
+    "status": "due by",
+    "name": "Next Romanian parliamentary election",
+    "rule": "Constitution art. 63: four-year terms; elections no later than three months after the term expires or after dissolution. Parliament first sat on 20 December 2024.",
+    "source": "https://www.constituteproject.org/constitution/Romania_2003?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.roaep.ro/",
+   "note": "Counted from the first sitting on 20 December 2024: four years plus three months."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Elected the same day as the Chamber of Deputies.",
+   "last": {
+    "date": "2024-12-01",
+    "name": "2024 Romanian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-03-20",
+    "status": "due by",
+    "name": "Next Romanian parliamentary election",
+    "rule": "Constitution art. 63: four-year terms; elections no later than three months after the term expires or after dissolution. Parliament first sat on 20 December 2024.",
+    "source": "https://www.constituteproject.org/constitution/Romania_2003?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.roaep.ro/",
+   "note": "Counted from the first sitting on 20 December 2024: four years plus three months."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds if no candidate wins a majority of registered voters.",
+   "last": {
+    "date": "2025-05-18",
+    "name": "2025 Romanian presidential election",
+    "certified": "2025-05-22"
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-05-26",
+    "status": "due by",
+    "name": "Next Romanian presidential election",
+    "rule": "Constitution art. 83: five-year term from the oath (26 May 2025); the president stays until the successor is sworn in.",
+    "source": "https://www.constituteproject.org/constitution/Romania_2003?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.roaep.ro/",
+   "note": "The date given is the end of the five-year term; the vote is expected to be set before it."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Romania_2003?lang=en",
+  "https://romania.europalibera.org/amp/kslaus-iohannis-parlament/33236121.html",
+  "https://www.romania-insider.com/society/nicusor-dan-validated-president-romania-may-2025",
+  "https://en.wikipedia.org/wiki/Next_Romanian_parliamentary_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Wikipedia (citing IPU) gives 30 November 2028 for parliament; the constitutional last day is later and is used.",
+  "The election laws (208/2015, 370/2004) could not be opened (legislatie.just.ro 403), so the presidential deadline rests on the term only; owner may prefer a law-based date.",
+  "The first-sitting date comes from a press report found by search (20 December 2024). The 2026 government crisis left early parliamentary elections talked about; no dissolution found."
+ ]
+}

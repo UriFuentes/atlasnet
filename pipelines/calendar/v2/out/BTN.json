@@ -1,0 +1,68 @@
+{
+ "country": "Bhutan",
+ "iso3": "BTN",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "upper house",
+   "body": "National Council",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Twenty members are elected; five are appointed by the King.",
+   "last": {
+    "date": "2023-04-20",
+    "name": "2023 Bhutanese National Council election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-05-09",
+    "status": "due by",
+    "name": "Next Bhutanese National Council election",
+    "rule": "Constitution, art. 10 and 11: the Council sits five years from its first sitting and must be reconstituted on the date its term expires.",
+    "source": "https://www.constituteproject.org/constitution/Bhutan_2008?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The deadline counts five years from 10 May 2023, taken as the first sitting."
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "A primary round picks the two parties that contest the general election.",
+   "last": {
+    "date": "2024-01-09",
+    "name": "2023-24 Bhutanese National Assembly election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-04-25",
+    "status": "due by",
+    "name": "Next Bhutanese National Assembly election",
+    "rule": "Constitution: the Assembly sits five years from its first sitting (25 January 2024); a new one is elected within 90 days of dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Bhutan_2008?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Assembly can be dissolved early."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Bhutan_2008?lang=en",
+  "https://thebhutanese.bt/first-sitting-of-4th-parliament-elects-speaker-and-deputy-speaker/",
+  "https://en.wikipedia.org/wiki/National_Council_(Bhutan)"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "NC first sitting: 10 May 2023 is the date the chairperson took office (Wikipedia); a search result mentions a first plenary on 15 May 2023. nationalcouncil.bt did not answer.",
+  "NA working: 25 January 2029 + 90 days = 25 April 2029."
+ ]
+}

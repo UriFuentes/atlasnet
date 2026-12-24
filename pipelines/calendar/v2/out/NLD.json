@@ -1,0 +1,69 @@
+{
+ "country": "Netherlands",
+ "iso3": "NLD",
+ "system": "Unitary parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives (Tweede Kamer)",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2025-10-29",
+    "name": "2025 Dutch general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-05-15",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Dutch general election",
+    "rule": "Electoral Council: the next regular House election is on 15 May 2030.",
+    "source": "https://www.kiesraad.nl/verkiezingen/tweede-kamer",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "An early election can be called if the House is dissolved."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate (Eerste Kamer)",
+   "direct": false,
+   "term_years": 4,
+   "system_note": "Elected by the provincial councils and by electoral colleges for the Caribbean Netherlands and Dutch voters abroad.",
+   "last": {
+    "date": "2023-05-30",
+    "name": "2023 Dutch Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-05-24",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Dutch Senate election",
+    "rule": "Constitution art. 55: the Senate is chosen by the provincial councils within three months of their election.",
+    "source": "https://www.kiesraad.nl/verkiezingen/eerste-kamer",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.kiesraad.nl/verkiezingen/tweede-kamer",
+  "https://www.kiesraad.nl/verkiezingen/eerste-kamer",
+  "https://www.constituteproject.org/constitution/Netherlands_2008?lang=en"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "wetten.overheid.nl (Kieswet) showed a security check to WebFetch and did not answer curl; both dates come from the Electoral Council's pages.",
+  "Last Senate vote 30 May 2023 per https://en.wikipedia.org/wiki/2023_Dutch_Senate_election.",
+  "Provincial elections of 17 March 2027 are local and not listed."
+ ]
+}

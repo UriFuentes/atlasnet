@@ -1,0 +1,42 @@
+{
+ "country": "Malta",
+ "iso3": "MLT",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Single transferable vote in multi-member districts.",
+   "last": {
+    "date": "2026-05-30",
+    "name": "2026 Maltese general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-09-20",
+    "status": "due by",
+    "name": "Next Maltese general election",
+    "rule": "Constitution arts. 76(2) and 77: Parliament is dissolved five years after its first sitting; the election follows within three months.",
+    "source": "https://www.constituteproject.org/constitution/Malta_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Early elections are common."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Malta_2016?lang=en",
+  "https://maltadaily.mt/articles/parliament-officially-reopens-after-2026-general-election",
+  "https://en.wikipedia.org/wiki/2026_Maltese_general_election"
+ ],
+ "review": [
+  "Working: first sitting 20 June 2026 + 5 years = 20 June 2031, plus three months. parlament.mt returned 403."
+ ],
+ "checked": "2026-12-23"
+}

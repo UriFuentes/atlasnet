@@ -1,0 +1,71 @@
+{
+ "country": "Cyprus",
+ "iso3": "CYP",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-05-24",
+    "name": "2026 Cypriot legislative election",
+    "certified": "2026-05-25"
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-05-11",
+    "status": "due by",
+    "name": "Next Cypriot legislative election",
+    "rule": "Constitution arts. 65-66: five-year term; general election on the second Sunday of the month before the month in which the term expires.",
+    "source": "https://www.constituteproject.org/constitution/Cyprus_2013?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 1,
+   "results_url": null,
+   "note": "The House can dissolve itself and fix another day: in 2026 it voted on 24 May."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds, one week apart, unless one candidate has over half the votes.",
+   "last": {
+    "date": "2023-02-12",
+    "name": "2023 Cypriot presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-02-27",
+    "status": "due by",
+    "name": "2028 Cypriot presidential election",
+    "rule": "Constitution art. 43: the new president is elected before the outgoing five-year term ends, so as to take office on the day it expires (28 February 2028).",
+    "source": "https://www.constituteproject.org/constitution/Cyprus_2013?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Expected in February 2028; no day set yet."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Cyprus_2013?lang=en",
+  "https://cyprus-mail.com/2025/05/20/parliamentary-elections-set-for-may-24-next-year",
+  "https://cyprus-mail.com/2026/05/25/new-members-of-the-house-officially-named",
+  "https://en.wikipedia.org/wiki/2023_Cypriot_presidential_election",
+  "https://en.wikipedia.org/wiki/2028_Cypriot_presidential_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Legislative deadline assumes the new House's term runs from its first sitting on 4 June 2026. The constitutional second Sunday (11 May 2031) has not matched practice (24 May 2026, via self-dissolution), so the vote may well be later in May.",
+  "Electoral law for both votes was not read (only the constitution). 28 February as the end of the current presidential term rests on the 2023 investiture, not opened separately.",
+  "25 May 2026 = official naming of the 56 MPs (Cyprus Mail)."
+ ]
+}

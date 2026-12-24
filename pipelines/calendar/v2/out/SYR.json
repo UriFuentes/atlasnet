@@ -1,0 +1,71 @@
+{
+ "country": "Syria",
+ "iso3": "SYR",
+ "system": "Transitional presidential system",
+ "elections": [
+  {
+   "type": "transition",
+   "body": "President",
+   "direct": true,
+   "term_years": null,
+   "system_note": null,
+   "last": {
+    "date": "2021-05-26",
+    "name": "2021 Syrian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Presidential election promised by the transitional government",
+    "rule": null,
+    "source": "https://yalibnan.com/2025/02/04/syrians-have-to-wait-4-5-years-for-the-presidential-election-sharaa-says/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No election date is set. In February 2025 interim President al-Sharaa estimated that it would take four to five years to hold a presidential election."
+  },
+  {
+   "type": "legislative",
+   "body": "People's Assembly",
+   "direct": false,
+   "term_years": 2.5,
+   "system_note": "Two thirds chosen by electoral colleges, one third appointed by the President.",
+   "last": {
+    "date": "2025-10-05",
+    "name": "2025 Syrian parliamentary election",
+    "certified": "2025-10-06"
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Next Syrian parliamentary election",
+    "rule": null,
+    "source": "https://constitutionnet.org/sites/default/files/2025-03/2025.03.13%20-%20Constitutional%20declaration%20%28English%29.pdf",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": 1,
+   "results_url": null,
+   "note": "No date is set. The Assembly's 30-month term is renewable, and it legislates until elections are held under a permanent constitution."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://constitutionnet.org/sites/default/files/2025-03/2025.03.13%20-%20Constitutional%20declaration%20%28English%29.pdf",
+  "https://yalibnan.com/2025/02/04/syrians-have-to-wait-4-5-years-for-the-presidential-election-sharaa-says/",
+  "https://www.pbs.org/newshour/world/syrias-new-parliament-holds-first-session-since-ouster-of-ex-president-assad",
+  "https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria",
+  "https://en.wikipedia.org/wiki/2025%E2%80%9326_Syrian_parliamentary_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "DECIDED 2026-12-23: no date, the note gives the estimate. al-Sharaa's 'four to five years' is worded as an estimate. It is shown as a promised vote; the alternative (as for Niger) is no date. The transition itself ends after a permanent constitution and elections (Constitutional Declaration art. 52, interim period five years from 13 March 2025).",
+  "Pages tried for the Assembly: https://constitutionnet.org (declaration, art. 26), https://en.wikipedia.org/wiki/People%27s_Assembly_of_Syria, https://en.wikipedia.org/wiki/Elections_in_Syria, https://en.wikipedia.org/wiki/2025%E2%80%9326_Syrian_parliamentary_election, https://data.ipu.org/parliament/SY/SY-LC01/ (403). The first session on 12 July 2026 plus 30 months is January 2029, but the term is renewable.",
+  "The declaration PDF is marked as an automated translation; no 2026 statement changing the timeline was found. thearabweekly answered 403."
+ ]
+}

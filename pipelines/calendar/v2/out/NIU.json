@@ -1,0 +1,42 @@
+{
+ "country": "Niue",
+ "iso3": "NIU",
+ "system": "Unitary non-partisan parliamentary constitutional monarchy (free association with New Zealand)",
+ "none_reason": null,
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Niue Assembly",
+   "direct": true,
+   "term_years": 3,
+   "system_note": "Single chamber: 14 village representatives and 6 on a common roll.",
+   "last": {
+    "date": "2026-05-02",
+    "name": "2026 Niuean general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-05-02",
+    "status": "due by",
+    "name": "Next Niuean general election",
+    "rule": "The Niue government states that a general election is held every three years.",
+    "source": "https://gov.nu/government",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from the 2 May 2026 election; the exact day depends on when the Assembly is dissolved."
+  }
+ ],
+ "sources": [
+  "https://gov.nu/government",
+  "https://en.wikipedia.org/wiki/Niue_Assembly",
+  "https://pina.com.fj/2026/03/18/niue-sets-02-may-election-date-as-assembly-to-be-dissolved/"
+ ],
+ "review": [
+  "Art. 26 of the Niue Constitution (dissolution and election window) could not be read: PacLII refused (403), legislation.govt.nz returned an empty page, the gov.nu PDF is gone. Search summaries say the vote follows dissolution by four to six weeks, so the true deadline may be somewhat after 2 May 2029."
+ ],
+ "checked": "2026-12-23"
+}

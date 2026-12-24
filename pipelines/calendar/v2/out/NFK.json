@@ -1,0 +1,15 @@
+{
+ "country": "Norfolk Island",
+ "iso3": "NFK",
+ "system": "Australian external territory",
+ "elections": [],
+ "none_reason": "Norfolk Island has no elected legislature; an advisory five-member Transition Assembly is due to be elected on 20 March 2027.",
+ "sources": [
+  "https://www.themandarin.com.au/325537-march-date-to-vote-for-norfolk-island-reps-advising-on-bespoke-governance/"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "DECIDED 2026-12-23 (text only): an elected five-member Norfolk Island Transition Assembly is set for 20 March 2027. It is advisory, so it is not listed as a legislature; add it if advisory assemblies should appear.",
+  "infrastructure.gov.au returned 403 and minister.infrastructure.gov.au timed out; the date comes from The Mandarin (20 November 2026). Residents also vote in Australian federal elections (not rechecked)."
+ ]
+}

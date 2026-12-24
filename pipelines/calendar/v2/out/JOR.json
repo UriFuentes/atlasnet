@@ -1,0 +1,45 @@
+{
+ "country": "Jordan",
+ "iso3": "JOR",
+ "system": "Constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "District seats and a national party list.",
+   "last": {
+    "date": "2024-09-10",
+    "name": "2024 Jordanian general election",
+    "certified": "2024-09-11"
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-09-13",
+    "status": "due by",
+    "name": "Next Jordanian general election",
+    "rule": "Constitution art. 68: a term of four calendar years from publication of the results in the Official Gazette; the election is held in the last four months of the term.",
+    "source": "https://www.constituteproject.org/constitution/Jordan_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The term is counted from the Official Gazette of 14 September 2024. The King may extend it by one to two years or dissolve the House early."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Jordan_2016?lang=en",
+  "https://en.wikipedia.org/wiki/2024_Jordanian_general_election",
+  "https://en.royanews.tv/news/54128",
+  "https://en.wikipedia.org/wiki/Next_Jordanian_general_election"
+ ],
+ "review": [
+  "Gazette issue 5950 (14 September 2024) is taken from the reference list of the Wikipedia article; the linked PDF now returns 404. Wikipedia says only \"by September 2028\".",
+  "The constitution on disk is the 2016 text; iec.jo was opened but no next date was found there.",
+  "The Senate is appointed by the King, so it is left out."
+ ],
+ "checked": "2026-12-23"
+}

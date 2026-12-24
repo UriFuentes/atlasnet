@@ -1,0 +1,67 @@
+{
+ "country": "Ecuador",
+ "iso3": "ECU",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Proportional representation by national, provincial and overseas lists.",
+   "last": {
+    "date": "2025-02-09",
+    "name": "2025 Ecuadorian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-02-09",
+    "status": "due by",
+    "name": "Next Ecuadorian general election",
+    "rule": "Code of Democracy art. 89: President and National Assembly are elected on the same day every four years.",
+    "source": "https://www.igualdadgenero.gob.ec/wp-content/uploads/2020/02/Ley-Org%C3%A1nica-Electoral-C%C3%B3digo-de-la-Democracia.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No day is set yet; the deadline shown is counted from the February 2025 election day."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "A runoff is held if no ticket wins in the first round.",
+   "last": {
+    "date": "2025-04-13",
+    "name": "2025 Ecuadorian presidential election runoff",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-02-09",
+    "status": "due by",
+    "name": "Next Ecuadorian general election",
+    "rule": "Code of Democracy art. 89: President and National Assembly are elected on the same day every four years.",
+    "source": "https://www.igualdadgenero.gob.ec/wp-content/uploads/2020/02/Ley-Org%C3%A1nica-Electoral-C%C3%B3digo-de-la-Democracia.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No day is set yet; the deadline shown is counted from the February 2025 election day."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.igualdadgenero.gob.ec/wp-content/uploads/2020/02/Ley-Org%C3%A1nica-Electoral-C%C3%B3digo-de-la-Democracia.pdf",
+  "https://www.constituteproject.org/constitution/Ecuador_2021?lang=en"
+ ],
+ "review": [
+  "The law copy (last amended Feb 2020) is on a government site (Consejo de Igualdad de Genero); CNE's two PDF addresses returned web pages instead of the file.",
+  "Constitution: the Assembly and President serve four years; the President takes office 10 days after the Assembly is installed, so the 2029 vote will in practice be in early 2029. Search found no CNE date for it. The CNE moved the local elections to Nov 2026 (search results); nothing similar seen for the general election."
+ ],
+ "checked": "2026-12-23"
+}

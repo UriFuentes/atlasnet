@@ -1,0 +1,91 @@
+{
+ "country": "Chile",
+ "iso3": "CHL",
+ "system": "Unitary presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Runoff four weeks later if no candidate has a majority.",
+   "last": {
+    "date": "2025-12-14",
+    "name": "2025 Chilean presidential election (runoff)",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-11-18",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Chilean presidential election",
+    "rule": "Constitution art. 26: third Sunday of November of the year before the sitting president's term ends; four-year term.",
+    "source": "https://www.constituteproject.org/constitution/Chile_2021?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2025-11-16",
+    "name": "2025 Chilean parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-11-18",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Chilean parliamentary election",
+    "rule": "Constitution art. 26: third Sunday of November of the year before the sitting president's term ends; it is held with the congressional election (art. 47: deputies renewed every four years).",
+    "source": "https://www.constituteproject.org/constitution/Chile_2021?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 8,
+   "system_note": "About half the seats are renewed every four years.",
+   "last": {
+    "date": "2025-11-16",
+    "name": "2025 Chilean Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-11-18",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Chilean Senate election",
+    "rule": "Constitution art. 26: third Sunday of November of the year before the sitting president's term ends; it is held with the congressional election (art. 49: senators renewed alternately every four years).",
+    "source": "https://www.constituteproject.org/constitution/Chile_2021?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Chile_2021?lang=en",
+  "https://www.emol.com/noticias/Nacional/2025/11/17/1183253/calendario-elecciones-chile-2028-2029.html"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "A search found a DF article on a bill to move the presidential election dates; no sign it was approved (the article was not opened). Certification dates of the 2025 votes not looked up."
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "country": "Bahrain",
+ "iso3": "BHR",
+ "system": "Constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Council of Representatives",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Single-member constituencies with a runoff.",
+   "last": {
+    "date": "2022-11-19",
+    "name": "2022 Bahraini general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-12-11",
+    "status": "due by",
+    "name": "Next Bahraini general election",
+    "rule": "Constitution art. 58: four-year term from the first session, elections in its last four months; the King may extend it by up to two years. Royal Order 13/2026 extended it by one year from 12 December 2026.",
+    "source": "https://lloc.gov.bh/Legislation/HTM/O1326",
+    "sourceType": "official",
+    "postponed": [
+     {
+      "from": "November 2026",
+      "source": "https://en.wikipedia.org/wiki/Next_Bahraini_general_election"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The term was extended by one year by royal order in April 2026, delaying the vote due in late 2026. No date has been set."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://lloc.gov.bh/Legislation/HTM/O1326",
+  "https://www.constituteproject.org/constitution/Bahrain_2017?lang=en",
+  "https://en.wikipedia.org/wiki/Next_Bahraini_general_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "latest 2027-12-11 is the last day of the extended term (first session 12 December 2022 per the usual reading of the order; the first-session date was not checked on its own page). Wikipedia lists 12 December 2027.",
+  "IPU Parline refused the request (HTTP 403). Official gazette text read at lloc.gov.bh. The Consultative Council is appointed, so it is not listed."
+ ]
+}

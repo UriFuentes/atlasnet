@@ -1,0 +1,43 @@
+{
+ "country": "St-Barthélemy",
+ "iso3": "BLM",
+ "system": "French overseas collectivity with an elected Territorial Council",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Territorial Council",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "List voting in up to two rounds, with a majority bonus.",
+   "last": {
+    "date": "2022-03-27",
+    "name": "2022 Saint Barthélemy Territorial Council election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-03-14",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Saint Barthélemy Territorial Council election",
+    "rule": "Decree 2026-912 of 28 September 2026 calls voters on 14 March 2027, with a second round on 21 March if needed.",
+    "source": "https://www.maire-info.com/outre-mer/conseils-territoriaux-dans-les-collectivites-doutre-mer-les-elections-auront-lieu-le-14-mars-art26-31132",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.maire-info.com/outre-mer/conseils-territoriaux-dans-les-collectivites-doutre-mer-les-elections-auront-lieu-le-14-mars-art26-31132",
+  "https://lawplayer.com/fr/act/LEGITEXT000054932253",
+  "https://en.wikipedia.org/wiki/2022_Saint_Barth%C3%A9lemy_Territorial_Council_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Legifrance refused plain curl (403, tried on the Wallis decree 2026-914 page), so the decree was read through maire-info and the lawplayer.com copy.",
+  "last.date 27 March 2022 is the second round (from the older data; the Wikipedia article shows a second round but its opening line gives only the first-round day, 20 March)."
+ ]
+}

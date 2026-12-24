@@ -1,0 +1,70 @@
+{
+ "country": "São Tomé and Príncipe",
+ "iso3": "STP",
+ "system": "Semi-presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-07-19",
+    "name": "2026 São Toméan presidential election",
+    "certified": "2026-07-28"
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-09-02",
+    "status": "due by",
+    "name": "2031 São Toméan presidential election",
+    "rule": "Constitution art. 79 and the article before it: five-year term; the new president takes office on the last day of the outgoing term.",
+    "source": "https://www.constituteproject.org/constitution/Sao_Tome_and_Principe_2003?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2026-09-27",
+    "name": "2026 São Toméan parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-11-10",
+    "status": "due by",
+    "name": "2030 São Toméan parliamentary election",
+    "rule": "Constitution art. 102: four-year legislature, starting with the swearing-in of its members.",
+    "source": "https://www.constituteproject.org/constitution/Sao_Tome_and_Principe_2003?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The date shown is the end of the four-year legislature; the polling day is set by presidential decree."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Sao_Tome_and_Principe_2003?lang=en",
+  "https://www.africanews.com/amp/2026/09/05/sao-tome-and-principe-president-carlos-vila-nova-sworn-in-for-second-term/",
+  "https://en.wikipedia.org/wiki/Abnildo_do_Nascimento_d%27Oliveira",
+  "https://www.bantumen.com/artigo/mulheres-parlamento-sao-tome-principe-lei-paridade/"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "New legislature dated 10 Nov 2026 from the end of the previous speaker's term (Wikipedia); Bantumen (12 Nov) reports the constitutive session without its date. The electoral law, which may set an earlier window for both votes, was not found; data.ipu.org answered 403.",
+  "The africanews article says the inauguration was on a Thursday; 3 Sept 2026 is from search results.",
+  "Certification date of the 27 Sept 2026 legislative vote not found."
+ ]
+}

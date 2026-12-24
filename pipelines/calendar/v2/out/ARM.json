@@ -1,0 +1,69 @@
+{
+ "country": "Armenia",
+ "iso3": "ARM",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Proportional representation by party lists.",
+   "last": {
+    "date": "2026-06-07",
+    "name": "2026 Armenian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-06-13",
+    "status": "due by",
+    "name": "Next Armenian parliamentary election",
+    "rule": "Constitution arts. 90 and 91: five-year term, starting at the first session; the regular election is held 60 to 50 days before the term ends.",
+    "source": "https://www.constituteproject.org/constitution/Armenia_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Early elections follow if the Assembly is dissolved."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 7,
+   "system_note": "Elected by the National Assembly.",
+   "last": {
+    "date": "2022-03-03",
+    "name": "2022 Armenian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-02-11",
+    "status": "due by",
+    "name": "Next Armenian presidential election",
+    "rule": "Constitution arts. 124 and 125: seven-year term; the regular election is held 40 to 30 days before the term ends.",
+    "source": "https://www.constituteproject.org/constitution/Armenia_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Armenia_2020?lang=en",
+  "https://president.am/en/press-release/item/2026/08/02/President-Vahagn-Khachaturyan/",
+  "https://jam-news.net/armenias-new-parliament-holds-first-session-as-opposition-as-expected-makes-its-presence-felt/"
+ ],
+ "review": [
+  "Legislative deadline: first session 2 Aug 2026 + 5 years = 2 Aug 2031, minus 50 days.",
+  "Presidential deadline: the term is counted from 13 March 2022 (date from search results of president.am and news pages, not opened), ending 13 March 2029, minus 30 days.",
+  "armenpress.am returned 403. Certification date of the June vote not looked up."
+ ],
+ "checked": "2026-12-23"
+}

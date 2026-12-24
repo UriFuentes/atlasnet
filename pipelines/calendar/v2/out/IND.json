@@ -1,0 +1,96 @@
+{
+ "country": "India",
+ "iso3": "IND",
+ "system": "Federal parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Lok Sabha",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-06-01",
+    "name": "2024 Indian general election (seven phases, 19 April to 1 June)",
+    "certified": "2024-06-04"
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-06-23",
+    "status": "due by",
+    "name": "Next Indian general election",
+    "rule": "Constitution, art. 83(2): the Lok Sabha continues for five years from its first meeting (24 June 2024) unless dissolved sooner; the election is held before it expires.",
+    "source": "https://www.constituteproject.org/constitution/India_2023?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "It can be dissolved earlier."
+  },
+  {
+   "type": "upper house",
+   "body": "Rajya Sabha",
+   "direct": false,
+   "term_years": 6,
+   "system_note": "Elected by the members of the state and union territory assemblies; about a third of the seats are renewed every two years, and 12 members are nominated.",
+   "last": {
+    "date": "2026-10-16",
+    "name": "2026 Rajya Sabha elections (October round)",
+    "certified": "2026-10-16"
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-04-23",
+    "status": "due by",
+    "name": "2027 Rajya Sabha elections (Kerala)",
+    "rule": "Constitution, art. 83(1): a third of members retire every second year; the next terms to end, three Kerala seats, expire on 23 April 2027.",
+    "source": "https://en.wikipedia.org/wiki/2027_Rajya_Sabha_elections",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by an electoral college of the elected members of both houses of Parliament and of the state and union territory assemblies.",
+   "last": {
+    "date": "2022-07-18",
+    "name": "2022 Indian presidential election",
+    "certified": "2022-07-21"
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-07-24",
+    "status": "due by",
+    "name": "2027 Indian presidential election",
+    "rule": "Constitution, art. 62(1): the election must be completed before the term expires (five years from 25 July 2022).",
+    "source": "https://www.constituteproject.org/constitution/India_2023?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/India_2023?lang=en",
+  "https://en.wikipedia.org/wiki/18th_Lok_Sabha",
+  "https://en.wikipedia.org/wiki/2027_Rajya_Sabha_elections",
+  "https://en.wikipedia.org/wiki/2026_Rajya_Sabha_elections",
+  "https://en.wikipedia.org/wiki/2022_Indian_presidential_election"
+ ],
+ "review": [
+  "eci.gov.in term-of-houses page loads only with scripts, so the first meeting date (24 June 2024) rests on Wikipedia.",
+  "The presidential start date 25 July 2022 comes from a search summary of presidentofindia.nic.in material, not a page opened.",
+  "Rajya Sabha by-elections left out (one in November 2026). The Vice-President (next due 2030) is not among the listed types."
+ ],
+ "checked": "2026-12-23"
+}

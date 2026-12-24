@@ -1,0 +1,42 @@
+{
+ "country": "Bermuda",
+ "iso3": "BMU",
+ "system": "Parliamentary constitutional monarchy (British Overseas Territory)",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-02-18",
+    "name": "2025 Bermudian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-06-14",
+    "status": "due by",
+    "name": "Next Bermudian general election",
+    "rule": "Bermuda Constitution: the Legislature is dissolved five years after its first sitting at the latest; a general election follows within three months.",
+    "source": "https://bermudalaws.bm/Laws/Consolidated%20Law/1968/Bermuda%20Constitution%20Order%201968",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Deadline counted from the first sitting on 14 March 2025. Parliament can be dissolved earlier."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://bermudalaws.bm/Laws/Consolidated%20Law/1968/Bermuda%20Constitution%20Order%201968",
+  "https://bernews.com/2025/03/live-video-2025-throne-speech/"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "latest = first sitting 14 Mar 2025 (Convening of Parliament, https://bernews.com/2025/03/live-video-2025-throne-speech/) + 5 years = 14 Mar 2030, + 3 months.",
+  "One news search showed no early election called."
+ ]
+}

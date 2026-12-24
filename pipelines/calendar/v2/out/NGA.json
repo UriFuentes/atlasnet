@@ -1,0 +1,96 @@
+{
+ "country": "Nigeria",
+ "iso3": "NGA",
+ "system": "Federal presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Winner needs the most votes and a quarter of the vote in two thirds of the states, or there is a runoff.",
+   "last": {
+    "date": "2023-02-25",
+    "name": "2023 Nigerian general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-01-16",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Nigerian general election",
+    "rule": "INEC's timetable under the Electoral Act 2026 sets 16 January 2027 (constitution: four-year terms).",
+    "source": "https://www.inecnigeria.org/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "First-past-the-post in single-member constituencies.",
+   "last": {
+    "date": "2023-02-25",
+    "name": "2023 Nigerian general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-01-16",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Nigerian general election",
+    "rule": "INEC's timetable under the Electoral Act 2026 sets 16 January 2027 (constitution: four-year terms).",
+    "source": "https://www.inecnigeria.org/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Three senators per state and one for the capital territory.",
+   "last": {
+    "date": "2023-02-25",
+    "name": "2023 Nigerian general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-01-16",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Nigerian general election",
+    "rule": "INEC's timetable under the Electoral Act 2026 sets 16 January 2027 (constitution: four-year terms).",
+    "source": "https://www.inecnigeria.org/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.inecnigeria.org/",
+  "https://www.thisdaylive.com/2026/02/27/inec-fixes-january-16-for-presidential-nassembly-elections-governorship-assembly-february-6",
+  "https://www.constituteproject.org/constitution/Nigeria_2023?lang=en",
+  "https://www.riotimesonline.com/nigeria-rules-out-delaying-january-election/"
+ ],
+ "review": [
+  "The date moved earlier (from 20 Feb 2027), so it is not listed under postponed.",
+  "News: INEC chair says the date holds; court cases over the timetable and parties were still pending, with rumours of delay denied.",
+  "Governor and state assembly votes (6 Feb 2027) left out as sub-national.",
+  "Certification date of the 2023 results not looked up."
+ ],
+ "checked": "2026-12-22"
+}

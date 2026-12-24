@@ -1,0 +1,95 @@
+{
+ "country": "Ireland",
+ "iso3": "IRL",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Dáil Éireann",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-11-29",
+    "name": "2024 Irish general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-01-16",
+    "status": "due by",
+    "name": "Next Irish general election",
+    "rule": "Electoral law: a Dáil lasts at most five years from its first meeting (18 December 2024). Constitution, art. 16.3: the election follows within 30 days of dissolution.",
+    "source": "https://en.wikipedia.org/wiki/Next_Irish_general_election",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Dáil can be dissolved early."
+  },
+  {
+   "type": "upper house",
+   "body": "Seanad Éireann",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Councillors and members of parliament elect 43, university graduates 6; the Taoiseach names 11.",
+   "last": {
+    "date": "2025-01-30",
+    "name": "2025 Seanad election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-03-17",
+    "status": "due by",
+    "name": "Next Seanad election",
+    "rule": "Constitution, art. 18.8: a Seanad general election takes place not later than 90 days after a dissolution of the Dáil.",
+    "source": "https://www.constituteproject.org/constitution/Ireland_2019?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 7,
+   "system_note": null,
+   "last": {
+    "date": "2025-10-24",
+    "name": "2025 Irish presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2032-11-10",
+    "status": "due by",
+    "name": "Next Irish presidential election",
+    "rule": "Constitution, art. 12.3.3: the election is held in the 60 days before the President's seven-year term expires (took office 11 November 2025).",
+    "source": "https://www.constituteproject.org/constitution/Ireland_2019?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Ireland_2019?lang=en",
+  "https://en.wikipedia.org/wiki/Next_Irish_general_election",
+  "https://en.wikipedia.org/wiki/2025_Seanad_election",
+  "https://en.wikipedia.org/wiki/Catherine_Connolly"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "irishstatutebook.ie (Electoral Act 1992 s.33) returned 403; the five-year limit rests on Wikipedia. The constitution alone allows seven years.",
+  "Working: dissolution by 17 Dec 2029 + 30 days = 16 Jan 2030; + 90 days = 17 Mar 2030.",
+  "No referendum with a set date found in one search."
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "country": "Timor-Leste",
+ "iso3": "TLS",
+ "system": "Semi-presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds if no candidate wins a majority.",
+   "last": {
+    "date": "2022-04-19",
+    "name": "2022 East Timorese presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-04-19",
+    "status": "due by",
+    "name": "2027 East Timorese presidential election",
+    "rule": "Law 7/2006 art. 12(3): the second round is held up to 30 days before the outgoing President's term expires (19 May 2027); the President sets the date at least 60 days ahead.",
+    "source": "https://www.laohamutuk.org/Justice/2022/PresElec/Law%207-2006%20on%20Presidential%20Elections%20as%20amended%20to%202021En.pdf",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.cne.tl/",
+   "note": "No date decreed yet; a first round is expected in March 2027. The date given is the last day for a runoff."
+  },
+  {
+   "type": "legislative",
+   "body": "National Parliament",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Closed-list proportional representation in one national constituency.",
+   "last": {
+    "date": "2023-05-21",
+    "name": "2023 East Timorese parliamentary election",
+    "certified": "2023-06-05"
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-05-21",
+    "status": "due by",
+    "name": "2028 East Timorese parliamentary election",
+    "rule": "Constitution arts. 93 and 99: a five-year term made of five one-year legislative sessions.",
+    "source": "https://www.constituteproject.org/constitution/East_Timor_2002?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.cne.tl/",
+   "note": "Counted from election day; no date set yet."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/East_Timor_2002?lang=en",
+  "https://www.laohamutuk.org/Justice/2022/PresElec/Law%207-2006%20on%20Presidential%20Elections%20as%20amended%20to%202021En.pdf",
+  "https://en.wikipedia.org/wiki/2027_East_Timorese_presidential_election",
+  "https://en.wikipedia.org/wiki/2028_East_Timorese_parliamentary_election",
+  "https://en.wikipedia.org/wiki/2023_East_Timorese_parliamentary_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Presidential law read as an unofficial English consolidation (La'o Hamutuk); 19 May 2027 term end comes from a search-result report of the President's interview.",
+  "Parliament: the current legislature was sworn in on 22 June 2023; the parliamentary election law's timing article was not found. Wikipedia says by May 2028."
+ ]
+}

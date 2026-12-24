@@ -1,0 +1,42 @@
+{
+ "country": "United Kingdom",
+ "iso3": "GBR",
+ "system": "Parliamentary monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Commons",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "First past the post.",
+   "last": {
+    "date": "2024-07-04",
+    "name": "2024 United Kingdom general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-08-15",
+    "status": "due by",
+    "name": "Next United Kingdom general election",
+    "rule": "Dissolution and Calling of Parliament Act 2022 s. 4: Parliament dissolves on the fifth anniversary of its first meeting; polling follows 25 working days later.",
+    "source": "https://www.legislation.gov.uk/ukpga/2022/11/section/4",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Prime Minister can call an earlier election."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.legislation.gov.uk/ukpga/2022/11/section/4",
+  "https://en.wikipedia.org/wiki/Next_United_Kingdom_general_election"
+ ],
+ "review": [
+  "First meeting 9 July 2024, so dissolution by 9 July 2029. The 25-working-day step and 15 August 2029 come from Wikipedia; only s. 4 was read on legislation.gov.uk.",
+  "Press reports of a possible 2027 snap election conflict with government denials (search results); nothing has been called."
+ ],
+ "checked": "2026-12-23"
+}

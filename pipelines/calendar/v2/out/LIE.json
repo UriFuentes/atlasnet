@@ -1,0 +1,40 @@
+{
+ "country": "Liechtenstein",
+ "iso3": "LIE",
+ "system": "Constitutional hereditary principality with a unicameral parliament",
+ "none_reason": null,
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Landtag",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Proportional representation; single chamber.",
+   "last": {
+    "date": "2025-02-09",
+    "name": "2025 Liechtenstein Landtag election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-03-31",
+    "status": "due by",
+    "name": "Next Landtag election",
+    "rule": "Constitution art. 47: the Representatives are elected for four years; regular elections are held in February or March of the year the fourth year of the mandate ends.",
+    "source": "https://www.constituteproject.org/constitution/Liechtenstein_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The mandate runs from the 2025 election, so the regular vote falls in February or March 2029; latest day is 31 March 2029."
+  }
+ ],
+ "sources": [
+  "https://www.constituteproject.org/constitution/Liechtenstein_2020?lang=en"
+ ],
+ "review": [
+  "Art. 47 is on the constitution text read; the mandate start (first session of 2025) was not checked, so the year rests on the election year."
+ ],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,69 @@
+{
+ "country": "Turkmenistan",
+ "iso3": "TKM",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Mejlis",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "125 single-member constituencies.",
+   "last": {
+    "date": "2023-03-26",
+    "name": "2023 Turkmen parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-03-26",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Turkmen parliamentary election",
+    "rule": "Electoral Code art. 4: Mejlis elections are held on the last Sunday of March; constitution: five-year term.",
+    "source": "https://base.spinform.ru/show_doc.fwx?rgn=59796",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 7,
+   "system_note": null,
+   "last": {
+    "date": "2022-03-12",
+    "name": "2022 Turkmenistan presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-03-12",
+    "status": "due by",
+    "name": "Next Turkmenistan presidential election",
+    "rule": "Constitution: the President is elected for seven years. Electoral Code art. 4: the Mejlis calls the election at least three months before the term ends.",
+    "source": "https://www.constituteproject.org/constitution/Turkmenistan_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Deadline counted from election day."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://base.spinform.ru/show_doc.fwx?rgn=59796",
+  "https://www.constituteproject.org/constitution/Turkmenistan_2016?lang=en",
+  "https://en.wikipedia.org/wiki/Elections_in_Turkmenistan"
+ ],
+ "review": [
+  "The constitution text on disk is the 2016 revision; the 2023 amendments (People's Council) were not read in an official text.",
+  "Electoral Code read on a commercial legal database (spinform), amended to June 2023; saylav.gov.tm page tried returned 404 and the minjust page did not show the clause.",
+  "March 2026 voting was local elections and Mejlis by-elections, left out."
+ ],
+ "checked": "2026-12-22"
+}

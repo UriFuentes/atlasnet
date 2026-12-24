@@ -1,0 +1,71 @@
+{
+ "country": "Kiribati",
+ "iso3": "KIR",
+ "system": "Parliamentary republic with an executive president",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Assembly (Maneaba ni Maungatabu)",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Two rounds",
+   "last": {
+    "date": "2024-08-19",
+    "name": "2024 Kiribati parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-12-13",
+    "status": "due by",
+    "name": "Next Kiribati parliamentary election",
+    "rule": "Constitution, s. 78(2) and 79(1): the Maneaba lasts four years from its first sitting (13 September 2024); a general election follows within three months.",
+    "source": "https://www.constituteproject.org/constitution/Kiribati_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President (Beretitenti)",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Popular vote among three or four members of the Maneaba nominated by it",
+   "last": {
+    "date": "2024-10-25",
+    "name": "2024 Kiribati presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Next Kiribati presidential election",
+    "rule": null,
+    "source": "https://en.wikipedia.org/wiki/2024_Kiribati_presidential_election",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Voters choose the President as soon as practicable after the first sitting of the parliament elected in 2028; the constitution sets no deadline."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Kiribati_2018?lang=en",
+  "https://www.rnz.co.nz/international/pacific-news/527938/taneti-maamau-in-pole-position-to-be-president-again-as-kiribati-s-lawmakers-choose-speaker",
+  "https://en.wikipedia.org/wiki/2024_Kiribati_presidential_election",
+  "https://en.wikipedia.org/wiki/Elections_in_Kiribati"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "DECIDED by the owner's rule (a sourced legal deadline or no date): the Wikipedia year 2028 is not a deadline, so no date is shown.",
+  "Presidential latest (31 December 2028) is the end of the year Wikipedia gives, not a legal deadline: the Election of Beretitenti Act (PacLII, 403) could not be read for its timetable.",
+  "The job hint and old data call the presidential vote indirect; the constitution (s. 32) gives every general-election voter a vote, so it is listed as direct.",
+  "data.ipu.org answered 403. No early dissolution found in news searches."
+ ]
+}

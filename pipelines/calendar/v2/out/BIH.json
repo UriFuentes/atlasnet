@@ -1,0 +1,93 @@
+{
+ "country": "Bosnia and Herzegovina",
+ "iso3": "BIH",
+ "system": "Parliamentary republic with a collective three-member presidency",
+ "none_reason": null,
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Proportional representation in entity constituencies.",
+   "last": {
+    "date": "2026-10-04",
+    "name": "2026 Bosnian general election (House of Representatives)",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-10-06",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Bosnian general election",
+    "rule": "Election Law art. 1.14: elections at all levels are held on the first Sunday in October (moved if it is a religious holiday of a constituent people); mandates are four years.",
+    "source": "https://www.te.gob.mx/vota_elections/page/download/3049",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "House of Peoples",
+   "direct": false,
+   "term_years": 4,
+   "system_note": "Delegates are chosen by the legislatures of the two entities (Federation House of Peoples and Republika Srpska National Assembly).",
+   "last": {
+    "date": null,
+    "name": "Selection after the 2022 general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Selection of delegates after the 2026 general election",
+    "rule": null,
+    "source": null,
+    "sourceType": null,
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Delegates are chosen after each general election; no date or deadline for the choice was found."
+  },
+  {
+   "type": "presidential",
+   "body": "Presidency of Bosnia and Herzegovina",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Three-member collective presidency elected directly.",
+   "last": {
+    "date": "2026-10-04",
+    "name": "2026 Bosnian general election (Presidency)",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-10-06",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Bosnian general election",
+    "rule": "Election Law art. 1.14: elections at all levels are held on the first Sunday in October (moved if it is a religious holiday of a constituent people); mandates are four years.",
+    "source": "https://www.te.gob.mx/vota_elections/page/download/3049",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "sources": [
+  "https://www.constituteproject.org/constitution/Bosnia_Herzegovina_2009?lang=en",
+  "https://www.te.gob.mx/vota_elections/page/download/3049",
+  "https://en.wikipedia.org/wiki/2026_Bosnian_general_election"
+ ],
+ "review": [
+  "Art. 1.14 was read on an English copy of the law hosted by the Mexican electoral court (te.gob.mx), an older consolidation; the OHR PDF could not be turned into text.",
+  "Pages tried for the House of Peoples date: https://www.constituteproject.org/constitution/Bosnia_Herzegovina_2009?lang=en ; https://www.te.gob.mx/vota_elections/page/download/3049 (art. 9.1, 19.16, 20.16: no deadline found) ; https://en.wikipedia.org/wiki/2026_Bosnian_general_election ; https://en.wikipedia.org/wiki/House_of_Peoples_of_Bosnia_and_Herzegovina ; https://en.wikipedia.org/wiki/Elections_in_Bosnia_and_Herzegovina"
+ ],
+ "checked": "2026-12-23"
+}

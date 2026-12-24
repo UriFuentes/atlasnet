@@ -1,0 +1,68 @@
+{
+ "country": "Barbados",
+ "iso3": "BRB",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-02-11",
+    "name": "2026 Barbadian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-05-21",
+    "status": "due by",
+    "name": "Next Barbadian general election",
+    "rule": "Constitution ss. 61 and 62: Parliament ends five years after its first sitting (20 February 2026); the election writs are returnable within 90 days of dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Barbados_2026?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Prime Minister can have Parliament dissolved early."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 4,
+   "system_note": "Chosen by both Houses of Parliament.",
+   "last": {
+    "date": "2025-10-07",
+    "name": "2025 Barbadian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-11-29",
+    "status": "due by",
+    "name": "Next Barbadian presidential election",
+    "rule": "Constitution ss. 32 and 34: the President serves four years from taking office (30 November 2025).",
+    "source": "https://www.constituteproject.org/constitution/Barbados_2026?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Prime Minister and the Leader of the Opposition can agree a further term for the sitting President, without a new election."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Barbados_2026?lang=en",
+  "https://www.barbadosparliament.com/uploads/sittings/attachments/Order%20Paper%20Booklet%20-%201st%20Sitting%20-%20Friday,%2020th%20February,%2020261771468822.pdf",
+  "https://en.wikipedia.org/wiki/Jeffrey_Bostic"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The Senate is appointed. Presidential latest = last day of the four-year term; s.34(2) allows a further term by agreement, and Parliament can extend it by up to six months.",
+  "Early/postponed news check: one web search, nothing found."
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "country": "Sint Maarten",
+ "iso3": "SXM",
+ "system": "Parliamentary democracy, constituent country of the Kingdom of the Netherlands",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament of Sint Maarten",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "15 seats, proportional representation.",
+   "last": {
+    "date": "2024-08-19",
+    "name": "August 2024 Sint Maarten general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-09-19",
+    "status": "due by",
+    "name": "Next Sint Maarten general election",
+    "rule": "Constitution arts. 46 and 59: Parliament sits for four years and can be dissolved earlier. Electoral Ordinance arts. 21 and 40: nominations 80 to 90 days before the term ends, the vote at least 48 days later.",
+    "source": "https://lokaleregelgeving.overheid.nl/CVDR179884",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Deadline counted from the swearing-in of 20 September 2024. Early elections have happened before, most recently in 2024."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://lokaleregelgeving.overheid.nl/CVDR179884",
+  "https://lokaleregelgeving.overheid.nl/CVDR157722",
+  "https://stmaartennews.com/news/acting-governor-bird-lake-swears-in-new-mps/"
+ ],
+ "review": [
+  "latest = day before 20 Sep 2028, the end of the term given by https://stmaartennews.com/news/acting-governor-bird-lake-swears-in-new-mps/ (swearing-in 20 Sep 2024 + four years).",
+  "Looked for a 2026 dissolution or government fall (two web searches and stmaartennews.com); found none, but coverage found was thin.",
+  "Certification date of the 2024 result not looked up."
+ ],
+ "checked": "2026-12-22"
+}

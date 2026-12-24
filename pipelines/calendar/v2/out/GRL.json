@@ -1,0 +1,42 @@
+{
+ "country": "Greenland",
+ "iso3": "GRL",
+ "system": "Devolved parliamentary government (self-governing territory of Denmark)",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Inatsisartut",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2025-03-11",
+    "name": "2025 Greenlandic general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-03-11",
+    "status": "due by",
+    "name": "Next Inatsisartut election",
+    "rule": "Inatsisartut Act no. 26 of 2010, §§ 2 and 26: members are elected for four years, and a new election is called before the term ends.",
+    "source": "https://www.inatsisartut.gl:443/media/bdvbdrkv/ny-sammenskrivning-da.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Deadline counted from election day. An early election can be called."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.inatsisartut.gl:443/media/bdvbdrkv/ny-sammenskrivning-da.pdf",
+  "https://lex.dk/Valg_til_Inatsisartut"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "That the term runs from election day is stated by https://lex.dk/Valg_til_Inatsisartut (citing the election act, which was not opened).",
+  "One news search showed no early election called since March 2025."
+ ]
+}

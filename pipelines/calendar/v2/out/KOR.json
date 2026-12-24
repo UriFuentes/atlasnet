@@ -1,0 +1,69 @@
+{
+ "country": "South Korea",
+ "iso3": "KOR",
+ "system": "Unitary presidential constitutional republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2024-04-10",
+    "name": "2024 South Korean legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-04-12",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 South Korean legislative election",
+    "rule": "Public Official Election Act art. 34: the first Wednesday from the 50th day before the members' term expires (next week if it clashes with a holiday).",
+    "source": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=64713",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-06-03",
+    "name": "2025 South Korean presidential election",
+    "certified": "2025-06-04"
+   },
+   "next": {
+    "date": "2030-03-27",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 South Korean presidential election",
+    "rule": "Public Official Election Act art. 34: the first Wednesday from the 70th day before the President's term expires (next week if it clashes with a holiday).",
+    "source": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=64713",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 1,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=64713",
+  "https://nec.go.kr/site/eng/03/10301020000002020070601.jsp",
+  "https://en.wikipedia.org/wiki/2025_South_Korean_presidential_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Dates computed from terms ending 29 May 2028 (Assembly) and 3 June 2030 (President).",
+  "Certified 4 June 2025 rests on Wikipedia's account of confirmation and inauguration that day.",
+  "Constitutional amendment talk points to a possible 2027 referendum; no date is set (web search only)."
+ ]
+}

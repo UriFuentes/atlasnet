@@ -1,0 +1,85 @@
+{
+ "country": "Palestine",
+ "iso3": "PSE",
+ "system": "Semi-presidential republic (legislature not sitting since 2007)",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2005-01-09",
+    "name": "2005 Palestinian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-09-11",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Palestinian presidential election",
+    "rule": "Presidential decree of 10 October 2026: presidential and legislative elections are held together on 11 September 2027.",
+    "source": "https://english.wafa.ps/Pages/Details/175699",
+    "sourceType": "official",
+    "postponed": [
+     {
+      "from": "2021-07-31",
+      "source": "https://en.wikipedia.org/wiki/Next_Palestinian_presidential_election"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Postponed several times; on 10 December 2026 President Abbas said the vote could be brought forward, including to the first half of 2027, if obstacles are removed."
+  },
+  {
+   "type": "legislative",
+   "body": "Palestinian Legislative Council",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2006-01-25",
+    "name": "2006 Palestinian legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-09-11",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Palestinian legislative election",
+    "rule": "Presidential decree of 10 October 2026: presidential and legislative elections are held together on 11 September 2027.",
+    "source": "https://english.wafa.ps/Pages/Details/175699",
+    "sourceType": "official",
+    "postponed": [
+     {
+      "from": "2021-05-22",
+      "source": "https://en.wikipedia.org/wiki/Next_Palestinian_legislative_election"
+     },
+     {
+      "from": "2026-11-28",
+      "source": "https://english.wafa.ps/Pages/Details/175699"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Postponed several times; on 10 December 2026 President Abbas said the vote could be brought forward, including to the first half of 2027, if obstacles are removed."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://english.wafa.ps/Pages/Details/175699",
+  "https://english.wafa.ps/Pages/Details/177731",
+  "https://en.wikipedia.org/wiki/Next_Palestinian_legislative_election",
+  "https://en.wikipedia.org/wiki/Next_Palestinian_presidential_election",
+  "https://www.aljazeera.com/news-analysis/2026/12/1/what-would-it-take-for-palestinians-to-vote-before-september-2027"
+ ],
+ "review": [
+  "Sky News Arabia via voiceofemirates.com (21 December 2026) says a decree bringing the vote to the first quarter of 2027 is days away; unconfirmed. Recheck soon.",
+  "The 2021 dates (22 May, 31 July) come from the two Wikipedia pages on the next elections.",
+  "The Palestinian National Council vote is a PLO body and is left out."
+ ],
+ "checked": "2026-12-23"
+}

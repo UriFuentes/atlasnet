@@ -1,0 +1,70 @@
+{
+ "country": "Croatia",
+ "iso3": "HRV",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Croatian Parliament (Sabor)",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Proportional representation in multi-member constituencies.",
+   "last": {
+    "date": "2024-04-17",
+    "name": "2024 Croatian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-07-15",
+    "status": "due by",
+    "name": "Next Croatian parliamentary election",
+    "rule": "Constitution arts. 72-73: four-year term; election not later than 60 days after the mandate expires (mandate began 16 May 2024) or after dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Croatia_2013?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.izbori.hr/",
+   "note": "The deadline is 60 days after the four-year mandate ends on 16 May 2028."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds if no candidate wins a majority.",
+   "last": {
+    "date": "2025-01-12",
+    "name": "2024-25 Croatian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-01-19",
+    "status": "due by",
+    "name": "Next Croatian presidential election",
+    "rule": "Constitution art. 95: five-year term; election held 30 to 60 days before the incumbent's term expires (February 2030).",
+    "source": "https://www.constituteproject.org/constitution/Croatia_2013?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.izbori.hr/",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Croatia_2013?lang=en",
+  "https://www.sabor.hr/en/about-parliament",
+  "https://en.wikipedia.org/wiki/Next_Croatian_parliamentary_election",
+  "https://en.wikipedia.org/wiki/2024%E2%80%9325_Croatian_presidential_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Wikipedia (citing IPU) says parliament is elected by 30 April 2028; the constitution allows until 15 July 2028, which is used.",
+  "Presidential latest assumes the term expires 18 February 2030 (second oath 18 February 2025, seen in search results only; predsjednik.hr did not respond).",
+  "No early-election news found."
+ ]
+}

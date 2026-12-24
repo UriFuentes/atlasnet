@@ -1,0 +1,42 @@
+{
+ "country": "St. Kitts and Nevis",
+ "iso3": "KNA",
+ "system": "Federal parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Single-member constituencies; senators are appointed.",
+   "last": {
+    "date": "2022-08-05",
+    "name": "2022 Saint Kitts and Nevis general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-01-23",
+    "status": "due by",
+    "name": "Next Saint Kitts and Nevis general election",
+    "rule": "Constitution s.47: Parliament lasts five years from its first sitting unless dissolved sooner; the general election is held within 90 days of dissolution.",
+    "source": "https://www.constituteproject.org/constitution/St_Kitts_and_Nevis_1983?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Prime Minister can have Parliament dissolved and call the vote earlier."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/St_Kitts_and_Nevis_1983?lang=en",
+  "https://www.sknis.gov.kn/2022/10/18/opening-of-the-new-session-of-parliament-set-for-tuesday-october-25-2022"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "First sitting 25 October 2022 as announced by SKNIS; + 5 years = 25 Oct 2027; + 90 days = 23 Jan 2028. Wikipedia lists August 2027 (five years from the 2022 vote).",
+  "data.ipu.org refused (403). Early-election speculation in February 2026 (Observer, search summary only); no dissolution found in searches of 2026-12-23."
+ ]
+}

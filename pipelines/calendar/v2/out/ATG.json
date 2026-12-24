@@ -1,0 +1,43 @@
+{
+ "country": "Antigua and Barbuda",
+ "iso3": "ATG",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-04-30",
+    "name": "2026 Antiguan general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-08-18",
+    "status": "due by",
+    "name": "Next Antiguan general election",
+    "rule": "Constitution s.60: Parliament lasts five years from its first sitting after a dissolution; s.61: a general election follows within three months of the dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Antigua_and_Barbuda_1981?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Early dissolution is possible at any time on the Prime Minister's advice."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Antigua_and_Barbuda_1981?lang=en",
+  "https://antigua.news/2026/05/18/prime-minister-sets-tone-for-new-parliamentary-term-saying-attendance-to-sittings-is-not-optional/"
+ ],
+ "review": [
+  "First sitting taken as Monday 18 May 2026 (antigua.news report of the new MPs' swearing-in and the re-elected Speaker); no page calls it the first sitting in those words. 18 May 2031 + 3 months = 18 Aug 2031.",
+  "antiguanewsroom.com answered with a bot challenge and was not used.",
+  "Constitution text read from the local constituteproject copy. The Senate is appointed and not listed. A search found no dated national referendum."
+ ],
+ "checked": "2026-12-23"
+}

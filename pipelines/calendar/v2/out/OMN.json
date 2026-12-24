@@ -1,0 +1,43 @@
+{
+ "country": "Oman",
+ "iso3": "OMN",
+ "system": "Absolute monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Consultative Assembly (Majlis al-Shura)",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2023-10-29",
+    "name": "2023 Omani Consultative Assembly election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-11-08",
+    "status": "due by",
+    "name": "2027 Omani Consultative Assembly election",
+    "rule": "Law of the Council of Oman (Royal Decree 7/2021), art. 16: the term is four years from the first meeting and elections take place in the 90 days before it ends.",
+    "source": "https://decree.om/2021/rd20210007/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from the current term's first sitting on 9 November 2023. The law allows the term to be extended by royal decree in necessary cases."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://decree.om/2021/rd20210007/",
+  "https://www.omanobserver.om/article/1145066/oman/shura-members-to-take-oath-elect-chairman-deputies-on-nov-9",
+  "https://en.wikipedia.org/wiki/2027_Omani_general_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "No polling date announced; Wikipedia says October 2027.",
+  "The 9 November 2023 first sitting is from Oman Observer's preview of the meeting. The Council of State is appointed and left out."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "country": "Estonia",
+ "iso3": "EST",
+ "system": "Unitary parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Riigikogu",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Proportional representation in multi-member districts, with national compensation seats.",
+   "last": {
+    "date": "2023-03-05",
+    "name": "2023 Estonian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-03-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Estonian parliamentary election",
+    "rule": "Constitution art. 60: regular elections are held on the first Sunday in March of the fourth year after the previous election; the President called them for 7 March 2027.",
+    "source": "https://www.valimised.ee/en/riigikogu-elections-2027/election-activities-and-deadlines-election-riigikogu-2027",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.valimised.ee/en",
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the Riigikogu; if it fails, by an electoral college of MPs and local council delegates.",
+   "last": {
+    "date": "2026-09-02",
+    "name": "2026 Estonian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-10-01",
+    "status": "due by",
+    "name": "Next Estonian presidential election",
+    "rule": "President of the Republic Election Act § 3(1): the regular election is held 10 to 60 days before the term ends; the current five-year term began on 12 October 2026.",
+    "source": "https://www.te.gob.mx/vota_elections/media/files/el_law_est_code_18_05_1996_presdtrepelecact_e_htm_20018.htm",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.valimised.ee/en/riigikogu-elections-2027/election-activities-and-deadlines-election-riigikogu-2027",
+  "https://news.err.ee/1610211280/president-ulle-madise-calls-parliamentary-election",
+  "https://www.constituteproject.org/constitution/Estonia_2015?lang=en",
+  "https://www.te.gob.mx/vota_elections/media/files/el_law_est_code_18_05_1996_presdtrepelecact_e_htm_20018.htm",
+  "https://en.wikipedia.org/wiki/%C3%9Clle_Madise"
+ ],
+ "review": [
+  "The election act was read in an old English translation hosted by Mexico's electoral tribunal; riigiteataja.ee pages need JavaScript and returned no text. Current § 3 day counts should be confirmed.",
+  "Latest day 1 October 2031 assumes the term ends on 11 October 2031; a vote that goes to the electoral college would be decided later.",
+  "The 12 October 2026 start of term comes from Wikipedia."
+ ],
+ "checked": "2026-12-23"
+}

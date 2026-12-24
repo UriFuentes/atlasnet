@@ -1,0 +1,43 @@
+{
+ "country": "Belize",
+ "iso3": "BLZ",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-03-12",
+    "name": "2025 Belizean general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-08-09",
+    "status": "due by",
+    "name": "Next Belizean general election",
+    "rule": "Constitution, ss.84(2) and 85(1): the National Assembly is dissolved five years after the first sitting of the House; a general election follows within three months.",
+    "source": "https://www.constituteproject.org/constitution/Belize_2022?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The National Assembly can be dissolved early."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Belize_2022?lang=en",
+  "https://www.greaterbelize.com/?p=44543",
+  "https://amandala.com.bz/news/national-assembly-welcomes-12-new-members-at-ceremonial-opening/"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "latest = first sitting of the House 9 May 2025 (https://www.greaterbelize.com/?p=44543) + 5 years + 3 months.",
+  "The Senate is appointed, so left out. www.nationalassembly.gov.bz did not load (expired certificate / no response)."
+ ]
+}

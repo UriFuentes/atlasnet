@@ -1,0 +1,97 @@
+{
+ "country": "DR Congo",
+ "iso3": "COD",
+ "system": "Unitary semi-presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2023-12-20",
+    "name": "2023 Democratic Republic of the Congo presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-01-20",
+    "status": "due by",
+    "name": "Next presidential election",
+    "rule": "Constitution arts. 70 and 73: five-year mandate; the electoral commission calls the vote 90 days before it expires (counted from the swearing-in of 20 January 2024). The president stays until a successor is installed.",
+    "source": "https://www.constituteproject.org/constitution/Democratic_Republic_of_the_Congo_2011?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "A referendum law of November 2026 opens the way to a new constitution, which could change the term limit or timetable. No referendum date is set."
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2023-12-20",
+    "name": "2023 Democratic Republic of the Congo general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-02-12",
+    "status": "due by",
+    "name": "Next National Assembly election",
+    "rule": "Constitution art. 103: deputies serve five years from the validation of their mandates (12 February 2024) until the new Assembly is installed.",
+    "source": "https://www.constituteproject.org/constitution/Democratic_Republic_of_the_Congo_2011?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The deadline shown is the end of the five-year mandate; the constitution sets no separate polling day."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Senators are elected by the provincial assemblies.",
+   "last": {
+    "date": "2024-04-29",
+    "name": "2024 Democratic Republic of the Congo Senate elections",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-06-06",
+    "status": "due by",
+    "name": "Next Senate election",
+    "rule": "Constitution arts. 104 and 105: senators are chosen by the provincial assemblies for five years from the validation of their mandates (6 June 2024) until the new Senate is installed.",
+    "source": "https://www.constituteproject.org/constitution/Democratic_Republic_of_the_Congo_2011?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Senate vote follows the election of new provincial assemblies and may slip if those are late."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Democratic_Republic_of_the_Congo_2011?lang=en",
+  "https://en.wikipedia.org/wiki/2023_Democratic_Republic_of_the_Congo_general_election",
+  "https://newscd.net/2024/02/13/rdc-lassemblee-nationale-a-valide-les-pouvoirs-de-477-deputes-nationaux/",
+  "https://actualite.cd/2024/06/07/rdc-les-mandats-de-84-senateurs-valides-un-delai-de-8-jours-accorde-aux-cumulards-pour",
+  "https://en.wikipedia.org/wiki/2024_Democratic_Republic_of_the_Congo_Senate_elections",
+  "https://actualite.cd/2026/12/17/referendum-en-rdc-la-ceni-adopte-les-mesures-dapplication-de-la-loi-promulguee"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "No legal text gives a last polling day; the three 'latest' dates are the ends of the mandates, counted from swearing-in (Wikipedia, 2023 election page) and validation dates (newscd.net, actualite.cd).",
+  "Senate last = main round of 29 April 2024 (date confirmed by actualite.cd); Wikipedia records later partial rounds on 24 and 26 May 2024 and 2 April 2025.",
+  "Referendum: law no. 26/045 promulgated 9 November 2026 and CENI implementing measures adopted 16 December 2026; watch for a presidential ordinance setting a date. The CENI site and electoral law were not requested."
+ ]
+}

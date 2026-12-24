@@ -1,0 +1,18 @@
+{"country": "French Polynesia", "iso3": "PYF", "system": "Overseas collectivity of France with a parliamentary government of its own",
+ "elections": [
+  {"type": "legislative", "body": "Assembly of French Polynesia", "direct": true, "term_years": 5, "system_note": "List vote in up to two rounds with a majority bonus",
+   "last": {"date": "2023-04-30", "name": "2023 French Polynesian legislative election", "certified": null},
+   "next": {"date": null, "latest": "2028-05-10", "status": "due by", "name": "Next French Polynesian territorial election",
+            "rule": "Organic law 2004-192, arts. 104 and 107: the Assembly is elected for five years and renewed in the two months before the outgoing mandate expires.",
+            "source": "https://www.senat.fr/leg/pjl03-038.html", "sourceType": "official", "postponed": []},
+   "cert_lag_days": null, "results_url": null,
+   "note": "An early election is possible if the Assembly is dissolved; parties have discussed this during the 2026 government crisis."}
+ ],
+ "none_reason": null,
+ "sources": ["https://www.senat.fr/leg/pjl03-038.html", "https://en.wikipedia.org/wiki/Elections_in_French_Polynesia", "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_de_la_Polyn%C3%A9sie_fran%C3%A7aise", "https://la1ere.franceinfo.fr/polynesie/edouard-fritch-appelle-a-une-dissolution-de-l-assemblee-de-polynesie-1722463.html"],
+ "checked": "2026-12-22",
+ "review": [
+  "Legifrance and faolex (WebFetch) answered 403 and lexpol.cloud.pf timed out; the rule was read in the Senate's copy of the organic bill (pjl03-038, 49 seats, later raised to 57), not the consolidated law.",
+  "latest is counted as five years from the Assembly's first sitting on 11 May 2023; the law ties expiry to the first meeting of the new Assembly.",
+  "News: no dissolution or called election found; newest items on the crisis date from about August 2026."
+ ]}

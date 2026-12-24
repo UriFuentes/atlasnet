@@ -1,0 +1,71 @@
+{
+ "country": "Mauritius",
+ "iso3": "MUS",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-11-10",
+    "name": "2024 Mauritian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-04-28",
+    "status": "due by",
+    "name": "Next Mauritian general election",
+    "rule": "Constitution art. 57: Parliament is dissolved five years after its first sitting (29 November 2024); writs follow within 60 days. Representation of the People Act: nomination day within 30 days of the writ, poll within 60 days of nomination.",
+    "source": "https://aceproject.org/ero-en/regions/africa/MU/mauritius-representation-of-people-act-1958/at_download/file",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Parliament can be dissolved early. The legal latest poll day is April 2030, after the term ends in November 2029."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Chosen by the National Assembly on the Prime Minister's motion.",
+   "last": {
+    "date": "2024-12-06",
+    "name": "2024 Mauritian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-12-05",
+    "status": "due by",
+    "name": "Next Mauritian presidential election",
+    "rule": "Constitution art. 28: elected by the National Assembly for five years; the President stays in office until a successor takes over.",
+    "source": "https://www.constituteproject.org/constitution/Mauritius_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Date is the end of the five-year term; the vote may wait until a new Assembly sits."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Mauritius_2016?lang=en",
+  "https://aceproject.org/ero-en/regions/africa/MU/mauritius-representation-of-people-act-1958/at_download/file",
+  "https://en.wikipedia.org/wiki/2024_Mauritian_general_election",
+  "https://en.wikipedia.org/wiki/8th_National_Assembly_of_Mauritius",
+  "https://en.wikipedia.org/wiki/President_of_Mauritius"
+ ],
+ "review": [
+  "General election: 29 Nov 2029 + 60 (writ) + 30 (nomination) + 60 (poll) = 28 April 2030. The RPA copy is the ACE Project one and may not include later amendments; Wikipedia calendars say November 2029. Owner may prefer showing the dissolution date.",
+  "Presidential: no legal deadline to vote; 2029-12-05 is the term end. last.date is the day the incumbent took office, election date not separately checked.",
+  "Wikipedia Next_Mauritian_general_election answered 429."
+ ],
+ "checked": "2026-12-23"
+}

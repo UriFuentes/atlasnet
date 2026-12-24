@@ -1,0 +1,143 @@
+{
+ "country": "Haiti",
+ "iso3": "HTI",
+ "system": "Semi-presidential republic under an interim government",
+ "elections": [
+  {
+   "type": "transition",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds.",
+   "last": {
+    "date": "2016-11-20",
+    "name": "2016 Haitian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-07-18",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Haitian presidential election",
+    "rule": "Provisional Electoral Council calendar 2026-2027: first round 18 July 2027, second round 4 October 2027.",
+    "source": "https://cephaiti.ht/wp-content/uploads/2026/10/CALENDRIER-ACTUALISE-2026-2027.pdf",
+    "sourceType": "official",
+    "postponed": [
+     {
+      "from": "2026-08-30",
+      "source": "https://haitiantimes.com/2026/10/29/haiti-postpones-elections-july-2027-decade-without-vote/"
+     },
+     {
+      "from": "2026-12-13",
+      "source": "https://haitiantimes.com/2026/10/29/haiti-postpones-elections-july-2027-decade-without-vote/"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": "https://cephaiti.ht/",
+   "note": "Date from the electoral council under an interim government; it has been postponed before and depends on security and funding."
+  },
+  {
+   "type": "transition",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Two rounds.",
+   "last": {
+    "date": "2017-01-29",
+    "name": "2015–17 Haitian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-07-18",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Haitian Chamber of Deputies election",
+    "rule": "Provisional Electoral Council calendar 2026-2027: first round 18 July 2027, second round 4 October 2027.",
+    "source": "https://cephaiti.ht/wp-content/uploads/2026/10/CALENDRIER-ACTUALISE-2026-2027.pdf",
+    "sourceType": "official",
+    "postponed": [
+     {
+      "from": "2026-08-30",
+      "source": "https://haitiantimes.com/2026/10/29/haiti-postpones-elections-july-2027-decade-without-vote/"
+     },
+     {
+      "from": "2026-12-13",
+      "source": "https://haitiantimes.com/2026/10/29/haiti-postpones-elections-july-2027-decade-without-vote/"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": "https://cephaiti.ht/",
+   "note": "Date from the electoral council under an interim government; it has been postponed before and depends on security and funding."
+  },
+  {
+   "type": "transition",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "Upper house, directly elected.",
+   "last": {
+    "date": "2017-01-29",
+    "name": "2016-17 Haitian Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-07-18",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Haitian Senate election",
+    "rule": "Provisional Electoral Council calendar 2026-2027: first round 18 July 2027, second round 4 October 2027.",
+    "source": "https://cephaiti.ht/wp-content/uploads/2026/10/CALENDRIER-ACTUALISE-2026-2027.pdf",
+    "sourceType": "official",
+    "postponed": [
+     {
+      "from": "2026-08-30",
+      "source": "https://haitiantimes.com/2026/10/29/haiti-postpones-elections-july-2027-decade-without-vote/"
+     },
+     {
+      "from": "2026-12-13",
+      "source": "https://haitiantimes.com/2026/10/29/haiti-postpones-elections-july-2027-decade-without-vote/"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": "https://cephaiti.ht/",
+   "note": "Date from the electoral council under an interim government; it has been postponed before and depends on security and funding."
+  },
+  {
+   "type": "referendum",
+   "body": "Constitutional ratification vote",
+   "direct": true,
+   "term_years": null,
+   "system_note": null,
+   "last": null,
+   "next": {
+    "date": "2027-07-18",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Haitian constitutional ratification vote",
+    "rule": "Provisional Electoral Council calendar 2026-2027: popular ratification held with the first round.",
+    "source": "https://cephaiti.ht/wp-content/uploads/2026/10/CALENDRIER-ACTUALISE-2026-2027.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://cephaiti.ht/",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://cephaiti.ht/wp-content/uploads/2026/10/CALENDRIER-ACTUALISE-2026-2027.pdf",
+  "https://haitiantimes.com/2026/10/29/haiti-postpones-elections-july-2027-decade-without-vote/",
+  "https://cephaiti.ht/",
+  "https://en.wikipedia.org/wiki/2015%E2%80%9317_Haitian_parliamentary_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "The CEP calendar is a scanned PDF; pages 1 and 6 were read as images. It names 'législatives' and 'ratification populaire'; the Senate is named by Haitian Times.",
+  "Referendum: the calendar lists a 'ratification populaire'; owner may want to check what text is put to the vote. Deputies and Senate last-vote dates (final round 29 January 2017) are from Wikipedia.",
+  "Entered as type 'transition' (interim government). haitilibre.com refused requests."
+ ]
+}

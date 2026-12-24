@@ -1,0 +1,94 @@
+{
+ "country": "Brazil",
+ "iso3": "BRA",
+ "system": "Federal presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Runoff on the last Sunday of October if no one has an absolute majority.",
+   "last": {
+    "date": "2026-10-25",
+    "name": "2026 Brazilian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-10-06",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Brazilian general election",
+    "rule": "Law 9.504/1997, art. 1: elections are held on the first Sunday of October of the election year (every four years).",
+    "source": "https://www2.camara.leg.br/legin/fed/lei/1997/lei-9504-30-setembro-1997-365408-normaatualizada-pl.html",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2026-10-04",
+    "name": "2026 Brazilian general election (Chamber of Deputies)",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-10-06",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Brazilian general election",
+    "rule": "Law 9.504/1997, art. 1: elections are held on the first Sunday of October of the election year (every four years).",
+    "source": "https://www2.camara.leg.br/legin/fed/lei/1997/lei-9504-30-setembro-1997-365408-normaatualizada-pl.html",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Federal Senate",
+   "direct": true,
+   "term_years": 8,
+   "system_note": "One third and two thirds of the seats are renewed in turn; 2030 is a one-third round.",
+   "last": {
+    "date": "2026-10-04",
+    "name": "2026 Brazilian Federal Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-10-06",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Brazilian general election",
+    "rule": "Law 9.504/1997, art. 1: elections are held on the first Sunday of October of the election year (every four years).",
+    "source": "https://www2.camara.leg.br/legin/fed/lei/1997/lei-9504-30-setembro-1997-365408-normaatualizada-pl.html",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www2.camara.leg.br/legin/fed/lei/1997/lei-9504-30-setembro-1997-365408-normaatualizada-pl.html",
+  "https://www.constituteproject.org/constitution/Brazil_2017?lang=en",
+  "https://mais.opovo.com.br/jornal/politica/2026/12/18/pec-do-fim-da-reeleicao-e-articulada-no-senado-mas-esbarra-em-entraves.html"
+ ],
+ "review": [
+  "Art. 77 of the Constitution gives the same first Sunday of October for President; art. 1 of Law 9.504 covers Congress.",
+  "PEC 12/2022 (end of re-election, five-year terms, unified elections from 2034) was still waiting for a Senate floor vote per O Povo, 18 Dec 2026; it would change terms of those elected in 2030, not the 2030 date.",
+  "A search result says the TSE certified Lula on 10 Dec 2026, but tse.jus.br and diariodonordeste refused the request (403) and sul21 failed, so certified is null."
+ ],
+ "checked": "2026-12-23"
+}

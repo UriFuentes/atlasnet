@@ -1,0 +1,44 @@
+{
+ "country": "United Arab Emirates",
+ "iso3": "ARE",
+ "system": "Federation of seven hereditary monarchies",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Federal National Council",
+   "direct": false,
+   "term_years": 4,
+   "system_note": "Half of the 40 members are chosen by an electoral college of selected citizens; the rulers of the emirates appoint the other half.",
+   "last": {
+    "date": "2023-10-07",
+    "name": "2023 Emirati parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-11-05",
+    "status": "due by",
+    "name": "Next Federal National Council election",
+    "rule": "Constitution, art. 72: four-year term from the first sitting of the Council (6 November 2023).",
+    "source": "https://www.constituteproject.org/constitution/United_Arab_Emirates_2009?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://uaenec.ae/",
+   "note": "The Council is mainly advisory."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/United_Arab_Emirates_2009?lang=en",
+  "https://www.mediaoffice.ae/en/news/2023/November/06-11/Federal-National-Council",
+  "https://uaenec.ae/",
+  "https://en.wikipedia.org/wiki/Federal_National_Council"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "The constitution gives the term, not a polling deadline; 5 November 2027 is the last day of the term. Wikipedia expects October 2027; no official date found.",
+  "Electoral college wording checked on the Wikipedia article (2026-12-23)."
+ ]
+}

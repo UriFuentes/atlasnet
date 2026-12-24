@@ -1,0 +1,71 @@
+{
+ "country": "Mauritania",
+ "iso3": "MRT",
+ "system": "Unitary presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Mix of two-round constituency seats and proportional lists.",
+   "last": {
+    "date": "2023-05-27",
+    "name": "2023 Mauritanian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-06-18",
+    "status": "due by",
+    "name": "Next Mauritanian parliamentary election",
+    "rule": "Constitution art. 47 (as amended in 2017): deputies are elected for five years (counted here from the first sitting of 19 June 2023).",
+    "source": "https://mjp.univ-perp.fr/constit/mr2017.htm",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds, two weeks apart.",
+   "last": {
+    "date": "2024-06-29",
+    "name": "2024 Mauritanian presidential election",
+    "certified": "2024-07-04"
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-07-02",
+    "status": "due by",
+    "name": "2029 Mauritanian presidential election",
+    "rule": "Constitution art. 26: the election is held 30 to 45 days before the President's five-year term ends (current term from August 2024).",
+    "source": "https://mjp.univ-perp.fr/constit/mr2017.htm",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://mjp.univ-perp.fr/constit/mr2017.htm",
+  "https://en.wikipedia.org/wiki/10th_National_Assembly_of_Mauritania",
+  "https://en.wikipedia.org/wiki/2024_Mauritanian_presidential_election",
+  "https://en.wikipedia.org/wiki/Mohamed_Ould_Ghazouani"
+ ],
+ "review": [
+  "The organic law on electing deputies (ordinance 91-028 as amended) was not found, so the legislative deadline is the end of the five-year term; the real vote is likely in May 2028. Wikipedia's calendar says June 2028.",
+  "Term expiry taken as 1 August 2029: Ghazouani was first sworn in on 1 August 2019 (Wikipedia) and the successor mandate starts when the previous one expires; the 2024 inauguration date was not checked separately.",
+  "The constitution on disk is the 2012 text (with a Senate); the 2017 text was read at mjp.univ-perp.fr. constituteproject.org has no 2017 address at the one tried (404). IPU Parline refused (403).",
+  "A national dialogue with a debate on a third presidential term is under way (madar.mr, October 2026); no change to dates."
+ ],
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,71 @@
+{
+ "country": "Cambodia",
+ "iso3": "KHM",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Proportional representation by province.",
+   "last": {
+    "date": "2023-07-23",
+    "name": "2023 Cambodian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-07-23",
+    "status": "due by",
+    "name": "2028 Cambodian general election",
+    "rule": "Held every five years on the fourth Sunday of July; the Prime Minister announces the polling day (election law art. 3).",
+    "source": "https://en.wikipedia.org/wiki/Elections_in_Cambodia",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The polling day is announced by the Prime Minister and has not been set."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 6,
+   "system_note": "58 of 62 senators are chosen by commune councillors and National Assembly members; the King and the National Assembly appoint two each.",
+   "last": {
+    "date": "2024-02-25",
+    "name": "2024 Cambodian Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-03-10",
+    "status": "due by",
+    "name": "Next Cambodian Senate election",
+    "rule": "Law on Senate Elections art. 3 (amended): every six years, on a Sunday in the fourth week at the latest before the sixth year of the Senate legislature ends.",
+    "source": "https://www.nec.gov.kh/english/sites/default/files/law_of_senate_election.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.nec.gov.kh/english/sites/default/files/law_of_senate_election.pdf",
+  "https://www.constituteproject.org/constitution/Cambodia_2008?lang=en",
+  "https://en.wikipedia.org/wiki/Elections_in_Cambodia",
+  "https://en.wikipedia.org/wiki/Senate_of_Cambodia",
+  "https://constitutionnet.org/sites/default/files/National%20Assembly%20of%20Cambodia%20Election%20Law.pdf"
+ ],
+ "review": [
+  "National Assembly: the election-law text opened (constitutionnet, revised 2008) says only 'every five years, on a Sunday', date announced by the PM. The fourth-Sunday rule is from Wikipedia 'Elections in Cambodia' (23 July 2028); Wikipedia's next-elections list says 30 July 2028, and the 2018 vote was on the fifth Sunday (29 July). A later consolidated LEMNA was not opened.",
+  "Senate deadline computed from the first sitting on 3 April 2024: sixth year ends 2 April 2030, fourth week before it gives Sunday 10 March 2030. Wikipedia 'Senate of Cambodia' says on or before 24 February 2030.",
+  "Blocked: data.ipu.org and khmertimeskh.com (403), necelect.org.kh (no answer)."
+ ],
+ "checked": "2026-12-23"
+}

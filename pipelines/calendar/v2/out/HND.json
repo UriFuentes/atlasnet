@@ -1,0 +1,68 @@
+{
+ "country": "Honduras",
+ "iso3": "HND",
+ "system": "Unitary presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Single round, simple plurality.",
+   "last": {
+    "date": "2025-11-30",
+    "name": "2025 Honduran presidential election",
+    "certified": "2025-12-24"
+   },
+   "next": {
+    "date": "2029-11-25",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Honduran general election",
+    "rule": "Ley Electoral (Decreto 35-2021), art. 211: general elections are held on the last Sunday of November of the year before the government term ends.",
+    "source": "https://www.tsc.gob.hn/web/leyes/Decreto-35-2021.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 24,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "National Congress",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Proportional representation by department.",
+   "last": {
+    "date": "2025-11-30",
+    "name": "2025 Honduran general election (National Congress)",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-11-25",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Honduran general election",
+    "rule": "Ley Electoral (Decreto 35-2021), art. 211: general elections are held on the last Sunday of November of the year before the government term ends.",
+    "source": "https://www.tsc.gob.hn/web/leyes/Decreto-35-2021.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.tsc.gob.hn/web/leyes/Decreto-35-2021.pdf",
+  "https://en.wikipedia.org/wiki/2025_Honduran_general_election",
+  "https://www.elheraldo.hn/honduras/congreso-aprueba-reformas-electorales-procesales-frena-segunda-vuelta-falta-votos-AM32944105"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "On 15 Dec 2026 Congress passed changes to the Ley Electoral (El Heraldo); art. 211 is not in the list of amended articles and the presidential runoff failed to pass.",
+  "Certification date 24 Dec 2025 is the CNE declaration as reported by Wikipedia."
+ ]
+}

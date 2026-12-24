@@ -1,0 +1,43 @@
+{
+ "country": "Sweden",
+ "iso3": "SWE",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Riksdag",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Party-list proportional representation",
+   "last": {
+    "date": "2026-09-13",
+    "name": "2026 Swedish general election",
+    "certified": "2026-09-19"
+   },
+   "next": {
+    "date": "2030-09-08",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Swedish general election",
+    "rule": "Elections Act (2005:837), ch. 1 s. 3: ordinary elections are held on the second Sunday of September; the Instrument of Government, ch. 3 art. 3, sets them every four years.",
+    "source": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/vallag-2005837_sfs-2005-837/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 6,
+   "results_url": null,
+   "note": "An extra election can be called; it does not move the ordinary election date."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/vallag-2005837_sfs-2005-837/",
+  "https://www.constituteproject.org/constitution/Sweden_2012?lang=en",
+  "https://www.riksdagen.se/en/news/articles/2026/sep/19/the-new-riksdag-after-the-elections_cmsad780a37-f1ae-4d47-a4a7-b6ea2a69a21een/",
+  "https://en.wikipedia.org/wiki/2030_Swedish_general_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "certified 19 Sept 2026: Election Authority decisions of 19 and 21 Sept (seen in a search summary)."
+ ]
+}

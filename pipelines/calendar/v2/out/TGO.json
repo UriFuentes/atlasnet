@@ -1,0 +1,95 @@
+{
+ "country": "Togo",
+ "iso3": "TGO",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 6,
+   "system_note": null,
+   "last": {
+    "date": "2024-04-29",
+    "name": "2024 Togolese parliamentary election",
+    "certified": "2024-05-14"
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-05-20",
+    "status": "due by",
+    "name": "Next Togolese legislative election",
+    "rule": "Constitution art. 9: deputies serve six years; the election is held in the 30 days before the previous legislature expires.",
+    "source": "https://www.constituteproject.org/constitution/Togo_2024?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The legislature first sat on 21 May 2024. The Assembly can be dissolved earlier."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 6,
+   "system_note": "Local councillors elect two thirds of senators; the head of government appoints the rest.",
+   "last": {
+    "date": "2025-02-15",
+    "name": "2025 Togolese Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-02-15",
+    "status": "due by",
+    "name": "Next Togolese Senate election",
+    "rule": "Constitution art. 10: senators serve six years.",
+    "source": "https://www.constituteproject.org/constitution/Togo_2024?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from the February 2025 election; no day has been set."
+  },
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": false,
+   "term_years": 4,
+   "system_note": "Elected by both houses of Parliament meeting together; the post is largely ceremonial.",
+   "last": {
+    "date": "2025-05-03",
+    "name": "2025 Togolese presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-05-02",
+    "status": "due by",
+    "name": "Next Togolese presidential election",
+    "rule": "Constitution art. 37: four-year term; Parliament is convened 30 days before it expires to elect the President.",
+    "source": "https://www.constituteproject.org/constitution/Togo_2024?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Togo_2024?lang=en",
+  "https://www.koaci.com/article/2024/05/21/togo/societe/togo-session-de-droit-pour-les-nouveaux-deputes-election-du-bureau-en-vue_178109.html",
+  "https://www.africanews.com/2025/02/17/faure-gnassingbes-party-triumphs-in-togos-senatorial-vote",
+  "https://en.wikipedia.org/wiki/2025_Togolese_presidential_election",
+  "https://en.wikipedia.org/wiki/2024_Togolese_parliamentary_election"
+ ],
+ "review": [
+  "Senate latest counts six years from election day; the term may legally run from the Senate's installation (early April 2025), which would be a few weeks later.",
+  "Presidential latest counts from the 3 May 2025 swearing-in (Wikipedia)."
+ ],
+ "checked": "2026-12-23"
+}

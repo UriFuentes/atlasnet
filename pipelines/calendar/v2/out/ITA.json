@@ -1,0 +1,96 @@
+{
+ "country": "Italy",
+ "iso3": "ITA",
+ "system": "Unitary parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Mixed system; a new electoral law of October 2026 adds a majority bonus.",
+   "last": {
+    "date": "2022-09-25",
+    "name": "2022 Italian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-12-22",
+    "status": "due by",
+    "name": "2027 Italian general election",
+    "rule": "Constitution arts. 60 and 61: Parliament is elected for five years and the new one within 70 days of the end of the term (this Parliament first met on 13 October 2022).",
+    "source": "https://www.constituteproject.org/constitution/Italy_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The President may dissolve Parliament early; the press reports talk of a vote in spring 2027, but no date is set."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate of the Republic",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Elected on the same day as the Chamber.",
+   "last": {
+    "date": "2022-09-25",
+    "name": "2022 Italian Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-12-22",
+    "status": "due by",
+    "name": "2027 Italian general election",
+    "rule": "Constitution arts. 60 and 61: Parliament is elected for five years and the new one within 70 days of the end of the term (this Parliament first met on 13 October 2022).",
+    "source": "https://www.constituteproject.org/constitution/Italy_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The President may dissolve Parliament early; the press reports talk of a vote in spring 2027, but no date is set."
+  },
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": false,
+   "term_years": 7,
+   "system_note": "Elected by both houses of Parliament in joint session with regional delegates.",
+   "last": {
+    "date": "2022-01-29",
+    "name": "2022 Italian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-02-03",
+    "status": "due by",
+    "name": "Next Italian presidential election",
+    "rule": "Constitution art. 85: seven-year term; Parliament is summoned 30 days before it ends to elect the successor (current term began 3 February 2022).",
+    "source": "https://www.constituteproject.org/constitution/Italy_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Chosen indirectly, in as many ballots as needed; if Parliament is dissolved or in its last three months, the vote moves to the first 15 days of the next one."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Italy_2020?lang=en",
+  "https://en.wikipedia.org/wiki/Next_Italian_general_election",
+  "https://it.wikipedia.org/wiki/XIX_legislatura_della_Repubblica_Italiana",
+  "https://en.wikipedia.org/wiki/2022_Italian_presidential_election",
+  "https://en.wikipedia.org/wiki/President_of_Italy"
+ ],
+ "review": [
+  "Italian press (December 2026) reports a government plan for 30 May 2027 with the local elections; nothing official, so only 'spring 2027' is mentioned in the note.",
+  "quirinale.it refused the request (403); interior ministry and Gazzetta Ufficiale not tried.",
+  "The new electoral law (approved 8 October 2026, per Wikipedia) may be challenged at the Constitutional Court."
+ ],
+ "checked": "2026-12-23"
+}

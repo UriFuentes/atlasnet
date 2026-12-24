@@ -1,0 +1,51 @@
+{
+ "country": "Sudan",
+ "iso3": "SDN",
+ "system": "Military-led transitional government",
+ "elections": [
+  {
+   "type": "transition",
+   "body": "General election after the transition",
+   "direct": true,
+   "term_years": null,
+   "system_note": "No election has been called and the form of the vote is not set.",
+   "last": {
+    "date": "2015-04-13",
+    "name": "2015 Sudanese general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "General election after the transition",
+    "rule": null,
+    "source": "https://www.trtafrika.com/english/article/a530040826f5",
+    "sourceType": "other",
+    "postponed": [
+     {
+      "from": "July 2023 (2019 transition plan)",
+      "source": "https://en.wikipedia.org/wiki/Next_Sudanese_general_election"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The government has promised elections after a transition but named no date. A 2025 charter amendment gave the transition up to 39 months from 23 February 2025, unless a national consensus is reached or elections are held."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.trtafrika.com/english/article/a530040826f5",
+  "https://www.aljazeera.com/news/2025/12/23/sudans-pm-kamil-idris-presents-peace-plan-to-unsc-to-end-war",
+  "https://www.middleeastmonitor.com/20250318-as-the-civil-war-grinds-on-sudan-faces-a-39-month-extension-of-military-rule/",
+  "https://www.euaa.europa.eu/coi/sudan-country-focus/1-country-overview",
+  "https://en.wikipedia.org/wiki/Next_Sudanese_general_election"
+ ],
+ "review": [
+  "Treated like Niger under the owner's rule (no date), although here a vote was promised. 39 months from 23 February 2025 would end about 23 May 2028; it is not shown as a promised date because no vote was promised for that period.",
+  "The 2025 amended charter itself was not read; the constitution on disk is the unamended 2019 text (as amended 2020).",
+  "Pages tried: https://en.wikipedia.org/wiki/Next_Sudanese_general_election https://en.wikipedia.org/wiki/Kamil_Idris_government https://en.wikipedia.org/wiki/Elections_in_Sudan https://en.wikipedia.org/wiki/2026_in_Sudan https://www.trtafrika.com/english/article/a530040826f5 https://www.middleeastmonitor.com/20250318-as-the-civil-war-grinds-on-sudan-faces-a-39-month-extension-of-military-rule/ https://www.idea.int/democracytracker/report/sudan/february-2025"
+ ],
+ "checked": "2026-12-23"
+}

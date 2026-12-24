@@ -1,0 +1,24 @@
+{"country": "Mongolia", "iso3": "MNG", "system": "Semi-presidential republic",
+ "elections": [
+  {"type": "presidential", "body": "President", "direct": true, "term_years": 6, "system_note": "Two rounds; single six-year term",
+   "last": {"date": "2021-06-09", "name": "2021 Mongolian presidential election", "certified": null},
+   "next": {"date": "2027-02-25", "latest": null, "status": "scheduled", "name": "2027 Mongolian presidential election",
+            "rule": "State Great Khural resolution of 4 December 2026 setting the extraordinary election.",
+            "source": "https://montsame.mn/en/article/A_w-LQrcSjiZFsq_nglRz", "sourceType": "other", "postponed": []},
+   "cert_lag_days": null, "results_url": null,
+   "note": "Early election: called after President Khürelsükh resigned in November 2026."},
+  {"type": "legislative", "body": "State Great Khural", "direct": true, "term_years": 4, "system_note": null,
+   "last": {"date": "2024-06-28", "name": "2024 Mongolian parliamentary election", "certified": null},
+   "next": {"date": null, "latest": "2028-06-30", "status": "due by", "name": "Next Mongolian parliamentary election",
+            "rule": "Constitution, art. 21.2: four-year term; the election law sets the regular election in June, the day being fixed by 1 February of that year.",
+            "source": "https://blogs.ubc.ca/mongolia/2020/parliamentary-election-primer-law-structure-dates/", "sourceType": "other", "postponed": []},
+   "cert_lag_days": null, "results_url": null, "note": null}
+ ],
+ "none_reason": null,
+ "sources": ["https://montsame.mn/en/article/A_w-LQrcSjiZFsq_nglRz", "https://www.constituteproject.org/constitution/Mongolia_2001?lang=en", "https://blogs.ubc.ca/mongolia/2020/parliamentary-election-primer-law-structure-dates/", "https://en.wikipedia.org/wiki/2027_Mongolian_presidential_election", "https://en.wikipedia.org/wiki/Elections_in_Mongolia"],
+ "checked": "2026-12-22",
+ "review": [
+  "The June rule comes from a 2020 UBC summary of the 2019 election law; the current consolidated law (legalinfo.mn) was not read.",
+  "gec.gov.mn has an expired certificate (not bypassed). The constitution file on disk predates the 2019 and 2023 amendments (six-year presidential term, 126 seats).",
+  "No early parliamentary election found in December 2026 news."
+ ]}

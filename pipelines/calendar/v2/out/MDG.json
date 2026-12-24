@@ -1,0 +1,121 @@
+{
+ "country": "Madagascar",
+ "iso3": "MDG",
+ "system": "Presidential republic under a military-led transition",
+ "elections": [
+  {
+   "type": "transition",
+   "body": "Constitutional referendum",
+   "direct": true,
+   "term_years": null,
+   "system_note": null,
+   "last": null,
+   "next": {
+    "date": null,
+    "latest": "2027-07-31",
+    "status": "promised",
+    "name": "Constitutional referendum of the transition",
+    "rule": null,
+    "source": "https://fr.allafrica.com/stories/202605080036.html",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The transition programme places it between May and July 2027; the electoral commission has spoken of June 2027. No vote has been formally called."
+  },
+  {
+   "type": "transition",
+   "body": "President of the Republic",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds under the 2010 constitution.",
+   "last": {
+    "date": "2023-11-16",
+    "name": "2023 Malagasy presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-11-30",
+    "status": "promised",
+    "name": "2027 Malagasy presidential election",
+    "rule": null,
+    "source": "https://fr.allafrica.com/stories/202605080036.html",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The transition programme places the first round between September and November 2027, with any runoff by December. No date has been formally set."
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-05-29",
+    "name": "2024 Malagasy parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-05-29",
+    "status": "due by",
+    "name": "Next Malagasy legislative election",
+    "rule": "Constitution art. 69: deputies are elected for five years.",
+    "source": "https://www.constituteproject.org/constitution/Madagascar_2010?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from election day. The transition's planned new constitution could change this timetable."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Two thirds elected indirectly by local officials; one third appointed by the President.",
+   "last": {
+    "date": "2020-12-11",
+    "name": "2020 Malagasy Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Next Malagasy Senate election",
+    "rule": null,
+    "source": "https://www.hcc.gov.mg/?p=9804",
+    "sourceType": "official",
+    "postponed": [
+     {
+      "from": "2025-12-11",
+      "source": "https://fr.allafrica.com/stories/202512110218.html"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Senate's term ended in January 2026 and the National Assembly legislates alone until a new Senate exists. No new date has been set."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://fr.allafrica.com/stories/202605080036.html",
+  "https://www.constituteproject.org/constitution/Madagascar_2010?lang=en",
+  "https://www.hcc.gov.mg/?p=9804",
+  "https://fr.allafrica.com/stories/202512110218.html"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "No official text or decree fixing the referendum or presidential dates was found; the programme months are as reported by allAfrica (L'Express de Madagascar). Wikipedia says September 2027.",
+  "The Senate annulment article (allafrica 202512110218) answered HTTP 403 but returned the opening text confirming the annulment. Senate date: tried https://www.hcc.gov.mg/?p=9804, https://fr.allafrica.com/stories/202512110218.html, https://en.wikipedia.org/wiki/Senate_(Madagascar), https://www.constituteproject.org/constitution/Madagascar_2010?lang=en and https://en.wikipedia.org/wiki/2020_Malagasy_Senate_election (404). The 2020 vote date rests on search results (CENI report, L'Express).",
+  "Kept under the owner's Nicaragua rule (show the rule in force, with a note): the Assembly's 2029 deadline although the transition may rewrite the rules; no source says art. 69 is suspended."
+ ]
+}

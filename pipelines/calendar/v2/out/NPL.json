@@ -1,0 +1,94 @@
+{
+ "country": "Nepal",
+ "iso3": "NPL",
+ "system": "Federal parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-03-05",
+    "name": "2026 Nepalese general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-03-05",
+    "status": "due by",
+    "name": "Next Nepalese general election",
+    "rule": "Constitution art. 85: five-year term unless dissolved earlier.",
+    "source": "https://www.constituteproject.org/constitution/Nepal_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from election day. An early dissolution would bring the vote forward."
+  },
+  {
+   "type": "upper house",
+   "body": "National Assembly",
+   "direct": false,
+   "term_years": 6,
+   "system_note": "A third is elected every two years by provincial assembly members and local government heads.",
+   "last": {
+    "date": "2026-01-25",
+    "name": "2026 Nepalese National Assembly election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-01-29",
+    "status": "due by",
+    "name": "2028 Nepalese National Assembly election",
+    "rule": "One third of members retire every two years on 4 March; the election is held 35 days before the term ends.",
+    "source": "https://english.khabarhub.com/2025/12/501074",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by members of the federal parliament and provincial assemblies.",
+   "last": {
+    "date": "2023-03-09",
+    "name": "2023 Nepalese presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-02-09",
+    "status": "due by",
+    "name": "2028 Nepalese presidential election",
+    "rule": "President and Vice-President Election Act 2017, s. 4: held at least one month before the term ends (five years).",
+    "source": "https://kathmandupost.com/national/2023/01/22/presidential-election-when-constitutional-and-legal-terms-clash",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Nepal_2016?lang=en",
+  "https://english.khabarhub.com/2025/12/501074",
+  "https://kathmandupost.com/national/2023/01/22/presidential-election-when-constitutional-and-legal-terms-clash"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "House: the constitution does not say which day the five years start from (first sitting was 2 April 2026), so counted from election day.",
+  "National Assembly: term counts from the first meeting (art. 86); the 35-day rule comes from a Khabarhub report quoting the chair. 4 March 2028 minus 35 days = 29 January 2028. The Election Act itself was not read.",
+  "President: art. 63 counts five years from election (9 March 2023), one month before = 9 February 2028; Paudel took office 13 March, so a later reading is possible. These two votes fall in 2028, inside the near-term window."
+ ]
+}

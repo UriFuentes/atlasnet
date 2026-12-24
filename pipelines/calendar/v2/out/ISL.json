@@ -1,0 +1,68 @@
+{
+ "country": "Iceland",
+ "iso3": "ISL",
+ "system": "Unitary parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Althing",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2024-11-30",
+    "name": "2024 Icelandic parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-12-02",
+    "status": "due by",
+    "name": "Next Icelandic parliamentary election",
+    "rule": "Elections Act 112/2021 art. 23: regular elections are held no later than the end of the four-year term, which begins and ends on the same weekday of the month, counted from the start of the month.",
+    "source": "https://www.government.is/library/04-Legislation/Elections_act_no_112_2021.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "An earlier election is possible if the Althing is dissolved."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2024-06-01",
+    "name": "2024 Icelandic presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-06-10",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Icelandic presidential election",
+    "rule": "Elections Act 112/2021 art. 25: every four years on the first Saturday of June, or a week later when that Saturday is the one before Whitsun.",
+    "source": "https://www.government.is/library/04-Legislation/Elections_act_no_112_2021.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.government.is/library/04-Legislation/Elections_act_no_112_2021.pdf",
+  "https://en.wikipedia.org/wiki/Next_Icelandic_parliamentary_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "althingi.is returned 403 and was not retried; the Act was read in the English translation on government.is (amended to March 2022).",
+  "Althing deadline: 30 Nov 2024 was the fifth Saturday of November; November 2028 has only four, so counting from 1 November gives 2 December 2028 (Wikipedia's article text agrees; its infobox says before 30 November).",
+  "Presidential date: Whitsun 2028 is 4 June, so the first Saturday (3 June) is skipped and the vote is 10 June (my computation from art. 25)."
+ ]
+}

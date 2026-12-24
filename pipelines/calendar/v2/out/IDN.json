@@ -1,0 +1,94 @@
+{
+ "country": "Indonesia",
+ "iso3": "IDN",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "A runoff follows if no ticket meets the national and provincial thresholds.",
+   "last": {
+    "date": "2024-02-14",
+    "name": "2024 Indonesian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-02-14",
+    "status": "due by",
+    "name": "2029 Indonesian presidential election",
+    "rule": "Constitution art. 22E: general elections for the DPR, DPD, President and regional councils are held once every five years.",
+    "source": "https://www.constituteproject.org/constitution/Indonesia_2002?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No day is set yet; the deadline shown is counted from the February 2024 election day."
+  },
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Open-list proportional representation.",
+   "last": {
+    "date": "2024-02-14",
+    "name": "2024 Indonesian legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-02-14",
+    "status": "due by",
+    "name": "2029 Indonesian legislative election",
+    "rule": "Constitution art. 22E: general elections for the DPR, DPD, President and regional councils are held once every five years.",
+    "source": "https://www.constituteproject.org/constitution/Indonesia_2002?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No day is set yet; the deadline shown is counted from the February 2024 election day."
+  },
+  {
+   "type": "upper house",
+   "body": "Regional Representative Council",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Non-partisan members elected by province.",
+   "last": {
+    "date": "2024-02-14",
+    "name": "2024 Indonesian Regional Representative Council election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-02-14",
+    "status": "due by",
+    "name": "2029 Indonesian Regional Representative Council election",
+    "rule": "Constitution art. 22E: general elections for the DPR, DPD, President and regional councils are held once every five years.",
+    "source": "https://www.constituteproject.org/constitution/Indonesia_2002?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No day is set yet; the deadline shown is counted from the February 2024 election day."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Indonesia_2002?lang=en",
+  "https://en.wikipedia.org/wiki/2029_Indonesian_presidential_election",
+  "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+ ],
+ "review": [
+  "Wikipedia gives the presidential deadline as 20 October 2029 (end of the term).",
+  "Election law revision still pending in the DPR (search results, December 2026); it may affect the 2029 date.",
+  "Vice President Gibran resigned in November 2026 (search results); the MPR picks a replacement. Not listed, as it is not one of the calendar's vote types. The raw Wikipedia 2026 calendar lists that vote for 11 December; outcome not checked."
+ ],
+ "checked": "2026-12-23"
+}

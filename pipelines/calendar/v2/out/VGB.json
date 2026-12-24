@@ -1,0 +1,43 @@
+{
+ "country": "British Virgin Islands",
+ "iso3": "VGB",
+ "system": "British Overseas Territory with a parliamentary government",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "District and territory-wide seats.",
+   "last": {
+    "date": "2023-04-24",
+    "name": "2023 British Virgin Islands general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-07-18",
+    "status": "due by",
+    "name": "Next British Virgin Islands general election",
+    "rule": "Virgin Islands Constitution Order 2007, ss. 84(3) and 86: the House is dissolved four years after it first meets; the election follows 21 days to two months after dissolution.",
+    "source": "https://www.legislation.gov.uk/uksi/2007/1678/section/86",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The House first met on 18 May 2023. It can be dissolved earlier for a snap election."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.legislation.gov.uk/uksi/2007/1678/section/84",
+  "https://www.legislation.gov.uk/uksi/2007/1678/section/86",
+  "https://www.virginislandsnewsonline.com/en/news/hoa-to-meet-on-may-18-2023-race-is-on-for-new-house-speaker/",
+  "https://bvinews.com/premier-mum-on-possible-2026-election-date/"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "latest: dissolution at 18 May 2027 (four years after first sitting) plus two months. The first sitting date rests on a press announcement of the sitting; the bvi.gov.vg page on it (404) and the BVI Beacon report (403) could not be opened."
+ ]
+}

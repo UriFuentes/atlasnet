@@ -1,0 +1,68 @@
+{
+ "country": "Samoa",
+ "iso3": "WSM",
+ "system": "Unitary parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Legislative Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-08-29",
+    "name": "2025 Samoan general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-11-29",
+    "status": "due by",
+    "name": "Next Samoan general election",
+    "rule": "Constitution arts. 63-64: the Assembly is dissolved five years after the last general election; the election follows within three months.",
+    "source": "https://www.constituteproject.org/constitution/Samoa_2025?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Assembly can be dissolved earlier."
+  },
+  {
+   "type": "presidential",
+   "body": "Head of State (O le Ao o le Malo)",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Appointed by the Legislative Assembly.",
+   "last": {
+    "date": "2022-08-23",
+    "name": "2022 appointment of the Head of State",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-08-23",
+    "status": "due by",
+    "name": "Next appointment of the Head of State",
+    "rule": "Constitution arts. 18-19: the Legislative Assembly appoints the Head of State for five years; the government names a candidate within 60 days before the term ends.",
+    "source": "https://www.constituteproject.org/constitution/Samoa_2025?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from the reappointment of 23 August 2022. The current Head of State is serving a second term, the last one allowed."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Samoa_2025?lang=en",
+  "https://www.rnz.co.nz/international/pacific-news/473339/samoan-parliament-re-elects-head-of-state"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Head of State deadline: art. 19 counts five years from assumption of functions; counted from 23 Aug 2022 (RNZ: previous term extended until that day). The second oath was on 18 Oct 2022 (PINA, https://pina.com.fj/2022/10/19/tuimalealiifano-sworn-in-for-second-term-as-samoa-head-of-state/); an older term began 21 July 2017.",
+  "The two-term limit comes from the 2019 amendment; check the article wording.",
+  "One news search showed nothing on an early election."
+ ]
+}

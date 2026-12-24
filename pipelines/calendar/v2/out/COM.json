@@ -1,0 +1,69 @@
+{
+ "country": "Comoros",
+ "iso3": "COM",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Assembly of the Union",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two-round single-member constituencies.",
+   "last": {
+    "date": "2025-01-30",
+    "name": "2025 Comorian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-04-03",
+    "status": "due by",
+    "name": "Next Comorian legislative election",
+    "rule": "Constitution 2018: deputies sit from the first session (4 April 2025) to the end of the fifth year; the election is held in the 60 days before that.",
+    "source": "https://www.constituteproject.org/constitution/Comoros_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President of the Union",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-01-14",
+    "name": "2024 Comorian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-05-26",
+    "status": "due by",
+    "name": "Next Comorian presidential election",
+    "rule": "Constitution 2018, art. 52: five-year mandate, renewable once, rotating between the islands (counted from the 26 May 2024 investiture).",
+    "source": "https://www.constituteproject.org/constitution/Comoros_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The deadline is the end of the five years from the 26 May 2024 investiture. The presidency rotates between the islands."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Comoros_2018?lang=en",
+  "https://fr.wikipedia.org/wiki/Élections_législatives_comoriennes_de_2025",
+  "https://fr.wikipedia.org/wiki/Azali_Assoumani"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Presidential: the constitution gives the mandate length but no voting deadline was found; the vote will likely be earlier (Wikipedia list of next elections says January 2029).",
+  "data.ipu.org refused WebFetch (403); 4 April 2025 first session taken from French Wikipedia.",
+  "Island governors are not listed (not a territory)."
+ ]
+}

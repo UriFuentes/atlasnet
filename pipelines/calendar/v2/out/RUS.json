@@ -1,0 +1,69 @@
+{
+ "country": "Russia",
+ "iso3": "RUS",
+ "system": "Federal semi-presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "State Duma",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-09-20",
+    "name": "2026 Russian legislative election",
+    "certified": "2026-09-25"
+   },
+   "next": {
+    "date": "2031-09-21",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Russian legislative election",
+    "rule": "Federal Law 20-FZ, art. 5: voting is on the third Sunday of the month in which the Duma's five-year term expires (September).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_159349/59e57ebdaabb89ca39f6ec710b5e37e2bc114686/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": 5,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 6,
+   "system_note": null,
+   "last": {
+    "date": "2024-03-17",
+    "name": "2024 Russian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-03-17",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Russian presidential election",
+    "rule": "Federal Law 19-FZ, art. 5: the second Sunday of March, or the next Sunday if that week has a public holiday (8 March 2030 falls in it).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_40445/c3b8b1b1845f4b4bcb6bfc2a1514d8cc0baccc74/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.consultant.ru/document/cons_doc_LAW_159349/59e57ebdaabb89ca39f6ec710b5e37e2bc114686/",
+  "https://www.consultant.ru/document/cons_doc_LAW_40445/c3b8b1b1845f4b4bcb6bfc2a1514d8cc0baccc74/",
+  "https://www.constituteproject.org/constitution/Russia_2014?lang=en",
+  "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/09/25/final-results-of-russias-election-show-the-kremlin-party-won-a-record-number-of-parliament-seats"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "consultant.ru is a commercial legal database, so sourceType 'other'. Dates are worked out from the rule; neither vote has been formally called.",
+  "Federation Council left out: senators are delegated by regional legislatures and governors (plus presidential appointees) on a rolling basis with no national date. Owner may want it listed as indirect."
+ ]
+}

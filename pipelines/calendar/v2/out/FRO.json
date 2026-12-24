@@ -1,0 +1,43 @@
+{
+ "country": "Faroe Islands",
+ "iso3": "FRO",
+ "system": "Self-governing territory of Denmark with a parliamentary government",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Løgting",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2026-03-26",
+    "name": "2026 Faroese general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-03-26",
+    "status": "due by",
+    "name": "Next Faroese general election",
+    "rule": "Government Act (Stýrisskipanarlógin), § 6: members are elected for four years and the Prime Minister must see that a new election is held before the term runs out.",
+    "source": "https://www.logting.fo/um-logtingid/hvussu-arbeidir-tingid/styrisskipanarlogin/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "An early election can be called. The deadline is counted from election day."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.logting.fo/um-logtingid/hvussu-arbeidir-tingid/styrisskipanarlogin/",
+  "https://www.logting.fo/um-logtingid/hvussu-arbeidir-tingid/logtingsval/",
+  "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "The law read does not say which day the four-year term starts; latest counted from election day, 26 March 2026.",
+  "Election law (Ll. 49/1978) not read: www.lms.fo refused (403) and the old logting.fo address gave 404."
+ ]
+}

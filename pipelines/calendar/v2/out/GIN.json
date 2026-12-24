@@ -1,0 +1,94 @@
+{
+ "country": "Guinea",
+ "iso3": "GIN",
+ "system": "Unitary presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 7,
+   "system_note": null,
+   "last": {
+    "date": "2025-12-28",
+    "name": "2025 Guinean presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2032-10-19",
+    "status": "due by",
+    "name": "Next presidential election",
+    "rule": "Constitution (2025) arts. 44 and 46: seven-year term; the vote is held 90 to 120 days before it expires (counted from the inauguration of 17 January 2026).",
+    "source": "https://droitguineen.com/lois/loi-constitutionnelle-d-2025-176-prg-constitution",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-05-31",
+    "name": "2026 Guinean legislative election",
+    "certified": "2026-06-19"
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-07-17",
+    "status": "due by",
+    "name": "Next legislative election",
+    "rule": "Constitution (2025) arts. 92 and 104: the Assembly sits for five years (counted from its installation on 17 July 2026).",
+    "source": "https://droitguineen.com/lois/loi-constitutionnelle-d-2025-176-prg-constitution",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The President may dissolve the Assembly early; elections then follow within 90 days."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 6,
+   "system_note": "Two thirds are elected by regional and communal councillors; the President appoints one third.",
+   "last": {
+    "date": "2026-12-20",
+    "name": "2026 Guinean Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2032-12-20",
+    "status": "due by",
+    "name": "Next Senate election",
+    "rule": "Constitution (2025) arts. 92 and 110: six-year Senate term (counted from election day).",
+    "source": "https://droitguineen.com/lois/loi-constitutionnelle-d-2025-176-prg-constitution",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Results of 20 December 2026 are provisional until the Supreme Court proclaims them."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://droitguineen.com/lois/loi-constitutionnelle-d-2025-176-prg-constitution",
+  "https://www.lerevelateur224.com/2026/12/22/senatoriales-du-20-decembre-la-dge-corrige-et-porte-le-score-de-la-gmd-a-38-sieges-sur-54/",
+  "https://www.guinee7.com/2026/07/10/guinee-lassemblee-nationale-sera-installee-le-vendredi-17-juillet-2026-decret/",
+  "https://guineenews.org/2026/07/10/assemblee-nationale-installation-des-deputes-et-election-du-bureau-prevues-le-17-juilletdecret/"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "droitguineen.com (a legal-text site, not the gazette) is the constitution source; art. numbers 44, 46, 92, 104, 110 as that page gives them. No organic law on Senate or Assembly election timing was found, so deadlines are the ends of terms.",
+  "Presidential certification date not confirmed from a page read. The 17 January 2026 inauguration comes from le360."
+ ]
+}

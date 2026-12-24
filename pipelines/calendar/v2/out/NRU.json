@@ -1,0 +1,71 @@
+{
+ "country": "Nauru",
+ "iso3": "NRU",
+ "system": "Parliamentary republic with an executive president",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament of Nauru",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2025-10-11",
+    "name": "2025 Nauruan parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-12-13",
+    "status": "due by",
+    "name": "Next Nauruan parliamentary election",
+    "rule": "Constitution arts. 39 and 41: Parliament ends four years (raised from three in March 2026) after its first sitting, and the election follows within two months.",
+    "source": "https://pina.com.fj/2026/04/07/nauru-passes-constitutional-changes-extends-parliament-term-to-four-years/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Assumes the four-year term adopted in 2026 covers the parliament elected in October 2025; no source confirms this. Under the earlier three-year term the deadline would fall in December 2028."
+  },
+  {
+   "type": "presidential",
+   "body": "President (elected by Parliament)",
+   "direct": false,
+   "term_years": 4,
+   "system_note": "Elected by the members of Parliament from among themselves.",
+   "last": {
+    "date": "2025-10-14",
+    "name": "2025 Nauruan presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-01-03",
+    "status": "due by",
+    "name": "Next Nauruan presidential election",
+    "rule": "Constitution arts. 16 and 40: Parliament elects the President at its first sitting after a dissolution, held within 21 days after the results are declared.",
+    "source": "https://www.constituteproject.org/constitution/Nauru_2025?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://pina.com.fj/2026/04/07/nauru-passes-constitutional-changes-extends-parliament-term-to-four-years/",
+  "https://www.constituteproject.org/constitution/Nauru_2025?lang=en",
+  "https://en.wikipedia.org/wiki/2025_Nauruan_parliamentary_election",
+  "https://en.wikipedia.org/wiki/Parliament_of_Nauru",
+  "https://www.rnz.co.nz/news/pacific/595044/nauru-parliament-signs-off-on-country-s-name-change-referendum-to-come"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "DECIDED 2026-12-23 (four-year term shown, with a note): no source says whether the four-year term applies to the Parliament elected in October 2025. Assumed it does (Wikipedia shows next election 2029); if not, the deadline is about 2028-12-13. Amendment text not found (nauru.gov.nr bulletin does not yet include it; IPU refused).",
+  "latest dates: 13 Oct 2029 end of term + 2 months = 2029-12-13; +21 days = 2030-01-03 (assumes results declared on polling day).",
+  "Country renamed itself Naoero (Aug 2026, per Wikipedia citing AP). RNZ (May 2026) said a referendum would follow; no date found, not listed."
+ ]
+}

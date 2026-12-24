@@ -1,0 +1,14 @@
+{
+ "country": "Qatar",
+ "iso3": "QAT",
+ "system": "Absolute monarchy (emirate)",
+ "elections": [],
+ "none_reason": "Qatar holds no national elections: under the 2024 amendment to article 77 of the constitution, all Shura Council members are appointed by the Emir.",
+ "sources": [
+  "https://www.gco.gov.qa/wp-content/uploads/2025/09/permanent_constitution_state_qatar_en.pdf"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Only local (Central Municipal Council) votes remain, which are excluded."
+ ]
+}

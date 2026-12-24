@@ -1,0 +1,41 @@
+{
+ "country": "Jamaica",
+ "iso3": "JAM",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-09-03",
+    "name": "2025 Jamaican general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-12-18",
+    "status": "due by",
+    "name": "Next Jamaican general election",
+    "rule": "Constitution ss. 64-65: Parliament ends five years after its first sitting; election within three months of dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Jamaica_2023?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The prime minister can call an early election."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Jamaica_2023?lang=en",
+  "https://opm.gov.jm/swearing-in-ceremony-for-senators-and-members-of-parliament/"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "First sitting 18 Sept 2025 + 5 years + 3 months = 18 Dec 2030."
+ ]
+}

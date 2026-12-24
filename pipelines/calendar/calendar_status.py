@@ -10,7 +10,8 @@ For every country and election it reports one of:
   CHECK_RESULT  the scheduled date has passed but the calendar has no record of the vote -> look up what happened
   SOON          next election within 60 days -> watch
   OK            nothing to do
-It also lists the calendar entries that look stale (a next date in the past).
+Indirect votes (direct: false) count as final on the day they are held and never ask for a map update. Referendums and promised
+transitions only have a next date: they show up as SOON and CHECK_RESULT. A vote with no known date (status unknown) stays OK.
 """
 import json, sys, datetime
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
@@ -19,21 +20,22 @@ idx = json.load(open(args[1])) if len(args) > 1 else {}
 today = datetime.date.today()
 if '--today' in sys.argv: today = datetime.date.fromisoformat(sys.argv[sys.argv.index('--today') + 1])
 D = lambda s: datetime.date.fromisoformat(s[:10]) if s and len(s) >= 10 and s[4] == '-' else None
+MAP_KEY = {'legislative': 'legislative', 'upper house': 'senate', 'presidential': 'presidential', 'governor': 'presidential'}
 rows = []
 for country, c in sorted(cal['countries'].items()):
     shown = idx.get(country, {})
     for e in c.get('elections', []):
         last, nxt = e.get('last') or {}, e.get('next') or {}
         ld, lc, nd = D(last.get('date')), D(last.get('certified')), D(nxt.get('date')) or D(nxt.get('latest'))
-        kind = 'presidential' if e['type'] in ('presidential', 'governor') else 'legislative' if e['type'] == 'legislative' else None
+        direct = e.get('direct') is not False
+        kind = MAP_KEY.get(e['type']) if direct else None  # the results map only shows direct votes
         shown_date = D((shown.get(kind) or {}).get('date')) if kind else None
         state, why = 'OK', ''
         lag = e.get('cert_lag_days') or 30
-        assumed = ld and not lc and (today - ld).days > max(2 * lag, 45)
+        assumed = direct and ld and not lc and (today - ld).days > max(2 * lag, 45)
+        if not direct and ld and not lc: lc = ld  # an indirect vote is final on the day
         certified = lc or (ld + datetime.timedelta(days=max(2 * lag, 45)) if assumed else None)
-        if e.get('direct') is False or e['type'] == 'referendum-only':
-            pass
-        elif nd and nd <= today:
+        if nd and nd <= today:
             state, why = 'CHECK_RESULT', f"next was due {nd}: find out what happened and move it to last"
         elif ld and not lc and not assumed:
             state, why = 'AWAIT_CERT', f"held {ld}; certification usually ~{lag} days: check if official results are out"

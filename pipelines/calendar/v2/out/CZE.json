@@ -1,0 +1,94 @@
+{
+ "country": "Czechia",
+ "iso3": "CZE",
+ "system": "Unitary parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2025-10-03",
+    "name": "2025 Czech legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-10-04",
+    "status": "due by",
+    "name": "Next Czech legislative election",
+    "rule": "Constitution arts. 16(1) and 17(1): four-year term; the vote is held in the 30 days ending on the day the term expires.",
+    "source": "https://www.constituteproject.org/constitution/Czech_Republic_2013?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.volby.cz",
+   "note": "Counted from election day (4 October 2025). An early dissolution brings a vote within 60 days."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "Two rounds; a third of the seats are renewed every two years.",
+   "last": {
+    "date": "2026-10-16",
+    "name": "2026 Czech Senate election (second round)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-10-01",
+    "status": "due by",
+    "name": "2028 Czech Senate election",
+    "rule": "Constitution arts. 16(2) and 17(1): a third of the Senate every two years, in the 30 days ending on the day the six-year term expires.",
+    "source": "https://www.constituteproject.org/constitution/Czech_Republic_2013?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.volby.cz",
+   "note": "Counted from the 2022 run-off (1 October 2022). The 2026 vote in Žďár nad Sázavou was annulled and is repeated from 8–9 January 2027."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds.",
+   "last": {
+    "date": "2023-01-27",
+    "name": "2023 Czech presidential election (second round)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-02-08",
+    "status": "due by",
+    "name": "Next Czech presidential election",
+    "rule": "Constitution art. 56: held in the last 60 days of the term, but not less than 30 days before it expires (term began 9 March 2023).",
+    "source": "https://www.constituteproject.org/constitution/Czech_Republic_2013?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.volby.cz",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Czech_Republic_2013?lang=en",
+  "https://echo24.cz/a/HeuXh/zpravy-domov-senatni-volby-zdar-nad-sazavou-opakovani",
+  "https://en.wikipedia.org/wiki/2028_Czech_presidential_election",
+  "https://en.wikipedia.org/wiki/2022_Czech_Senate_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Term expiry dates are worked out from the 2025, 2022 and 2023 voting/oath dates; the Czech electoral law text did not settle how the day is counted. The Senate date 1 Oct 2028 is the legal last day for the first round. Wikipedia says the presidential vote is due by January 2028.",
+  "The repeat of the Senate vote in district 51 (8-9 January 2027, date set by the President; Echo24) is a by-election type vote and is not listed separately."
+ ]
+}

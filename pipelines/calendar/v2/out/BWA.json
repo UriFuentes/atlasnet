@@ -1,0 +1,68 @@
+{
+ "country": "Botswana",
+ "iso3": "BWA",
+ "system": "Unitary parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-10-30",
+    "name": "2024 Botswana general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-01-06",
+    "status": "due by",
+    "name": "Next Botswana general election",
+    "rule": "Constitution s.91(3): Parliament is dissolved five years after the first sitting of the National Assembly; s.90(3): a general election follows within 60 days of dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Botswana_2021?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Parliament can be dissolved early."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "The President is chosen through the general election by parliamentary candidates' declared support, or else by the National Assembly.",
+   "last": {
+    "date": "2024-10-30",
+    "name": "2024 Botswana general election (presidential choice)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-01-06",
+    "status": "due by",
+    "name": "Next Botswana presidential election",
+    "rule": "Constitution s.32: an election to the office of President is held whenever Parliament is dissolved. Constitution s.91(3): Parliament is dissolved five years after the first sitting of the National Assembly; s.90(3): a general election follows within 60 days of dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Botswana_2021?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Botswana_2021?lang=en",
+  "https://en.wikipedia.org/wiki/13th_Parliament_of_Botswana",
+  "https://en.wikipedia.org/wiki/Next_Botswana_general_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "latest = first sitting 7 Nov 2024 (Wikipedia, 13th Parliament) + 5 years + 60 days = Sunday 6 Jan 2030. Wikipedia's next-election article says the Interpretation Act moves this to Monday 7 Jan 2030; the Act was not read.",
+  "Wikipedia notes elections are by convention held in October (so likely October 2029)."
+ ]
+}

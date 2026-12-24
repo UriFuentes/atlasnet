@@ -1,0 +1,39 @@
+{
+ "country": "Åland",
+ "iso3": "ALA",
+ "system": "Self-governing region of Finland with its own parliament",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Lagting",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Proportional representation; 30 members.",
+   "last": {
+    "date": "2023-10-15",
+    "name": "2023 Ålandic legislative election",
+    "certified": "2023-10-18"
+   },
+   "next": {
+    "date": "2027-10-17",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Ålandic legislative election",
+    "rule": "Election Act for Åland (2019:45): ordinary elections are held on the third Sunday of October every fourth year.",
+    "source": "https://www.val.ax/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.val.ax/",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.val.ax/",
+  "https://www.regeringen.ax/alandsk-lagstiftning/alex/201945"
+ ],
+ "review": [],
+ "checked": "2026-12-23"
+}
