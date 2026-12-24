@@ -1,0 +1,67 @@
+{
+ "country": "Trinidad and Tobago",
+ "iso3": "TTO",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-04-28",
+    "name": "2025 Trinidad and Tobago general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-08-23",
+    "status": "due by",
+    "name": "Next Trinidad and Tobago general election",
+    "rule": "Constitution ss. 68 and 69: Parliament ends five years after its first sitting (23 May 2025) unless dissolved earlier, and the election follows within three months.",
+    "source": "https://www.constituteproject.org/constitution/Trinidad_and_Tobago_2007?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Prime Minister can have Parliament dissolved early."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by an electoral college of all members of the Senate and House.",
+   "last": {
+    "date": "2023-01-20",
+    "name": "2023 Trinidad and Tobago presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-02-19",
+    "status": "due by",
+    "name": "2028 Trinidad and Tobago presidential election",
+    "rule": "Constitution ss. 26 and 33: elected 30 to 60 days before the five-year term expires (the current term began on 20 March 2023).",
+    "source": "https://www.constituteproject.org/constitution/Trinidad_and_Tobago_2007?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Trinidad_and_Tobago_2007?lang=en",
+  "https://www.ttparliament.org/sittings/1st-sitting-of-the-house-of-representatives-1st-session-13th-republican-parliament/",
+  "https://en.wikipedia.org/wiki/Christine_Kangaloo"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The Tobago House of Assembly (January 2026) is a regional assembly and is not listed. The Senate is appointed."
+ ]
+}

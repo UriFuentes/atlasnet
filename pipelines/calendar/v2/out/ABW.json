@@ -1,0 +1,46 @@
+{
+ "country": "Aruba",
+ "iso3": "ABW",
+ "system": "Parliamentary democracy, constituent country of the Kingdom of the Netherlands",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament of Aruba",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "21 seats, proportional representation.",
+   "last": {
+    "date": "2024-12-06",
+    "name": "2024 Aruban general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-01-07",
+    "status": "due by",
+    "name": "Next Aruban general election",
+    "rule": "Constitution of Aruba art. III.3: Parliament sits for four years. Electoral Ordinance arts. 15 and 34: nominations 80 to 90 days before the term ends, the vote at least 48 days later.",
+    "source": "https://archive.org/download/DWJZ-01.01GT87.001/0101GT87.001.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Deadline counted from the swearing-in of the new Parliament on 8 January 2025. Parliament can be dissolved earlier."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://archive.org/download/DWJZ-01.01GT87.001/0101GT87.001.pdf",
+  "https://archive.org/download/DWJZ-02.05AB87.110/0205AB87.110_djvu.txt",
+  "https://www.gobierno.aw/en/swearing-in-of-newly-appointed-members-of-parliament",
+  "https://riotimesonline.com/aruba-proposes-justice-minister-as-premier"
+ ],
+ "review": [
+  "latest = day before four years from the 8 Jan 2025 swearing-in (gobierno.aw, https://www.gobierno.aw/en/swearing-in-of-newly-appointed-members-of-parliament; that page also calls the day a Thursday and does not say all 21 members were sworn in).",
+  "The constitution and ordinance texts are Aruba's Central Law Register copies on archive.org (consolidations of 2013 and 2017); later amendments not checked.",
+  "News: PM Eman resigns as of 1 Jan 2027, Justice Minister Dowers proposed as successor, opposition MEP wants new elections; no dissolution called.",
+  "Certification date of the 2024 result not looked up."
+ ],
+ "checked": "2026-12-22"
+}

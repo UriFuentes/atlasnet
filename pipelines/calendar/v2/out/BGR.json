@@ -1,0 +1,69 @@
+{
+ "country": "Bulgaria",
+ "iso3": "BGR",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Party-list proportional representation.",
+   "last": {
+    "date": "2026-04-19",
+    "name": "2026 Bulgarian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-06-30",
+    "status": "due by",
+    "name": "Next Bulgarian parliamentary election",
+    "rule": "Constitution art. 64: four-year mandate; the new election is held within two months after the previous mandate expires.",
+    "source": "https://en.wikipedia.org/wiki/Next_Bulgarian_parliamentary_election",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Early elections are possible and have been frequent."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds, a week apart.",
+   "last": {
+    "date": "2026-11-01",
+    "name": "2026 Bulgarian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-11-22",
+    "status": "due by",
+    "name": "Next Bulgarian presidential election",
+    "rule": "Constitution art. 93: five-year term; the election is held three to two months before the incumbent's term expires.",
+    "source": "https://www.constituteproject.org/constitution/Bulgaria_2015?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Bulgaria_2015?lang=en",
+  "https://en.wikipedia.org/wiki/Next_Bulgarian_parliamentary_election",
+  "https://en.wikipedia.org/wiki/President_of_Bulgaria",
+  "https://en.wikipedia.org/wiki/2026_Bulgarian_presidential_election"
+ ],
+ "review": [
+  "Legislative deadline is Wikipedia's: mandate counted from the first sitting (30 April 2026) plus two months. Counted from election day it would be 19 June 2030.",
+  "Presidential deadline assumes the new term starts 22 January 2027 (past terms began 22 January) and ends 22 January 2032."
+ ],
+ "checked": "2026-12-23"
+}

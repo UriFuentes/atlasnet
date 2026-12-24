@@ -1,0 +1,44 @@
+{
+ "country": "Turks and Caicos Islands",
+ "iso3": "TCA",
+ "system": "British Overseas Territory with a parliamentary government",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament of the Turks and Caicos Islands",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Single-member and territory-wide seats.",
+   "last": {
+    "date": "2025-02-07",
+    "name": "2025 Turks and Caicos Islands general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-05-21",
+    "status": "due by",
+    "name": "Next Turks and Caicos Islands general election",
+    "rule": "Constitution s.57(3), amended in 2024 (SI 2024/1128, art. 14): Parliament is dissolved five years after its first meeting; s.59(1): a general election follows within three months.",
+    "source": "https://www.legislation.gov.uk/uksi/2024/1128/made/data.htm",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Parliament can be dissolved early."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.legislation.gov.uk/uksi/2024/1128/made/data.htm",
+  "https://www.legislation.gov.uk/uksi/2011/1681/schedule/2/made",
+  "https://tcweeklynews.com/tci-ushers-in-a-new-era-of-parliament-with-fanfare-and-celebration-p14839-155.htm",
+  "https://en.wikipedia.org/wiki/Parliament_of_the_Turks_and_Caicos_Islands"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "latest = first sitting 21 Feb 2025 (TC Weekly News) + 5 years + 3 months.",
+  "The five-year term applies from the first dissolution after the proclamation bringing the Order into force. The proclamation itself was not read; Wikipedia and TC Weekly News confirm the Parliament elected in 2025 has five years."
+ ]
+}

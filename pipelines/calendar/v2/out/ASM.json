@@ -1,0 +1,97 @@
+{
+ "country": "American Samoa",
+ "iso3": "ASM",
+ "system": "Unincorporated US territory with an elected governor and a two-chamber legislature (Fono)",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Fono House of Representatives",
+   "direct": true,
+   "term_years": 2,
+   "system_note": "Non-partisan; a delegate from Swains Island also sits.",
+   "last": {
+    "date": "2026-11-03",
+    "name": "2026 American Samoa general election (House)",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 American Samoa general election",
+    "rule": "Revised Constitution art. II §5: elections every even year from the first Tuesday following the first Monday in November.",
+    "source": "https://www.americansamoa.gov/_files/ugd/4bfff9_637c7079564f4812ae2c848e48753e7d.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.aselectionoffice.gov/2026-election-results",
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Fono Senate",
+   "direct": false,
+   "term_years": 4,
+   "system_note": "Senators are chosen by county councils according to Samoan custom.",
+   "last": {
+    "date": null,
+    "name": "Selection of senators by county councils, 2024",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-12-05",
+    "status": "due by",
+    "name": "Next Senate selection",
+    "rule": "Revised Constitution art. II §§4-6: four-year terms; elections in even years begin on the first Tuesday after the first Monday in November and end within four weeks.",
+    "source": "https://www.americansamoa.gov/_files/ugd/4bfff9_637c7079564f4812ae2c848e48753e7d.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "governor",
+   "body": "Governor",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Elected jointly with the lieutenant governor; runoff if no majority.",
+   "last": {
+    "date": "2024-11-19",
+    "name": "2024 American Samoan gubernatorial election (runoff)",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 American Samoa gubernatorial election",
+    "rule": "Four-year term; general election on the first Tuesday following the first Monday in November.",
+    "source": "https://en.wikipedia.org/wiki/2028_United_States_gubernatorial_elections",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.aselectionoffice.gov/",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.americansamoa.gov/_files/ugd/4bfff9_637c7079564f4812ae2c848e48753e7d.pdf",
+  "https://www.aselectionoffice.gov/",
+  "https://en.wikipedia.org/wiki/2028_United_States_gubernatorial_elections",
+  "https://en.wikipedia.org/wiki/2026_American_Samoa_elections",
+  "https://en.wikipedia.org/wiki/2024_American_Samoan_general_election",
+  "https://www.talanei.com/2024/11/13/no-challenges-election-office-certifies-results-of-general-election/"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Delegate to the US House (next November 2028) left out as not a territorial legislature; owner to decide whether territories' US delegates belong in the calendar.",
+  "Certification of the 3 November 2026 results not found. The law setting the governor's election day was not opened (paclii 403).",
+  "Senate: treated as an indirect vote in the 2024-2028 cycle (all senators assumed to share the four-year cycle)."
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "country": "Western Sahara",
+ "iso3": "ESH",
+ "system": "Disputed territory (Non-Self-Governing Territory)",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Sahrawi National Council",
+   "direct": false,
+   "term_years": null,
+   "system_note": "Parliament of the Sahrawi Republic, chosen by delegates from the refugee camps, the army and Polisario organisations.",
+   "last": {
+    "date": "2023-04-09",
+    "name": "2023 Sahrawi legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Next Sahrawi National Council election",
+    "rule": null,
+    "source": null,
+    "sourceType": null,
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The self-determination referendum agreed in 1991 was never held. The part Morocco controls votes in Moroccan elections."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Politics_of_Western_Sahara",
+  "https://en.wikipedia.org/wiki/Sahrawi_National_Council",
+  "https://en.wikipedia.org/wiki/2023_Sahrawi_legislative_election",
+  "https://es.wikipedia.org/wiki/Consejo_Nacional_Saharaui"
+ ],
+ "review": [
+  "DECIDED 2026-12-23 (owner): the Sahrawi National Council is listed as an indirect legislative vote.",
+  "Status unknown: Spanish Wikipedia says the Council is elected for the period between two Polisario congresses, so there is no date. Stated terms conflict (two years: https://en.wikipedia.org/wiki/Sahrawi_National_Council ; three: https://en.wikipedia.org/wiki/2020_Sahrawi_legislative_election and the 1991 text at https://www.solidaritat.ub.edu/observatori/esp/sahara/documentos/rasd.htm , also https://aceproject.org/ero-en/regions/africa/EH/sahara-occidental-constitucion-politica-de-la/at_download/file ); counted from April 2023 they have already run out.",
+  "Current constitution not read: policinglaw.info (expired certificate), ictpolicyafrica.org (403), usc.gal (no connection)."
+ ],
+ "checked": "2026-12-23"
+}

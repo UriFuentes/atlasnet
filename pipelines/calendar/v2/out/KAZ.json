@@ -1,0 +1,72 @@
+{
+ "country": "Kazakhstan",
+ "iso3": "KAZ",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Kurultai",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Unicameral parliament elected by party lists.",
+   "last": {
+    "date": "2026-08-23",
+    "name": "2026 Kazakh legislative election",
+    "certified": "2026-08-25"
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-06-28",
+    "status": "due by",
+    "name": "Next Kurultai election",
+    "rule": "Constitution: deputies serve five years; a regular election is held no later than two months before the current Kurultai's term expires.",
+    "source": "https://www.constituteproject.org/constitution/Kazakhstan_2026?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.election.gov.kz/eng/",
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 7,
+   "system_note": "Single seven-year term.",
+   "last": {
+    "date": "2022-11-20",
+    "name": "2022 Kazakh presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-09-26",
+    "status": "due by",
+    "name": "Next Kazakh presidential election",
+    "rule": "Constitution: a regular presidential election is held no later than two months before the President's term expires.",
+    "source": "https://www.constituteproject.org/constitution/Kazakhstan_2026?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.election.gov.kz/eng/",
+   "note": "The President said in March 2026 that the election will be held in 2029."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Kazakhstan_2026?lang=en",
+  "https://astanatimes.com/2026/08/kazakhstans-first-kurultai-session-begins-in-astana/",
+  "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election",
+  "https://en.wikipedia.org/wiki/2022_Kazakh_presidential_election",
+  "https://www.interfax.kz/en/news/78847",
+  "https://www.election.gov.kz/eng/"
+ ],
+ "review": [
+  "Deadlines computed: Kurultai first sat 28 August 2026 (+5 years, -2 months); Tokayev was inaugurated 26 November 2022 (+7 years, -2 months).",
+  "The new constitutional law on elections was not read (adilet.zan.kz gave no answer); it may fix a specific day. The older law's first-Sunday-of-December rule would fall after the constitutional deadline.",
+  "Kurultai certification date (final results, 25 August) is from Wikipedia."
+ ],
+ "checked": "2026-12-23"
+}

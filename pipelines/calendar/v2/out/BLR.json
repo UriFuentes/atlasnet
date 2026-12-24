@@ -1,0 +1,97 @@
+{
+ "country": "Belarus",
+ "iso3": "BLR",
+ "system": "Presidential republic with a bicameral parliament",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-02-25",
+    "name": "2024 Belarusian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-02-25",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next House of Representatives election",
+    "rule": "Electoral Code art. 56 and Constitution arts. 67 and 93: deputies are elected on the single voting day, the last Sunday of February of the fifth year of Parliament's term.",
+    "source": "https://etalonline.by/document/?regnum=hk0000370",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://rec.gov.by/ru",
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Council of the Republic",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "56 members are elected by local councillors of each region and Minsk; 8 are appointed by the President.",
+   "last": {
+    "date": "2024-04-04",
+    "name": "2024 Belarusian Council of the Republic election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-04-06",
+    "status": "due by",
+    "name": "Next Council of the Republic election",
+    "rule": "Electoral Code art. 97: the elections are held, as a rule on one day, no later than 40 days after the single voting day.",
+    "source": "https://etalonline.by/document/?regnum=hk0000370",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://rec.gov.by/ru",
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-01-26",
+    "name": "2025 Belarusian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-01-20",
+    "status": "due by",
+    "name": "Next Belarusian presidential election",
+    "rule": "Electoral Code art. 56 and Constitution art. 81: the vote is on a Sunday no later than two months before the previous President's term expires.",
+    "source": "https://etalonline.by/document/?regnum=hk0000370",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://rec.gov.by/ru",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://etalonline.by/document/?regnum=hk0000370",
+  "https://docs-venice.coe.int/api/Document?pdffile=CDL-REF(2022)034-e",
+  "https://sovrep.gov.by/ru/news-ru/view/sostojalos-pervoe-zasedanie-pervoj-sessii-soveta-respubliki-natsionalnogo-sobranija-respubliki-belarus-25710-2024/",
+  "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future",
+  "https://en.wikipedia.org/wiki/2024_Belarusian_Council_of_the_Republic_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "pravo.by returned 403 and was not retried; the Electoral Code was read on etalonline.by (version of 16 Feb 2023) and the Constitution on the Venice Commission copy (2022 amendments). The constitution text on disk is the pre-2022 one. rec.gov.by/uploads/files/kodeks.pdf is an outdated code (different timing rules) and was not used.",
+  "Presidential latest: term counted from the oath of 25 March 2025 (Euronews), so it expires 25 March 2030; 20 January 2030 is the last Sunday two months before that.",
+  "Council of the Republic: 40 days after 25 February 2029 is 6 April 2029 ('as a rule' in art. 97).",
+  "The All-Belarusian People's Assembly is left out. A web search showed Lukashenko mentioning a possible future referendum and election sequence, with no date (not opened)."
+ ]
+}

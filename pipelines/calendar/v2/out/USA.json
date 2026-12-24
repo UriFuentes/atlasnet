@@ -1,0 +1,95 @@
+{
+ "country": "United States",
+ "iso3": "USA",
+ "system": "Federal presidential constitutional republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 2,
+   "system_note": null,
+   "last": {
+    "date": "2026-11-03",
+    "name": "2026 United States House of Representatives elections",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 United States House of Representatives elections",
+    "rule": "2 U.S.C. § 7: the Tuesday after the first Monday in November of every even-numbered year.",
+    "source": "https://www.law.cornell.edu/uscode/text/2/7",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Results of the 3 November 2026 election are certified state by state."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 6,
+   "system_note": null,
+   "last": {
+    "date": "2026-11-03",
+    "name": "2026 United States Senate elections",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 United States Senate elections",
+    "rule": "2 U.S.C. § 1: Senators are elected at the regular November election before the term expires; about one third of seats are up every two years.",
+    "source": "https://www.law.cornell.edu/uscode/text/2/1",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Results of the 3 November 2026 election are certified state by state."
+  },
+  {
+   "type": "presidential",
+   "body": "President (Electoral College)",
+   "direct": false,
+   "term_years": 4,
+   "system_note": "Voters in each state choose electors, who elect the President.",
+   "last": {
+    "date": "2024-11-05",
+    "name": "2024 United States presidential election",
+    "certified": "2025-01-06"
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 United States presidential election",
+    "rule": "3 U.S.C. § 21: election day is the Tuesday after the first Monday in November, every fourth year.",
+    "source": "https://www.law.cornell.edu/uscode/text/3/21",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 62,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.law.cornell.edu/uscode/text/2/7",
+  "https://www.law.cornell.edu/uscode/text/2/1",
+  "https://www.law.cornell.edu/uscode/text/3/21",
+  "https://en.wikipedia.org/wiki/2024_United_States_presidential_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "State governors are not listed (the rules cover territories' governors only). uscode.house.gov section links returned 404; Cornell LII used.",
+  "2024 presidential certification date (6 January 2025, count in Congress) is from Wikipedia's article on the 2024 election.",
+  "2026: state certifications were not checked one by one."
+ ]
+}

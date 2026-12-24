@@ -1,0 +1,45 @@
+{
+ "country": "New Zealand",
+ "iso3": "NZL",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 3,
+   "system_note": null,
+   "last": {
+    "date": "2026-11-07",
+    "name": "2026 New Zealand general election",
+    "certified": "2026-11-27"
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-01-19",
+    "status": "due by",
+    "name": "Next New Zealand general election",
+    "rule": "Constitution Act 1986 s.17: Parliament lasts three years from the day fixed for the return of the writs; electoral law timetables then allow a vote up to 19 January 2030.",
+    "source": "https://en.wikipedia.org/wiki/Next_New_Zealand_general_election",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Prime Minister can call the election earlier; 19 January 2030 is the last legally possible day, not an expected date."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Next_New_Zealand_general_election",
+  "https://www.constituteproject.org/constitution/New_Zealand_2014?lang=en",
+  "https://www.1news.co.nz/2026/12/07/clock-starts-on-new-term-with-parliament-required-to-sit-by-january-18/",
+  "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"
+ ],
+ "review": [
+  "The Electoral Act was not read (legislation.govt.nz gave no text / 403); the 19 January 2030 limit is Wikipedia's working. Wikipedia calls 15 December 2029 the last practical date.",
+  "Writ originally due 3 December 2026, returned 7 December after recounts; which of the two starts the three years affects expiry by a few days.",
+  "No referendum with a set date was found (a four-year term referendum has been discussed)."
+ ],
+ "checked": "2026-12-23"
+}

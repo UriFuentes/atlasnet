@@ -1,0 +1,70 @@
+{
+ "country": "U.S. Virgin Islands",
+ "iso3": "VIR",
+ "system": "US territory with an elected governor and legislature",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Legislature of the Virgin Islands",
+   "direct": true,
+   "term_years": 2,
+   "system_note": null,
+   "last": {
+    "date": "2026-11-03",
+    "name": "2026 United States Virgin Islands legislative election",
+    "certified": "2026-11-13"
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 U.S. Virgin Islands general election",
+    "rule": "General elections are held every two years on the first Tuesday after the first Monday in November.",
+    "source": "https://vivote.gov/elections/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 10,
+   "results_url": "https://vivote.gov/2026-general-election-certification/",
+   "note": null
+  },
+  {
+   "type": "governor",
+   "body": "Governor",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "A runoff is held if no ticket wins a majority.",
+   "last": {
+    "date": "2026-11-03",
+    "name": "2026 United States Virgin Islands gubernatorial election",
+    "certified": "2026-11-13"
+   },
+   "next": {
+    "date": "2030-11-05",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 U.S. Virgin Islands gubernatorial election",
+    "rule": "48 U.S.C. 1591: the governor is elected every four years at the general election, held on the first Tuesday after the first Monday in November.",
+    "source": "https://www.law.cornell.edu/uscode/text/48/1591",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 10,
+   "results_url": "https://vivote.gov/2026-general-election-certification/",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://vivote.gov/elections/",
+  "https://www.law.cornell.edu/uscode/text/48/1591",
+  "https://vivote.gov/2026-general-election-certification/",
+  "https://vivote.gov/wp-content/uploads/2026/11/2026-General-Election-Certification-11.03.2026.pdf"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "No 2026 runoff: the certification shows Plaskett/Potter far ahead with a majority.",
+  "Delegate to the US House left out, as instructed.",
+  "18 V.I.C. 231 could not be read (Justia 403)."
+ ]
+}

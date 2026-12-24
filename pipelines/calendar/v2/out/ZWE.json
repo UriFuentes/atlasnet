@@ -1,0 +1,109 @@
+{
+ "country": "Zimbabwe",
+ "iso3": "ZWE",
+ "system": "Republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 7,
+   "system_note": null,
+   "last": {
+    "date": "2023-08-23",
+    "name": "2023 Zimbabwean general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-08-05",
+    "status": "due by",
+    "name": "Next Zimbabwean general election",
+    "rule": "Constitution as amended 2026 (ss. 143 and 158): seven-year Parliament; polls no later than 30 days before it expires (4 September 2030).",
+    "source": "https://en.wikipedia.org/wiki/2030_Zimbabwean_parliamentary_election",
+    "sourceType": "wikipedia",
+    "postponed": [
+     {
+      "from": "2028",
+      "source": "https://allafrica.com/stories/202607080091.html"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "A July 2026 constitutional amendment moved the vote from 2028 to 2030; it has been challenged in court."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 7,
+   "system_note": "Mostly filled from party lists through the National Assembly vote; some members are chiefs or appointed.",
+   "last": {
+    "date": "2023-08-23",
+    "name": "2023 Zimbabwean general election (Senate)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-08-05",
+    "status": "due by",
+    "name": "Next Zimbabwean general election",
+    "rule": "Constitution as amended 2026 (ss. 143 and 158): seven-year Parliament; polls no later than 30 days before it expires (4 September 2030).",
+    "source": "https://en.wikipedia.org/wiki/2030_Zimbabwean_parliamentary_election",
+    "sourceType": "wikipedia",
+    "postponed": [
+     {
+      "from": "2028",
+      "source": "https://allafrica.com/stories/202607080091.html"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "A July 2026 constitutional amendment moved the vote from 2028 to 2030; it has been challenged in court."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 7,
+   "system_note": "Elected by both houses of Parliament in a joint sitting.",
+   "last": {
+    "date": "2023-08-23",
+    "name": "2023 Zimbabwean presidential election (direct)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-09-04",
+    "status": "due by",
+    "name": "Next election of the President by Parliament",
+    "rule": "Constitution as amended 2026, s. 92: Parliament elects the President in a joint sitting after each general election; the term matches Parliament's.",
+    "source": "https://www.veritaszim.net/sites/veritas_d/files/Constitution%20of%20Zimbabwe%20Amendment%20Act%20No.%206%20of%202026.pdf",
+    "sourceType": "other",
+    "postponed": [
+     {
+      "from": "2028",
+      "source": "https://allafrica.com/stories/202607080091.html"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "From 2026 Parliament, not voters, elects the President. The date shown is the end of the current term."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.veritaszim.net/sites/veritas_d/files/Constitution%20of%20Zimbabwe%20Amendment%20Act%20No.%206%20of%202026.pdf",
+  "https://en.wikipedia.org/wiki/2030_Zimbabwean_parliamentary_election",
+  "https://en.wikipedia.org/wiki/2030_Zimbabwean_presidential_election",
+  "https://allafrica.com/stories/202607080091.html"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Amendment Act No. 6 of 2026 checked in part (PDF text of ss. 92, 143, 158); the 30-days-before wording is from the 2021 constitution and Wikipedia.",
+  "Court challenges were pending; ZANU-PF voices have called for a further extension to 2037 (July 2026, search result)."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "country": "Djibouti",
+ "iso3": "DJI",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2023-02-24",
+    "name": "2023 Djiboutian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-03-25",
+    "status": "due by",
+    "name": "Next Djiboutian parliamentary election",
+    "rule": "Organic law no. 1/AN/92 on elections, art. 29: deputies serve five years; the election is held within the 30 days before or after their mandate ends.",
+    "source": "https://aceproject.org/ero-en/regions/africa/DJ/djibouti-loi-organique-nb0-1-an-92-relative-aux",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from election day, 24 February 2023."
+  },
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds if no candidate wins an absolute majority.",
+   "last": {
+    "date": "2026-04-10",
+    "name": "2026 Djiboutian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-04-09",
+    "status": "due by",
+    "name": "Next Djiboutian presidential election",
+    "rule": "Constitution art. 24-25: five-year term; the election is held 30 to 40 days before it ends. The current term began with the swearing-in of 9 May 2026.",
+    "source": "https://www.constituteproject.org/constitution/Djibouti_2010?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Djibouti_2010?lang=en",
+  "https://aceproject.org/ero-en/regions/africa/DJ/djibouti-loi-organique-nb0-1-an-92-relative-aux",
+  "https://www.the-star.co.ke/news/africa/2026-05-09-djibouti-president-sworn-in-as-region-pushes-for-economic-integration",
+  "https://en.wikipedia.org/wiki/2028_Djiboutian_parliamentary_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "The organic law is the 1992 text as hosted by ACE; later amendments (1993, 2002, 2020) were not checked, and it still gives a six-year presidential term.",
+  "The constitution text is from 2010; the 2025 amendment (age limit) was not read in its official form.",
+  "Wikipedia says by February 2028 / March 2028; the date the current Assembly's mandate formally started was not found.",
+  "IPU Parline answered 403; journalofficiel.dj did not give the law."
+ ]
+}

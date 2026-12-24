@@ -1,0 +1,70 @@
+{
+ "country": "Senegal",
+ "iso3": "SEN",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "A second round follows if no candidate wins a majority.",
+   "last": {
+    "date": "2024-03-24",
+    "name": "2024 Senegalese presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-03-02",
+    "status": "due by",
+    "name": "Next Senegalese presidential election",
+    "rule": "Constitution arts. 27 and 31: five-year term; the first round is held 30 to 45 full days before it expires.",
+    "source": "https://www.constituteproject.org/constitution/Senegal_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The term began on 2 April 2024, so the first round must be held by 2 March 2029."
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-11-17",
+    "name": "2024 Senegalese parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-12-01",
+    "status": "due by",
+    "name": "Next Senegalese legislative election",
+    "rule": "Constitution art. 60: deputies serve five years, cut short only by dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Senegal_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Since 2 December 2026 the President has been able to dissolve the Assembly, which would bring an election 60 to 90 days later."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Senegal_2016?lang=en",
+  "https://oeildafrique.com/2026/12/02/dissolution-assemblee-nationale-senegal/",
+  "https://www.thestar.com.my/news/world/2026/11/30/senegal039s-president-says-he-is-open-to-dissolving-parliament-amid-budget-standoff",
+  "https://en.wikipedia.org/wiki/2024_Senegalese_presidential_election"
+ ],
+ "review": [
+  "Snap election possible: there is an open budget standoff and the President said on 29 November he was open to dissolving; searches found no decree. Worth rechecking often.",
+  "Legislative latest = day before five years from the 2 December 2024 installation (Oeil d'Afrique). The electoral code's polling window was not read (CENA PDF is a scan).",
+  "A referendum on a constitutional revision was announced on 29 June 2026 (Senego), with no date; a search summary suggests the text was later struck down (not confirmed). Not listed."
+ ],
+ "checked": "2026-12-23"
+}

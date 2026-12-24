@@ -1,0 +1,68 @@
+{
+ "country": "Georgia",
+ "iso3": "GEO",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament of Georgia",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Proportional representation in one national constituency.",
+   "last": {
+    "date": "2024-10-26",
+    "name": "2024 Georgian parliamentary election",
+    "certified": "2024-11-16"
+   },
+   "next": {
+    "date": "2028-10-28",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Georgian parliamentary election",
+    "rule": "Constitution art. 37: last Saturday of October of the calendar year in which the four-year term expires.",
+    "source": "https://www.constituteproject.org/constitution/Georgia_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://cesko.ge/",
+   "note": "The opposition disputed the 2024 result and demands early elections; the government says the vote will be in 2028."
+  },
+  {
+   "type": "presidential",
+   "body": "President of Georgia",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by a 300-member Electoral College of MPs and regional and local representatives.",
+   "last": {
+    "date": "2024-12-14",
+    "name": "2024 Georgian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-10-31",
+    "status": "due by",
+    "name": "Next Georgian presidential election",
+    "rule": "Constitution art. 50: held in October of the calendar year in which the five-year term expires.",
+    "source": "https://www.constituteproject.org/constitution/Georgia_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://cesko.ge/",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Georgia_2018?lang=en",
+  "https://civil.ge/archives/734549",
+  "https://www.aljazeera.com/news/2024/11/16/georgia-election-body-confirms-ruling-partys-disputed-win-amid-protests"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "matsne.gov.ge refused access; constitution read from constituteproject (2018 text; later amendments not checked).",
+  "cesko.ge refused access too; certification date 16 Nov 2024 from Al Jazeera."
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "country": "Hungary",
+ "iso3": "HUN",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2026-04-12",
+    "name": "2026 Hungarian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-05-31",
+    "status": "due by",
+    "name": "2030 Hungarian parliamentary election",
+    "rule": "Fundamental Law art. 2(3): general elections are held in April or May of the fourth year after the previous ones, unless the Assembly is dissolved.",
+    "source": "https://www.constituteproject.org/constitution/Hungary_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The government began drafting a new constitution in December 2026, which could change these rules."
+  },
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the National Assembly by secret ballot.",
+   "last": {
+    "date": "2026-08-11",
+    "name": "2026 Hungarian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-07-20",
+    "status": "due by",
+    "name": "2031 Hungarian presidential election",
+    "rule": "Fundamental Law art. 11: the President is elected 30 to 60 days before the five-year mandate expires.",
+    "source": "https://www.constituteproject.org/constitution/Hungary_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "A new constitution being drafted could change how or when the President is chosen."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Hungary_2016?lang=en",
+  "https://en.wikipedia.org/wiki/2026_Hungarian_presidential_election",
+  "https://en.wikipedia.org/wiki/2030_Hungarian_parliamentary_election",
+  "https://constitutionnet.org/news/hungarys-prime-minister-announces-process-draft-new-constitution"
+ ],
+ "review": [
+  "President Baka took office on 19 Aug 2026 (Wikipedia); 19 Aug 2031 minus 30 days = 20 Jul 2031.",
+  "31 May 2030 is the end of the constitutional window; the vote itself will be on an earlier Sunday. The election procedure act was not checked.",
+  "New-constitution process: constitutionnet (7 Dec 2026) says the draft goes to a referendum after comments until 15 January; no date set."
+ ],
+ "checked": "2026-12-23"
+}

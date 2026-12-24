@@ -1,0 +1,69 @@
+{
+ "country": "Vanuatu",
+ "iso3": "VUT",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2025-01-16",
+    "name": "2025 Vanuatuan general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-03-17",
+    "status": "due by",
+    "name": "Next Vanuatuan general election",
+    "rule": "Constitution art. 28: Parliament continues four years from the date of its election; a general election is held 30 to 60 days after dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Vanuatu_2023?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Parliament can be dissolved early."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by an electoral college of Parliament and the Presidents of the provincial councils.",
+   "last": {
+    "date": "2022-07-23",
+    "name": "2022 Vanuatuan presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-08-13",
+    "status": "due by",
+    "name": "2027 Vanuatuan presidential election",
+    "rule": "Constitution art. 36 and Schedule 1: five-year term; the election is held within three weeks of the end of the previous term.",
+    "source": "https://www.constituteproject.org/constitution/Vanuatu_2023?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Vanuatu_2023?lang=en",
+  "https://en.wikipedia.org/wiki/President_of_Vanuatu",
+  "https://en.wikipedia.org/wiki/Elections_in_Vanuatu"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Legislative deadline reads the end of the four years as a dissolution (four years from 16 January 2025 plus 60 days).",
+  "The presidential vote falls before the end of 2028. Term counted from 23 July 2022.",
+  "No-confidence motion lodged in November 2026 (would change the Prime Minister, not an election date); no dissolution found (one web search)."
+ ]
+}

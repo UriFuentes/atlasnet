@@ -1,0 +1,68 @@
+{
+ "country": "Latvia",
+ "iso3": "LVA",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Saeima",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2026-10-03",
+    "name": "2026 Latvian parliamentary election",
+    "certified": "2026-10-16"
+   },
+   "next": {
+    "date": "2030-10-05",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Latvian parliamentary election",
+    "rule": "Constitution arts. 10 and 11: the Saeima is elected for four years, on the first Saturday in October.",
+    "source": "https://likumi.lv/ta/en/en/id/57980-the-constitution-of-the-republic-of-latvia",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 13,
+   "results_url": "https://m.likumi.lv/ta/id/371708",
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 4,
+   "system_note": "Elected by the Saeima with at least 51 of 100 votes.",
+   "last": {
+    "date": "2023-05-31",
+    "name": "2023 Latvian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-06-08",
+    "status": "due by",
+    "name": "2027 Latvian presidential election",
+    "rule": "Law on the Election of the President, art. 6: the Saeima sits to elect no earlier than 40 and no later than 30 days before the term ends (four years from 8 July 2023).",
+    "source": "https://likumi.lv/ta/id/157307-valsts-prezidenta-ievelesanas-likums",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://likumi.lv/ta/en/en/id/57980-the-constitution-of-the-republic-of-latvia",
+  "https://likumi.lv/ta/id/157307-valsts-prezidenta-ievelesanas-likums",
+  "https://m.likumi.lv/ta/id/371708",
+  "https://en.wikipedia.org/wiki/Edgars_Rink%C4%93vi%C4%8Ds"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The 8 July 2023 start of the presidential term rests on Wikipedia."
+ ]
+}

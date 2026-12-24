@@ -1,0 +1,93 @@
+{
+ "country": "Dominican Republic",
+ "iso3": "DOM",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Second round on 25 June 2028 if no candidate passes 50%.",
+   "last": {
+    "date": "2024-05-19",
+    "name": "2024 Dominican Republic presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-05-21",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Dominican Republic presidential election",
+    "rule": "Constitution, art. 209: third Sunday of May every four years; date confirmed in the Central Electoral Board calendar.",
+    "source": "https://jce.gob.do/Conformacion-Juntas-Electorales/jce-presenta-calendario-electoral-para-las-elecciones-de-2028-y-el-libro-de-resultados-electorales-2024",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://jce.gob.do/",
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2024-05-19",
+    "name": "2024 Dominican Republic general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-05-21",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Dominican Republic general election",
+    "rule": "Constitution, art. 209: third Sunday of May every four years; date confirmed in the Central Electoral Board calendar.",
+    "source": "https://jce.gob.do/Conformacion-Juntas-Electorales/jce-presenta-calendario-electoral-para-las-elecciones-de-2028-y-el-libro-de-resultados-electorales-2024",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://jce.gob.do/",
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2024-05-19",
+    "name": "2024 Dominican Republic Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-05-21",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Dominican Republic Senate election",
+    "rule": "Constitution, art. 209: third Sunday of May every four years; date confirmed in the Central Electoral Board calendar.",
+    "source": "https://jce.gob.do/Conformacion-Juntas-Electorales/jce-presenta-calendario-electoral-para-las-elecciones-de-2028-y-el-libro-de-resultados-electorales-2024",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://jce.gob.do/",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://jce.gob.do/Conformacion-Juntas-Electorales/jce-presenta-calendario-electoral-para-las-elecciones-de-2028-y-el-libro-de-resultados-electorales-2024",
+  "https://www.constituteproject.org/constitution/Dominican_Republic_2015?lang=en",
+  "https://camaradediputados.gob.do/asamblea-nacional-revisora-concluye-nueva-enmienda-a-la-constituci%C3%B3n/"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "The 2024 constitutional reform text was not read (constituteproject copy on disk is 2015); the Chamber of Deputies page confirms that municipal, congressional and presidential votes are only unified from 2032.",
+  "The 2024 reform changes the size of the Chamber of Deputies; sources differ on the figure (137 proposed, 170 reported)."
+ ]
+}

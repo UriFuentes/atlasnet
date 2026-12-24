@@ -1,0 +1,16 @@
+{
+ "country": "Brunei",
+ "iso3": "BRN",
+ "system": "Absolute monarchy (Sultanate)",
+ "elections": [],
+ "none_reason": "Brunei holds no national elections: the Sultan appoints the Legislative Council, and the elected district seats the constitution provides for are filled by appointment until an election law is in force.",
+ "sources": [
+  "https://www.agc.gov.bn/wp-content/uploads/2026/07/CONST.-I-2022-ED-CONSTITUTION-OF-BRUNEI-DARUSSALAM.pdf",
+  "https://www.constituteproject.org/constitution/Brunei_2006?lang=en"
+ ],
+ "review": [
+  "Constitution (2022 revised edition, Schedule 2) allows up to 15 elected district representatives 'in accordance with the laws relating to elections'; para 4(2): until such laws are in force they are appointed after selection by village heads. No election law or planned date found.",
+  "IPU Parline page for Brunei refused the request (403)."
+ ],
+ "checked": "2026-12-23"
+}

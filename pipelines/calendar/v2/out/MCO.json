@@ -1,0 +1,42 @@
+{
+ "country": "Monaco",
+ "iso3": "MCO",
+ "system": "Constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Council",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2023-02-05",
+    "name": "2023 Monegasque general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-02-06",
+    "status": "due by",
+    "name": "Next Monegasque National Council election",
+    "rule": "Law no. 839, art. 34-1: the vote is on the Sunday on or following the eleventh day before the sitting Council's term expires; the term is five years (Constitution, art. 53).",
+    "source": "https://legimonaco.mc/tnc/loi/1968/02-23-839/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Prince can dissolve the National Council; new elections then follow within three months."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://legimonaco.mc/tnc/loi/1968/02-23-839/",
+  "https://www.constituteproject.org/constitution/Monaco_2002?lang=en"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Deadline working: the 2023 council met about 16 February 2023 (11 days after the vote, Constitution art. 57, meeting date not looked up), so its term ends about 16 February 2028; 11 days before is 5 February 2028, and the Sunday following is 6 February.",
+  "No decree or announcement of the 2028 date found."
+ ]
+}

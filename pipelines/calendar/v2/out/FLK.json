@@ -1,0 +1,42 @@
+{
+ "country": "Falkland Islands",
+ "iso3": "FLK",
+ "system": "British Overseas Territory with a non-party Legislative Assembly",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Legislative Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2025-12-11",
+    "name": "2025 Falkland Islands general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-02-23",
+    "status": "due by",
+    "name": "Next Falkland Islands general election",
+    "rule": "Constitution Order 2008, ss. 33 and 34: dissolution four years after the Assembly first meets (15 December 2025), election within 70 days of dissolution.",
+    "source": "https://www.legislation.gov.uk/uksi/2008/2846/schedule/made",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Governor can dissolve the Assembly early."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.legislation.gov.uk/uksi/2008/2846/schedule/made",
+  "https://assembly.gov.fk/jdownloads/Assembly%20Records%20and%20Order%20Papers/Legislative%20Assembly%20Records/2025/09.%20Legislative%20Assembly%2015%20December%202025.pdf"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The older hint 'before 24 January 2030' is not what the 2008 text gives from a first meeting of 15 December 2025.",
+  "No referendum or early dissolution found (one web search)."
+ ]
+}

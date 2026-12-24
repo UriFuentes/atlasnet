@@ -1,0 +1,80 @@
+{
+ "country": "Nicaragua",
+ "iso3": "NIC",
+ "system": "Presidential republic (co-presidency)",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "Co-Presidency",
+   "direct": true,
+   "term_years": 6,
+   "system_note": null,
+   "last": {
+    "date": "2021-11-07",
+    "name": "2021 Nicaraguan general election (presidential)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-11-30",
+    "status": "due by",
+    "name": "Next Nicaraguan presidential election",
+    "rule": "Constitution as amended in 2025: six-year terms, which put the next general election in November 2027. A further amendment (seven years, election in November 2028) awaits its second vote.",
+    "source": "https://www.swissinfo.ch/spa/la-nicaragua-de-ortega-redefine-su-constituci%C3%B3n-y-sepulta-la-competencia-electoral/92008497",
+    "sourceType": "other",
+    "postponed": [
+     {
+      "from": "2026-11",
+      "source": "https://www.swissinfo.ch/spa/la-nicaragua-de-ortega-redefine-su-constituci%C3%B3n-y-sepulta-la-competencia-electoral/92008497"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "A second vote expected from 18 January 2027 would move the election to November 2028. In July 2026 Daniel Ortega said Nicaragua would hold no more elections."
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 6,
+   "system_note": null,
+   "last": {
+    "date": "2021-11-07",
+    "name": "2021 Nicaraguan general election (National Assembly)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-11-30",
+    "status": "due by",
+    "name": "Next Nicaraguan legislative election",
+    "rule": "Constitution as amended in 2025: six-year terms, which put the next general election in November 2027. A further amendment (seven years, election in November 2028) awaits its second vote.",
+    "source": "https://www.swissinfo.ch/spa/la-nicaragua-de-ortega-redefine-su-constituci%C3%B3n-y-sepulta-la-competencia-electoral/92008497",
+    "sourceType": "other",
+    "postponed": [
+     {
+      "from": "2026-11",
+      "source": "https://www.swissinfo.ch/spa/la-nicaragua-de-ortega-redefine-su-constituci%C3%B3n-y-sepulta-la-competencia-electoral/92008497"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "A second vote expected from 18 January 2027 would move the election to November 2028. In July 2026 Daniel Ortega said Nicaragua would hold no more elections."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.swissinfo.ch/spa/la-nicaragua-de-ortega-redefine-su-constituci%C3%B3n-y-sepulta-la-competencia-electoral/92008497",
+  "https://nicaraguainvestiga.com/politica/173799-la-gaceta-confirma-mandatos-de-siete-anos-en-nicaragua-y-elimina-la-clausula-renovable-del-proyecto-original/",
+  "https://www.idea.int/democracytracker/country/nicaragua",
+  "https://en.wikipedia.org/wiki/2026_Nicaraguan_general_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Recheck after the second-legislature vote (from 18 January 2027): deadline would move to November 2028 (seven-year terms).",
+  "The text of the 2025 reform and of the pending one was not read: constituteproject's Nicaragua text predates them and the National Assembly news site answered 403. '2027-11-30' is the end of the month reported (swissinfo), not an article.",
+  "DECIDED 2026-12-23: keep November 2027 with the note; recheck after the vote expected from 18 January 2027."
+ ]
+}

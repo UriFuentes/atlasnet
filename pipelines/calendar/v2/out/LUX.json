@@ -1,0 +1,44 @@
+{
+ "country": "Luxembourg",
+ "iso3": "LUX",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2023-10-08",
+    "name": "2023 Luxembourg general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-10-08",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Luxembourg general election",
+    "rule": "Electoral law art. 134: in the fifth year, on the same day of the month as the last election, or the Sunday before. A grand-ducal regulation may move it up to two Sundays earlier.",
+    "source": "https://www.berdorf.lu/media/700941a5-21e3-4a9c-8abe-714ac743ae52/loi-electorale-2022.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://elections.public.lu/fr/elections-legislatives.html",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.berdorf.lu/media/700941a5-21e3-4a9c-8abe-714ac743ae52/loi-electorale-2022.pdf",
+  "https://en.wikipedia.org/wiki/Next_Luxembourg_general_election",
+  "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2022/11-novembre/16-dates-elections-legislatives.html"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "The law was read in a 2022 consolidated copy on the Berdorf commune site; Legilux returned an empty shell page and the elections.public.lu PDF could not be text-extracted.",
+  "The constitution on disk (2009) predates the 2023 revision; it was not used.",
+  "No news of an early election or a referendum was found."
+ ]
+}

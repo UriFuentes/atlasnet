@@ -1,0 +1,97 @@
+{
+ "country": "South Africa",
+ "iso3": "ZAF",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-05-29",
+    "name": "2024 South African general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-08-26",
+    "status": "due by",
+    "name": "Next South African general election",
+    "rule": "Constitution s.49: the Assembly is elected for five years; an election follows within 90 days of the term expiring or a dissolution.",
+    "source": "https://www.constituteproject.org/constitution/South_Africa_2012?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Democratic Alliance has said it could move in June 2027 to dissolve the Assembly and force an early election."
+  },
+  {
+   "type": "presidential",
+   "body": "President (elected by the National Assembly)",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the National Assembly from among its members at its first sitting.",
+   "last": {
+    "date": "2024-06-14",
+    "name": "2024 South African presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-09-16",
+    "status": "due by",
+    "name": "Next South African presidential election",
+    "rule": "Constitution ss.51(1) and 86(1): the new Assembly sits within 14 days of the declared result and elects the President; Electoral Act s.57: result within 7 days of voting.",
+    "source": "https://www.constituteproject.org/constitution/South_Africa_2012?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "An early Assembly election would bring this vote forward."
+  },
+  {
+   "type": "upper house",
+   "body": "National Council of Provinces",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Delegates are chosen by the nine provincial legislatures after each provincial election, in proportion to party strength.",
+   "last": {
+    "date": "2024-06-14",
+    "name": "2024 National Council of Provinces delegations",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-10-02",
+    "status": "due by",
+    "name": "Next National Council of Provinces delegations",
+    "rule": "Constitution ss.61(2) and 62(3): each provincial legislature appoints permanent delegates within 30 days of its declared election result, for a term ending at the next legislature's first sitting.",
+    "source": "https://www.constituteproject.org/constitution/South_Africa_2012?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "An early provincial election would bring this forward."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/South_Africa_2012?lang=en",
+  "https://www.parliament.gov.za/storage/app/media/Acts/1998/Act_73_of_1998_Electoral_Act.pdf",
+  "https://businessday.co.za/news/2026-12-07-explainer-what-happens-to-the-government-if-da-dissolves-parliament",
+  "https://en.wikipedia.org/wiki/Next_South_African_general_election",
+  "https://en.wikipedia.org/wiki/2024_South_African_presidential_election",
+  "https://en.wikipedia.org/wiki/2024_South_African_general_election"
+ ],
+ "review": [
+  "Term counted from election day (29 May 2024): expiry 28 May 2029 + 90 days = 26 Aug 2029. President: + 7 + 14 days = 16 Sep 2029 (Electoral Act text is the 1998 original).",
+  "Presidential last.date 14 June 2024 from Wikipedia.",
+  "NCOP (listed as indirect upper house on the coordinator's instruction): s.108 five-year legislature, election within 90 days of expiry, so provincial vote by 26 Aug 2029; + 7 days for the result (Electoral Act s.57) + 30 days (s.61(2)) = 2 Oct 2029. Last date 14 June 2024: Wikipedia says the legislatures met 13 and 14 June. Special delegates are designated as needed and not counted."
+ ],
+ "checked": "2026-12-23"
+}

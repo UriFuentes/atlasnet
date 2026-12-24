@@ -1,0 +1,51 @@
+{
+ "country": "Libya",
+ "iso3": "LBY",
+ "system": "Divided state under rival interim authorities",
+ "elections": [
+  {
+   "type": "transition",
+   "body": "President and House of Representatives",
+   "direct": true,
+   "term_years": null,
+   "system_note": null,
+   "last": {
+    "date": "2014-06-25",
+    "name": "2014 Libyan parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-08-30",
+    "status": "promised",
+    "name": "Libyan national elections under the 30 August 2026 agreement",
+    "rule": "UN-facilitated agreement of 30 August 2026: presidential and legislative elections within 24 months under a single executive authority.",
+    "source": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/libya-72.php",
+    "sourceType": "other",
+    "postponed": [
+     {
+      "from": "2021-12-24",
+      "source": "https://en.wikipedia.org/wiki/Next_Libyan_parliamentary_election"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "An earlier plan by three Libyan leaders (June 2026) set 17 February 2027. The High Council of State and the Presidential Council head have objected to the August agreement; no election day is set."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.securitycouncilreport.org/monthly-forecast/2026-12/libya-72.php",
+  "https://allafrica.com/stories/202609030657.html",
+  "https://news.un.org/en/story/2026/09/1168302",
+  "https://en.wikipedia.org/wiki/Next_Libyan_parliamentary_election"
+ ],
+ "review": [
+  "latest = 24 months from signing (30 Aug 2026). The sources read do not say when the 24 months start; it may be from the formation of a single executive, which has not happened.",
+  "DECIDED 2026-12-23 (August 2028, note names both plans): a 18 June 2026 plan by the HoR speaker, HCS head and Presidential Council head set 17 Feb 2027 (still shown by Wikipedia, https://en.wikipedia.org/wiki/Next_Libyan_parliamentary_election); it is not used here.",
+  "Reports of 15 Dec 2026 (search results only, not opened) say a majority of HCS members now back the agreement; the Security Council Report page records the HCS rejecting it on 5 Oct.",
+  "unsmil.unmissions.org returned 403."
+ ],
+ "checked": "2026-12-22"
+}

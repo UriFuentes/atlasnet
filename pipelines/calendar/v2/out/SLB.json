@@ -1,0 +1,42 @@
+{
+ "country": "Solomon Islands",
+ "iso3": "SLB",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Parliament",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Single-member constituencies; Parliament chooses the Prime Minister.",
+   "last": {
+    "date": "2024-04-17",
+    "name": "2024 Solomon Islands general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-09-17",
+    "status": "due by",
+    "name": "Next Solomon Islands general election",
+    "rule": "Constitution s. 73: Parliament lasts four years from its first sitting; s. 74: general election within four months of dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Solomon_Islands_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from the first sitting on 17 May 2024. Parliament can vote to dissolve itself earlier."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Solomon_Islands_2018?lang=en",
+  "https://theislandsun.com.sb/first-sitting-friday/",
+  "https://tavulinews.com.sb/?p=7759"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "First sitting 17 May 2024: announced date (Island Sun) and Speaker election (Tavuli News, IPU via search). The older hint 'due by April 2028' counts from election day and is earlier than the legal deadline. PacLII and IPU refused requests."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "country": "Azerbaijan",
+ "iso3": "AZE",
+ "system": "Unitary semi-presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Milli Majlis (National Assembly)",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-09-01",
+    "name": "2024 Azerbaijani parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-11-05",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Azerbaijani parliamentary election",
+    "rule": "Constitution, chapter V (after art. 98-1): after an extraordinary election, the regular election is held on the first Sunday of November of the fifth year of that parliament's term; art. 84 sets the five-year term.",
+    "source": "https://www.constituteproject.org/constitution/Azerbaijan_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The 2024 vote was a snap election, so the constitution puts the next regular one in November 2028 rather than 2029."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 7,
+   "system_note": null,
+   "last": {
+    "date": "2024-02-07",
+    "name": "2024 Azerbaijani presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-02-12",
+    "status": "due by",
+    "name": "Next Azerbaijani presidential election",
+    "rule": "Constitution art. 101: seven-year term. Election Code art. 178.1: the vote is on a Wednesday of the second week of the month in which the President was elected seven years earlier (February 2031).",
+    "source": "https://www.ecoi.net/en/file/local/2062160/AZ_election+code.pdf",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "An early election can be called."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Azerbaijan_2016?lang=en",
+  "https://www.ecoi.net/en/file/local/2062160/AZ_election+code.pdf",
+  "https://president.az/en/articles/view/66895",
+  "https://en.wikipedia.org/wiki/2024_Azerbaijani_parliamentary_election",
+  "https://en.wikipedia.org/wiki/2024_Azerbaijani_presidential_election"
+ ],
+ "review": [
+  "Parliament: November 2028 comes from the constitution text (fifth year of the term that began 23 Sept 2024); older files said 2029. Same rule had put the vote after the Feb 2020 snap election in Nov 2024. No CEC or press statement naming 2028 was found.",
+  "Presidential: the code copy (amended to 2019, ecoi.net) is ambiguous between 5 and 12 February 2031; the later day is given. Older English copies say third Wednesday of October. e-qanun/CEC current text not read.",
+  "IPU Parline refused the request (403)."
+ ],
+ "checked": "2026-12-23"
+}

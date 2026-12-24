@@ -1,0 +1,68 @@
+{
+ "country": "Seychelles",
+ "iso3": "SYC",
+ "system": "Unitary presidential republic",
+ "none_reason": null,
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Mixed: constituency seats plus proportional list seats.",
+   "last": {
+    "date": "2025-09-27",
+    "name": "2025 Seychellois general election (National Assembly)",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-09-21",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Seychellois National Assembly election",
+    "rule": "Constitution art. 79(1): the general election is held at the same time as the presidential election; Schedule 3 para 4(1): that is the Saturday in the fifth week before the President's term expires.",
+    "source": "https://www.constituteproject.org/constitution/Seychelles_2025?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Majority required; runoff between top two.",
+   "last": {
+    "date": "2025-10-11",
+    "name": "2025 Seychellois presidential election (runoff, 9-11 October)",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-09-21",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Seychellois presidential election",
+    "rule": "Constitution Schedule 3 para 4(1): the election is held on the Saturday in the fifth week before the President's five-year term expires (term began 26 October 2025).",
+    "source": "https://www.constituteproject.org/constitution/Seychelles_2025?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "sources": [
+  "https://www.constituteproject.org/constitution/Seychelles_2025?lang=en",
+  "https://en.wikipedia.org/wiki/Patrick_Herminie",
+  "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+ ],
+ "review": [
+  "21 September 2030 is worked out from the constitution; search results say Extraordinary Gazette No. 73 of 16 October 2025 declares the same day, but gazette.sc refused the request (403), so it was not read.",
+  "Runoff voting ran 9-11 October 2025; 11 October is used."
+ ],
+ "checked": "2026-12-23"
+}

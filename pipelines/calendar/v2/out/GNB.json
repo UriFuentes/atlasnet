@@ -1,0 +1,49 @@
+{
+ "country": "Guinea-Bissau",
+ "iso3": "GNB",
+ "system": "Semi-presidential republic under military rule",
+ "elections": [
+  {
+   "type": "transition",
+   "body": "President and National People's Assembly",
+   "direct": true,
+   "term_years": null,
+   "system_note": "Presidential and legislative votes on the same day.",
+   "last": {
+    "date": "2025-11-23",
+    "name": "2025 Guinea-Bissau general election (no results declared)",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-11-26",
+    "latest": null,
+    "status": "promised",
+    "name": "2028 Guinea-Bissau general election",
+    "rule": "Presidential Decree 35/2026 of 26 November 2026, issued by the transitional president.",
+    "source": "https://forbesafricalusofona.com/guine-bissau-adia-eleicoes-para-novembro-de-2028/",
+    "sourceType": "other",
+    "postponed": [
+     {
+      "from": "2026-12-06",
+      "source": "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The 2025 count was cut short by a military coup and no results were declared."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://forbesafricalusofona.com/guine-bissau-adia-eleicoes-para-novembro-de-2028/",
+  "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years",
+  "https://en.wikipedia.org/wiki/2026_Guinea-Bissau_constitutional_referendum"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "The decree itself was not found in an official gazette; cne.gw did not answer and Público refused (403).",
+  "ECOWAS objected to the postponement (search summaries only).",
+  "The new constitution approved on 30 August 2026 was not read; terms under it were not checked."
+ ]
+}

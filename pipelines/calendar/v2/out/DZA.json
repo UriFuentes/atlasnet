@@ -1,0 +1,97 @@
+{
+ "country": "Algeria",
+ "iso3": "DZA",
+ "system": "Unitary semi-presidential constitutional republic",
+ "none_reason": null,
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "People's National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Party-list proportional representation.",
+   "last": {
+    "date": "2026-07-02",
+    "name": "2026 Algerian parliamentary election",
+    "certified": "2026-07-18"
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-08-01",
+    "status": "due by",
+    "name": "Next Algerian legislative election",
+    "rule": "Constitution art. 127: the People's National Assembly is elected for five years. Art. 138: the term starts on the 15th day after the Constitutional Court announces the results.",
+    "source": "https://www.constituteproject.org/constitution/Algeria_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Results were proclaimed on 18 July 2026, so the term started on 2 August 2026 and runs to 2 August 2031; the vote must come before that day."
+  },
+  {
+   "type": "upper house",
+   "body": "Council of the Nation",
+   "direct": false,
+   "term_years": 6,
+   "system_note": "Members of communal and wilaya assemblies elect two thirds, half of them every three years; the President appoints one third.",
+   "last": {
+    "date": "2025-03-09",
+    "name": "2025 Algerian Council of the Nation election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-02-05",
+    "status": "due by",
+    "name": "Next Council of the Nation partial renewal",
+    "rule": "Constitution art. 127: a member's mandate is six years and half the Council is renewed every three years.",
+    "source": "https://www.constituteproject.org/constitution/Algeria_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from the 5 February 2022 election of the half now due; the legal day of the next vote has not been announced."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Absolute majority in the first round; a second round if no candidate reaches it.",
+   "last": {
+    "date": "2024-09-07",
+    "name": "2024 Algerian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-09-16",
+    "status": "due by",
+    "name": "Next Algerian presidential election",
+    "rule": "Constitution art. 92: the presidential term is five years. Art. 93: the President takes office after the oath, taken in the week after the election.",
+    "source": "https://www.constituteproject.org/constitution/Algeria_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The term began with the oath on 17 September 2024, so the vote must come before 17 September 2029."
+  }
+ ],
+ "sources": [
+  "https://www.constituteproject.org/constitution/Algeria_2020?lang=en",
+  "https://en.wikipedia.org/wiki/2029_Algerian_presidential_election",
+  "https://en.wikipedia.org/wiki/2026_Algerian_parliamentary_election",
+  "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_alg%C3%A9riennes_de_2026",
+  "https://en.wikipedia.org/wiki/2025_Algerian_Council_of_the_Nation_election",
+  "https://en.wikipedia.org/wiki/2022_Algerian_Council_of_the_Nation_election",
+  "https://constitutionnet.org/news/voices/algeria-reform-closing-procedural-gaps-recalibrating-institutional-balances"
+ ],
+ "review": [
+  "The 18 July 2026 court date (fr Wikipedia, citing Le Matin) and the 17 September 2024 oath (en Wikipedia, citing AP) are not on an official page.",
+  "The constitution text on disk is the 2020 one; a March 2026 amendment (constitutionnet.org) changes Council seats per wilaya (art. 121). Electoral organic law not read, so the Council's exact polling window is unchecked; the 2025 renewal was held in March."
+ ],
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,14 @@
+{
+ "country": "Saudi Arabia",
+ "iso3": "SAU",
+ "system": "Absolute monarchy",
+ "elections": [],
+ "none_reason": "There are no national elections: the King chooses all 150 members of the Shura Council, the consultative assembly.",
+ "sources": [
+  "https://www.constituteproject.org/constitution/Saudi_Arabia_2013?lang=en"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Municipal elections (partial, local) are not national and are not listed."
+ ]
+}

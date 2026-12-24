@@ -1,0 +1,43 @@
+{
+ "country": "Cook Islands",
+ "iso3": "COK",
+ "system": "Parliamentary constitutional monarchy, self-governing in free association with New Zealand",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament of the Cook Islands",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2026-08-12",
+    "name": "2026 Cook Islands general election",
+    "certified": "2026-08-26"
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-11-12",
+    "status": "due by",
+    "name": "Next Cook Islands general election",
+    "rule": "Constitution art. 37(5)-(6): Parliament is dissolved four years after the last general election; the election follows within three months.",
+    "source": "https://faolex.fao.org/docs/pdf/cok127472.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Parliament can be dissolved earlier, bringing an early election."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://faolex.fao.org/docs/pdf/cok127472.pdf",
+  "https://en.wikipedia.org/wiki/2026_Cook_Islands_general_election",
+  "https://en.wikipedia.org/wiki/Parliament_of_the_Cook_Islands"
+ ],
+ "review": [
+  "latest = 12 August 2026 + 4 years (dissolution) + 3 months. Text read: FAOLEX reprint as at 21 December 2004; PacLII refused requests (403).",
+  "Art. 37(4) bars dissolution while election petitions from the last election are undetermined; three petitions on the 2026 vote were pending (Wikipedia)."
+ ],
+ "checked": "2026-12-23"
+}

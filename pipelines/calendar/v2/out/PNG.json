@@ -1,0 +1,43 @@
+{
+ "country": "Papua New Guinea",
+ "iso3": "PNG",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Parliament",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Limited preferential voting; polling lasts about two weeks.",
+   "last": {
+    "date": "2022-07-22",
+    "name": "2022 Papua New Guinean general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-06-26",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Papua New Guinean general election",
+    "rule": "Constitution s.105: a general election is held around the fifth anniversary of the previous return of writs; polling dates are fixed on the Electoral Commission's advice.",
+    "source": "https://www.thenational.com.pg/electoral-commission-releases-election-dates/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Electoral Commission timetable released in February 2026 is tentative: writs on 29 April, polling from 26 June to 9 July, return of writs by 30 July 2027."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.thenational.com.pg/electoral-commission-releases-election-dates/",
+  "https://www.constituteproject.org/constitution/Papua_New_Guinea_2016?lang=en",
+  "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Scheduled rests on a tentative timetable announced by the Acting Electoral Commissioner (The National, 20 Feb 2026); no Electoral Commission page or gazette was opened. Kept as scheduled with the note, like Guatemala's preliminary calendar.",
+  "Results certification date for 2022 not looked up."
+ ]
+}

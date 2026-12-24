@@ -1,0 +1,69 @@
+{
+ "country": "Kosovo",
+ "iso3": "XKX",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Assembly of Kosovo",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2026-06-07",
+    "name": "2026 Kosovan parliamentary election",
+    "certified": "2026-07-08"
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-07-07",
+    "status": "due by",
+    "name": "Next Kosovan parliamentary election",
+    "rule": "Constitution, art. 66: four years from the constitutive session; regular elections no later than 30 days before the mandate ends.",
+    "source": "https://www.constituteproject.org/constitution/Kosovo_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://kqz-ks.org/en/",
+   "note": "Counted from the constitutive session opening on 6 August 2026; early elections are possible."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the Assembly.",
+   "last": {
+    "date": "2026-10-06",
+    "name": "2026 Kosovan presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-09-06",
+    "status": "due by",
+    "name": "Next Kosovan presidential election",
+    "rule": "Constitution, arts. 86-87: elected by the Assembly no later than 30 days before the five-year term ends.",
+    "source": "https://www.constituteproject.org/constitution/Kosovo_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from the oath of 6 October 2026. If the Assembly fails to elect after three ballots, it is dissolved."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Kosovo_2020?lang=en",
+  "https://en.wikipedia.org/wiki/Speaker_of_the_Assembly_of_Kosovo",
+  "https://www.wsls.com/news/world/2026/10/07/kosovo-lawmakers-elect-a-new-president-in-a-late-night-vote-to-avert-snap-election/",
+  "https://albeu.com/english/cec-certifies-the-june-7-result-here-are-the-next-steps/916968/"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The 6 August constitutive-session date comes from the Wikipedia speakers list; the session was only completed in September. Check it.",
+  "The 8 July certification date rests on search results (Albeu, PACE report); PACE refused curl and the Albeu page was opened but its date was not checked in the text."
+ ]
+}

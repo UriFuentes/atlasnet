@@ -1,0 +1,92 @@
+{
+ "country": "Puerto Rico",
+ "iso3": "PRI",
+ "system": "US territory with an elected governor and two-chamber legislature",
+ "elections": [
+  {
+   "type": "governor",
+   "body": "Governor",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Single round, most votes wins.",
+   "last": {
+    "date": "2024-11-05",
+    "name": "2024 Puerto Rico gubernatorial election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Puerto Rico general election",
+    "rule": "General elections are held every four years on the first Tuesday after the first Monday of November.",
+    "source": "https://en.wikipedia.org/wiki/Elections_in_Puerto_Rico",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://ww2.ceepur.org/",
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2024-11-05",
+    "name": "2024 Puerto Rico House of Representatives election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Puerto Rico general election",
+    "rule": "General elections are held every four years on the first Tuesday after the first Monday of November.",
+    "source": "https://en.wikipedia.org/wiki/Elections_in_Puerto_Rico",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://ww2.ceepur.org/",
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2024-11-05",
+    "name": "2024 Puerto Rico Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Puerto Rico general election",
+    "rule": "General elections are held every four years on the first Tuesday after the first Monday of November.",
+    "source": "https://en.wikipedia.org/wiki/Elections_in_Puerto_Rico",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://ww2.ceepur.org/",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Elections_in_Puerto_Rico",
+  "http://www.lexjuris.com/lexlex/Leyes2020/lexl2020058.htm"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The Electoral Code (Act 58-2020) article with the day could not be read: OGP refused the connection, Justia returned 403, and I did not find it in the lexjuris parts I searched.",
+  "No referendum date is set; H.R. 9246 (14 March 2027) is only a federal bill. Resident Commissioner (a US office) is left out."
+ ]
+}

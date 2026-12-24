@@ -1,0 +1,42 @@
+{
+ "country": "Saint Helena",
+ "iso3": "SHN",
+ "system": "British Overseas Territory with a ministerial government",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Legislative Council",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2025-09-03",
+    "name": "2025 Saint Helena general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-12-10",
+    "status": "due by",
+    "name": "Next Saint Helena general election",
+    "rule": "Constitution Order 2009, ss.76 and 78: the Council is dissolved four years after its first meeting; a general election follows six weeks to three months later.",
+    "source": "https://www.legislation.gov.uk/uksi/2009/1751/schedule",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Council can be dissolved early."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.legislation.gov.uk/uksi/2009/1751/schedule",
+  "https://www.sainthelena.gov.sh/legislative-council-meeting-wednesday-10-september-2025/",
+  "https://www.sainthelena.gov.sh/inaugural-meeting-of-legislative-council-councillor-julie-thomas-elected-as-chief-minister/"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "latest = first meeting 10 Sept 2025 + 4 years + 3 months."
+ ]
+}

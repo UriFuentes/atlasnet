@@ -1,0 +1,68 @@
+{
+ "country": "Mozambique",
+ "iso3": "MOZ",
+ "system": "Semi-presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-10-09",
+    "name": "2024 Mozambican general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-10-15",
+    "status": "due by",
+    "name": "2029 Mozambican general election",
+    "rule": "Law 8/2013, art. 6: presidential and parliamentary elections are held together, on one day set by decree, no later than the first half of October of the election year.",
+    "source": "https://university.open.ac.uk/technology/mozambique/sites/www.open.ac.uk.technology.mozambique/files/files/Lei%208-2013%20Presidente%20e%20Deputado%20AR.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "Assembly of the Republic",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-10-09",
+    "name": "2024 Mozambican general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-10-15",
+    "status": "due by",
+    "name": "2029 Mozambican general election",
+    "rule": "Law 8/2013, art. 6: presidential and parliamentary elections are held together, on one day set by decree, no later than the first half of October of the election year.",
+    "source": "https://university.open.ac.uk/technology/mozambique/sites/www.open.ac.uk.technology.mozambique/files/files/Lei%208-2013%20Presidente%20e%20Deputado%20AR.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://university.open.ac.uk/technology/mozambique/sites/www.open.ac.uk.technology.mozambique/files/files/Lei%208-2013%20Presidente%20e%20Deputado%20AR.pdf",
+  "https://www.constituteproject.org/constitution/Mozambique_2007?lang=en",
+  "https://en.wikipedia.org/wiki/2024_Mozambican_general_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Law 8/2013 was read in its original text; a consolidated copy (cipmoz.org) was opened but art. 6 did not come out of the text extraction. A 2023 amendment reportedly changed the notice period from 18 to 14 months.",
+  "A national dialogue on constitutional and electoral reform is under way; one web search found no decision to move the 2029 vote (clubofmozambique.com refused the request). Recheck."
+ ]
+}

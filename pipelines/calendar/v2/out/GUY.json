@@ -1,0 +1,42 @@
+{
+ "country": "Guyana",
+ "iso3": "GUY",
+ "system": "Parliamentary republic",
+ "none_reason": null,
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Closed-list proportional representation; the President is chosen by the Assembly and is not listed.",
+   "last": {
+    "date": "2025-09-01",
+    "name": "2025 Guyanese general election",
+    "certified": "2025-09-06"
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-02-03",
+    "status": "due by",
+    "name": "Next Guyanese general election",
+    "rule": "Constitution art. 70: Parliament stands dissolved five years after the Assembly first meets (first sitting 3 November 2025); art. 61: the election is held within three months after dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Guyana_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "An earlier election is possible: the President may dissolve Parliament at any time."
+  }
+ ],
+ "sources": [
+  "https://www.constituteproject.org/constitution/Guyana_2016?lang=en",
+  "https://dpi.gov.gy/youth-diversity-and-experience-anchor-guyanas-13th-parliament/",
+  "https://en.wikipedia.org/wiki/2025_Guyanese_general_election"
+ ],
+ "review": [
+  "6 September 2025 is the day the Elections Commission announced final results (Wikipedia)."
+ ],
+ "checked": "2026-12-23"
+}

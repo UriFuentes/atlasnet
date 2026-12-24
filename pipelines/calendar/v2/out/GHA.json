@@ -1,0 +1,69 @@
+{
+ "country": "Ghana",
+ "iso3": "GHA",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Runoff if no candidate passes 50%.",
+   "last": {
+    "date": "2024-12-07",
+    "name": "2024 Ghanaian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-12-07",
+    "status": "due by",
+    "name": "2028 Ghanaian presidential election",
+    "rule": "Constitution art. 63(2): the vote is held not earlier than four months nor later than one month before the term expires (term from 7 January 2025).",
+    "source": "https://www.constituteproject.org/constitution/Ghana_1996?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The government has backed five-year terms and November voting; neither is law yet."
+  },
+  {
+   "type": "legislative",
+   "body": "Parliament of Ghana",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2024-12-07",
+    "name": "2024 Ghanaian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-01-06",
+    "status": "due by",
+    "name": "2028 Ghanaian parliamentary election",
+    "rule": "Constitution arts. 112(4) and 113(1): the vote is held within 30 days before Parliament ends, four years after its first sitting (7 January 2025).",
+    "source": "https://www.constituteproject.org/constitution/Ghana_1996?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The government has backed five-year terms and November voting; neither is law yet."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Ghana_1996?lang=en",
+  "https://africabriefing.com/ghana-backs-five-year-presidential-term/",
+  "https://en.wikipedia.org/wiki/2025_in_Ghana",
+  "https://en.wikipedia.org/wiki/Parliament_of_Ghana"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Both votes are normally held together on 7 December (the parliamentary legal window runs to 6 January 2029).",
+  "A referendum on the five-year term is expected in 2027 (Africa Briefing) but has no date; not listed. Graphic and TheCable refused the fetch; the Electoral Commission site was not checked."
+ ]
+}

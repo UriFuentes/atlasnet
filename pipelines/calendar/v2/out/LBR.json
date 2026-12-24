@@ -1,0 +1,92 @@
+{
+ "country": "Liberia",
+ "iso3": "LBR",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 6,
+   "system_note": "A runoff follows if no candidate wins an absolute majority.",
+   "last": {
+    "date": "2023-11-14",
+    "name": "2023 Liberian presidential election (runoff)",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-10-09",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Liberian general election",
+    "rule": "Constitution art. 83: voting is held on the second Tuesday of October in each election year.",
+    "source": "https://www.constituteproject.org/constitution/Liberia_1986?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 6,
+   "system_note": null,
+   "last": {
+    "date": "2023-10-10",
+    "name": "2023 Liberian general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-10-09",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Liberian general election",
+    "rule": "Constitution art. 83: voting is held on the second Tuesday of October in each election year.",
+    "source": "https://www.constituteproject.org/constitution/Liberia_1986?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 9,
+   "system_note": "Two senators per county, elected for nine years in different years.",
+   "last": {
+    "date": "2023-10-10",
+    "name": "2023 Liberian Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-10-09",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Liberian Senate election",
+    "rule": "Constitution art. 83: voting is held on the second Tuesday of October in each election year.",
+    "source": "https://www.constituteproject.org/constitution/Liberia_1986?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Only the seats last filled in 2020 are due."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Liberia_1986?lang=en",
+  "https://en.wikipedia.org/wiki/2029_Liberian_general_election"
+ ],
+ "review": [
+  "The date follows from art. 83; no Elections Commission announcement of 9 October 2029 was found.",
+  "Wikipedia says the Senate vote is due by December 2029; art. 83 puts Senate voting in October, used here. The 2020 Senate election was held late (8 December 2020)."
+ ],
+ "checked": "2026-12-23"
+}

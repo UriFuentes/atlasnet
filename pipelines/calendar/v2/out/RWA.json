@@ -1,0 +1,95 @@
+{
+ "country": "Rwanda",
+ "iso3": "RWA",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-07-15",
+    "name": "2024 Rwandan presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-07-12",
+    "status": "due by",
+    "name": "2029 Rwandan presidential election",
+    "rule": "Constitution (2023), arts. 100 and 101: elected 30 to 60 days before the five-year term ends (current term began 11 August 2024).",
+    "source": "https://mjp.univ-perp.fr/constit/rw2023.htm",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "53 of 80 seats are directly elected; the rest are chosen by electoral colleges and councils.",
+   "last": {
+    "date": "2024-07-15",
+    "name": "2024 Rwandan parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-07-12",
+    "status": "due by",
+    "name": "2029 Rwandan parliamentary election",
+    "rule": "Constitution (2023), art. 75: the 53 directly elected deputies are elected on the same day as the President.",
+    "source": "https://mjp.univ-perp.fr/constit/rw2023.htm",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "14 of 26 senators are chosen by electoral colleges; the others are appointed.",
+   "last": {
+    "date": "2024-09-16",
+    "name": "2024 Rwandan Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-09-16",
+    "status": "due by",
+    "name": "2029 Rwandan Senate election",
+    "rule": "Constitution (2023), art. 81: elected and appointed senators serve five years.",
+    "source": "https://mjp.univ-perp.fr/constit/rw2023.htm",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://mjp.univ-perp.fr/constit/rw2023.htm",
+  "https://aa.com.tr/en/africa/polls-close-in-rwanda-s-senate-elections/3333029",
+  "https://www.aljazeera.com/news/2024/8/11/rwandas-kagame-sworn-in-for-fourth-term-after-99-percent-election-win",
+  "https://www.constituteproject.org/constitution/Rwanda_2015?lang=en"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The constituteproject text on disk is from 2015; the 2023 revision was read in French at mjp.univ-perp.fr.",
+  "Senate latest is counted from the 2024 election day (16-17 September); the swearing-in date could not be opened (newtimes.co.rw and allafrica.com refused).",
+  "No early or postponed vote looked up beyond the searches on the 2023 revision and the Senate."
+ ]
+}

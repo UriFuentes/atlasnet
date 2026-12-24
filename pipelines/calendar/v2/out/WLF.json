@@ -1,0 +1,42 @@
+{
+ "country": "Wallis and Futuna",
+ "iso3": "WLF",
+ "system": "French overseas collectivity with an elected Territorial Assembly and customary kingdoms",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Territorial Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Single-round list voting in five constituencies.",
+   "last": {
+    "date": "2022-03-20",
+    "name": "2022 Wallis and Futuna Territorial Assembly election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-03-14",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Wallis and Futuna Territorial Assembly election",
+    "rule": "Decree 2026-914 of 28 September 2026 sets the renewal of the Territorial Assembly on 14 March 2027.",
+    "source": "https://la1ere.franceinfo.fr/wallisfutuna/alofi/elections-territoriales-les-electeurs-de-wallis-et-futuna-voteront-le-14-mars-2027-1747239.html",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://la1ere.franceinfo.fr/wallisfutuna/alofi/elections-territoriales-les-electeurs-de-wallis-et-futuna-voteront-le-14-mars-2027-1747239.html",
+  "https://www.maire-info.com/outre-mer/conseils-territoriaux-dans-les-collectivites-doutre-mer-les-elections-auront-lieu-le-14-mars-art26-31132",
+  "https://en.wikipedia.org/wiki/2022_Wallis_and_Futuna_Territorial_Assembly_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Legifrance page for decree 2026-914 returned 403; date confirmed by La 1ère and maire-info."
+ ]
+}

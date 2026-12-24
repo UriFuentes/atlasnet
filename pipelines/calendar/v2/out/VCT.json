@@ -1,0 +1,42 @@
+{
+ "country": "St. Vincent and the Grenadines",
+ "iso3": "VCT",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-11-27",
+    "name": "2025 Vincentian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-03-23",
+    "status": "due by",
+    "name": "Next Vincentian general election",
+    "rule": "Constitution, ss. 48 and 49: Parliament ends five years after the first sitting of the House (23 December 2025); the election follows within 90 days.",
+    "source": "https://www.constituteproject.org/constitution/St_Vincent_and_the_Grenadines_1979?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The election can be called early."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/St_Vincent_and_the_Grenadines_1979?lang=en",
+  "https://onenewsstvincent.com/2025/12/23/balcombe-is-house-speaker-and-john-is-deputy-speaker/"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "23 Dec 2030 + 90 days = 23 Mar 2031.",
+  "Election petitions over two MPs' Canadian citizenship (incl. the PM) were heard in 2026; outcome not found in one search. It could force by-elections."
+ ]
+}

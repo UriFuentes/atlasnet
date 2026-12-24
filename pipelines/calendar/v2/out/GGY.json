@@ -1,0 +1,43 @@
+{
+ "country": "Guernsey",
+ "iso3": "GGY",
+ "system": "Parliamentary British Crown Dependency",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "States of Deliberation",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2025-06-18",
+    "name": "2025 Guernsey general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-06-30",
+    "status": "due by",
+    "name": "Next Guernsey general election",
+    "rule": "Deputies are elected every four years; the next general election is due in June 2029.",
+    "source": "https://guernseypress.com/news/2026/10/02/gst-is-agreed-at-3percent-but-soon-rising-to-5percent",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://guernseypress.com/news/2026/10/02/gst-is-agreed-at-3percent-but-soon-rising-to-5percent",
+  "https://en.wikipedia.org/wiki/States_of_Guernsey",
+  "https://en.wikipedia.org/wiki/2025_Guernsey_general_election"
+ ],
+ "review": [
+  "No legal text read: guernseylegalresources.gg refused (403) and the gov.gg article pages returned errors (500). Search summaries say art. 29(1) of the Reform (Guernsey) Law 1948 sets June of every fourth year; not confirmed on a page.",
+  "Wikipedia's 2025 election page navigation points to a 2030 election; Guernsey Press says June 2029, which matches the four-year term. Alderney's representatives are chosen separately and are not listed."
+ ],
+ "checked": "2026-12-23"
+}

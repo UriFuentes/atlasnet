@@ -1,0 +1,67 @@
+{
+ "country": "Costa Rica",
+ "iso3": "CRI",
+ "system": "Presidential representative democratic republic",
+ "none_reason": null,
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Two rounds: a runoff on the first Sunday of April if no list reaches the majority.",
+   "last": {
+    "date": "2026-02-01",
+    "name": "2026 Costa Rican general election (president)",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-02-03",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Costa Rican presidential election",
+    "rule": "Constitution art. 133: the election of President and Vice Presidents is held on the first Sunday of February of the year the renewal is due.",
+    "source": "https://www.constituteproject.org/constitution/Costa_Rica_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "Legislative Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Proportional representation by provincial lists.",
+   "last": {
+    "date": "2026-02-01",
+    "name": "2026 Costa Rican general election (Legislative Assembly)",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-02-03",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Costa Rican legislative election",
+    "rule": "Electoral Code art. 150: President, Vice Presidents and deputies are elected on the first Sunday of February of the year of renewal; every four years.",
+    "source": "https://www.tse.go.cr/pdf/normativa/codigoelectoral.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "sources": [
+  "https://www.constituteproject.org/constitution/Costa_Rica_2020?lang=en",
+  "https://www.tse.go.cr/pdf/normativa/codigoelectoral.pdf",
+  "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+ ],
+ "review": [
+  "A government-party proposal to allow consecutive presidential re-election was seen in search results only; it would not move the date."
+ ],
+ "checked": "2026-12-23"
+}

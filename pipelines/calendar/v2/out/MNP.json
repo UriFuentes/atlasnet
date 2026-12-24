@@ -1,0 +1,91 @@
+{
+ "country": "Northern Mariana Islands",
+ "iso3": "MNP",
+ "system": "US commonwealth with an elected governor and a bicameral legislature",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 2,
+   "system_note": null,
+   "last": {
+    "date": "2026-11-03",
+    "name": "2026 Northern Mariana Islands general election",
+    "certified": "2026-11-06"
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Northern Mariana Islands general election",
+    "rule": "CNMI Constitution, art. VIII §1: Tuesday after the first Monday of November in even-numbered years.",
+    "source": "https://cnmilaw.gov/constitution",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 3,
+   "results_url": "https://www.votecnmi.gov.mp/general-election-2026.php",
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Staggered four-year terms, so only part of the Senate is elected each time.",
+   "last": {
+    "date": "2026-11-03",
+    "name": "2026 Northern Mariana Islands Senate election",
+    "certified": "2026-11-06"
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Northern Mariana Islands Senate election",
+    "rule": "CNMI Constitution, art. VIII §1: Tuesday after the first Monday of November in even-numbered years.",
+    "source": "https://cnmilaw.gov/constitution",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 3,
+   "results_url": "https://www.votecnmi.gov.mp/general-election-2026.php",
+   "note": null
+  },
+  {
+   "type": "governor",
+   "body": "Governor",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Elected jointly with the lieutenant governor; a runoff follows if no ticket passes 50%.",
+   "last": {
+    "date": "2026-11-20",
+    "name": "2026 Northern Mariana Islands gubernatorial runoff",
+    "certified": "2026-12-04"
+   },
+   "next": {
+    "date": "2030-11-05",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Northern Mariana Islands gubernatorial election",
+    "rule": "CNMI Constitution, art. III §4 and art. VIII §1: four-year term, elected at the November general election.",
+    "source": "https://cnmilaw.gov/constitution",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 14,
+   "results_url": "https://www.votecnmi.gov.mp/general-election-2026.php",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://cnmilaw.gov/constitution",
+  "https://www.votecnmi.gov.mp/general-election-2026.php"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "The US House delegate is left out per the owner's decision."
+ ]
+}

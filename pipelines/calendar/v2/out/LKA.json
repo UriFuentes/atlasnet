@@ -1,0 +1,68 @@
+{
+ "country": "Sri Lanka",
+ "iso3": "LKA",
+ "system": "Unitary semi-presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-11-14",
+    "name": "2024 Sri Lankan parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-02-21",
+    "status": "due by",
+    "name": "Next Sri Lankan parliamentary election",
+    "rule": "Constitution art. 62 and 70: Parliament is dissolved five years after its first meeting (21 November 2024); the new one must meet within three months.",
+    "source": "https://www.constituteproject.org/constitution/Sri_Lanka_2015?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The President may dissolve Parliament earlier; 21 February 2030 is the last day for the new Parliament to meet, so the vote comes before it."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Preferential voting.",
+   "last": {
+    "date": "2024-09-21",
+    "name": "2024 Sri Lankan presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-08-23",
+    "status": "due by",
+    "name": "Next Sri Lankan presidential election",
+    "rule": "Constitution art. 30 and 31: five-year term; the poll is held one to two months before it expires (September 2029).",
+    "source": "https://www.constituteproject.org/constitution/Sri_Lanka_2015?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Sri_Lanka_2015?lang=en",
+  "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election",
+  "https://en.wikipedia.org/wiki/2024_Sri_Lankan_presidential_election"
+ ],
+ "review": [
+  "Presidential: counted from the 23 Sept 2024 assumption of office; a first-term President may also call the election after four years.",
+  "Constitution copy is the 2015 text; the 2022 amendment (not read) changed dissolution powers, not the five-year terms as far as known."
+ ],
+ "checked": "2026-12-23"
+}

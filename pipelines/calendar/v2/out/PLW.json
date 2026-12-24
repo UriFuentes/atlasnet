@@ -1,0 +1,93 @@
+{
+ "country": "Palau",
+ "iso3": "PLW",
+ "system": "Presidential republic without political parties",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2024-11-05",
+    "name": "2024 Palauan general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Palauan general election",
+    "rule": "Palau National Code, 23 PNC 1001: general elections are held every fourth year on the first Tuesday in November.",
+    "source": "https://www.idea.int/answer/ans684651161",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "House of Delegates",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2024-11-05",
+    "name": "2024 Palauan general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Palauan general election",
+    "rule": "Palau National Code, 23 PNC 1001: general elections are held every fourth year on the first Tuesday in November.",
+    "source": "https://www.idea.int/answer/ans684651161",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2024-11-05",
+    "name": "2024 Palauan general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Palauan general election",
+    "rule": "Palau National Code, 23 PNC 1001: general elections are held every fourth year on the first Tuesday in November.",
+    "source": "https://www.idea.int/answer/ans684651161",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.idea.int/answer/ans684651161",
+  "https://en.wikipedia.org/wiki/2024_Palauan_general_election",
+  "https://www.constituteproject.org/constitution/Palau_1992?lang=en"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The statute is quoted on an International IDEA page; the Palau National Code itself was not read. IPU's election page returned 403.",
+  "A January 2026 bill for an advisory referendum on US deportees showed up in search only; no date or enactment found, so no referendum is listed."
+ ]
+}

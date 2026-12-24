@@ -1,0 +1,43 @@
+{
+ "country": "Angola",
+ "iso3": "AGO",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "The head of the winning list becomes president; there is no separate presidential ballot.",
+   "last": {
+    "date": "2022-08-24",
+    "name": "2022 Angolan general election",
+    "certified": "2022-08-29"
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-08-31",
+    "status": "due by",
+    "name": "2027 Angolan general election",
+    "rule": "Constitution art. 112 (as amended by Law 18/21): the President calls the election; it is held preferably in the second half of August of the year the mandates end.",
+    "source": "https://www.tribunalconstitucional.ao/media/c3znxqcd/2021-leian-18_16-agosto_cra_so_txt.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 5,
+   "results_url": null,
+   "note": "No polling day set yet. The constitution names the second half of August 2027 as the preferred period."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.tribunalconstitucional.ao/media/c3znxqcd/2021-leian-18_16-agosto_cra_so_txt.pdf",
+  "https://www.aljazeera.com/news/2022/8/29/angola-ruling-party-wins-vote-and-president-a-second-term",
+  "https://www.constituteproject.org/constitution/Angola_2010?lang=en"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Art. 112(2) says 'preferencialmente', so 31 August is the preferred window's end, not an absolute bar. The constituteproject text on disk predates the 2021 revision (it says 30 days before the term ends) and was not used.",
+  "Certified date = CNE announcement of final results (Al Jazeera); the Constitutional Court dismissed the appeals afterwards."
+ ]
+}

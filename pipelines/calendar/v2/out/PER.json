@@ -1,0 +1,92 @@
+{
+ "country": "Peru",
+ "iso3": "PER",
+ "system": "Semi-presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "A runoff is held if no ticket wins an absolute majority.",
+   "last": {
+    "date": "2026-06-07",
+    "name": "2026 Peruvian presidential election runoff",
+    "certified": "2026-07-03"
+   },
+   "next": {
+    "date": "2031-04-13",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2031 Peruvian general election",
+    "rule": "Organic Elections Law art. 16: general elections are held every five years on the second Sunday of April.",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1870378-2",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Proportional representation in regional districts.",
+   "last": {
+    "date": "2026-04-12",
+    "name": "2026 Peruvian general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2031-04-13",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2031 Peruvian general election",
+    "rule": "Organic Elections Law art. 16: general elections are held every five years on the second Sunday of April.",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1870378-2",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Elected from a national district and regional districts.",
+   "last": {
+    "date": "2026-04-12",
+    "name": "2026 Peruvian general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2031-04-13",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2031 Peruvian general election",
+    "rule": "Organic Elections Law art. 16: general elections are held every five years on the second Sunday of April.",
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1870378-2",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://busquedas.elperuano.pe/dispositivo/NL/1870378-2",
+  "https://peru.justia.com/federales/leyes/26859-sep-29-1997/gdoc",
+  "https://www.gob.pe/institucion/jne/noticias/1414770-jne-proclama-a-keiko-fujimori-higuchi-como-presidenta-electa-de-la-republica"
+ ],
+ "review": [
+  "The El Peruano page is the 2020 decree calling the 2021 election, which quotes art. 16. Arts. 84-85 allow exceptions."
+ ],
+ "checked": "2026-12-23"
+}

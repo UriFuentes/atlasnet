@@ -1,0 +1,96 @@
+{
+ "country": "Fiji",
+ "iso3": "FJI",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament of Fiji",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Open-list proportional representation.",
+   "last": {
+    "date": "2022-12-14",
+    "name": "2022 Fijian general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-02-03",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Fijian general election",
+    "rule": "Constitution s. 58: Parliament lasts 4 years from its first meeting; s. 59: the writ is issued within 7 days of expiry or dissolution. The Elections Office gives 3 February 2027 as polling day.",
+    "source": "https://www.feo.org.fj/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 3,
+   "system_note": "Appointed by majority vote of Parliament.",
+   "last": {
+    "date": "2024-10-31",
+    "name": "2024 Fijian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-11-12",
+    "status": "due by",
+    "name": "Next Fijian presidential appointment",
+    "rule": "Constitution ss. 84-85: Parliament appoints the President, who holds office for 3 years.",
+    "source": "https://www.constituteproject.org/constitution/Fiji_2013?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted as three years from the day the President took office, 12 November 2024."
+  },
+  {
+   "type": "referendum",
+   "body": "National constitutional referendum",
+   "direct": true,
+   "term_years": null,
+   "system_note": null,
+   "last": {
+    "date": null,
+    "name": null,
+    "certified": null
+   },
+   "next": {
+    "date": "2027-02-03",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Fijian constitutional referendum",
+    "rule": "Held together with the general election, as announced by the Fijian Elections Office.",
+    "source": "https://www.feo.org.fj/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.feo.org.fj/",
+  "https://www.constituteproject.org/constitution/Fiji_2013?lang=en",
+  "https://pina.com.fj/2026/12/21/fiji-election-countdown-begins-as-pm-rabuka-advises-president-to-dissolve-parliament/",
+  "https://pina.com.fj/2026/12/18/fiji-pm-rabuka-confirms-03-february-date-for-election-and-referendum-writs/",
+  "https://en.wikipedia.org/wiki/President_of_Fiji"
+ ],
+ "review": [
+  "On 21 December the PM had advised dissolution and the writ; the proclamation was expected 24 December and the writ had not been seen issued. The Elections Office home page already shows 3 February 2027; recheck after the writ.",
+  "The 12 November 2024 start of the presidential term is from Wikipedia (President of Fiji).",
+  "An older hint had a referendum on 9 December 2026; the current date is with the election."
+ ],
+ "checked": "2026-12-23"
+}

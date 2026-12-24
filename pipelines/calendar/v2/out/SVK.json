@@ -1,0 +1,71 @@
+{
+ "country": "Slovakia",
+ "iso3": "SVK",
+ "system": "Unitary parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Council",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2023-09-30",
+    "name": "2023 Slovak parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-09-25",
+    "status": "due by",
+    "name": "2027 Slovak parliamentary election",
+    "rule": "Constitution art. 73: the National Council is elected for four years; 25 September 2027 is the last Saturday before the term runs out.",
+    "source": "https://www.mreast.eu/2026/10/rasi-names-sept-25-2027-as-slovak-election-date/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Speaker has named 25 September 2027 but has not yet formally called the election."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-04-06",
+    "name": "2024 Slovak presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-04-16",
+    "status": "due by",
+    "name": "2029 Slovak presidential election",
+    "rule": "Constitution art. 103: the first round is held no later than 60 days before the incumbent's term ends (15 June 2029).",
+    "source": "https://www.constituteproject.org/constitution/Slovakia_2017?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The date shown is the last day for the first round; a second round may follow."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Slovakia_2017?lang=en",
+  "https://www.mreast.eu/2026/10/rasi-names-sept-25-2027-as-slovak-election-date/",
+  "https://spravy.stvr.sk/2026/10/predseda-parlamentu-oznamil-kedy-by-sa-mali-konat-parlamentne-volby/",
+  "https://en.wikipedia.org/wiki/2024_Slovak_presidential_election",
+  "https://en.wikipedia.org/wiki/2027_Slovak_parliamentary_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Speaker Rasi's statement (STVR, mreast) is an announcement before the formal call; recorded as 'due by' rather than 'scheduled'. Switch to scheduled once the call is published (deadline reported as 7 June 2027).",
+  "Election law 180/2014 could not be read: zakonypreludi.sk returned 403; slov-lex gave only the portal page.",
+  "Term end 15 June 2029 counted from the 15 June 2024 swearing-in (Wikipedia)."
+ ]
+}

@@ -356,7 +356,10 @@
   "name": "Xi Jinping",
   "since": "2013-03-14",
   "sinceSrc": "https://en.wikipedia.org/wiki/Xi_Jinping",
-  "party": "Chinese Communist Party"
+  "party": "Chinese Communist Party",
+  "pos": "big-tent",
+  "posText": "Mixed: sources disagree, many say it fits neither side",
+  "posSrc": "https://en.wikipedia.org/wiki/Ideology_of_the_Chinese_Communist_Party#Political_positions"
  },
  "Colombia": {
   "name": "Abelardo de la Espriella",
@@ -418,7 +421,10 @@
   "since": "2018-04-19",
   "sinceSrc": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
   "note": "In the current post since 2019; head of state or government without a break since 2018",
-  "party": "Communist Party of Cuba"
+  "party": "Communist Party of Cuba",
+  "pos": "far-left",
+  "posText": "Far-left",
+  "posSrc": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Cuba"
  },
  "Curaçao": {
   "name": "Gilmar Pisas",

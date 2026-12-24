@@ -1,0 +1,70 @@
+{
+ "country": "Benin",
+ "iso3": "BEN",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 7,
+   "system_note": null,
+   "last": {
+    "date": "2026-01-11",
+    "name": "2026 Beninese parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": "2033-01-09",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2033 Beninese parliamentary election",
+    "rule": "Constitution art. 153-2 (2019): second Sunday of January of the election year; art. 80 (2025 revision): seven-year term.",
+    "source": "https://archives.beninwebtv.bj/2019/11/benin-lintegralite-de-la-loi-n2019-40-portant-modification-de-la-loi-n90-032-du-11-decembre-1990/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 7,
+   "system_note": null,
+   "last": {
+    "date": "2026-04-12",
+    "name": "2026 Beninese presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2033-04-10",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2033 Beninese presidential election",
+    "rule": "Constitution art. 153-3 (2019): second Sunday of April of the election year, runoff second Sunday of May; art. 42 (2025 revision): seven-year term.",
+    "source": "https://archives.beninwebtv.bj/2019/11/benin-lintegralite-de-la-loi-n2019-40-portant-modification-de-la-loi-n90-032-du-11-decembre-1990/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://archives.beninwebtv.bj/2019/11/benin-lintegralite-de-la-loi-n2019-40-portant-modification-de-la-loi-n90-032-du-11-decembre-1990/",
+  "https://oxygene-benin.bj/revision-constitutionnelle-voici-lintegralite-du-texte-adopte-par-les-deputes/",
+  "https://beninintelligent.bj/2019/11/17/gouvernance-integralite-du-code-electoral/",
+  "https://constitutionnet.org/news/benins-parliament-approves-constitutional-amendment-extending-terms-and-creating-senate"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Dates are computed from the 2019 rules (arts 153-2 and 153-3) and the 2025 seven-year terms; the published 2025 revision text showed no change to those two articles, but no consolidated official text was read. raw/cal/const has only the 1990 version.",
+  "The older data's 2033-01-11 is a Tuesday; the second Sunday of January 2033 is 9 January.",
+  "Senate (2025 revision) has appointed and ex officio members, so it is left out. Certification dates of the 2026 votes not looked up."
+ ]
+}

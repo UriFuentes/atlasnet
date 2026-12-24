@@ -1,0 +1,69 @@
+{
+ "country": "Moldova",
+ "iso3": "MDA",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Nationwide party-list proportional representation.",
+   "last": {
+    "date": "2025-09-28",
+    "name": "2025 Moldovan parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-12-28",
+    "status": "due by",
+    "name": "Next Moldovan parliamentary election",
+    "rule": "Constitution arts. 61(3) and 63: four-year term; the election is held no later than three months after the term expires or Parliament is dissolved.",
+    "source": "https://www.constituteproject.org/constitution/Moldova_2024?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Deadline counted from election day."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "A runoff between the top two if no one wins the first round.",
+   "last": {
+    "date": "2024-11-03",
+    "name": "2024 Moldovan presidential election (second round)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-02-24",
+    "status": "due by",
+    "name": "Next Moldovan presidential election",
+    "rule": "Constitution art. 90: expiry of the term leaves the office vacant; a new election is held within two months of the vacancy.",
+    "source": "https://www.constituteproject.org/constitution/Moldova_2024?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Moldova_2024?lang=en",
+  "https://a.cec.md/en",
+  "https://en.wikipedia.org/wiki/Elections_in_Moldova"
+ ],
+ "review": [
+  "Presidential: term counted from the oath of 24 December 2024 (not rechecked on an opened page). Search results say Electoral Code art. 135(2) allows the vote from 90 days before expiry, so autumn 2028 is likely; legis.md refused (403).",
+  "Parliament convened after election day; counting from the first sitting would give a later date than 28 December 2029.",
+  "No national referendum date found."
+ ],
+ "checked": "2026-12-23"
+}

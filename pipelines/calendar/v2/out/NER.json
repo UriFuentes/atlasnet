@@ -1,0 +1,46 @@
+{
+ "country": "Niger",
+ "iso3": "NER",
+ "system": "Military transitional government",
+ "elections": [
+  {
+   "type": "transition",
+   "body": "Return to constitutional rule",
+   "direct": true,
+   "term_years": null,
+   "system_note": "No election has been called and the form of the vote is not set.",
+   "last": {
+    "date": "2021-02-21",
+    "name": "2021 Nigerien presidential election (second round)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Return to constitutional rule",
+    "rule": null,
+    "source": "https://www.france24.com/en/africa/20250326-niger-s-junta-leader-tiani-sworn-in-as-president-for-five-year-transition-period",
+    "sourceType": "other",
+    "postponed": [
+     {
+      "from": "Within three years (pledge of August 2023)",
+      "source": "https://www.aljazeera.com/news/2023/8/20/niger-coup-leader-proposes-three-year-transition-to-civilian-rule"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No election date has been set. The five-year transition runs to 26 March 2030, and its charter allows that to be adjusted for security reasons."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.france24.com/en/africa/20250326-niger-s-junta-leader-tiani-sworn-in-as-president-for-five-year-transition-period",
+  "https://www.aljazeera.com/news/2023/8/20/niger-coup-leader-proposes-three-year-transition-to-civilian-rule"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "DECIDED 2026-12-23: no date shown, because the end of the transition (26 March 2030) is not a promised vote. The charter text itself was not read; the 2017 constitution on disk is replaced and was not used."
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "country": "Pitcairn Is.",
+ "iso3": "PCN",
+ "system": "British Overseas Territory",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Island Council",
+   "direct": true,
+   "term_years": 2,
+   "system_note": null,
+   "last": {
+    "date": "2025-11-05",
+    "name": "2025 Pitcairnese general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-11-15",
+    "status": "due by",
+    "name": "2027 Pitcairnese general election (Deputy Mayor and councillors)",
+    "rule": "Local Government Ordinance (Cap. 11), ss. 5, 11A and 13: the vote is between 1 and 15 November; 2009 and every second year after are election years for the Deputy Mayor and councillors.",
+    "source": "https://www.government.pn/s/Cap-11-Local-Government.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.government.pn/laws",
+   "note": null
+  },
+  {
+   "type": "governor",
+   "body": "Mayor",
+   "direct": true,
+   "term_years": 3,
+   "system_note": null,
+   "last": {
+    "date": "2025-11-05",
+    "name": "2025 Pitcairnese mayoral election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-11-15",
+    "status": "due by",
+    "name": "2028 Pitcairnese mayoral election",
+    "rule": "Local Government Ordinance (Cap. 11), ss. 4 and 11A: the vote is between 1 and 15 November; 2010 and every third year after are election years for the Mayor.",
+    "source": "https://www.government.pn/s/Cap-11-Local-Government.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.government.pn/laws",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.government.pn/s/Cap-11-Local-Government.pdf",
+  "https://www.government.pn/laws",
+  "https://en.wikipedia.org/wiki/2025_Pitcairnese_general_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The ordinance is the 2017 revised edition published on government.pn; later amendments were not checked. PacLII returned 403.",
+  "The old data's 2028 date for the Council and the 3-year council term are wrong: councillors serve 2 years, the Mayor 3.",
+  "The island calls its head of government Mayor; listed with type 'governor'."
+ ]
+}

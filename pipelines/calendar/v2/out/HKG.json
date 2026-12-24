@@ -1,0 +1,71 @@
+{
+ "country": "Hong Kong",
+ "iso3": "HKG",
+ "system": "Special administrative region of China with an executive-led government",
+ "elections": [
+  {
+   "type": "governor",
+   "body": "Chief Executive",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Chosen by the 1,500-member Election Committee and appointed by the central government in Beijing.",
+   "last": {
+    "date": "2022-05-08",
+    "name": "2022 Hong Kong Chief Executive election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-03-28",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Hong Kong Chief Executive election",
+    "rule": "Chief Executive Election Ordinance, s. 10(1): the Sunday on or just before the first day of the 95 days ending when the term expires (30 June 2027).",
+    "source": "https://www.info.gov.hk/gia/general/202204/06/P2022040600489.htm",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.elections.gov.hk/",
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "Legislative Council",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Only 20 of the 90 seats are directly elected; the rest are chosen by the Election Committee and functional constituencies.",
+   "last": {
+    "date": "2025-12-07",
+    "name": "2025 Hong Kong legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-12-31",
+    "status": "due by",
+    "name": "Next Hong Kong legislative election",
+    "rule": "Basic Law, art. 69: four-year term; the current Council's term began on 1 January 2026.",
+    "source": "https://www.basiclaw.gov.hk/en/basiclaw/chapter4.html",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.elections.gov.hk/",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.info.gov.hk/gia/general/202204/06/P2022040600489.htm",
+  "https://www.basiclaw.gov.hk/en/basiclaw/chapter4.html",
+  "https://www.info.gov.hk/gia/general/202512/08/P2025120800434.htm",
+  "https://www.news.gov.hk/chi/2026/07/20260728/20260728_122223_950.html",
+  "https://en.wikisource.org/wiki/Chief_Executive_Election_Ordinance",
+  "https://en.wikipedia.org/wiki/2022_Hong_Kong_Chief_Executive_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "28 March 2027 is computed from s. 10(1); the government announced March 2027 and no gazette notice naming the day was found. elegislation.gov.hk needs JavaScript; rule read in the government's 2022 LegCo answer and Wikisource.",
+  "LegCo latest is the end of the four-year term; the LegCo Ordinance text on the latest polling day was not read, so the real last polling day is probably earlier."
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "country": "Ukraine",
+ "iso3": "UKR",
+ "system": "Semi-presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Verkhovna Rada",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2019-07-21",
+    "name": "2019 Ukrainian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Next Ukrainian parliamentary election",
+    "rule": null,
+    "source": "https://www.constituteproject.org/constitution/Ukraine_2019?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No elections can be held under martial law, and the Rada's mandate continues until a new one is elected after it is lifted. No date has been set."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds.",
+   "last": {
+    "date": "2019-04-21",
+    "name": "2019 Ukrainian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Next Ukrainian presidential election",
+    "rule": null,
+    "source": "https://www.constituteproject.org/constitution/Ukraine_2019?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The vote due in 2024 was not held because of martial law. No date has been set."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Ukraine_2019?lang=en",
+  "https://en.wikipedia.org/wiki/Next_Ukrainian_presidential_election",
+  "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Pages tried: https://www.constituteproject.org/constitution/Ukraine_2019?lang=en, https://en.wikipedia.org/wiki/Next_Ukrainian_presidential_election, https://en.wikipedia.org/wiki/Next_Ukrainian_parliamentary_election, https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/, https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80 (405), https://www.rada.gov.ua/ (no response).",
+  "Martial law was reported extended to 29 January 2027 (search results: Interfax-Ukraine, ukranews). Zelensky said on 15-16 December 2026 that a vote needs a 60-90 day ceasefire (Defense News)."
+ ]
+}

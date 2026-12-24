@@ -1,0 +1,43 @@
+{
+ "country": "New Caledonia",
+ "iso3": "NCL",
+ "system": "French collectivity with its own Congress",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Congress of New Caledonia",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Elected through the provincial assembly elections.",
+   "last": {
+    "date": "2026-06-28",
+    "name": "2026 New Caledonian provincial elections",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-06-28",
+    "status": "due by",
+    "name": "Next New Caledonian provincial elections",
+    "rule": "Congress members serve five-year terms.",
+    "source": "https://en.wikipedia.org/wiki/Congress_of_New_Caledonia",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from election day. Earlier votes were postponed several times."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Congress_of_New_Caledonia",
+  "https://en.wikipedia.org/wiki/2026_New_Caledonian_legislative_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Organic law 99-209 was not read: legifrance.gouv.fr refused (403). thediplomat.com refused WebFetch (403).",
+  "The referendum on the Bougival / Elysée-Oudinot accord has no date (search results: postponed indefinitely), so none is listed.",
+  "Certification date of the June 2026 vote not found."
+ ]
+}

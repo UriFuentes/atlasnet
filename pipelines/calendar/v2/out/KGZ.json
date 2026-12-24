@@ -1,0 +1,72 @@
+{
+ "country": "Kyrgyzstan",
+ "iso3": "KGZ",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds if no candidate wins a majority.",
+   "last": {
+    "date": "2021-01-10",
+    "name": "2021 Kyrgyz presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-01-27",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Kyrgyz presidential election",
+    "rule": "Constitutional law on presidential and Jogorku Kenesh elections: regular presidential voting is on the fourth Wednesday of January of the year the term ends.",
+    "source": "https://shailoo.gov.kg/kg/election/vybory-yanvar-2027/schedule/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://shailoo.gov.kg/",
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "Jogorku Kenesh (Supreme Council)",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "90 seats in multi-member constituencies.",
+   "last": {
+    "date": "2025-11-30",
+    "name": "2025 Kyrgyz early parliamentary election",
+    "certified": "2025-12-10"
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-11-27",
+    "status": "due by",
+    "name": "Next Kyrgyz parliamentary election",
+    "rule": "Constitutional law on elections: regular voting is on a Wednesday of the month in which the five-year term ends, counted from election day (30 November 2025).",
+    "source": "https://shailoo.gov.kg/ru/konstitucionnye-zakony-kr/konstitucionnye-zakony-kr/O_vyborah_Pr-1913/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 10,
+   "results_url": "https://shailoo.gov.kg/",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://shailoo.gov.kg/kg/election/vybory-yanvar-2027/schedule/",
+  "https://shailoo.gov.kg/ru/konstitucionnye-zakony-kr/konstitucionnye-zakony-kr/O_vyborah_Pr-1913/",
+  "https://economist.kg/vlast/2025/12/10/tsientrizbirkom-utvierdil-itoghi-dosrochnykh-vyborov-v-zhoghorku-kieniesh/",
+  "https://economist.kg/vlast/2026/09/08/vybory-po-sredam-reglament-zhk/",
+  "https://www.constituteproject.org/constitution/Kyrgyz_Republic_2021"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Next parliamentary latest = last Wednesday of November 2030; Wikipedia's list says Feb 2031, which does not match the law text on the commission's site.",
+  "cbd.minjust.gov.kg did not respond; the law was read on shailoo.gov.kg.",
+  "Term 5 years is the current rule; the president elected in 2021 serves a six-year mandate (counted as his first term by a February 2026 court ruling, per Wikipedia).",
+  "Certification date 2025-12-10 is from the economist.kg report of the CEC decision; one constituency (No. 13) was rerun on 1 March 2026 (by-election, left out)."
+ ]
+}

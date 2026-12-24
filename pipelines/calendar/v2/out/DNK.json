@@ -1,0 +1,42 @@
+{
+ "country": "Denmark",
+ "iso3": "DNK",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Folketing",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2026-03-24",
+    "name": "2026 Danish general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-03-23",
+    "status": "due by",
+    "name": "Next Danish general election",
+    "rule": "Constitution s.32: Folketing members are elected for four years; the election must be held on or before 23 March 2030.",
+    "source": "https://en.wikipedia.org/wiki/Next_Danish_general_election",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Prime Minister can call an election earlier."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Next_Danish_general_election",
+  "https://www.constituteproject.org/constitution/Denmark_1953?lang=en"
+ ],
+ "review": [
+  "The exact day 23 March 2030 comes from Wikipedia; the constitution (local copy) gives only the four-year period and the Folketing Election Act was not opened. The Commission/ministry site was not tried.",
+  "A search found no dated referendum."
+ ],
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,69 @@
+{
+ "country": "Yemen",
+ "iso3": "YEM",
+ "system": "Semi-presidential republic, divided by civil war",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 6,
+   "system_note": null,
+   "last": {
+    "date": "2003-04-27",
+    "name": "2003 Yemeni parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Next Yemeni parliamentary election",
+    "rule": null,
+    "source": null,
+    "sourceType": null,
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No election date is set. The constitution lets the House elected in 2003 continue while extraordinary circumstances prevent a vote."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 7,
+   "system_note": null,
+   "last": {
+    "date": "2012-02-21",
+    "name": "2012 Yemeni presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Next Yemeni presidential election",
+    "rule": null,
+    "source": null,
+    "sourceType": null,
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No election date is set. Since April 2022 a Presidential Leadership Council has held the president's powers."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Yemen_2015?lang=en",
+  "https://en.wikipedia.org/wiki/Next_Yemeni_parliamentary_election",
+  "https://en.wikipedia.org/wiki/Next_Yemeni_presidential_election",
+  "https://en.wikipedia.org/wiki/Elections_in_Yemen"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Pages tried: https://www.constituteproject.org/constitution/Yemen_2015?lang=en ; https://en.wikipedia.org/wiki/Next_Yemeni_parliamentary_election ; https://en.wikipedia.org/wiki/Next_Yemeni_presidential_election ; https://en.wikipedia.org/wiki/Elections_in_Yemen ; https://en.wikipedia.org/wiki/2003_Yemeni_parliamentary_election ; https://en.wikipedia.org/wiki/2012_Yemeni_presidential_election ; https://commonslibrary.parliament.uk/research-briefings/cbp-10427/ (403).",
+  "The appointed Shura Council is left out. No Yemeni official site was tried."
+ ]
+}

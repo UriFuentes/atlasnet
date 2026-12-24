@@ -1,0 +1,14 @@
+{
+ "country": "Vatican",
+ "iso3": "VAT",
+ "system": "Unitary theocratic elective absolute monarchy",
+ "elections": [],
+ "none_reason": "The pope is elected by the College of Cardinals only when the see is vacant, so no election is scheduled.",
+ "sources": [
+  "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+ ],
+ "review": [
+  "The conclave is an election of the head of state by cardinals, with no date or term; treated as no scheduled election. DECIDED 2026-12-23: text only."
+ ],
+ "checked": "2026-12-23"
+}

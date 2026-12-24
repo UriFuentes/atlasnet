@@ -1,0 +1,70 @@
+{
+ "country": "Bangladesh",
+ "iso3": "BGD",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Jatiya Sangsad",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "300 constituency seats are directly elected; 50 seats reserved for women are filled by the members.",
+   "last": {
+    "date": "2026-02-12",
+    "name": "2026 Bangladeshi general election",
+    "certified": "2026-02-13"
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-03-11",
+    "status": "due by",
+    "name": "Next Bangladeshi general election",
+    "rule": "Constitution, arts. 72(3) and 123(3): Parliament ends five years after its first sitting and the election is held in the 90 days before that.",
+    "source": "https://www.constituteproject.org/constitution/Bangladesh_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 1,
+   "results_url": null,
+   "note": "The current parliament first sat on 12 March 2026; an earlier dissolution would bring the vote forward."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the members of the Jatiya Sangsad.",
+   "last": {
+    "date": "2026-08-20",
+    "name": "2026 Bangladeshi presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-06-21",
+    "status": "due by",
+    "name": "Next Bangladeshi presidential election",
+    "rule": "Constitution, arts. 50 and 123(1): five-year term; the successor is elected 90 to 60 days before it expires.",
+    "source": "https://www.constituteproject.org/constitution/Bangladesh_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Bangladesh_2018?lang=en",
+  "https://en.prothomalo.com/bangladesh/parliament/up4cx7nzbb",
+  "https://en.prothomalo.com/bangladesh/government/52ijfr7pig"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Presidential latest is counted from the oath on 21 August 2026 (date from search results: Prothom Alo, Dhaka Tribune; pages not opened).",
+  "2026 presidential certification date not found, left null.",
+  "July Charter referendum approved an upper house (proportional, not a direct vote); the government disputes the implementation order and no such election is set, so it is left out (from search results only).",
+  "ecs.gov.bd answered 403, so no results_url."
+ ]
+}

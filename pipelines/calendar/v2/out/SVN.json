@@ -1,0 +1,98 @@
+{
+ "country": "Slovenia",
+ "iso3": "SVN",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2026-03-22",
+    "name": "2026 Slovenian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-03-26",
+    "status": "due by",
+    "name": "Next Slovenian parliamentary election",
+    "rule": "Constitution art. 81: elected no later than 15 days before four years have passed since the Assembly's first session, held on 10 April 2026.",
+    "source": "https://www.constituteproject.org/constitution/Slovenia_2021?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.dvk-rs.si",
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds if no candidate wins a majority.",
+   "last": {
+    "date": "2022-11-13",
+    "name": "2022 Slovenian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-12-07",
+    "status": "due by",
+    "name": "2027 Slovenian presidential election",
+    "rule": "Constitution art. 103: elected no later than 15 days before the sitting president's five-year term ends. The current president took the oath on 22 December 2022.",
+    "source": "https://www.constituteproject.org/constitution/Slovenia_2021?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.dvk-rs.si",
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "National Council",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by electors from local communities and interest organisations.",
+   "last": {
+    "date": null,
+    "name": "2022 Slovenian National Council election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-12-11",
+    "status": "due by",
+    "name": "2027 Slovenian National Council election",
+    "rule": "National Council Act: members serve five years; general elections are called 135 to 75 days before the term ends. The Council first met on 12 December 2022.",
+    "source": "https://www.ds-rs.si/en/about-national-council/general/elections",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Slovenia_2021?lang=en",
+  "https://www.ds-rs.si/en/about-national-council/general/elections",
+  "https://www.predsednica-slo.si/en/news/address-of-newly-elected-president-natasa-pirc-musar-at-a-ceremony-at-the-national-assembly",
+  "https://en.wikipedia.org/wiki/Marko_Lotri%C4%8D",
+  "https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election",
+  "https://en.wikipedia.org/wiki/National_Council_(Slovenia)"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "National Council deadline: a search summary of the National Council Act says at least 15 days before the term ends (latest 27 November 2027), but PISRS refused (407) so it could not be read; the page uses the end of the term.",
+  "Wikipedia says the presidential election is due by October 2027; the constitution allows until December.",
+  "The exact day of the 2022 National Council election was not confirmed on an opened page (a search summary of IPU says 23 November 2022).",
+  "The 10 April 2026 first session rests on Wikipedia and Euronews. No new referendum date was found."
+ ]
+}

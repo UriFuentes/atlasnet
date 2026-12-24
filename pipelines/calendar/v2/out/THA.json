@@ -1,0 +1,69 @@
+{
+ "country": "Thailand",
+ "iso3": "THA",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Constituency and party-list seats.",
+   "last": {
+    "date": "2026-02-08",
+    "name": "2026 Thai general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-03-25",
+    "status": "due by",
+    "name": "Next Thai general election",
+    "rule": "Constitution, ss. 99 and 102: four-year term from election day; election called within 45 days of expiry.",
+    "source": "https://www.constituteproject.org/constitution/Thailand_2017?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The House can be dissolved early."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "200 senators are chosen by and among applicants from 20 occupational and social groups, in district, provincial and national rounds.",
+   "last": {
+    "date": "2024-06-26",
+    "name": "2024 Thai Senate selection",
+    "certified": "2024-07-10"
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": null,
+    "rule": null,
+    "source": "https://www.constituteproject.org/constitution/Thailand_2017?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Senate's five-year term ends on 9 July 2029. A new selection follows, but the constitution sets no deadline for it."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Thailand_2017?lang=en",
+  "https://en.wikipedia.org/wiki/2026_Thai_general_election",
+  "https://en.wikipedia.org/wiki/2024_Thai_Senate_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "8 February 2030 + 45 days = 25 March 2030. Constitutional Court upheld the February 2026 vote on 28 September 2026 (search results).",
+  "Constitution rewrite referendums 2 and 3 have no date.",
+  "DECIDED under the owner's rules (indirect votes listed, no legal deadline means no date): the Senate is listed without a date. Constitution s. 109: five years from the announcement of the result, then a new selection under s. 107. Last national round 26 June 2024 and announcement 10 July 2024: https://en.wikipedia.org/wiki/2024_Thai_Senate_election (opened)."
+ ]
+}

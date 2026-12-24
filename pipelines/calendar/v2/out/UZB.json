@@ -1,0 +1,93 @@
+{
+ "country": "Uzbekistan",
+ "iso3": "UZB",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Legislative Chamber",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-10-27",
+    "name": "2024 Uzbekistani parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-10-21",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Uzbek parliamentary election",
+    "rule": "Constitution, art. 128: elections are held on the first Sunday of the third ten-day period of October in the year the term expires.",
+    "source": "https://www.constituteproject.org/constitution/Uzbekistan_2023?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by joint meetings of local council deputies; 9 more are appointed by the President.",
+   "last": {
+    "date": "2024-11-12",
+    "name": "2024 Uzbek Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-11-21",
+    "status": "due by",
+    "name": "Next Uzbek Senate election",
+    "rule": "Electoral Code, art. 76: senators are elected within a month after the election of the local councils.",
+    "source": "https://www.uzdaily.uz/en/senate-elections-scheduled-for-7-12-november",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 7,
+   "system_note": null,
+   "last": {
+    "date": "2023-07-09",
+    "name": "2023 Uzbek presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-10-27",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Uzbek presidential election",
+    "rule": "Constitution, arts. 106 and 128: seven-year term; elections on the first Sunday of the third ten-day period of October in the year the term expires.",
+    "source": "https://www.constituteproject.org/constitution/Uzbekistan_2023?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Uzbekistan_2023?lang=en",
+  "https://www.uzdaily.uz/en/senate-elections-scheduled-for-7-12-november"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Art. 128 gives 27 Oct 2030 for the president although the 2023 vote was in July; older hints said July 2030.",
+  "Electoral Code itself not opened; the Senate rule is as quoted by UzDaily. Local councils are elected the same day as the Legislative Chamber (art. 128).",
+  "Senate last date is the end of the scheduled 7-12 Nov 2024 window."
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "country": "Lithuania",
+ "iso3": "LTU",
+ "system": "Unitary semi-presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Seimas",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "71 constituency seats (with run-offs two weeks later) and 70 list seats.",
+   "last": {
+    "date": "2024-10-27",
+    "name": "2024 Lithuanian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-10-08",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Lithuanian parliamentary election",
+    "rule": "Constitution arts. 55 and 57: four-year term; regular elections are held on the second Sunday of October of the year the term expires.",
+    "source": "https://www.constituteproject.org/constitution/Lithuania_2022?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds if nobody wins the first.",
+   "last": {
+    "date": "2024-05-26",
+    "name": "2024 Lithuanian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-05-13",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Lithuanian presidential election",
+    "rule": "Constitution art. 80: regular elections are held on the last Sunday two months before the term expires.",
+    "source": "https://en.wikipedia.org/wiki/2029_Lithuanian_presidential_election",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Lithuania_2022?lang=en",
+  "https://en.wikipedia.org/wiki/2029_Lithuanian_presidential_election",
+  "https://en.wikipedia.org/wiki/2028_Lithuanian_parliamentary_election",
+  "https://en.wikipedia.org/wiki/2024_Lithuanian_parliamentary_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "vrk.lt returned 403 to curl, so certification dates are null and the 13 May 2029 date rests on Wikipedia applying art. 80.",
+  "A family-definition referendum proposal is stalled (LRT, seen only in a search summary); no national referendum is set."
+ ]
+}

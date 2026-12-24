@@ -1,0 +1,69 @@
+{
+ "country": "Portugal",
+ "iso3": "PRT",
+ "system": "Unitary semi-presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Assembly of the Republic",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2025-05-18",
+    "name": "2025 Portuguese legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-10-14",
+    "status": "due by",
+    "name": "Next Portuguese legislative election",
+    "rule": "Electoral law for the Assembly (Lei 14/79), art. 19: elections for a new legislature are held between 14 September and 14 October of the year the legislature ends.",
+    "source": "https://www.cm-amarante.pt/wp-content/uploads/2025/04/Legislacao-eleitoral-e-complementar_AR2025.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The President can dissolve the Assembly earlier."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Runoff if no candidate has a majority.",
+   "last": {
+    "date": "2026-02-08",
+    "name": "2026 Portuguese presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-03-08",
+    "status": "due by",
+    "name": "Next Portuguese presidential election",
+    "rule": "Constitution art. 125: elected in the 60 days before the predecessor's term ends; art. 128: five-year term (current one began 9 March 2026).",
+    "source": "https://www.constituteproject.org/constitution/Portugal_2005?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Portugal_2005?lang=en",
+  "https://www.cm-amarante.pt/wp-content/uploads/2025/04/Legislacao-eleitoral-e-complementar_AR2025.pdf",
+  "https://en.wikipedia.org/wiki/Next_Portuguese_legislative_election",
+  "https://en.wikipedia.org/wiki/2031_Portuguese_presidential_election"
+ ],
+ "review": [
+  "Electoral law read in the Interior Ministry (SGMAI) compilation hosted by Amarante municipality; diariodarepublica.pt page came back empty.",
+  "Presidential: 9 March 2026 inauguration from search results; Wikipedia expects January 2031."
+ ],
+ "checked": "2026-12-23"
+}

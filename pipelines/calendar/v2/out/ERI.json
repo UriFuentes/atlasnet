@@ -1,0 +1,17 @@
+{
+ "country": "Eritrea",
+ "iso3": "ERI",
+ "system": "One-party presidential state",
+ "elections": [],
+ "none_reason": "Eritrea has held no national election since independence in 1993 and none is scheduled; the 1997 constitution that provides for them has not been implemented.",
+ "sources": [
+  "https://www.hrw.org/world-report/2026/country-chapters/eritrea",
+  "https://freedomhouse.org/country/eritrea/freedom-world/2026",
+  "https://en.wikipedia.org/wiki/Elections_in_Eritrea",
+  "https://www.constituteproject.org/constitution/Eritrea_1997?lang=en"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The 1997 constitution (five-year National Assembly that elects the President) has not been implemented, so no deadline is derived from it. Wikipedia also reports local and regional votes, which are out of scope. IPU Parline returned 403."
+ ]
+}

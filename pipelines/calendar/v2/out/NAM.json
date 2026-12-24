@@ -1,0 +1,95 @@
+{
+ "country": "Namibia",
+ "iso3": "NAM",
+ "system": "Presidential republic with a two-chamber parliament",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Closed-list proportional representation.",
+   "last": {
+    "date": "2024-11-27",
+    "name": "2024 Namibian general election",
+    "certified": "2024-12-03"
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-03-20",
+    "status": "due by",
+    "name": "Next Namibian general election",
+    "rule": "Constitution art. 50: a National Assembly lasts at most five years (first sitting 20 March 2025); within 90 days if dissolved.",
+    "source": "https://www.constituteproject.org/constitution/Namibia_2014?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.ecn.na/",
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Absolute majority needed.",
+   "last": {
+    "date": "2024-11-27",
+    "name": "2024 Namibian presidential election",
+    "certified": "2024-12-03"
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-03-20",
+    "status": "due by",
+    "name": "Next Namibian presidential election",
+    "rule": "Constitution art. 29: five-year term, held with the National Assembly election.",
+    "source": "https://www.constituteproject.org/constitution/Namibia_2014?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.ecn.na/",
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "National Council",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Each of the 14 regional councils chooses three of its members.",
+   "last": {
+    "date": null,
+    "name": "Seventh National Council, chosen after the 26 November 2025 regional elections",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-11-26",
+    "status": "due by",
+    "name": "Next National Council election",
+    "rule": "Constitution art. 70: members hold their seats for five years from the date of their election.",
+    "source": "https://www.constituteproject.org/constitution/Namibia_2014?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from the 26 November 2025 regional elections; the current members were sworn in on 12 December 2025."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Namibia_2014?lang=en",
+  "https://parliament.na/wp-content/uploads/2025/03/Minutes-20-March-25.pdf",
+  "https://nbcnews.na/node/114125",
+  "https://en.wikipedia.org/wiki/2024_Namibian_general_election",
+  "https://en.wikipedia.org/wiki/National_Council_(Namibia)"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Namibia has in practice voted in November before the term ends; the constitution's last day (March 2030) is used. The Electoral Act was not opened.",
+  "The exact day the regional councils chose National Council members was not found."
+ ]
+}

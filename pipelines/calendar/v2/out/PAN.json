@@ -1,0 +1,67 @@
+{
+ "country": "Panama",
+ "iso3": "PAN",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-05-05",
+    "name": "2024 Panamanian general election (presidential)",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-05-06",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Panamanian general election",
+    "rule": "Electoral Code art. 334: general elections are held on the first Sunday of May every five years (the following Sunday if that is 1 May).",
+    "source": "https://cdn.corprensa.com/la-prensa/uploads/2022/05/31/Calendario%20electoral.pdf",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-05-05",
+    "name": "2024 Panamanian general election (National Assembly)",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-05-06",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Panamanian general election",
+    "rule": "Electoral Code art. 334: general elections are held on the first Sunday of May every five years (the following Sunday if that is 1 May).",
+    "source": "https://cdn.corprensa.com/la-prensa/uploads/2022/05/31/Calendario%20electoral.pdf",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://cdn.corprensa.com/la-prensa/uploads/2022/05/31/Calendario%20electoral.pdf",
+  "https://www.constituteproject.org/constitution/Panama_2004?lang=en"
+ ],
+ "review": [
+  "The source is a copy of the Electoral Tribunal bulletin (2024 election decree, quoting art. 334) hosted by La Prensa; the gazette site served a bot check.",
+  "A constituent process announced for 2027 (search results only, referendum not before 2028, no date set) is not listed; recheck in 2027."
+ ],
+ "checked": "2026-12-23"
+}

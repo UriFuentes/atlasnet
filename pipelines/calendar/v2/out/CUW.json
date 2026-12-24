@@ -1,0 +1,41 @@
+{
+ "country": "Curaçao",
+ "iso3": "CUW",
+ "system": "Constituent country of the Kingdom of the Netherlands; parliamentary democracy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament of Curaçao",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Proportional representation in one island-wide constituency.",
+   "last": {
+    "date": "2025-03-21",
+    "name": "2025 Curaçao general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-05-11",
+    "status": "due by",
+    "name": "Next Curaçao general election",
+    "rule": "Staatsregeling, art. 41: the Estates sit for four years; art. 53: they can be dissolved earlier, with a new Estates meeting within three months.",
+    "source": "https://kse.cw/wp-content/uploads/2024/09/PDF-3_Staatsregeling-Curacao.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Parliament can be dissolved early."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://kse.cw/wp-content/uploads/2024/09/PDF-3_Staatsregeling-Curacao.pdf",
+  "https://en.wikipedia.org/wiki/Parliament_of_Cura%C3%A7ao"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "latest = end of the four-year term counted from installation on 11 May 2025 (Wikipedia). The vote is held before that; the electoral ordinance fixing the day was not read."
+ ]
+}

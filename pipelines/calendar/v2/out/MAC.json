@@ -1,0 +1,68 @@
+{
+ "country": "Macao",
+ "iso3": "MAC",
+ "system": "Special administrative region of China with a unicameral Legislative Assembly",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Legislative Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Only 14 of the 33 seats are directly elected; 12 are indirectly elected and 7 appointed.",
+   "last": {
+    "date": "2025-09-14",
+    "name": "2025 Macanese legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-10-15",
+    "status": "due by",
+    "name": "Next Macanese legislative election",
+    "rule": "Basic Law, art. 69: the Legislative Assembly's term is four years.",
+    "source": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383835.htm",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "governor",
+   "body": "Chief Executive",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Chosen by an Election Committee and appointed by China's central government.",
+   "last": {
+    "date": "2024-10-13",
+    "name": "2024 Macanese Chief Executive election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-12-19",
+    "status": "due by",
+    "name": "Next Macanese Chief Executive election",
+    "rule": "Basic Law, art. 48: the Chief Executive's term is five years.",
+    "source": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383835.htm",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383835.htm",
+  "https://en.wikipedia.org/wiki/Legislative_Assembly_of_Macau",
+  "https://en.wikipedia.org/wiki/2024_Macanese_Chief_Executive_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Legislative latest = end of the term counted from 16 Oct 2025 (president of the new Assembly elected, Wikipedia); the vote is normally held before, probably September 2029. The electoral law was not read.",
+  "Chief Executive latest = last day of the term that began 20 Dec 2024. Added although the older file left it out, since indirect governor votes are included."
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "country": "Germany",
+ "iso3": "DEU",
+ "system": "Federal parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Bundestag",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Mixed-member proportional representation.",
+   "last": {
+    "date": "2025-02-23",
+    "name": "2025 German federal election",
+    "certified": "2025-03-14"
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-03-25",
+    "status": "due by",
+    "name": "Next German federal election",
+    "rule": "Basic Law art. 39(1): the new election is held 46 to 48 months after the term began (25 March 2025); within 60 days if the Bundestag is dissolved.",
+    "source": "https://www.gesetze-im-internet.de/gg/art_39.html",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 19,
+   "results_url": "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/29_25_endgueltiges-ergebnis.html",
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "Federal President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Chosen by the Federal Convention: all Bundestag members and an equal number of delegates elected by the state parliaments.",
+   "last": {
+    "date": "2022-02-13",
+    "name": "2022 German presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-01-30",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 German presidential election",
+    "rule": "Basic Law art. 54(4); date set by the President of the Bundestag on 26 February 2026.",
+    "source": "https://www.bundestag.de/presse/pressemitteilungen/2026/pm-260226-bundesversammlung-1150358",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.bundestag.de/presse/pressemitteilungen/2026/pm-260226-bundesversammlung-1150358",
+  "https://www.gesetze-im-internet.de/gg/art_39.html",
+  "https://www.gesetze-im-internet.de/gg/art_54.html",
+  "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/29_25_endgueltiges-ergebnis.html",
+  "https://www.bundestag.de/dokumente/textarchiv/2025/kw11-de-sondersitzung-1056228",
+  "https://en.wikipedia.org/wiki/Next_German_federal_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Bundestag term start (25 March 2025) taken from a bundestag.de article announcing the constituent sitting; the Bundesrat is appointed by state governments and left out."
+ ]
+}

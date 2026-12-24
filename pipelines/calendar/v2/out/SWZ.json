@@ -1,0 +1,67 @@
+{
+ "country": "Eswatini",
+ "iso3": "SWZ",
+ "system": "Absolute monarchy with a non-party parliament",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Non-party constituency (tinkhundla) vote; the King appoints further members.",
+   "last": {
+    "date": "2023-09-29",
+    "name": "2023 Eswatini general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-10-05",
+    "status": "due by",
+    "name": "Next Eswatini general election",
+    "rule": "Constitution s.134(2): Parliament stands dissolved five years less two months after the first meeting of the House; s.133: the general election is held within 60 days of dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Swaziland_2005?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The King can dissolve Parliament earlier."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Ten of the Senators are elected by the members of the House of Assembly; the King appoints the others.",
+   "last": {
+    "date": "2023-10-12",
+    "name": "2023 Eswatini Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-11-04",
+    "status": "due by",
+    "name": "Next Eswatini Senate election",
+    "rule": "Constitution: the House elects ten Senators at its first meeting; a session of Parliament starts within 30 days of the general election.",
+    "source": "https://www.constituteproject.org/constitution/Swaziland_2005?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Swaziland_2005?lang=en",
+  "https://parliament.gov.sz/media/videos/"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "First meeting of the House taken as 6 October 2023 (parliament media index: swearing-in of members). 6 Oct 2023 + 5 years - 2 months = 6 Aug 2028; + 60 days = 5 Oct 2028. Senate: + 30 days = 4 Nov 2028.",
+  "Parliament order paper PDFs could not be read (certificate or connection error). The Elections and Boundaries Commission has announced no 2028 date in search results."
+ ]
+}

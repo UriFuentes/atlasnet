@@ -1,0 +1,124 @@
+{
+ "country": "Switzerland",
+ "iso3": "CHE",
+ "system": "Federal directorial republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Council",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2023-10-22",
+    "name": "2023 Swiss federal election (National Council)",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-10-24",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Swiss federal election",
+    "rule": null,
+    "source": "https://www.ch.ch/en/elections2027/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.bfs.admin.ch/",
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Council of States",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2023-10-22",
+    "name": "2023 Swiss Council of States election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-10-24",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Swiss federal election",
+    "rule": null,
+    "source": "https://www.ch.ch/en/elections2027/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.bfs.admin.ch/",
+   "note": "Each canton sets its own rules for the Council of States; second rounds can follow the federal election date."
+  },
+  {
+   "type": "referendum",
+   "body": "Popular vote",
+   "direct": true,
+   "term_years": null,
+   "system_note": null,
+   "last": {
+    "date": "2026-11-29",
+    "name": "Swiss federal popular votes of 29 November 2026",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-02-28",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Swiss federal popular votes of 28 February 2027",
+    "rule": null,
+    "source": "https://www.admin.ch/de/newnsb/jySr77K8EibE",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.admin.ch/de/abstimmungstermine",
+   "note": "Five federal proposals are on the ballot, including changes to the nuclear energy law and a trade agreement with Malaysia."
+  },
+  {
+   "type": "presidential",
+   "body": "Federal Council",
+   "direct": false,
+   "term_years": 4,
+   "system_note": "Both chambers in joint session elect the seven-member government, which acts as collective head of state.",
+   "last": {
+    "date": "2023-12-13",
+    "name": "2023 Swiss Federal Council election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-12-23",
+    "status": "due by",
+    "name": "2027 Swiss Federal Council election",
+    "rule": "Constitution, art. 175(2), and Parliament Act, art. 132: elected in the session following the general election to the National Council; the 2027 winter session runs 6 to 23 December.",
+    "source": "https://www.parlament.ch/centers/documents/en/parlamentsgesetz-e.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.parlament.ch/",
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.ch.ch/en/elections2027/",
+  "https://www.admin.ch/de/newnsb/jySr77K8EibE",
+  "https://www.admin.ch/de/abstimmungstermine",
+  "https://www.admin.ch/de/newnsb/KpnrPOW9cpZAvB6IXOekf",
+  "https://www.constituteproject.org/constitution/Switzerland_2014?lang=en",
+  "https://www.parlament.ch/centers/documents/en/parlamentsgesetz-e.pdf",
+  "https://www.parlament.ch/agenda/Pages/wintersession-2027.aspx?lang=1033",
+  "https://en.wikipedia.org/wiki/2023_Swiss_Federal_Council_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "'last' popular vote of 29 November 2026 is taken from the Federal Council's notice setting that date; results not opened.",
+  "DECIDED 2026-12-23 (owner): the Federal Council is listed as an indirect vote.",
+  "Federal Council deadline: the National Council is elected 24 October 2027, the next session is the winter session, 6 to 23 December 2027 (parlament.ch agenda), so 23 December is the last day. Last vote 13 December 2023 (Wikipedia)."
+ ]
+}

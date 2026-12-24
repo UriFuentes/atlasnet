@@ -12,7 +12,9 @@
   "why": "Only an unreferenced Wikidata statement gives a position; not used"
  },
  "Cuba": {
-  "why": "Only an unreferenced Wikidata statement gives a position; not used"
+  "pos": "far-left",
+  "posText": "Far-left",
+  "posSrc": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Cuba"
  },
  "Vietnam": {
   "why": "Only an unreferenced Wikidata statement gives a position; not used"
@@ -77,5 +79,10 @@
   "pos": "centre-right",
   "posText": "Centre-right to right-wing",
   "posSrc": "https://en.wikipedia.org/wiki/Rally_of_Houphou%C3%ABtists_for_Democracy_and_Peace"
+ },
+ "China": {
+  "pos": "big-tent",
+  "posText": "Mixed: sources disagree, many say it fits neither side",
+  "posSrc": "https://en.wikipedia.org/wiki/Ideology_of_the_Chinese_Communist_Party#Political_positions"
  }
 }

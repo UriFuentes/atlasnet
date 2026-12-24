@@ -1,0 +1,69 @@
+{
+ "country": "Suriname",
+ "iso3": "SUR",
+ "system": "Republic with a President elected by the National Assembly",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-05-25",
+    "name": "2025 Surinamese general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-06-29",
+    "status": "due by",
+    "name": "Next Surinamese general election",
+    "rule": "Constitution: the National Assembly is elected for five years (current Assembly first sat on 29 June 2025).",
+    "source": "https://www.constituteproject.org/constitution/Surinam_1992?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the National Assembly.",
+   "last": {
+    "date": "2025-07-06",
+    "name": "2025 Surinamese presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-07-16",
+    "status": "due by",
+    "name": "Next Surinamese presidential election",
+    "rule": "Constitution: elected by the National Assembly for five years (current term began 16 July 2025).",
+    "source": "https://www.constituteproject.org/constitution/Surinam_1992?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Surinam_1992?lang=en",
+  "https://sris.sr/wp-content/uploads/2025/04/RESOLUTIE-van-6-februari-2025-no.-14.228-24-houdende-plaatsing-staatsblad-republiek-suriname-thans-geldende-tekst-kiesregeling-S.B.-2025-no.-16.pdf",
+  "https://www.tribuneindia.com/news/world/surinames-national-assembly-newly-elected-chairman-ashwin-adhin-takes-oath-in-sanskrit/amp",
+  "https://en.wikipedia.org/wiki/Jennifer_Geerlings-Simons"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Deadlines are the end of the five-year terms: no rule fixing the election day was found in the Kiesregeling text (art. 8 gives the five-year term). Past elections on 25 May suggest the real date will be earlier; not confirmed by any law read.",
+  "No early or postponed vote found (one web search)."
+ ]
+}

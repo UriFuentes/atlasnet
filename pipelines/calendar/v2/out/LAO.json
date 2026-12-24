@@ -1,0 +1,67 @@
+{
+ "country": "Laos",
+ "iso3": "LAO",
+ "system": "One-party socialist republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-02-22",
+    "name": "2026 Laotian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-01-22",
+    "status": "due by",
+    "name": "Next Laotian parliamentary election",
+    "rule": "Constitution, art. 55: five-year term; the new Assembly is elected no later than 60 days before the term ends.",
+    "source": "https://www.constituteproject.org/constitution/Laos_2025?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The deadline counts five years from the first session of 23 March 2026. The Assembly may extend its term in war or other serious obstacles."
+  },
+  {
+   "type": "presidential",
+   "body": "State President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the National Assembly with more than two thirds of members present.",
+   "last": {
+    "date": "2026-03-23",
+    "name": "2026 election of the President by the National Assembly",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-03-23",
+    "status": "due by",
+    "name": "Next election of the President of Laos",
+    "rule": "Constitution, art. 67: the National Assembly elects the President; the term equals the Assembly's.",
+    "source": "https://www.constituteproject.org/constitution/Laos_2025?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Chosen by the newly elected National Assembly; the date shown is five years after its current first session."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Laos_2025?lang=en",
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/23/first-session-of-new-parliament-opens-in-laos-thongloun-re-elected-as-president"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The 22 February 2026 vote was held about 27 days before the fifth anniversary of the previous first session (22 March 2021), less than the 60 days of art. 55; actual practice may give a February 2031 date (Wikipedia list says February 2031).",
+  "23 March 2026 first session confirmed on The Star."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "country": "Grenada",
+ "iso3": "GRD",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Fifteen single-member constituencies.",
+   "last": {
+    "date": "2026-11-05",
+    "name": "2026 Grenadian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2032-02-29",
+    "status": "due by",
+    "name": "Next Grenadian general election",
+    "rule": "Constitution, s. 52: Parliament lasts five years from its first sitting (30 November 2026); the election follows within three months of dissolution.",
+    "source": "https://www.constituteproject.org/constitution/Grenada_1992?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Early elections are possible."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Grenada_1992?lang=en",
+  "https://en.wikipedia.org/wiki/House_of_Representatives_(Grenada)",
+  "https://en.wikipedia.org/wiki/2026_Grenadian_general_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Working: 30 November 2031 + 3 months = 29 February 2032. First sitting date from Wikipedia (Speaker elected 30 November 2026); nowgrenada.com refused WebFetch (403). Certification date of the 5 November 2026 vote not found.",
+  "Senate is appointed and left out."
+ ]
+}

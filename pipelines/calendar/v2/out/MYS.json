@@ -1,0 +1,44 @@
+{
+ "country": "Malaysia",
+ "iso3": "MYS",
+ "system": "Federal parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Dewan Rakyat",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2022-11-19",
+    "name": "2022 Malaysian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-02-17",
+    "status": "due by",
+    "name": "Next Malaysian general election",
+    "rule": "Federal Constitution, art. 55(3)-(4): Parliament ends five years after its first meeting (19 December 2022) and the election follows within 60 days.",
+    "source": "https://www.constituteproject.org/constitution/Malaysia_2025?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.spr.gov.my/",
+   "note": "An early election is possible: Barisan Nasional left the government on 21 December 2026, and the prime minister has said he will not dissolve parliament early."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Malaysia_2025?lang=en",
+  "https://www.thestar.com.my/news/nation/2022/12/19/pm-anwar-goes-first-as-222-mps-take-their-oaths-in-the-dewan-rakyat",
+  "https://www.thedailystar.net/business/global-economy/south-east-asia/news/malaysia-pm-anwar-rejects-calls-dissolve-parliament-4367071",
+  "https://www.freemalaysiatoday.com/category/nation/2026/12/21/pn-calls-for-dissolution-of-parliament-after-bn-withdraws-from-govt"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Fast-moving: government crisis since 21 December 2026; recheck for a dissolution soon.",
+  "Dewan Negara left out: 26 of 70 senators are elected by state assemblies, one by one as three-year terms fall vacant, so there is no election date to show. Left out under the rule for bodies renewed piecemeal."
+ ]
+}

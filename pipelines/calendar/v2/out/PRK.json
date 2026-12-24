@@ -1,0 +1,70 @@
+{
+ "country": "North Korea",
+ "iso3": "PRK",
+ "system": "One-party socialist republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Supreme People's Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "One approved candidate in each constituency.",
+   "last": {
+    "date": "2026-03-15",
+    "name": "2026 North Korean parliamentary election",
+    "certified": "2026-03-17"
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-03-15",
+    "status": "due by",
+    "name": "Next North Korean parliamentary election",
+    "rule": "Constitution: the Assembly is elected for five years and a new one is elected before the term ends; if that is impossible, the term is extended.",
+    "source": "https://www.constituteproject.org/constitution/Peoples_Republic_of_Korea_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 2,
+   "results_url": null,
+   "note": "Counted from election day, 15 March 2026. The last election came two years late."
+  },
+  {
+   "type": "presidential",
+   "body": "President of the State Affairs Commission",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the Supreme People's Assembly.",
+   "last": {
+    "date": "2026-03-22",
+    "name": "Election by the 15th Supreme People's Assembly",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-03-22",
+    "status": "due by",
+    "name": "Election by the next Supreme People's Assembly",
+    "rule": "Constitution: the head of state is elected by the Supreme People's Assembly for the same term as the Assembly.",
+    "source": "https://www.constituteproject.org/constitution/Peoples_Republic_of_Korea_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No day is fixed; counted five years from the Assembly's first session of 22 March 2026."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Peoples_Republic_of_Korea_2016?lang=en",
+  "https://en.wikipedia.org/wiki/2026_North_Korean_parliamentary_election",
+  "https://en.wikipedia.org/wiki/15th_Supreme_People%27s_Assembly",
+  "https://en.wikipedia.org/wiki/President_of_the_State_Affairs_Commission"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "The constitution on disk is the 2016 text; it was amended on 23 March 2026 and the new text was not read (Wikipedia still gives a five-year term).",
+  "The old file listed no elections; included here as the vote is formally held, single-candidate (same treatment as Cuba and China).",
+  "The 'two years late' remark rests on the Wikipedia 2026 election article."
+ ]
+}

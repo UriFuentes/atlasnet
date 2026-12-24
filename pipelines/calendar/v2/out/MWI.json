@@ -1,0 +1,68 @@
+{
+ "country": "Malawi",
+ "iso3": "MWI",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Runoff if no candidate gets more than half of the valid votes.",
+   "last": {
+    "date": "2025-09-16",
+    "name": "2025 Malawian general election (presidential)",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-09-17",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Malawian general election",
+    "rule": "Constitution ss.67(1) and 80(1): general elections are on the Tuesday in the third week of September of the fifth year after the last; the presidential vote is concurrent.",
+    "source": "https://aceproject.org/ero-en/regions/africa/MW/malawi-revised-constitution-2023/at_download/file",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The electoral commission may move polling by up to seven days if that Tuesday is impracticable."
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-09-16",
+    "name": "2025 Malawian general election (National Assembly)",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-09-17",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Malawian general election",
+    "rule": "Constitution ss.67(1) and 80(1): general elections are on the Tuesday in the third week of September of the fifth year after the last; the presidential vote is concurrent.",
+    "source": "https://aceproject.org/ero-en/regions/africa/MW/malawi-revised-constitution-2023/at_download/file",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The electoral commission may move polling by up to seven days if that Tuesday is impracticable."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://aceproject.org/ero-en/regions/africa/MW/malawi-revised-constitution-2023/at_download/file",
+  "https://mwnation.com/voting-day-shifted-to-september/",
+  "https://en.wikipedia.org/wiki/2025_Malawian_general_election"
+ ],
+ "review": [
+  "The constitution on disk (2017) still says May; the 2023 revised text on ACE gives September and is used.",
+  "mec.org.mw electoral-laws PDF returned 404 and malawilii.org 403."
+ ],
+ "checked": "2026-12-23"
+}

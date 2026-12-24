@@ -1,0 +1,91 @@
+{
+ "country": "Paraguay",
+ "iso3": "PRY",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Single round, plurality.",
+   "last": {
+    "date": "2023-04-30",
+    "name": "2023 Paraguayan general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-05-17",
+    "status": "due by",
+    "name": "2028 Paraguayan general election",
+    "rule": "Constitution art. 230: elected between 90 and 120 days before the constitutional period ends (15 August 2028).",
+    "source": "https://www.constituteproject.org/constitution/Paraguay_2011?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Proportional representation by department.",
+   "last": {
+    "date": "2023-04-30",
+    "name": "2023 Paraguayan general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-05-17",
+    "status": "due by",
+    "name": "2028 Paraguayan general election",
+    "rule": "Constitution art. 187: deputies and senators are elected at the same time as the President; art. 230 sets that vote 90 to 120 days before 15 August 2028.",
+    "source": "https://www.constituteproject.org/constitution/Paraguay_2011?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Proportional representation in one national constituency.",
+   "last": {
+    "date": "2023-04-30",
+    "name": "2023 Paraguayan Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-05-17",
+    "status": "due by",
+    "name": "2028 Paraguayan general election",
+    "rule": "Constitution art. 187: deputies and senators are elected at the same time as the President; art. 230 sets that vote 90 to 120 days before 15 August 2028.",
+    "source": "https://www.constituteproject.org/constitution/Paraguay_2011?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Paraguay_2011?lang=en",
+  "https://pdba.georgetown.edu/Electoral/Paraguay/ley834.html"
+ ],
+ "review": [
+  "tsje.gov.py refused (403) and bacn.gov.py did not respond (522), so no 2028 electoral calendar was checked. Electoral Code art. 153 (read at Georgetown PDBA) only requires the vote to be called six months ahead."
+ ],
+ "checked": "2026-12-23"
+}

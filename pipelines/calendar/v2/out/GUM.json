@@ -1,0 +1,67 @@
+{
+ "country": "Guam",
+ "iso3": "GUM",
+ "system": "Unincorporated territory of the United States",
+ "elections": [
+  {
+   "type": "governor",
+   "body": "Governor of Guam",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Governor and lieutenant governor run as one ticket; a majority is required.",
+   "last": {
+    "date": "2026-11-03",
+    "name": "2026 Guam gubernatorial election",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-11-05",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Guam gubernatorial election",
+    "rule": "48 U.S.C. 1422: the Governor is elected every four years at the general election, held the Tuesday after the first Monday of November.",
+    "source": "https://www.law.cornell.edu/uscode/text/48/1422",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "Legislature of Guam",
+   "direct": true,
+   "term_years": 2,
+   "system_note": null,
+   "last": {
+    "date": "2026-11-03",
+    "name": "2026 Guamanian legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-11-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2028 Guam legislative election",
+    "rule": "48 U.S.C. 1423(d): the Tuesday after the first Monday of November in even-numbered years.",
+    "source": "https://www.law.cornell.edu/uscode/text/48/1423",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.law.cornell.edu/uscode/text/48/1423",
+  "https://www.law.cornell.edu/uscode/text/48/1422",
+  "https://en.wikipedia.org/wiki/2026_Guam_gubernatorial_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Post Guam reported that the Guam Election Commission certified the 2026 results (about 18 November), but the article could not be opened (429) and gec.guam.gov did not respond; certified left null."
+ ]
+}

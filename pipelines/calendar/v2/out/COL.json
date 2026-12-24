@@ -1,0 +1,92 @@
+{
+ "country": "Colombia",
+ "iso3": "COL",
+ "system": "Unitary presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Chamber of Representatives",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2026-03-08",
+    "name": "2026 Colombian Chamber of Representatives election",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-03-10",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Colombian parliamentary election",
+    "rule": "Electoral Code (Decree 2241 of 1986), art. 207: Congress is elected on the second Sunday of March, the President on the last Sunday of the following May.",
+    "source": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_2241_1986_pr004.html",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2026-03-08",
+    "name": "2026 Colombian Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-03-10",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Colombian parliamentary election",
+    "rule": "Electoral Code (Decree 2241 of 1986), art. 207: Congress is elected on the second Sunday of March, the President on the last Sunday of the following May.",
+    "source": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_2241_1986_pr004.html",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Runoff three weeks later if no candidate wins a majority.",
+   "last": {
+    "date": "2026-06-21",
+    "name": "2026 Colombian presidential election (runoff)",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-05-26",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Colombian presidential election",
+    "rule": "Electoral Code (Decree 2241 of 1986), art. 207: Congress is elected on the second Sunday of March, the President on the last Sunday of the following May.",
+    "source": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_2241_1986_pr004.html",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "http://www.secretariasenado.gov.co/senado/basedoc/decreto_2241_1986_pr004.html",
+  "https://www.constituteproject.org/constitution/Colombia_2015?lang=en"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Certification dates not looked up.",
+  "One news search showed no change to the electoral dates; a proposed constituent assembly was reported in 2025-2026, and a new Electoral Code has been discussed. Art. 207 read on the Senate Secretariat's page."
+ ]
+}

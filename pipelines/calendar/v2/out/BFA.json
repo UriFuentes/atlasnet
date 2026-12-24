@@ -1,0 +1,49 @@
+{
+ "country": "Burkina Faso",
+ "iso3": "BFA",
+ "system": "Military-led transitional government",
+ "elections": [
+  {
+   "type": "transition",
+   "body": "President and legislature (end of the transition)",
+   "direct": true,
+   "term_years": null,
+   "system_note": null,
+   "last": {
+    "date": "2020-11-22",
+    "name": "2020 Burkina Faso general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "Elections ending the transition",
+    "rule": null,
+    "source": "https://www.aljazeera.com/news/2024/5/26/burkina-faso-extends-military-rule-by-five-years",
+    "sourceType": "other",
+    "postponed": [
+     {
+      "from": "2024-07",
+      "source": "https://www.aljazeera.com/news/2024/5/26/burkina-faso-extends-military-rule-by-five-years"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "No election date has been set. The transition runs to 2 July 2029, or less if security allows elections sooner; in April 2026 its leader, Captain Traoré, said people need to forget about the issue of democracy."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.aljazeera.com/news/2024/5/26/burkina-faso-extends-military-rule-by-five-years",
+  "https://www.aljazeera.com/news/2026/4/3/burkina-faso-military-leader-traore-says-forget-democracy",
+  "https://www.the-star.co.ke/news/africa/2026-04-03-military-leader-burkina-faso-must-forget-about-democracy"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "DECIDED 2026-12-23: no date, treated like Niger; the end of the transition (2 July 2029) is named in the note only.",
+  "The charter text itself was not read (no official copy opened); the rule rests on Al Jazeera.",
+  "The junta banned political parties (January 2026) and dissolved the electoral commission (July 2025) according to search results and Al Jazeera; no newer election timetable turned up in searches of 2026-12-23."
+ ]
+}

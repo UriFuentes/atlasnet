@@ -1,0 +1,92 @@
+{
+ "country": "Bolivia",
+ "iso3": "BOL",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "A runoff is held if no candidate reaches the threshold in the first round.",
+   "last": {
+    "date": "2025-10-19",
+    "name": "2025 Bolivian presidential election (runoff)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-11-07",
+    "status": "due by",
+    "name": "Next Bolivian general election",
+    "rule": "Constitution art. 168: the President's term is five years.",
+    "source": "https://www.constituteproject.org/constitution/Bolivia_2009?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The five-year term began on 8 November 2025, so the vote must come before 8 November 2030."
+  },
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-08-17",
+    "name": "2025 Bolivian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-11-07",
+    "status": "due by",
+    "name": "Next Bolivian general election",
+    "rule": "Constitution art. 156: members of the Assembly serve five years.",
+    "source": "https://www.constituteproject.org/constitution/Bolivia_2009?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The five-year term began on 8 November 2025, so the vote must come before 8 November 2030."
+  },
+  {
+   "type": "upper house",
+   "body": "Chamber of Senators",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-08-17",
+    "name": "2025 Bolivian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-11-07",
+    "status": "due by",
+    "name": "Next Bolivian general election",
+    "rule": "Constitution art. 156: members of the Assembly serve five years.",
+    "source": "https://www.constituteproject.org/constitution/Bolivia_2009?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The five-year term began on 8 November 2025, so the vote must come before 8 November 2030."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Bolivia_2009?lang=en",
+  "https://eju.tv/2025/11/rodrigo-paz-pereira-y-ddman-lara-montano-juraron-como-presidente-y-vicepresidente-de-bolivia-previo-a-tres-actos-constitucionales/"
+ ],
+ "review": [
+  "latest = day before the fifth anniversary of the 8 November 2025 installation and oath (eju.tv); the constitution gives the term, not a polling deadline. The electoral law was not read.",
+  "A referendum on a partial constitutional reform is being discussed; a search found no date set, so none is listed."
+ ],
+ "checked": "2026-12-23"
+}

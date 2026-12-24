@@ -1,0 +1,41 @@
+{
+ "country": "Canada",
+ "iso3": "CAN",
+ "system": "Federal parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Commons",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2025-04-28",
+    "name": "2025 Canadian federal election",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-10-15",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Canadian federal election",
+    "rule": "Canada Elections Act, s. 56.1: the third Monday of October in the fourth calendar year after the last general election, unless Parliament is dissolved earlier.",
+    "source": "https://en.wikipedia.org/wiki/Next_Canadian_federal_election",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Parliament can be dissolved and an election held earlier."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Next_Canadian_federal_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "The Canada Elections Act page on laws-lois.justice.gc.ca returned 403; the elections.ca FAQ page tried does not mention the date.",
+  "Senate is appointed, omitted."
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "country": "Kuwait",
+ "iso3": "KWT",
+ "system": "Constitutional monarchy (emirate)",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2024-04-04",
+    "name": "2024 Kuwaiti general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": null,
+    "status": "unknown",
+    "name": "No election set (National Assembly suspended)",
+    "rule": null,
+    "source": null,
+    "sourceType": null,
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Emir dissolved the Assembly on 10 May 2024 and suspended parts of the constitution, including election deadlines, for up to four years. No new election date has been set."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://english.aawsat.com/gulf/5011416-kuwait-parliament-dissolved-constitution-articles-suspended-democratic-review",
+  "https://www.idea.int/democracytracker/report/kuwait/may-2024",
+  "https://www.congress.gov/crs_external_products/R/PDF/R47390/R47390.18.pdf"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "e.gov.kw refused access; no decree text from an official source. The four-year cap (May 2028) is not a promise of a vote, so no transition entry.",
+  "No election date or vote deadline found. Pages tried:",
+  "https://en.wikipedia.org/wiki/Elections_in_Kuwait (gives the four-year term only, which is suspended)",
+  "https://en.wikipedia.org/wiki/2024_Kuwaiti_general_election",
+  "https://en.wikipedia.org/wiki/National_Assembly_(Kuwait)",
+  "https://www.constituteproject.org/constitution/Kuwait_1992?lang=en (election deadline article 107 is among the suspended ones)",
+  "https://www.electionguide.org/countries/id/117/",
+  "https://data.ipu.org/parliament/KW/KW-LC01/ (403)"
+ ]
+}

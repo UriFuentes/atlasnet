@@ -1,0 +1,91 @@
+{
+ "country": "Uruguay",
+ "iso3": "URY",
+ "system": "Unitary presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Chamber of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-10-27",
+    "name": "2024 Uruguayan general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-10-28",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Uruguayan general election",
+    "rule": "Constitution art. 77(9): parliament, President and Vice President are elected on the last Sunday of October every five years.",
+    "source": "https://www.constituteproject.org/constitution/Uruguay_2004?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-10-27",
+    "name": "2024 Uruguayan general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-10-28",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Uruguayan general election",
+    "rule": "Constitution art. 77(9): parliament, President and Vice President are elected on the last Sunday of October every five years.",
+    "source": "https://www.constituteproject.org/constitution/Uruguay_2004?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Runoff on the last Sunday of November if no one has an absolute majority.",
+   "last": {
+    "date": "2024-11-24",
+    "name": "2024 Uruguayan presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2029-10-28",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2029 Uruguayan general election",
+    "rule": "Constitution art. 77(9): parliament, President and Vice President are elected on the last Sunday of October every five years. Art. 151: runoff on the last Sunday of November.",
+    "source": "https://www.constituteproject.org/constitution/Uruguay_2004?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Uruguay_2004?lang=en",
+  "https://en.wikipedia.org/wiki/2029_Uruguayan_general_election"
+ ],
+ "review": [
+  "Proposals to shorten the electoral calendar are under discussion (search results only); moving the October date would need a constitutional change."
+ ],
+ "checked": "2026-12-23"
+}

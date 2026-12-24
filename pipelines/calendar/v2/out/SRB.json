@@ -1,0 +1,71 @@
+{
+ "country": "Serbia",
+ "iso3": "SRB",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "A runoff follows if no candidate has a majority of votes cast.",
+   "last": {
+    "date": "2022-04-03",
+    "name": "2022 Serbian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2026-12-27",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2026 Serbian presidential election (early)",
+    "rule": "Called on 26 November 2026 by the Speaker of the National Assembly, acting president.",
+    "source": "https://www.rik.parlament.gov.rs/vest/824768/84-sednica-republicke-izborne-komisije.php",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.rik.parlament.gov.rs/",
+   "note": "Early election after Aleksandar Vučić resigned on 27 September 2026."
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2026-10-25",
+    "name": "2026 Serbian parliamentary election",
+    "certified": "2026-11-05"
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-10-18",
+    "status": "due by",
+    "name": "Next Serbian parliamentary election",
+    "rule": "Constitution arts. 101-102: four-year term from the first sitting; elections are called 90 days before it ends and finished within the next 60 days.",
+    "source": "https://www.constituteproject.org/constitution/Serbia_2006?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 11,
+   "results_url": null,
+   "note": "Counted from the first sitting on 17 November 2026; early elections are possible."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.rik.parlament.gov.rs/vest/824768/84-sednica-republicke-izborne-komisije.php",
+  "https://n1info.rs/english/news/serbian-parliament-speaker-cupic-calls-presidential-election-for-december-27/",
+  "https://n1info.rs/vesti/rik-proglasio-konacne-rezultate-parlamentarnih-izbora/",
+  "https://www.constituteproject.org/constitution/Serbia_2006?lang=en",
+  "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+  "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "The presidential vote is 4 days after this check: update 'last' and the certification after 27 December (runoff possible in January 2027).",
+  "17 November 2026 first sitting comes from Wikipedia's parliamentary election article."
+ ]
+}

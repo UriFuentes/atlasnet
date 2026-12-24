@@ -1,0 +1,68 @@
+{
+ "country": "China",
+ "iso3": "CHN",
+ "system": "One-party socialist republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National People's Congress",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Deputies are chosen by lower-level people's congresses and the armed forces.",
+   "last": {
+    "date": null,
+    "name": "Election of deputies to the 14th National People's Congress (late 2022 to early 2023)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-01-05",
+    "status": "due by",
+    "name": "Election of deputies to the 15th National People's Congress",
+    "rule": "Constitution, art. 60: five-year term; the election of the next deputies must be completed two months before it expires.",
+    "source": "https://www.constituteproject.org/constitution/China_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted two months back from five years after the first session of 5 March 2023. The Standing Committee can postpone the election by a two-thirds vote."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the National People's Congress.",
+   "last": {
+    "date": "2023-03-10",
+    "name": "2023 Chinese presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-03-05",
+    "status": "due by",
+    "name": "Election of the President by the 15th National People's Congress",
+    "rule": "Constitution, art. 79: elected by the National People's Congress, with the same five-year term as the Congress (art. 60).",
+    "source": "https://www.constituteproject.org/constitution/China_2018?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from the Congress's first session of 5 March 2023; the vote is taken at the new Congress's first session."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/China_2018?lang=en",
+  "https://en.wikipedia.org/wiki/2023_Chinese_presidential_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "No news of a postponement or a set date was found.",
+  "President deadline is the end of the Congress term; in 2023 the vote fell on 10 March, after the fifth day of the session, so the real day may be a few days later than latest.",
+  "last.date for the NPC deputies is null: there is no single election day."
+ ]
+}

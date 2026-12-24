@@ -1,0 +1,70 @@
+{
+ "country": "Cuba",
+ "iso3": "CUB",
+ "system": "One-party socialist republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly of People's Power",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Voters vote on a single list of nominated candidates, one per seat.",
+   "last": {
+    "date": "2023-03-26",
+    "name": "2023 Cuban parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-04-19",
+    "status": "due by",
+    "name": "Next Cuban parliamentary election",
+    "rule": "Constitution art. 105: the Assembly is elected for five years; only a two-thirds vote of the Assembly can extend it in exceptional circumstances. The current one was constituted on 19 April 2023.",
+    "source": "https://www.constituteproject.org/constitution/Cuba_2019?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the National Assembly from among its members.",
+   "last": {
+    "date": "2023-04-19",
+    "name": "2023 Cuban presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-04-19",
+    "status": "due by",
+    "name": "Next Cuban presidential election",
+    "rule": "Constitution art. 126: the National Assembly elects the President from its members for five years; the current term began on 19 April 2023.",
+    "source": "https://www.constituteproject.org/constitution/Cuba_2019?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Cuba_2019?lang=en",
+  "https://aceproject.org/ero-en/regions/americas/CU/cuba-ley-electoral-127-2019-ace/at_download/file",
+  "https://en.wikipedia.org/wiki/2023_Cuban_presidential_election",
+  "https://www.cubaheadlines.com/articles/348400"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Legislative marked direct: true (Constitution art. 104, direct vote); the old file had indirect.",
+  "Law 184/2026 (gazette 15 Dec 2026, per press) cancelled the November 2026 municipal elections (local, not listed). CubaHeadlines says National Assembly elections are also expected in 2027, with no official timetable; kept the constitutional deadline. Official Cuban sources were not opened.",
+  "The 19 April 2023 constitution date rests on Wikipedia."
+ ]
+}

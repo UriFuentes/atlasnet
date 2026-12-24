@@ -1,0 +1,28 @@
+{"country": "Poland", "iso3": "POL", "system": "Parliamentary republic",
+ "elections": [
+  {"type": "legislative", "body": "Sejm", "direct": true, "term_years": 4, "system_note": "Proportional representation",
+   "last": {"date": "2023-10-15", "name": "2023 Polish parliamentary election (Sejm)", "certified": null},
+   "next": {"date": null, "latest": "2027-11-11", "status": "due by", "name": "Next Polish Sejm election",
+            "rule": "Constitution, art. 98(1)-(2): four-year term from the first sitting (13 November 2023); the vote is on a non-working day within the 30 days before the term expires.",
+            "source": "https://www.constituteproject.org/constitution/Poland_2009?lang=en", "sourceType": "official", "postponed": []},
+   "cert_lag_days": null, "results_url": "https://pkw.gov.pl/", "note": "An early election is possible if the term is shortened."},
+  {"type": "upper house", "body": "Senate", "direct": true, "term_years": 4, "system_note": "Single-member constituencies",
+   "last": {"date": "2023-10-15", "name": "2023 Polish Senate election", "certified": null},
+   "next": {"date": null, "latest": "2027-11-11", "status": "due by", "name": "Next Polish Senate election",
+            "rule": "Constitution, art. 98(1)-(2): four-year term from the first sitting (13 November 2023); the vote is on a non-working day within the 30 days before the term expires.",
+            "source": "https://www.constituteproject.org/constitution/Poland_2009?lang=en", "sourceType": "official", "postponed": []},
+   "cert_lag_days": null, "results_url": "https://pkw.gov.pl/", "note": "An early election is possible if the term is shortened."},
+  {"type": "presidential", "body": "President", "direct": true, "term_years": 5, "system_note": "Two rounds",
+   "last": {"date": "2025-06-01", "name": "2025 Polish presidential election", "certified": "2025-07-01"},
+   "next": {"date": null, "latest": "2030-05-19", "status": "due by", "name": "Next Polish presidential election",
+            "rule": "Constitution, art. 128(2): on a non-working day 100 to 75 days before the term expires (6 August 2030).",
+            "source": "https://www.constituteproject.org/constitution/Poland_2009?lang=en", "sourceType": "official", "postponed": []},
+   "cert_lag_days": 30, "results_url": "https://pkw.gov.pl/", "note": null}
+ ],
+ "none_reason": null,
+ "sources": ["https://www.constituteproject.org/constitution/Poland_2009?lang=en", "https://en.wikipedia.org/wiki/2027_Polish_parliamentary_election", "https://en.wikipedia.org/wiki/2025_Polish_presidential_election", "https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election", "https://notesfrompoland.com/2026/10/15/everything-you-need-to-know-one-year-ahead-of-polands-parliamentary-elections/"],
+ "checked": "2026-12-22",
+ "review": [
+  "Presidential: 75 days before 6 August 2030 is Thursday 23 May; the last Sunday in the window is 19 May 2030.",
+  "No date yet set for 2027 and no national referendum scheduled (the Senate has twice blocked the President's EU climate referendum proposal). sejm.gov.pl's English constitution page redirected in a loop."
+ ]}

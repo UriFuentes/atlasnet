@@ -1,0 +1,93 @@
+{
+ "country": "Myanmar",
+ "iso3": "MMR",
+ "system": "Unitary republic under the 2008 constitution",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Pyithu Hluttaw",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Military appointees hold about a quarter of the seats",
+   "last": {
+    "date": "2026-01-25",
+    "name": "2025–26 Myanmar general election (third phase)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-03-15",
+    "status": "due by",
+    "name": "Next Myanmar general election",
+    "rule": "Constitution of 2008, s.119: the term of the Pyithu Hluttaw is five years from the day of its first session.",
+    "source": "https://www.constituteproject.org/constitution/Myanmar_2015?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The deadline is the end of the five-year term that began on 16 March 2026."
+  },
+  {
+   "type": "upper house",
+   "body": "Amyotha Hluttaw",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Military appointees hold about a quarter of the seats",
+   "last": {
+    "date": "2026-01-25",
+    "name": "2025–26 Myanmar general election (third phase)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-03-15",
+    "status": "due by",
+    "name": "Next Myanmar general election",
+    "rule": "Constitution of 2008, s.151: the Amyotha Hluttaw term is the same as the Pyithu Hluttaw term and ends with it.",
+    "source": "https://www.constituteproject.org/constitution/Myanmar_2015?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by a Presidential Electoral College of members of the Union Parliament.",
+   "last": {
+    "date": "2026-04-03",
+    "name": "2026 Myanmar presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-04-09",
+    "status": "due by",
+    "name": "Next Myanmar presidential election",
+    "rule": "Constitution of 2008, s.61: the President’s term is five years; the holder stays on until a successor is elected.",
+    "source": "https://www.constituteproject.org/constitution/Myanmar_2015?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Myanmar_2015?lang=en",
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/18/parliament-meets-for-the-first-time-in-five-years",
+  "https://www.aljazeera.com/news/2026/4/10/myanmars-coup-leader-min-aung-hlaing-sworn-in-as-president"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "latest dates are term ends: the constitution text searched gave no separate election deadline. First session 16 March 2026 (The Star); president sworn in 10 April 2026 (Al Jazeera).",
+  "Presidential election date 3 April 2026 seen in a search summary and the job hints. khaosodenglish.com refused (403)."
+ ]
+}

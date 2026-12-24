@@ -1,0 +1,44 @@
+{
+ "country": "Lesotho",
+ "iso3": "LSO",
+ "system": "Parliamentary constitutional monarchy",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2022-10-07",
+    "name": "2022 Lesotho general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-02-03",
+    "status": "due by",
+    "name": "Next Lesotho general election",
+    "rule": "Constitution ss. 83(2) and 84(1): Parliament ends five years after the two Houses first meet, and the election follows within three months.",
+    "source": "https://www.constituteproject.org/constitution/Lesotho_2025?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://iec.org.ls",
+   "note": "Counted from the Senate's first meeting on 3 November 2022, after the Assembly first met on 25 October 2022."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Lesotho_2025?lang=en",
+  "https://senate.parliament.ls/2022/11/11/hansard-3rd-november-2022/",
+  "https://sundayexpress.co.ls/?p=30745",
+  "https://publiceyenews.com/2022/11/22/king-urges-new-govt-to-fight-crime-revive-economy/"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "\"The two Houses first meet\" is read as 3 November 2022 (Senate, Hansard; Assembly 25 October per Sunday Express). If it means the joint official opening (a Thursday before 22 November 2022, Public Eye), the deadline would be about two weeks later.",
+  "Lesotho Times (lestimes.com/?p=91669, seen only as a search summary; the site did not answer) reports an IEC roadmap with dissolution in November 2027 and voting in February 2028. IPU Parline lists 31 October 2027 as expected (search summary; page refused with 403). The Senate is not elected."
+ ]
+}

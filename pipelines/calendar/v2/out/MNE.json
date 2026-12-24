@@ -1,0 +1,72 @@
+{
+ "country": "Montenegro",
+ "iso3": "MNE",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament of Montenegro",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2023-06-11",
+    "name": "2023 Montenegrin parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-07-12",
+    "status": "due by",
+    "name": "Next Montenegrin parliamentary election",
+    "rule": "Election law, art. 14: held no less than 15 days before the four-year mandate (Constitution, art. 84) expires.",
+    "source": "https://www.venice.coe.int/webforms/documents/default.aspx?pdffile=CDL-REF(2020)031-e",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from the Parliament's first session on 27 July 2023. The President has spoken of a vote between April and June 2027."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Runoff if no candidate has a majority.",
+   "last": {
+    "date": "2023-04-02",
+    "name": "2023 Montenegrin presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-04-20",
+    "status": "due by",
+    "name": "Next Montenegrin presidential election",
+    "rule": "Law on the Election of the President, art. 2: called at least 120 days before the term ends; the vote is 60 to 90 days after the call.",
+    "source": "https://www.pcnen.com/portal/2023/01/16/izbori-za-predsjednika-crne-gore-19-marta/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from the oath of 20 May 2023: called by 21 January 2028 at the latest, voted within 90 days."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.venice.coe.int/webforms/documents/default.aspx?pdffile=CDL-REF(2020)031-e",
+  "https://www.constituteproject.org/constitution/Montenegro_2013?lang=en",
+  "https://www.pcnen.com/portal/2023/01/16/izbori-za-predsjednika-crne-gore-19-marta/",
+  "https://media.cgo-cce.org/2013/06/3-Zakon-o-izboru-predsjednika-Crne-Gore.pdf",
+  "https://etv.me/english/milatovic-no-individual-must-be-allowed-to-obstruct-the-european-path-and-institutional-irresponsibility-should-not-be-met-with-the-same-response",
+  "https://en.wikipedia.org/wiki/Jakov_Milatovi%C4%87"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Parliament: Wikipedia says 30 June 2027; a Deputy PM statement on gov.me (July 2025) speaks of 13 June 2027 with local elections, but the President has not called it. The law text used is the Venice Commission copy (amended to 2020); the current text was not checked.",
+  "The 27 July 2023 session date comes from search results of several outlets, not an opened page.",
+  "The presidential 20 April deadline is the first-round limit; a runoff would follow."
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "country": "Guatemala",
+ "iso3": "GTM",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Two rounds; a runoff would be on 22 August 2027.",
+   "last": {
+    "date": "2023-08-20",
+    "name": "2023 Guatemalan general election (runoff)",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-06-27",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Guatemalan general election",
+    "rule": "Electoral Law art. 196: called in the second or third week of January, held on a Sunday in June. The Supreme Electoral Tribunal's preliminary calendar sets 27 June 2027.",
+    "source": "https://agn.gt/tse-anuncia-que-elecciones-generales-de-guatemala-seran-el-27-de-junio-del-2027/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The date is in the preliminary calendar; the formal call is due on 22 January 2027."
+  },
+  {
+   "type": "legislative",
+   "body": "Congress of the Republic",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Proportional representation by district lists and a national list.",
+   "last": {
+    "date": "2023-06-25",
+    "name": "2023 Guatemalan general election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-06-27",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Guatemalan general election",
+    "rule": "Electoral Law art. 196: called in the second or third week of January, held on a Sunday in June. The Supreme Electoral Tribunal's preliminary calendar sets 27 June 2027.",
+    "source": "https://agn.gt/tse-anuncia-que-elecciones-generales-de-guatemala-seran-el-27-de-junio-del-2027/",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The date is in the preliminary calendar; the formal call is due on 22 January 2027."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://agn.gt/tse-anuncia-que-elecciones-generales-de-guatemala-seran-el-27-de-junio-del-2027/",
+  "https://www.tse.org.gt/images/LEPP2023.pdf",
+  "https://www.constituteproject.org/constitution/Guatemala_1993?lang=en"
+ ],
+ "review": [
+  "Marked scheduled on the TSE's announced but preliminary date (AGN, state news agency); recheck after the 22 Jan 2027 convocation.",
+  "Art. 196 read from the TSE's 2023 edition of the law (PDF).",
+  "Certification dates of the 2023 results not looked up."
+ ],
+ "checked": "2026-12-22"
+}

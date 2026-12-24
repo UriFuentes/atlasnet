@@ -1,0 +1,69 @@
+{
+ "country": "Albania",
+ "iso3": "ALB",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament (Kuvendi)",
+   "direct": true,
+   "term_years": 4,
+   "system_note": "Proportional representation in multi-member constituencies.",
+   "last": {
+    "date": "2025-05-11",
+    "name": "2025 Albanian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-05-13",
+    "status": "due by",
+    "name": "Next Albanian parliamentary election",
+    "rule": "Constitution art. 65 and Electoral Code arts. 8-9: a Sunday in the last election window (15 April-15 May or 15 October-15 November) before the Assembly mandate ends, four years after its first meeting (12 September 2025).",
+    "source": "https://www.osce.org/files/f/documents/5/7/477547_0.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://kqz.gov.al/",
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the 140 members of Parliament.",
+   "last": {
+    "date": "2022-06-04",
+    "name": "2022 Albanian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-06-01",
+    "status": "due by",
+    "name": "2027 Albanian presidential election",
+    "rule": "Constitution arts. 87-88: the procedure starts at least 60 days before the mandate ends (24 July 2027) and the first vote follows within 7 days.",
+    "source": "https://www.constituteproject.org/constitution/Albania_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Parliament may need up to five rounds of voting; if all fail, it is dissolved and elections follow."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Albania_2016?lang=en",
+  "https://www.osce.org/files/f/documents/5/7/477547_0.pdf",
+  "https://euronews.al/en/begaj-decrees-date-for-the-first-session-of-the-new-parliament/"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Parliamentary deadline: last Sunday of the 15 April-15 May 2029 window; Electoral Code read from the OSCE English translation (2020 amendments, unofficial translation). Later amendments not checked against the Albanian text.",
+  "Presidential latest = deadline for the first voting round (1 June 2027); later rounds can run to about 29 June.",
+  "Opposition and protesters demand early elections (autumn 2026); none called. CEC certification date of 2025 not found."
+ ]
+}

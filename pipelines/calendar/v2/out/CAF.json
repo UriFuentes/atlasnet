@@ -1,0 +1,71 @@
+{
+ "country": "Central African Republic",
+ "iso3": "CAF",
+ "system": "Semi-presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 7,
+   "system_note": "Two rounds",
+   "last": {
+    "date": "2025-12-28",
+    "name": "2025 Central African presidential election",
+    "certified": "2026-01-19"
+   },
+   "next": {
+    "date": null,
+    "latest": "2033-02-13",
+    "status": "due by",
+    "name": "Next Central African presidential election",
+    "rule": "Constitution of 2023, arts. 67 and 68: seven-year term; the vote is held 45 to 90 days before the term ends.",
+    "source": "https://faolex.fao.org/docs/pdf/caf233696.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": 22,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 7,
+   "system_note": "Two rounds",
+   "last": {
+    "date": "2026-04-26",
+    "name": "2025–26 Central African general election (second round)",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2033-05-03",
+    "status": "due by",
+    "name": "Next Central African legislative election",
+    "rule": "Constitution of 2023, art. 98: deputies are elected for seven years.",
+    "source": "https://faolex.fao.org/docs/pdf/caf233696.pdf",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The President can dissolve the National Assembly early. The deadline is seven years from the Assembly’s installation on 4 May 2026."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://faolex.fao.org/docs/pdf/caf233696.pdf",
+  "https://fr.allafrica.com/stories/202603310149.html",
+  "https://africtelegraph.com/blog/centrafrique-la-8e-legislature-souvre-avec-un-tiers-de-sieges-vacants/",
+  "https://en.wikipedia.org/wiki/2025%E2%80%9326_Central_African_general_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Presidential latest = end of term 30 March 2033 (sworn in 30 March 2026, https://fr.allafrica.com/stories/202603310149.html) minus 45 days.",
+  "Legislative: the 2023 text read does not say when the Assembly term starts or how soon before its end the vote must be held (art. 80 covers dissolution only: 45-90 days). latest = installation 4 May 2026 + 7 years, minus a day: my reading, please check.",
+  "The constitution copy is the Digithèque MJP transcription hosted on FAOLEX; no copy in raw/cal/const.",
+  "In May 2026 part of the National Assembly seats were still unfilled; later partial votes not checked."
+ ]
+}

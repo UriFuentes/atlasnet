@@ -1,0 +1,15 @@
+{
+ "country": "Afghanistan",
+ "iso3": "AFG",
+ "system": "Taliban-run Islamic Emirate",
+ "elections": [],
+ "none_reason": "The Taliban government dissolved the election commission in December 2021 and has scheduled no national election.",
+ "sources": [
+  "https://www.aljazeera.com/news/2021/12/25/taliban-dissolves-afghanistan-election-commission",
+  "https://en.wikipedia.org/wiki/Elections_in_Afghanistan"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "No 2026 Taliban statement on elections was found; the source for the dissolved election commission dates from December 2021. The 2004 constitution is treated as not in force."
+ ]
+}

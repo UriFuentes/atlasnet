@@ -1,0 +1,112 @@
+{
+ "country": "Somalia",
+ "iso3": "SOM",
+ "system": "Federal parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of the People",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Planned first direct election, from party lists; earlier parliaments were chosen by clan delegates.",
+   "last": {
+    "date": "2022-03-31",
+    "name": "2021-2022 Somali parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-04-15",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Somali parliamentary election",
+    "rule": "National Elections Law, art. 18(2): the date is set at least 180 days ahead; the electoral commission announced it on 15 October 2026.",
+    "source": "https://niebc.gov.so/blog/2026/10/15/cayimidda-taariikhda-qabashada-doorashooyinka-labada-aqal-ee-baarlamaanka-iyo-madaxweynaha-jamhuuriyadda-federaalka-soomaaliya/",
+    "sourceType": "official",
+    "postponed": [
+     {
+      "from": "2026 (end of the four-year terms; extended by the March 2026 constitutional amendments)",
+      "source": "https://constitutionnet.org/news/voices/provisional-permanent-constitution-assessing-end-somalias-constitutional-review-process"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": "https://niebc.gov.so/",
+   "note": "Opposition groups, Puntland and Jubaland reject the timetable and the constitutional changes behind it."
+  },
+  {
+   "type": "upper house",
+   "body": "Upper House",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Direct vote under the election law amended in December 2026; senators were previously chosen by state assemblies.",
+   "last": {
+    "date": "2021-11-13",
+    "name": "2021 Somali Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-04-15",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Somali Senate election",
+    "rule": "National Elections Law, art. 18(2): the date is set at least 180 days ahead; the electoral commission announced it on 15 October 2026.",
+    "source": "https://niebc.gov.so/blog/2026/10/15/cayimidda-taariikhda-qabashada-doorashooyinka-labada-aqal-ee-baarlamaanka-iyo-madaxweynaha-jamhuuriyadda-federaalka-soomaaliya/",
+    "sourceType": "official",
+    "postponed": [
+     {
+      "from": "2026 (end of the four-year terms; extended by the March 2026 constitutional amendments)",
+      "source": "https://constitutionnet.org/news/voices/provisional-permanent-constitution-assessing-end-somalias-constitutional-review-process"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": "https://niebc.gov.so/",
+   "note": "Opposition groups, Puntland and Jubaland reject the timetable."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the members of the two houses of the Federal Parliament.",
+   "last": {
+    "date": "2022-05-15",
+    "name": "2022 Somali presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-05-15",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Somali presidential election",
+    "rule": "Announced by the electoral commission on 15 October 2026; the amended constitution gives the president a five-year term.",
+    "source": "https://niebc.gov.so/blog/2026/10/15/cayimidda-taariikhda-qabashada-doorashooyinka-labada-aqal-ee-baarlamaanka-iyo-madaxweynaha-jamhuuriyadda-federaalka-soomaaliya/",
+    "sourceType": "official",
+    "postponed": [
+     {
+      "from": "2026 (end of the four-year terms; extended by the March 2026 constitutional amendments)",
+      "source": "https://constitutionnet.org/news/voices/provisional-permanent-constitution-assessing-end-somalias-constitutional-review-process"
+     }
+    ]
+   },
+   "cert_lag_days": null,
+   "results_url": "https://niebc.gov.so/",
+   "note": "The term was extended from four to five years in March 2026; the opposition disputes this."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://niebc.gov.so/blog/2026/10/15/cayimidda-taariikhda-qabashada-doorashooyinka-labada-aqal-ee-baarlamaanka-iyo-madaxweynaha-jamhuuriyadda-federaalka-soomaaliya/",
+  "https://constitutionnet.org/news/voices/provisional-permanent-constitution-assessing-end-somalias-constitutional-review-process",
+  "https://www.somaliguardian.com/news/somalia-news/somalia-parliament-approves-disputed-election-law-amendments-amid-boycott/",
+  "https://somaliatoday.com/politics/somalias-supreme-court-overturns-ruling-on-presidents-term-2026-12-22/",
+  "https://en.wikipedia.org/wiki/2021%E2%80%932022_Somali_parliamentary_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Status 'scheduled' (dates set by the electoral commission), but holding the vote is very doubtful; kept as scheduled because the authority that sets the date announced it.",
+  "Contradiction on the Senate: ConstitutionNet (March 2026) says state leaders keep selecting senators; Somali Guardian and Hiiraan (electoral law amendments, Nov-Dec 2026) say both houses are directly elected. The later law is used; its text was not read, nor was enactment confirmed.",
+  "Supreme Court on 22 December 2026 annulled its 5 November ruling that the mandates had expired.",
+  "The National Elections Law itself was not read; the article number comes from the commission's announcement."
+ ]
+}

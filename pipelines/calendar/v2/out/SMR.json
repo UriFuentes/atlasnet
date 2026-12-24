@@ -1,0 +1,68 @@
+{
+ "country": "San Marino",
+ "iso3": "SMR",
+ "system": "Parliamentary republic with two Captains Regent",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Great and General Council",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2024-06-09",
+    "name": "2024 San Marino general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-06-09",
+    "status": "due by",
+    "name": "Next San Marino general election",
+    "rule": "The Council is elected for a five-year term.",
+    "source": "https://en.wikipedia.org/wiki/Elections_in_San_Marino",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Counted from election day. Early elections are possible."
+  },
+  {
+   "type": "presidential",
+   "body": "Captains Regent",
+   "direct": false,
+   "term_years": 0.5,
+   "system_note": "Elected by the Great and General Council.",
+   "last": {
+    "date": null,
+    "name": "Election of the Captains Regent for October 2026",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-03-31",
+    "status": "due by",
+    "name": "Election of the Captains Regent for April 2027",
+    "rule": "The Council elects the two Captains Regent for six-month terms starting 1 April and 1 October.",
+    "source": "https://en.wikipedia.org/wiki/Captains_Regent",
+    "sourceType": "wikipedia",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Two joint heads of state, replaced every six months."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://en.wikipedia.org/wiki/Elections_in_San_Marino",
+  "https://en.wikipedia.org/wiki/Captains_Regent"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "No constitution text on disk; the electoral law was not read.",
+  "Captains Regent added as an indirect head-of-state vote (every six months), under the owner's rule for heads of state chosen by a parliament.",
+  "Referendum proposals on the EU agreement await an admissibility ruling; no date (brusselssignal.eu, seen only in search)."
+ ]
+}

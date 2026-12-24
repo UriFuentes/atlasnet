@@ -1,0 +1,96 @@
+{
+ "country": "Equatorial Guinea",
+ "iso3": "GNQ",
+ "system": "Unitary presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Chamber of Deputies",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2022-11-20",
+    "name": "2022 Equatorial Guinean general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-01-19",
+    "status": "due by",
+    "name": "Next Equatorial Guinean parliamentary election",
+    "rule": "Fundamental Law, art. on the Chambers: deputies and senators are elected for five years, on one day, within sixty days before or after the end of their mandate.",
+    "source": "https://www.constituteproject.org/constitution/Equatorial_Guinea_2012?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The deadline is counted from the 2022 election day: five years plus sixty days."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "55 senators are directly elected; 15 are appointed.",
+   "last": {
+    "date": "2022-11-20",
+    "name": "2022 Equatorial Guinean general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-01-19",
+    "status": "due by",
+    "name": "Next Equatorial Guinean parliamentary election",
+    "rule": "Fundamental Law, art. on the Chambers: deputies and senators are elected for five years, on one day, within sixty days before or after the end of their mandate.",
+    "source": "https://www.constituteproject.org/constitution/Equatorial_Guinea_2012?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The deadline is counted from the 2022 election day: five years plus sixty days."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 7,
+   "system_note": null,
+   "last": {
+    "date": "2022-11-20",
+    "name": "2022 Equatorial Guinean presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-12-08",
+    "status": "due by",
+    "name": "Next Equatorial Guinean presidential election",
+    "rule": "Fundamental Law: the President is elected for seven years; the election is called by decree in the seventh year and tied to the expiry of the term.",
+    "source": "https://www.constituteproject.org/constitution/Equatorial_Guinea_2012?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The date shown is the end of the term, seven years after the 8 December 2022 swearing-in."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Equatorial_Guinea_2012?lang=en",
+  "https://en.wikipedia.org/wiki/2027_Equatorial_Guinean_parliamentary_election",
+  "https://www.swissinfo.ch/spa/teodoro-obiang-jura-como-presidente-de-guinea-ecuatorial-por-un-sexto-mandato/48119610",
+  "https://diariorombe.es/politica/la-hoja-de-ruta-del-pdge-para-perpetuar-a-obiang-frente-a-los-procesos-judiciales-internacionales-el-congreso-del-pdge-proclamara-su-candidatura-y-abrira-paso-a-una-reforma-constitucional-expres/"
+ ],
+ "review": [
+  "Parliamentary deadline: Wikipedia says \"by November 2027\" (sourced to PoliGlobe). The start of the chambers' mandate was not found (data.ipu.org 403); if it began in early 2023 the constitutional deadline is later than 19 January 2028.",
+  "Presidential clause (40 days before the expiry of the term \"or later\", within 70 days of the call) is unclear in the English translation; term end used.",
+  "Diario Rombe (1 Dec 2026, opposition outlet, anonymous sources) speculates about an early vote in 2027 and a term-limit reform; nothing official.",
+  "Constitution text is the 2012 revision."
+ ],
+ "checked": "2026-12-23"
+}

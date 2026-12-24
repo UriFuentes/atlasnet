@@ -1,0 +1,31 @@
+{"country": "Cameroon", "iso3": "CMR", "system": "Presidential republic",
+ "elections": [
+  {"type": "legislative", "body": "National Assembly", "direct": true, "term_years": 5, "system_note": null,
+   "last": {"date": "2020-02-09", "name": "2020 Cameroonian parliamentary election", "certified": null},
+   "next": {"date": "2027-02-07", "latest": null, "status": "scheduled", "name": "2027 Cameroonian legislative election",
+            "rule": null, "source": "https://fr.journalducameroun.com/cameroun-le-president-paul-biya-convoque-le-corps-electoral-pour-les-elections-municipales-et-legislatives-2027/", "sourceType": "other",
+            "postponed": [{"from": "2025 (original end of the term in early 2025)", "source": "https://www.africanews.com/2024/07/11/cameroon-assembly-extends-mandate-of-deputies-until-2026/"},
+                          {"from": "early 2026 (term extended again in March 2026)", "source": "https://www.africanews.com/amp/2026/03/20/cameroon-delays-parliamentary-elections-lawmakers-to-stay-until-end-2026/"}]},
+   "cert_lag_days": null, "results_url": "https://www.elecam.cm/", "note": "Postponed twice; the decree of 9 November 2026 set the vote for 7 February 2027, held with the municipal elections."},
+  {"type": "upper house", "body": "Senate", "direct": false, "term_years": 5, "system_note": "Municipal and regional councillors elect 70 of the 100 senators; the President appoints 30.",
+   "last": {"date": "2023-03-12", "name": "2023 Cameroonian Senate election", "certified": null},
+   "next": {"date": null, "latest": "2028-03-02", "status": "due by", "name": "Next Cameroonian Senate election",
+            "rule": "Electoral Code, art. 216(2), as quoted: senators are elected at the latest 40 days before their term expires; the term is five years (Constitution, art. 20).",
+            "source": "https://fr.journalducameroun.com/cameroun-quand-auront-lieu-les-elections-senatoriales-annoncees/", "sourceType": "other", "postponed": []},
+   "cert_lag_days": null, "results_url": "https://www.elecam.cm/", "note": null},
+  {"type": "presidential", "body": "President", "direct": true, "term_years": 7, "system_note": "Single round.",
+   "last": {"date": "2025-10-12", "name": "2025 Cameroonian presidential election", "certified": "2025-10-27"},
+   "next": {"date": null, "latest": "2032-10-17", "status": "due by", "name": "Next Cameroonian presidential election",
+            "rule": "Constitution, art. 6(2): the election is held 20 to 50 days before the President's seven-year term expires.",
+            "source": "https://www.constituteproject.org/constitution/Cameroon_2008?lang=en", "sourceType": "official", "postponed": []},
+   "cert_lag_days": 15, "results_url": "https://www.elecam.cm/", "note": null}
+ ],
+ "none_reason": null,
+ "sources": ["https://www.constituteproject.org/constitution/Cameroon_2008?lang=en", "https://fr.journalducameroun.com/cameroun-le-president-paul-biya-convoque-le-corps-electoral-pour-les-elections-municipales-et-legislatives-2027/", "https://www.aljazeera.com/news/2026/11/10/cameroon-sets-date-for-twice-delayed-legislative-and-local-elections", "https://fr.journalducameroun.com/cameroun-quand-auront-lieu-les-elections-senatoriales-annoncees/", "https://en.wikipedia.org/wiki/2025_Cameroonian_presidential_election"],
+ "checked": "2026-12-22",
+ "review": [
+  "Legislative date: elecam.cm and prc.cm/fr home pages were requested with curl and showed no convening decree; press report used (also Al Jazeera).",
+  "Senate deadline computed from a session opening of 11 April 2023 (mandate to about 11 April 2028), minus 40 days. The article quoting code art. 216 dates from January 2023; the code text itself was not read (the WIPO link returned HTML, the electionpassport PDF could not be converted to text).",
+  "Presidential deadline: sworn in 6 November 2025 (Wikipedia), so the term ends about 6 November 2032; minus 20 days.",
+  "The April 2026 amendment created an appointed vice president who completes the term on a vacancy; the constitute text on disk (2008) predates it, so art. 6 timing for a regular election is assumed unchanged."
+ ]}

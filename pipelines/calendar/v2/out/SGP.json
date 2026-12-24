@@ -1,0 +1,69 @@
+{
+ "country": "Singapore",
+ "iso3": "SGP",
+ "system": "Unitary parliamentary republic (Westminster system)",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Parliament of Singapore",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Group representation and single-member constituencies.",
+   "last": {
+    "date": "2025-05-03",
+    "name": "2025 Singaporean general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-12-05",
+    "status": "due by",
+    "name": "Next Singaporean general election",
+    "rule": "Constitution art. 65(4): Parliament is dissolved five years after its first sitting; art. 66: a general election follows within three months.",
+    "source": "https://www.constituteproject.org/constitution/Singapore_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": "https://www.eld.gov.sg/",
+   "note": "The Prime Minister may call an earlier election."
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 6,
+   "system_note": null,
+   "last": {
+    "date": "2023-09-01",
+    "name": "2023 Singaporean presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-09-13",
+    "status": "due by",
+    "name": "Next Singaporean presidential election",
+    "rule": "Constitution art. 20: six-year term; art. 17A: the poll is held not more than three months before the term expires.",
+    "source": "https://www.constituteproject.org/constitution/Singapore_2016?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Singapore_2016?lang=en",
+  "https://mothership.sg/2025/06/first-session-15th-parliament-singapore/",
+  "https://en.wikipedia.org/wiki/2023_Singaporean_presidential_election",
+  "https://en.wikipedia.org/wiki/Next_Singaporean_general_election"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "General election: first sitting 5 Sep 2025 (Mothership announcement; Malay Mail reports the opening) + 5 years + 3 months.",
+  "President: took office 14 Sep 2023 (Wikipedia), so the term expires 13 Sep 2029; the poll falls between about mid-June and that date."
+ ]
+}

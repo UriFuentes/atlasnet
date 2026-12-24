@@ -1,0 +1,94 @@
+{
+ "country": "Côte d'Ivoire",
+ "iso3": "CIV",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds; a runoff is on the last Saturday of November.",
+   "last": {
+    "date": "2025-10-25",
+    "name": "2025 Ivorian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": "2030-10-26",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2030 Ivorian presidential election",
+    "rule": "Constitution art. 56: the first round is held on the last Saturday of October of the fifth year of the President's term.",
+    "source": "https://www.constituteproject.org/constitution/Cote_DIvoire_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-12-27",
+    "name": "2025 Ivorian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-12-30",
+    "status": "due by",
+    "name": "Next Ivorian parliamentary election",
+    "rule": "Constitution arts. 89-90: five-year legislature; elections are held before the chamber's powers expire at the end of the last year's ordinary session (which ends on the last working day of December).",
+    "source": "https://www.constituteproject.org/constitution/Cote_DIvoire_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The constitution lets Parliament stay on if elections cannot be organised in time."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Two thirds of senators are elected by local councillors; one third is appointed by the President.",
+   "last": {
+    "date": "2023-09-16",
+    "name": "2023 Ivorian senatorial election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-12-18",
+    "status": "due by",
+    "name": "Next Ivorian senatorial election",
+    "rule": "Constitution arts. 89-90: five-year legislature; elections are held before the Senate's powers expire at the end of its last ordinary session, which closes seven working days before the National Assembly's.",
+    "source": "https://www.constituteproject.org/constitution/Cote_DIvoire_2020?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The constitution lets Parliament stay on if elections cannot be organised in time."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Cote_DIvoire_2020?lang=en",
+  "https://fr.wikipedia.org/wiki/%C3%89lections_s%C3%A9natoriales_ivoiriennes_de_2023"
+ ],
+ "review": [
+  "Senate latest: last working day of Dec 2028 (29 Dec) minus seven working days = 19 Dec for the session's end (25 Dec counted as holiday), so the day before. Art. 90 wording on session closing is read together; owner may prefer 'end of 2028'.",
+  "Legislative latest assumes the 2025-2030 legislature's last ordinary session is that of 2030; first sitting date not looked up.",
+  "IPU Parline page for the Senate returned 403. CEI site opened, no calendar for 2028 or 2030 found. News search found no change for the next votes.",
+  "Certification dates of the last votes not looked up."
+ ],
+ "checked": "2026-12-22"
+}

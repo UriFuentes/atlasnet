@@ -1,0 +1,42 @@
+{
+ "country": "St. Pierre and Miquelon",
+ "iso3": "SPM",
+ "system": "French overseas collectivity with a territorial council",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Territorial Council",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "List election in up to two rounds.",
+   "last": {
+    "date": "2022-03-27",
+    "name": "2022 Saint-Pierre and Miquelon territorial election",
+    "certified": null
+   },
+   "next": {
+    "date": "2027-03-14",
+    "latest": null,
+    "status": "scheduled",
+    "name": "2027 Saint-Pierre and Miquelon territorial election",
+    "rule": "Decree No. 2026-911 of 28 September 2026 calls voters for 14 March 2027, with a second round on 21 March if needed.",
+    "source": "https://www.maire-info.com/outre-mer/conseils-territoriaux-dans-les-collectivites-doutre-mer-les-elections-auront-lieu-le-14-mars-article-31132",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.maire-info.com/outre-mer/conseils-territoriaux-dans-les-collectivites-doutre-mer-les-elections-auront-lieu-le-14-mars-article-31132",
+  "https://blog.landot-avocats.net/2026/10/01/elections-dans-certaines-collectivites-ultramarines-au-jo-de-ce-matin/"
+ ],
+ "review": [
+  "Legifrance refused (403), so the decree text was read only as reported by Maire-info and the Landot law blog.",
+  "Term: Maire-info and Wikipedia (infobox text) give five years; another passage of the same Wikipedia article says six."
+ ],
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,94 @@
+{
+ "country": "Congo",
+ "iso3": "COG",
+ "system": "Semi-presidential republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two-round vote in single-member constituencies.",
+   "last": {
+    "date": "2022-07-31",
+    "name": "2022 Republic of the Congo parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-07-27",
+    "status": "due by",
+    "name": "2027 Republic of the Congo parliamentary election",
+    "rule": "Constitution arts. 115 and 129: vote at least 20 and at most 50 days before the five-year mandate expires (counted from the opening session of 16 August 2022).",
+    "source": "https://www.constituteproject.org/constitution/Congo_2015?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Authorities are preparing for July 2027; no day has been set."
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": false,
+   "term_years": 6,
+   "system_note": "Elected by departmental and municipal councillors.",
+   "last": {
+    "date": "2023-08-20",
+    "name": "2023 Republic of the Congo Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2029-08-24",
+    "status": "due by",
+    "name": "Next Republic of the Congo Senate election",
+    "rule": "Constitution arts. 115 and 134: vote at least 20 and at most 50 days before the six-year mandate expires (new Senate installed 13 September 2023).",
+    "source": "https://www.constituteproject.org/constitution/Congo_2015?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two rounds if no candidate has a majority.",
+   "last": {
+    "date": "2026-03-15",
+    "name": "2026 Republic of the Congo presidential election",
+    "certified": "2026-03-28"
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-03-17",
+    "status": "due by",
+    "name": "2031 Republic of the Congo presidential election",
+    "rule": "Constitution arts. 65 and 69: first round 30 to 40 days before the five-year mandate expires (sworn in 16 April 2026).",
+    "source": "https://www.constituteproject.org/constitution/Congo_2015?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Congo_2015?lang=en",
+  "https://french.news.cn/20220817/c2992b634e5c49e5a6c86aeeea4de8bb/c.html",
+  "http://french.xinhuanet.com/20230914/c91eb364db3b4820bbd0f03024c98fc2/c.html",
+  "https://www.adiac-congo.com/content/elections-legislatives-et-locales-2027-la-force-publique-disposee-accompagner-la-vie"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Assembly deadline counted from the 16 Aug 2022 opening session; counting from the second Tuesday after the runoff (9 Aug) would give 20 July 2027.",
+  "commission/government sites not reached for a fixed 2027 day; adiac (21 Dec 2026) only says July 2027."
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "country": "Turkey",
+ "iso3": "TUR",
+ "system": "Unitary presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Held with the parliamentary election; a run-off follows two weeks later if no one passes 50%.",
+   "last": {
+    "date": "2023-05-28",
+    "name": "2023 Turkish presidential election (second round)",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-05-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Turkish general election",
+    "rule": "Law 6271, art. 3(3): voting is on the last Sunday before the five-year terms end, counted from the previous joint election (14 May 2023).",
+    "source": "https://www.lexpera.com.tr/mevzuat/kanunlar/cumhurbaskani-secimi-kanunu-6271",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "An early election is being discussed; Parliament can call one with 360 of its 600 votes."
+  },
+  {
+   "type": "legislative",
+   "body": "Grand National Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2023-05-14",
+    "name": "2023 Turkish parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": "2028-05-07",
+    "latest": null,
+    "status": "scheduled",
+    "name": "Next Turkish general election",
+    "rule": "Law 6271, art. 3(3): voting is on the last Sunday before the five-year terms end, counted from the previous joint election (14 May 2023).",
+    "source": "https://www.lexpera.com.tr/mevzuat/kanunlar/cumhurbaskani-secimi-kanunu-6271",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "An early election is being discussed; Parliament can call one with 360 of its 600 votes."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.lexpera.com.tr/mevzuat/kanunlar/cumhurbaskani-secimi-kanunu-6271",
+  "https://www.constituteproject.org/constitution/Turkey_2017?lang=en",
+  "https://www.internazionale.it/ultime-notizie-reuters/2026/07/21/explainer-when-are-turkey-s-next-elections-and-can-erdogan-run-again",
+  "https://en.wikipedia.org/wiki/Next_Turkish_presidential_election"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "Reuters (July 2026) gives 14 May 2028 as the scheduled day; the law's \"last Sunday before the term ends\" gives 7 May 2028. mevzuat.gov.tr and ysk.gov.tr did not answer and the Interior Ministry copy returned an error, so the law text is from Lexpera.",
+  "MHP leader Bahceli has called for Parliament to bring the vote forward within 2028, and a presidential adviser mentioned 16 April 2028 (September 2026); nothing has been voted."
+ ]
+}

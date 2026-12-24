@@ -1,0 +1,98 @@
+{
+ "country": "Egypt",
+ "iso3": "EGY",
+ "system": "Semi-presidential republic (bicameral legislature)",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-11-25",
+    "name": "2025 Egyptian parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-01-11",
+    "status": "due by",
+    "name": "Next Egyptian House of Representatives election",
+    "rule": "Constitution art. 106: five calendar years from the first session (12 January 2026); the new House is elected in the 60 days before the term ends.",
+    "source": "https://www.constituteproject.org/constitution/Egypt_2019?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "Senate",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "Two thirds are elected; the President appoints one third.",
+   "last": {
+    "date": "2025-08-27",
+    "name": "2025 Egyptian Senate election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-10-17",
+    "status": "due by",
+    "name": "Next Egyptian Senate election",
+    "rule": "Senate Law 141/2020, art. 6: five calendar years from the first sitting (18 October 2025); the new Senate is elected in the 60 days before the term ends.",
+    "source": "https://www.youm7.com/story/2020/6/17/%D8%A7%D9%84%D9%86%D8%B5-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D8%A8%D8%B9%D8%AF-%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%B9%D9%84%D9%8A%D9%87-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A7/4830237",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 6,
+   "system_note": null,
+   "last": {
+    "date": "2023-12-10",
+    "name": "2023 Egyptian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-03-02",
+    "status": "due by",
+    "name": "Next Egyptian presidential election",
+    "rule": "Constitution art. 140: six-year term; the result must be announced at least 30 days before the term ends (current term runs to April 2030).",
+    "source": "https://www.constituteproject.org/constitution/Egypt_2019?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Egypt_2019?lang=en",
+  "https://www.youm7.com/story/2020/6/17/%D8%A7%D9%84%D9%86%D8%B5-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D8%A8%D8%B9%D8%AF-%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%B9%D9%84%D9%8A%D9%87-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A7/4830237",
+  "https://www.thenationalnews.com/news/mena/2026/01/12/new-egyptian-parliaments-opening-session-chaired-by-woman-for-first-time",
+  "https://en.wikipedia.org/wiki/2025_Egyptian_parliamentary_election",
+  "https://en.wikipedia.org/wiki/2025_Egyptian_Senate_election",
+  "https://en.wikipedia.org/wiki/2023_Egyptian_presidential_election"
+ ],
+ "review": [
+  "Older files gave 2030 for the House; counting five years from 12 Jan 2026 gives January 2031.",
+  "Presidential term start (2 April 2024) was not confirmed on an opened page; it follows from the constitution's transitional article (six years from the 2018 result).",
+  "last.date for the House is the second round of the second phase as in older files; reruns ran into January 2026.",
+  "Senate law read on youm7 (full text as passed); manshurat.org page had no text. IPU curl request got 403."
+ ],
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,93 @@
+{
+ "country": "Ethiopia",
+ "iso3": "ETH",
+ "system": "Federal parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Peoples' Representatives",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2026-06-01",
+    "name": "2026 Ethiopian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-09-05",
+    "status": "due by",
+    "name": "Next Ethiopian general election",
+    "rule": "Constitution, art. 58(3): the House is elected for five years; elections for a new House are concluded one month before its term expires.",
+    "source": "https://www.constituteproject.org/constitution/Ethiopia_1994?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "upper house",
+   "body": "House of the Federation",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Members are chosen by the State Councils.",
+   "last": {
+    "date": null,
+    "name": null,
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2031-10-05",
+    "status": "due by",
+    "name": "Next House of the Federation election",
+    "rule": "Constitution, arts. 61 and 67: members are elected by the State Councils (which may instead hold popular elections) for a five-year term.",
+    "source": "https://www.constituteproject.org/constitution/Ethiopia_1994?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  },
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": false,
+   "term_years": 6,
+   "system_note": "Elected by a two-thirds vote of both houses in joint session.",
+   "last": {
+    "date": "2024-10-07",
+    "name": "2024 Ethiopian presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-10-07",
+    "status": "due by",
+    "name": "Next Ethiopian presidential election",
+    "rule": "Constitution, art. 70: the President is elected by a joint session of both houses for a six-year term.",
+    "source": "https://www.constituteproject.org/constitution/Ethiopia_1994?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": null
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Ethiopia_1994?lang=en",
+  "https://allafrica.com/stories/202610060037.html"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "HPR: term counted from the first session on 5 Oct 2026 (allAfrica); 5 Oct 2031 less one month = 5 Sep 2031. The constitution gives no separate HoF election deadline: latest is the end of the term, same start day.",
+  "President: counted from 7 Oct 2024 (taking office, from a search result). No page requested confirms the 2024 election date beyond that.",
+  "ElectionGuide/IPU not opened."
+ ]
+}

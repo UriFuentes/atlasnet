@@ -1,0 +1,70 @@
+{
+ "country": "Greece",
+ "iso3": "GRC",
+ "system": "Parliamentary republic",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "Hellenic Parliament",
+   "direct": true,
+   "term_years": 4,
+   "system_note": null,
+   "last": {
+    "date": "2023-06-25",
+    "name": "June 2023 Greek legislative election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2027-07-25",
+    "status": "due by",
+    "name": "Next Greek legislative election",
+    "rule": "Constitution art. 53: four-year term from election day; on expiry the election is held within 30 days.",
+    "source": "https://www.constituteproject.org/constitution/Greece_2019?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "On 15 December 2026 the prime minister ruled out an early vote and said it will be held in spring 2027; no day is set."
+  },
+  {
+   "type": "presidential",
+   "body": "President of the Republic",
+   "direct": false,
+   "term_years": 5,
+   "system_note": "Elected by the Hellenic Parliament.",
+   "last": {
+    "date": "2025-02-12",
+    "name": "2025 Greek presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-02-13",
+    "status": "due by",
+    "name": "Next Greek presidential election",
+    "rule": "Constitution arts. 30 and 32: five-year term from swearing-in; Parliament is called to elect at least one month before it expires.",
+    "source": "https://www.constituteproject.org/constitution/Greece_2019?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Date is the latest day for the first ballot (term from 13 March 2025); further ballots follow at five-day intervals if needed."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Greece_2019?lang=en",
+  "https://www.tovima.com/politics/budget-debate-ends-under-shadow-of-predator-wiretapping-scandal",
+  "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election",
+  "https://en.wikipedia.org/wiki/2025_Greek_presidential_election",
+  "https://en.wikipedia.org/wiki/Konstantinos_Tasoulas"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "Snap-election talk in mid-December 2026 (wiretapping scandal; January/February dates reported in the press); recheck in January.",
+  "Official results certification date for June 2023 not looked up."
+ ]
+}

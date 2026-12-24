@@ -1,0 +1,43 @@
+{
+ "country": "Anguilla",
+ "iso3": "AIA",
+ "system": "British Overseas Territory with a parliamentary government",
+ "elections": [
+  {
+   "type": "legislative",
+   "body": "House of Assembly",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2025-02-26",
+    "name": "2025 Anguillian general election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2030-05-11",
+    "status": "due by",
+    "name": "Next Anguillian general election",
+    "rule": "Anguilla Constitution Order 1982, s.63(3): the Assembly is dissolved five years after its first meeting following a general election; s.64: a general election follows within two months.",
+    "source": "https://www.legislation.gov.uk/uksi/1982/334/made",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "The Assembly can be dissolved early."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.legislation.gov.uk/uksi/1982/334/made",
+  "https://anguillafocus.com/?p=5712",
+  "https://www.legislation.gov.uk/changes/affected/uksi/1982/334"
+ ],
+ "checked": "2026-12-23",
+ "review": [
+  "latest = first meeting 11 Mar 2025 (https://anguillafocus.com/?p=5712) + 5 years + 2 months.",
+  "The legislation.gov.uk text is as made in 1982; its list of changes (read partly) showed no amendment to s.63 or s.64."
+ ]
+}

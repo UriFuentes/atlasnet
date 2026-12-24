@@ -1,0 +1,71 @@
+{
+ "country": "Sierra Leone",
+ "iso3": "SLE",
+ "system": "Presidential republic",
+ "elections": [
+  {
+   "type": "presidential",
+   "body": "President",
+   "direct": true,
+   "term_years": 5,
+   "system_note": "A first-round win needs 55% of the vote, otherwise there is a run-off.",
+   "last": {
+    "date": "2023-06-24",
+    "name": "2023 Sierra Leonean presidential election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-10-12",
+    "status": "due by",
+    "name": "2028 Sierra Leonean general election",
+    "rule": "Electoral Commission: the next general elections are held in 2028, no later than 12 October.",
+    "source": "https://ayvnews.com/general-election-set-for-october-12-2028/",
+    "sourceType": "other",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "Read strictly, the constitution would put this vote around late May 2028. A disputed, unsigned amendment would move elections to the second Saturday of November."
+  },
+  {
+   "type": "legislative",
+   "body": "Parliament of Sierra Leone",
+   "direct": true,
+   "term_years": 5,
+   "system_note": null,
+   "last": {
+    "date": "2023-06-24",
+    "name": "2023 Sierra Leonean parliamentary election",
+    "certified": null
+   },
+   "next": {
+    "date": null,
+    "latest": "2028-10-11",
+    "status": "due by",
+    "name": "2028 Sierra Leonean general election",
+    "rule": "Constitution ss. 85(1) and 87(1): Parliament ends five years after its first sitting (13 July 2023); the vote follows within 30 to 90 days.",
+    "source": "https://www.constituteproject.org/constitution/Sierra_Leone_2022?lang=en",
+    "sourceType": "official",
+    "postponed": []
+   },
+   "cert_lag_days": null,
+   "results_url": null,
+   "note": "A disputed, unsigned amendment would fix elections on the second Saturday of November; the President has asked the Supreme Court for an opinion."
+  }
+ ],
+ "none_reason": null,
+ "sources": [
+  "https://www.constituteproject.org/constitution/Sierra_Leone_2022?lang=en",
+  "https://ayvnews.com/?p=39713",
+  "https://mail.politicosl.com/node/10955",
+  "https://ayvnews.com/general-election-set-for-october-12-2028/",
+  "https://www.riotimesonline.com/sierra-leone-constitutional-reform-supreme-court-bio-2026/",
+  "https://cocorioko.net/sierra-leone-to-hold-referendum-on-constitutional-amendments-attorney-general/"
+ ],
+ "checked": "2026-12-22",
+ "review": [
+  "DECIDED 2026-12-23 (12 October 2028, note names the constitutional reading): Constitution s.43(a) places the presidential vote in the first three months of the four months before the term ends; counting five years from the June 2023 inauguration that would be about late May 2028. The Electoral Commission (as reported by AYV) says 12 October 2028 and the 2023 vote also came after the term anniversary, so the Commission date is used.",
+  "The 13 July 2023 first sitting is from AYV News and Politico SL; parliament.gov.sl did not answer. ec.gov.sl refused the fetch (406). No Supreme Court opinion or assent was found after early October 2026."
+ ]
+}
