@@ -288,3 +288,38 @@ def test_desktop_neighbour_tags_do_not_overlap(desk):
         for i, a in enumerate(r):
             for b in r[i + 1:]:
                 assert a[2] <= b[0] or b[2] <= a[0] or a[3] <= b[1] or b[3] <= a[1], (names, r)
+
+
+def test_desktop_trade_routes_step_aside(desk):
+    """Trade routes mode: lanes, markers and a selected chokepoint make way for the comparison and come back after it"""
+    pin(desk, 'France', 'Brazil', open=False)
+    desk.evaluate("()=>__atlas.setMode('trade')")
+    desk.wait_for_function('__atlas.trade.TR.meshes.length>0', timeout=20000)
+    desk.evaluate("()=>__atlas.trade.open(__atlas.trade.TR.P[0].id)")
+    desk.wait_for_function('!!__atlas.S.trade.sel')
+    st = "()=>[__atlas.S.cmp.open,__atlas.S.trade.sel,__atlas.trade.TR.meshes.map(m=>m.visible),document.querySelector('#sidehead').textContent]"
+    desk.evaluate('()=>__atlas.world.pointOfView({altitude:2.4},0)')
+    desk.click('#cmptray [data-cmpo]')
+    assert desk.evaluate(st) == [True, None, [False, False], 'COMPARE']
+    desk.evaluate("()=>__atlas.world.pointOfView({altitude:2.4},0)")
+    desk.wait_for_timeout(2500)  # the chokepoint names are gone too (none are drawn when zoomed out)
+    assert desk.evaluate("()=>{const c=document.querySelector('#labels');return c.getContext('2d').getImageData(0,0,c.width,c.height).data.some(v=>v)}") is False
+    desk.click('#close')
+    s = desk.evaluate(st)
+    assert s[:3] == [False, None, [True, True]]
+    desk.evaluate("()=>document.querySelector('#cmptray [data-cmpo]').click()")
+    desk.evaluate("()=>__atlas.trade.open(__atlas.trade.TR.P[1].id)")
+    desk.wait_for_function("document.querySelector('#sidehead').textContent==='CHOKEPOINT'")
+    s = desk.evaluate(st)
+    assert s[0] is False and s[1] and s[2] == [True, True]
+    desk.evaluate("()=>{__atlas.closeSide();__atlas.setMode('news')}")
+
+
+def test_desktop_leaving_trade_routes_clears_names(desk):
+    pin(desk, open=False)
+    ink = "()=>{const c=document.querySelector('#labels');return c.getContext('2d').getImageData(0,0,c.width,c.height).data.some(v=>v)}"
+    desk.evaluate("()=>{__atlas.world.pointOfView({altitude:2.4},0);__atlas.setMode('trade')}")
+    desk.wait_for_function('__atlas.trade.TR.meshes.length>0', timeout=20000)
+    desk.wait_for_function(ink, timeout=10000)
+    desk.evaluate("()=>__atlas.setMode('news')")
+    desk.wait_for_function('!(' + ink + ')()', timeout=10000)

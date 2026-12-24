@@ -2,6 +2,7 @@
 GLOBE_GL=<globe.gl.min.js> serves globe.gl from a local copy where jsDelivr can't be reached."""
 import json
 import os
+import pathlib
 import pytest
 from playwright.sync_api import sync_playwright
 from test_calendar_ui import ARGS, FAKE_DB, NEWS, URL, day
@@ -38,10 +39,10 @@ def conf(i, countries, sides, backers=(), support=()):
 
 CONF = {'updated': '2026-12-15', 'month': '2026-12', 'ended': [], 'conflicts': [
     conf('x', ['France', 'Germany', 'Italy', 'Austria'], [side('a', 'France'), side('b', 'Germany')], [('Poland', 'a'), ('Poland', 'a')], [('Spain', 'b', True)])]}
-ECO = {'updated': '2026-12-03', 'years': [2016, 2025, 2030], 'rankYear': {}, 'agg': {}, 'countries': {
-    'France': {'s': {}, 'partners': {'year': 2024, 'totX': 100, 'totM': 200, 'top': [{'n': 'Germany', 'x': 10, 'm': 50}, {'n': 'Italy', 'x': 0.0, 'm': 1.5}]}},
-    'Germany': {'s': {}, 'partners': {'year': 2023, 'totX': 300, 'totM': 300, 'top': [{'n': 'Spain', 'x': 3, 'm': 3}]}},
-    'Japan': {'s': {}}, 'Brazil': {'s': {}}}}
+NAMES = ['France', 'Germany', 'Italy', 'Spain', 'Poland', 'Norway', 'Chad', 'Peru']
+TRADE = {'updated': '2026-12-24', 'src': 'UN Comtrade', 'names': NAMES, 'r': {
+    'France': {'y': 2025, 't': [100000, 200000], 'p': [[1, 10000, 50000], [2, 0, 1500], [3, 1000, 1], [4, 900, 1], [5, 800, 1], [6, 700, 0.4], [7, 1, 0]]},
+    'Germany': {'y': 2023, 't': [300000, 300000], 'p': [[3, 3000, 3000]]}}}
 
 
 def briefing(date, *countries):
@@ -72,7 +73,7 @@ def boot(browser, vp=(1440, 900), **ctx):
     if os.environ.get('GLOBE_GL'):
         pg.route('**/globe.gl.min.js', lambda r: r.fulfill(path=os.environ['GLOBE_GL'], content_type='application/javascript'))
         pg.route('**/fonts.g*/**', lambda r: r.abort())
-    for f, d in (('alliances', ALLY), ('conflicts', CONF), ('economy', ECO), ('news', {**NEWS, 'days': [DB[0]]})):
+    for f, d in (('alliances', ALLY), ('conflicts', CONF), ('trade', TRADE), ('news', {**NEWS, 'days': [DB[0]]})):
         serve(pg, f, d)
     pg.errors = []
     pg.on('pageerror', lambda e: pg.errors.append(str(e)))
@@ -142,11 +143,14 @@ def test_territories_follow_their_sovereign_but_are_not_allied_with_it(page):
 
 def test_trade_reports(page):
     t = pair(page, 'France', 'Germany')
-    assert 'Reported by France' in t and '$50B' in t and '25.0% of its imports' in t
-    assert 'France is not among the 1 biggest trading partners ATLAS holds for Germany (2023).' in t
-    assert 'under $5M' in pair(page, 'Italy', 'France')
-    card = pair(page, 'Japan', 'Brazil')
-    assert 'NO INFORMATION' in card.upper().split('CONFLICTS')[0]
+    assert 'Reported by France' in t and '$50B' in t and '25.0% of its imports' in t and 'Germany is number 1 of its 7 trading partners.' in t
+    assert 'No trade with France in its report.' in t
+    assert '87% of its exports are reported without naming the partner' in t
+    # a small partner: figures in the card, but not counted as a link
+    t = pair(page, 'Chad', 'France')
+    assert 'number 6 of its 7' in t and '$700M' in t and 'under $1M' in t and 'Chad: no trade report in UN Comtrade since 2022.' in t
+    assert kinds(page, 'Chad', 'France')['trade'] == 0 and kinds(page, 'Norway', 'France')['trade'] == 1
+    assert 'NO INFORMATION' in pair(page, 'Japan', 'Brazil').upper().split('CONFLICTS')[0]
 
 
 def test_conflict_roles(page):
@@ -260,3 +264,14 @@ def test_phone_and_saved_pair(browser):
     assert pg.evaluate('()=>[__atlas.S.rel.a,__atlas.S.rel.b]') == ['France', 'Germany']
     assert pg.errors == []
     pg.context.close()
+
+
+def test_shipped_trade_file():
+    root = pathlib.Path(__file__).resolve().parent.parent / 'site/data'
+    d = json.loads((root / 'trade.json').read_text(encoding='utf-8'))
+    on_map = {f['properties']['n'] for f in json.loads((root / 'countries.json').read_text(encoding='utf-8'))['features']}
+    assert set(d['names']) | set(d['r']) <= on_map and len(d['r']) > 150
+    for n, r in d['r'].items():
+        ids = [q[0] for q in r['p']]
+        assert 2022 <= r['y'] <= 2025 and len(ids) == len(set(ids)) and n not in [d['names'][i] for i in ids], n
+        assert all(sum(q[i] for q in r['p']) <= t * 1.06 + 1 for i, t in ((1, r['t'][0]), (2, r['t'][1]))), n
