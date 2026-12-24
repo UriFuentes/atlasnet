@@ -1813,13 +1813,15 @@ $('#card').addEventListener('click',e=>{const g=e.target.closest('[data-conf-go]
 
 /* ---------- RELATIONS ---------- */
 /* Two countries, S.rel = {a, b}, and every link the loaded data holds between them, in four kinds: ally (a shared security group or
-   treaty), trade (one lists the other among its top partners), conf (both have a part in a conflict and at least one is on a side) and
+   treaty), trade (one is among the other's REL.TOP biggest partners; nearly every pair trades something, so smaller flows are only in the card), conf (both have a part in a conflict and at least one is on a side) and
    news (a briefing story names both). With a set, the map shades every country by how many kinds of link it has with a (REL.lv) and the
    left panel ranks them; b adds the card and an arc. Nothing here is a score of how friendly two countries are. */
 S.rel={a:null,b:null};
-const REL={ctx:null,lv:new Map(),news:'idle',arcKey:'',COL:{a:'#3ddc97',b:'#b08cff'},SH:'#35d0e6',FILL:[0,.12,.28,.46,.66],
+/* data/trade.json (pipelines/economy/trade_pairs.py): each country's own report of its goods trade with every partner, US$ millions */
+let TRD=null;const REL={TOP:5,ctx:null,lv:new Map(),news:'idle',arcKey:'',COL:{a:'#3ddc97',b:'#b08cff'},SH:'#35d0e6',FILL:[0,.12,.28,.46,.66],
  KIND:[['ally','Alliances','#35d0e6'],['trade','Trade','#ffb02e'],['conf','Conflict','#ff4d4d'],['news','News','#e8eaed']]};
-const relReady=()=>!!(ALLY&&CONF&&ECO);
+const relReady=()=>!!(ALLY&&CONF&&TRD);
+function loadTrade(){if(TRD||REL.trd)return;REL.trd=true;fetch('data/trade.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>({failed:true,names:[],r:{}})).then(d=>{d.ix=new Map(d.names.map((n,i)=>[n,i]));TRD=d;relRefresh()})}
 /* every way country n takes part in conflict c: a state party, a backer or a (possibly alleged) supporter of a side */
 function relRoles(c,n){const o=[],add=(side,text,src,alleged)=>{if(!o.some(r=>r.side===side&&r.text===text))o.push({side,text,src,alleged:!!alleged})};
  for(const s of c.sides||[])for(const p of s.parties||[])if(p.n===n)add(s.id,'party',p.src);
@@ -1836,9 +1838,8 @@ function relAlly(a,b){const o=[];if(!ALLY)return o;const T=ALLY.territories,of=(
  for(const g of ALLY.groups){const p=of(g,a),q=of(g,b);if(!p.r||!q.r||p.s===q.s)continue;let tr=[];
   if(g.hub){const h=p.s===g.hub?q.s:q.s===g.hub?p.s:null;tr=(g.treaties||[]).filter(t=>h?t.partners.includes(h):t.partners.includes(p.s)&&t.partners.includes(q.s));if(!h&&!tr.length)continue}
   o.push({g,p,q,tr})}return o}
-const relPartners=n=>{const e=ECO&&ECO.countries[n];return e&&e.partners&&e.partners.top?e.partners:null};
-/* what each side reports about its trade with the other; none = no partner figures at all, top = the partners held for it */
-function relTrade(a,b){const one=(n,m)=>{const P=relPartners(n);if(!P)return {n,m,none:true};const t=P.top.find(q=>q.n===m);return {n,m,P,t:t||null}},R=[one(a,b),one(b,a)];return {R,hit:R.filter(r=>r.t)}}
+/* what each side reports about its trade with the other: P = its report (none: no figures at all), i = the other's rank in it, -1 = not in it */
+function relTrade(a,b){const one=(n,m)=>{const P=TRD&&TRD.r[n];if(!P)return {n,m,i:-1};const k=TRD.ix.get(m),i=k==null?-1:P.p.findIndex(q=>q[0]===k);return {n,m,P,i,x:i<0?0:P.p[i][1],v:i<0?0:P.p[i][2]}},R=[one(a,b),one(b,a)];return {R,hit:R.filter(r=>r.i>=0&&r.i<REL.TOP)}}
 function relConf(ctx,b){const o=[];for(const {c,r,on} of ctx.conf){const q=relRoles(c,b),onb=(c.countries||[]).includes(b);
   if(!q.length&&!onb||!r.length&&!q.length)continue;/* both only on the list of affected countries: not a link */
   const same=r.some(x=>q.some(y=>y.side===x.side)),sure=r.some(x=>!x.alleged&&q.some(y=>!y.alleged&&(y.side===x.side)===same));
@@ -1886,7 +1887,7 @@ function relSet(a,b){if(a===b)b=null;if(!a){a=b;b=null}const was=[S.rel.a,S.rel.
 function relPick(n){if(!S.byName[n])return;const {a,b}=S.rel;if(n===a||n===b){if(b)relShow();return}if(a)relSet(a,n);else relSet(n,null)}
 function relShow(){const prev=S.country;ARMS.hide();S.country=null;S.story=null;$('#sidehead').textContent='RELATIONS';relSync();$('#card').innerHTML=relCard();$('#card').scrollTop=0;openSide();hlRedraw(prev,null)}
 /* entering the mode with a country's panel open starts from that country */
-function relEnter(){for(const k of ['a','b'])if(!S.byName[S.rel[k]])S.rel[k]=null;/* a saved name that no longer exists */if(!S.rel.a){S.rel.a=S.rel.b;S.rel.b=null}const {b}=S.rel,n=S.country;if(S.el)stopEl();S.rel.b=null;closeSide();if(n)S.rel.a=n;else S.rel.b=b;REL.all=null;REL.lv=new Map();loadAlly();loadConf();loadEco();relNews()}
+function relEnter(){for(const k of ['a','b'])if(!S.byName[S.rel[k]])S.rel[k]=null;/* a saved name that no longer exists */if(!S.rel.a){S.rel.a=S.rel.b;S.rel.b=null}const {b}=S.rel,n=S.country;if(S.el)stopEl();S.rel.b=null;closeSide();if(n)S.rel.a=n;else S.rel.b=b;REL.all=null;REL.lv=new Map();loadAlly();loadConf();loadTrade();relNews()}
 function relOpen(){relSync();if(S.rel.b)relShow();else if(mobile()){$('#brief').classList.add('up');offset()}if(S.rel.a)relFly(S.rel.a,S.rel.b)}
 /* ---------- left panel: the two slots and a's links ---------- */
 function relSlots(){const F=$('#filters'),key=S.rel.a+'|'+S.rel.b;if($('#relslots')&&F.dataset.rel===key)return;F.dataset.rel=key;
@@ -1914,11 +1915,13 @@ function relList(){const {a,b}=S.rel;if(!a)return '<div class="relf">Click a cou
  const L=[...REL.all].filter(([,r])=>!r.via),via=REL.all.size-L.length,tot=r=>r.n.ally+r.n.trade+r.n.conf+r.n.news;let h='';
  for(let k=4;k;k--){const g=L.filter(([,r])=>r.kinds===k).sort((p,q)=>tot(q[1])-tot(p[1])||p[0].localeCompare(q[0]));if(!g.length)continue;
   h+=`<div class="wph"><span>${relN(k,'kind').toUpperCase()} OF LINK</span><b>${g.length}</b></div>`+g.map(([n,r])=>`<button class="item rl${n===b?' on':''}" data-rel="${esc(n)}" style="--c:${n===b?REL.COL.b:rgba(REL.SH,REL.FILL[k]+.2)}"><span class="bar"></span><span class="ert">${esc(n)}<small>${relWhat(r)}</small></span></button>`).join('')}
- return (h||`<div class="relf">ATLAS holds no link between ${esc(a)} and another country.</div>`)+`<div class="relf">${via?`${via===1?'1 more country or territory is':via+' more countries and territories are'} shaded but not listed: linked only through a sovereign state's alliances. `:''}Trade covers the partners ATLAS holds for each country. ${relDays()}</div>`}
+ return (h||`<div class="relf">ATLAS holds no link between ${esc(a)} and another country.</div>`)+`<div class="relf">${via?`${via===1?'1 more country or territory is':via+' more countries and territories are'} shaded but not listed: linked only through a sovereign state's alliances. `:''}Trade counts here when one is among the other's ${REL.TOP} biggest partners. ${relDays()}</div>`}
 $('#list').addEventListener('click',e=>{if(S.mode!=='rel')return;const t=e.target.closest('[data-rel]');if(t)relSet(S.rel.a,t.dataset.rel)});
 function relLegend(){const {a,b}=S.rel;if(!a)return '';return `<div class="elg"><div class="rab" style="display:flex;gap:14px"><span style="--c:${REL.COL.a}"><i></i>${esc(a)}</span>${b?`<span style="--c:${REL.COL.b}"><i></i>${esc(b)}</span>`:''}</div>
   <span>Kinds of link with ${esc(a)}</span><div class="rramp">${[1,2,3,4].map(k=>`<span><i style="background:linear-gradient(${rgba(REL.SH,REL.FILL[k])} 0 0),#6d7276"></i>${k}</span>`).join('')}</div></div>`}
 /* ---------- the pair card ---------- */
+/* the share of a report not assigned to any country, where it is above 10% (oil exporters often name no buyer) */
+const relHid=P=>[['exports',1],['imports',2]].map(([w,i])=>[w,P.t[i-1]?Math.round(100-P.p.reduce((s,q)=>s+q[i],0)/P.t[i-1]*100):0]).filter(q=>q[1]>10);
 function relCard(){const {a,b}=S.rel,w='<div class="soon">Loading…</div>',r=relPair(a,b),T=ALLY&&ALLY.territories||{},E=esc;
  const head=(k,n)=>`<div class="lbl">${{ally:'SHARED ALLIANCES',trade:'TRADE',conf:'CONFLICTS',news:'STORIES NAMING BOTH'}[k]}${n?' · '+n:''}</div>`;
  const tie=T[a]===b?`${a} is a territory of ${b}.`:T[b]===a?`${b} is a territory of ${a}.`:T[a]&&T[a]===T[b]?`Both are territories of ${T[a]}.`:'';
@@ -1929,10 +1932,9 @@ function relCard(){const {a,b}=S.rel,w='<div class="soon">Loading…</div>',r=re
    return `<div class="rrow"><div class="rh"><button class="lnk" data-ally-g="${E(g.id)}" style="font-size:14px">${E(g.name)}</button><em>${mem?`both members since ${Math.max(p.r.y0,q.r.y0)}`:''}</em></div><small>${E(g.full||'')}</small>${mem?'':`<small>${E(a)}: ${E(allyStl(g,p.r.status).toLowerCase())} since ${p.r.y0}. ${E(b)}: ${E(allyStl(g,q.r.status).toLowerCase())} since ${q.r.y0}.</small>`}${tr.map(t=>`<small>${E(t.name)}${t.signed?', signed '+E(confDate(t.signed)):''}${confLnk(t.src)}</small>`).join('')}${via.length?`<small>${E(via.join('; '))}.</small>`:''}<small>${[...new Set([p.r.src,q.r.src])].map(u=>confLnk(u)).join(' ')}</small></div>`}).join('')
   :`<div class="soon">None of the ${ALLY.groups.length} security groups ATLAS tracks links the two.</div>`);
  /* trade: each side's own report */
- const usd=v=>v==null?'—':v<.005?'under $5M':fBn(v),pc=(v,t)=>v!=null&&t?nf(v/t*100,1)+'%':'';
- h+=head('trade')+(!ECO?w:!r.trade.R.some(x=>x.P)?NOINFO:r.trade.hit.map(({n,m,P,t})=>`<div class="rrow"><div class="rh"><b style="font-weight:500">Reported by ${E(n)}</b><em>${E(P.year)}</em></div><table class="rtr"><tr><td>Exports to ${E(m)}</td><td>${usd(t.x)}</td><td>${pc(t.x,P.totX)} of its exports</td></tr><tr><td>Imports from ${E(m)}</td><td>${usd(t.m)}</td><td>${pc(t.m,P.totM)} of its imports</td></tr></table></div>`).join('')
-   +r.trade.R.filter(x=>!x.t).map(x=>`<div class="soon">${x.none?`No partner figures for ${E(x.n)}.`:`${E(x.m)} is not among the ${x.P.top.length} biggest trading partners ATLAS holds for ${E(x.n)} (${E(x.P.year)}).`}</div>`).join('')
-   +(r.trade.hit.length>1?'<div class="soon">Each country counts the trade itself, so the two reports can differ.</div>':'')+'<div class="soon">Goods only. UN Comtrade.</div>');
+ const usd=v=>v?v<1?'under $1M':fBn(v/1000):'none reported',pc=(v,t,w)=>v&&t?(v/t<.001?'under 0.1':nf(v/t*100,1))+'% of its '+w:'';
+ h+=head('trade')+(!TRD?w:!r.trade.R.some(x=>x.P)?NOINFO:r.trade.R.map(({n,m,P,i,x,v})=>!P?`<div class="soon">${E(n)}: no trade report in UN Comtrade since 2022.</div>`:`<div class="rrow"><div class="rh"><b style="font-weight:500">Reported by ${E(n)}</b><em>${E(P.y)}</em></div>${i<0?`<small>No trade with ${E(m)} in its report.</small>`:`<table class="rtr"><tr><td>Exports to ${E(m)}</td><td>${usd(x)}</td><td>${pc(x,P.t[0],'exports')}</td></tr><tr><td>Imports from ${E(m)}</td><td>${usd(v)}</td><td>${pc(v,P.t[1],'imports')}</td></tr></table><small>${E(m)} is number ${i+1} of its ${P.p.length} trading partners.</small>`}${relHid(P).map(([w,h])=>`<small>${h}% of its ${w} are reported without naming the partner, so this can be too low.</small>`).join('')}</div>`).join('')
+   +`<div class="soon">Goods only, in US dollars, from <a href="https://comtradeplus.un.org/" target="_blank" rel="noopener">UN Comtrade ↗</a>.${r.trade.R.every(x=>x.P)?' Each country counts the trade itself, so the two reports can differ.':''}</div>`);
  /* conflicts */
  const role=(n,rs)=>`<small>${E(n)}: ${rs.length?rs.map(x=>E(x.text)+confLnk(x.src)).join(', '):'fighting on its territory'}</small>`;
  h+=head('conf',r.n.conf)+(!CONF?w:CONF.failed?NOINFO:r.conf.length?r.conf.map(({c,r:p,q,rel})=>`<div class="rrow"><div class="rh"><button class="lnk" data-conf-go="${E(c.id)}" style="font-size:14px;text-align:left">${E(c.name)}</button><em>${E(rel||'')}</em></div>${role(a,p)}${role(b,q)}<small>${E((CONF_TIERN[c.tier]||'').toLowerCase().replace(/^./,m=>m.toUpperCase()))}${c.start&&c.start.date?', since '+E(confDate(c.start.date)):''}</small></div>`).join('')
