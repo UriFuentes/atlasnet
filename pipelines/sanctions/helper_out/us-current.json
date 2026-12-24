@@ -1,0 +1,461 @@
+{
+ "sender": "us",
+ "asOf": "2026-12-24",
+ "purpose": "The Treasury's Office of Foreign Assets Control (OFAC) runs these programmes under presidential orders and acts of Congress; they bind US citizens, residents and companies.",
+ "purposeSrc": "https://ofac.treasury.gov/faqs/11",
+ "themes": [
+  {
+   "name": "Counter narcotics",
+   "from": "1995-10-22",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/counter-narcotics-trafficking-sanctions"
+  },
+  {
+   "name": "Counter terrorism",
+   "from": "2001-09-24",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/counter-terrorism-sanctions"
+  },
+  {
+   "name": "Cyber-enabled activities",
+   "from": "2015-04-01",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/sanctions-related-to-significant-malicious-cyber-enabled-activities"
+  },
+  {
+   "name": "Election interference",
+   "from": "2018-09-12",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/foreign-interference-in-a-united-states-election-sanctions"
+  },
+  {
+   "name": "Global Magnitsky",
+   "from": "2017-12-20",
+   "note": "Serious human rights abuse and corruption.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/global-magnitsky-sanctions"
+  },
+  {
+   "name": "Magnitsky Act of 2012",
+   "from": "2012",
+   "note": "Over the death of Sergei Magnitsky in Russia and other abuses there; a list of people, so it does not colour Russia.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/the-magnitsky-sanctions"
+  },
+  {
+   "name": "Hostages and wrongfully detained US nationals",
+   "from": "2022-07-19",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/hostages-and-wrongfully-detained-us-nationals-sanctions"
+  },
+  {
+   "name": "International Criminal Court",
+   "from": "2025-02-06",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/international-criminal-court-related-sanctions"
+  },
+  {
+   "name": "Non-proliferation (weapons of mass destruction)",
+   "from": "1994-11-14",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/non-proliferation-sanctions"
+  },
+  {
+   "name": "Rough diamond trade controls",
+   "from": "2003-07-30",
+   "note": "Carries out the Kimberley Process on conflict diamonds.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/rough-diamond-trade-controls"
+  },
+  {
+   "name": "Transnational criminal organizations",
+   "from": "2011-07-25",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/transnational-criminal-organizations"
+  }
+ ],
+ "gaps": "The Western Balkans programme covers the whole region; only the three places its orders name are coloured. Cambodia is missing: its trade embargo ended on 3 January 1992, but no source for the start was found. Not listed as a country: the West Bank order of February 2024, revoked in January 2025.",
+ "regimes": [
+  {
+   "id": "us-afghanistan",
+   "n": "Afghanistan",
+   "title": "Afghanistan-related sanctions",
+   "from": "2022-02-11",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Order 14064 (2022)",
+   "note": "Blocks the assets of the Afghan central bank held in the United States. The Taliban are listed under the counter-terrorism programme.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/afghanistan-related-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-balkans-bosnia",
+   "n": "Bosnia and Herzegovina",
+   "title": "Western Balkans sanctions",
+   "from": "2001-06-26",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Executive Orders 13219 (2001), 14033 (2021) and 14140 (2025)",
+   "note": "For people who obstruct the Dayton peace agreement.",
+   "src": "https://www.federalregister.gov/documents/2024/06/14/2024-13363/continuation-of-the-national-emergency-with-respect-to-the-western-balkans",
+   "endSrc": null
+  },
+  {
+   "id": "us-balkans-kosovo",
+   "n": "Kosovo",
+   "title": "Western Balkans sanctions",
+   "from": "2001-06-26",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Executive Orders 13219 (2001), 14033 (2021) and 14140 (2025)",
+   "note": "For people who obstruct UN resolution 1244 on Kosovo.",
+   "src": "https://www.federalregister.gov/documents/2024/06/14/2024-13363/continuation-of-the-national-emergency-with-respect-to-the-western-balkans",
+   "endSrc": null
+  },
+  {
+   "id": "us-balkans-macedonia",
+   "n": "North Macedonia",
+   "title": "Western Balkans sanctions",
+   "from": "2001-06-26",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Executive Orders 13219 (2001), 14033 (2021) and 14140 (2025)",
+   "note": "For people linked to extremist violence or who obstruct the 2001 Ohrid agreement.",
+   "src": "https://www.federalregister.gov/documents/2024/06/14/2024-13363/continuation-of-the-national-emergency-with-respect-to-the-western-balkans",
+   "endSrc": null
+  },
+  {
+   "id": "us-belarus",
+   "n": "Belarus",
+   "title": "Belarus sanctions",
+   "from": "2006-06-19",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Orders 13405 (2006) and 14038 (2021)",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/belarus-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-burma",
+   "n": "Myanmar",
+   "title": "Burma-related sanctions",
+   "from": "2021-02-11",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Order 14014 (2021)",
+   "note": "Adopted after the coup of 1 February 2021.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/burma",
+   "endSrc": null
+  },
+  {
+   "id": "us-car",
+   "n": "Central African Republic",
+   "title": "Central African Republic sanctions",
+   "from": "2014-05-13",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Order 13667 (2014)",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/central-african-republic-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-china-military",
+   "n": "China",
+   "title": "Chinese military companies sanctions",
+   "from": "2020-11-12",
+   "to": null,
+   "measures": [
+    "finance"
+   ],
+   "legal": "Executive Orders 13959 (2020) and 14032 (2021)",
+   "note": "Bars US investment in the securities of listed companies; it does not freeze assets.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/chinese-military-companies-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-cuba",
+   "n": "Cuba",
+   "title": "Cuba sanctions",
+   "from": "1962-02-07",
+   "to": null,
+   "measures": [
+    "embargo",
+    "assets",
+    "travel"
+   ],
+   "legal": "Proclamation 3447 (1962); Cuban Assets Control Regulations; Executive Order 14404 (2026)",
+   "note": "The trade embargo took effect on 7 February 1962. A new order of 1 May 2026 added sanctions over repression.",
+   "src": "https://www.archives.gov/federal-register/codification/proclamations/03447.html",
+   "endSrc": null
+  },
+  {
+   "id": "us-dr-congo",
+   "n": "DR Congo",
+   "title": "Democratic Republic of the Congo-related sanctions",
+   "from": "2006-10-30",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Orders 13413 (2006) and 13671 (2014)",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/democratic-republic-of-the-congo-related-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-hong-kong",
+   "n": "Hong Kong",
+   "title": "Hong Kong-related sanctions",
+   "from": "2020-07-14",
+   "to": null,
+   "measures": [
+    "assets",
+    "finance"
+   ],
+   "legal": "Executive Order 13936 (2020); Hong Kong Autonomy Act",
+   "note": "Over China's national security law for Hong Kong.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/hong-kong-related-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-iran",
+   "n": "Iran",
+   "title": "Iran sanctions",
+   "from": "1979-11-14",
+   "to": null,
+   "measures": [
+    "assets",
+    "trade",
+    "finance"
+   ],
+   "legal": "Executive Order 12170 (1979) and later orders; several acts of Congress",
+   "note": "Began with the hostage crisis of 1979 and widened many times since.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-iraq-2003",
+   "n": "Iraq",
+   "title": "Iraq-related sanctions",
+   "from": "2003-03-20",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Orders 13290, 13303, 13315 (2003) and 13438 (2007)",
+   "note": "Aimed at the former government's property and at people who threaten Iraq's stability.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/iraq-related-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-lebanon",
+   "n": "Lebanon",
+   "title": "Lebanon-related sanctions",
+   "from": "2007-08-01",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Order 13441 (2007)",
+   "note": "For people who undermine Lebanon's government or institutions.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/lebanon-related-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-libya-2011",
+   "n": "Libya",
+   "title": "Libya sanctions",
+   "from": "2011-02-25",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Executive Orders 13566 (2011) and 13726 (2016)",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/libya-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-mali",
+   "n": "Mali",
+   "title": "Mali-related sanctions",
+   "from": "2019-07-26",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Executive Order 13882 (2019)",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/mali-related-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-nicaragua-2018",
+   "n": "Nicaragua",
+   "title": "Nicaragua-related sanctions",
+   "from": "2018-11-27",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Orders 13851 (2018) and 14088 (2022)",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/nicaragua-related-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-north-korea",
+   "n": "North Korea",
+   "title": "North Korea sanctions",
+   "from": "2008-06-26",
+   "to": null,
+   "measures": [
+    "assets",
+    "trade",
+    "finance"
+   ],
+   "legal": "Executive Orders 13466 (2008), 13551, 13570, 13687, 13722 and 13810; acts of Congress of 2016 and 2017",
+   "note": "Took over from the embargo of 1950.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/north-korea-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-russia-ukraine",
+   "n": "Russia",
+   "title": "Ukraine-/Russia-related sanctions",
+   "from": "2014-03-06",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel",
+    "trade",
+    "finance"
+   ],
+   "legal": "Executive Orders 13660, 13661, 13662 and 13685 (2014) and 14065 (2022)",
+   "note": "Includes measures on Crimea and other occupied areas of Ukraine; shown on Russia because they answer the occupation.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/ukraine-russia-related-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-russia-harmful",
+   "n": "Russia",
+   "title": "Russian harmful foreign activities sanctions",
+   "from": "2021-04-15",
+   "to": null,
+   "measures": [
+    "assets",
+    "trade",
+    "finance"
+   ],
+   "legal": "Executive Orders 14024 (2021) and 14071 (2022); act of 2026, carried out by Executive Order 14436",
+   "note": "Widened many times since February 2022.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/russian-harmful-foreign-activities-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-somalia",
+   "n": "Somalia",
+   "title": "Somalia sanctions",
+   "from": "2010-04-13",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Orders 13536 (2010) and 13620 (2012)",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/somalia-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-south-sudan",
+   "n": "South Sudan",
+   "title": "South Sudan-related sanctions",
+   "from": "2014-04-03",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Order 13664 (2014)",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/south-sudan-related-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-sudan-darfur",
+   "n": "Sudan",
+   "title": "Sudan and Darfur sanctions",
+   "from": "2006-04-27",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Orders 13400 (2006) and 14098 (2023)",
+   "note": null,
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/sudan-and-darfur-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-syria-assad",
+   "n": "Syria",
+   "title": "Accountability for Assad and regional stabilisation sanctions",
+   "from": "2019-10-14",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Executive Orders 13894 (2019) and 14142 (2025)",
+   "note": "Aimed at Bashar al-Assad, his associates and other listed people. The wider programme on Syria ended on 1 July 2025.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/paarss",
+   "endSrc": null
+  },
+  {
+   "id": "us-venezuela",
+   "n": "Venezuela",
+   "title": "Venezuela-related sanctions",
+   "from": "2015-03-08",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel",
+    "finance"
+   ],
+   "legal": "Executive Orders 13692 (2015), 13808 (2017), 13850 (2018) and 13884 (2019)",
+   "note": "Since 2019 the assets of the Venezuelan government are blocked too.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+   "endSrc": null
+  },
+  {
+   "id": "us-yemen",
+   "n": "Yemen",
+   "title": "Yemen-related sanctions",
+   "from": "2012-05-16",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Order 13611 (2012)",
+   "note": "For people who threaten Yemen's peace and stability.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/yemen-related-sanctions",
+   "endSrc": null
+  }
+ ]
+}

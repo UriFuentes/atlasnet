@@ -1,0 +1,5 @@
+[
+ {"id": "un", "short": "UN", "name": "United Nations", "full": "UN Security Council", "country": null, "colour": "#4aa8ff", "seat": {"city": "New York", "ll": [-73.97, 40.75]}, "listUrl": "https://main.un.org/securitycouncil/en/sanctions/information"},
+ {"id": "eu", "short": "EU", "name": "European Union", "full": "Council of the European Union", "country": null, "colour": "#ffcf3d", "seat": {"city": "Brussels", "ll": [4.38, 50.84]}, "listUrl": "https://www.sanctionsmap.eu/"},
+ {"id": "us", "short": "US", "name": "US Treasury", "full": "Office of Foreign Assets Control (OFAC), US Department of the Treasury", "country": "United States", "colour": "#ff5fa2", "seat": {"city": "Washington", "ll": [-77.03, 38.9]}, "listUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information"}
+]

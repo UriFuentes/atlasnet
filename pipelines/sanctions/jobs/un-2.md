@@ -1,0 +1,7 @@
+Read /home/user/atlasnet/pipelines/sanctions/SANCTIONS.md first and follow it exactly. Write only /home/user/atlasnet/pipelines/sanctions/helper_out/un-2.json (sender "un", asOf 2026-12-24).
+The candidates below are a memory aid, NOT facts: confirm each one and its dates in a source you opened, drop what you cannot confirm, and add programmes the list misses.
+Sources: use WebSearch (load it with ToolSearch "select:WebSearch,WebFetch" if needed) and WebFetch or the web-fetch agent. If a site refuses automated access, do not try to get around it; use another source.
+
+All UN Security Council country sanctions OUTSIDE Africa in force at any time since 1990, plus the UN `themes` (ISIL/Al-Qaida 1267). Leave `purpose` empty.
+Candidates: Iraq (1990- , and what is left since 2003/2010), Yugoslavia arms embargo 1991-1996 (applied to all of the former Yugoslavia: one row each for Serbia, Montenegro, Kosovo, Croatia, Slovenia, Bosnia and Herzegovina, North Macedonia), Federal Republic of Yugoslavia trade embargo 1992-1996 and arms embargo 1998-2001 (rows for Serbia, Montenegro, Kosovo, with a note), Haiti 1993-1994 and 2022-, Afghanistan (1999-, 1988 regime since 2011), Lebanon (resolution 1636), North Korea, Iran (2006-2016; and the 2025 snapback: say exactly what happened, when, and who disputes it), Yemen.
+Good sources: main.un.org/securitycouncil sanctions committee pages, undocs.org or digitallibrary.un.org resolutions, securitycouncilreport.org, press.un.org.

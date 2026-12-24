@@ -1,0 +1,359 @@
+{
+ "sender": "us",
+ "asOf": "2026-12-24",
+ "regimes": [
+  {
+   "id": "us-panama-1988",
+   "n": "Panama",
+   "title": "Panama sanctions",
+   "from": "1988-04-08",
+   "to": "1990-04-05",
+   "measures": [
+    "assets",
+    "finance"
+   ],
+   "legal": "Executive Order 12635 (1988), revoked by Executive Order 12710 (1990)",
+   "note": "Aimed at the Noriega government. Eased from December 1989.",
+   "src": "https://www.archives.gov/federal-register/codification/executive-order/12635.html",
+   "endSrc": "https://www.federalregister.gov/presidential-documents/executive-orders/ronald-reagan/1988"
+  },
+  {
+   "id": "us-nicaragua-1985",
+   "n": "Nicaragua",
+   "title": "Nicaragua trade embargo",
+   "from": "1985-05-01",
+   "to": "1990-03-13",
+   "measures": [
+    "embargo"
+   ],
+   "legal": "Executive Order 12513 (1985), revoked by Executive Order 12707 (1990)",
+   "note": null,
+   "src": "https://www.archives.gov/federal-register/executive-orders/1985",
+   "endSrc": "https://www.archives.gov/federal-register/executive-orders/1985"
+  },
+  {
+   "id": "us-south-africa-1985",
+   "n": "South Africa",
+   "title": "South Africa sanctions",
+   "from": "1985-09-09",
+   "to": "1991-07-10",
+   "measures": [
+    "trade",
+    "finance"
+   ],
+   "legal": "Executive Order 12532 (1985); Comprehensive Anti-Apartheid Act (1986); ended by Executive Order 12769 (1991)",
+   "note": "Over apartheid.",
+   "src": "https://www.archives.gov/federal-register/codification/executive-order/12532.html",
+   "endSrc": "https://www.archives.gov/federal-register/executive-orders/1991"
+  },
+  {
+   "id": "us-haiti-1991",
+   "n": "Haiti",
+   "title": "Haiti sanctions",
+   "from": "1991-10-04",
+   "to": "1994-10-14",
+   "measures": [
+    "assets",
+    "trade"
+   ],
+   "legal": "Executive Orders 12775 and 12779 (1991) and later orders, ended by Executive Order 12932 (1994)",
+   "note": "Adopted after the coup of September 1991.",
+   "src": "https://www.federalregister.gov/documents/1994/10/03/94-24618/continuation-of-emergency-with-respect-to-haiti",
+   "endSrc": "https://www.federalregister.gov/documents/1994/10/18/94-25940/termination-of-emergency-with-respect-to-haiti"
+  },
+  {
+   "id": "us-vietnam",
+   "n": "Vietnam",
+   "title": "Vietnam trade embargo",
+   "from": "1975",
+   "to": "1994-02-03",
+   "measures": [
+    "embargo",
+    "assets"
+   ],
+   "legal": "Trading with the Enemy Act",
+   "note": "Applied to North Vietnam from 1964 and to the whole country from 1975.",
+   "src": "https://en.wikipedia.org/wiki/United_States%E2%80%93Vietnam_relations",
+   "endSrc": "https://www.gpo.gov/fdsys/pkg/FR-1994-12-29/html/94-32058.htm"
+  },
+  {
+   "id": "us-iraq-1990",
+   "n": "Iraq",
+   "title": "Iraq embargo",
+   "from": "1990-08-02",
+   "to": "2004-07-29",
+   "measures": [
+    "embargo",
+    "assets"
+   ],
+   "legal": "Executive Orders 12722 and 12724 (1990), ended by Executive Order 13350 (2004)",
+   "note": "Most bans were lifted in May 2003.",
+   "src": "https://www.federalregister.gov/documents/2004/07/30/04-17636/termination-of-emergency-declared-in-executive-order-12722-with-respect-to-iraq-and-modification-of",
+   "endSrc": "https://www.federalregister.gov/documents/2004/07/30/04-17636/termination-of-emergency-declared-in-executive-order-12722-with-respect-to-iraq-and-modification-of"
+  },
+  {
+   "id": "us-libya-1986",
+   "n": "Libya",
+   "title": "Libya embargo",
+   "from": "1986-01-07",
+   "to": "2004-09-20",
+   "measures": [
+    "embargo",
+    "assets"
+   ],
+   "legal": "Executive Orders 12543 and 12544 (1986), ended by Executive Order 13357 (2004)",
+   "note": null,
+   "src": "https://www.federalregister.gov/documents/2004/09/22/04-21411/termination-of-emergency-declared-in-executive-order-12543-with-respect-to-the-policies-and-actions",
+   "endSrc": "https://www.federalregister.gov/documents/2004/09/22/04-21411/termination-of-emergency-declared-in-executive-order-12543-with-respect-to-the-policies-and-actions"
+  },
+  {
+   "id": "us-yugoslavia-serbia",
+   "n": "Serbia",
+   "title": "Federal Republic of Yugoslavia sanctions",
+   "from": "1992-05-30",
+   "to": "2003-05-28",
+   "measures": [
+    "embargo",
+    "assets"
+   ],
+   "legal": "Executive Orders 12808 (1992) and 13088 (1998), ended by Executive Order 13304 (2003)",
+   "note": null,
+   "src": "https://www.federalregister.gov/documents/2003/05/29/03-13694/termination-of-emergencies-with-respect-to-yugoslavia-and-modification-of-executive-order-13219-of",
+   "endSrc": "https://www.federalregister.gov/documents/2003/05/29/03-13694/termination-of-emergencies-with-respect-to-yugoslavia-and-modification-of-executive-order-13219-of"
+  },
+  {
+   "id": "us-yugoslavia-montenegro",
+   "n": "Montenegro",
+   "title": "Federal Republic of Yugoslavia sanctions",
+   "from": "1992-05-30",
+   "to": "2003-05-28",
+   "measures": [
+    "embargo",
+    "assets"
+   ],
+   "legal": "Executive Orders 12808 (1992) and 13088 (1998), ended by Executive Order 13304 (2003)",
+   "note": "Montenegro was part of the Federal Republic of Yugoslavia at the time.",
+   "src": "https://www.federalregister.gov/documents/2003/05/29/03-13694/termination-of-emergencies-with-respect-to-yugoslavia-and-modification-of-executive-order-13219-of",
+   "endSrc": "https://www.federalregister.gov/documents/2003/05/29/03-13694/termination-of-emergencies-with-respect-to-yugoslavia-and-modification-of-executive-order-13219-of"
+  },
+  {
+   "id": "us-yugoslavia-kosovo",
+   "n": "Kosovo",
+   "title": "Federal Republic of Yugoslavia sanctions",
+   "from": "1992-05-30",
+   "to": "2003-05-28",
+   "measures": [
+    "embargo",
+    "assets"
+   ],
+   "legal": "Executive Orders 12808 (1992) and 13088 (1998), ended by Executive Order 13304 (2003)",
+   "note": "Kosovo was part of the Federal Republic of Yugoslavia at the time.",
+   "src": "https://www.federalregister.gov/documents/2003/05/29/03-13694/termination-of-emergencies-with-respect-to-yugoslavia-and-modification-of-executive-order-13219-of",
+   "endSrc": "https://www.federalregister.gov/documents/2003/05/29/03-13694/termination-of-emergencies-with-respect-to-yugoslavia-and-modification-of-executive-order-13219-of"
+  },
+  {
+   "id": "us-yugoslavia-bosnia",
+   "n": "Bosnia and Herzegovina",
+   "title": "Bosnian Serb areas sanctions",
+   "from": "1994-10-25",
+   "to": "2003-05-28",
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Order 12934 (1994), ended by Executive Order 13304 (2003)",
+   "note": "Aimed at the areas then held by Bosnian Serb forces.",
+   "src": "https://www.federalregister.gov/documents/2002/05/29/02-13681/continuation-of-emergency-with-respect-to-the-federal-republic-of-yugoslavia-serbia-and-montenegro",
+   "endSrc": "https://www.federalregister.gov/documents/2003/05/29/03-13694/termination-of-emergencies-with-respect-to-yugoslavia-and-modification-of-executive-order-13219-of"
+  },
+  {
+   "id": "us-unita",
+   "n": "Angola",
+   "title": "UNITA sanctions",
+   "from": "1993-09-26",
+   "to": "2003-05-06",
+   "measures": [
+    "assets",
+    "trade"
+   ],
+   "legal": "Executive Orders 12865 (1993), 13069 (1997) and 13098 (1998), ended by Executive Order 13298 (2003)",
+   "note": "Aimed at the UNITA movement, not the Angolan government.",
+   "src": "https://www.federalregister.gov/documents/2003/05/08/03-11713/termination-of-emergency-with-respect-to-the-actions-and-policies-of-unita-and-revocation-of-related",
+   "endSrc": "https://www.federalregister.gov/documents/2003/05/08/03-11713/termination-of-emergency-with-respect-to-the-actions-and-policies-of-unita-and-revocation-of-related"
+  },
+  {
+   "id": "us-sudan-1997",
+   "n": "Sudan",
+   "title": "Sudan embargo",
+   "from": "1997-11-03",
+   "to": "2017-10-12",
+   "measures": [
+    "embargo",
+    "assets"
+   ],
+   "legal": "Executive Orders 13067 (1997) and 13412 (2006), lifted under Executive Order 13761 (2017)",
+   "note": "The Darfur measures stayed.",
+   "src": "https://www.federalregister.gov/documents/2026/10/19/2026-21431/continuation-of-the-national-emergency-with-respect-to-sudan",
+   "endSrc": "https://ofac.treasury.gov/recent-actions/20171006_33"
+  },
+  {
+   "id": "us-burma-1997",
+   "n": "Myanmar",
+   "title": "Burma sanctions (first programme)",
+   "from": "1997-05-20",
+   "to": "2016-10-07",
+   "measures": [
+    "assets",
+    "trade",
+    "finance"
+   ],
+   "legal": "Executive Order 13047 (1997) and later orders, ended by Executive Order 13742 (2016)",
+   "note": null,
+   "src": "https://www.federalregister.gov/documents/2016/10/12/2016-24847/termination-of-emergency-with-respect-to-the-actions-and-policies-of-the-government-of-burma",
+   "endSrc": "https://www.federalregister.gov/documents/2016/10/12/2016-24847/termination-of-emergency-with-respect-to-the-actions-and-policies-of-the-government-of-burma"
+  },
+  {
+   "id": "us-taliban-1999",
+   "n": "Afghanistan",
+   "title": "Taliban sanctions",
+   "from": "1999-07-04",
+   "to": "2002-07-02",
+   "measures": [
+    "assets",
+    "trade"
+   ],
+   "legal": "Executive Order 13129 (1999), ended by Executive Order 13268 (2002)",
+   "note": "The Taliban were then listed under the counter-terrorism programme.",
+   "src": "https://www.federalregister.gov/documents/1999/07/07/99-17444/blocking-property-and-prohibiting-transactions-with-the-taliban",
+   "endSrc": "https://www.federalregister.gov/documents/2002/07/03/02-16951/termination-of-emergency-with-respect-to-the-taliban-and-amendment-of-executive-order-13224-of"
+  },
+  {
+   "id": "us-sierra-leone",
+   "n": "Sierra Leone",
+   "title": "Sierra Leone diamond sanctions",
+   "from": "2001-01-18",
+   "to": "2004-01-15",
+   "measures": [
+    "trade"
+   ],
+   "legal": "Executive Order 13194 (2001), ended by Executive Order 13324 (2004)",
+   "note": "A ban on importing rough diamonds outside the official certificate scheme.",
+   "src": "https://www.federalregister.gov/documents/2004/01/20/04-1322/termination-of-emergency-with-respect-to-sierra-leone-and-liberia",
+   "endSrc": "https://www.federalregister.gov/documents/2004/01/20/04-1322/termination-of-emergency-with-respect-to-sierra-leone-and-liberia"
+  },
+  {
+   "id": "us-liberia-2001",
+   "n": "Liberia",
+   "title": "Liberia diamond sanctions",
+   "from": "2001-05-22",
+   "to": "2004-01-15",
+   "measures": [
+    "trade"
+   ],
+   "legal": "Executive Order 13213 (2001), ended by Executive Order 13324 (2004)",
+   "note": "A ban on importing rough diamonds from Liberia.",
+   "src": "https://www.federalregister.gov/documents/2001/05/24/01-13381/additional-measures-with-respect-to-prohibiting-the-importation-of-rough-diamonds-from-sierra-leone",
+   "endSrc": "https://www.federalregister.gov/documents/2004/01/20/04-1322/termination-of-emergency-with-respect-to-sierra-leone-and-liberia"
+  },
+  {
+   "id": "us-zimbabwe",
+   "n": "Zimbabwe",
+   "title": "Zimbabwe sanctions",
+   "from": "2003-03-06",
+   "to": "2024-03-04",
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Orders 13288 (2003), 13391 (2005) and 13469 (2008), ended by Executive Order 14118 (2024)",
+   "note": null,
+   "src": "https://www.federalregister.gov/documents/2003/03/10/03-5848/blocking-property-of-persons-undermining-democratic-processes-or-institutions-in-zimbabwe",
+   "endSrc": "https://www.federalregister.gov/documents/2024/03/05/2024-04857/termination-of-emergency-with-respect-to-the-situation-in-zimbabwe"
+  },
+  {
+   "id": "us-syria-2004",
+   "n": "Syria",
+   "title": "Syria sanctions",
+   "from": "2004-05-11",
+   "to": "2025-07-01",
+   "measures": [
+    "embargo",
+    "assets"
+   ],
+   "legal": "Executive Orders 13338 (2004), 13399, 13460, 13572, 13573 and 13582, revoked by Executive Order 14312 (2025)",
+   "note": "Measures on Bashar al-Assad and his associates remain under a separate programme.",
+   "src": "https://ofac.treasury.gov/sanctions-programs-and-country-information/paarss",
+   "endSrc": "https://www.federalregister.gov/documents/2025/07/03/2025-12506/providing-for-the-revocation-of-syria-sanctions"
+  },
+  {
+   "id": "us-liberia-2004",
+   "n": "Liberia",
+   "title": "Charles Taylor sanctions",
+   "from": "2004-07-22",
+   "to": "2015-11-12",
+   "measures": [
+    "assets",
+    "trade"
+   ],
+   "legal": "Executive Order 13348 (2004), ended by Executive Order 13710 (2015)",
+   "note": "Aimed at former President Charles Taylor and his associates.",
+   "src": "https://www.federalregister.gov/documents/2004/07/27/04-17205/blocking-property-of-certain-persons-and-prohibiting-the-importation-of-certain-goods-from-liberia",
+   "endSrc": "https://www.federalregister.gov/documents/2015/11/16/2015-29403/termination-of-emergency-with-respect-to-the-actions-and-policies-of-former-liberian-president"
+  },
+  {
+   "id": "us-cote-divoire",
+   "n": "Côte d'Ivoire",
+   "title": "Côte d'Ivoire sanctions",
+   "from": "2006-02-07",
+   "to": "2016-09-14",
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Order 13396 (2006), ended by Executive Order 13739 (2016)",
+   "note": null,
+   "src": "https://www.federalregister.gov/documents/2006/02/10/06-1316/blocking-property-of-certain-persons-contributing-to-the-conflict-in-cte-divoire",
+   "endSrc": "https://www.federalregister.gov/documents/2016/09/16/2016-22454/termination-of-emergency-with-respect-to-the-situation-in-or-in-relation-to-cte-divoire"
+  },
+  {
+   "id": "us-north-korea-1950",
+   "n": "North Korea",
+   "title": "North Korea embargo (Trading with the Enemy Act)",
+   "from": "1950-12",
+   "to": "2008-06-27",
+   "measures": [
+    "embargo",
+    "assets"
+   ],
+   "legal": "Trading with the Enemy Act, ended for North Korea by Proclamation 8271 (2008)",
+   "note": "Some measures went on under the programme that began the day before.",
+   "src": "https://www.presidency.ucsb.edu/documents/proclamation-8271-termination-the-exercise-authorities-under-the-trading-with-the-enemy",
+   "endSrc": "https://www.federalregister.gov/documents/2008/06/27/08-1398/termination-of-the-exercise-of-authorities-under-the-trading-with-the-enemy-act-with-respect-to"
+  },
+  {
+   "id": "us-burundi",
+   "n": "Burundi",
+   "title": "Burundi sanctions",
+   "from": "2015-11-22",
+   "to": "2021-11-18",
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Order 13712 (2015), ended by Executive Order 14054 (2021)",
+   "note": null,
+   "src": "https://www.federalregister.gov/documents/2015/11/25/2015-30191/blocking-property-of-certain-persons-contributing-to-the-situation-in-burundi",
+   "endSrc": "https://www.federalregister.gov/documents/2021/11/19/2021-25548/termination-of-emergency-with-respect-to-the-situation-in-burundi"
+  },
+  {
+   "id": "us-ethiopia",
+   "n": "Ethiopia",
+   "title": "Ethiopia sanctions",
+   "from": "2021-09-17",
+   "to": "2026-09-17",
+   "measures": [
+    "assets"
+   ],
+   "legal": "Executive Order 14046 (2021)",
+   "note": "Over the war in Tigray. The order was not renewed and expired.",
+   "src": "https://www.federalregister.gov/documents/2021/09/21/2021-20508/imposing-sanctions-on-certain-persons-with-respect-to-the-humanitarian-and-human-rights-crisis-in",
+   "endSrc": "https://ofac.treasury.gov/recent-actions/20260918"
+  }
+ ]
+}

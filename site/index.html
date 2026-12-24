@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ATLAS</title>
-<meta name="claude:search" content="ATLAS, a dark situation-room world map on a 3D globe. Read the daily geopolitical briefing, or switch the globe to economy, alliances, conflicts, politics, relations, trade routes (the sea chokepoints) or resources (who produces and who imports oil, gas and critical minerals). Pick a country for its news, economy, government and memberships, or two countries to see every link between them: shared alliances, trade, conflicts and stories, or pin two to four to compare their economy, military spending, parliaments and alliances side by side. Also a world news globe and election results map.">
+<meta name="claude:search" content="ATLAS, a dark situation-room world map on a 3D globe. Read the daily geopolitical briefing, or switch the globe to economy, alliances, sanctions (who sanctions whom: UN, EU and US Treasury), conflicts, politics, relations, trade routes (the sea chokepoints) or resources (who produces and who imports oil, gas and critical minerals). Pick a country for its news, economy, government and memberships, or two countries to see every link between them: shared alliances, trade, conflicts and stories, or pin two to four to compare their economy, military spending, parliaments and alliances side by side. Also a world news globe and election results map.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -233,7 +233,7 @@ body.res #count{opacity:.4}body.res .elg{background:rgba(8,11,15,.88)}.rescap{ma
 @media (max-width:760px){body.res .legend{display:flex;left:12px;right:12px;bottom:calc(var(--tick) + 66px)}body.res #brief.up~.legend,body.res.sideopen .legend{display:none}body.res .elg{min-width:0;width:100%}body.res .legend .resk span{display:inline-flex}.rescap{max-width:none}#resc{max-width:44vw}}
 @media (max-width:480px){body.res .brand{display:none}.ctrl select#resc{flex:0 1 160px;min-width:0;max-width:none}body.res .ctrl select#mode{flex:0 0 96px;max-width:none}}
 /* alliances mode: group list, timeline legend */
-body.ally #count{opacity:.4}
+body.ally #count,body.sanc #count{opacity:.4}
 .allyhd{display:flex;justify-content:space-between;align-items:center;padding:6px 14px 2px;font:500 10.5px "IBM Plex Mono",monospace;color:var(--faint);letter-spacing:.08em}
 .ayr{font-style:normal}
 .allyhd button{color:var(--dim);font:500 11px "IBM Plex Mono",monospace;padding:4px 0;letter-spacing:.08em}
@@ -265,7 +265,9 @@ canvas.chart{width:100%;height:120px;display:block;margin:4px 0 8px}
 .amem em{font:11px/1.5 "IBM Plex Mono",monospace;color:var(--dim);font-style:normal;text-align:right;white-space:nowrap}
 .yrrow span:first-child{font:12px "IBM Plex Mono",monospace;color:var(--c)}.yrrow.fut{opacity:.32}.yrrow s{color:var(--dim);text-decoration:none}
 .alt{display:flex;align-items:center;gap:10px}.alt .btn{width:34px;padding:0;height:28px}.alt b{font:600 18px/1 "IBM Plex Mono",monospace;color:var(--ink);width:52px}.alt input{flex:1;accent-color:var(--diplomacy)}
-@media (max-width:760px){body.ally .legend{display:flex;left:12px;right:12px;bottom:calc(var(--tick) + 66px)}body.ally #brief.up~.legend,body.ally.sideopen .legend{display:none}body.ally .alg{width:100%}body.ally .alk{display:none}}
+.sctry{display:flex;align-items:center;gap:10px;width:100%;padding:7px 14px;font-size:14px;text-align:left}.sctry span:first-child{flex:1}.sctry.on{background:rgba(255,255,255,.05)}
+.sdots{display:flex;gap:4px}.sdots i{width:9px;height:9px;border-radius:2px}.amem b{font-weight:500}
+@media (max-width:760px){:is(body.ally,body.sanc) .legend{display:flex;left:12px;right:12px;bottom:calc(var(--tick) + 66px)}:is(body.ally,body.sanc) #brief.up~.legend,:is(body.ally,body.sanc).sideopen .legend{display:none}:is(body.ally,body.sanc) .alg{width:100%}:is(body.ally,body.sanc) .alk{display:none}}
 @media (max-width:760px){.seg button{padding:0 8px}.live{font-size:0;gap:0}#mode{width:auto;max-width:24vw}body.econ .legend{display:flex;left:12px;right:12px;bottom:calc(var(--tick) + 66px)}body.econ #brief.up~.legend{display:none}body.econ .elg{min-width:0;width:100%}body.econ.sideopen .legend{display:none}#ind{max-width:44vw}}
 .ctab{width:100%;border-collapse:collapse;font-size:14px}.ctab td{padding:6px 0;border-bottom:1px solid var(--line)}.ctab td:first-child{color:var(--dim);font:12px "IBM Plex Mono",monospace;width:8.5em}
 .coord{font:12px "IBM Plex Mono",monospace;color:var(--dim)}
@@ -351,7 +353,7 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
 }
 @media (prefers-reduced-motion:reduce){.track{animation:none}.live i{animation:none}}
 .ovsw{height:24px;padding:0 8px;font-size:11px}
-@media (max-width:760px){body.rel .legend .elg{min-width:0}body.rel:not(.elon) .legend .elg span{display:inline-flex!important}body:not(.econ):not(.elon):not(.ally):not(.wp):not(.res):not(.trade) .legend{display:flex;left:12px;right:auto;bottom:calc(var(--tick) + 66px)}body:not(.econ):not(.elon):not(.ally):not(.wp):not(.res):not(.trade) .legend span{display:none}body:not(.econ):not(.elon):not(.ally):not(.wp):not(.res):not(.trade) #brief.up~.legend,body:not(.econ):not(.elon):not(.ally):not(.wp):not(.res):not(.trade).sideopen .legend{display:none}}
+@media (max-width:760px){body.rel .legend .elg{min-width:0}body.rel:not(.elon) .legend .elg span{display:inline-flex!important}body:not(.econ):not(.elon):not(.ally):not(.wp):not(.res):not(.trade):not(.sanc) .legend{display:flex;left:12px;right:auto;bottom:calc(var(--tick) + 66px)}body:not(.econ):not(.elon):not(.ally):not(.wp):not(.res):not(.trade):not(.sanc) .legend span{display:none}body:not(.econ):not(.elon):not(.ally):not(.wp):not(.res):not(.trade):not(.sanc) #brief.up~.legend,body:not(.econ):not(.elon):not(.ally):not(.wp):not(.res):not(.trade):not(.sanc).sideopen .legend{display:none}}
 </style>
 </head>
 <body>
@@ -373,7 +375,7 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
  </div>
  <div class="ctrl">
   <div class="find"><input id="find" type="search" placeholder="Search country" aria-label="Search for a country" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="findl" aria-autocomplete="list"><ul id="findl" role="listbox" aria-label="Matching countries" hidden></ul></div>
-  <select id="mode" aria-label="Globe mode"><option value="news">News</option><option value="econ">Economy</option><option value="ally">Alliances</option><option value="conf">Conflict</option><option value="wp">Politics</option><option value="trade">Trade routes</option><option value="rel">Relations</option><option value="res">Resources</option></select>
+  <select id="mode" aria-label="Globe mode"><option value="news">News</option><option value="econ">Economy</option><option value="ally">Alliances</option><option value="sanc">Sanctions</option><option value="conf">Conflict</option><option value="wp">Politics</option><option value="trade">Trade routes</option><option value="rel">Relations</option><option value="res">Resources</option></select>
   <select id="ind" aria-label="Economy indicator" hidden></select>
   <select id="wpv" aria-label="World politics view" hidden><option value="align">Alignment</option><option value="gov">Government type</option><option value="years">Years in office</option></select>
   <select id="resc" aria-label="Commodity" hidden></select>
@@ -462,7 +464,7 @@ const ctr=world.controls();ctr.autoRotate=true;ctr.autoRotateSpeed=.35;ctr.minDi
 let idleT;ctr.addEventListener('start',()=>{ctr.autoRotate=false;clearTimeout(idleT);idleT=setTimeout(()=>{if(!sideOn())ctr.autoRotate=true},45000)});
 function size(){world.width(innerWidth).height(innerHeight);sizeLabels();offset()}
 /* the side panel is open for a story, a country or an alliance group's dashboard */
-const sideOn=()=>!!(S.story||S.country||S.cmp.open||S.ally&&S.ally.sel||S.conf&&S.conf.sel||S.trade&&S.trade.sel||S.mode==='rel'&&S.rel.b||S.res&&S.res.dash);
+const sideOn=()=>!!(S.story||S.country||S.cmp.open||S.ally&&S.ally.sel||S.sanc&&S.sanc.sel||S.conf&&S.conf.sel||S.trade&&S.trade.sel||S.mode==='rel'&&S.rel.b||S.res&&S.res.dash);
 /* phone: the card is a bottom sheet; its height (a share of the screen, remembered) is set by dragging its top edge */
 const SH={f:.38};try{const v=+localStorage.getItem('atlas-sheet');if(v>.1&&v<1)SH.f=v}catch(e){}
 SH.lo=()=>110;SH.hi=()=>Math.max(SH.lo(),innerHeight-$('footer').offsetHeight-$('header').offsetHeight-48);
@@ -549,6 +551,7 @@ function paintPolys(x,k){const H=S.heat;x.lineJoin='round';
  if(S.mode==='conf'){paintConf(x,k);return}
  if(S.mode==='trade'){paintTrade(x,k);return}
  if(S.mode==='ally'){paintAlly(x,k);return}
+ if(S.mode==='sanc'){paintSanc(x,k);return}
  if(S.mode==='wp'){paintWP(x,k);return}
  if(S.mode==='res'){paintRES(x,k);return}
  if(S.mode==='rel'){paintRel(x,k);return}
@@ -1009,6 +1012,7 @@ function drawLayers(){
  /* globe.gl's arcs are never drawn (see ARC.hush); they only carry the hover label and click */
  world.arcColor(()=>'rgba(0,0,0,0)').arcStroke(.8).arcCurveResolution(48).arcCircularResolution(4).arcDashLength(1).arcDashGap(0).arcDashInitialGap(0).arcDashAnimateTime(0);
  if(S.mode==='ally'){MK.set([]);world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.lbl)}</div>`);allySetArcs(true);drawPolys();return}
+ if(S.mode==='sanc'){MK.set([]);world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.lbl)}</div>`);sancSetArcs(true);drawPolys();return}
  if(S.mode==='conf'){MK.set([]);world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.lbl)}</div>`);confSetArcs(S.conf.sel&&CONF&&CONF.byId&&CONF.byId[S.conf.sel]);drawPolys();return}
  if(S.mode==='rel'){MK.set([]);world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.lbl)}</div>`);relArcs(true);drawPolys();return}
  if(S.mode==='res'){MK.set([]);world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.lbl)}</div>`);resSetArcs();resFull();return}
@@ -1016,7 +1020,7 @@ function drawLayers(){
  world.arcLabel(a=>mobile()?'':`<div class="tip">${esc(a.s.headline)}</div>`);
  newsArcs();drawPolys();
 }
-world.onArcClick((a,ev)=>{if(a.res){openCountry(a.to,true);return}if(a.conf){openConflict(a.id,true);return}if(a.rel)return;if(a.ally){if(typeof openGroup==='function')openGroup(a.g);return}if(ev&&mkTap(ev.clientX,ev.clientY))return;openStory(a.s,true)})/* an arc starts under its story's marker: a stack's focus wins */
+world.onArcClick((a,ev)=>{if(a.sanc){openCountry(a.n,true);return}if(a.res){openCountry(a.to,true);return}if(a.conf){openConflict(a.id,true);return}if(a.rel)return;if(a.ally){if(typeof openGroup==='function')openGroup(a.g);return}if(ev&&mkTap(ev.clientX,ev.clientY))return;openStory(a.s,true)})/* an arc starts under its story's marker: a stack's focus wins */
  .onGlobeClick(({lat,lng},ev)=>{if(ev&&(mkTap(ev.clientX,ev.clientY)||!S.el&&TR.tap(ev.clientX,ev.clientY)))return;if(S.el){const g=regionAt(lat,lng);if(g){elHover(g);showTip(g,ev?ev.clientX:PTR[0],ev?ev.clientY:PTR[1]);return}elHover(null);hideTip()}const f=countryAt(lat,lng);if(f&&S.mode==='rel')relPick(f.properties.n);else if(f)openCountry(f.properties.n,true);else if(S.country&&!S.story)closeSide()});
 
 world.onZoom(p=>{S.alt=p.altitude;hiLod();detWant()});
@@ -1042,12 +1046,12 @@ function drawLabels(){requestAnimationFrame(drawLabels);if(!S.cities.length)retu
 /* ---------- UI ---------- */
 function pips(l,c){return `<span class="pips" style="--c:${c}" title="Hotspot level ${l} of 3">${[1,2,3].map(i=>`<i class="${i<=l?'f':''}"></i>`).join('')}</span>`}
 function renderFilters(){_renderFilters();if(S.el)$('#legend').innerHTML=elLegend()}
-function _renderFilters(){if(S.mode==='trade'){$('#filters').innerHTML='';$('#legend').innerHTML=tradeLegend();return}if(S.mode==='res'){$('#filters').innerHTML='';$('#legend').innerHTML=resLegend();return}if(S.mode==='rel'){relSlots();$('#legend').innerHTML=relLegend();return}if(S.mode==='wp'){$('#filters').innerHTML='';$('#legend').innerHTML=wpLegend();return}if(S.mode==='conf'){$('#filters').innerHTML='';$('#legend').innerHTML=confLegend();return}if(S.mode==='ally'){$('#filters').innerHTML='';$('#legend').innerHTML=allyLegend();return}if(S.mode==='econ'){$('#filters').innerHTML='';$('#legend').innerHTML=ecoLegend();return}const all=stories();
+function _renderFilters(){if(S.mode==='trade'){$('#filters').innerHTML='';$('#legend').innerHTML=tradeLegend();return}if(S.mode==='res'){$('#filters').innerHTML='';$('#legend').innerHTML=resLegend();return}if(S.mode==='rel'){relSlots();$('#legend').innerHTML=relLegend();return}if(S.mode==='wp'){$('#filters').innerHTML='';$('#legend').innerHTML=wpLegend();return}if(S.mode==='conf'){$('#filters').innerHTML='';$('#legend').innerHTML=confLegend();return}if(S.mode==='ally'){$('#filters').innerHTML='';$('#legend').innerHTML=allyLegend();return}if(S.mode==='sanc'){$('#filters').innerHTML='';$('#legend').innerHTML=sancLegend();return}if(S.mode==='econ'){$('#filters').innerHTML='';$('#legend').innerHTML=ecoLegend();return}const all=stories();
  $('#filters').innerHTML=Object.entries(CATS).map(([k,v])=>`<button class="chip" style="--c:${v.c}" data-k="${k}" aria-pressed="${S.on.has(k)}"><i></i>${esc(v.n)} <small>${all.filter(s=>s.cat===k).length}</small></button>`).join('');
  $('#legend').innerHTML=`<button class="btn ovsw" data-ov aria-pressed="${S.ov}" title="Shade countries by their stories' main topic">COUNTRY OVERLAY ${S.ov?'ON':'OFF'}</button>`+Object.entries(CATS).map(([k,v])=>`<span style="--c:${v.c}"><i></i>${esc(v.n.split(' ')[0].replace(',',''))}</span>`).join('')}
 $('#legend').addEventListener('click',e=>{if(!e.target.closest('[data-ov]'))return;S.ov=!S.ov;renderFilters();drawPolys();newsArcs();blip(S.ov?900:500,.05)});
 function sorted(list){return [...list].sort((a,b)=>b.level-a.level||(a.cat==='other')-(b.cat==='other'))}
-function renderList(){if(S.mode==='trade'){$('#bdate').textContent=CKP&&!CKP.failed?CKP.points.length+' CHOKEPOINTS':'';$('#bcount').textContent='';$('#list').innerHTML=renderTradeList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='TRADE ROUTES · ';return}if(S.mode==='res'){const c=resC();$('#bdate').textContent=c?c.n.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=resList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='RESOURCES · ';return}if(S.mode==='rel'){$('#bdate').textContent=S.rel.a?S.rel.a.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=relList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent=S.rel.a?'RELATIONS · ':'RELATIONS';return}if(S.mode==='wp'){$('#bdate').textContent=WP_VIEWS[S.wp.view].toUpperCase();$('#bcount').textContent='';$('#list').innerHTML=wpList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='POLITICS · ';return}if(S.mode==='conf'){$('#bdate').textContent=CONF&&!CONF.failed?confHead():'';$('#bcount').textContent='';$('#list').innerHTML=renderConfList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='CONFLICT · ';return}if(S.mode==='ally'){$('#bdate').textContent=ALLY&&!ALLY.failed?S.ally.shown.size+' SHOWN':'';$('#bcount').textContent='';allyPut($('#list'),renderAllyList());const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ALLIANCES · ';return}if(S.mode==='econ'){$('#bdate').textContent=ECO?IND[S.ind].n.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=ecoRankList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ECONOMY · ';return}{const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='DAILY BRIEFING · ';if(S.news&&S.news.days[S.day])$('#bdate').textContent=fmtDate(S.news.days[S.day].date)}const v=sorted(visible());$('#bcount').textContent=v.length+' / '+stories().length;$('#count').textContent=v.length;
+function renderList(){if(S.mode==='trade'){$('#bdate').textContent=CKP&&!CKP.failed?CKP.points.length+' CHOKEPOINTS':'';$('#bcount').textContent='';$('#list').innerHTML=renderTradeList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='TRADE ROUTES · ';return}if(S.mode==='res'){const c=resC();$('#bdate').textContent=c?c.n.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=resList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='RESOURCES · ';return}if(S.mode==='rel'){$('#bdate').textContent=S.rel.a?S.rel.a.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=relList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent=S.rel.a?'RELATIONS · ':'RELATIONS';return}if(S.mode==='wp'){$('#bdate').textContent=WP_VIEWS[S.wp.view].toUpperCase();$('#bcount').textContent='';$('#list').innerHTML=wpList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='POLITICS · ';return}if(S.mode==='conf'){$('#bdate').textContent=CONF&&!CONF.failed?confHead():'';$('#bcount').textContent='';$('#list').innerHTML=renderConfList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='CONFLICT · ';return}if(S.mode==='ally'){$('#bdate').textContent=ALLY&&!ALLY.failed?S.ally.shown.size+' SHOWN':'';$('#bcount').textContent='';yearPut($('#list'),renderAllyList(),S.ally.year);const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ALLIANCES · ';return}if(S.mode==='sanc'){$('#bdate').textContent=SANC&&!SANC.failed?S.sanc.shown.size+' OF '+SANC.senders.length+' LISTS':'';$('#bcount').textContent='';yearPut($('#list'),renderSancList(),S.sanc.year);const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='SANCTIONS · ';return}if(S.mode==='econ'){$('#bdate').textContent=ECO?IND[S.ind].n.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=ecoRankList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ECONOMY · ';return}{const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='DAILY BRIEFING · ';if(S.news&&S.news.days[S.day])$('#bdate').textContent=fmtDate(S.news.days[S.day].date)}const v=sorted(visible());$('#bcount').textContent=v.length+' / '+stories().length;$('#count').textContent=v.length;
  $('#list').innerHTML=v.length?v.map(s=>`<button class="item${S.story===s?' on':''}" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty" style="padding:18px 14px">No stories match these filters.</div>';
  const t=sorted(visible());const items=t.map(s=>`<button data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><i></i>${esc(s.headline)}</button>`).join('');$('#track').innerHTML=items+items}
 function find(id){return stories().find(s=>s.id===id)}
@@ -1068,7 +1072,7 @@ function fitBox(w,h){const tv=Math.tan(world.camera().fov*Math.PI/360),H=Math.ma
  alt=(t,T)=>{t=Math.min(Math.max(t,.0005),1.4);return Math.sin(t)/(FIT*T)-1+Math.cos(t)};
  return Math.min(3,Math.max(.15,alt(w,tv*Math.max(120,vw)/H),alt(h,tv*Math.max(120,vh)/H)))}/* .15 = controls.minDistance 115 */
 function fly(lat,lng,alt=1.55){ctr.autoRotate=false;world.pointOfView({lat,lng,altitude:alt},1300)}
-function openStory(s,go){cmpLeave();ARMS.hide();if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel)confLeave();tradeLeave();const prev=S.country;S.story=s;drawPolys();if(newsMode())newsArcs();S.country=null;world.htmlElementsData([]);blip(980,.07);
+function openStory(s,go){cmpLeave();ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel)confLeave();tradeLeave();const prev=S.country;S.story=s;drawPolys();if(newsMode())newsArcs();S.country=null;sancSync();world.htmlElementsData([]);blip(980,.07);
  const c=CATS[s.cat].c;$('#sidehead').textContent=s.space?'STORY · ORBIT':'STORY';
  const thread=(s.thread||[]).map(t=>`<button class="ct" style="--c:${c}" data-day="${esc(t.date)}" data-sid="${esc(t.id)}">${esc(t.date)}</button>`).join('');
  $('#card').innerHTML=`<div class="cat" style="--c:${c}"><i></i>${esc(CATS[s.cat].n)} · ${pips(s.level,c)}</div>
@@ -1204,7 +1208,7 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  if(d.notes)h+=`<div class="soon" style="margin-top:12px">${esc(d.notes)}</div>`;
  if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
  return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
-function openCountry(name,go){const f=S.byName[name];if(!f)return;cmpLeave();S.res.dash=false;if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}if(tradeLeave())drawPolys();const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}if(go)RV.power(f);else if(!same)blip(660,.07);
+function openCountry(name,go){const f=S.byName[name];if(!f)return;cmpLeave();S.res.dash=false;if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}if(tradeLeave())drawPolys();const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}if(go)RV.power(f);else if(!same)blip(660,.07);
  if(go)ARMS.show(name);else if(ARMS.cur!==name)ARMS.hide();
  const P=PLACES.D&&PLACES.D[name],[lng,lat]=P?(P.k||P.g):f.properties.c,[clng,clat]=P?P.g:f.properties.c;
  if(!same){const el=document.createElement('div');el.className='tag';S.tagEl=el;
@@ -1215,12 +1219,12 @@ function openCountry(name,go){const f=S.byName[name];if(!f)return;cmpLeave();S.r
  $('#sidehead').textContent='COUNTRY';
  const news=mine.length?mine.map(s=>`<button class="item" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c};padding-inline:0"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty">No stories involving '+esc(name)+' today'+(S.on.size<5?' with these filters':'')+'.</div>';
  $('#card').innerHTML=`<div class="cth"><h2>${esc(name)}</h2>${cmpBtn(name)}</div><div class="coord">${fmtLL(lat,lng)}</div><button class="btn relgo" data-relgo="${esc(name)}">Relations with…</button>
- <div class="tabs" role="tablist"><button class="tab" role="tab" data-tab="news" aria-selected="${t==='news'}">News</button><button class="tab" role="tab" data-tab="economy" aria-selected="${t==='economy'}">Economy</button><button class="tab" role="tab" data-tab="politics" aria-selected="${t==='politics'}">Politics</button><button class="tab" role="tab" data-tab="alliances" aria-selected="${t==='alliances'}">Alliances</button><button class="tab" role="tab" data-tab="conflict" aria-selected="${t==='conflict'}">Conflict</button><button class="tab" role="tab" data-tab="trade" aria-selected="${t==='trade'}">Routes</button><button class="tab" role="tab" data-tab="resources" aria-selected="${t==='resources'}">Resources</button></div>
- ${t==='resources'?resCountryHTML(name):t==='trade'?tradeCountryHTML(name):t==='conflict'?confCountryHTML(name):t==='alliances'?allyHTML(name):t==='politics'?polHTML(name):t==='economy'?ecoHTML(name):news}${ARMS.credit(name)}`;
- if(!same||go){openSide();renderList();hlRedraw(prev,name);resSync()}
+ <div class="tabs" role="tablist"><button class="tab" role="tab" data-tab="news" aria-selected="${t==='news'}">News</button><button class="tab" role="tab" data-tab="economy" aria-selected="${t==='economy'}">Economy</button><button class="tab" role="tab" data-tab="politics" aria-selected="${t==='politics'}">Politics</button><button class="tab" role="tab" data-tab="alliances" aria-selected="${t==='alliances'}">Alliances</button><button class="tab" role="tab" data-tab="sanctions" aria-selected="${t==='sanctions'}">Sanctions</button><button class="tab" role="tab" data-tab="conflict" aria-selected="${t==='conflict'}">Conflict</button><button class="tab" role="tab" data-tab="trade" aria-selected="${t==='trade'}">Routes</button><button class="tab" role="tab" data-tab="resources" aria-selected="${t==='resources'}">Resources</button></div>
+ ${t==='resources'?resCountryHTML(name):t==='trade'?tradeCountryHTML(name):t==='conflict'?confCountryHTML(name):t==='alliances'?allyHTML(name):t==='sanctions'?sancHTML(name):t==='politics'?polHTML(name):t==='economy'?ecoHTML(name):news}${ARMS.credit(name)}`;
+ if(!same||go){openSide();renderList();hlRedraw(prev,name);resSync()}sancSync();
  if(go)fly(clat,clng,S.mode==='res'&&resMap().L?Math.max(2,fitAlt(f)):fitAlt(f))}/* trade arcs reach across the world: stay high enough to see them */
 function openSide(){$('#side').style.width='';$('#side').classList.add('open');document.body.classList.add('sideopen');if(mobile())$('#brief').classList.remove('up');offset()}
-function closeSide(){const rel=S.mode==='rel',cmp=S.cmp.open;if(rel&&S.rel.b&&(S.country||S.story||cmp)){relShow();return}/* a country, a story or the comparison opened over a pair: back to the pair */cmpLeave(true);if(rel)S.rel.b=null;ARMS.hide();if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}if(tradeLeave())drawPolys();const prev=S.country,hadS=S.story;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}S.country=null;world.htmlElementsData([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();hlRedraw(prev,null);if(rel)relSync();S.res.dash=false;resSync();offset();blip(420,.05)}
+function closeSide(){const rel=S.mode==='rel',cmp=S.cmp.open;if(rel&&S.rel.b&&(S.country||S.story||cmp)){relShow();return}/* a country, a story or the comparison opened over a pair: back to the pair */cmpLeave(true);if(rel)S.rel.b=null;ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}if(tradeLeave())drawPolys();const prev=S.country,hadS=S.story;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}S.country=null;world.htmlElementsData([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();hlRedraw(prev,null);sancSync();if(rel)relSync();S.res.dash=false;resSync();offset();blip(420,.05)}
 $('#close').addEventListener('click',closeSide);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&sideOn())closeSide()});
 /* ---------- ECONOMY ---------- */
@@ -1348,11 +1352,13 @@ function ecoHTML(name){if(!ECO){loadEco();return '<div class="empty">Loading eco
 function ecoRankList(){if(!ECO){loadEco();return '<div class="empty">Loading economy data…</div>'}const I=IND[S.ind];
  const v=Object.entries(ECO.countries).map(([n,e])=>[n,I.g(e)]).filter(([n,x])=>x!=null&&S.byName[n]).sort((a,b)=>b[1]-a[1]);
  return v.map(([n,x],i)=>`<button class="item er" data-country="${esc(n)}" style="--c:${indColor(S.ind,x)}"><span class="bar"></span><span class="ern">${i+1}</span><span class="ert">${esc(n)}</span><b>${esc(I.f(x))}</b></button>`).join('')}
-function setMode(m){if(S.cmp.open||S.res.dash&&m!=='res')closeSide();const was=S.mode;S.mode=m;document.body.classList.toggle('econ',m==='econ');document.body.classList.toggle('ally',m==='ally');document.body.classList.toggle('conf',m==='conf');document.body.classList.toggle('wp',m==='wp');document.body.classList.toggle('trade',m==='trade');document.body.classList.toggle('res',m==='res');document.body.classList.toggle('rel',m==='rel');$('#mode').value=m;$('#wpv').hidden=m!=='wp';$('#resc').hidden=m!=='res';hideTip();$('#ind').hidden=m!=='econ';$('#day').hidden=m!=='news';if(m!=='news')CAL.open(false);
- if(m!=='ally')allyStop();
+function setMode(m){if(S.cmp.open||S.res.dash&&m!=='res')closeSide();const was=S.mode;S.mode=m;document.body.classList.toggle('econ',m==='econ');document.body.classList.toggle('ally',m==='ally');document.body.classList.toggle('sanc',m==='sanc');document.body.classList.toggle('conf',m==='conf');document.body.classList.toggle('wp',m==='wp');document.body.classList.toggle('trade',m==='trade');document.body.classList.toggle('res',m==='res');document.body.classList.toggle('rel',m==='rel');$('#mode').value=m;$('#wpv').hidden=m!=='wp';$('#resc').hidden=m!=='res';hideTip();$('#ind').hidden=m!=='econ';$('#day').hidden=m!=='news';if(m!=='news')CAL.open(false);
+ if(m!=='ally')allyStop();if(m!=='sanc')sancStop();
  if(m==='rel')relEnter();else if(was==='rel'&&$('#sidehead').textContent==='RELATIONS')closeSide();
+ if(m!=='sanc'&&S.sanc.sel||m==='sanc'&&S.ally.sel)closeSide();
  if(m==='econ'){loadEco();S.ctab='economy'}else if(S.ctab==='economy')S.ctab='news';
  if(m==='ally'){loadAlly();S.ctab='alliances'}else if(S.ctab==='alliances')S.ctab='news';
+ if(m==='sanc'){loadSanc();S.ctab='sanctions'}else if(S.ctab==='sanctions')S.ctab='news';
  if(m==='wp'){loadWP();S.ctab='politics'}else if(was==='wp'&&S.ctab==='politics')S.ctab='news';
  if(m==='res'){loadRes();S.ctab='resources'}else if(S.ctab==='resources')S.ctab='news';
  if(m==='conf'){loadConf();S.ctab='conflict'}else{if(S.ctab==='conflict')S.ctab='news';if(S.conf.sel){confLeave();if($('#sidehead').textContent==='CONFLICT')closeSide()}}
@@ -1444,7 +1450,7 @@ const resBin=v=>RES_BIN.findIndex(b=>v<b),resC=id=>RES&&RES.byId&&(RES.byId[id||
 const resPct=v=>v==null?'—':v>0&&v<.1?'<0.1%':nf(v,v<10?1:0)+'%';
 const resUsd=m=>m<1?'<$1M':fBn(m/1000);
 const resVal=(c,v)=>v==null?'—':v>0&&v<.1?'<0.1 '+c.unit:c.unit==='TWh'?nf(v,v<10?1:0)+' TWh':v>=1e6?nf(v/1e6,v<1e8?1:0)+' Mt':v>=1e4?nf(v/1e3,0)+' kt':nf(v,v<10?1:0)+' t';
-const resRsv=(c,v)=>c.g!=='fuel'?resVal(c,v):v>=1e12?nf(v/1e12,1)+' tn m³':nf(v/1e9,1)+' bn m³';
+const resRsv=(c,v)=>c.g!=='fuel'?resVal(c,v):v>=1e12?nf(v/1e12,1)+' tn m':nf(v/1e9,1)+' bn m';
 const resRank=(o,n)=>Object.keys(o).indexOf(n)+1;/* rows are stored largest first */
 function loadRes(){if(RES)return Promise.resolve();if(resLoading)return resLoading;
  return resLoading=fetch('data/resources.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>({failed:true,commodities:[],groups:{}})).then(d=>{resUse(d);resLoading=null;
@@ -1547,7 +1553,7 @@ function resDashHTML(){const c=resC(),P=Object.entries(c.p),top=P.slice(0,3).red
  if(c.r&&Object.keys(c.r).length)h+=`<div class="lbl">RESERVES · ${c.ry}</div>`+resBars(Object.entries(c.r).slice(0,6).map(([n,v])=>[n,v[1],resRsv(c,v[0]),'']),'#8b939c');
  return h+`<div class="lbl">SOURCES</div><div class="soon">${RES_SRC(c)}.</div>`}
 function resRenderDash(){$('#sidehead').textContent='COMMODITY';$('#card').innerHTML=resDashHTML()}
-function openRes(){if(!resC())return;cmpLeave();const prev=S.country;ARMS.hide();if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}S.country=null;S.story=null;world.htmlElementsData([]);S.res.dash=true;resRenderDash();openSide();$('#card').scrollTop=0;renderList();hlRedraw(prev,null);resSync();blip(700,.06)}
+function openRes(){if(!resC())return;cmpLeave();const prev=S.country;ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}S.country=null;S.story=null;world.htmlElementsData([]);S.res.dash=true;resRenderDash();openSide();$('#card').scrollTop=0;renderList();hlRedraw(prev,null);resSync();blip(700,.06)}
 /* ---------- country panel: Resources tab ---------- */
 function resCountryHTML(n){if(!RES){loadRes();return '<div class="empty">Loading resources data…</div>'}if(RES.failed)return NOINFO;
  const go=(c,v)=>`<button class="lnk" data-resgo="${esc(c.id)}" data-resgov="${v}" title="Show on the map">${esc(c.n)}</button>`;
@@ -1596,7 +1602,7 @@ function allyLegend(){if(!ALLY||ALLY.failed)return '';const sh=allyShownGroups()
 /* the global timeline: everything in Alliances mode shows memberships as of S.ally.year */
 function allySetYear(y){y=Math.max(ALLY_Y0,Math.min(ALLY_Y1,Math.round(y)));if(y===S.ally.year&&!allySetYear.force)return;S.ally.year=y;
  const t=$('#allyYr');if(t)t.textContent=y;const r=$('#allyYear');if(r&&+r.value!==y)r.value=y;const c=$('#allyCounts');if(c)c.innerHTML=allyCounts();
- if(S.ally.sel&&!S.country)allyGroupYear();else if(S.country&&S.ctab==='alliances'){const b=$('#card .allytab');if(b)allyPut(b,allyTabBody(S.country));else openCountry(S.country,false)}
+ if(S.ally.sel&&!S.country)allyGroupYear();else if(S.country&&S.ctab==='alliances'){const b=$('#card .allytab');if(b)yearPut(b,allyTabBody(S.country),y);else openCountry(S.country,false)}
  if(S.mode==='ally'){renderList();if(S.ally.painted==null)allyRepaint();else allyYearRepaint(S.ally.painted,y)}}
 function allyRepaint(){S.ally.painted=S.ally.year;drawLayers(false)}
 /* fills, stripes (2+ shown groups) and dashed outlines (observer / partner / suspended), in colour-layer pixels; k scales line widths */
@@ -1604,7 +1610,7 @@ function paintAlly(x,k){const y=S.ally.year;
  for(const f of S.countries){const n=f.properties.n,st=allyState(n,y),sel=n===S.country;if(!st.full.length&&!st.dim.length&&!sel)continue;
   each(x,f,()=>{const F=st.full;
    if(F.length===1){const c=allyGroup(F[0]).colour;x.fillStyle=rgba(c,.5);x.fill(f.path,'evenodd');x.strokeStyle=rgba(c,.95);x.lineWidth=1.5*k;x.stroke(f.path)}
-   else if(F.length>1){x.fillStyle=allyPattern(x,F,k);x.fill(f.path,'evenodd');x.strokeStyle='rgba(255,255,255,.7)';x.lineWidth=1.5*k;x.stroke(f.path)}
+   else if(F.length>1){x.fillStyle=stripes(x,F.map(id=>allyGroup(id).colour),k);x.fill(f.path,'evenodd');x.strokeStyle='rgba(255,255,255,.7)';x.lineWidth=1.5*k;x.stroke(f.path)}
    st.dim.forEach((id,i)=>{const c=allyGroup(id).colour;if(!F.length){x.fillStyle=rgba(c,.07);x.fill(f.path,'evenodd')}
     x.setLineDash([7*k,6*k]);x.lineDashOffset=i*6*k;x.strokeStyle=rgba(c,.85);x.lineWidth=2.2*k;x.stroke(f.path);x.setLineDash([]);x.lineDashOffset=0});
    if(sel){if(!F.length){x.fillStyle='rgba(255,255,255,.1)';x.fill(f.path,'evenodd')}x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
@@ -1612,9 +1618,9 @@ function paintAlly(x,k){const y=S.ally.year;
 /* 45-degree bands, 10 colour-layer px each (about 100 km on the ground, so the detail overlay shows the same stripes);
    the detail overlay draws at up to ~16x the colour layer's scale, so its tile is built r times finer and scaled back */
 const ALLY_PAT=new Map();
-function allyPattern(x,ids,k){const r=k>=1?1:Math.min(16,Math.ceil(1.2/k)),key=(x===MAP.ctx?'m':'d')+ids.join()+'|'+r;let p=ALLY_PAT.get(key);if(p)return p;
- const n=ids.length,b=10*r,T=n*b,c=document.createElement('canvas');c.width=c.height=T;const t=c.getContext('2d');
- for(let i=-n;i<2*n;i++){t.fillStyle=rgba(allyGroup(ids[((i%n)+n)%n]).colour,.62);t.beginPath();t.moveTo(i*b,0);t.lineTo(i*b+b,0);t.lineTo(i*b+b-T,T);t.lineTo(i*b-T,T);t.closePath();t.fill()}
+function stripes(x,cols,k){const r=k>=1?1:Math.min(16,Math.ceil(1.2/k)),key=(x===MAP.ctx?'m':'d')+cols.join()+'|'+r;let p=ALLY_PAT.get(key);if(p)return p;
+ const n=cols.length,b=10*r,T=n*b,c=document.createElement('canvas');c.width=c.height=T;const t=c.getContext('2d');
+ for(let i=-n;i<2*n;i++){t.fillStyle=rgba(cols[((i%n)+n)%n],.62);t.beginPath();t.moveTo(i*b,0);t.lineTo(i*b+b,0);t.lineTo(i*b+b-T,T);t.lineTo(i*b-T,T);t.closePath();t.fill()}
  p=x.createPattern(c,'repeat');if(r>1)p.setTransform(new DOMMatrix().scale(1/r));if(ALLY_PAT.size>300)ALLY_PAT.clear();ALLY_PAT.set(key,p);return p}
 /* static arcs from a hub (US, Russia) to each partner of the treaty sets shown */
 function allyArcs(){const A=[],y=S.ally.year;if(S.cmp.open)return A;
@@ -1624,13 +1630,12 @@ function allyArcs(){const A=[],y=S.ally.year;if(S.cmp.open)return A;
 /* a timeline step repaints only the countries whose status changed (their patches); when many changed at once, one union
    rectangle of their patches (each patch repaints every country under its clip), or everything when that covers half the layer */
 const ALLY_STATS={full:0,region:0,last:[]};
-function allyYearRepaint(y0,y1){const ch=[];let wrap=false;
- for(const f of S.countries){const n=f.properties.n,a=allyState(n,y0),b=allyState(n,y1);if(a.full.join()!==b.full.join()||a.dim.join()!==b.dim.join()){ch.push(f);if(!f.bb)wrap=true}}
- ALLY_STATS.last=ch.map(f=>f.properties.n);S.ally.painted=y1;
+function patchCountries(ch,st){st.last=ch.map(f=>f.properties.n);let wrap=ch.some(f=>!f.bb);
  if(!wrap&&ch.length>25){let u=null;for(const f of ch)for(const r of bbRects(f))u=u?rectU(u,r):{...r};
-  if(u&&u.w*u.h<MAP.W*MAP.H/2){ALLY_STATS.region++;drawPolysRegion(u);ch.length=0}else wrap=true}
- if(wrap){ALLY_STATS.full++;drawPolys()}else for(const f of ch)for(const r of bbRects(f)){ALLY_STATS.region++;drawPolysRegion(r)}
- allySetArcs()}
+  if(u&&u.w*u.h<MAP.W*MAP.H/2){st.region++;drawPolysRegion(u);return}wrap=true}
+ if(wrap){st.full++;drawPolys()}else for(const f of ch)for(const r of bbRects(f)){st.region++;drawPolysRegion(r)}}
+function allyYearRepaint(y0,y1){const ch=S.countries.filter(f=>{const n=f.properties.n,a=allyState(n,y0),b=allyState(n,y1);return a.full.join()!==b.full.join()||a.dim.join()!==b.dim.join()});
+ S.ally.painted=y1;patchCountries(ch,ALLY_STATS);allySetArcs()}
 /* hands globe.gl a new arc list only when it differs (a new list rebuilds every arc mesh) */
 function allySetArcs(force){const A=allyArcs(),key=A.map(a=>a.g+a.endLat+','+a.endLng+a.alpha).join('|');if(!force&&key===allySetArcs.key)return;allySetArcs.key=key;world.arcsData(A);ARC.set(A)}
 /* ---------- group dashboard (side panel) ---------- */
@@ -1677,15 +1682,16 @@ function allyGroupHTML(g){const y=S.ally.year,c=g.colour,set=(ALLY_SETS.find(s=>
  h+=`<div class="lbl">SOURCES</div><div class="src">${allySources(g)}</div><div class="dim" style="margin-top:8px">Territories are shown with their sovereign state; a treaty's coverage of a territory can differ.</div>`;
  return h}
 /* member count by year as a step line, with a dashed marker at the global timeline year */
-function allyChart(cv,g){if(!cv)return;const r=devicePixelRatio||1,w=cv.clientWidth||320,h=cv.clientHeight||120;cv.width=Math.round(w*r);cv.height=Math.round(h*r);const x=cv.getContext('2d');x.scale(r,r);
- const ys=(g.members||[]).map(m=>m.y0).filter(v=>v!=null),y0=Math.max(ALLY_Y0,Math.min(yr4(g.founded)||ALLY_Y1,...ys)),y1=ALLY_Y1,cnt=[];for(let y=y0;y<=y1;y++)cnt.push(allyMembers(g,y).length);
- const mx=Math.max(...cnt,1),c=g.colour,px=y=>28+(y-y0)/(y1-y0||1)*(w-36),py=v=>h-18-v/mx*(h-30);
+function allyChart(cv,g){const ys=(g.members||[]).map(m=>m.y0).filter(v=>v!=null),y0=Math.max(ALLY_Y0,Math.min(yr4(g.founded)||ALLY_Y1,...ys)),cnt=[];for(let y=y0;y<=ALLY_Y1;y++)cnt.push(allyMembers(g,y).length);stepChart(cv,cnt,y0,g.colour,S.ally.year)}
+/* cnt[i] = the count in year y0 + i; Y = the timeline year */
+function stepChart(cv,cnt,y0,c,Y){if(!cv)return;const r=devicePixelRatio||1,w=cv.clientWidth||320,h=cv.clientHeight||120;cv.width=Math.round(w*r);cv.height=Math.round(h*r);const x=cv.getContext('2d');x.scale(r,r);
+ const y1=y0+cnt.length-1,mx=Math.max(...cnt,1),px=y=>28+(y-y0)/(y1-y0||1)*(w-36),py=v=>h-18-v/mx*(h-30);
  x.font='10px "IBM Plex Mono",monospace';x.fillStyle='#7d858e';x.strokeStyle='rgba(255,255,255,.07)';x.lineWidth=1;
  for(const v of [...new Set([0,Math.round(mx/2),mx])]){x.beginPath();x.moveTo(28,py(v));x.lineTo(w-8,py(v));x.stroke();x.fillText(v,4,py(v)+3)}
  x.fillText(y0,28,h-4);x.fillText(y1,w-36,h-4);
  x.beginPath();x.moveTo(px(y0),py(0));cnt.forEach((v,i)=>{const y=y0+i;x.lineTo(px(y),py(i?cnt[i-1]:v));x.lineTo(px(y),py(v))});x.lineTo(px(y1),py(cnt[cnt.length-1]));x.lineTo(px(y1),py(0));x.closePath();x.fillStyle=rgba(c,.14);x.fill();
  x.beginPath();cnt.forEach((v,i)=>{const y=y0+i;i?(x.lineTo(px(y),py(cnt[i-1])),x.lineTo(px(y),py(v))):x.moveTo(px(y),py(v))});x.strokeStyle=c;x.lineWidth=1.6;x.stroke();
- const Y=Math.max(y0,Math.min(S.ally.year,y1));x.strokeStyle='#e8eaed';x.lineWidth=1;x.setLineDash([3,3]);x.beginPath();x.moveTo(px(Y),6);x.lineTo(px(Y),h-18);x.stroke();x.setLineDash([]);
+ Y=Math.max(y0,Math.min(Y,y1));x.strokeStyle='#e8eaed';x.lineWidth=1;x.setLineDash([3,3]);x.beginPath();x.moveTo(px(Y),6);x.lineTo(px(Y),h-18);x.stroke();x.setLineDash([]);
  x.fillStyle='#e8eaed';x.fillText(`${Y} · ${cnt[Y-y0]}`,Math.min(px(Y)+4,w-70),14)}
 function allyRenderGroup(){const g=allyGroup(S.ally.sel);if(!g)return;const c=$('#card');c.innerHTML=allyGroupHTML(g);allyChart(c.querySelector('canvas.chart'),g)}
 /* the timeline moved: update the open dashboard in place (count, statuses, chart, dimmed rows) */
@@ -1697,8 +1703,8 @@ function allyHTML(name){if(!ALLY){loadAlly().then(()=>{if(S.country===name&&S.ct
  if(ALLY.failed)return NOINFO;return `<div class="allytab">${allyTabBody(name)}</div>`}
 /* a timeline step only changes the year text unless the HTML itself changed: rebuilding on every step (150 ms while playing)
    would swallow clicks whose press and release land on either side of a rebuild */
-function allyPut(el,html){const key=html.replace(/<em class="ayr">\d+<\/em>/g,'');
- if(el._ak===key&&el._an&&el._an===el.firstElementChild){el.querySelectorAll('.ayr').forEach(e=>e.textContent=S.ally.year);return}
+function yearPut(el,html,y){const key=html.replace(/<em class="ayr">\d+<\/em>/g,'');
+ if(el._ak===key&&el._an&&el._an===el.firstElementChild){el.querySelectorAll('.ayr').forEach(e=>e.textContent=y);return}
  el.innerHTML=html;el._ak=key;el._an=el.firstElementChild}
 function allyTabBody(name){const y=S.ally.year,par=ALLY.territories[name],cur=[],past=[];
  for(const g of ALLY.groups){const r=allyStatus(g,name,y);if(r){cur.push([g,r]);continue}
@@ -1728,6 +1734,106 @@ $('#list').addEventListener('click',e=>{if(S.mode!=='ally')return;const t=e.targ
 $('#legend').addEventListener('click',e=>{if(e.target.closest('#allyPlay'))allyPlay()});
 let allyRaf=0;$('#legend').addEventListener('input',e=>{if(e.target.id!=='allyYear')return;allyStop();const v=+e.target.value;cancelAnimationFrame(allyRaf);allyRaf=requestAnimationFrame(()=>allySetYear(v))});
 
+/* ---------- SANCTIONS ---------- */
+/* data/sanctions.json: senders (un, eu, us) and one row per country programme {id, by, n, title, from, to, measures, legal, note, src, endSrc}.
+   Only programmes about a country or its situation colour the map; worldwide ones (terrorism, cyber, human rights ...) are in `themes`
+   and are only listed. Year steps, stripes, arcs and the step chart are the Alliances ones. Territories do not take their sovereign's
+   programmes: a sanctions programme names what it covers. */
+let SANC=null,sancLoading=null;
+const SANC_Y0=1990,SANC_Y1=new Date().getFullYear(),SANC_IDS=['un','eu','us'],SANC_STATS={full:0,region:0,last:[]},
+ SANC_MEAS={arms:'Arms embargo',assets:'Asset freezes',travel:'Travel bans',trade:'Trade limits',finance:'Financial limits',embargo:'Broad trade embargo'};
+S.sanc={shown:new Set(SANC_IDS),year:SANC_Y1,sel:null,playing:null,painted:null};
+try{const a=JSON.parse(localStorage.getItem('atlas-sanc')||'null');if(Array.isArray(a))S.sanc.shown=new Set(a.filter(x=>SANC_IDS.includes(x)))}catch(e){}
+function sancIndex(){SANC.senders=SANC.senders||[];SANC.regimes=SANC.regimes||[];SANC.themes=SANC.themes||[];SANC.byN={};SANC.byId=Object.fromEntries(SANC.senders.map(s=>[s.id,s]));
+ for(const r of SANC.regimes){r.y0=yr4(r.from);r.y1=yr4(r.to);(SANC.byN[r.n]=SANC.byN[r.n]||[]).push(r)}}
+function loadSanc(){if(SANC)return Promise.resolve();if(sancLoading)return sancLoading;
+ return sancLoading=fetch('data/sanctions.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>({failed:true})).then(d=>{SANC=d;sancIndex();sancLoading=null;sancRefresh()})}
+const sancOn=(r,y)=>r.y0<=y&&(r.y1==null||r.y1>y),sancSender=id=>SANC&&SANC.byId[id],
+ sancShown=()=>SANC?SANC.senders.filter(s=>S.sanc.shown.has(s.id)):[];
+/* the shown senders with a programme on country n in year y, in sender order */
+function sancState(n,y){const R=SANC&&SANC.byN[n];return R?sancShown().filter(s=>R.some(r=>r.by===s.id&&sancOn(r,y))).map(s=>s.id):[]}
+function sancTargets(id,y){return [...new Set(SANC.regimes.filter(r=>r.by===id&&sancOn(r,y)).map(r=>r.n))].sort((a,b)=>a.localeCompare(b))}
+function sancSave(){try{localStorage.setItem('atlas-sanc',JSON.stringify([...S.sanc.shown]))}catch(e){}}
+/* ---- map ---- */
+function paintSanc(x,k){const y=S.sanc.year;
+ for(const f of S.countries){const n=f.properties.n,F=sancState(n,y),sel=n===S.country;if(!F.length&&!sel)continue;const C=F.map(id=>sancSender(id).colour);
+  each(x,f,()=>{if(C.length===1){x.fillStyle=rgba(C[0],.5);x.fill(f.path,'evenodd');x.strokeStyle=rgba(C[0],.95);x.lineWidth=1.5*k;x.stroke(f.path)}
+   else if(C.length){x.fillStyle=stripes(x,C,k);x.fill(f.path,'evenodd');x.strokeStyle='rgba(255,255,255,.7)';x.lineWidth=1.5*k;x.stroke(f.path)}
+   if(sel){if(!C.length){x.fillStyle='rgba(255,255,255,.1)';x.fill(f.path,'evenodd')}x.strokeStyle='#ffffff';x.lineWidth=3*k;x.stroke(f.path)}})}
+ drawEl(x,k)}
+/* one arc per shown sender and target, from the sender's seat; a selected country or sender keeps only its own */
+function sancArcs(){const A=[],y=S.sanc.year;if(!SANC||SANC.failed||S.cmp.open)return A;
+ for(const s of sancShown()){if(S.sanc.sel&&S.sanc.sel!==s.id)continue;const [hl,ha]=s.seat.ll;
+  for(const n of sancTargets(s.id,y)){if(S.country&&S.country!==n)continue;const f=S.byName[n];if(!f)continue;const [l,a]=f.properties.c;
+   A.push({startLat:ha,startLng:hl,endLat:a,endLng:l,col:s.colour,alpha:.9,sanc:true,n,lbl:s.short+' → '+n})}}return A}
+function sancSetArcs(force){const A=sancArcs(),key=A.map(a=>a.lbl).join('|');if(!force&&key===sancSetArcs.key)return;sancSetArcs.key=key;ARC.set(A);
+ /* globe.gl's own (hidden) arcs only serve hover labels and clicks, and every arcsData call rebuilds their tubes and a shader program:
+    drop them now, hand over the new ones once the timeline rests */
+ if(world.arcsData().length)world.arcsData([]);clearTimeout(sancSetArcs.t);
+ sancSetArcs.t=setTimeout(()=>{if(S.mode==='sanc'&&sancSetArcs.key===key){world.arcsData(A);ARC.hushSoon()}},400)}
+/* the selection moved in or out of this mode's panel: only the arcs follow it (the highlight is hlRedraw's) */
+function sancSync(){if(S.mode==='sanc'&&SANC)sancSetArcs()}
+function sancYearRepaint(y0,y1){const ch=S.countries.filter(f=>sancState(f.properties.n,y0).join()!==sancState(f.properties.n,y1).join());S.sanc.painted=y1;patchCountries(ch,SANC_STATS);sancSetArcs()}
+function sancRepaint(){S.sanc.painted=S.sanc.year;drawLayers(false)}
+function sancRefresh(){if(S.country&&S.ctab==='sanctions')openCountry(S.country,false);if(S.mode!=='sanc')return;renderList();renderFilters();sancRepaint()}
+/* ---- timeline ---- */
+function sancSetYear(y){y=Math.max(SANC_Y0,Math.min(SANC_Y1,Math.round(y)));if(y===S.sanc.year)return;S.sanc.year=y;
+ const t=$('#sancYr');if(t)t.textContent=y;const r=$('#sancYear');if(r&&+r.value!==y)r.value=y;const c=$('#sancCounts');if(c)c.innerHTML=sancCounts();
+ if(S.sanc.sel&&!S.country)sancRenderSender();else if(S.country&&S.ctab==='sanctions'){const b=$('#card .sanctab');if(b)yearPut(b,sancTabBody(S.country),y)}
+ if(S.mode==='sanc'){renderList();if(S.sanc.painted==null)sancRepaint();else sancYearRepaint(S.sanc.painted,y)}}
+function sancStop(){if(S.sanc.playing){clearInterval(S.sanc.playing);S.sanc.playing=null}const b=$('#sancPlay');if(b)b.textContent='▶'}
+function sancPlay(){if(S.sanc.playing){sancStop();return}if(S.sanc.year>=SANC_Y1)sancSetYear(SANC_Y0);$('#sancPlay').textContent='❚❚';
+ S.sanc.playing=setInterval(()=>{if(S.sanc.year>=SANC_Y1){sancStop();return}sancSetYear(S.sanc.year+1)},300)}
+/* ---- legend and left panel ---- */
+function sancCounts(){const sh=sancShown();return sh.length?sh.map(s=>`<span style="--c:${s.colour}"><i></i>${esc(s.short)} <b>${sancTargets(s.id,S.sanc.year).length||'—'}</b></span>`).join(''):'No lists shown'}
+function sancLegend(){if(!SANC||SANC.failed)return '';const c=SANC.senders.map(s=>s.colour);
+ return `<div class="alg"><div class="alk"><span><i class="sw" style="background:repeating-linear-gradient(45deg,${rgba(c[0],.75)} 0 4px,${rgba(c[1],.75)} 4px 8px)"></i>programmes from 2+ shown lists</span></div>
+  <div class="alt"><button class="btn" id="sancPlay" aria-label="Play the sanctions timeline">${S.sanc.playing?'❚❚':'▶'}</button><b id="sancYr">${S.sanc.year}</b><input type="range" id="sancYear" min="${SANC_Y0}" max="${SANC_Y1}" value="${S.sanc.year}" aria-label="Year"></div>
+  <div class="alc" id="sancCounts">${sancCounts()}</div></div>`}
+const sancDots=F=>`<span class="sdots">${F.map(id=>`<i style="background:${sancSender(id).colour}" title="${esc(sancSender(id).name)}"></i>`).join('')}</span>`;
+function renderSancList(){if(!SANC){loadSanc();return '<div class="empty">Loading sanctions data…</div>'}if(SANC.failed)return NOINFO;const y=S.sanc.year,
+  L=Object.keys(SANC.byN).map(n=>[n,sancState(n,y)]).filter(([n,F])=>F.length&&S.byName[n]).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));
+ return `<div class="allyhd"><span>WHO SANCTIONS · AS OF <em class="ayr">${y}</em></span></div>`+SANC.senders.map(s=>{const on=S.sanc.shown.has(s.id);
+  return `<div class="grp${on?'':' off'}${S.sanc.sel===s.id?' sel':''}" style="--c:${s.colour}"><button class="tg" data-sanc-t="${s.id}" aria-pressed="${on}" aria-label="Show ${esc(s.name)} sanctions on the globe"></button><button class="gn" data-sanc-g="${s.id}"><span>${esc(s.name)}</span><small>${sancTargets(s.id,y).length||'—'}</small></button></div>`}).join('')+
+  `<div class="aset">COUNTRIES WITH A PROGRAMME · ${L.length}</div>`+(L.length?L.map(([n,F])=>`<button class="sctry${S.country===n?' on':''}" data-country="${esc(n)}"><span>${esc(n)}</span>${sancDots(F)}</button>`).join(''):'<div class="empty" style="padding:4px 14px">None from the lists shown.</div>')}
+/* ---- programme rows, shared by the country tab and the sender dashboard ---- */
+const sancDate=d=>{const [y,m,q]=String(d).split('-');return m?`${q?+q+' ':''}${CONF_MON[m-1]} ${y}`:y};
+const sancSrc=u=>`<a href="${esc(u)}" target="_blank" rel="noopener">source ↗</a>`;
+function sancRow(r,o){const s=sancSender(r.by),past=!sancOn(r,S.sanc.year);
+ return `<div class="amem${past?' past':''}"><i class="sw" style="background:${rgba(s.colour,.7)}"></i><span>${o.country?`<button class="lnk" data-country="${esc(r.n)}">${esc(r.n)}</button><small>${esc(r.title)}</small>`:`<b>${esc(r.title)}</b>`}
+  <small>${(r.measures||[]).map(m=>esc(SANC_MEAS[m]||m)).join(' · ')||'Measures: No information'}</small>${r.legal?`<small class="def">${esc(r.legal)}</small>`:''}${r.note?`<small class="def">${esc(r.note)}</small>`:''}
+  <small>${sancSrc(r.src)}${r.endSrc&&r.endSrc!==r.src?' · end: '+sancSrc(r.endSrc):''}</small></span><em>${r.to?`${sancDate(r.from)} –<br>${sancDate(r.to)}`:`since<br>${sancDate(r.from)}`}</em></div>`}
+const sancBy=(a,b)=>SANC_IDS.indexOf(a.by)-SANC_IDS.indexOf(b.by)||a.from.localeCompare(b.from);
+/* ---- country panel: Sanctions tab (as of the timeline year) ---- */
+function sancHTML(name){if(!SANC){loadSanc();return '<div class="empty">Loading sanctions…</div>'}if(SANC.failed)return NOINFO;return `<div class="sanctab">${sancTabBody(name)}</div>`}
+function sancTabBody(name){const y=S.sanc.year,R=(SANC.byN[name]||[]).slice().sort(sancBy),cur=R.filter(r=>sancOn(r,y)),past=R.filter(r=>r.y1!=null&&r.y1<=y),own=SANC.senders.find(s=>s.country===name);
+ return (own?`<div class="dim" style="margin-top:12px">${esc(name)} runs its own sanctions programmes: <button class="lnk" data-sanc-g="${own.id}">${sancTargets(own.id,y).length} countries in ${y}</button></div>`:'')+
+  `<div class="lbl">PROGRAMMES · <em class="ayr">${y}</em></div>`+(cur.length?cur.map(r=>sancRow(r,{})).join(''):`<div class="empty">No UN, EU or US country programme${R.length?' in this year':''}.</div>`)+
+  (past.length?`<div class="lbl">ENDED</div>${past.map(r=>sancRow(r,{})).join('')}`:'')+
+  `<div class="dim" style="margin-top:12px">As of the timeline year in Sanctions mode. A country programme is one about this country or its situation; it can target named people and bodies rather than the whole country. People here can also be listed under worldwide programmes (terrorism, cyber, human rights), which are not counted.</div>`}
+/* ---- sender dashboard (side panel) ---- */
+function openSender(id){const s=sancSender(id);if(!s)return;cmpLeave();const prev=S.country,hadS=S.story;if(S.mode!=='sanc'){S.country=null;setMode('sanc')}
+ if(!S.sanc.shown.has(id)){S.sanc.shown.add(id);sancSave();renderFilters();sancRepaint()}
+ ARMS.hide();S.sanc.sel=id;S.country=null;S.story=null;if(hadS)drawPolys();world.htmlElementsData([]);
+ $('#sidehead').textContent='SANCTIONS';openSide();sancRenderSender();$('#card').scrollTop=0;renderList();if(prev)hlRedraw(prev,null);sancSync();blip(700,.06)}
+function sancRenderSender(){const s=sancSender(S.sanc.sel);if(!s)return;const y=S.sanc.year,R=SANC.regimes.filter(r=>r.by===s.id),nm=(a,b)=>a.n.localeCompare(b.n),cur=R.filter(r=>sancOn(r,y)).sort(nm),past=R.filter(r=>r.y1!=null&&r.y1<=y).sort(nm),T=SANC.themes.filter(t=>t.by===s.id),gap=(SANC.gaps||{})[s.id];
+ $('#card').innerHTML=`<div class="cat" style="--c:${s.colour}"><i></i>WHO SANCTIONS WHOM</div><h2>${esc(s.name)}</h2><div class="coord">${esc(s.full||'')}</div>
+ <div class="facts"><span>SEAT <b>${esc(s.seat.city)}</b></span><span>COUNTRIES · ${y} <b>${sancTargets(s.id,y).length}</b></span></div>
+ <p class="gpur">${esc(s.purpose||'')}${s.purposeSrc?' '+sancSrc(s.purposeSrc):''}</p>
+ <div class="lbl">COUNTRIES WITH A PROGRAMME OVER TIME · FOLLOWS THE TIMELINE</div><canvas class="chart" aria-label="Countries with a programme by year"></canvas>
+ <div class="lbl">IN FORCE · ${y}</div>${cur.map(r=>sancRow(r,{country:true})).join('')||'<div class="empty">None.</div>'}
+ ${past.length?`<div class="lbl">ENDED BY ${y}</div>${past.map(r=>sancRow(r,{country:true})).join('')}`:''}
+ ${T.length?`<div class="lbl">WORLDWIDE PROGRAMMES · NOT ON THE MAP</div>${T.map(t=>`<div class="trt"><span><b>${esc(t.name)}</b><small>${esc(t.note||'')} ${sancSrc(t.src)}</small></span><em>${t.from?'since '+yr4(t.from):''}</em></div>`).join('')}`:''}
+ ${gap?`<div class="lbl">GAPS</div><div class="dim">${esc(gap)}</div>`:''}
+ <div class="lbl">OFFICIAL LIST</div><div class="src"><a href="${esc(s.listUrl)}" target="_blank" rel="noopener">${esc(s.listUrl.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a></div>
+ <div class="dim" style="margin-top:8px">Data as of ${esc(sancDate(SANC.asOf))}.</div>`;
+ stepChart($('#card canvas.chart'),Array.from({length:SANC_Y1-SANC_Y0+1},(_,i)=>sancTargets(s.id,SANC_Y0+i).length),SANC_Y0,s.colour,y)}
+function sancToggle(id){S.sanc.shown.has(id)?S.sanc.shown.delete(id):S.sanc.shown.add(id);sancSave();renderList();renderFilters();sancRepaint();blip(S.sanc.shown.has(id)?880:520,.04)}
+$('#list').addEventListener('click',e=>{if(S.mode!=='sanc')return;const t=e.target.closest('[data-sanc-t]'),g=e.target.closest('[data-sanc-g]');if(t)sancToggle(t.dataset.sancT);else if(g)openSender(g.dataset.sancG)});
+$('#card').addEventListener('click',e=>{const g=e.target.closest('[data-sanc-g]');if(g)openSender(g.dataset.sancG)});
+$('#legend').addEventListener('click',e=>{if(e.target.closest('#sancPlay'))sancPlay()});
+let sancRaf=0;$('#legend').addEventListener('input',e=>{if(e.target.id!=='sancYear')return;sancStop();const v=+e.target.value;cancelAnimationFrame(sancRaf);sancRaf=requestAnimationFrame(()=>sancSetYear(v))});
+
 /* ---------- CONFLICT ---------- */
 /* data/conflicts.json: active wars, minor armed conflicts and frozen conflicts/occupations, each with sides, control,
    sourced casualty figures and its start date (docs/superpowers/specs/2026-12-06-conflict-mode-design.md) */
@@ -1750,7 +1856,7 @@ function confDurText(s,now,short){const d=confDur(s,now),sp=short?'':' ';if(conf
 function renderConfList(){if(!CONF){loadConf();return '<div class="empty">Loading conflict data…</div>'}if(CONF.failed||!CONF.conflicts.length)return NOINFO;const now=new Date(),deaths=c=>c.tierBasis&&c.tierBasis.deaths!=null?c.tierBasis.deaths:-1;
  return CONF_TIERS.map(([k,t])=>{const L=CONF.conflicts.filter(c=>c.tier===k).sort(k==='frozen'?(a,b)=>String(a.start&&a.start.date).localeCompare(String(b.start&&b.start.date)):(a,b)=>deaths(b)-deaths(a));if(!L.length)return '';
   return `<div class="aset">${t}</div>`+L.map(c=>`<button class="item cf${S.conf.sel===c.id?' on':''}" data-conf="${esc(c.id)}" style="--c:${CONF_FILL[k]||CONF_GREY}"><span class="bar ${k}"></span><span class="cfn">${esc(c.name)}</span><small>${c.start&&c.start.date?esc(confDurText(c.start.date,now,true)):''}</small></button>`).join('')}).join('')}
-/* 45-degree bands in the given colours (null = clear), 10 colour-layer px each; finer for the detail overlay, as allyPattern */
+/* 45-degree bands in the given colours (null = clear), 10 colour-layer px each; finer for the detail overlay, as stripes() */
 const CONF_PAT=new Map();
 function confPattern(x,k,cols){const r=k>=1?1:Math.min(16,Math.ceil(1.2/k)),key=(x===MAP.ctx?'m':'d')+cols.join()+'|'+r;let p=CONF_PAT.get(key);if(p)return p;
  const n=cols.length,b=(n>1&&cols.includes(null)?5:10)*r,T=n*b,c=document.createElement('canvas');c.width=c.height=T;const t=c.getContext('2d');
@@ -1810,7 +1916,7 @@ function confArcs(c){const A=[];if(!c||!c.centre)return A;const [el,ea]=c.centre
   A.push({startLat:a,startLng:l,endLat:ea,endLng:el,col:confSideCol(c,s),alpha:.9,conf:true,id:c.id,lbl:`${b.n} → ${p?p.name:'side '+b.side} (${b.kind})`})}return A}
 function confSetArcs(c){const A=c?confArcs(c):[];world.arcsData(A);ARC.set(A)}
 async function openConflict(id,go=true){await loadConf();const c=CONF&&CONF.byId&&CONF.byId[id];if(!c)return;cmpLeave();
- const prev=S.country,hadS=S.story;ARMS.hide();if(S.ally)S.ally.sel=null;S.country=null;S.story=null;world.htmlElementsData([]);
+ const prev=S.country,hadS=S.story;ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;S.country=null;S.story=null;world.htmlElementsData([]);
  S.conf.sel=id;S.conf.areas=undefined;S.conf.areasReady=false;
  $('#sidehead').textContent='CONFLICT';$('#card').innerHTML=typeof confCardHTML==='function'?confCardHTML(c):`<h2>${esc(c.name)}</h2>`;openSide();renderList();
  drawPolys();confSetArcs(c);blip(700,.06);
@@ -1937,7 +2043,7 @@ function tradeCardHTML(p){const t=TR.traf(p.id),s=TR.st(p.id),T=TR.T,lnk=confLnk
  h+=`<div class="lbl">RELATED NEWS</div>`+(N.length?N.map(o=>`<button class="item" data-conf-story="${o.date}|${esc(o.story.id)}" style="--c:${CATS[o.story.cat]?CATS[o.story.cat].c:'#fff'};padding-inline:0"><span class="bar"></span><span><h3>${esc(o.story.headline)}</h3><span class="meta"><span>${esc(o.story.place)} · ${esc(o.date)}</span></span></span></button>`).join(''):'<div class="empty">No stories name this chokepoint in the last 7 days.</div>');
  return h+`<div class="lbl">SOURCES</div><div class="src">${(CKP.sources||[]).map(u=>`<a href="${esc(u.url)}" target="_blank" rel="noopener">${esc(u.name)}<span>open ↗</span></a>`).join('')}</div>`}
 async function openGate(id,go=true){await loadCkp();const p=TR.byId[id];if(!p)return;
- cmpLeave();ARMS.hide();if(S.ally)S.ally.sel=null;S.country=null;S.story=null;world.htmlElementsData([]);TR.all=false;S.trade.sel=id;hideTip();
+ cmpLeave();ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;S.country=null;S.story=null;world.htmlElementsData([]);TR.all=false;S.trade.sel=id;hideTip();
  $('#sidehead').textContent='CHOKEPOINT';$('#card').innerHTML=tradeCardHTML(p);$('#card').scrollTop=0;openSide();renderList();renderFilters();TR.light();drawPolys();lastCam='';blip(700,.06);
  const fs=TR.rows(p,S.trade.flow).filter(r=>r[1]>=TR.BINS[TR.BINS.length-1][0]).map(r=>S.byName[r[0]]).filter(Boolean);if(fs.length)RV.add(fs,fs.map(()=>0));
  const on=$('#list .trg.on');if(on&&!mobile())on.scrollIntoView({block:'nearest'});
@@ -2217,7 +2323,7 @@ addEventListener('pointerdown',e=>{if(!$('#ecal').hidden&&!e.target.closest('#ec
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#ecal').hidden){ECAL.open(false);$('#ecalb').focus()}});
 /* FIND: header country search; matches names accent/case-insensitively, plus common aliases */
 const FIND={i:-1,hits:[],
- AKA:{'United States':'USA|US|America|United States of America','United Kingdom':'UK|Britain|Great Britain|England|Scotland|Wales','United Arab Emirates':'UAE|Emirates','DR Congo':'DRC|Democratic Republic of the Congo|Congo-Kinshasa|Zaire','Congo':'Republic of the Congo|Congo-Brazzaville',"Côte d'Ivoire":'Ivory Coast','Czechia':'Czech Republic','Myanmar':'Burma','Eswatini':'Swaziland','Turkey':'Türkiye','Timor-Leste':'East Timor','Cabo Verde':'Cape Verde','Netherlands':'Holland','North Macedonia':'Macedonia','Vatican':'Holy See','South Korea':'Republic of Korea','North Korea':'DPRK','Russia':'Russian Federation','Laos':'Lao PDR','Falkland Islands':'Malvinas'},
+ AKA:{'United States':'USA|US|America|United States of America','United Kingdom':'UK|Britain|Great Britain|England|Scotland|Wales','United Arab Emirates':'UAE|Emirates','DR Congo':'DRC|Democratic Republic of the Congo|Congo-Kinshasa|Zaire','Congo':'Republic of the Congo|Congo-Brazzaville',"Cte d'Ivoire":'Ivory Coast','Czechia':'Czech Republic','Myanmar':'Burma','Eswatini':'Swaziland','Turkey':'Trkiye','Timor-Leste':'East Timor','Cabo Verde':'Cape Verde','Netherlands':'Holland','North Macedonia':'Macedonia','Vatican':'Holy See','South Korea':'Republic of Korea','North Korea':'DPRK','Russia':'Russian Federation','Laos':'Lao PDR','Falkland Islands':'Malvinas'},
  norm:s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\bst\.\s*/g,'saint ').replace(/\bis\.$/,'islands').replace(/[^a-z0-9]+/g,' ').trim(),
  idx:null,
  build(){FIND.idx=S.countries.map(f=>{const n=f.properties.n,raw=[n,...(FIND.AKA[n]?FIND.AKA[n].split('|'):[])],keys=[],lab=[];raw.forEach((r,j)=>{const k=FIND.norm(r);for(const v of k.includes('saint ')?[k,k.replace(/saint /g,'st ')]:[k]){keys.push(v);lab.push(j?r:'')}});return {n,keys,lab}})},
@@ -2328,10 +2434,10 @@ function cmpFly(){const D=Math.PI/180,L=S.cmp.pins.map(p=>{const f=S.byName[p.n]
  let m=[0,1,2].map(i=>L.reduce((t,q)=>t+q.v[i],0));const l=Math.hypot(...m);m=l<.05?L[0].v:m.map(v=>v/l);
  const t=Math.max(...L.map(q=>Math.acos(Math.max(-1,Math.min(1,m[0]*q.v[0]+m[1]*q.v[1]+m[2]*q.v[2])))+q.r*.7));fly(Math.asin(m[2])/D,Math.atan2(m[1],m[0])/D,Math.max(.5,fitBox(t,t)))}
 /* arcs and story markers step aside while the comparison is open */
-function cmpArcs(){if(S.mode==='ally')allySetArcs();else if(S.mode==='rel')relArcs(true);else if(S.mode==='trade'){S.cmp.open?TR.hide():TR.show();lastCam=''}else if(S.mode==='res')resSetArcs();else if(newsMode()){MK.set(S.cmp.open?[]:visible());newsArcs()}}
+function cmpArcs(){if(S.mode==='ally')allySetArcs();else if(S.mode==='sanc')sancSync();else if(S.mode==='rel')relArcs(true);else if(S.mode==='trade'){S.cmp.open?TR.hide():TR.show();lastCam=''}else if(S.mode==='res')resSetArcs();else if(newsMode()){MK.set(S.cmp.open?[]:visible());newsArcs()}}
 function openCompare(){if(S.cmp.open||S.cmp.pins.length<2)return;
  const prev=S.country,full=!!S.story||!newsMode()||S.ov||!!(S.conf&&S.conf.sel);
- ARMS.hide();stopEl();allyStop();hideTip();ECAL.open(false);if(S.ally)S.ally.sel=null;if(S.conf&&S.conf.sel)confLeave();tradeLeave();S.res.dash=false;S.story=null;S.country=null;
+ ARMS.hide();stopEl();allyStop();hideTip();ECAL.open(false);if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel)confLeave();tradeLeave();S.res.dash=false;S.story=null;S.country=null;
  S.cmp.open=true;document.body.classList.add('cmp');$('#sidehead').textContent='COMPARE';
  loadEco();loadPol();loadAlly();cmpFrame();cmpRender();cmpTray();openSide();renderList();cmpArcs();
  if(full)drawPolys();else{hlRedraw(prev,null);cmpPatch(S.cmp.pins.map(p=>p.n))}
@@ -2432,7 +2538,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-cmpt],[dat
 /* a change of what the globe should show ends the comparison (the pins stay in the tray) */
 for(const s of ['#ind','#wpv','#resc'])$(s).addEventListener('change',()=>{if(S.cmp.open)closeSide()});
 addEventListener('resize',()=>{if(S.cmp.pins.length)cmpTray()});
-window.__atlas={trade:{TR,loaded:()=>!!CKP,data:()=>CKP,open:openGate,flow:tradeFlow,tipHTML:n=>TR.cTip(n),_setData:(a,t,l)=>trdSet(a,t,l)},res:{loaded:()=>!!RES,data:()=>RES,set:resSet,map:()=>Object.fromEntries(resMap().m),links:n=>{const L=resLinks(n);return L&&{kind:L.kind,m:[...L.m]}},arcs:resArcs,tip:resTip,open:openRes,_q:RESQ,_setData:d=>{resUse(JSON.parse(JSON.stringify(d)));resRefresh();resFull();resSetArcs()}},rel:{REL,set:relSet,pick:relPick,links:relPair,ready:relReady},S,FIND,ECAL,fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,setMode,cmp:CMP,sideOn,STK,openStory,openCountry,wp:{loaded:()=>!!(WP&&POL),row:wpRow,key:wpKey,years:wpYears,tipHTML:wpTipHTML,setView:wpSetView,_setData:d=>{WP=JSON.parse(JSON.stringify(d));wpRefresh()}},conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
+window.__atlas={sanc:{loaded:()=>!!SANC,state:sancState,targets:sancTargets,arcs:sancArcs,setYear:sancSetYear,open:openSender,_stats:SANC_STATS,_setData:d=>{SANC=JSON.parse(JSON.stringify(d));sancIndex();sancRefresh()}},trade:{TR,loaded:()=>!!CKP,data:()=>CKP,open:openGate,flow:tradeFlow,tipHTML:n=>TR.cTip(n),_setData:(a,t,l)=>trdSet(a,t,l)},res:{loaded:()=>!!RES,data:()=>RES,set:resSet,map:()=>Object.fromEntries(resMap().m),links:n=>{const L=resLinks(n);return L&&{kind:L.kind,m:[...L.m]}},arcs:resArcs,tip:resTip,open:openRes,_q:RESQ,_setData:d=>{resUse(JSON.parse(JSON.stringify(d)));resRefresh();resFull();resSetArcs()}},rel:{REL,set:relSet,pick:relPick,links:relPair,ready:relReady},S,FIND,ECAL,fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,setMode,cmp:CMP,sideOn,STK,openStory,openCountry,wp:{loaded:()=>!!(WP&&POL),row:wpRow,key:wpKey,years:wpYears,tipHTML:wpTipHTML,setView:wpSetView,_setData:d=>{WP=JSON.parse(JSON.stringify(d));wpRefresh()}},conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
 function stopEl(){if(!S.el)return;S.el=null;ARMS.suspend(false);hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;x.lineJoin='round';
@@ -2543,7 +2649,7 @@ addEventListener('pointerdown',e=>{if(CAL.on()&&!e.target.closest('#cal,#day'))C
  log('Loading cities');S.cities=await getJSON('data/cities.json','cities');prepCities();log('Cities',true);bar(.85);requestAnimationFrame(drawLabels);
  const u=new Date(S.news.updated);$('#upd').textContent=isNaN(u)?'—':u.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/Puerto_Rico'})+' AST';
  log('Rendering globe');bar(1);size();
- setTimeout(()=>{$('#boot').classList.add('gone');loadElIndex();S.booted=true;setDay(0);CMP.restore();try{const m=localStorage.getItem('atlas-mode');if(m==='econ'||m==='ally'||m==='conf'||m==='wp'||m==='trade'||m==='rel'||m==='res')setMode(m)}catch(e){}world.pointOfView({lat:24,lng:-30,altitude:2.4},0);world.pointOfView({lat:30,lng:20,altitude:2.2},2600)},500);
+ setTimeout(()=>{$('#boot').classList.add('gone');loadElIndex();S.booted=true;setDay(0);CMP.restore();try{const m=localStorage.getItem('atlas-mode');if(m==='econ'||m==='ally'||m==='sanc'||m==='conf'||m==='wp'||m==='trade'||m==='rel'||m==='res')setMode(m)}catch(e){}world.pointOfView({lat:24,lng:-30,altitude:2.4},0);world.pointOfView({lat:30,lng:20,altitude:2.2},2600)},500);
 }catch(err){log('Error: '+err.message)}})();
 function bbox(g){let a=[180,90,-180,-90];const walk=c=>{if(typeof c[0]==='number'){a[0]=Math.min(a[0],c[0]);a[1]=Math.min(a[1],c[1]);a[2]=Math.max(a[2],c[0]);a[3]=Math.max(a[3],c[1])}else c.forEach(walk)};walk(g.coordinates);return a}
 }

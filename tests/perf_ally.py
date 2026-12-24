@@ -1,7 +1,8 @@
 """Alliances mode frame timing: idle fps, then the 1946→2026 timeline play, at desktop and phone viewports.
-Needs the local server (python -m http.server 8765 --directory site). Usage: python tests/perf_ally.py [swiftshader|gpu]. SwiftShader numbers are far below a real GPU;
+GLOBE_GL=<globe.gl.min.js> serves a local globe.gl. Needs the local server (python -m http.server 8765 --directory site). Usage: python tests/perf_ally.py [swiftshader|gpu]. SwiftShader numbers are far below a real GPU;
 use them to compare versions, and the browser pane / a phone for absolute figures."""
 import json
+import os
 import sys
 from playwright.sync_api import sync_playwright
 
@@ -25,6 +26,8 @@ def one(b, label, vp):
     pg = ctx.new_page(); errs = []
     pg.on('pageerror', lambda e: errs.append(str(e)))
     pg.route('**/fonts.g*/**', lambda r: r.abort())
+    if os.environ.get('GLOBE_GL'):
+        pg.route('**/globe.gl.min.js', lambda r: r.fulfill(path=os.environ['GLOBE_GL'], content_type='application/javascript'))
     pg.goto(URL); pg.wait_for_function('()=>window.__atlas&&__atlas.S.mode==="ally"&&document.querySelector("#allyPlay")', timeout=60000)
     pg.wait_for_timeout(5000)
     print(label, json.dumps({'idleFps': pg.evaluate(IDLE), 'play': pg.evaluate(PLAY)}), errs[:3])

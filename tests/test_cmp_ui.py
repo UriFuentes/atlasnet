@@ -96,6 +96,7 @@ def test_desktop_panel_and_globe(desk):
     pg.click('#cmpks [data-cmpx="Brazil"]')
     assert layer(pg, 'Brazil')[3] == 0
     pg.keyboard.press('Escape')
+    pg.wait_for_function('()=>!__atlas.S.cmp.open')
     pg.wait_for_timeout(500)
     assert not pg.evaluate('()=>__atlas.S.cmp.open') and pg.is_visible('#brief') and pg.is_visible('#cmptray')
     assert layer(pg, 'Germany')[3] == 0

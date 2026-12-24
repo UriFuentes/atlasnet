@@ -1,0 +1,257 @@
+{
+ "sender": "un",
+ "asOf": "2026-12-24",
+ "purpose": "The Security Council sets sanctions under Article 41 of the UN Charter, and every UN member state must apply them.",
+ "purposeSrc": "https://www.un.org/about-us/un-charter/chapter-7",
+ "themes": [
+  {
+   "name": "ISIL (Da'esh) and Al-Qaida",
+   "from": "1999-10-15",
+   "note": "Began with the Taliban sanctions of 1999; a list of its own since 2011.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/5/"
+  }
+ ],
+ "gaps": "The UN's own sanctions pages could not be opened, so dates come from the resolutions, the UN library, UN press releases and the EU sanctions map. The two Lebanon entries have no expiry date.",
+ "regimes": [
+  {
+   "id": "un-afghanistan",
+   "n": "Afghanistan",
+   "title": "Sanctions on the Taliban",
+   "from": "1999-10-15",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Resolution 1267 (1999); a separate list since resolution 1988 (2011)",
+   "note": "Aimed at the Taliban and people linked to them.",
+   "src": "https://undocs.org/S/RES/1267(1999)",
+   "endSrc": null
+  },
+  {
+   "id": "un-iraq-2003",
+   "n": "Iraq",
+   "title": "Remaining measures: Iraq",
+   "from": "2003-05-22",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "trade"
+   ],
+   "legal": "Resolution 1483 (2003)",
+   "note": "What stayed after the 1990 trade embargo ended: arms limits, frozen assets of the former government and a ban on trade in looted cultural goods.",
+   "src": "https://digitallibrary.un.org/record/495555",
+   "endSrc": null
+  },
+  {
+   "id": "un-somalia",
+   "n": "Somalia",
+   "title": "Sanctions: Somalia and Al-Shabaab",
+   "from": "1992-01-23",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel",
+    "trade"
+   ],
+   "legal": "Resolution 733 (1992); since December 2023 resolutions 2713 and 2714",
+   "note": "The arms embargo on the government was lifted on 1 December 2023; the measures on Al-Shabaab remain.",
+   "src": "https://digitallibrary.un.org/record/135713",
+   "endSrc": null
+  },
+  {
+   "id": "un-dr-congo",
+   "n": "DR Congo",
+   "title": "Sanctions: DR Congo",
+   "from": "2003-07-28",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Resolution 1493 (2003); renewed by resolution 2825 (2026)",
+   "note": "Aimed at armed groups and listed people. Runs until 1 July 2027.",
+   "src": "https://undocs.org/S/RES/1493(2003)",
+   "endSrc": null
+  },
+  {
+   "id": "un-sudan",
+   "n": "Sudan",
+   "title": "Sanctions: Sudan (Darfur)",
+   "from": "2004-07-30",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Resolutions 1556 (2004) and 1591 (2005)",
+   "note": "The arms embargo covers Darfur. Renewed on 11 December 2026 until 12 February 2027.",
+   "src": "https://unscr.com/en/resolutions/doc/1556",
+   "endSrc": null
+  },
+  {
+   "id": "un-lebanon-1636",
+   "n": "Lebanon",
+   "title": "Measures over the 2005 Beirut bombing",
+   "from": "2005-10-31",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Resolution 1636 (2005)",
+   "note": "For suspects in the killing of former Prime Minister Rafiq Hariri.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/22/",
+   "endSrc": null
+  },
+  {
+   "id": "un-lebanon-1701",
+   "n": "Lebanon",
+   "title": "Arms embargo: non-government forces in Lebanon",
+   "from": "2006-08-11",
+   "to": null,
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 1701 (2006)",
+   "note": "Bars arms supplies that the Lebanese government or the UN force has not authorised.",
+   "src": "https://undocs.org/S/RES/1701(2006)",
+   "endSrc": null
+  },
+  {
+   "id": "un-north-korea",
+   "n": "North Korea",
+   "title": "Sanctions: North Korea",
+   "from": "2006-10-14",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel",
+    "trade",
+    "finance"
+   ],
+   "legal": "Resolution 1718 (2006), widened by later resolutions up to 2397 (2017)",
+   "note": "Adopted after the nuclear test of 9 October 2006.",
+   "src": "https://digitallibrary.un.org/record/584729",
+   "endSrc": null
+  },
+  {
+   "id": "un-libya-2011",
+   "n": "Libya",
+   "title": "Sanctions: Libya",
+   "from": "2011-02-26",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel",
+    "trade"
+   ],
+   "legal": "Resolution 1970 (2011); renewed by resolution 2819 (2026)",
+   "note": "The renewed measures run until August 2027.",
+   "src": "https://undocs.org/S/RES/1970(2011)",
+   "endSrc": null
+  },
+  {
+   "id": "un-guinea-bissau",
+   "n": "Guinea-Bissau",
+   "title": "Travel ban: Guinea-Bissau",
+   "from": "2012-05-18",
+   "to": null,
+   "measures": [
+    "travel"
+   ],
+   "legal": "Resolution 2048 (2012)",
+   "note": "Aimed at people linked to the coup of April 2012.",
+   "src": "https://undocs.org/S/RES/2048(2012)",
+   "endSrc": null
+  },
+  {
+   "id": "un-car",
+   "n": "Central African Republic",
+   "title": "Sanctions: Central African Republic",
+   "from": "2013-12-05",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Resolutions 2127 (2013) and 2134 (2014); renewed by resolution 2827 (2026)",
+   "note": "Since 2024 the arms embargo applies only to armed groups. Runs until 31 July 2027.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/9/",
+   "endSrc": null
+  },
+  {
+   "id": "un-yemen",
+   "n": "Yemen",
+   "title": "Sanctions: Yemen",
+   "from": "2014-02-26",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Resolutions 2140 (2014) and 2216 (2015); renewed by resolution 2837 (2026)",
+   "note": "The arms embargo applies to listed people and groups, including the Houthis. Runs until 14 November 2027.",
+   "src": "https://undocs.org/S/RES/2140(2014)",
+   "endSrc": null
+  },
+  {
+   "id": "un-south-sudan",
+   "n": "South Sudan",
+   "title": "Sanctions: South Sudan",
+   "from": "2015-03-03",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Resolution 2206 (2015); arms embargo by resolution 2428 (2018); renewed by resolution 2821 (2026)",
+   "note": "Runs until 31 May 2027.",
+   "src": "https://undocs.org/S/RES/2206(2015)",
+   "endSrc": null
+  },
+  {
+   "id": "un-haiti-2022",
+   "n": "Haiti",
+   "title": "Sanctions: Haiti (gangs)",
+   "from": "2022-10-21",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Resolution 2653 (2022); renewed by resolution 2831 (2026)",
+   "note": "Aimed at gangs and those who support them.",
+   "src": "https://unscr.com/en/resolutions/doc/2653",
+   "endSrc": null
+  },
+  {
+   "id": "un-iran-2025",
+   "n": "Iran",
+   "title": "Nuclear sanctions: Iran (reimposed)",
+   "from": "2025-09",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel",
+    "trade"
+   ],
+   "legal": "Earlier resolutions brought back through the \"snapback\" clause of resolution 2231 (2015)",
+   "note": "France, Germany and the UK set the return in motion; it took effect on 27-28 September 2025. Iran, Russia and China say it has no legal effect.",
+   "src": "https://www.thejakartapost.com/world/2025/09/28/united-nations-arms-embargo-other-sanctions-reimposed-on-iran.html",
+   "endSrc": null
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "sender": "un",
+ "asOf": "2026-12-24",
+ "purpose": "Under Article 41 of the UN Charter the Security Council may call on all UN Member States to apply measures not involving armed force; every member state must carry out the country regimes it sets.",
+ "purposeSrc": "https://www.un.org/about-us/un-charter/chapter-7",
+ "regimes": [
+  {
+   "id": "un-south-africa-arms-1977",
+   "n": "South Africa",
+   "title": "UN mandatory arms embargo (resolution 418)",
+   "from": "1977-11-04",
+   "to": "1994-05-25",
+   "measures": [
+    "arms"
+   ],
+   "legal": "UN Security Council resolution 418 (1977), terminated by resolution 919 (1994)",
+   "note": "Resolution 919 also ends the other measures against South Africa and dissolves the committee set up by resolution 421 (1977). Only the arms embargo is sourced here.",
+   "src": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_418",
+   "endSrc": "https://www.sipri.org/sites/default/files/2016-03/919.pdf"
+  }
+ ],
+ "themes": [],
+ "gaps": "UN official pages (main.un.org, www.un.org sanctions pages) did not resolve from this session, so no programme was checked against the Security Council sanctions committee lists. Only South Africa (resolutions 418 and 919) is sourced, and its 418 source is Wikipedia because no official page was reachable. Libya (resolution 748 of 1992: arms embargo, selective travel ban, air embargo; resolution 1970 of 2011 not found) was searched but its start and end dates could not be fully confirmed, so it has no row. Not searched or not confirmed: Somalia (incl. the 2023 Al-Shabaab regime, resolution 2713 found in search but not placed as a country row), Liberia, Angola (UNITA), Rwanda, Sierra Leone, Ethiopia and Eritrea (2000-2001), Eritrea (2009-2018), DR Congo, Cote d'Ivoire, Sudan, Guinea-Bissau, Central African Republic, South Sudan, Mali. No programmes were added to themes."
+}
