@@ -14,7 +14,7 @@ source goes in `gaps`, not in a row. Do not create reminders or scheduled tasks.
 - US: programmes OFAC administers or administered. Not export controls (Commerce), visa bans (State), tariffs, or aid cuts.
 - EU: autonomous EU regimes and those that implement UN ones. If the EU only carries out the UN measures, say so in `note`.
 - A programme about one country that lists people from others stays on the country it is about. Measures over occupied or breakaway
-  areas of Ukraine go on Russia (the state they answer), with a `note`; Ukraine is not a target.
+  areas of Ukraine go on Russia (the state they answer), with a `note`. The EU regime on misused Ukrainian state funds is about Ukraine and stays there.
 
 ## Output: helper_out/<sender>-<part>.json (path in your job file)
 
