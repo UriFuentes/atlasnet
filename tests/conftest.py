@@ -1,20 +1,18 @@
-"""Shared test setup. GLOBE_GL=<globe.gl.min.js> serves globe.gl from a local file to every page, for machines where jsDelivr
-is blocked (npm pack globe.gl@2.46.2, then package/dist/globe.gl.min.js)."""
-import os, pathlib, sys
+"""Puts the repo root on sys.path. GLOBE_GL=<globe.gl.min.js> serves globe.gl from a local file in every browser suite (for places
+where jsDelivr is blocked)."""
+import os
+import pathlib
+import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 
 if os.environ.get('GLOBE_GL'):
-    try:
-        from playwright.sync_api import BrowserContext
-    except ImportError:
-        pass
-    else:
-        _new_page = BrowserContext.new_page
+    from playwright.sync_api import Browser
+    _new = Browser.new_context
 
-        def new_page(self):
-            pg = _new_page(self)
-            pg.route('**/globe.gl.min.js', lambda r: r.fulfill(path=os.environ['GLOBE_GL'], content_type='application/javascript'))
-            pg.route('**/fonts.g*/**', lambda r: r.abort())
-            return pg
+    def new_context(self, **kw):
+        c = _new(self, **kw)
+        c.route('**/globe.gl.min.js', lambda r: r.fulfill(path=os.environ['GLOBE_GL'], content_type='application/javascript'))
+        return c
 
-        BrowserContext.new_page = new_page
+    Browser.new_context = new_context

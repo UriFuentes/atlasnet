@@ -12,6 +12,7 @@ site/                 The published page (served as-is)
   data/news.json      Last 7 days of stories (≈20/day), refreshed nightly
   data/politics.json  Leaders, chambers, seats, government/opposition sides, cabinet, elections
   data/economy.json   IMF/World Bank series, trade partners, FX, policy rates, ratings, wages
+  data/trade*.json    24 maritime chokepoints: dependence by country, ship traffic, sea lanes
   data/countries.json Country/territory shapes (simplified GeoJSON)
   data/cities.json    City labels shown on zoom
   img/earth-gray.jpg  Grayscale relief texture
@@ -44,4 +45,4 @@ Politics changes to seats are applied only once election results are certified. 
 
 ## Sources
 
-AP, Reuters, AFP, BBC, Al Jazeera, DW, NPR, The Guardian (news) · Wikipedia, IPU Parline, official election bodies (politics) · IMF World Economic Outlook, World Bank WDI, ILOSTAT, UN Comtrade, BIS, central banks, S&P/Fitch/Moody's via Wikipedia, ExchangeRate-API (economy) · Natural Earth (map).
+AP, Reuters, AFP, BBC, Al Jazeera, DW, NPR, The Guardian (news) · Wikipedia, IPU Parline, official election bodies (politics) · IMF World Economic Outlook, World Bank WDI, ILOSTAT, UN Comtrade, BIS, central banks, S&P/Fitch/Moody's via Wikipedia, ExchangeRate-API (economy) · IMF PortWatch, US EIA, Verschuur et al. 2025, Eurostat searoute (trade routes) · Natural Earth (map).

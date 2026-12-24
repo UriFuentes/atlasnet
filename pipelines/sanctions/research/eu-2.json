@@ -1,0 +1,265 @@
+{
+ "sender": "eu",
+ "asOf": "2026-12-24",
+ "purpose": "",
+ "purposeSrc": null,
+ "regimes": [
+  {
+   "id": "eu-libya",
+   "n": "Libya",
+   "title": "Restrictive measures in view of the situation in Libya",
+   "from": "2011-02-28",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Council Decision 2011/137/CFSP, consolidated by Decision (CFSP) 2015/1333",
+   "note": "Follows UNSCR 1970 (2011); the 2011 decision was repealed by 2015/1333, which carries the measures on.",
+   "src": "https://eur-lex.europa.eu/EN/legal-content/summary/restrictive-measures-in-view-of-the-situation-in-libya.html",
+   "endSrc": null
+  },
+  {
+   "id": "eu-sudan",
+   "n": "Sudan",
+   "title": "Restrictive measures in view of the situation in Sudan (UN-based arms embargo)",
+   "from": "2005",
+   "to": null,
+   "measures": [
+    "arms"
+   ],
+   "legal": "Council Decision 2014/450/CFSP (repealing 2011/423/CFSP); earlier Common Position 2005/411/CFSP",
+   "note": "Lists follow UNSC Resolution 1591 (2005). Start date is the 2005 act; the earlier 2004 measures were not confirmed.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2014/450/oj",
+   "endSrc": null
+  },
+  {
+   "id": "eu-sudan-autonomous",
+   "n": "Sudan",
+   "title": "Restrictive measures against activities undermining Sudan's stability and political transition",
+   "from": "2023-10-09",
+   "to": null,
+   "measures": [],
+   "legal": "Council Decision (CFSP) 2023/2135; Council Regulation (EU) 2023/2147",
+   "note": "Autonomous EU regime. Extension to 10 October 2027 reported in a 2026 amendment, not opened.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2023/2135/2026-07-15",
+   "endSrc": null
+  },
+  {
+   "id": "eu-burundi",
+   "n": "Burundi",
+   "title": "Restrictive measures in view of the situation in Burundi",
+   "from": "2015-10-01",
+   "to": null,
+   "measures": [
+    "travel",
+    "assets"
+   ],
+   "legal": "Council Decision (CFSP) 2015/1763",
+   "note": "Travel restrictions and asset freeze on persons undermining democracy. Renewal to 31 October 2027 appears only as a Council draft (ST-12528-2026), not confirmed adopted.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2015/1763/oj/eng",
+   "endSrc": null
+  },
+  {
+   "id": "eu-zimbabwe",
+   "n": "Zimbabwe",
+   "title": "Restrictive measures on Zimbabwe",
+   "from": "2002-02-18",
+   "to": null,
+   "measures": [
+    "arms",
+    "travel",
+    "assets"
+   ],
+   "legal": "Common Position 2002/145/CFSP; framework now Decision 2011/101/CFSP",
+   "note": "Measures renewed to Feb 2026 by Decision 2025/335, which deleted the last listed entity. Whether the arms embargo remained after that is not confirmed.",
+   "src": "https://www.sipri.org/sites/default/files/2016-03/council_common_position_145_180202.pdf",
+   "endSrc": null
+  },
+  {
+   "id": "eu-mali",
+   "n": "Mali",
+   "title": "Restrictive measures in view of the situation in Mali",
+   "from": "2017-09-28",
+   "to": null,
+   "measures": [],
+   "legal": "Council Decision (CFSP) 2017/1775; Council Regulation (EU) 2021/2201",
+   "note": "Autonomous listing criteria added by Decision (CFSP) 2021/2208 of 13 December 2021 after the 2021 coup. Measures not sourced.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2017/1775/2024-12-14",
+   "endSrc": null
+  },
+  {
+   "id": "eu-niger",
+   "n": "Niger",
+   "title": "Restrictive measures in view of the situation in Niger",
+   "from": "2023-10-23",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Council Decision (CFSP) 2023/2287; Council Regulation (EU) 2023/2406",
+   "note": "Adopted after the July 2023 coup. Extension to 24 October 2027 by Decision 2026/2277 reported in search, not opened.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2023/2287/oj/eng",
+   "endSrc": null
+  },
+  {
+   "id": "eu-tunisia",
+   "n": "Tunisia",
+   "title": "Restrictive measures against persons responsible for misappropriation of Tunisian state funds",
+   "from": "2011-01-31",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Council Decision 2011/72/CFSP",
+   "note": "Amended many times; expiry extended to 31 January 2026. A proposal to extend to 31 January 2027 was not confirmed adopted.",
+   "src": "https://www.legislation.gov.uk/eudn/2011/72/data.html",
+   "endSrc": null
+  },
+  {
+   "id": "eu-south-sudan",
+   "n": "South Sudan",
+   "title": "Restrictive measures in view of the situation in South Sudan",
+   "from": "2015-05-07",
+   "to": null,
+   "measures": [
+    "arms"
+   ],
+   "legal": "Council Decision (CFSP) 2015/740; Council Regulation (EU) 2015/735",
+   "note": "Implements UNSCR 2206 (2015). Arms embargo covers all arms and related materiel.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2015/740/oj",
+   "endSrc": null
+  },
+  {
+   "id": "eu-somalia",
+   "n": "Somalia",
+   "title": "Restrictive measures in view of the situation in Somalia",
+   "from": "2009",
+   "to": null,
+   "measures": [],
+   "legal": "Council Decision 2010/231/CFSP; Council Regulation (EU) No 356/2010; earlier Common Position 2009/138/CFSP",
+   "note": "Start year from the earlier Common Position; its exact date was not opened. Measures not sourced.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2010/231/oj",
+   "endSrc": null
+  },
+  {
+   "id": "eu-central-african-republic",
+   "n": "Central African Republic",
+   "title": "Restrictive measures in view of the situation in the Central African Republic",
+   "from": "2013-12-23",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets"
+   ],
+   "legal": "Council Decision 2013/798/CFSP; Council Regulation (EU) No 224/2014",
+   "note": "Follows UNSCR 2127 (2013).",
+   "src": "https://www.legislation.gov.uk/eudn/2013/798/data.html",
+   "endSrc": null
+  },
+  {
+   "id": "eu-eritrea",
+   "n": "Eritrea",
+   "title": "Restrictive measures in view of the situation in Eritrea",
+   "from": "2010",
+   "to": "2018-12-10",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Council Decision 2010/127/CFSP; repealed by Council Decision (CFSP) 2018/1944",
+   "note": "Repealed after UNSCR 2444 (2018) ended the UN measures. Start year from the consolidated text dated 1 March 2010; the adoption day was not opened.",
+   "src": "https://inenuitvoer.sdu.nl/content/CELEX-32010D0127-20100301-ENG",
+   "endSrc": "https://eur-lex.europa.eu/eli/dec/2018/1944/oj/deu"
+  },
+  {
+   "id": "eu-venezuela",
+   "n": "Venezuela",
+   "title": "Restrictive measures in view of the situation in Venezuela",
+   "from": "2017-11-13",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets"
+   ],
+   "legal": "Council Decision (CFSP) 2017/2074; Council Regulation (EU) 2017/2063",
+   "note": "Export ban on arms and equipment used for internal repression, plus asset freezes on listed persons. Travel measures not sourced.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2017/2074/oj/eng",
+   "endSrc": null
+  },
+  {
+   "id": "eu-nicaragua",
+   "n": "Nicaragua",
+   "title": "Restrictive measures in view of the situation in Nicaragua",
+   "from": "2019-10-14",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Council Decision (CFSP) 2019/1720",
+   "note": "Targets persons responsible for human rights violations or repression of civil society and the democratic opposition. Extension to 15 October 2027 reported, not confirmed.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2019/1720/oj/eng",
+   "endSrc": null
+  },
+  {
+   "id": "eu-haiti",
+   "n": "Haiti",
+   "title": "Restrictive measures in view of the situation in Haiti",
+   "from": "2022-11-25",
+   "to": null,
+   "measures": [
+    "arms",
+    "travel",
+    "assets"
+   ],
+   "legal": "Council Decision (CFSP) 2022/2319; Council Regulation (EU) 2022/2309",
+   "note": "Implements UNSCR 2653 (2022). Decision 2023/1574 set a new framework of additional measures (per search, not opened). Renewal to 29 July 2027 was a draft, not confirmed.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2022/2319/oj",
+   "endSrc": null
+  },
+  {
+   "id": "eu-guatemala",
+   "n": "Guatemala",
+   "title": "Restrictive measures in support of democracy and a peaceful transfer of power in Guatemala",
+   "from": "2024-01-12",
+   "to": null,
+   "measures": [
+    "travel",
+    "assets"
+   ],
+   "legal": "Council Decision (CFSP) 2024/254; Council Regulation (EU) 2024/287",
+   "note": "Adopted after the 2023 elections. Amended by Decision 2026/88; extension to 13 January 2027 reported.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2024/254",
+   "endSrc": null
+  }
+ ],
+ "themes": [
+  {
+   "name": "Terrorism",
+   "from": "2001",
+   "note": "Common Position 2001/931/CFSP implementing UNSCR 1373; amended 2026 by Decision 2026/455.",
+   "src": "https://www.consilium.europa.eu/en/policies/sanctions-against-terrorism"
+  },
+  {
+   "name": "ISIL (Da'esh) and Al-Qaeda",
+   "from": "2002",
+   "note": "Regulation 881/2002 (UN listings); EU autonomous measures under Decision (CFSP) 2016/1693 replacing Common Position 2002/402/CFSP.",
+   "src": "https://eur-lex.europa.eu/EN/legal-content/summary/restrictive-measures-against-isil-da-esh-and-al-qaeda.html"
+  },
+  {
+   "name": "Cyber-attacks",
+   "from": "2019",
+   "note": "Decision (CFSP) 2019/797 and Regulation (EU) 2019/796.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2019/797/oj/eng"
+  },
+  {
+   "name": "Chemical weapons",
+   "from": "2018",
+   "note": "Decision (CFSP) 2018/1544 and Regulation (EU) 2018/1542.",
+   "src": "https://eur-lex.europa.eu/EN/legal-content/summary/eu-restrictive-measures-against-the-proliferation-and-use-of-chemical-weapons.html"
+  }
+ ],
+ "gaps": "Not sourced in this run (no row written): Guinea, Guinea-Bissau, Côte d'Ivoire (original regime start; the 2014 and 2016 lifting steps were seen but not dated precisely), Liberia, Sierra Leone, DR Congo (search returned nothing for 2010/788/CFSP), Egypt (2011/172/CFSP not found; ending in 2021 unconfirmed), Ethiopia, Nigeria, Angola, Rwanda, Comoros, South Africa, Cuba. Themes not sourced: human rights / Magnitsky-type regime, election interference, ICC, narcotics, hostage-taking. Dates for Sudan (2005 start, earlier 2004 measures), Somalia (2009) and Zimbabwe (2002 Common Position) rest on the act that carried the regime, not the first step. Several 2026-2027 extension dates were seen only in search results or Council drafts, not opened; they are in notes, not in to/from. Eritrea source is an SDU mirror of CELEX 32010D0127, not EUR-Lex. Tunisia and Zimbabwe measures lists rest on search excerpts."
+}

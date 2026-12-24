@@ -359,7 +359,7 @@ def tab(pg, name, year=2026):
 def test_tab_present_all_modes(browser):
     pg = boot(browser)
     pg.evaluate('()=>openCountry("Turkey",false)')
-    assert pg.eval_on_selector_all('#card [data-tab]', 'e=>e.map(x=>x.dataset.tab)') == ['news', 'economy', 'politics', 'alliances', 'sanctions', 'conflict']
+    assert pg.eval_on_selector_all('#card [data-tab]', 'e=>e.map(x=>x.dataset.tab)') == ['news', 'economy', 'politics', 'alliances', 'sanctions', 'conflict', 'trade']
     pg.click('#card [data-tab="alliances"]')
     pg.wait_for_function('()=>document.querySelectorAll("#card .amem").length>0', timeout=20000)
     assert pg.errors == []
