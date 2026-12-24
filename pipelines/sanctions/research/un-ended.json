@@ -1,0 +1,459 @@
+{
+  "sender": "un",
+  "asOf": "2026-12-24",
+  "purpose": "Mandatory measures under Chapter VII of the UN Charter, binding on all UN member states, each set by a Security Council resolution naming the country or situation.",
+  "purposeSrc": "https://digitallibrary.un.org/record/94221",
+  "regimes": [
+    {
+      "id": "un-south-africa-arms-418",
+      "n": "South Africa",
+      "title": "UN arms embargo: South Africa",
+      "from": "1977-11-04",
+      "to": "1994-05-25",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 418 (4 Nov 1977). End: SC res. 919 (25 May 1994).",
+      "note": "Res. 919 also ended the other measures tied to the embargo and dissolved its committee.",
+      "src": "https://digitallibrary.un.org/record/66633",
+      "endSrc": "https://digitallibrary.un.org/record/187503"
+    },
+    {
+      "id": "un-iraq-embargo-661",
+      "n": "Iraq",
+      "title": "UN broad embargo: Iraq (res. 661)",
+      "from": "1990-08-06",
+      "to": "2003-05-22",
+      "measures": [
+        "embargo",
+        "finance"
+      ],
+      "legal": "Start: SC res. 661 (6 Aug 1990). End: SC res. 1483 (22 May 2003), which lifted trade and financial sanctions except arms.",
+      "note": "The arms embargo and asset freeze that remain under res. 661 are a separate row, written by someone else.",
+      "src": "https://digitallibrary.un.org/record/94221",
+      "endSrc": "https://digitallibrary.un.org/record/495555"
+    },
+    {
+      "id": "un-serbia-arms-713",
+      "n": "Serbia",
+      "title": "UN arms embargo: former Yugoslavia (res. 713)",
+      "from": "1991-09-25",
+      "to": "1996-06-18",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 713 (25 Sep 1991). Phased lifting under res. 1021 (22 Nov 1995): most provisions ended 13 Mar 1996; all provisions declared terminated 18 Jun 1996.",
+      "note": "Former Yugoslavia: one row per present-day country. Serbia is the successor state of the FRY.",
+      "src": "https://digitallibrary.un.org/record/126827",
+      "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+    },
+    {
+      "id": "un-montenegro-arms-713",
+      "n": "Montenegro",
+      "title": "UN arms embargo: former Yugoslavia (res. 713)",
+      "from": "1991-09-25",
+      "to": "1996-06-18",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 713 (25 Sep 1991). Phased lifting under res. 1021 (22 Nov 1995): most provisions ended 13 Mar 1996; all provisions declared terminated 18 Jun 1996.",
+      "note": "Former Yugoslavia: one row per present-day country.",
+      "src": "https://digitallibrary.un.org/record/126827",
+      "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+    },
+    {
+      "id": "un-kosovo-arms-713",
+      "n": "Kosovo",
+      "title": "UN arms embargo: former Yugoslavia (res. 713)",
+      "from": "1991-09-25",
+      "to": "1996-06-18",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 713 (25 Sep 1991). Phased lifting under res. 1021 (22 Nov 1995): most provisions ended 13 Mar 1996; all provisions declared terminated 18 Jun 1996.",
+      "note": "Former Yugoslavia: one row per present-day country. Kosovo was then part of the Yugoslav territory covered by the embargo; the 1996 statement names no territory.",
+      "src": "https://digitallibrary.un.org/record/126827",
+      "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+    },
+    {
+      "id": "un-croatia-arms-713",
+      "n": "Croatia",
+      "title": "UN arms embargo: former Yugoslavia (res. 713)",
+      "from": "1991-09-25",
+      "to": "1996-06-18",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 713 (25 Sep 1991). Phased lifting under res. 1021 (22 Nov 1995): most provisions ended 13 Mar 1996; all provisions declared terminated 18 Jun 1996.",
+      "note": "Former Yugoslavia: one row per present-day country.",
+      "src": "https://digitallibrary.un.org/record/126827",
+      "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+    },
+    {
+      "id": "un-slovenia-arms-713",
+      "n": "Slovenia",
+      "title": "UN arms embargo: former Yugoslavia (res. 713)",
+      "from": "1991-09-25",
+      "to": "1996-06-18",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 713 (25 Sep 1991). Phased lifting under res. 1021 (22 Nov 1995): most provisions ended 13 Mar 1996; all provisions declared terminated 18 Jun 1996.",
+      "note": "Former Yugoslavia: one row per present-day country. The 13 Mar 1996 statement lists Slovenia among the states concerned.",
+      "src": "https://digitallibrary.un.org/record/126827",
+      "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+    },
+    {
+      "id": "un-bosnia-arms-713",
+      "n": "Bosnia and Herzegovina",
+      "title": "UN arms embargo: former Yugoslavia (res. 713)",
+      "from": "1991-09-25",
+      "to": "1996-06-18",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 713 (25 Sep 1991). Phased lifting under res. 1021 (22 Nov 1995): most provisions ended 13 Mar 1996; all provisions declared terminated 18 Jun 1996.",
+      "note": "Former Yugoslavia: one row per present-day country. Bosnia and Herzegovina contested that res. 713 applied to it.",
+      "src": "https://digitallibrary.un.org/record/126827",
+      "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+    },
+    {
+      "id": "un-north-macedonia-arms-713",
+      "n": "North Macedonia",
+      "title": "UN arms embargo: former Yugoslavia (res. 713)",
+      "from": "1991-09-25",
+      "to": "1996-06-18",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 713 (25 Sep 1991). Phased lifting under res. 1021 (22 Nov 1995): most provisions ended 13 Mar 1996; all provisions declared terminated 18 Jun 1996.",
+      "note": "Former Yugoslavia: one row per present-day country. The 13 Mar 1996 statement lists the former Yugoslav Republic of Macedonia among the states concerned.",
+      "src": "https://digitallibrary.un.org/record/126827",
+      "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+    },
+    {
+      "id": "un-serbia-trade-757",
+      "n": "Serbia",
+      "title": "UN trade embargo: Federal Republic of Yugoslavia (res. 757)",
+      "from": "1992-05-30",
+      "to": "1996-10-01",
+      "measures": [
+        "embargo",
+        "finance"
+      ],
+      "legal": "Start: SC res. 757 (30 May 1992). Suspended by res. 1022 (22 Nov 1995), which is not an end. End: res. 1074 (1 Oct 1996).",
+      "note": "Suspended from 22 Nov 1995 with conditions; the row runs to the termination.",
+      "src": "https://digitallibrary.un.org/record/142881",
+      "endSrc": "https://press.un.org/en/1996/19961001.sc6274.html"
+    },
+    {
+      "id": "un-montenegro-trade-757",
+      "n": "Montenegro",
+      "title": "UN trade embargo: Federal Republic of Yugoslavia (res. 757)",
+      "from": "1992-05-30",
+      "to": "1996-10-01",
+      "measures": [
+        "embargo",
+        "finance"
+      ],
+      "legal": "Start: SC res. 757 (30 May 1992). Suspended by res. 1022 (22 Nov 1995), which is not an end. End: res. 1074 (1 Oct 1996).",
+      "note": "Suspended from 22 Nov 1995 with conditions; the row runs to the termination.",
+      "src": "https://digitallibrary.un.org/record/142881",
+      "endSrc": "https://press.un.org/en/1996/19961001.sc6274.html"
+    },
+    {
+      "id": "un-kosovo-trade-757",
+      "n": "Kosovo",
+      "title": "UN trade embargo: Federal Republic of Yugoslavia (res. 757)",
+      "from": "1992-05-30",
+      "to": "1996-10-01",
+      "measures": [
+        "embargo",
+        "finance"
+      ],
+      "legal": "Start: SC res. 757 (30 May 1992). Suspended by res. 1022 (22 Nov 1995), which is not an end. End: res. 1074 (1 Oct 1996).",
+      "note": "Suspended from 22 Nov 1995 with conditions. Kosovo was part of the Federal Republic of Yugoslavia at the time.",
+      "src": "https://digitallibrary.un.org/record/142881",
+      "endSrc": "https://press.un.org/en/1996/19961001.sc6274.html"
+    },
+    {
+      "id": "un-serbia-arms-1160",
+      "n": "Serbia",
+      "title": "UN arms embargo: Federal Republic of Yugoslavia incl. Kosovo (res. 1160)",
+      "from": "1998-03-31",
+      "to": "2001-09-10",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 1160 (31 Mar 1998). End: SC res. 1367 (10 Sep 2001), which terminated the arms prohibitions of res. 1160 para. 8.",
+      "note": "Res. 1160 applied to the FRY including Kosovo.",
+      "src": "https://digitallibrary.un.org/record/252117",
+      "endSrc": "https://digitallibrary.un.org/record/448059"
+    },
+    {
+      "id": "un-montenegro-arms-1160",
+      "n": "Montenegro",
+      "title": "UN arms embargo: Federal Republic of Yugoslavia incl. Kosovo (res. 1160)",
+      "from": "1998-03-31",
+      "to": "2001-09-10",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 1160 (31 Mar 1998). End: SC res. 1367 (10 Sep 2001).",
+      "note": "Res. 1160 applied to the FRY including Kosovo.",
+      "src": "https://digitallibrary.un.org/record/252117",
+      "endSrc": "https://digitallibrary.un.org/record/448059"
+    },
+    {
+      "id": "un-kosovo-arms-1160",
+      "n": "Kosovo",
+      "title": "UN arms embargo: Federal Republic of Yugoslavia incl. Kosovo (res. 1160)",
+      "from": "1998-03-31",
+      "to": "2001-09-10",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 1160 (31 Mar 1998). End: SC res. 1367 (10 Sep 2001).",
+      "note": "Res. 1160 named Kosovo explicitly.",
+      "src": "https://digitallibrary.un.org/record/252117",
+      "endSrc": "https://digitallibrary.un.org/record/448059"
+    },
+    {
+      "id": "un-libya-748",
+      "n": "Libya",
+      "title": "UN sanctions: Libya (Lockerbie and UTA 772 bombings, res. 748)",
+      "from": "1992-03-31",
+      "to": "2003-09-12",
+      "measures": [
+        "trade",
+        "arms",
+        "travel"
+      ],
+      "legal": "Start: SC res. 748 (31 Mar 1992), aviation and arms embargoes; applied from 15 Apr 1992. Suspended (not ended) in April 1999 under res. 1192 conditions. End: SC res. 1506 (12 Sep 2003).",
+      "note": "Res. 883 (1993) added measures. The April 1999 suspension is not an end, so the row runs to res. 1506.",
+      "src": "https://digitallibrary.un.org/record/196976",
+      "endSrc": "https://digitallibrary.un.org/record/501847"
+    },
+    {
+      "id": "un-liberia-788",
+      "n": "Liberia",
+      "title": "UN arms and other sanctions: Liberia (res. 788)",
+      "from": "1992-11-19",
+      "to": "2016-05-25",
+      "measures": [
+        "arms",
+        "travel",
+        "assets",
+        "trade"
+      ],
+      "legal": "Chain, each act replacing the last: res. 788 (19 Nov 1992, arms embargo); res. 1343 (2001); res. 1521 (22 Dec 2003); res. 2288 (25 May 2016), which ended the sanctions regime.",
+      "note": "One continuous row because each act replaced the last. Res. 1903 (Dec 2009) lifted the arms embargo on the government for a year; the embargo on non-state actors stayed until 2016.",
+      "src": "https://digitallibrary.un.org/record/153983",
+      "endSrc": "https://digitallibrary.un.org/record/830453"
+    },
+    {
+      "id": "un-haiti-841",
+      "n": "Haiti",
+      "title": "UN sanctions: Haiti (res. 841)",
+      "from": "1993-06-16",
+      "to": "1994-10",
+      "measures": [
+        "arms",
+        "trade",
+        "assets"
+      ],
+      "legal": "Start: SC res. 841 (16 Jun 1993). Suspended by res. 861 (27 Aug 1993), re-imposed by res. 873 (18 Oct 1993), widened by res. 917 (May 1994). End: res. 944 (29 Sep 1994): measures to end the day after President Aristide returned to Haiti (October 1994).",
+      "note": "Exact end day not confirmed from a source read here (BIMCO gives 16 Oct 1994). Res. 944 also dissolved the 841 committee.",
+      "src": "https://digitallibrary.un.org/record/168120",
+      "endSrc": "https://digitallibrary.un.org/record/161992"
+    },
+    {
+      "id": "un-angola-unita-864",
+      "n": "Angola",
+      "title": "UN sanctions: UNITA (res. 864)",
+      "from": "1993-09-15",
+      "to": "2002-12-09",
+      "measures": [
+        "arms",
+        "trade",
+        "travel",
+        "assets"
+      ],
+      "legal": "Start: SC res. 864 (15 Sep 1993), arms and petroleum embargoes against UNITA. End: SC res. 1448 (9 Dec 2002), which lifted the remaining UNITA measures (also from res. 1127 and 1173).",
+      "note": "Applied to UNITA, not the Angolan government.",
+      "src": "https://digitallibrary.un.org/record/197326",
+      "endSrc": "https://digitallibrary.un.org/record/480833"
+    },
+    {
+      "id": "un-rwanda-918",
+      "n": "Rwanda",
+      "title": "UN arms embargo: Rwanda (res. 918)",
+      "from": "1994-05-17",
+      "to": "2008-07-10",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 918 (17 May 1994). Government part lifted by res. 1011 (1995). End: SC res. 1823 (10 Jul 2008), which terminated paras 9 and 10 of res. 1011 and dissolved the committee.",
+      "note": "The 2008 act is the end of the embargo on non-state actors; res. 1011 had already lifted it for the government in 1995.",
+      "src": "https://digitallibrary.un.org/record/197563",
+      "endSrc": "https://digitallibrary.un.org/record/631358"
+    },
+    {
+      "id": "un-sierra-leone-1132",
+      "n": "Sierra Leone",
+      "title": "UN sanctions: Sierra Leone junta and RUF (res. 1132)",
+      "from": "1997-10-08",
+      "to": "2010-09-29",
+      "measures": [
+        "arms",
+        "trade",
+        "travel"
+      ],
+      "legal": "Start: SC res. 1132 (8 Oct 1997): oil and arms embargo, travel restrictions on the junta. Res. 1156 (1998) lifted the petroleum restrictions; res. 1171 (1998) lifted the sanctions on the government. End: SC res. 1940 (29 Sep 2010), which terminated the measures of res. 1171 and dissolved the 1132 committee.",
+      "note": "Res. 1940 did not repeal res. 1132 as a whole; secondary sources describe it more loosely as lifting all remaining sanctions.",
+      "src": "https://digitallibrary.un.org/record/244598",
+      "endSrc": "https://digitallibrary.un.org/record/690844"
+    },
+    {
+      "id": "un-ethiopia-arms-1298",
+      "n": "Ethiopia",
+      "title": "UN arms embargo: Ethiopia and Eritrea (res. 1298)",
+      "from": "2000-05-17",
+      "to": "2001-05-16",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 1298 (17 May 2000), one-year arms embargo. Expired under its para. 16 on 16 May 2001; not renewed.",
+      "note": "SIPRI gives 15 May 2001. The EU embargo (Common Position 99/206/CFSP) ran to 31 May 2001, per a UK Parliament written answer of 28 Jun 2001.",
+      "src": "https://digitallibrary.un.org/record/414450",
+      "endSrc": "https://digitallibrary.un.org/record/414450"
+    },
+    {
+      "id": "un-eritrea-arms-1298",
+      "n": "Eritrea",
+      "title": "UN arms embargo: Ethiopia and Eritrea (res. 1298)",
+      "from": "2000-05-17",
+      "to": "2001-05-16",
+      "measures": [
+        "arms"
+      ],
+      "legal": "Start: SC res. 1298 (17 May 2000), one-year arms embargo. Expired under its para. 16 on 16 May 2001; not renewed.",
+      "note": "SIPRI gives 15 May 2001. The EU embargo ran to 31 May 2001, per a UK Parliament written answer of 28 Jun 2001.",
+      "src": "https://digitallibrary.un.org/record/414450",
+      "endSrc": "https://digitallibrary.un.org/record/414450"
+    },
+    {
+      "id": "un-eritrea-1907",
+      "n": "Eritrea",
+      "title": "UN sanctions: Eritrea (res. 1907)",
+      "from": "2009-12-23",
+      "to": "2018-11-14",
+      "measures": [
+        "arms",
+        "travel",
+        "assets"
+      ],
+      "legal": "Start: SC res. 1907 (23 Dec 2009). End: SC res. 2444 (14 Nov 2018), which terminated the measures of res. 1907, 2023, 2060 and 2111.",
+      "note": "Res. 1907 adopted 13 for, 1 against (Libya), 1 abstention (China).",
+      "src": "https://digitallibrary.un.org/record/673859",
+      "endSrc": "https://digitallibrary.un.org/record/1652454"
+    },
+    {
+      "id": "un-cote-divoire-1572",
+      "n": "Côte d'Ivoire",
+      "title": "UN sanctions: Côte d'Ivoire (res. 1572)",
+      "from": "2004-11-15",
+      "to": "2016-04-28",
+      "measures": [
+        "arms",
+        "travel",
+        "assets"
+      ],
+      "legal": "Start: SC res. 1572 (15 Nov 2004), arms embargo, travel ban and asset freeze. End: SC res. 2283 (28 Apr 2016), which ended the arms, travel and financial sanctions.",
+      "note": "Res. 2283 also dissolved the 1572 committee.",
+      "src": "https://digitallibrary.un.org/record/534935",
+      "endSrc": "https://digitallibrary.un.org/record/827768"
+    },
+    {
+      "id": "un-iran-1737",
+      "n": "Iran",
+      "title": "UN sanctions: Iran, first period (res. 1737)",
+      "from": "2006-12-23",
+      "to": "2016-01-16",
+      "measures": [
+        "trade",
+        "assets",
+        "travel"
+      ],
+      "legal": "Start: SC res. 1737 (23 Dec 2006). End: SC res. 2231 (20 Jul 2015), para. 7, which terminated res. 1696, 1737 and 1747 on Implementation Day, 16 Jan 2016.",
+      "note": "Under res. 2231 Annex B, the arms transfer restrictions and travel ban on named individuals ended on 18 Oct 2020, and the ballistic missile restrictions on 18 Oct 2023 (Transition Day). The 16 Jan 2016 date rests on secondary sources; see gaps.",
+      "src": "https://digitallibrary.un.org/record/589783",
+      "endSrc": "https://digitallibrary.un.org/record/797839"
+    },
+    {
+      "id": "un-iran-snapback-2025",
+      "n": "Iran",
+      "title": "UN sanctions: Iran, reimposed by snapback (res. 2231 clause)",
+      "from": "2025-09-27",
+      "to": null,
+      "measures": [
+        "arms",
+        "trade",
+        "assets",
+        "travel"
+      ],
+      "legal": "Snapback under res. 2231, triggered by France, Germany and the United Kingdom in August 2025. Reinstated the earlier UN resolutions, including res. 1737 (UK statement: six Chapter VII resolutions).",
+      "note": "Reimposed on 27 Sep 2025 in most reports; some give 28 Sep (UTC), and the UK said the process concluded on 28 Sep. Russia and China dispute it: they say the snapback was not legally activated and that res. 2231 expired on 18 Oct 2025. The United States says the 1737 Committee still exists.",
+      "src": "https://www.thejakartapost.com/world/2025/09/28/united-nations-arms-embargo-other-sanctions-reimposed-on-iran.html",
+      "endSrc": null
+    },
+    {
+      "id": "un-north-korea-1718",
+      "n": "North Korea",
+      "title": "UN sanctions: North Korea (res. 1718)",
+      "from": "2006-10-14",
+      "to": null,
+      "measures": [
+        "arms",
+        "trade",
+        "assets",
+        "travel"
+      ],
+      "legal": "Res. 1718 (14 Oct 2006), Chapter VII; created the 1718 Committee and a Panel of Experts.",
+      "note": "Adopted after North Korea's announced nuclear test of 9 Oct 2006. Later resolutions added measures, not listed in this row.",
+      "src": "https://digitallibrary.un.org/record/584729",
+      "endSrc": null
+    },
+    {
+      "id": "un-somalia-733",
+      "n": "Somalia",
+      "title": "UN arms embargo: Somalia (res. 733)",
+      "from": "1992-01-23",
+      "to": null,
+      "measures": [
+        "arms"
+      ],
+      "legal": "Res. 733 (23 Jan 1992), general and complete arms embargo; res. 751 (24 Apr 1992) created the committee. Res. 2714 (1 Dec 2023) lifted the embargo on the Federal Government of Somalia. Res. 2713 (same day, 14 for, none against, France abstaining) renewed the embargo on Al-Shabaab.",
+      "note": "The embargo still applies to Al-Shabaab and non-state actors, so the row stays in force. Res. 2713 and 2714 are the same-day pair; the 2714 record is the source for the government lift.",
+      "src": "https://digitallibrary.un.org/record/135713",
+      "endSrc": null
+    },
+    {
+      "id": "un-mali-2374",
+      "n": "Mali",
+      "title": "UN sanctions: Mali (res. 2374)",
+      "from": "2017-09-05",
+      "to": "2023-08-31",
+      "measures": [
+        "assets",
+        "travel"
+      ],
+      "legal": "Start: SC res. 2374 (5 Sep 2017), asset freeze and travel ban on persons obstructing the 2015 peace agreement. End: the regime lapsed when its mandate expired on 31 Aug 2023; the renewal failed on 30 Aug 2023 after Russia's veto of the France-UAE draft.",
+      "note": "The France-UAE draft would have extended the measures to 31 Aug 2024. Mali asked the Council in a letter to end the regime. The endSrc page was not readable here (see gaps); the date rests on search summaries.",
+      "src": "https://digitallibrary.un.org/record/1302633",
+      "endSrc": "https://press.un.org/en/2023/sc15399.doc.htm"
+    }
+  ],
+  "themes": [],
+  "gaps": "Haiti: the exact end day (October 1994) is not confirmed from a source read here; BIMCO gives 16 Oct 1994, so the row uses 1994-10. Iran first period: the 16 Jan 2016 Implementation Day date comes from secondary reports; documents.un.org returned 403 through the agent proxy, so the text of res. 2231 was not read. Iran snapback: 27 Sep 2025 vs 28 Sep (UTC) is a reporting difference; the source is a press report, not a UN text, and endSrc is null. Ethiopia/Eritrea: UN says the embargo expired 16 May 2001, SIPRI gives 15 May. Liberia: the date of res. 1343 and the Dec 2009 res. 1903 step come from search summaries, not a page read. Libya: the April 1999 suspension comes from a search summary of S/PRST/1999/10, not opened. Sierra Leone: res. 1156 and 1171 come from search summaries. Mali: press.un.org/en/2023/sc15399 could not be read through curl here, so the endSrc is unconfirmed; the 31 Aug 2023 lapse rests on search summaries. Somalia: the 2714 government lift is from the UN record and a search summary; res. 2713's end date differs between sources (15 Dec 2024 vs 15 Jan 2025) and is not used. Measures lists for most rows come from search summaries, not full resolution texts. Tools: WebFetch could not resolve press.un.org or sipri.org; curl reached press.un.org for the Yugoslavia releases (1996/19960314, 19960618, 19961001). SIPRI embargo pages were not read. Left out: none of the 20 items; items 3, 4 and 5 are written as one row per present-day country."
+}

@@ -1,4 +1,6 @@
 import copy
+import json
+import pathlib
 import pytest
 from pipelines.sanctions.build import merge
 from pipelines.sanctions.validate import validate
@@ -38,3 +40,33 @@ def test_overlap_and_duplicate_id():
     p['regimes'].append(copy.deepcopy(p['regimes'][0]))
     e = validate(merge(SENDERS, [p, part('eu'), part('us')]), NAMES, today='2026-12-24')
     assert any('duplicate id' in x for x in e) and any('overlapping' in x for x in e)
+
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+
+
+@pytest.fixture(scope='module')
+def shipped():
+    return json.loads((ROOT / 'site/data/sanctions.json').read_text(encoding='utf-8'))
+
+
+def test_shipped_file_is_valid_and_up_to_date(shipped):
+    names = {f['properties']['n'] for f in json.loads((ROOT / 'site/data/countries.json').read_text(encoding='utf-8'))['features']}
+    load = lambda p: json.loads(p.read_text(encoding='utf-8'))
+    assert validate(shipped, names) == []
+    P = ROOT / 'pipelines/sanctions'
+    assert merge(load(P / 'senders.json'), [load(p) for p in sorted((P / 'helper_out').glob('*.json'))]) == shipped
+
+
+def test_shipped_targets(shipped):
+    now = {s: {r['n'] for r in shipped['regimes'] if r['by'] == s and not r['to']} for s in ('un', 'eu', 'us')}
+    assert {'North Korea', 'Iran', 'Libya', 'Somalia', 'Haiti'} <= now['un'] and 'Russia' not in now['un']
+    assert {'Russia', 'Belarus', 'China', 'Syria'} <= now['eu'] and 'United States' not in now['eu']
+    assert {'Cuba', 'Russia', 'Venezuela'} <= now['us'] and not {'Ethiopia', 'Zimbabwe'} & now['us']
+
+
+def test_shipped_wording_is_for_readers(shipped):
+    for r in shipped['regimes']:
+        t = f"{r['title']} {r['legal']} {r['note']}".lower()
+        assert not any(w in t for w in ('the job', 'gaps', 'from memory', 'search result', 'someone else', 'not opened')), r['id']
+        assert r['measures'] and r['legal'], r['id']

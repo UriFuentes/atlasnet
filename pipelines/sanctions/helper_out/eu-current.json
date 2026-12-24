@@ -1,0 +1,717 @@
+{
+ "sender": "eu",
+ "asOf": "2026-12-24",
+ "purpose": "The Council of the EU adopts sanctions by unanimous decision; they bind all member states and apply to EU citizens and companies.",
+ "purposeSrc": "https://eur-lex.europa.eu/eli/reg/2014/269/oj",
+ "themes": [
+  {
+   "name": "Terrorism",
+   "from": "2001-12-27",
+   "note": null,
+   "src": "https://www.sanctionsmap.eu/#/main/details/6/"
+  },
+  {
+   "name": "ISIL (Da'esh) and Al-Qaida",
+   "from": "2002",
+   "note": "Carries out UN measures and adds the EU's own.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/5/"
+  },
+  {
+   "name": "Chemical weapons",
+   "from": "2018-10-15",
+   "note": null,
+   "src": "https://www.sanctionsmap.eu/#/main/details/46/"
+  },
+  {
+   "name": "Cyber-attacks",
+   "from": "2019-05-17",
+   "note": null,
+   "src": "https://www.sanctionsmap.eu/#/main/details/47/"
+  },
+  {
+   "name": "Human rights",
+   "from": "2020-12-07",
+   "note": "Serious violations anywhere in the world.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/50/"
+  },
+  {
+   "name": "Hamas and Palestinian Islamic Jihad",
+   "from": "2024-01-19",
+   "note": null,
+   "src": "https://www.sanctionsmap.eu/#/main/details/60/"
+  }
+ ],
+ "gaps": "No sourced dates for the EU arms embargoes on South Africa and Rwanda, for the 1998-2000 measures on the Federal Republic of Yugoslavia, or for North Macedonia. Left out because they are not sanctions on a country: rules that only bar compensation claims (Haiti, Libya, Montenegro, Serbia) and the EU's protection against US laws applied abroad.",
+ "regimes": [
+  {
+   "id": "eu-afghanistan",
+   "n": "Afghanistan",
+   "title": "Sanctions on the Taliban",
+   "from": "1999",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision 2011/486/CFSP and Regulation (EU) 753/2011",
+   "note": "Carries out UN measures of 15 October 1999.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/1/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-belarus",
+   "n": "Belarus",
+   "title": "Sanctions: Belarus",
+   "from": "2004-09-24",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel",
+    "trade",
+    "finance"
+   ],
+   "legal": "Decision 2012/642/CFSP and Regulation (EC) 765/2006",
+   "note": "Most measures were suspended in 2015 and later lifted, then widened from 2020 on, also over the war in Ukraine.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/2/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-bosnia",
+   "n": "Bosnia and Herzegovina",
+   "title": "Sanctions framework: Bosnia and Herzegovina",
+   "from": "2011-03-21",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision 2011/173/CFSP",
+   "note": "A legal framework; the EU sanctions map shows nobody listed.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/4/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-burundi",
+   "n": "Burundi",
+   "title": "Sanctions: Burundi",
+   "from": "2015-10-01",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2015/1763",
+   "note": null,
+   "src": "https://www.sanctionsmap.eu/#/main/details/7/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-car",
+   "n": "Central African Republic",
+   "title": "Sanctions: Central African Republic",
+   "from": "2013-12-23",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision 2013/798/CFSP and Regulation (EU) 224/2014",
+   "note": "Carries out UN measures.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/9/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-china",
+   "n": "China",
+   "title": "Arms embargo: China",
+   "from": "1989-06-27",
+   "to": null,
+   "measures": [
+    "arms"
+   ],
+   "legal": "Declaration of the European Council, Madrid, June 1989",
+   "note": "A political declaration after the Tiananmen Square events; each member state applies it under its own law.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/10/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-north-korea",
+   "n": "North Korea",
+   "title": "Sanctions: North Korea",
+   "from": "2006",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel",
+    "trade",
+    "finance"
+   ],
+   "legal": "Decision (CFSP) 2016/849 and Regulation (EU) 2017/1509",
+   "note": "Carries out UN measures; the EU has added its own since 2016.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/20/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-dr-congo",
+   "n": "DR Congo",
+   "title": "Sanctions: DR Congo",
+   "from": "1993-04-07",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision 2010/788/CFSP",
+   "note": "An EU arms embargo on what was then Zaire; UN measures were added from 2003.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/11/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-guatemala",
+   "n": "Guatemala",
+   "title": "Sanctions: Guatemala",
+   "from": "2024-01-12",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2024/254 and Regulation (EU) 2024/287",
+   "note": "Aimed at people seen as undermining the result of the 2023 elections.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/59/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-guinea",
+   "n": "Guinea",
+   "title": "Sanctions: Guinea",
+   "from": "2009-10-27",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision 2010/638/CFSP",
+   "note": "Adopted after the violence in Conakry on 28 September 2009. The arms embargo was lifted on 14 April 2014.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/14/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-guinea-bissau",
+   "n": "Guinea-Bissau",
+   "title": "Sanctions: Guinea-Bissau",
+   "from": "2012-05-03",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision 2012/285/CFSP",
+   "note": "Adopted after the coup of April 2012; also carries out the UN travel ban.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/15/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-haiti-2022",
+   "n": "Haiti",
+   "title": "Sanctions: Haiti (gangs)",
+   "from": "2022-11-25",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2022/2319 and Regulation (EU) 2022/2309",
+   "note": "Carries out UN measures; the EU can add its own names since 28 July 2023.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2022/2319/oj",
+   "endSrc": null
+  },
+  {
+   "id": "eu-iran-rights",
+   "n": "Iran",
+   "title": "Human rights sanctions: Iran",
+   "from": "2011-04-12",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel",
+    "trade"
+   ],
+   "legal": "Decision 2011/235/CFSP and Regulation (EU) 359/2011",
+   "note": null,
+   "src": "https://www.sanctionsmap.eu/#/main/details/17/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-iran-nuclear",
+   "n": "Iran",
+   "title": "Nuclear sanctions: Iran",
+   "from": "2007-02-27",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel",
+    "trade",
+    "finance"
+   ],
+   "legal": "Common Position 2007/140/CFSP; now Decision 2010/413/CFSP and Regulation (EU) 267/2012",
+   "note": "Economic and financial measures were lifted on 16 January 2016 under the nuclear agreement and brought back on 29 September 2025; other measures stayed throughout.",
+   "src": "https://eur-lex.europa.eu/eli/compos/2007/140/oj/eng",
+   "endSrc": null
+  },
+  {
+   "id": "eu-iran-military",
+   "n": "Iran",
+   "title": "Military support to Russia and armed groups: Iran",
+   "from": "2023-07-20",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel",
+    "trade"
+   ],
+   "legal": "Decision (CFSP) 2023/1532",
+   "note": "Covers drones and missiles, and support to armed groups in the Middle East and the Red Sea.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/56/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-iraq-2003",
+   "n": "Iraq",
+   "title": "Remaining measures: Iraq",
+   "from": "2003-07-07",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "trade"
+   ],
+   "legal": "Common Position 2003/495/CFSP and Regulation (EC) 1210/2003",
+   "note": "What stayed after the 1990 embargo: arms limits, frozen assets of the former government and a ban on trade in looted cultural goods.",
+   "src": "https://eur-lex.europa.eu/eli/reg/2003/1210/oj/eng",
+   "endSrc": null
+  },
+  {
+   "id": "eu-lebanon-arms",
+   "n": "Lebanon",
+   "title": "Arms embargo: non-government forces in Lebanon",
+   "from": "2006",
+   "to": null,
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 2006/625/CFSP",
+   "note": "Carries out UN resolution 1701 of 11 August 2006.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/21/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-lebanon-hariri",
+   "n": "Lebanon",
+   "title": "Measures over the 2005 Beirut bombing",
+   "from": "2005",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Common Position 2005/888/CFSP",
+   "note": "Carries out UN resolution 1636 of 31 October 2005.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/22/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-lebanon-2021",
+   "n": "Lebanon",
+   "title": "Sanctions framework: Lebanon",
+   "from": "2021-07-30",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2021/1277",
+   "note": "For people seen as undermining democracy or the rule of law; the EU sanctions map shows nobody listed.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2021/1277/oj/eng",
+   "endSrc": null
+  },
+  {
+   "id": "eu-libya-2011",
+   "n": "Libya",
+   "title": "Sanctions: Libya",
+   "from": "2011-02-28",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel",
+    "trade"
+   ],
+   "legal": "Decision (CFSP) 2015/1333, first Decision 2011/137/CFSP",
+   "note": "Carries out UN measures and adds the EU's own.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/23/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-mali",
+   "n": "Mali",
+   "title": "Sanctions: Mali",
+   "from": "2017-09-28",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2017/1775",
+   "note": "First carried out UN measures, which ended in 2023; the EU has had its own criteria since 13 December 2021.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2017/1775/2024-12-14",
+   "endSrc": null
+  },
+  {
+   "id": "eu-moldova-transnistria",
+   "n": "Moldova",
+   "title": "Travel ban: Transnistria",
+   "from": "2003-02-27",
+   "to": null,
+   "measures": [
+    "travel"
+   ],
+   "legal": "Decision 2010/573/CFSP",
+   "note": "Aimed at people linked to the campaign against Latin-script schools in Transnistria, not at Moldova. Suspended in 2010; nobody is listed any more.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/25/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-moldova-2023",
+   "n": "Moldova",
+   "title": "Actions destabilising Moldova",
+   "from": "2023-04-28",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2023/891 and Regulation (EU) 2023/888",
+   "note": "Aimed at people who undermine Moldova's sovereignty, not at the state.",
+   "src": "https://eur-lex.europa.eu/eli/reg/2023/888/2026-04-23",
+   "endSrc": null
+  },
+  {
+   "id": "eu-myanmar",
+   "n": "Myanmar",
+   "title": "Sanctions: Myanmar",
+   "from": "1996-10-28",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel",
+    "trade"
+   ],
+   "legal": "Decision 2013/184/CFSP and Regulation (EU) 401/2013",
+   "note": "An arms embargo was already in place before 1996. All but arms and similar equipment was lifted on 22 April 2013; widened again from 2018.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/8/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-nicaragua",
+   "n": "Nicaragua",
+   "title": "Sanctions: Nicaragua",
+   "from": "2019-10-14",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2019/1720",
+   "note": null,
+   "src": "https://www.sanctionsmap.eu/#/main/details/48/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-niger",
+   "n": "Niger",
+   "title": "Sanctions: Niger",
+   "from": "2023-10-23",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2023/2287",
+   "note": "Adopted after the coup of 26 July 2023.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/58/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-russia-integrity",
+   "n": "Russia",
+   "title": "Territorial integrity of Ukraine",
+   "from": "2014-03-17",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision 2014/145/CFSP and Regulation (EU) 269/2014",
+   "note": "People and organisations held responsible for undermining Ukraine's territorial integrity.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/36/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-russia-crimea",
+   "n": "Russia",
+   "title": "Measures on occupied Crimea and Sevastopol",
+   "from": "2014-06-23",
+   "to": null,
+   "measures": [
+    "trade",
+    "finance"
+   ],
+   "legal": "Decision 2014/386/CFSP and Regulation (EU) 692/2014",
+   "note": "Applies to an area of Ukraine under Russian control; shown on Russia because it answers the annexation.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/37/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-russia-sectoral",
+   "n": "Russia",
+   "title": "Economic sanctions: Russia",
+   "from": "2014-07-31",
+   "to": null,
+   "measures": [
+    "arms",
+    "trade",
+    "finance"
+   ],
+   "legal": "Decision 2014/512/CFSP and Regulation (EU) 833/2014",
+   "note": "Widened many times since February 2022.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2014/512/oj",
+   "endSrc": null
+  },
+  {
+   "id": "eu-russia-occupied",
+   "n": "Russia",
+   "title": "Measures on other occupied areas of Ukraine",
+   "from": "2022-02-23",
+   "to": null,
+   "measures": [
+    "trade",
+    "finance"
+   ],
+   "legal": "Decision (CFSP) 2022/266 and Regulation (EU) 2022/263",
+   "note": "Applies to areas of Ukraine under Russian control, such as parts of Donetsk and Luhansk; shown on Russia because it answers the occupation.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/52/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-russia-repression",
+   "n": "Russia",
+   "title": "Internal repression in Russia",
+   "from": "2024-05-27",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel",
+    "trade"
+   ],
+   "legal": "Decision (CFSP) 2024/1484 and Regulation (EU) 2024/1485",
+   "note": null,
+   "src": "https://www.sanctionsmap.eu/#/main/details/61/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-russia-hybrid",
+   "n": "Russia",
+   "title": "Destabilising activities abroad: Russia",
+   "from": "2024-10-08",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2024/2643",
+   "note": "Over what the EU calls hybrid attacks on its members and partners.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/63/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-somalia",
+   "n": "Somalia",
+   "title": "Sanctions: Somalia",
+   "from": "2002-12-10",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel",
+    "trade"
+   ],
+   "legal": "Common Position 2002/960/CFSP; now Decision 2010/231/CFSP",
+   "note": "Carries out UN measures, which member states had applied since 1992.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/somalia",
+   "endSrc": null
+  },
+  {
+   "id": "eu-south-sudan",
+   "n": "South Sudan",
+   "title": "Sanctions: South Sudan",
+   "from": "2014-07-10",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2015/740",
+   "note": "The EU's own measures; UN measures were added in 2015.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/30/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-sudan",
+   "n": "Sudan",
+   "title": "Sanctions: Sudan",
+   "from": "1994-03-15",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision 2014/450/CFSP",
+   "note": "An EU arms embargo; UN measures were added from 2004.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/31/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-sudan-2023",
+   "n": "Sudan",
+   "title": "Stability and political transition of Sudan",
+   "from": "2023-10-09",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2023/2135 and Regulation (EU) 2023/2147",
+   "note": "Adopted over the fighting that began in April 2023.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/57/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-syria",
+   "n": "Syria",
+   "title": "Sanctions: Syria",
+   "from": "2011-05-09",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel",
+    "trade"
+   ],
+   "legal": "Decision 2011/273/CFSP; now Decision 2013/255/CFSP and Regulation (EU) 36/2012",
+   "note": "Economic sanctions were lifted on 28 May 2025; measures on people linked to the former Assad government and on some goods remain.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2011/273/oj",
+   "endSrc": null
+  },
+  {
+   "id": "eu-tunisia",
+   "n": "Tunisia",
+   "title": "Misappropriation of state funds: Tunisia",
+   "from": "2011-01-31",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Decision 2011/72/CFSP",
+   "note": "Freezes the assets of people held responsible for misusing Tunisian state funds; not aimed at the state.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/33/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-turkey",
+   "n": "Turkey",
+   "title": "Drilling in the Eastern Mediterranean",
+   "from": "2019-11-11",
+   "to": null,
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2019/1894 and Regulation (EU) 2019/1890",
+   "note": "For people and companies involved in drilling that Cyprus has not authorised.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/49/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-ukraine-funds",
+   "n": "Ukraine",
+   "title": "Misappropriation of state funds: Ukraine",
+   "from": "2014-03",
+   "to": null,
+   "measures": [
+    "assets"
+   ],
+   "legal": "Decision 2014/119/CFSP",
+   "note": "Freezes the assets of former officials held responsible for misusing Ukrainian state funds; not aimed at the state.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/35/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-venezuela",
+   "n": "Venezuela",
+   "title": "Sanctions: Venezuela",
+   "from": "2017-11-13",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel",
+    "trade"
+   ],
+   "legal": "Decision (CFSP) 2017/2074 and Regulation (EU) 2017/2063",
+   "note": null,
+   "src": "https://www.sanctionsmap.eu/#/main/details/44/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-yemen",
+   "n": "Yemen",
+   "title": "Sanctions: Yemen",
+   "from": "2014",
+   "to": null,
+   "measures": [
+    "arms",
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision 2014/932/CFSP and Regulation (EU) 1352/2014",
+   "note": "Carries out UN measures of 26 February 2014.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/39/",
+   "endSrc": null
+  },
+  {
+   "id": "eu-zimbabwe",
+   "n": "Zimbabwe",
+   "title": "Sanctions: Zimbabwe",
+   "from": "2002-02-18",
+   "to": null,
+   "measures": [
+    "arms"
+   ],
+   "legal": "Decision 2011/101/CFSP",
+   "note": "Most measures were suspended from 2013 on; what remains is an arms embargo.",
+   "src": "https://www.sanctionsmap.eu/#/main/details/40/",
+   "endSrc": null
+  }
+ ]
+}

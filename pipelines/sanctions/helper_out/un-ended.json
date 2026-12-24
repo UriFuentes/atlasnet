@@ -1,0 +1,407 @@
+{
+ "sender": "un",
+ "asOf": "2026-12-24",
+ "regimes": [
+  {
+   "id": "un-south-africa-arms-418",
+   "n": "South Africa",
+   "title": "Arms embargo: South Africa",
+   "from": "1977-11-04",
+   "to": "1994-05-25",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 418 (1977), ended by resolution 919 (1994)",
+   "note": "Binding on every member state. Resolution 919 also closed its sanctions committee.",
+   "src": "https://digitallibrary.un.org/record/66633",
+   "endSrc": "https://digitallibrary.un.org/record/187503"
+  },
+  {
+   "id": "un-iraq-embargo-661",
+   "n": "Iraq",
+   "title": "Trade embargo: Iraq",
+   "from": "1990-08-06",
+   "to": "2003-05-22",
+   "measures": [
+    "embargo",
+    "finance"
+   ],
+   "legal": "Resolution 661 (1990); trade and financial bans ended by resolution 1483 (2003)",
+   "note": "The arms embargo and the freeze of the former government's assets stayed in force after 2003.",
+   "src": "https://digitallibrary.un.org/record/94221",
+   "endSrc": "https://digitallibrary.un.org/record/495555"
+  },
+  {
+   "id": "un-serbia-arms-713",
+   "n": "Serbia",
+   "title": "Arms embargo: former Yugoslavia",
+   "from": "1991-09-25",
+   "to": "1996-06-18",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 713 (1991); lifted in steps under resolution 1021 (1995), declared ended on 18 June 1996",
+   "note": "Covered all of the former Yugoslavia.",
+   "src": "https://digitallibrary.un.org/record/126827",
+   "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+  },
+  {
+   "id": "un-montenegro-arms-713",
+   "n": "Montenegro",
+   "title": "Arms embargo: former Yugoslavia",
+   "from": "1991-09-25",
+   "to": "1996-06-18",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 713 (1991); lifted in steps under resolution 1021 (1995), declared ended on 18 June 1996",
+   "note": "Covered all of the former Yugoslavia.",
+   "src": "https://digitallibrary.un.org/record/126827",
+   "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+  },
+  {
+   "id": "un-kosovo-arms-713",
+   "n": "Kosovo",
+   "title": "Arms embargo: former Yugoslavia",
+   "from": "1991-09-25",
+   "to": "1996-06-18",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 713 (1991); lifted in steps under resolution 1021 (1995), declared ended on 18 June 1996",
+   "note": "Covered all of the former Yugoslavia. Kosovo was part of the area covered; the resolutions do not name it separately.",
+   "src": "https://digitallibrary.un.org/record/126827",
+   "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+  },
+  {
+   "id": "un-croatia-arms-713",
+   "n": "Croatia",
+   "title": "Arms embargo: former Yugoslavia",
+   "from": "1991-09-25",
+   "to": "1996-06-18",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 713 (1991); lifted in steps under resolution 1021 (1995), declared ended on 18 June 1996",
+   "note": "Covered all of the former Yugoslavia.",
+   "src": "https://digitallibrary.un.org/record/126827",
+   "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+  },
+  {
+   "id": "un-slovenia-arms-713",
+   "n": "Slovenia",
+   "title": "Arms embargo: former Yugoslavia",
+   "from": "1991-09-25",
+   "to": "1996-06-18",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 713 (1991); lifted in steps under resolution 1021 (1995), declared ended on 18 June 1996",
+   "note": "Covered all of the former Yugoslavia.",
+   "src": "https://digitallibrary.un.org/record/126827",
+   "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+  },
+  {
+   "id": "un-bosnia-arms-713",
+   "n": "Bosnia and Herzegovina",
+   "title": "Arms embargo: former Yugoslavia",
+   "from": "1991-09-25",
+   "to": "1996-06-18",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 713 (1991); lifted in steps under resolution 1021 (1995), declared ended on 18 June 1996",
+   "note": "Covered all of the former Yugoslavia. Bosnia and Herzegovina disputed that the embargo applied to it.",
+   "src": "https://digitallibrary.un.org/record/126827",
+   "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+  },
+  {
+   "id": "un-north-macedonia-arms-713",
+   "n": "North Macedonia",
+   "title": "Arms embargo: former Yugoslavia",
+   "from": "1991-09-25",
+   "to": "1996-06-18",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 713 (1991); lifted in steps under resolution 1021 (1995), declared ended on 18 June 1996",
+   "note": "Covered all of the former Yugoslavia.",
+   "src": "https://digitallibrary.un.org/record/126827",
+   "endSrc": "https://press.un.org/en/1996/19960618.sc6235.html"
+  },
+  {
+   "id": "un-serbia-trade-757",
+   "n": "Serbia",
+   "title": "Trade embargo: Federal Republic of Yugoslavia",
+   "from": "1992-05-30",
+   "to": "1996-10-01",
+   "measures": [
+    "embargo",
+    "finance"
+   ],
+   "legal": "Resolution 757 (1992); suspended by resolution 1022 (1995), ended by resolution 1074 (1996)",
+   "note": "Suspended from 22 November 1995 until it ended.",
+   "src": "https://digitallibrary.un.org/record/142881",
+   "endSrc": "https://press.un.org/en/1996/19961001.sc6274.html"
+  },
+  {
+   "id": "un-serbia-arms-1160",
+   "n": "Serbia",
+   "title": "Arms embargo: Federal Republic of Yugoslavia and Kosovo",
+   "from": "1998-03-31",
+   "to": "2001-09-10",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 1160 (1998), ended by resolution 1367 (2001)",
+   "note": "Serbia was part of the Federal Republic of Yugoslavia at the time.",
+   "src": "https://digitallibrary.un.org/record/252117",
+   "endSrc": "https://digitallibrary.un.org/record/448059"
+  },
+  {
+   "id": "un-montenegro-trade-757",
+   "n": "Montenegro",
+   "title": "Trade embargo: Federal Republic of Yugoslavia",
+   "from": "1992-05-30",
+   "to": "1996-10-01",
+   "measures": [
+    "embargo",
+    "finance"
+   ],
+   "legal": "Resolution 757 (1992); suspended by resolution 1022 (1995), ended by resolution 1074 (1996)",
+   "note": "Suspended from 22 November 1995 until it ended. Montenegro was part of the Federal Republic of Yugoslavia at the time.",
+   "src": "https://digitallibrary.un.org/record/142881",
+   "endSrc": "https://press.un.org/en/1996/19961001.sc6274.html"
+  },
+  {
+   "id": "un-montenegro-arms-1160",
+   "n": "Montenegro",
+   "title": "Arms embargo: Federal Republic of Yugoslavia and Kosovo",
+   "from": "1998-03-31",
+   "to": "2001-09-10",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 1160 (1998), ended by resolution 1367 (2001)",
+   "note": "Montenegro was part of the Federal Republic of Yugoslavia at the time.",
+   "src": "https://digitallibrary.un.org/record/252117",
+   "endSrc": "https://digitallibrary.un.org/record/448059"
+  },
+  {
+   "id": "un-kosovo-trade-757",
+   "n": "Kosovo",
+   "title": "Trade embargo: Federal Republic of Yugoslavia",
+   "from": "1992-05-30",
+   "to": "1996-10-01",
+   "measures": [
+    "embargo",
+    "finance"
+   ],
+   "legal": "Resolution 757 (1992); suspended by resolution 1022 (1995), ended by resolution 1074 (1996)",
+   "note": "Suspended from 22 November 1995 until it ended. Kosovo was part of the Federal Republic of Yugoslavia at the time.",
+   "src": "https://digitallibrary.un.org/record/142881",
+   "endSrc": "https://press.un.org/en/1996/19961001.sc6274.html"
+  },
+  {
+   "id": "un-kosovo-arms-1160",
+   "n": "Kosovo",
+   "title": "Arms embargo: Federal Republic of Yugoslavia and Kosovo",
+   "from": "1998-03-31",
+   "to": "2001-09-10",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 1160 (1998), ended by resolution 1367 (2001)",
+   "note": "Kosovo was part of the Federal Republic of Yugoslavia at the time.",
+   "src": "https://digitallibrary.un.org/record/252117",
+   "endSrc": "https://digitallibrary.un.org/record/448059"
+  },
+  {
+   "id": "un-libya-748",
+   "n": "Libya",
+   "title": "Sanctions over the Lockerbie and UTA 772 bombings",
+   "from": "1992-03-31",
+   "to": "2003-09-12",
+   "measures": [
+    "trade",
+    "arms",
+    "travel"
+   ],
+   "legal": "Resolution 748 (1992), widened by resolution 883 (1993), ended by resolution 1506 (2003)",
+   "note": "Suspended in April 1999, formally ended in 2003.",
+   "src": "https://digitallibrary.un.org/record/196976",
+   "endSrc": "https://digitallibrary.un.org/record/501847"
+  },
+  {
+   "id": "un-liberia-788",
+   "n": "Liberia",
+   "title": "Sanctions: Liberia",
+   "from": "1992-11-19",
+   "to": "2016-05-25",
+   "measures": [
+    "arms",
+    "travel",
+    "assets",
+    "trade"
+   ],
+   "legal": "Resolutions 788 (1992), 1343 (2001) and 1521 (2003), ended by resolution 2288 (2016)",
+   "note": "One chain of measures, each replacing the last. The arms embargo on the government was eased in 2009.",
+   "src": "https://digitallibrary.un.org/record/153983",
+   "endSrc": "https://digitallibrary.un.org/record/830453"
+  },
+  {
+   "id": "un-haiti-841",
+   "n": "Haiti",
+   "title": "Sanctions: Haiti (1993-94)",
+   "from": "1993-06-16",
+   "to": "1994-10",
+   "measures": [
+    "arms",
+    "trade",
+    "assets"
+   ],
+   "legal": "Resolutions 841 (1993), 873 (1993) and 917 (1994), ended under resolution 944 (1994)",
+   "note": "Suspended in August 1993 and brought back that October. Ended when President Aristide returned; sources differ on the day.",
+   "src": "https://digitallibrary.un.org/record/168120",
+   "endSrc": "https://digitallibrary.un.org/record/161992"
+  },
+  {
+   "id": "un-angola-unita-864",
+   "n": "Angola",
+   "title": "Sanctions on UNITA",
+   "from": "1993-09-15",
+   "to": "2002-12-09",
+   "measures": [
+    "arms",
+    "trade",
+    "travel",
+    "assets"
+   ],
+   "legal": "Resolution 864 (1993), widened by resolutions 1127 and 1173, ended by resolution 1448 (2002)",
+   "note": "Aimed at the UNITA movement, not the Angolan government.",
+   "src": "https://digitallibrary.un.org/record/197326",
+   "endSrc": "https://digitallibrary.un.org/record/480833"
+  },
+  {
+   "id": "un-rwanda-918",
+   "n": "Rwanda",
+   "title": "Arms embargo: Rwanda",
+   "from": "1994-05-17",
+   "to": "2008-07-10",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 918 (1994), ended by resolution 1823 (2008)",
+   "note": "Lifted for the government in 1995; the embargo on non-government forces ended in 2008.",
+   "src": "https://digitallibrary.un.org/record/197563",
+   "endSrc": "https://digitallibrary.un.org/record/631358"
+  },
+  {
+   "id": "un-sierra-leone-1132",
+   "n": "Sierra Leone",
+   "title": "Sanctions: Sierra Leone",
+   "from": "1997-10-08",
+   "to": "2010-09-29",
+   "measures": [
+    "arms",
+    "trade",
+    "travel"
+   ],
+   "legal": "Resolutions 1132 (1997) and 1171 (1998), ended by resolution 1940 (2010)",
+   "note": "From 1998 only on the RUF and other non-government forces.",
+   "src": "https://digitallibrary.un.org/record/244598",
+   "endSrc": "https://digitallibrary.un.org/record/690844"
+  },
+  {
+   "id": "un-ethiopia-arms-1298",
+   "n": "Ethiopia",
+   "title": "Arms embargo: Ethiopia and Eritrea",
+   "from": "2000-05-17",
+   "to": "2001-05-16",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 1298 (2000)",
+   "note": "Set for one year and not renewed.",
+   "src": "https://digitallibrary.un.org/record/414450",
+   "endSrc": "https://digitallibrary.un.org/record/414450"
+  },
+  {
+   "id": "un-eritrea-arms-1298",
+   "n": "Eritrea",
+   "title": "Arms embargo: Ethiopia and Eritrea",
+   "from": "2000-05-17",
+   "to": "2001-05-16",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Resolution 1298 (2000)",
+   "note": "Set for one year and not renewed.",
+   "src": "https://digitallibrary.un.org/record/414450",
+   "endSrc": "https://digitallibrary.un.org/record/414450"
+  },
+  {
+   "id": "un-eritrea-1907",
+   "n": "Eritrea",
+   "title": "Sanctions: Eritrea",
+   "from": "2009-12-23",
+   "to": "2018-11-14",
+   "measures": [
+    "arms",
+    "travel",
+    "assets"
+   ],
+   "legal": "Resolution 1907 (2009), ended by resolution 2444 (2018)",
+   "note": null,
+   "src": "https://digitallibrary.un.org/record/673859",
+   "endSrc": "https://digitallibrary.un.org/record/1652454"
+  },
+  {
+   "id": "un-cote-divoire-1572",
+   "n": "Côte d'Ivoire",
+   "title": "Sanctions: Côte d'Ivoire",
+   "from": "2004-11-15",
+   "to": "2016-04-28",
+   "measures": [
+    "arms",
+    "travel",
+    "assets"
+   ],
+   "legal": "Resolution 1572 (2004), ended by resolution 2283 (2016)",
+   "note": null,
+   "src": "https://digitallibrary.un.org/record/534935",
+   "endSrc": "https://digitallibrary.un.org/record/827768"
+  },
+  {
+   "id": "un-iran-1737",
+   "n": "Iran",
+   "title": "Nuclear sanctions: Iran (first period)",
+   "from": "2006-12-23",
+   "to": "2016-01-16",
+   "measures": [
+    "trade",
+    "assets",
+    "travel"
+   ],
+   "legal": "Resolutions 1737 (2006), 1747 (2007) and 1929 (2010), ended under resolution 2231 (2015)",
+   "note": "Ended under the 2015 nuclear agreement; limits on arms and missile transfers ran on until 2020 and 2023.",
+   "src": "https://digitallibrary.un.org/record/589783",
+   "endSrc": "https://digitallibrary.un.org/record/797839"
+  },
+  {
+   "id": "un-mali-2374",
+   "n": "Mali",
+   "title": "Sanctions: Mali",
+   "from": "2017-09-05",
+   "to": "2023-08-31",
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Resolution 2374 (2017)",
+   "note": "Expired after a Russian veto stopped the renewal on 30 August 2023.",
+   "src": "https://digitallibrary.un.org/record/1302633",
+   "endSrc": "https://www.sanctionsmap.eu/#/main/details/42/"
+  }
+ ]
+}

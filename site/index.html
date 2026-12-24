@@ -1622,7 +1622,11 @@ function sancArcs(){const A=[],y=S.sanc.year;if(!SANC||SANC.failed||S.cmp.open)r
  for(const s of sancShown()){if(S.sanc.sel&&S.sanc.sel!==s.id)continue;const [hl,ha]=s.seat.ll;
   for(const n of sancTargets(s.id,y)){if(S.country&&S.country!==n)continue;const f=S.byName[n];if(!f)continue;const [l,a]=f.properties.c;
    A.push({startLat:ha,startLng:hl,endLat:a,endLng:l,col:s.colour,alpha:.9,sanc:true,n,lbl:s.short+' → '+n})}}return A}
-function sancSetArcs(force){const A=sancArcs(),key=A.map(a=>a.lbl).join('|');if(!force&&key===sancSetArcs.key)return;sancSetArcs.key=key;world.arcsData(A);ARC.set(A)}
+function sancSetArcs(force){const A=sancArcs(),key=A.map(a=>a.lbl).join('|');if(!force&&key===sancSetArcs.key)return;sancSetArcs.key=key;ARC.set(A);
+ /* globe.gl's own (hidden) arcs only serve hover labels and clicks, and every arcsData call rebuilds their tubes and a shader program:
+    drop them now, hand over the new ones once the timeline rests */
+ if(world.arcsData().length)world.arcsData([]);clearTimeout(sancSetArcs.t);
+ sancSetArcs.t=setTimeout(()=>{if(S.mode==='sanc'&&sancSetArcs.key===key){world.arcsData(A);ARC.hushSoon()}},400)}
 /* the selection moved in or out of this mode's panel: only the arcs follow it (the highlight is hlRedraw's) */
 function sancSync(){if(S.mode==='sanc'&&SANC)sancSetArcs()}
 function sancYearRepaint(y0,y1){const ch=S.countries.filter(f=>sancState(f.properties.n,y0).join()!==sancState(f.properties.n,y1).join());S.sanc.painted=y1;patchCountries(ch,SANC_STATS);sancSetArcs()}

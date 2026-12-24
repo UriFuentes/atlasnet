@@ -1,0 +1,352 @@
+{
+ "sender": "eu",
+ "asOf": "2026-12-24",
+ "purpose": "EU Council acts (Common Positions or Decisions under CFSP, with Regulations) that imposed and later repealed restrictive measures on a country, often implementing UN Security Council measures; the Member States apply them.",
+ "purposeSrc": "https://eur-lex.europa.eu/eli/dec/2016/994/oj",
+ "regimes": [
+  {
+   "id": "eu-south-africa-trade-1985",
+   "n": "South Africa",
+   "title": "EC sanctions against South Africa (gold coin import ban, 1986; economic measures from Sep 1985)",
+   "to": "1992-01-27",
+   "measures": [
+    "trade"
+   ],
+   "legal": "Council Regulation (EEC) No 3302/86; repealed by Council Regulation (EEC) No 219/92",
+   "note": "Only the gold coin import ban is shown as ended by the cited act. The EC arms embargo (reaffirming UN resolution 418) is not dated in any source found: see gaps. The 1985 start month is from SAHO, not from the act.",
+   "src": "https://lagen.nu/celex/31986R3302",
+   "endSrc": "https://eur-lex.europa.eu/eli/reg/1992/219/oj/eng",
+   "from": "1986-10-27"
+  },
+  {
+   "id": "eu-yugoslavia-arms-croatia",
+   "n": "Croatia",
+   "title": "Arms embargo on former Yugoslavia (Croatia)",
+   "to": "2000-11-20",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 96/184/CFSP (1996 position); lifted by Common Position 2000/722/CFSP",
+   "note": "Start month from SIPRI (July 1991); the job's day (5 Jul 1991) is not confirmed. End day as given by SIPRI; the act date should be checked.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/croatia",
+   "endSrc": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/croatia",
+   "from": "1991-07"
+  },
+  {
+   "id": "eu-yugoslavia-arms-slovenia",
+   "n": "Slovenia",
+   "title": "Arms embargo on former Yugoslavia (Slovenia)",
+   "to": "1998-08",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Council Decision 1998/398/CFSP lifted it (a 1996 Common Position had moved Slovenia to case-by-case licensing)",
+   "note": "End given to the month by SIPRI; exact day not in the sources found.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/yugoslavia",
+   "endSrc": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/yugoslavia",
+   "from": "1991-07"
+  },
+  {
+   "id": "eu-yugoslavia-arms-bosnia",
+   "n": "Bosnia and Herzegovina",
+   "title": "Arms embargo on former Yugoslavia (Bosnia and Herzegovina)",
+   "to": "2006-01-23",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 2006/29/CFSP repealed Common Position 96/184/CFSP",
+   "note": "A 1999 decision had only eased it (small arms for Bosnian police, demining equipment).",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/yugoslavia",
+   "endSrc": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/bosnia",
+   "from": "1991-07"
+  },
+  {
+   "id": "eu-fry-trade-1993-serbia",
+   "n": "Serbia",
+   "title": "Trade embargo on the Federal Republic of Yugoslavia (Serbia and Montenegro)",
+   "to": "1996-12-09",
+   "measures": [
+    "embargo"
+   ],
+   "legal": "Council Regulation (EEC) No 990/93; suspended by Regulation (EC) No 462/96 (11 Mar 1996); repealed by Regulation (EC) No 2382/96 (9 Dec 1996)",
+   "note": "Serbia is the continuing FRY. Start is the act of 26 Apr 1993; the job's 1992 start is not in a source found. Suspension 11 Mar 1996 is not an end. Frozen assets were dealt with in the same 1996 act. FRY arms embargo (1991 to 2001) and the 1998 measures are in gaps.",
+   "src": "https://eur-lex.europa.eu/eli/reg/1993/990",
+   "endSrc": "https://eur-lex.europa.eu/eli/reg/1996/2382/oj",
+   "from": "1993-04-26"
+  },
+  {
+   "id": "eu-fry-trade-1993-montenegro",
+   "n": "Montenegro",
+   "title": "Trade embargo on the Federal Republic of Yugoslavia (Serbia and Montenegro)",
+   "to": "1996-12-09",
+   "measures": [
+    "embargo"
+   ],
+   "legal": "Council Regulation (EEC) No 990/93; repealed by Regulation (EC) No 2382/96",
+   "note": "Montenegro was part of the FRY until 2006; the same act covered both. Montenegro's share of the arms embargo is in gaps.",
+   "src": "https://eur-lex.europa.eu/eli/reg/1993/990",
+   "endSrc": "https://eur-lex.europa.eu/eli/reg/1996/2382/oj",
+   "from": "1993-04-26"
+  },
+  {
+   "id": "eu-libya-first-1986",
+   "n": "Libya",
+   "title": "EC restrictive measures against Libya (first period)",
+   "to": "2004-10-14",
+   "measures": [
+    "arms",
+    "embargo"
+   ],
+   "legal": "Lifted by Common Position 2004/698/CFSP (14 Oct 2004) and Regulation (EC) No 1786/2004 (14 Oct 2004)",
+   "note": "Correction: the foreign ministers decided on 11 Oct 2004; the legal acts are dated 14 Oct 2004, so 'to' uses 14 Oct. The job's start (1986/1992/1999) is not one date: the 1986 arms embargo is from SIPRI; the 1992 Lockerbie-linked measures and the 1999 suspension (Common Position 1999/261) are in the same row's history but not separate rows. Decision 2004/852 in the job is not found.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/libya/libya-1986",
+   "endSrc": "https://inenuitvoer.sdu.nl/content/CELEX-32004R1786-20041016-ENG",
+   "from": "1986"
+  },
+  {
+   "id": "eu-iraq-trade-1990",
+   "n": "Iraq",
+   "title": "Trade embargo on Iraq and Kuwait (EC implementation of UN resolution 661)",
+   "to": "2003-07-07",
+   "measures": [
+    "embargo"
+   ],
+   "legal": "Council Regulation (EEC) No 2340/90 (8 Aug 1990); replaced by Regulation (EC) No 2465/96 (1996) and repealed by Regulation (EC) No 1210/2003 (7 Jul 2003)",
+   "note": "The job's 'Common Position' is not found; the act is a regulation. Regulation 2465/96 kept a comprehensive embargo from 1996. 'to' is the day the EU act replacing it was adopted; UN Resolution 1483 (22 May 2003) ended the trade bans.",
+   "src": "https://eur-lex.europa.eu/eli/reg/1990/2340/oj/eng",
+   "endSrc": "https://eur-lex.europa.eu/eli/reg/2003/1210/oj/eng",
+   "from": "1990-08-08"
+  },
+  {
+   "id": "eu-haiti-trade-1993",
+   "n": "Haiti",
+   "title": "Trade embargo on Haiti (EC implementation of UN resolution 841)",
+   "to": "1994-10-19",
+   "measures": [
+    "embargo",
+    "arms"
+   ],
+   "legal": "Council Regulation (EEC) No 1608/93; suspended by 2520/93 (13 Sep 1993); suspension repealed by 3028/93 (28 Oct 1993); later measure Regulation (EC) No 1263/94 repealed by Regulation (EC) No 2543/94 (19 Oct 1994)",
+   "note": "Correction: the job's end is not in a source for the EU act. The end date given is the date of Regulation 2543/94 as listed by EUR-Lex; its effective date was not read. Arms are included because the UN embargo covered arms (SIPRI).",
+   "src": "https://eur-lex.europa.eu/eli/reg/1993/1608",
+   "endSrc": "https://eur-lex.europa.eu/eli/reg/1994/1263",
+   "from": "1993-06-24"
+  },
+  {
+   "id": "eu-nigeria-1995",
+   "n": "Nigeria",
+   "title": "EU measures against Nigeria (visa restrictions, arms embargo, suspended development cooperation)",
+   "to": "1999-06-01",
+   "measures": [
+    "arms",
+    "travel"
+   ],
+   "legal": "Common Position 95/515/CFSP; the remaining measures repealed by Council Decision 1999/347/CFSP (17 May 1999), effective 1 Jun 1999",
+   "note": "Start year from the repealed position's number (1995), not a day. Whether any arms embargo remained after 1 Jun 1999 was not confirmed.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/nigeria",
+   "endSrc": "https://www.sipri.org/sites/default/files/2016-03/1999347.pdf",
+   "from": "1995"
+  },
+  {
+   "id": "eu-indonesia-east-timor",
+   "n": "Indonesia",
+   "title": "Arms embargo on Indonesia (East Timor)",
+   "to": "2000-01-17",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 1999/624/CFSP (16 Sep 1999); not renewed, lapsed on 17 Jan 2000",
+   "note": "The embargo expired; it was not formally lifted by a Council act (sources differ on wording). An October 1999 measure on equipment for internal repression is not a separate row.",
+   "src": "https://www.sipri.org/sites/default/files/2016-03/1999624.pdf",
+   "endSrc": "https://api.parliament.uk/historic-hansard/written-answers/2000/jan/19/indonesia-arms-embargo",
+   "from": "1999-09-16"
+  },
+  {
+   "id": "eu-uzbekistan-2005",
+   "n": "Uzbekistan",
+   "title": "EU restrictive measures against Uzbekistan",
+   "to": "2009-10-27",
+   "measures": [
+    "arms",
+    "travel"
+   ],
+   "legal": "Common Position 2005/792/CFSP and Regulation (EC) No 1859/2005 (job's Decision 2005/705 not found); Common Position 2008/843 not renewed 27 Oct 2009",
+   "note": "Visa ban lifted in 2008. Start day per the job (14 Nov 2005) is unverified; the source gives November 2005.",
+   "src": "https://www.sipri.org/node/1495",
+   "endSrc": "https://www.jurist.org/news/2009/10/eu-lifts-final-sanctions-against/",
+   "from": "2005-11-14"
+  },
+  {
+   "id": "eu-cote-divoire-2004",
+   "n": "Côte d'Ivoire",
+   "title": "EU restrictive measures against Côte d'Ivoire (arms embargo)",
+   "to": "2016-06-09",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Repealed by Council Decision (CFSP) 2016/917 and Regulation (EU) 2016/907 (both 9 Jun 2016); the UN lifted its measures by Resolution 2283 (28 Apr 2016)",
+   "note": "Start day in the job (13 Dec 2004) is not confirmed; the year is taken from the sanctions history in the source. Decision 2010/656 was the renewal that the 2016 act repealed.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/cote",
+   "endSrc": "https://www.legislation.gov.uk/eudn/2016/917/data.html",
+   "from": "2004"
+  },
+  {
+   "id": "eu-liberia-2001",
+   "n": "Liberia",
+   "title": "EU arms embargo on Liberia",
+   "to": "2016-06-20",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 2001/357/CFSP; repealed by Council Decision (CFSP) 2016/994 (20 Jun 2016) and Regulation (EU) 2016/983",
+   "note": "The 2004 and 2008 measures were replaced before the 2016 repeal.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/liberia",
+   "endSrc": "https://eur-lex.europa.eu/eli/dec/2016/994/oj",
+   "from": "2001-05"
+  },
+  {
+   "id": "eu-sierra-leone-1998",
+   "n": "Sierra Leone",
+   "title": "EU arms embargo on Sierra Leone",
+   "to": "2010-11-08",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 98/409/CFSP; repealed by Council Decision 2010/677/CFSP (8 Nov 2010)",
+   "note": "SIPRI's 'October 2010' and the job's date are not used; the act date from EUR-Lex is. The UN lifted its embargo on 29 Sep 2010 (Resolution 1940).",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/sierra_leone",
+   "endSrc": "https://eur-lex.europa.eu/eli/dec/2010/677",
+   "from": "1998-06"
+  },
+  {
+   "id": "eu-angola-unita-1997",
+   "n": "Angola",
+   "title": "EU measures against UNITA (Angola)",
+   "to": "2002-12-19",
+   "measures": [
+    "trade"
+   ],
+   "legal": "Common Positions 97/759/CFSP and 98/425/CFSP; lifted by Common Position 2002/991/CFSP (19 Dec 2002); Regulation 1705/98 repealed by Regulation (EC) No 146/2003",
+   "note": "The job's identifiers (1997/754, Regulation 1705/2002) are corrected. Start year from the repealed position number; no start source opened. The UN lifted the measures by Resolution 1448 (9 Dec 2002).",
+   "src": "https://eur-lex.europa.eu/eli/compos/2002/991/oj/eng",
+   "endSrc": "https://eur-lex.europa.eu/eli/compos/2002/991/oj/eng",
+   "from": "1997"
+  },
+  {
+   "id": "eu-ethiopia-arms-1999",
+   "n": "Ethiopia",
+   "title": "EU arms embargo on Ethiopia and Eritrea",
+   "to": "2001-05-31",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 1999/206/CFSP; extended by 2001/215/CFSP; expired 31 May 2001",
+   "note": "It expired; it was not repealed. The UN measure (Resolution 1298) also ended in May 2001 (SIPRI 15 May, UK 16 May).",
+   "src": "https://www.sipri.org/sites/default/files/2016-03/1999206.pdf",
+   "endSrc": "https://www.sipri.org/sites/default/files/2016-03/2001215.pdf",
+   "from": "1999-03"
+  },
+  {
+   "id": "eu-eritrea-arms-1999",
+   "n": "Eritrea",
+   "title": "EU arms embargo on Ethiopia and Eritrea",
+   "to": "2001-05-31",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 1999/206/CFSP; extended by 2001/215/CFSP; expired 31 May 2001",
+   "note": "Same act as the Ethiopia row; expired, not repealed.",
+   "src": "https://www.sipri.org/sites/default/files/2016-03/1999206.pdf",
+   "endSrc": "https://www.sipri.org/sites/default/files/2016-03/2001215.pdf",
+   "from": "1999-03"
+  },
+  {
+   "id": "eu-eritrea-2010",
+   "n": "Eritrea",
+   "title": "EU restrictive measures against Eritrea",
+   "to": "2018-12-10",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Decision 2010/127/CFSP and Regulation (EU) No 667/2010; repealed by Decision (CFSP) 2018/1944 and Regulation (EU) 2018/1932 (both 10 Dec 2018)",
+   "note": "The UN lifted its measures by Resolution 2444 (14 Nov 2018). The EU act took effect the day after its OJ publication (SIPRI gives 12 Dec 2018). Start year from the 2010 act number.",
+   "src": "https://sipri.org/node/1473",
+   "endSrc": "https://eur-lex.europa.eu/eli/dec/2018/1944/oj",
+   "from": "2010"
+  },
+  {
+   "id": "eu-egypt-misappropriation-2011",
+   "n": "Egypt",
+   "title": "EU restrictive measures against persons misappropriating Egyptian public funds",
+   "to": "2021-03-12",
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Council Decision 2011/172/CFSP and Regulation (EU) No 270/2011; repealed by Decision (CFSP) 2021/449 and Regulation (EU) 2021/445 (both 12 Mar 2021)",
+   "note": "Delisting covered nine Egyptians (press). Not a country-wide regime.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2011/172/oj",
+   "endSrc": "https://eur-lex.europa.eu/eli/reg/2021/445/oj/eng/pdf",
+   "from": "2011-03-21"
+  },
+  {
+   "id": "eu-maldives-2018",
+   "n": "Maldives",
+   "title": "EU restrictive measures against the Republic of Maldives",
+   "to": "2019-06-17",
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2018/1006 and Regulation (EU) 2018/1001; repealed by Decision (CFSP) 2019/993 and Regulation (EU) 2019/985 (17 Jun 2019)",
+   "note": "The start day is the job's date; the source opened gives the repeal, not the 2018 start.",
+   "src": "https://www.consilium.europa.eu/pt/press/press-releases/2019/06/17/maldives-council-revokes-sanctions-framework/pdf/",
+   "endSrc": "https://www.consilium.europa.eu/pt/press/press-releases/2019/06/17/maldives-council-revokes-sanctions-framework/pdf/",
+   "from": "2018-07-16"
+  },
+  {
+   "id": "eu-comoros-anjouan-2008",
+   "n": "Comoros",
+   "title": "EU restrictive measures against the illegal authorities of Anjouan",
+   "to": "2008-07-24",
+   "measures": [
+    "assets"
+   ],
+   "legal": "Common Position 2008/187/CFSP and Regulation (EC) No 243/2008; asset freeze repealed by Common Position 2008/611/CFSP and Regulation (EC) No 705/2008 (24 Jul 2008)",
+   "note": "Asset freeze only; the regime is limited to the Anjouan authorities.",
+   "src": "https://agenceurope.eu/en/bulletin/article/9711/11",
+   "endSrc": "https://app.omnilex.ai/en/sources/legislation/eu-legislation--32008r0705/council-regulation-ec-no-7052008-of-24-july-2008-repealing-regulation-ec-no-2432008-imposing-certain-restrictive-measures-on-the-illegal-authorities-of-the-island-of-anjouan-in-the-union-of-the-comoros",
+   "from": "2008-03-03"
+  },
+  {
+   "id": "eu-syria-arms-1986",
+   "n": "Syria",
+   "title": "EC arms embargo on Syria",
+   "to": "1994-11-28",
+   "measures": [
+    "arms"
+   ],
+   "legal": "EC declaration (per SIPRI) lifted the embargo; the 2011 measures are a separate row",
+   "note": "Start month from search text (EC partial trade sanctions, Oct 1986), not from the SIPRI page; end date and instrument per SIPRI. The later 2011 arms embargo is not in this row.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/syria_LAS/eu-embargo-on-Syria",
+   "endSrc": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/syria_LAS/eu-embargo-on-Syria",
+   "from": "1986-10"
+  },
+  {
+   "id": "eu-afghanistan-taliban-1996",
+   "n": "Afghanistan",
+   "title": "EU arms embargo on Afghanistan (Taliban)",
+   "to": "2002-05-27",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 96/746/CFSP; narrowed 2001 to Taliban-held territory; repealed by Common Position 2002/402/CFSP (27 May 2002), which replaced it with a non-geographic embargo on Al-Qaeda and the Taliban",
+   "note": "The embargo was not lifted in 2001: it was narrowed to Taliban-held territory, then replaced in 2002. The 1999 Taliban measures (Common Position 1999/727/CFSP) are not in this row.",
+   "src": "https://www.sipri.org/sites/default/files/2016-03/EU-Common-Position-96746CPSP.pdf",
+   "endSrc": "https://www.sipri.org/sites/default/files/2016-03/afghan_embargo_2002.pdf",
+   "from": "1996-12-17"
+  }
+ ],
+ "themes": [],
+ "gaps": "Not sourced (no EU act or date found): South Africa EC arms embargo end (the 1992 act covers gold coins and economic measures; the arms embargo was still in force in 1994 per Hansard); Haiti EU effective date of Regulation 2543/94 (only the listing was read); Rwanda EU embargo (searched twice, only the UN embargo and a 1994 Common Position 94/697/CFSP framework were found, with no embargo text); Yugoslavia: 1998 to 2000/01 measures (Common Position 98/240/CFSP, the 9 Oct 2000 oil and flight lift, the Feb 2001 position, Regulation 2156/2001 of 5 Nov 2001) need their own rows, not written; Kosovo and North Macedonia have no sourced row; Montenegro arms embargo not split out; Slovenia and Croatia exact end days not in sources; Syria (item 19, text only, not a row): EU 2011 measures first imposed 9 May 2011 (per the job); the economic sanctions were lifted by political decision on 20 May 2025 and the legal acts adopted 27-28 May 2025 (Decision (CFSP) 2025/1096 amends Decision 2013/255/CFSP and extends restrictive measures to 1 Jun 2026; the sectoral measures were lifted, except those tied to the Assad regime and security concerns). Source: https://north-africa-middle-east-gulf.ec.europa.eu/news/syria-eu-adopts-legal-acts-lift-economic-sanctions-syria-enacting-recent-political-agreement-2025-05-28_en . Whether Decision 2011/782/CFSP was repealed was not confirmed. Item 22 (Sudan, DR Congo) left out as in force. Item 23 (other ended EU regimes): Guinea arms embargo lifted by Decision 2014/213/CFSP (14 Apr 2014) but Decision 2010/638/CFSP remains in force, so left out as not ended; Tunisia (Decision 2011/72/CFSP) still in force; Burma/Myanmar partly lifted by Decision 2013/184/CFSP with the arms embargo kept, so not ended. Côte d'Ivoire start day (13 Dec 2004 in the job) and Maldives 2018 start day not confirmed. Libya 1992 and 1999 phases not split into rows. Syria arms-embargo 1986 start month from search text. Items 13 (Rwanda) and 1 (South Africa arms) remain open."
+}

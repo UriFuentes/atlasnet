@@ -1,0 +1,389 @@
+{
+ "sender": "eu",
+ "asOf": "2026-12-24",
+ "regimes": [
+  {
+   "id": "eu-south-africa-trade-1985",
+   "n": "South Africa",
+   "title": "Import ban: South Africa",
+   "to": "1992-01-27",
+   "measures": [
+    "trade"
+   ],
+   "legal": "Regulation (EEC) 3302/86, repealed by Regulation (EEC) 219/92",
+   "note": "Only the ban on importing gold coins has dates we could source.",
+   "src": "https://lagen.nu/celex/31986R3302",
+   "endSrc": "https://eur-lex.europa.eu/eli/reg/1992/219/oj/eng",
+   "from": "1986-10-27"
+  },
+  {
+   "id": "eu-yugoslavia-arms-croatia",
+   "n": "Croatia",
+   "title": "Arms embargo: former Yugoslavia",
+   "to": "2000-11-20",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 96/184/CFSP, lifted by Common Position 2000/722/CFSP",
+   "note": null,
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/croatia",
+   "endSrc": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/croatia",
+   "from": "1991-07"
+  },
+  {
+   "id": "eu-yugoslavia-arms-slovenia",
+   "n": "Slovenia",
+   "title": "Arms embargo: former Yugoslavia",
+   "to": "1998-08",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Lifted by Decision 1998/398/CFSP",
+   "note": null,
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/yugoslavia",
+   "endSrc": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/yugoslavia",
+   "from": "1991-07"
+  },
+  {
+   "id": "eu-yugoslavia-arms-bosnia",
+   "n": "Bosnia and Herzegovina",
+   "title": "Arms embargo: former Yugoslavia",
+   "to": "2006-01-23",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 96/184/CFSP, repealed by Common Position 2006/29/CFSP",
+   "note": null,
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/yugoslavia",
+   "endSrc": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/bosnia",
+   "from": "1991-07"
+  },
+  {
+   "id": "eu-yugoslavia-arms-serbia",
+   "n": "Serbia",
+   "title": "Arms embargo: former Yugoslavia",
+   "from": "1991-07",
+   "to": "2001-10-08",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 96/184/CFSP, lifted for the Federal Republic of Yugoslavia by Common Position 2001/719/CFSP",
+   "note": null,
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/yugoslavia",
+   "endSrc": "https://eur-lex.europa.eu/eli/compos/2001/719/oj/eng/pdf"
+  },
+  {
+   "id": "eu-yugoslavia-arms-montenegro",
+   "n": "Montenegro",
+   "title": "Arms embargo: former Yugoslavia",
+   "from": "1991-07",
+   "to": "2001-10-08",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 96/184/CFSP, lifted for the Federal Republic of Yugoslavia by Common Position 2001/719/CFSP",
+   "note": "Montenegro was part of the Federal Republic of Yugoslavia at the time.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/yugoslavia",
+   "endSrc": "https://eur-lex.europa.eu/eli/compos/2001/719/oj/eng/pdf"
+  },
+  {
+   "id": "eu-yugoslavia-arms-kosovo",
+   "n": "Kosovo",
+   "title": "Arms embargo: former Yugoslavia",
+   "from": "1991-07",
+   "to": "2001-10-08",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 96/184/CFSP, lifted for the Federal Republic of Yugoslavia by Common Position 2001/719/CFSP",
+   "note": "Kosovo was part of the Federal Republic of Yugoslavia at the time.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/yugoslavia",
+   "endSrc": "https://eur-lex.europa.eu/eli/compos/2001/719/oj/eng/pdf"
+  },
+  {
+   "id": "eu-fry-trade-1993-serbia",
+   "n": "Serbia",
+   "title": "Trade embargo: Federal Republic of Yugoslavia",
+   "to": "1996-12-09",
+   "measures": [
+    "embargo"
+   ],
+   "legal": "Regulation (EEC) 990/93, repealed by Regulation (EC) 2382/96",
+   "note": "Suspended in 1996 before it was repealed.",
+   "src": "https://eur-lex.europa.eu/eli/reg/1993/990",
+   "endSrc": "https://eur-lex.europa.eu/eli/reg/1996/2382/oj",
+   "from": "1993-04-26"
+  },
+  {
+   "id": "eu-fry-trade-1993-montenegro",
+   "n": "Montenegro",
+   "title": "Trade embargo: Federal Republic of Yugoslavia",
+   "to": "1996-12-09",
+   "measures": [
+    "embargo"
+   ],
+   "legal": "Regulation (EEC) 990/93, repealed by Regulation (EC) 2382/96",
+   "note": "Suspended in 1996 before it was repealed. Montenegro was part of the Federal Republic of Yugoslavia at the time.",
+   "src": "https://eur-lex.europa.eu/eli/reg/1993/990",
+   "endSrc": "https://eur-lex.europa.eu/eli/reg/1996/2382/oj",
+   "from": "1993-04-26"
+  },
+  {
+   "id": "eu-libya-first-1986",
+   "n": "Libya",
+   "title": "Sanctions: Libya (first period)",
+   "to": "2004-10-14",
+   "measures": [
+    "arms",
+    "trade"
+   ],
+   "legal": "Lifted by Common Position 2004/698/CFSP and Regulation (EC) 1786/2004",
+   "note": "The measures linked to the Lockerbie bombing were suspended in 1999.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/libya/libya-1986",
+   "endSrc": "https://inenuitvoer.sdu.nl/content/CELEX-32004R1786-20041016-ENG",
+   "from": "1986"
+  },
+  {
+   "id": "eu-iraq-trade-1990",
+   "n": "Iraq",
+   "title": "Trade embargo: Iraq",
+   "to": "2003-07-07",
+   "measures": [
+    "embargo"
+   ],
+   "legal": "Regulation (EEC) 2340/90, replaced by Regulation (EC) 1210/2003",
+   "note": "Carried out the UN embargo, which also covered occupied Kuwait.",
+   "src": "https://eur-lex.europa.eu/eli/reg/1990/2340/oj/eng",
+   "endSrc": "https://eur-lex.europa.eu/eli/reg/2003/1210/oj/eng",
+   "from": "1990-08-08"
+  },
+  {
+   "id": "eu-haiti-trade-1993",
+   "n": "Haiti",
+   "title": "Sanctions: Haiti (1993-94)",
+   "to": "1994-10-19",
+   "measures": [
+    "embargo",
+    "arms"
+   ],
+   "legal": "Regulation (EEC) 1608/93, repealed by Regulation (EC) 2543/94",
+   "note": "Carried out the UN embargo; suspended from September to October 1993.",
+   "src": "https://eur-lex.europa.eu/eli/reg/1993/1608",
+   "endSrc": "https://eur-lex.europa.eu/eli/reg/1994/1263",
+   "from": "1993-06-24"
+  },
+  {
+   "id": "eu-nigeria-1995",
+   "n": "Nigeria",
+   "title": "Sanctions: Nigeria",
+   "to": "1999-06-01",
+   "measures": [
+    "arms",
+    "travel"
+   ],
+   "legal": "Common Position 95/515/CFSP, repealed by Decision 1999/347/CFSP",
+   "note": null,
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/nigeria",
+   "endSrc": "https://www.sipri.org/sites/default/files/2016-03/1999347.pdf",
+   "from": "1995"
+  },
+  {
+   "id": "eu-indonesia-east-timor",
+   "n": "Indonesia",
+   "title": "Arms embargo: Indonesia",
+   "to": "2000-01-17",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 1999/624/CFSP",
+   "note": "Set for four months over the violence in East Timor and not renewed.",
+   "src": "https://www.sipri.org/sites/default/files/2016-03/1999624.pdf",
+   "endSrc": "https://api.parliament.uk/historic-hansard/written-answers/2000/jan/19/indonesia-arms-embargo",
+   "from": "1999-09-16"
+  },
+  {
+   "id": "eu-uzbekistan-2005",
+   "n": "Uzbekistan",
+   "title": "Sanctions: Uzbekistan",
+   "to": "2009-10-27",
+   "measures": [
+    "arms",
+    "travel"
+   ],
+   "legal": "Common Position 2005/792/CFSP; not renewed in October 2009",
+   "note": "Adopted after the killings in Andijan in May 2005. The visa ban ended in 2008.",
+   "src": "https://www.sipri.org/node/1495",
+   "endSrc": "https://www.jurist.org/news/2009/10/eu-lifts-final-sanctions-against/",
+   "from": "2005-11"
+  },
+  {
+   "id": "eu-cote-divoire-2004",
+   "n": "Côte d'Ivoire",
+   "title": "Sanctions: Côte d'Ivoire",
+   "to": "2016-06-09",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 2004/852/CFSP, ended by Decision (CFSP) 2016/917",
+   "note": "Carried out the UN embargo.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/cote",
+   "endSrc": "https://www.legislation.gov.uk/eudn/2016/917/data.html",
+   "from": "2004-12"
+  },
+  {
+   "id": "eu-liberia-2001",
+   "n": "Liberia",
+   "title": "Arms embargo: Liberia",
+   "to": "2016-06-20",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 2001/357/CFSP, ended by Decision (CFSP) 2016/994",
+   "note": "Carried out UN measures.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/liberia",
+   "endSrc": "https://eur-lex.europa.eu/eli/dec/2016/994/oj",
+   "from": "2001-05"
+  },
+  {
+   "id": "eu-sierra-leone-1998",
+   "n": "Sierra Leone",
+   "title": "Arms embargo: Sierra Leone",
+   "to": "2010-11-08",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 98/409/CFSP, ended by Decision 2010/677/CFSP",
+   "note": "Carried out UN measures.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/sierra_leone",
+   "endSrc": "https://eur-lex.europa.eu/eli/dec/2010/677",
+   "from": "1998-06"
+  },
+  {
+   "id": "eu-angola-unita-1997",
+   "n": "Angola",
+   "title": "Sanctions on UNITA",
+   "to": "2002-12-19",
+   "measures": [
+    "trade"
+   ],
+   "legal": "Common Position 97/759/CFSP, ended by Common Position 2002/991/CFSP",
+   "note": "Aimed at the UNITA movement; carried out UN measures.",
+   "src": "https://eur-lex.europa.eu/eli/compos/2002/991/oj/eng",
+   "endSrc": "https://eur-lex.europa.eu/eli/compos/2002/991/oj/eng",
+   "from": "1997"
+  },
+  {
+   "id": "eu-ethiopia-arms-1999",
+   "n": "Ethiopia",
+   "title": "Arms embargo: Ethiopia and Eritrea",
+   "to": "2001-05-31",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 1999/206/CFSP",
+   "note": "Expired on 31 May 2001.",
+   "src": "https://www.sipri.org/sites/default/files/2016-03/1999206.pdf",
+   "endSrc": "https://www.sipri.org/sites/default/files/2016-03/2001215.pdf",
+   "from": "1999-03"
+  },
+  {
+   "id": "eu-eritrea-arms-1999",
+   "n": "Eritrea",
+   "title": "Arms embargo: Ethiopia and Eritrea",
+   "to": "2001-05-31",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 1999/206/CFSP",
+   "note": "Expired on 31 May 2001.",
+   "src": "https://www.sipri.org/sites/default/files/2016-03/1999206.pdf",
+   "endSrc": "https://www.sipri.org/sites/default/files/2016-03/2001215.pdf",
+   "from": "1999-03"
+  },
+  {
+   "id": "eu-eritrea-2010",
+   "n": "Eritrea",
+   "title": "Sanctions: Eritrea",
+   "to": "2018-12-10",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Decision 2010/127/CFSP, ended by Decision (CFSP) 2018/1944",
+   "note": "Carried out UN measures.",
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/eritrea/EU_arms_embargo_on_Eritrea",
+   "endSrc": "https://eur-lex.europa.eu/eli/dec/2018/1944/oj",
+   "from": "2010-03-01"
+  },
+  {
+   "id": "eu-egypt-misappropriation-2011",
+   "n": "Egypt",
+   "title": "Misappropriation of state funds: Egypt",
+   "to": "2021-03-12",
+   "measures": [
+    "assets"
+   ],
+   "legal": "Decision 2011/172/CFSP, ended by Decision (CFSP) 2021/449",
+   "note": "Froze the assets of people held responsible for misusing Egyptian state funds.",
+   "src": "https://eur-lex.europa.eu/eli/dec/2011/172/oj",
+   "endSrc": "https://eur-lex.europa.eu/eli/reg/2021/445/oj/eng/pdf",
+   "from": "2011-03-21"
+  },
+  {
+   "id": "eu-maldives-2018",
+   "n": "Maldives",
+   "title": "Sanctions framework: Maldives",
+   "to": "2019-06-17",
+   "measures": [
+    "assets",
+    "travel"
+   ],
+   "legal": "Decision (CFSP) 2018/1006, ended by Decision (CFSP) 2019/993",
+   "note": "A legal framework; ended in 2019.",
+   "src": "https://www.consilium.europa.eu/pt/press/press-releases/2019/06/17/maldives-council-revokes-sanctions-framework/pdf/",
+   "endSrc": "https://www.consilium.europa.eu/pt/press/press-releases/2019/06/17/maldives-council-revokes-sanctions-framework/pdf/",
+   "from": "2018"
+  },
+  {
+   "id": "eu-comoros-anjouan-2008",
+   "n": "Comoros",
+   "title": "Sanctions: Anjouan authorities",
+   "to": "2008-07-24",
+   "measures": [
+    "assets"
+   ],
+   "legal": "Common Position 2008/187/CFSP, ended by Common Position 2008/611/CFSP",
+   "note": "Aimed at the authorities who then controlled the island of Anjouan.",
+   "src": "https://agenceurope.eu/en/bulletin/article/9711/11",
+   "endSrc": "https://eur-lex.europa.eu/eli/reg/2008/705/oj",
+   "from": "2008-03-03"
+  },
+  {
+   "id": "eu-syria-arms-1986",
+   "n": "Syria",
+   "title": "Arms embargo: Syria (1986-94)",
+   "to": "1994-11-28",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Declaration of the member states, November 1994",
+   "note": null,
+   "src": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/syria_LAS/eu-embargo-on-Syria",
+   "endSrc": "https://www.sipri.org/databases/embargoes/eu_arms_embargoes/syria_LAS/eu-embargo-on-Syria",
+   "from": "1986"
+  },
+  {
+   "id": "eu-afghanistan-taliban-1996",
+   "n": "Afghanistan",
+   "title": "Arms embargo: Afghanistan",
+   "to": "2002-05-27",
+   "measures": [
+    "arms"
+   ],
+   "legal": "Common Position 96/746/CFSP, replaced by Common Position 2002/402/CFSP",
+   "note": "Limited to Taliban-held territory from 2001.",
+   "src": "https://www.sipri.org/sites/default/files/2016-03/EU-Common-Position-96746CPSP.pdf",
+   "endSrc": "https://www.sipri.org/sites/default/files/2016-03/afghan_embargo_2002.pdf",
+   "from": "1996-12-17"
+  }
+ ]
+}

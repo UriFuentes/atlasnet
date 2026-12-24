@@ -1,5 +1,6 @@
 """Sanctions mode tests with made-up data. Needs the local server: python -m http.server 8765 --directory site (GLOBE_GL: see conftest.py)."""
 import json
+import pathlib
 import pytest
 from playwright.sync_api import sync_playwright
 
@@ -170,4 +171,24 @@ def test_phone_layout(browser):
       return [...document.querySelectorAll("#card .tab")].filter(b=>{const g=document.createRange();g.selectNodeContents(b);const t=g.getBoundingClientRect(),q=b.getBoundingClientRect();return t.right>q.right+1||t.right>r+1}).map(b=>b.textContent)})()''')
     assert over == [], over
     assert pg.errors == []
+    pg.context.close()
+
+
+def test_hover_arcs_are_handed_over_when_the_year_rests(page):
+    page.evaluate('__atlas.sanc.setYear(1995)')
+    assert page.evaluate('__atlas.world.arcsData().length') == 0
+    page.wait_for_function('__atlas.sanc.arcs().length>0&&__atlas.world.arcsData().length===__atlas.sanc.arcs().length', timeout=8000)
+
+
+def test_shipped_data_draws_every_programme(browser):
+    data = json.loads((pathlib.Path(__file__).resolve().parents[1] / 'site/data/sanctions.json').read_text(encoding='utf-8'))
+    pg = boot(browser, data=data)
+    now = {(r['by'], r['n']) for r in data['regimes'] if not r['to']}
+    assert len(pg.evaluate('__atlas.sanc.arcs()')) == len(now)
+    for n in ('Russia', 'Syria', 'Ukraine'):
+        pg.evaluate(f'__atlas.openCountry("{n}",true);document.querySelector(\'#card [data-tab="sanctions"]\')?.click()')
+        t = pg.inner_text('#card')
+        assert all(r['title'] in t for r in data['regimes'] if r['n'] == n and not r['to']), n
+        assert 'undefined' not in t and 'null' not in t
+    assert pg.errors == [], pg.errors
     pg.context.close()
