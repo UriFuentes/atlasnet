@@ -147,6 +147,19 @@ def test_desktop_close_and_mode_change(desk):
     desk.select_option('#mode', 'trade')
 
 
+def test_desktop_relations_and_back(desk):
+    """a chosen chokepoint is dropped on the way to Relations, and a chosen pair on the way back"""
+    openg(desk, 'suez')
+    desk.select_option('#mode', 'rel')
+    desk.wait_for_function('__atlas.rel.ready()', timeout=30000)
+    assert desk.evaluate('__atlas.S.trade.sel') is None and desk.evaluate('__atlas.trade.TR.meshes.every(m=>!m.visible)')
+    desk.evaluate("__atlas.rel.set('Japan','France')")
+    assert desk.inner_text('#sidehead') == 'RELATIONS' and desk.locator('#relslots').count() == 1
+    desk.select_option('#mode', 'trade')
+    assert desk.locator('#relslots').count() == 0 and desk.locator('#list .trg').count() == 24
+    assert desk.evaluate('__atlas.trade.TR.meshes.every(m=>m.visible)') and desk.locator('#side.open').count() == 0
+
+
 def test_phone_legend_tap_and_tabs(phone):
     assert phone.is_visible('#legend .trk') and phone.evaluate('document.documentElement.scrollWidth<=innerWidth')
     still(phone)
