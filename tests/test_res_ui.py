@@ -188,6 +188,22 @@ def test_leaving_the_mode(page):
     page.select_option('#mode', 'res')
 
 
+def test_overview_replaces_a_conflict_and_leaves_for_other_modes(page):
+    reset(page)
+    head = '()=>document.querySelector("#sidehead").textContent'
+    page.evaluate("async()=>{setMode('conf');while(!__atlas.conf.loaded())await new Promise(r=>setTimeout(r,50));setMode('res');await __atlas.conf.open(__atlas.conf.data().conflicts[0].id,false);__atlas.res.open()}")
+    assert page.evaluate('()=>__atlas.conf.state().sel') is None
+    assert page.evaluate(head) == 'COMMODITY'
+    for m in ('trade', 'rel', 'conf', 'econ'):
+        page.evaluate("m=>{setMode('res');__atlas.res.open();setMode(m)}", m)
+        assert page.evaluate('()=>[__atlas.S.mode,__atlas.S.res.dash,document.querySelector("#sidehead").textContent==="COMMODITY"&&document.body.classList.contains("sideopen")]') == [m, False, False]
+    page.evaluate("()=>{setMode('trade');openCountry('Japan',false)}")
+    assert page.eval_on_selector('#card [data-tab][aria-selected=true]', 'e=>e.dataset.tab') == 'trade'
+    page.evaluate("()=>setMode('res')")
+    assert page.eval_on_selector('#card [data-tab][aria-selected=true]', 'e=>e.dataset.tab') == 'resources'
+    assert page.errors == []
+
+
 def test_every_commodity_and_country_renders(page):
     bad = page.evaluate("""()=>{const out=[],R=__atlas.res;for(const c of R.data().commodities){R.set(c.id,'prod');R.open();if(/undefined|NaN|null/.test(document.querySelector('#card').innerText))out.push(c.id)}
       for(const n in __atlas.S.byName){const h=resCountryHTML(n);if(/undefined|NaN|>null/.test(h))out.push(n)}return out}""")
