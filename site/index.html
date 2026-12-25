@@ -247,7 +247,7 @@ body.un #count{opacity:.4}body.un .elg{background:rgba(8,11,15,.88);width:290px}
 .unr{display:grid;grid-template-columns:1fr auto;gap:12px;width:100%;padding:8px 0;border-bottom:1px solid var(--line);text-align:left;font-size:13px;line-height:1.4}.unr:hover span{color:#fff}.unr small{display:block;margin-top:2px;color:var(--dim);font:11px "IBM Plex Mono",monospace}.unv{display:inline-flex;align-items:center;gap:6px;align-self:start;font-style:normal;font-size:12px;white-space:nowrap}.unv.no{color:var(--dim)}
 .unlt{padding:0;text-align:left;font:13px/1.4 "IBM Plex Sans",system-ui,sans-serif;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.unlt:hover{text-decoration:underline}
 #unday::after{content:"▾";margin-left:8px;color:var(--dim)}#unday[aria-expanded=true]{border-color:var(--diplomacy)}
-#uncal{position:fixed;top:calc(var(--top) + 6px);right:58px;width:320px;padding:10px 12px 12px;background:rgba(10,13,18,.97);border:1px solid var(--line);border-radius:6px;font:12px "IBM Plex Mono",monospace;color:var(--ink)}#uncal[hidden]{display:none}
+#unveto[hidden]{display:none}#uncal{position:fixed;top:calc(var(--top) + 6px);right:58px;width:320px;padding:10px 12px 12px;background:rgb(10,13,18);border:1px solid var(--line);border-radius:6px;font:12px "IBM Plex Mono",monospace;color:var(--ink)}#uncal[hidden]{display:none}
 #uncal .calh{gap:6px}#uncal .calh select{height:34px;background:#12161c}#uncalm{flex:1}#uncalg button{line-height:1.15;padding:0}#uncalg small{display:block;font-size:10px;font-weight:400;color:var(--diplomacy)}#uncalg button[aria-pressed=true] small{color:#05070a}
 @media (max-width:760px){body.un .legend{display:flex!important;left:12px!important;right:12px!important}body.un .legend span{display:inline-flex!important}body.un .elg{width:100%}body.un.sideopen .legend,body.un #brief.up~.legend{display:none!important}.unlt{-webkit-line-clamp:2}body.un .wpk{grid-template-columns:1fr auto 1fr auto}#uncal{right:8px;width:min(340px,calc(100vw - 16px))}#unday{flex:none}}
 @media (max-width:480px){body.un .brand{display:none}body.un .ctrl select#mode{flex:0 1 104px}#unq{font-size:16px}}
@@ -1889,8 +1889,8 @@ function unArrived(){if(!S.un.id&&UN.rows[0])S.un.id=UN.rows[0].id;if(S.mode==='
 function unFile(k){const f=UN.meta.chunks[k][0];return UN.files[f]||(UN.files[f]=fetch('data/unvotes/'+f).then(r=>r.ok?r.json():Promise.reject()).then(o=>{for(const i in o)UN.votes.set(i,o[i]);UN.got.add(f)}).catch(()=>{delete UN.files[f];throw 0}))}
 const unVotes=r=>UN.votes.has(r.id)?Promise.resolve():unFile(UN.meta.chunks.findIndex(c=>r.d>=c[1]&&r.d<=c[2]));
 /* ---- the vote on the map: UN.on is the one painted, S.un.id the one wanted (its file may still be loading) ---- */
-function unPut(){const r=unRow();if(!r){unSync();return}
- unVotes(r).then(()=>{if(S.un.id===r.id&&UN.on!==r.id){UN.on=r.id;UN.bad=false;const s=UN.votes.get(r.id);UN.map=new Map(UN.meta.members.flatMap(([n],i)=>n&&s[i]!=='-'?[[n,s[i]]]:[]));unRepaint()}},
+function unPut(){const r=unRow();UN.bad=false;if(!r){unSync();return}
+ unVotes(r).then(()=>{if(S.un.id===r.id&&UN.on!==r.id){UN.on=r.id;const s=UN.votes.get(r.id);UN.map=new Map(UN.meta.members.flatMap(([n],i)=>n&&s[i]!=='-'?[[n,s[i]]]:[]));unRepaint()}},
   ()=>{if(S.un.id===r.id){UN.on=null;UN.bad=true;UN.map=new Map();unRepaint()}}).then(unSync);unSync()}
 function unSync(){UNH.n=null;if(S.mode!=='un')return;const f=document.activeElement,k=f&&f.dataset&&f.dataset.un;renderList();if(k){const e=[...$('#list').querySelectorAll('.uni')].find(q=>q.dataset.un===k);if(e)e.focus({preventScroll:true})}renderFilters();if(S.un.card&&!S.country&&!S.story&&!S.cmp.open)unRenderCard();else if(S.country&&S.ctab==='un')openCountry(S.country,false)}
 function paintUN(x,k){const M=UN.map,C=x===MAP.ctx?MAP.clip:null;if(x===MAP.ctx&&!C){UNQ.old=M;UNQ.q=[]}
@@ -1962,9 +1962,9 @@ $('#card').addEventListener('click',e=>{const q=s=>e.target.closest(s),g=q('[dat
  else if(q('[data-unm]')){S.un.more+=20;openCountry(S.country,false)}});
 /* ---- legend and hover ---- */
 function unLegend(){if(UN.failed)return `<div class="elg">${NOINFO}</div>`;const r=unRow();if(!r)return '';const ok=UN.on===r.id,s=ok&&UN.votes.get(r.id),part=s&&s.includes('?'),K=[...'YNAX'].filter(k=>!part||k==='N');
- return `<div class="elg unlg"><b>${r.i?'':'Latest vote · '}${esc(unSym(r))} · ${unDate(r.d)}</b><button class="unlt" data-unopen aria-label="Open the vote: ${esc(r.t)}">${esc(r.t)}</button>
+ return `<div class="elg unlg"><b>${esc(unSym(r))} · ${unDate(r.d)}</b><button class="unlt" data-unopen aria-label="Open the vote: ${esc(r.t)}">${esc(r.t)}</button>
   ${UN.bad?NOINFO:ok?`<div class="wpk">${K.map(k=>`<span><i style="background:${k==='X'?`repeating-linear-gradient(45deg,${UN_V.X[1]} 0 2px,transparent 2px 4px)`:UN_V[k][1]}"></i>${UN_V[k][0]}</span><em>${r.n['YNAX'.indexOf(k)]}</em>`).join('')}${part?`<span><i style="background:${UN_V['?'][1]}"></i>No information</span><em>${[...s].filter(c=>c==='?').length}</em>`:''}</div>`:'<div>Loading the roll call…</div>'}
-  <div class="wpn">${r.b?'Only the Council’s members are coloured.':'Uncoloured: not a member then.'}</div></div>`}
+  <div class="wpn">${r.i?'':'The latest recorded vote. '}${r.b?'Only the Council’s members are coloured.':'Uncoloured: not a member then.'}</div></div>`}
 $('#legend').addEventListener('click',e=>{if(e.target.closest('[data-unopen]'))unOpen()});
 const UNH={q:false,n:null};
 function unTip(n){const r=UN.byId.get(UN.on),i=UN.ix.get(n),v=r&&(i==null?'-':UN.votes.get(r.id)[i]);if(!v)return '';const w=i!=null&&unName(i,r.d).l;
@@ -1981,7 +1981,7 @@ function unSame(n){if(UN.same.has(n))return UN.same.get(n);const w=unWindow(),i=
  const o={...w,k,L:T.map(([a,b],j)=>[M[j][1],a,b,M[j][0]]).filter(q=>q[2]).sort((p,q)=>q[1]/q[2]-p[1]/p[2]||p[0].localeCompare(q[0]))};UN.same.set(n,o);return o}
 function unCountryHTML(n){if(UN.failed)return NOINFO;const wait='<div class="empty">Loading UN votes…</div>';if(!UN.done){unLoad();return wait}const i=UN.ix.get(n);if(i==null)return `<div class="empty">${esc(n)} is not a member state of the United Nations and has no vote there.</div>`;
  if(UN.cn!==n){UN.cn=n;S.un.more=10}const w=unWindow(),need=UN.meta.chunks.map((c,k)=>[c,k]).filter(([c])=>c[2]>w.a).map(q=>q[1]);
- if(UN.lost)return NOINFO;if(!need.every(k=>UN.got.has(UN.meta.chunks[k][0]))){Promise.all(need.map(unFile)).catch(()=>UN.lost=true).then(()=>{if(S.country===n&&S.ctab==='un')openCountry(n,false)});return wait}
+ if(UN.lost===n){UN.lost=null;return NOINFO}if(!need.every(k=>UN.got.has(UN.meta.chunks[k][0]))){Promise.all(need.map(unFile)).catch(()=>UN.lost=n).then(()=>{if(S.country===n&&S.ctab==='un')openCountry(n,false)});return wait}
  const mark=v=>`<em class="unv" style="--c:${UN_V[v][1]}"><i></i>${UN_V[v][0]}</em>`,line=(r,v)=>`<button class="unr" data-ungo="${esc(r.id)}"><span>${esc(r.t)}<small>${esc(unSym(r))} · ${unDate(r.d)}</small></span>${mark(v)}</button>`,cur=S.mode==='un'&&UN.byId.get(UN.on);let h='';
  if(cur){const v=UN.votes.get(cur.id)[i];h+=`<div class="lbl">THE VOTE ON THE MAP</div>`+(v==='-'?`<button class="unr" data-ungo="${esc(cur.id)}"><span>${esc(cur.t)}<small>${esc(unSym(cur))} · ${unDate(cur.d)}</small></span><em class="unv no">${cur.b?'Not on the Council':'Not a member then'}</em></button>`:line(cur,v))}
  const R=[];let more=false;for(const r of UN.rows){const s=UN.votes.get(r.id);if(r.d<=w.a)break;if(!s||s[i]==='-')continue;if(R.length===S.un.more){more=true;break}R.push(line(r,s[i]))}
