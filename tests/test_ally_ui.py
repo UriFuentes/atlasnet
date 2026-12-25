@@ -150,6 +150,9 @@ def test_toggle_persists(browser):
     ally_mode(pg)
     pg.click('#list [data-ally-t=aukus]')
     pg.reload()
+    pg.wait_for_function('window.__atlas&&__atlas.S.booted', timeout=90000)
+    assert pg.evaluate('()=>__atlas.S.mode') == 'news'  # the page always starts on News; the shown groups are kept
+    ally_mode(pg)
     pg.wait_for_function('()=>document.querySelectorAll("#list [data-ally-t]").length>0', timeout=60000)
     assert pg.evaluate('()=>document.querySelector("#list [data-ally-t=aukus]").getAttribute("aria-pressed")') == 'true'
     assert pg.evaluate('()=>__atlas.S.mode') == 'ally'
@@ -486,7 +489,7 @@ def test_group_dashboard_keeps_globe_centred(apage):
 
 
 def test_country_label_white_unless_news_overlay(browser):
-    pg = boot(browser, storage=[['atlas-mode', 'news'], ['atlas-ovl', '0']])
+    pg = boot(browser, storage=[['atlas-ovl', '0']])
     pg.wait_for_function('()=>__atlas.S.heat&&Object.keys(__atlas.S.heat).length')
     n = pg.evaluate('()=>Object.keys(__atlas.S.heat)[0]')
     bg = lambda: pg.evaluate('()=>getComputedStyle(document.querySelector(".tag .n")).backgroundColor')

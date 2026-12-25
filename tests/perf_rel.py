@@ -8,6 +8,7 @@ ARGS = [] if 'gpu' in sys.argv else ['--use-angle=swiftshader', '--enable-unsafe
 with sync_playwright() as p:
     b = p.chromium.launch(args=ARGS, headless='gpu' not in sys.argv)
     pg = b.new_page(viewport={'width': 1440, 'height': 900})
+    pg.add_init_script("window.__atlasBoot='skip'")  # no boot power-on while timing
     if os.environ.get('GLOBE_GL'):
         pg.route('**/globe.gl.min.js', lambda r: r.fulfill(path=os.environ['GLOBE_GL'], content_type='application/javascript'))
         pg.route('**/fonts.g*/**', lambda r: r.abort())
