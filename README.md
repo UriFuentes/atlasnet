@@ -32,6 +32,9 @@ tests/                Playwright screenshot and frame-timing scripts used during
 - **Economy**: globe recoloured by an indicator; Economy tab with 10-year charts, IMF forecasts (dotted), regional/world comparison, world ranks.
 - **Sanctions**: who sanctions whom since 1990, from the country programmes of the UN Security Council, the EU and the US Treasury; arcs, stripes and a timeline.
 - **Resources**: who produces and who imports 31 energy and mineral commodities; select a country to see its buyers or suppliers.
+- **UN votes**: recorded General Assembly and Security Council votes since 1946 on the map, with search and a calendar.
+- **Demographics**: UN median age, fertility, urban share and population, with a timeline to 2100.
+- **Overview** (News): plays the day's top stories like a broadcast. **Election Night**: a banner and page with sourced provisional results.
 - **Politics**: chamber seat charts with Party, Bloc (with an Overlay switch) and Alignment views; seats orbit between seatings.
 
 ## Data refresh
@@ -47,4 +50,4 @@ Politics changes to seats are applied only once election results are certified. 
 
 ## Sources
 
-AP, Reuters, AFP, BBC, Al Jazeera, DW, NPR, The Guardian (news) · Wikipedia, IPU Parline, official election bodies (politics) · IMF World Economic Outlook, World Bank WDI, ILOSTAT, UN Comtrade, BIS, central banks, S&P/Fitch/Moody's via Wikipedia, ExchangeRate-API (economy) · IMF PortWatch, US EIA, Verschuur et al. 2025, Eurostat searoute (trade routes) · Natural Earth (map).
+AP, Reuters, AFP, BBC, Al Jazeera, DW, NPR, The Guardian (news) · Wikipedia, IPU Parline, official election bodies (politics) · IMF World Economic Outlook, World Bank WDI, ILOSTAT, UN Comtrade, BIS, central banks, S&P/Fitch/Moody's via Wikipedia, ExchangeRate-API (economy) · IMF PortWatch, US EIA, Verschuur et al. 2025, Eurostat searoute (trade routes) · UN World Population Prospects and World Urbanization Prospects via Our World in Data (demographics) · UN Dag Hammarskjöld Library (UN votes) · Natural Earth (map).
