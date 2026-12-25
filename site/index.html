@@ -2663,13 +2663,13 @@ const THR={days:null,ix:null,fw:null,memo:null,from:null,all:false,nav:null,MAX:
   const now=new Set(w.own.filter(k=>THR.old(k.slice(0,10))).map(ym));if(NEWS.from&&e.date<NEWS.from){const d=new Date(e.date+'T00:00Z');d.setUTCDate(d.getUTCDate()+7);const m=d.toISOString().slice(0,7);if(m+'-01'<NEWS.from&&THR.st(m)!=='ok')now.add(m)}
   const wait=[...now].filter(m=>THR.st(m)!=='fail');if(wait.length)Promise.all(wait.map(m=>CAL.load(m))).then(()=>THR.paint(s));
   const deep=now.size||w.cut?'':w.miss.filter(k=>k<end&&THR.old(k.slice(0,10))).map(ym).sort().pop()||'',ask=deep?[deep]:[...now],
-   gone=[...new Set(w.miss.map(k=>k.slice(0,10)).filter(d=>d<end&&!THR.old(d)))].sort();
+   lost=a=>[...new Set(a.map(k=>k.slice(0,10)).filter(d=>d<end&&!THR.old(d)))].sort(),own=lost(w.own),gone=own.length?own:lost(w.miss);/* dates are named only for this story's own links, the ones DAY n counts */
   if(E.length===1&&!ask.length&&!gone.length)return '';
   let a=Math.max(0,up.length-THR.UP),b=Math.min(E.length,up.length+1+THR.DN);const cutn=E.length-(b-a)>1;if(!cutn||THR.all){a=0;b=E.length}
   const d=THR.day(e),st=ask.map(THR.st);
   return `<div class="lbl thrh"><span>DEVELOPING STORY</span>${d.n>1?`<span>DAY ${d.n}${d.cut?'+':''} · SINCE ${THR.dm(d.since)}</span>`:''}</div>
   <ol class="thr">${E.slice(a,b).map(x=>THR.row(x,x===e)).join('')}</ol>
-  ${gone.length?`<div class="thrn">Earlier coverage (${THR.dm(gone[0])}${gone.length>1?' to '+THR.dm(gone[gone.length-1]):''}) is not ${NEWS.db?'stored':'available'}.</div>`:''}
+  ${gone.length?`<div class="thrn">${own.length?`Earlier coverage (${THR.dm(own[0])}${own.length>1?' to '+THR.dm(own[own.length-1]):''}) is`:'Older briefings are'} not ${NEWS.db?'stored':'available'}.</div>`:''}
   <div class="thrf">${cutn?`<button class="btn" data-thrall aria-expanded="${THR.all}">${THR.all?'Show fewer':'Show all '+E.length}</button>`:''}${st.includes('fail')?`<span class="thrn" role="status">Could not load older briefings.</span><button class="btn" data-thrmore="${ask.join(' ')}">Retry</button>`:
    st.includes('wait')||now.size?'<span class="thrn" role="status">Loading older briefings…</span>':deep?`<button class="btn" data-thrmore="${deep}">Load older briefings</button>`:''}</div>`},
  html(s){const n=THR.nav;THR.nav=null;THR.from=n?n.from:null;THR.all=!!(n&&n.all);return `<div id="thr">${THR.body(s)}</div>`},
