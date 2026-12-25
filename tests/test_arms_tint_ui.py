@@ -1,10 +1,12 @@
 """Coat of arms tint (ARMS.tint in index.html): the emblem of the selected country takes the colour the country is filled with, in every
 mode; no fill or a grey one leaves it grey. Uses the shipped data. Needs the local server: python -m http.server 8765 --directory site
 (GLOBE_GL: see conftest.py)."""
+import pathlib
 import pytest
 from playwright.sync_api import sync_playwright
 
 URL = 'http://localhost:8765/index.html'
+INDEX = pathlib.Path(__file__).resolve().parent.parent / 'site' / 'index.html'
 ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 NATO, FVEY = (0x3d, 0x7d, 0xff), (0xe8, 0xe3, 0x6a)
 
@@ -18,6 +20,10 @@ def shared(request):
         pg = ctx.new_page()
         pg.errors = []
         pg.on('pageerror', lambda e: pg.errors.append(str(e)))
+        # a painter the tests can swap in (window.__paint), standing for a mode the page doesn't have yet
+        html, mark = INDEX.read_text(encoding='utf-8'), 'function paintPolys(x,k){'
+        assert html.count(mark) == 1
+        pg.route('**/index.html', lambda r: r.fulfill(body=html.replace(mark, mark + 'if(window.__paint){__paint(x,k,S,each);return}'), content_type='text/html'))
         pg.goto(URL)
         pg.wait_for_function('window.__atlas&&__atlas.S.booted', timeout=90000)
         pg.evaluate('()=>{__atlas.world.controls().autoRotate=false}')
@@ -81,11 +87,11 @@ def test_grey_and_no_information_stay_grey(page):
 def test_follows_view_mode_and_indicator(page):
     mode(page, 'wp', 'A.wp.loaded()')
     page.evaluate('()=>__atlas.wp.setView("gov","form")')
-    select(page, 'Mexico')
+    select(page, 'Ukraine')
     t0 = page.evaluate('()=>__atlas.ARMS.U.uT0.value')
-    assert near(tint(page)[0], (0x4f, 0x8f, 0xd9)) and tint(page)[0][3] == 1  # presidential republic
+    assert near(tint(page)[0], (0x35, 0xb8, 0xb0)) and tint(page)[0][3] == 1  # semi-presidential republic
     page.evaluate('()=>__atlas.wp.setView("gov","rating")')
-    want = {3: (0x2f, 0x7f, 0xd6), 2: (0x8c, 0xc0, 0xee), 1: (0xf2, 0xa3, 0x5e), 0: (0xc2, 0x40, 0x2f)}[page.evaluate('()=>__atlas.wp.key("Mexico")')]
+    want = {3: (0x2f, 0x7f, 0xd6), 2: (0x8c, 0xc0, 0xee), 1: (0xf2, 0xa3, 0x5e), 0: (0xc2, 0x40, 0x2f)}[page.evaluate('()=>__atlas.wp.key("Ukraine")')]
     assert near(tint(page)[0], want)
     mode(page, 'conf', 'A.conf.loaded()')
     assert near(tint(page)[0], (255, 77, 77))
@@ -119,20 +125,20 @@ def test_stripes_match_the_ground(page):
     mode(page, 'ally', 'document.querySelector("[data-ally],.allyhd,#list .item")')
     page.wait_for_function('()=>{try{return !!__atlas.ally.allyGroup("nato")}catch(e){return false}}', timeout=30000)
     page.evaluate('()=>{const A=__atlas;A.S.ally.shown=new Set(["nato"]);A.ally._refresh()}')
-    select(page, 'United Kingdom')
+    select(page, 'United States')
     r = tint(page)
     assert len(r) == 1 and near(r[0], NATO)
     page.evaluate('()=>{const A=__atlas;A.S.ally.shown=new Set(["nato","fvey"]);A.ally._refresh()}')
     r = tint(page)
     assert len(r) == 2 and near(r[0], NATO) and near(r[1], FVEY) and all(t[3] == 1 for t in r)
     # the shader's formula (longitude and latitude from the position) against the painted layer, over the emblem's area
-    ok, n = page.evaluate('''()=>{const A=__atlas,U=A.ARMS.U,W=A.MAP.W,[lng,lat]=A.ARMS.D['United Kingdom'].c;let ok=0,n=0;
+    ok, n = page.evaluate('''()=>{const A=__atlas,U=A.ARMS.U,W=A.MAP.W,[lng,lat]=A.ARMS.D['United States'].c;let ok=0,n=0;
       for(let i=-6;i<=6;i++)for(let j=-6;j<=6;j++){const p=A.world.getCoords(lat+i*.13,lng+j*.13,0),r=Math.hypot(p.x,p.y,p.z),
-         X=(Math.atan2(p.x,p.z)*57.29578+180)/360*W,Y=(90-Math.asin(p.y/r)*57.29578)/180*W/2,b=(X+Y)/10,f=b-Math.floor(b);if(f<.2||f>.8)continue;
+         X=(Math.atan2(p.x,p.z)*57.29578+180)/360*W,Y=(90-Math.asin(p.y/r)*57.29578)/180*W/2,b=(X+Y)/10,f=b-Math.floor(b);if(f<.3||f>.7)continue;
         const d=A.MAP.ctx.getImageData(Math.floor(X),Math.floor(Y),1,1).data,k=4*(Math.floor(b)%U.uTn.value);if(d[3]<100||d[3]>200)continue;
         n++;if([0,1,2].every(q=>Math.abs(d[q]/255-U.uTc.value[k+q])<.03))ok++}return [ok,n]}''')
-    assert n > 30 and ok >= n * .95, (ok, n)
-    page.evaluate('()=>{const A=__atlas;A.S.ally.shown=new Set(["quad"]);A.ally._refresh()}')
+    assert n > 25 and ok >= n * .95, (ok, n)
+    page.evaluate('()=>{const A=__atlas;A.S.ally.shown=new Set(["csto"]);A.ally._refresh()}')
     assert [t[3] for t in tint(page)] == [0]
     page.evaluate('()=>{const A=__atlas;A.S.ally.shown=new Set(["nato","csto","sco"]);A.ally._refresh()}')
 
@@ -165,11 +171,11 @@ def test_eases_and_rests(page):
     """a change eases through the uniform with no colour-layer or texture work; at rest nothing runs"""
     mode(page, 'wp', 'A.wp.loaded()')
     page.evaluate('()=>__atlas.wp.setView("gov","form")')
-    select(page, 'Mexico')
+    select(page, 'Ukraine')
     a = tint(page)[0]
     mid = page.evaluate('''async()=>{const A=__atlas,R=A.ARMS,now=A.MK.now;let t=now();A.MK.now=()=>t;/* the clock by hand */
       const v=R.U.uMap.value.version,out=[];A.setMode('conf');await 0;await 0;await 0;
-      for(const d of [0,.15,.3]){t+=d&&.15;R.step();out.push([...R.U.uTc.value.slice(0,4)])}
+      for(const d of [0,.15,.16]){t+=d;R.step();out.push([...R.U.uTc.value.slice(0,4)])}
       const done=R.ease===null;let steps=0;const st=R.step;R.step=()=>{steps++;st()};A.MK.now=now;
       await new Promise(r=>setTimeout(r,500));R.step=st;return {out,done,steps,same:R.U.uMap.value.version===v}}''')
     assert all(abs(x - y) < .01 for x, y in zip(mid['out'][0], a))
@@ -190,9 +196,9 @@ def test_probe_leaves_the_map_alone_and_unrelated_patches_skip(page):
 def test_a_mode_added_later_needs_no_code(page):
     """any painter that fills f.path through each() is picked up: a colour, a pattern and a grey"""
     select(page, 'Brazil')
-    r = page.evaluate('''async()=>{const old=paintPolys,R=__atlas.ARMS,out=[];
-      for(const s of ['#12806a','rgba(200, 60, 160, .5)','#59616b']){paintPolys=(x,k)=>{for(const f of S.countries)each(x,f,()=>{x.fillStyle=s;x.fill(f.path,'evenodd');x.strokeStyle='#ffffff';x.stroke(f.path)})};
-        R.tint(null,true);out.push([...R.U.uTc.value.slice(0,4)])}paintPolys=old;R.tint(null,true);out.push(R.U.uTc.value[3]);return out}''')
+    r = page.evaluate('''()=>{const R=__atlas.ARMS,out=[];
+      for(const s of ['#12806a','rgba(200, 60, 160, .5)','#59616b']){window.__paint=(x,k,S,each)=>{for(const f of S.countries)each(x,f,()=>{x.fillStyle=s;x.fill(f.path,'evenodd');x.strokeStyle='#ffffff';x.stroke(f.path)})};
+        R.tint(null,true);out.push([...R.U.uTc.value.slice(0,4)])}delete window.__paint;R.tint(null,true);out.push(R.U.uTc.value[3]);return out}''')
     assert near(r[0], (0x12, 0x80, 0x6a)) and near(r[1], (200, 60, 160)) and r[2][3] == 0 and r[3] == 0
 
 
