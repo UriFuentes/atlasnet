@@ -131,6 +131,20 @@ def test_changing_the_vote_patches_only_changed_countries(page):
     assert page.evaluate('__atlas.un.q.stats.patches') - p0 <= 8
 
 
+def test_patched_map_equals_a_full_repaint(page):
+    grab = '''()=>{const c=document.createElement("canvas");c.width=1024;c.height=512;const x=c.getContext("2d");x.drawImage(__atlas.MAP.cv,0,0,1024,512);return Array.from(x.getImageData(0,0,1024,512).data.filter((_,i)=>i%4<3))}'''
+    idle = '!__atlas.un.q.raf&&!__atlas.un.q.q.length&&!__atlas.MAP.q'
+    for i in ('201', '101', VETO1, '102'):                        # Council, Assembly and back: ~190 countries change each time
+        open_vote(page, i)
+    page.wait_for_function(idle)
+    a = page.evaluate(grab)
+    page.evaluate('__atlas.setMode("un")')                        # repaints everything
+    page.wait_for_function(idle)
+    page.wait_for_timeout(300)
+    b = page.evaluate(grab)
+    assert sum(abs(p - q) > 40 for p, q in zip(a, b)) < len(a) * .001
+
+
 def test_council_vote_and_veto(page):
     assert [vote(page, n) for n in ('China', 'Russia', 'Brazil', 'Germany')] == ['N', 'N', '?', None]
     open_vote(page, VETO1)
