@@ -332,6 +332,10 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
 .bootbox b{display:block;color:var(--ink);font-size:22px;letter-spacing:.4em;margin-bottom:14px}
 .bootbox .ok{color:var(--diplomacy)}
 .prog{height:2px;background:rgba(255,255,255,.08);margin-top:14px}.prog i{display:block;height:100%;width:0;background:var(--diplomacy);transition:width .3s}
+/* boot power-on (BOOT): the layer that holds the frame lines, flashes and carets; the text still to be typed is hidden by a highlight, not by changing the page */
+#bootfx{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden;contain:strict}
+#bootfx i,#bootfx u{position:absolute;left:0;top:0;opacity:0;background:var(--ink)}#bootfx u{will-change:transform}
+::highlight(boottype){color:transparent}
 /* phone */
 @media (max-width:760px){
  :root{--top:48px;--tick:36px}
@@ -1363,7 +1367,7 @@ function setMode(m){if(S.cmp.open||S.res.dash&&m!=='res')closeSide();const was=S
  if(m==='res'){loadRes();S.ctab='resources'}else if(S.ctab==='resources')S.ctab='news';
  if(m==='conf'){loadConf();S.ctab='conflict'}else{if(S.ctab==='conflict')S.ctab='news';if(S.conf.sel){confLeave();if($('#sidehead').textContent==='CONFLICT')closeSide()}}
  if(m==='trade'){loadCkp();S.ctab='trade'}else{if(S.ctab==='trade')S.ctab='news';if(was==='trade')TR.hide();if(tradeLeave()&&$('#sidehead').textContent==='CHOKEPOINT')closeSide()}
- try{localStorage.setItem('atlas-mode',m)}catch(e){}drawLayers(false);renderFilters();renderList();if(S.country)openCountry(S.country,false);if(m==='rel')relOpen();blip(m==='econ'?700:600,.05)}
+ drawLayers(false);renderFilters();renderList();if(S.country)openCountry(S.country,false);if(m==='rel')relOpen();blip(m==='econ'?700:600,.05)}
 $('#ind').innerHTML=Object.entries(IND).map(([k,v])=>`<option value="${k}">${esc(v.n)}</option>`).join('');$('#ind').value=S.ind;
 $('#mode').addEventListener('change',e=>setMode(e.target.value));
 $('#ind').addEventListener('change',e=>{S.ind=e.target.value;try{localStorage.setItem('atlas-ind',S.ind)}catch(x){}drawPolys();renderFilters();renderList();blip(880,.04)});
@@ -2639,6 +2643,73 @@ $('#cal').addEventListener('keydown',e=>CAL.key(e));
 $('#calg').addEventListener('click',e=>{const b=e.target.closest('[data-cal]');if(b&&b.getAttribute('aria-disabled')!=='true')CAL.pick(dayIx(b.dataset.cal))});
 $('#calprev').addEventListener('click',()=>CAL.go(-1));$('#calnext').addEventListener('click',()=>CAL.go(1));$('#callast').addEventListener('click',()=>CAL.pick(0));
 addEventListener('pointerdown',e=>{if(CAL.on()&&!e.target.closest('#cal,#day'))CAL.open(false)},{passive:true});
+/* ---------- BOOT ---------- the interface powers on after the loading screen
+   Frames draw in, then every element flickers on like a country lighting up on the globe (RV: on, off, on, off, a white flash, a fading glow)
+   while its text types itself behind a block caret. The page itself is never changed: elements are hidden and flickered by script
+   animations (opacity only, so they run on the compositor), text still to come is in place but made transparent by a highlight range
+   (screen readers have it all from the start; a browser without CSS highlights gets the flicker only), and lines, flashes and carets sit on
+   their own layer, #bootfx. A list or clock redrawn half-way simply shows its new text. The first click, key, wheel or touch ends it and
+   then does its job as usual. Only what is on screen takes part. A page that sets window.__atlasBoot='skip' before loading starts without it (tests). */
+const BOOT={on:false,ms:0,an:[],tx:[],t0:0,raf:0,tm:0,hl:null,fx:null,q:null,
+ calm:()=>matchMedia('(prefers-reduced-motion:reduce)').matches,
+ EV:['pointerdown','touchstart','wheel','keydown','click','input','change','resize'],
+ /* [seconds, opacity] of an element; the same beats for its white flash */
+ K:[[0,0],[.01,0],[.01,1],[.05,1],[.05,0],[.12,0],[.12,.8],[.17,.8],[.17,0],[.26,0],[.26,1],[.8,1]],
+ F:[[0,.5],[.05,.5],[.05,0],[.12,0],[.12,.4],[.17,.4],[.17,0],[.26,0],[.26,.9],[.4,.42],[.55,.16],[.8,0]],
+ play(){if(BOOT.on||window.__atlasBoot==='skip'||document.hidden)return;BOOT.on=true;for(const t of BOOT.EV)addEventListener(t,BOOT.skip,{capture:true,passive:true});
+  if(BOOT.calm()){for(const s of ['header','#brief','#legend','#cmptray','footer'])BOOT.run($(s),[{opacity:0},{opacity:1}],0,.5);BOOT.end(.6);return}
+  const fx=BOOT.fx=document.createElement('div');fx.id='bootfx';fx.setAttribute('aria-hidden','true');
+  BOOT.hl=window.Highlight&&CSS.highlights?new Highlight():null;BOOT.q=document.createRange();
+  const box=e=>{const r=e.getBoundingClientRect();return {x:r.left,y:r.top,r:r.right,b:r.bottom}},fy=box($('footer')).y,all=s=>[...document.querySelectorAll(s)],
+   on=(e,t,o={})=>{const c=o.clip||{x:0,y:0,r:innerWidth,b:innerHeight},b=box(e),r={x:Math.max(b.x,c.x),y:Math.max(b.y,c.y),r:Math.min(b.r,c.r),b:Math.min(b.b,c.b)};
+    if(r.r-r.x<2||r.b-r.y<2)return false;BOOT.run(e,BOOT.K.map(([a,v])=>({offset:a/.8,opacity:v})),t,.8);
+    if(!o.dark)BOOT.flash(r,t,getComputedStyle(e).borderRadius);if(!o.dark&&BOOT.hl&&/\w/.test(e.textContent))BOOT.text(e,t+.27);return true};
+  /* bars and panels: outline first, then the surface fades in; only small things flicker */
+  const H=box($('header')),B=box($('#brief'));B.b=Math.min(B.b,fy);
+  BOOT.line(H.x,H.b-1,H.r-H.x,1,.15,'0 0');BOOT.run($('header'),[{opacity:0},{opacity:1}],.2,.25);
+  BOOT.line(0,fy,innerWidth,1,.3,'100% 0');BOOT.run($('footer'),[{opacity:0},{opacity:1}],.4,.25);
+  if(B.b-B.y>2){BOOT.line(B.x,B.y,B.r-B.x,1,.4,'0 0');BOOT.line(B.r-1,B.y,1,B.b-B.y,.5,'0 0');BOOT.line(B.x,B.b-1,B.r-B.x,1,.4,'100% 0');BOOT.line(B.x,B.y,1,B.b-B.y,.5,'0 100%')}
+  BOOT.run($('#brief'),[{opacity:0},{opacity:1}],.65,.25);
+  on($('.brand b'),.3);on($('.live'),.45);
+  let i=0;for(const e of all('.status>span'))if(on(e,.5+i*.07))i++;
+  i=0;for(const e of $('.ctrl').children)if(on(e,.6+i*.07))i++;
+  const pan={x:Math.max(0,B.x),y:B.y,r:B.r,b:B.b};on($('#briefhead'),.8,{clip:pan});
+  i=0;for(const e of $('#filters').children)if(on(e,.95+i*.05,{clip:pan}))i++;
+  const L=box($('#list')),list={...pan,y:Math.max(L.y,B.y),b:Math.min(L.b,B.b)},rows=[...$('#list').children].filter(e=>{const r=e.getBoundingClientRect();return r.bottom>list.y&&r.top<list.b-1});
+  rows.forEach((e,k)=>on(e,1.15+k*Math.min(.11,1/rows.length),{clip:list}));
+  i=0;for(const e of [...$('#legend').children,...$('#cmptray').children])if(on(e,1.05+i*.07))i++;
+  on($('.tlabel'),.9);on($('#track'),1.2,{dark:true});
+  document.body.append(fx);if(BOOT.hl)CSS.highlights.set('boottype',BOOT.hl);
+  MK.next=Math.max(MK.next,MK.now()+1.3);/* the stories lock on over the globe while their headlines type */
+  /* one clock for all, started after the first paint: the map's first paint is heavy and would swallow the beginning */
+  BOOT.raf=requestAnimationFrame(()=>{BOOT.raf=requestAnimationFrame(()=>{const t=BOOT.t0=document.timeline.currentTime;for(const a of BOOT.an)a.startTime=t;BOOT.end(T+.05);BOOT.tick()})});
+  const T=Math.max(...BOOT.tx.map(x=>x.at+x.dur+.14),...BOOT.an.map(a=>a.effect.getComputedTiming().endTime/1000));BOOT.end(T+3)/* in case no frame comes */},
+ run(e,k,at,dur,fill='backwards'){BOOT.an.push(e.animate(k,{delay:at*1000,duration:dur*1000,fill,easing:'linear'}))},
+ box(x,y,w,h){const e=document.createElement('i');e.style.cssText=`width:${w}px;height:${h}px;transform:translate(${x}px,${y}px)`;BOOT.fx.append(e);return e},
+ line(x,y,w,h,at,org){const e=BOOT.box(0,0,w,h),s=w>h?'scaleX(':'scaleY(';e.style.left=x+'px';e.style.top=y+'px';e.style.transformOrigin=org;
+  BOOT.run(e,[{transform:s+'0)',opacity:.75},{transform:s+'1)',opacity:.75,offset:.5,easing:'ease-out'},{transform:s+'1)',opacity:0}],at,.8,'none')},
+ /* the bigger the area, the fainter the flash */
+ flash(r,at,rad){const w=r.r-r.x,h=r.b-r.y,p=Math.max(.04,Math.min(.4,2600/(w*h)));const e=BOOT.box(r.x,r.y,w,h);e.style.borderRadius=rad;BOOT.run(e,BOOT.F.map(([a,v])=>({offset:a/.8,opacity:+(v*p).toFixed(3)})),at,.8,'none')},
+ text(e,at){const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT),N=[];let n,len=0;
+  while(n=w.nextNode()){const p=n.parentElement;if(!n.data.trim()||!p.getClientRects().length)continue;const c=getComputedStyle(p);N.push({n,at:len,fs:parseFloat(c.fontSize),col:c.color});len+=n.length}
+  if(!len)return;const r=document.createRange(),z=N[N.length-1].n;r.setStart(N[0].n,0);r.setEnd(z,z.length);BOOT.hl.add(r);const c=document.createElement('u');BOOT.fx.append(c);
+  BOOT.tx.push({N,len,at,dur:Math.max(.22,Math.min(.75,len*.016)),r,c,i:-1,k:null})},
+ /* only the elements typing right now do anything, and only when a letter is added: all reads first, then the writes */
+ tick(){BOOT.raf=requestAnimationFrame(BOOT.tick);const t=(document.timeline.currentTime-BOOT.t0)/1000,W=[];
+  BOOT.tx=BOOT.tx.filter(x=>{if(t<x.at)return true;if(x.i<0&&sfx&&AC)try{RV.click(AC.currentTime+.005,.012)}catch(e){}
+   const i=Math.min(x.len,Math.ceil((t-x.at)/x.dur*x.len)),gone=!x.N.every(o=>o.n.isConnected);
+   if(gone||t>x.at+x.dur+.14){BOOT.hl.delete(x.r);W.push([x.c,null]);return false}
+   if(i===x.i)return true;x.i=i;let k=0;while(k<x.N.length-1&&x.N[k+1].at<=i)k++;const o=x.N[k],p=Math.min(i-o.at,o.n.length);
+   BOOT.hl.delete(x.r);if(i<x.len){x.r.setStart(o.n,p);BOOT.hl.add(x.r)}
+   const end=p===o.n.length;BOOT.q.setStart(o.n,end?p-1:p);BOOT.q.setEnd(o.n,end?p:p+1);const b=BOOT.q.getClientRects()[0];if(b&&b.width)W.push([x.c,o,end?b.right:b.left,b.top+b.height/2,x]);return true});
+  for(const [c,o,x,y,q] of W){if(!o){c.remove();continue}if(q.k!==o){q.k=o;c.style.cssText=`opacity:1;background:${o.col};width:${(o.fs*.58).toFixed(1)}px;height:${(o.fs*1.12).toFixed(1)}px`}
+   c.style.transform=`translate(${x.toFixed(1)}px,${(y-o.fs*.56).toFixed(1)}px)`}},
+ end(s){BOOT.ms=s*1000;clearTimeout(BOOT.tm);BOOT.tm=setTimeout(BOOT.finish,BOOT.ms)},
+ finish(){if(!BOOT.on)return;BOOT.on=false;clearTimeout(BOOT.tm);cancelAnimationFrame(BOOT.raf);for(const t of BOOT.EV)removeEventListener(t,BOOT.skip,{capture:true});
+  for(const a of BOOT.an)a.cancel();BOOT.an=[];BOOT.tx=[];if(BOOT.hl)CSS.highlights.delete('boottype');BOOT.hl=null;if(BOOT.fx)BOOT.fx.remove();BOOT.fx=null},
+ /* cut short: markers still queued for their entrance start now */
+ skip(){if(!BOOT.on)return;BOOT.finish();const now=MK.now();MK.next=now;for(const m of MK.L)if(m.t0>now)m.on=undefined}};
+window.__atlas.boot=BOOT;
 /* ---------- load ---------- */
 (async()=>{try{
  log('Loading news feed');bar(.1);S.news=await getJSON('data/news.json','news feed');log('News feed',true);bar(.3);
@@ -2649,7 +2720,7 @@ addEventListener('pointerdown',e=>{if(CAL.on()&&!e.target.closest('#cal,#day'))C
  log('Loading cities');S.cities=await getJSON('data/cities.json','cities');prepCities();log('Cities',true);bar(.85);requestAnimationFrame(drawLabels);
  const u=new Date(S.news.updated);$('#upd').textContent=isNaN(u)?'—':u.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/Puerto_Rico'})+' AST';
  log('Rendering globe');bar(1);size();
- setTimeout(()=>{$('#boot').classList.add('gone');loadElIndex();S.booted=true;setDay(0);CMP.restore();try{const m=localStorage.getItem('atlas-mode');if(m==='econ'||m==='ally'||m==='sanc'||m==='conf'||m==='wp'||m==='trade'||m==='rel'||m==='res')setMode(m)}catch(e){}world.pointOfView({lat:24,lng:-30,altitude:2.4},0);world.pointOfView({lat:30,lng:20,altitude:2.2},2600)},500);
+ setTimeout(()=>{$('#boot').classList.add('gone');loadElIndex();S.booted=true;setDay(0);CMP.restore();$('#mode').value=S.mode;/* always News; a reload may have refilled the menu */BOOT.play();world.pointOfView({lat:24,lng:-30,altitude:3},0);world.pointOfView({lat:30,lng:20,altitude:2.2},BOOT.calm()?0:2600)},500);
 }catch(err){log('Error: '+err.message)}})();
 function bbox(g){let a=[180,90,-180,-90];const walk=c=>{if(typeof c[0]==='number'){a[0]=Math.min(a[0],c[0]);a[1]=Math.min(a[1],c[1]);a[2]=Math.max(a[2],c[0]);a[3]=Math.max(a[3],c[1])}else c.forEach(walk)};walk(g.coordinates);return a}
 }

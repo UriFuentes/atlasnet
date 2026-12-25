@@ -260,7 +260,10 @@ def test_phone_and_saved_pair(browser):
     assert pg.evaluate('()=>!document.querySelector("#brief").classList.contains("up")&&__atlas.sideOn()')
     assert pg.evaluate('()=>document.documentElement.scrollWidth<=innerWidth&&[...document.querySelectorAll(".ctrl>*")].every(e=>e.hidden||e.getBoundingClientRect().right<=innerWidth)')
     pg.reload()
-    pg.wait_for_function('window.__atlas&&__atlas.S.booted&&__atlas.S.mode==="rel"', timeout=90000)
+    pg.wait_for_function('window.__atlas&&__atlas.S.booted', timeout=90000)
+    assert pg.evaluate('()=>[__atlas.S.mode,__atlas.sideOn()]') == ['news', False]  # always starts on the news screen; the pair is kept
+    pg.select_option('#mode', 'rel')
+    loaded(pg)
     assert pg.evaluate('()=>[__atlas.S.rel.a,__atlas.S.rel.b]') == ['France', 'Germany']
     assert pg.errors == []
     pg.context.close()
