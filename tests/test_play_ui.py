@@ -280,7 +280,7 @@ def test_day_change_and_live_news(page):
     page.evaluate('__atlas.play.go(0)')
     assert page.text_content('#play .plt') == 'Made-up headline old1' and st(page, 'S.day') == 2
     page.evaluate("()=>{const S=__atlas.S;S.news.days.shift();S.day=1}")
-    page.evaluate("document.querySelector('#callast').click()")        # a day picked in the calendar ends it
+    page.evaluate("()=>{document.querySelector('#day').click();document.querySelector('#callast').click()}")  # a day picked in the calendar ends it
     assert st(page, '[S.play,S.day]') == [None, 0]
 
 
