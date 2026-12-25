@@ -120,6 +120,20 @@ select,.btn{white-space:nowrap;height:34px;border:1px solid var(--line);backgrou
 .src a{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px;overflow-wrap:anywhere}
 .src a span{color:var(--dim);font:12px "IBM Plex Mono",monospace;white-space:nowrap}
 .src a:hover{color:var(--diplomacy)}
+/* story threads: timeline in the story card, day marks in the list, way back */
+.thrh{display:flex;justify-content:space-between;gap:10px}
+.thr{list-style:none;margin:0;padding:0}.thr li{position:relative}
+.thr li::before{content:'';position:absolute;left:60px;top:0;bottom:0;width:1px;background:rgba(255,255,255,.18)}.thr li:first-child::before{top:14px}.thr li:last-child::before{bottom:auto;height:14px}.thr li:only-child::before{display:none}
+.thr li>*{display:grid;grid-template-columns:47px 9px 1fr;gap:9px;width:100%;padding:7px 6px 7px 0;text-align:left;border-radius:4px;font-size:13px;line-height:1.35}
+.thr time{font:11px/1.5 "IBM Plex Mono",monospace;color:var(--dim);white-space:nowrap}.thr time small{display:block;font-size:10px;line-height:1.2}.thr .pips{display:flex;margin-top:4px}
+.thr li>*>i{position:relative;width:9px;height:9px;margin-top:4px;border-radius:50%;background:var(--c)}.thr i.via{background:#0b0e13;border:2px solid var(--c)}
+.thr li>*>span{color:#b4bac1;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.thr .on{background:rgba(255,255,255,.05)}.thr .on>span{color:var(--ink);font-weight:500}.thr .on time{color:var(--ink)}.thr .on>i{box-shadow:0 0 0 3px rgba(5,7,10,.9),0 0 0 4px var(--c)}
+.thr button:hover{background:rgba(255,255,255,.05)}.thr button:hover>span{color:var(--ink)}
+.thrf{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.thrf .btn{margin-top:8px}.thrn{color:var(--dim);font-size:12px;margin-top:8px}
+.thrb{position:sticky;top:-4px;z-index:2;display:flex;align-items:center;gap:10px;width:100%;min-height:38px;margin:0 0 10px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:#10151c;text-align:left;font-size:12px}
+.thrb b{flex:none;font:500 12px "IBM Plex Mono",monospace;color:var(--diplomacy)}.thrb span{color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.thrb:hover{border-color:var(--diplomacy)}
+.thm{margin-left:auto;flex:none;font-size:10px;letter-spacing:.04em;border:1px solid var(--line);border-radius:3px;padding:0 4px}
 .tabs{display:grid;grid-template-columns:repeat(4,1fr);margin:10px 0 6px}/* four a row: seven tabs don't fit one line */
 .tab{padding:7px 2px;font-size:13px;text-align:center;color:var(--dim);border-bottom:2px solid var(--line)}
 .tab[aria-selected=true]{color:var(--ink);border-color:var(--diplomacy)}
@@ -1052,7 +1066,7 @@ function _renderFilters(){if(S.mode==='trade'){$('#filters').innerHTML='';$('#le
 $('#legend').addEventListener('click',e=>{if(!e.target.closest('[data-ov]'))return;S.ov=!S.ov;renderFilters();drawPolys();newsArcs();blip(S.ov?900:500,.05)});
 function sorted(list){return [...list].sort((a,b)=>b.level-a.level||(a.cat==='other')-(b.cat==='other'))}
 function renderList(){if(S.mode==='trade'){$('#bdate').textContent=CKP&&!CKP.failed?CKP.points.length+' CHOKEPOINTS':'';$('#bcount').textContent='';$('#list').innerHTML=renderTradeList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='TRADE ROUTES · ';return}if(S.mode==='res'){const c=resC();$('#bdate').textContent=c?c.n.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=resList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='RESOURCES · ';return}if(S.mode==='rel'){$('#bdate').textContent=S.rel.a?S.rel.a.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=relList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent=S.rel.a?'RELATIONS · ':'RELATIONS';return}if(S.mode==='wp'){$('#bdate').textContent=WP_VIEWS[S.wp.view].toUpperCase();$('#bcount').textContent='';$('#list').innerHTML=wpList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='POLITICS · ';return}if(S.mode==='conf'){$('#bdate').textContent=CONF&&!CONF.failed?confHead():'';$('#bcount').textContent='';$('#list').innerHTML=renderConfList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='CONFLICT · ';return}if(S.mode==='ally'){$('#bdate').textContent=ALLY&&!ALLY.failed?S.ally.shown.size+' SHOWN':'';$('#bcount').textContent='';yearPut($('#list'),renderAllyList(),S.ally.year);const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ALLIANCES · ';return}if(S.mode==='sanc'){$('#bdate').textContent=SANC&&!SANC.failed?S.sanc.shown.size+' OF '+SANC.senders.length+' LISTS':'';$('#bcount').textContent='';yearPut($('#list'),renderSancList(),S.sanc.year);const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='SANCTIONS · ';return}if(S.mode==='econ'){$('#bdate').textContent=ECO?IND[S.ind].n.toUpperCase():'';$('#bcount').textContent='';$('#list').innerHTML=ecoRankList();const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='ECONOMY · ';return}{const b=$('#briefhead span');if(b&&b.firstChild)b.firstChild.textContent='DAILY BRIEFING · ';if(S.news&&S.news.days[S.day])$('#bdate').textContent=fmtDate(S.news.days[S.day].date)}const v=sorted(visible());$('#bcount').textContent=v.length+' / '+stories().length;$('#count').textContent=v.length;
- $('#list').innerHTML=v.length?v.map(s=>`<button class="item${S.story===s?' on':''}" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span></span></span></button>`).join(''):'<div class="empty" style="padding:18px 14px">No stories match these filters.</div>';
+ $('#list').innerHTML=v.length?v.map(s=>`<button class="item${S.story===s?' on':''}" data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><span class="bar"></span><span><h3>${esc(s.headline)}</h3><span class="meta">${pips(s.level,CATS[s.cat].c)}<span>${esc(s.place)}</span>${THR.mark(s)}</span></span></button>`).join(''):'<div class="empty" style="padding:18px 14px">No stories match these filters.</div>';
  const t=sorted(visible());const items=t.map(s=>`<button data-id="${esc(s.id)}" style="--c:${CATS[s.cat].c}"><i></i>${esc(s.headline)}</button>`).join('');$('#track').innerHTML=items+items}
 function find(id){return stories().find(s=>s.id===id)}
 /* fitAlt: camera altitude that makes a country's main land fill about FIT of the view. Land = the largest piece, or every piece
@@ -1074,13 +1088,12 @@ function fitBox(w,h){const tv=Math.tan(world.camera().fov*Math.PI/360),H=Math.ma
 function fly(lat,lng,alt=1.55){ctr.autoRotate=false;world.pointOfView({lat,lng,altitude:alt},1300)}
 function openStory(s,go){cmpLeave();ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel)confLeave();tradeLeave();const prev=S.country;S.story=s;drawPolys();if(newsMode())newsArcs();S.country=null;sancSync();world.htmlElementsData([]);blip(980,.07);
  const c=CATS[s.cat].c;$('#sidehead').textContent=s.space?'STORY · ORBIT':'STORY';
- const thread=(s.thread||[]).map(t=>`<button class="ct" style="--c:${c}" data-day="${esc(t.date)}" data-sid="${esc(t.id)}">${esc(t.date)}</button>`).join('');
- $('#card').innerHTML=`<div class="cat" style="--c:${c}"><i></i>${esc(CATS[s.cat].n)} · ${pips(s.level,c)}</div>
+ $('#card').innerHTML=`${THR.bar()}<div class="cat" style="--c:${c}"><i></i>${esc(CATS[s.cat].n)} · ${pips(s.level,c)}</div>
  <h2>${esc(s.headline)}</h2><div class="coord">${esc(s.place)} · ${fmtLL(s.lat,s.lng)} · ${esc(S.news.days[S.day].date)}</div><br>
  <p>${esc(s.summary)}</p><div class="why" style="--c:${c}"><b>WHY IT MATTERS</b>${esc(s.why)}</div>
+ ${THR.html(s)}
  <div class="lbl">COUNTRIES INVOLVED</div><div class="cts">${s.countries.map(n=>`<button class="ct" style="--c:${c}" data-country="${esc(n)}">${esc(n)}</button>`).join('')}</div>${confStoryLinks(s)}${tradeStoryLinks(s)}
  <div class="lbl">SOURCES</div><div class="src">${s.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}<span>open ↗</span></a>`).join('')}</div>
- <div class="lbl">DEVELOPING STORY</div>${thread?`<div class="cts">${thread}</div>`:'<div class="soon">No earlier coverage in the last 7 days yet.</div>'}
  <div class="soon" style="margin-top:14px">${esc(S.news.note||'')}</div>`;
  openSide();renderList();hlRedraw(prev,null);S.res.dash=false;resSync();if(go)fly(s.lat,s.lng,s.space?2.1:1.5)}
 function fmtLL(lat,lng){return `${Math.abs(lat).toFixed(2)}°${lat>=0?'N':'S'} ${Math.abs(lng).toFixed(2)}°${lng>=0?'E':'W'}`}
@@ -2538,7 +2551,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-cmpt],[dat
 /* a change of what the globe should show ends the comparison (the pins stay in the tray) */
 for(const s of ['#ind','#wpv','#resc'])$(s).addEventListener('change',()=>{if(S.cmp.open)closeSide()});
 addEventListener('resize',()=>{if(S.cmp.pins.length)cmpTray()});
-window.__atlas={sanc:{loaded:()=>!!SANC,state:sancState,targets:sancTargets,arcs:sancArcs,setYear:sancSetYear,open:openSender,_stats:SANC_STATS,_setData:d=>{SANC=JSON.parse(JSON.stringify(d));sancIndex();sancRefresh()}},trade:{TR,loaded:()=>!!CKP,data:()=>CKP,open:openGate,flow:tradeFlow,tipHTML:n=>TR.cTip(n),_setData:(a,t,l)=>trdSet(a,t,l)},res:{loaded:()=>!!RES,data:()=>RES,set:resSet,map:()=>Object.fromEntries(resMap().m),links:n=>{const L=resLinks(n);return L&&{kind:L.kind,m:[...L.m]}},arcs:resArcs,tip:resTip,open:openRes,_q:RESQ,_setData:d=>{resUse(JSON.parse(JSON.stringify(d)));resRefresh();resFull();resSetArcs()}},rel:{REL,set:relSet,pick:relPick,links:relPair,ready:relReady},S,FIND,ECAL,fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,setMode,cmp:CMP,sideOn,STK,openStory,openCountry,wp:{loaded:()=>!!(WP&&POL),row:wpRow,key:wpKey,years:wpYears,tipHTML:wpTipHTML,setView:wpSetView,_setData:d=>{WP=JSON.parse(JSON.stringify(d));wpRefresh()}},conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
+window.__atlas={get thr(){return THR},sanc:{loaded:()=>!!SANC,state:sancState,targets:sancTargets,arcs:sancArcs,setYear:sancSetYear,open:openSender,_stats:SANC_STATS,_setData:d=>{SANC=JSON.parse(JSON.stringify(d));sancIndex();sancRefresh()}},trade:{TR,loaded:()=>!!CKP,data:()=>CKP,open:openGate,flow:tradeFlow,tipHTML:n=>TR.cTip(n),_setData:(a,t,l)=>trdSet(a,t,l)},res:{loaded:()=>!!RES,data:()=>RES,set:resSet,map:()=>Object.fromEntries(resMap().m),links:n=>{const L=resLinks(n);return L&&{kind:L.kind,m:[...L.m]}},arcs:resArcs,tip:resTip,open:openRes,_q:RESQ,_setData:d=>{resUse(JSON.parse(JSON.stringify(d)));resRefresh();resFull();resSetArcs()}},rel:{REL,set:relSet,pick:relPick,links:relPair,ready:relReady},S,FIND,ECAL,fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,setMode,cmp:CMP,sideOn,STK,openStory,openCountry,wp:{loaded:()=>!!(WP&&POL),row:wpRow,key:wpKey,years:wpYears,tipHTML:wpTipHTML,setView:wpSetView,_setData:d=>{WP=JSON.parse(JSON.stringify(d));wpRefresh()}},conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
 function stopEl(){if(!S.el)return;S.el=null;ARMS.suspend(false);hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;x.lineJoin='round';
@@ -2576,7 +2589,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-id],[data-
  if(t.dataset.polmode){blip(820,.04);const v=t.dataset.polmode;setPolMode(v==='bloc'?(S.ovl?'overlay':'bloc'):(S.ovl?'align':'party'));return}
  if(t.dataset.k){const k=t.dataset.k;S.on.has(k)?S.on.delete(k):S.on.add(k);if(!S.on.size)S.on.add(k);blip(S.on.has(k)?900:500,.05);renderFilters();renderList();drawLayers(false);if(S.country)openCountry(S.country,false);return}
  if(t.dataset.country){openCountry(t.dataset.country,true);return}
- if(t.dataset.day){const {day,sid}=t.dataset,from=S.story,go=()=>{const i=dayIx(day);if(i<0||S.story!==from)return;setDay(i);const s=find(sid);if(s)openStory(s,true)};if(dayIx(day)>=0)go();else CAL.load(day.slice(0,7)).then(go);return}
+ if(t.dataset.day){THR.go(t.dataset.day,t.dataset.sid);return}
  const s=find(t.dataset.id);if(s)openStory(s,true)});
 $('#briefhead').addEventListener('click',()=>{if(mobile()){$('#brief').classList.toggle('up');if(S.mode==='rel')offset()}});
 const dayIx=date=>S.news.days.findIndex(d=>d.date===date);
@@ -2598,6 +2611,80 @@ async function liveNews(){
   const [q,m]=got,n=NEWS.add(q.docs);NEWS.db=db;if(q.docs.length===7)NEWS.from=q.docs[6].data().date;
   const md=m&&m.exists!==false?m.data():null;if(md&&md.updated&&!(new Date(md.updated)<new Date(S.news.updated)))S.news.updated=md.updated;
   log('Live feed · '+n+' days',true)}catch(e){log('Live feed unavailable · using saved feed')}}
+
+/* ---------- STORY THREADS ----------
+   Timeline in the story card (#thr): the same developing story in other briefings, newest first, and "DAY n" marks in the left list.
+   A story's own `thread` holds only its latest few earlier reports, so the walk goes on from there: every direct target is shown, then
+   at most one story a day from the threads of what is already in, and only while it stays on the subject (THR.near: it shares a
+   country with the open story and its words match that story, or match a direct target even better). Without that test a walk soon
+   ends at another story: roundups and summits link everything. Later reports come from the same links read backwards (THR.fw) over
+   the loaded days. A link only ever goes to an earlier day, so nothing can loop.
+   Days older than the loaded ones: the months of direct targets load by themselves, further ones by button. Reports whose briefing
+   isn't in the database are named in one line, never linked. days = the S.news.days array the index was built from (NEWS.add makes
+   a new one each time); from = the story to go back to; nav = what the next openStory keeps, set only by THR.go. */
+const THR={days:null,ix:null,fw:null,memo:null,from:null,all:false,nav:null,MAX:60,UP:2,DN:4,
+ STOP:new Set('the and for with after over from into out near under amid says say said than that not new more will its his her are was two three'.split(' ')),
+ key:(d,id)=>d+'|'+id,
+ index(){if(THR.days===S.news.days)return;THR.days=S.news.days;THR.ix=new Map();THR.fw=new Map();THR.memo=new Map();
+  for(const d of THR.days)for(const s of d.stories||[])THR.ix.set(THR.key(d.date,s.id),{k:THR.key(d.date,s.id),date:d.date,s});
+  for(const e of THR.ix.values())for(const t of THR.back(e))THR.fw.has(t)?THR.fw.get(t).push(e.k):THR.fw.set(t,[e.k])},
+ back:e=>[...new Set((e.s.thread||[]).filter(t=>t&&t.id&&t.date<e.date).map(t=>THR.key(t.date,t.id)))],
+ /* words of the headline, place and id, cut to six letters so "tanker/tankers" and "Iran/Iranian" style pairs mostly meet */
+ words:s=>s._tw||(s._tw=new Set((`${s.headline} ${s.place} ${s.id}`.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().match(/\p{L}{3,}/gu)||[]).filter(w=>!THR.STOP.has(w)).map(w=>w.slice(0,6)))),
+ like(a,b){let n=0;const w=THR.words(b);for(const x of THR.words(a))n+=w.has(x);return n+Math.min(2,THR.shared(a,b))/2+(a.cat===b.cat)/2},
+ shared:(a,b)=>(a.countries||[]).filter(c=>(b.countries||[]).includes(c)).length,
+ near:(s,x,direct)=>(!(s.countries||[]).length||THR.shared(s,x)>0)&&(THR.like(s,x)>=3||direct.some(d=>THR.like(d.s,x)>=5)),
+ /* dir -1 = earlier reports, 1 = later ones. {list, miss: linked reports that aren't loaded, end: furthest day reached, cut} */
+ walk(e,dir){const mk=e.k+dir;if(THR.memo.has(mk))return THR.memo.get(mk);
+  const far=(a,b)=>dir<0?a<b:a>b,next=x=>dir<0?THR.back(x):THR.fw.get(x.k)||[],out=[],miss=new Set(),pool=new Set();let cur=e.date,cut=false;
+  const add=(x,via)=>{out.push({...x,via});if(far(x.date,cur))cur=x.date;for(const k of next(x))pool.add(k)};
+  for(const k of next(e)){const x=THR.ix.get(k);x?add(x,false):miss.add(k)}
+  const direct=out.slice(),own=[...miss];
+  while(direct.length){let c=[...pool].map(k=>THR.ix.get(k)).filter(x=>x&&far(x.date,cur));if(!c.length)break;if(out.length-direct.length>=THR.MAX){cut=true;break}
+   cur=c.reduce((d,x)=>far(d,x.date)?x.date:d,c[0].date);/* the next day with a candidate */
+   c=c.filter(x=>x.date===cur&&THR.near(e.s,x.s,direct)).sort((a,b)=>THR.like(e.s,b.s)-THR.like(e.s,a.s));if(c[0])add(c[0],true)}
+  for(const k of pool)if(!THR.ix.has(k))miss.add(k);
+  out.sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:b.s.level-a.s.level);
+  const r={list:out,own,miss:[...miss],cut};THR.memo.set(mk,r);return r},
+ /* how many different days covered this story up to e, counting linked days whose briefing is gone */
+ day(e){const w=THR.walk(e,-1),d=[...new Set([...THR.back(e).map(k=>k.slice(0,10)),...w.list.map(x=>x.date)])].sort();return {n:d.length+1,since:d[0],cut:w.cut}},
+ mark(s){if(!(s.thread||[]).length)return '';THR.index();const e=THR.ix.get(THR.key(S.news.days[S.day].date,s.id)),d=e&&THR.day(e);
+  return d&&d.n>1?`<span class="thm" title="Day ${d.n} of coverage, first on ${THR.dm(d.since)}">DAY ${d.n}${d.cut?'+':''}</span>`:''},
+ dm:d=>fmtDate(d).replace(/^\w+, /,''),
+ st:m=>(CAL.months[m]||{}).st,
+ /* is this day beyond what has been read from the database? */
+ old:d=>!!NEWS.from&&d<NEWS.from&&THR.st(d.slice(0,7))!=='ok',
+ row(x,on){const c=CATS[x.s.cat],[dm,y]=THR.dm(x.date).split(', '),lab=`${dm}${y?' '+y:''}, ${c.n}, level ${x.s.level} of 3: ${x.s.headline}`,
+   h=`<time datetime="${esc(x.date)}">${dm}${y?`<small>${y}</small>`:''}${pips(x.s.level,c.c)}</time><i${x.via?' class="via" title="Linked through another briefing"':''}></i><span>${esc(x.s.headline)}</span>`;
+  return `<li style="--c:${c.c}">${on?`<div class="on" aria-current="true">${h}</div>`:`<button data-day="${esc(x.date)}" data-sid="${esc(x.s.id)}" aria-label="${esc(lab)}">${h}</button>`}</li>`},
+ body(s){THR.index();const e=THR.ix.get(THR.key(S.news.days[S.day].date,s.id));if(!e)return '';
+  const up=THR.walk(e,1).list,w=THR.walk(e,-1),E=[...up,e,...w.list],ym=k=>k.slice(0,7),end=w.list.length?w.list[w.list.length-1].date:e.date;
+  /* months to read now: those of direct targets, and on an old day the one its next week falls in (for later reports) */
+  const now=new Set(w.own.filter(k=>THR.old(k.slice(0,10))).map(ym));if(NEWS.from&&e.date<NEWS.from){const d=new Date(e.date+'T00:00Z');d.setUTCDate(d.getUTCDate()+7);const m=d.toISOString().slice(0,7);if(m+'-01'<NEWS.from&&THR.st(m)!=='ok')now.add(m)}
+  const wait=[...now].filter(m=>THR.st(m)!=='fail');if(wait.length)Promise.all(wait.map(m=>CAL.load(m))).then(()=>THR.paint(s));
+  const deep=now.size||w.cut?'':w.miss.filter(k=>k<end&&THR.old(k.slice(0,10))).map(ym).sort().pop()||'',ask=deep?[deep]:[...now],
+   gone=[...new Set(w.miss.map(k=>k.slice(0,10)).filter(d=>d<end&&!THR.old(d)))].sort();
+  if(E.length===1&&!ask.length&&!gone.length)return '';
+  let a=Math.max(0,up.length-THR.UP),b=Math.min(E.length,up.length+1+THR.DN);const cutn=E.length-(b-a)>1;if(!cutn||THR.all){a=0;b=E.length}
+  const d=THR.day(e),st=ask.map(THR.st);
+  return `<div class="lbl thrh"><span>DEVELOPING STORY</span>${d.n>1?`<span>DAY ${d.n}${d.cut?'+':''} · SINCE ${THR.dm(d.since)}</span>`:''}</div>
+  <ol class="thr">${E.slice(a,b).map(x=>THR.row(x,x===e)).join('')}</ol>
+  ${gone.length?`<div class="thrn">Earlier coverage (${THR.dm(gone[0])}${gone.length>1?' to '+THR.dm(gone[gone.length-1]):''}) is not ${NEWS.db?'stored':'available'}.</div>`:''}
+  <div class="thrf">${cutn?`<button class="btn" data-thrall aria-expanded="${THR.all}">${THR.all?'Show fewer':'Show all '+E.length}</button>`:''}${st.includes('fail')?`<span class="thrn" role="status">Could not load older briefings.</span><button class="btn" data-thrmore="${ask.join(' ')}">Retry</button>`:
+   st.includes('wait')||now.size?'<span class="thrn" role="status">Loading older briefings…</span>':deep?`<button class="btn" data-thrmore="${deep}">Load older briefings</button>`:''}</div>`},
+ html(s){const n=THR.nav;THR.nav=null;THR.from=n?n.from:null;THR.all=!!(n&&n.all);return `<div id="thr">${THR.body(s)}</div>`},
+ bar(){const f=THR.nav&&THR.nav.from;return f?`<button class="thrb" data-day="${esc(f.date)}" data-sid="${esc(f.id)}" aria-label="Back to ${esc(THR.dm(f.date))}: ${esc(f.h)}"><b>‹ Back to ${THR.dm(f.date)}</b><span>${esc(f.h)}</span></button>`:''},
+ paint(s){const el=$('#thr');if(S.story!==s||!el)return;const a=el.contains(document.activeElement)?document.activeElement.dataset:null;el.innerHTML=THR.body(s);
+  if(a){const b=a.sid?THR.btn(a.day,a.sid):el.querySelector('[data-thrall],[data-thrmore]')||el.querySelector('button');if(b)b.focus({preventScroll:true})}
+  if(newsMode())for(const b of $('#list').querySelectorAll('.item[data-id]')){const m=b.querySelector('.thm'),t=m&&find(b.dataset.id);if(t)m.outerHTML=THR.mark(t)}},
+ btn:(day,sid)=>[...$('#thr').querySelectorAll('[data-sid]')].find(b=>b.dataset.sid===sid&&b.dataset.day===day),
+ /* open the story of another briefing; the first story of the tour stays one press away until something else is opened */
+ go(day,sid){THR.index();const s=S.story,i=dayIx(day);if(!s||i<0||!THR.ix.has(THR.key(day,sid)))return;
+  const c=$('#card'),me={date:S.news.days[S.day].date,id:s.id,h:s.headline,top:c.scrollTop,all:THR.all},f=THR.from,home=f&&f.date===day&&f.id===sid;
+  if(i!==S.day)setDay(i);/* closes the panel */THR.nav={from:home?null:f||me,all:home?f.all:THR.all};openStory(find(sid),true);
+  c.scrollTop=home?f.top:0;const b=home?THR.btn(me.date,me.id):c.querySelector('.thrb');(b||$('#close')).focus({preventScroll:true})}};
+$('#card').addEventListener('click',e=>{const t=e.target.closest('[data-thrall],[data-thrmore]');if(!t||!S.story)return;blip(820,.04);const s=S.story;
+ if(t.dataset.thrmore){for(const m of t.dataset.thrmore.split(' ')){if(THR.st(m)==='fail')delete CAL.months[m];CAL.load(m).then(()=>THR.paint(s))}}else THR.all=!THR.all;THR.paint(s)});
 
 /* ---------- briefing calendar ----------
    Days with a briefing are selectable, the rest are greyed out. first = oldest briefing (asked once, on first open), so the
