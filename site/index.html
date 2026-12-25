@@ -3035,7 +3035,10 @@ const THR={days:null,ix:null,fw:null,memo:null,from:null,all:false,nav:null,MAX:
   if(newsMode())for(const b of $('#list').querySelectorAll('.item[data-id]')){const m=b.querySelector('.thm'),t=m&&find(b.dataset.id);if(t)m.outerHTML=THR.mark(t)}},
  btn:(day,sid)=>[...$('#thr').querySelectorAll('[data-sid]')].find(b=>b.dataset.sid===sid&&b.dataset.day===day),
  /* open the story of another briefing; the first story of the tour stays one press away until something else is opened */
- go(day,sid){THR.index();const s=S.story,i=dayIx(day);if(!s||i<0||!THR.ix.has(THR.key(day,sid)))return;
+ go(day,sid){const s=S.story;if(!s){/* from another page (Election Night): just open it, reading its month first when needed */
+   const open=()=>{const i=dayIx(day);if(i<0||S.story)return false;const t=(S.news.days[i].stories||[]).find(x=>x.id===sid);if(!t)return true;if(i!==S.day)setDay(i);openStory(t,true);return true};
+   if(!open())CAL.load(day.slice(0,7)).then(open);return}
+  THR.index();const i=dayIx(day);if(i<0||!THR.ix.has(THR.key(day,sid)))return;
   const c=$('#card'),me={date:S.news.days[S.day].date,id:s.id,h:s.headline,top:c.scrollTop,all:THR.all},f=THR.from,home=f&&f.date===day&&f.id===sid;
   if(i!==S.day)setDay(i);/* closes the panel */THR.nav={from:home?null:f||me,all:home?f.all:THR.all};openStory(find(sid),true);
   c.scrollTop=home?f.top:0;const b=home?THR.btn(me.date,me.id):c.querySelector('.thrb');(b||$('#close')).focus({preventScroll:true})}};
