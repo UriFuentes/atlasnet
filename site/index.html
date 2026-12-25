@@ -53,6 +53,37 @@ header{position:fixed;top:0;left:0;right:0;height:var(--top);display:flex;align-
 #ecall button.cr{display:grid;grid-template-columns:auto 1fr;gap:0 10px;width:100%;padding:7px 8px;border:0;border-radius:4px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}#ecall button.cr:hover,#ecall button.cr:focus-visible{background:rgba(142,224,90,.1);outline:none}
 #ecall .cr span{color:var(--dim);white-space:nowrap;min-width:9.9em}#ecall .cr b{font-weight:500}#ecall .cr small{grid-column:2;font-size:11px;line-height:1.45;color:var(--dim)}#ecall .ecalf{padding:10px 8px 2px;color:var(--dim);line-height:1.5}#ecall .ecalm{margin:10px 8px 0}
 .nel{border-bottom:1px solid var(--line);padding:7px 0;display:grid;grid-template-columns:8.5em 1fr auto;gap:2px 8px;font-size:14px}.nel time,.nel .nd{color:var(--elections);font:12px/1.7 "IBM Plex Mono",monospace}.nel .nd.no{color:var(--dim)}.nel a{font:11px/1.8 "IBM Plex Mono",monospace;color:var(--dim)}.nel small{grid-column:2/4;font-size:12px;line-height:1.45;color:var(--dim)}
+/* election night (ELN): banner over the globe, and the vote page in its own panel over the side panel's place */
+#elnb{position:fixed;top:calc(var(--top) + 14px);left:calc(var(--left) + 24px);right:16px;z-index:14;display:flex;justify-content:center;pointer-events:none;transition:right .35s}#elnb[hidden],body:is(.cmp,.eln) #elnb{display:none}body.sideopen #elnb{right:calc(var(--right) + 30px)}
+.elnbx{pointer-events:auto;display:flex;align-items:stretch;max-width:100%;min-height:44px;background:rgba(8,11,15,.95);border:1px solid rgba(142,224,90,.55);border-left:3px solid var(--elections);border-radius:4px;font:12px/1.35 "IBM Plex Mono",monospace;animation:elnOn 1s linear both}
+.elnbx button{padding:0 12px}.elnbx button+button{border-left:1px solid var(--line);color:var(--dim)}.elnbx button:hover{background:rgba(142,224,90,.1);color:var(--ink)}
+.elnbo{display:flex;align-items:center;gap:10px;text-align:left}.elnbo>i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--elections);animation:blink 1.6s infinite}
+.elnbo b{display:block;font-weight:600;letter-spacing:.1em;overflow-wrap:anywhere}.elnbo small{display:block;font-size:11px;color:var(--dim);letter-spacing:.04em}.elnbx .elnm{min-width:44px;color:var(--elections)}.elnbx .elnd{font-size:17px;min-width:40px;padding:0}
+@keyframes elnOn{0%{opacity:0;clip-path:inset(48% 50% 48% 50%)}12%{opacity:1}26%{clip-path:inset(48% 0 48% 0)}40%{clip-path:inset(0)}46%{opacity:.15}52%{opacity:1}60%{opacity:.35}68%{opacity:1}78%{filter:brightness(1.9)}100%{opacity:1;clip-path:inset(0);filter:none}}
+body.eln{--right:clamp(520px,52vw,900px)}body.eln #side{visibility:hidden}
+#eln{position:fixed;top:calc(var(--top) + 12px);right:12px;bottom:calc(var(--tick) + 12px);width:var(--right);z-index:16;display:flex;flex-direction:column;background:rgba(9,12,16,.97);border:1px solid var(--line);border-top:2px solid var(--elections);border-radius:10px;animation:elnUp .7s linear both}#eln[hidden]{display:none}
+@keyframes elnUp{0%{opacity:0}10%{opacity:.8}18%{opacity:.15}30%{opacity:.9}40%{opacity:.45}55%,100%{opacity:1}}
+#elnv{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:0 20px 24px;scrollbar-width:thin;outline:none}#elnv p{margin:0;color:#cfd3d8}
+.elnsw{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}.elnsw button{min-height:34px;padding:0 12px;border:1px solid var(--line);border-radius:4px;font-size:13px;color:var(--dim)}.elnsw button[aria-pressed=true]{border-color:var(--elections);color:var(--ink);background:rgba(142,224,90,.08)}
+.elnh{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin:2px 0 14px}.elnh h2{margin:0;font-size:28px;line-height:1.15;font-weight:600}.elnh p{font-size:15px;margin-top:4px!important}.elnh .mono{display:block;margin-top:4px;font-size:12px;color:var(--dim)}
+.elnst{flex:none;display:inline-block;padding:6px 10px;border:1px solid var(--c);border-radius:3px;color:var(--c);font:600 13px/1.2 "IBM Plex Mono",monospace;letter-spacing:.1em;text-align:center}.elnst.s{padding:2px 6px;font-size:11px}.elnst.fill{background:var(--c);color:#05070a}
+.elnn{border-left:2px solid var(--trade);padding:4px 0 4px 12px;margin:0 0 14px;font-size:13px;line-height:1.5;color:#cfd3d8}
+#eln .lbl{margin:22px 0 8px}#eln .noinfo{margin:0}
+.elnc{border-top:1px solid var(--line);padding:12px 0 4px}.elncs.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:0 22px}
+.elnch{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;font-size:14px}.elnch b{font-weight:600}.elnch .elnst{align-self:center}
+.elnk{display:flex;flex-wrap:wrap;gap:8px 26px;margin:10px 0 12px}.elnk div{font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}.elnk small{display:block;font:11px/1.5 "IBM Plex Mono",monospace;color:var(--dim)}.elnk .na{font:12px/1.9 "IBM Plex Mono",monospace;color:var(--dim)}
+.elnr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 14px;padding:6px 0;font-size:14px}.elnr>span{overflow-wrap:anywhere}.elnr em{font-style:normal;color:var(--dim);font-size:12px}.elnr>b{font:600 14px/1.5 "IBM Plex Mono",monospace;text-align:right;white-space:nowrap}.elnr>b small{font-weight:400;font-size:11px;color:var(--dim);margin-left:8px}
+.elnr>u{grid-column:1/-1;height:10px;background:rgba(255,255,255,.05);text-decoration:none;display:block;position:relative}.elnr>u i{display:block;height:100%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}.elnr>u::after{content:"";position:absolute;left:var(--h,-9px);top:-2px;bottom:-2px;width:1px;background:rgba(255,255,255,.6)}
+.elnr.sm{padding:3px 0;font-size:13px}.elnr.sm>b{font-size:12px;font-weight:500}.elnr.sm>u{height:4px}.elnx{font:11px/1.5 "IBM Plex Mono",monospace;color:var(--dim);margin:6px 0 0}
+.elnx a,.elnf a,.elnu a,.elnq a{color:var(--dim);text-underline-offset:3px}.elnx a:hover,.elnf a:hover,.elnu a:hover,.elnq a:hover{color:var(--ink)}
+.elng{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 28px}#eln .hemi{max-width:440px;margin:4px auto 0}.elnf{margin:0;padding:0;list-style:none;font-size:14px}.elnf li{padding:7px 0;border-bottom:1px solid var(--line)}
+.elnu{margin:0;padding:0;list-style:none;font-size:14px}.elnu li{display:grid;grid-template-columns:9.5em 1fr;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}.elnu time{font:12px/1.75 "IBM Plex Mono",monospace;color:var(--dim)}
+.elnq{border:1px solid var(--line);border-radius:4px;padding:10px 12px;margin:0 0 10px;font-size:15px}.elnq small{display:block;font:11px/1.6 "IBM Plex Mono",monospace;color:var(--dim)}#eln details{margin:10px 0 0}#eln summary{cursor:pointer;color:var(--dim);font-size:13px;padding:6px 0}#eln .item{padding-inline:0}
+.crw{display:flex;align-items:stretch}.crw .cr{flex:1}#ecall .crw .elnp,.nel .elnp{flex:none;align-self:center;padding:5px 8px;border:1px solid var(--line);border-radius:4px;font:11px "IBM Plex Mono",monospace;color:var(--dim);white-space:nowrap}#ecall .crw .elnp:hover,.nel .elnp:hover{color:var(--ink);border-color:var(--elections)}.nel .elnp{grid-column:2/4;justify-self:start;margin-top:3px}
+.elngo{display:block;width:100%;margin:4px 0 8px;padding:10px 12px;border:1px solid rgba(142,224,90,.5);border-left:3px solid var(--elections);border-radius:4px;text-align:left;font:12px/1.5 "IBM Plex Mono",monospace}.elngo:hover{background:rgba(142,224,90,.08)}#ecall .elngo{width:calc(100% - 16px);margin:0 8px 6px}
+@media (min-width:761px){body.eln #brief{transform:translateX(calc(-100% - 24px));visibility:hidden}}
+@media (max-width:760px){#elnb,body.sideopen #elnb{top:calc(var(--top) + 8px);left:8px;right:8px}.elnbx{width:100%}.elnbo{flex:1}body.eln{--right:auto}#eln{left:0;right:0;width:auto;bottom:var(--tick);top:auto;height:var(--elnh,78vh);border-radius:14px 14px 0 0}#elnv{padding:0 14px 24px}.elnh h2{font-size:23px}.elnst{font-size:12px;padding:5px 8px}.elnmap{display:none!important}.elnu li{grid-template-columns:1fr;gap:0}.elnp{min-height:36px}}
+@media (prefers-reduced-motion:reduce){.elnbx,#eln,.elnbo>i{animation:none}}
 /* country search (FIND) */
 .find{position:relative}
 #find{width:190px;height:34px;border:1px solid var(--line);background:rgba(255,255,255,.04) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='none' stroke='%238a96a8' stroke-width='1.6'%3E%3Ccircle cx='6' cy='6' r='4.5'/%3E%3Cpath d='M9.5 9.5 13 13'/%3E%3C/svg%3E") no-repeat 10px 50%;color:var(--ink);border-radius:6px;padding:0 10px 0 30px;font:12px "IBM Plex Mono",monospace;outline:none}
@@ -418,6 +449,8 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
 
 <div class="legend" id="legend"></div>
 <div id="cmptray" role="region" aria-label="Countries to compare" hidden></div>
+<div id="elnb" role="region" aria-label="Election night" aria-live="polite" hidden></div>
+<section id="eln" role="dialog" aria-labelledby="elnt" hidden><div class="ph"><span id="elnk"></span><button class="close" id="elnx" aria-label="Close the election page">×</button></div><div id="elnv" tabindex="-1"></div></section>
 <footer><div class="tlabel">HEADLINES</div><div class="track" id="track"></div></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
@@ -468,7 +501,7 @@ const sideOn=()=>!!(S.story||S.country||S.cmp.open||S.ally&&S.ally.sel||S.sanc&&
 /* phone: the card is a bottom sheet; its height (a share of the screen, remembered) is set by dragging its top edge */
 const SH={f:.38};try{const v=+localStorage.getItem('atlas-sheet');if(v>.1&&v<1)SH.f=v}catch(e){}
 SH.lo=()=>110;SH.hi=()=>Math.max(SH.lo(),innerHeight-$('footer').offsetHeight-$('header').offsetHeight-48);
-SH.px=()=>S.cmp.open?SH.hi():Math.min(SH.hi(),Math.max(SH.lo(),SH.f*innerHeight));
+SH.px=()=>S.cmp.open||S.eln?SH.hi():Math.min(SH.hi(),Math.max(SH.lo(),SH.f*innerHeight));
 SH.apply=()=>{const el=$('#side');if(!mobile()){el.style.removeProperty('--sideh');return 0}const px=SH.px();el.style.setProperty('--sideh',px+'px');$('#cmptray').style.setProperty('--sideh',px+'px');return px};
 SH.set=px=>{SH.f=Math.min(SH.hi(),Math.max(SH.lo(),px))/innerHeight;offset()};
 {let y0=0,h0=0,id=null,raf=0;const side=$('#side');
@@ -479,7 +512,7 @@ SH.set=px=>{SH.f=Math.min(SH.hi(),Math.max(SH.lo(),px))/innerHeight;offset()};
  side.addEventListener('pointermove',move);side.addEventListener('pointerup',up);side.addEventListener('pointercancel',up);
  $('#grab').addEventListener('keydown',e=>{const d=e.key==='ArrowUp'?1:e.key==='ArrowDown'?-1:0;if(!d)return;e.preventDefault();SH.set(SH.px()+d*40);try{localStorage.setItem('atlas-sheet',SH.f.toFixed(4))}catch(_){}})}
 /* width the left panel takes from the map (it slides away while comparing countries) */
-function briefW(){return S.cmp.open?0:($('#brief').offsetWidth||0)+12}
+function briefW(){return S.cmp.open||S.eln?0:($('#brief').offsetWidth||0)+12}
 function offset(){let x=0,y=0;const sh=SH.apply();if(mobile()){if(sideOn())y=($('header').offsetHeight+innerHeight-$('footer').offsetHeight-sh)/2-innerHeight/2;else if(S.mode==='rel'&&$('#brief').classList.contains('up'))y=($('header').offsetHeight+innerHeight-$('footer').offsetHeight-$('#brief').offsetHeight)/2-innerHeight/2/* the ranked list is up: centre the globe above it */}else{x=briefW()/2;if(sideOn())x-=(($('#side').offsetWidth||0)+12)/2}
  try{world.globeOffset([x,y])}catch(e){}lastCam=''}
 addEventListener('resize',size);
@@ -1106,16 +1139,186 @@ const ECAL={d:null,loading:false,all:false,TO:'2028-12-31',M:['Jan','Feb','Mar',
   const G=new Map();for(const e of [...c.elections].sort((a,b)=>(ECAL.key(a)||'9').localeCompare(ECAL.key(b)||'9'))){
    const n=e.next||{},pp=(n.postponed||[]).length,x=[e.direct===false?'Indirect vote'+(e.system_note?': '+e.system_note:''):e.type==='other body'?e.system_note:'',n.status==='promised'?'Promised by the transitional government':'',n.rule||'',e.note||'',pp?`Postponed ${pp===1?'once':pp===2?'twice':pp+' times'}`:''].filter(Boolean).map(s=>s.replace(/\.$/,'')).join('. '),
     k=[ECAL.when(e),n.source||'',x].join('|');G.has(k)?G.get(k).w.push(e.body||ECAL.W[e.type]):G.set(k,{e,n,x,w:[e.body||ECAL.W[e.type]]})} // votes held together with the same rule and note share one row
-  return '<div class="lbl">NEXT ELECTIONS</div>'+[...G.values()].map(({e,n,x,w})=>`<div class="nel"><span class="nd${ECAL.key(e)?'':' no'}">${esc(ECAL.when(e))}</span><b style="font-weight:500">${esc(w.join(', '))}</b>${ECAL.src(n)||'<i></i>'}${x?`<small>${esc(x)}.</small>`:''}</div>`).join('')},
+  return '<div class="lbl">NEXT ELECTIONS</div>'+[...G.values()].map(({e,n,x,w})=>`<div class="nel"><span class="nd${ECAL.key(e)?'':' no'}">${esc(ECAL.when(e))}</span><b style="font-weight:500">${esc(w.join(', '))}</b>${ECAL.src(n)||'<i></i>'}${x?`<small>${esc(x)}.</small>`:''}${ELN.btn(name,e)}</div>`).join('')},
  rows(){const by={};for(const [c,v] of Object.entries(ECAL.d.countries))for(const e of v.elections){const k=ECAL.key(e);if(!k)continue;const s=(e.next||{}).status,g=`${k}|${s}|${c}`;(by[g]=by[g]||{k,s,c,e,w:[]}).w.push((e.body||ECAL.W[e.type])+(e.direct===false?' (indirect)':''))}
   return Object.values(by).sort((a,b)=>a.k.localeCompare(b.k)||a.c.localeCompare(b.c))},
  render(){const L=$('#ecall');if(!ECAL.d){L.innerHTML='<div class="ecalf">Loading…</div>';ECAL.load();return}
-  const now=ECAL.today(),R=ECAL.rows(),row=r=>`<button class="cr" data-calc="${esc(r.c)}"><span>${esc(ECAL.when(r.e))}</span><b>${esc(r.c)}</b><small>${esc(r.w.join(', '))}</small></button>`,
+  const now=ECAL.today(),R=ECAL.rows(),row=r=>`<div class="crw"><button class="cr" data-calc="${esc(r.c)}"><span>${esc(ECAL.when(r.e))}</span><b>${esc(r.c)}</b><small>${esc(r.w.join(', '))}</small></button>${ELN.btn(r.c,r.e)}</div>`,
    prom=R.filter(r=>r.s==='promised'),rest=R.filter(r=>r.s!=='promised'),late=rest.filter(r=>r.k<now),up=rest.filter(r=>r.k>=now&&r.k<=ECAL.TO),far=rest.filter(r=>r.k>ECAL.TO);
   const months=a=>{let h='',m='';for(const r of a){const x=r.k.slice(0,7);if(x!==m){m=x;h+=`<h4>${ECAL.M[x.slice(5)-1].toUpperCase()} ${x.slice(0,4)}</h4>`}h+=row(r)}return h};
-  L.innerHTML=(R.length?'':NOINFO)+(late.length?`<h4>DATE PASSED, RESULT NOT YET ENTERED</h4>${late.map(row).join('')}`:'')+months(up)+(prom.length?`<h4>PROMISED BY TRANSITIONAL GOVERNMENTS</h4>${prom.map(row).join('')}`:'')+(far.length?(ECAL.all?months(far):`<button class="btn ecalm" data-calall>Show ${far.length} later vote${far.length===1?'':'s'}</button>`):'')+
+  L.innerHTML=ELN.calRows()+(R.length?'':NOINFO)+(late.length?`<h4>DATE PASSED, RESULT NOT YET ENTERED</h4>${late.map(row).join('')}`:'')+months(up)+(prom.length?`<h4>PROMISED BY TRANSITIONAL GOVERNMENTS</h4>${prom.map(row).join('')}`:'')+(far.length?(ECAL.all?months(far):`<button class="btn ecalm" data-calall>Show ${far.length} later vote${far.length===1?'':'s'}</button>`):'')+
    `<div class="ecalf">"by" is the last day the law allows; an earlier vote is possible. Sources are in each country's Politics tab. Updated ${esc(ECAL.d.updated||'')}.</div>`},
  open(on){$('#ecal').hidden=!on;$('#ecalb').setAttribute('aria-expanded',on);if(on){ECAL.render();$('#ecall').scrollTop=0}}};
+/* ---------- ELECTION NIGHT ---------- */
+/* ELN: what is known about a vote being counted, and a page for every coming vote. Active elections come from one database document,
+   news_meta/elnight (schema and rules: pipelines/elnight), read once at boot next to the news; missing, late or malformed = no banner, no error.
+   Its figures are provisional: they stay in this view and never reach the Politics tab or the results map, which change on certified results only.
+   Everything in the document is untrusted: clean() keeps known fields of the right type, the page escapes text, and only http(s) links are used.
+   S.eln = the open page: {id, c} an active election and its shown vote, or {n, k, c} the coming votes of country n on day k (calendar data); null = closed.
+   hide() / show(): for whatever takes the whole screen. The banner never opens the page by itself. */
+S.eln=null;
+const ELN={L:[],upd:null,i:0,off:false,busy:false,back:null,from:null,prev:{},
+ ST:{voting:['VOTING','#e8eaed'],counting:['COUNTING','#ffb02e'],provisional:['PROVISIONAL','#ffb02e'],certified:['CERTIFIED','#8ee05a'],disputed:['DISPUTED','#ff8a7a']},
+ T:{legislative:1,'upper house':1,presidential:1,governor:1,referendum:1,transition:1,'other body':1},
+ /* ----- the document, cleaned ----- */
+ txt:(v,n=300)=>typeof v==='string'&&v.trim()?v.trim().slice(0,n):null,
+ num:(v,lo,hi)=>typeof v==='number'&&isFinite(v)&&v>=lo&&v<=hi?v:null,
+ int:(v,hi)=>Number.isInteger(v)&&v>=0&&v<=hi?v:null,
+ day:v=>typeof v==='string'&&/^\d{4}-\d\d-\d\d$/.test(v)&&!isNaN(Date.parse(v))?v:null,
+ time:v=>typeof v==='string'&&/^\d{4}-\d\d-\d\d(T\d\d:\d\d(:\d\d(\.\d+)?)?(Z|[+-]\d\d:\d\d))?$/.test(v)&&!isNaN(Date.parse(v))?v:null,
+ url:v=>typeof v==='string'&&v.length<2000&&/^https?:\/\/[^\s"'<>`\\]+$/i.test(v)?v:null,
+ arr:(v,n)=>Array.isArray(v)?v.filter(x=>x&&typeof x==='object').slice(0,n):[],
+ srcOf(s){const u=s&&ELN.url(s.url);return u?{url:u,name:ELN.txt(s.name,80)||u.replace(/^https?:\/\/(www\.)?/i,'').split('/')[0]}:null},
+ clean(d){const {txt,num,int,day,time,arr,srcOf}=ELN;if(!d||typeof d!=='object')return [];const ids=new Set();
+  const said=o=>{const text=txt(o.text,600),source=srcOf(o.source);return text&&source?{text,source,by:txt(o.by,120),time:time(o.time)}:null};
+  return arr(d.elections,12).map(e=>{const country=txt(e.country,80),id=txt(e.id,80),until=day(e.until);if(!id||ids.has(id)||!until||!Object.prototype.hasOwnProperty.call(S.byName,country))return null;
+   const votes=arr(e.votes,8).map(v=>{const type=txt(v.type,20),status=txt(v.status,20),dates=(Array.isArray(v.dates)?v.dates:[]).map(day).filter(Boolean).slice(0,10).sort();
+    if(!Object.prototype.hasOwnProperty.call(ELN.T,type)||!Object.prototype.hasOwnProperty.call(ELN.ST,status)||!dates.length)return null;
+    const run=v.runoff&&typeof v.runoff==='object'?{date:day(v.runoff.date),text:txt(v.runoff.text),source:srcOf(v.runoff.source)}:null;
+    return {id:txt(v.id,80)||type,type,body:txt(v.body,100)||ECAL.W[type],status,dates,round:int(v.round,5),system:txt(v.system),total:int(v.total,4000)||null,up:int(v.up,4000)||null,majority:int(v.majority,4000)||null,runoff:run&&run.source?run:null,
+     outcomes:arr(v.outcomes,4).map(said).filter(Boolean),
+     /* a figure without a source is not shown at all */
+     counts:arr(v.counts,8).map(c=>{const source=srcOf(c.source);if(!source)return null;return {source,by:txt(c.by,120),kind:c.kind==='claim'?'claim':c.kind==='media'?'media':'official',cert:c.certified===true&&c.kind==='official',round:int(c.round,5),asOf:time(c.asOf),
+       counted:num(c.counted,0,100),of:txt(c.countedOf,60),turnout:num(c.turnout,0,100),
+       res:arr(c.results,40).map(r=>({name:txt(r.name,120),short:txt(r.short,40),party:txt(r.party,120),pct:num(r.pct,0,100),votes:int(r.votes,2e9),seats:int(r.seats,4000),color:/^#[0-9a-f]{6}$/i.test(r.color||'')?r.color:null})).filter(r=>r.name)}}).filter(Boolean)}}).filter(Boolean);
+   if(!votes.length)return null;ids.add(id);
+   return {id,country,iso3:txt(e.iso3,3),title:txt(e.title,120),until,votes,stake:arr(e.stake,6).map(said).filter(Boolean),
+    updates:arr(e.updates,12).map(said).filter(u=>u&&u.time).sort((a,b)=>Date.parse(b.time)-Date.parse(a.time)).slice(0,8),
+    stories:arr(e.stories,8).map(s=>({date:day(s.date),id:txt(s.id,120)})).filter(s=>s.date&&s.id)}}).filter(Boolean).filter(e=>e.until>=ECAL.today())},
+ use(d){try{const c=JSON.parse(JSON.stringify(d));ELN.L=ELN.clean(c);ELN.upd=ELN.time(c&&c.updated)}catch(e){ELN.L=[];ELN.upd=null}ELN.i=0;ELN.sync();if(S.country&&S.ctab==='politics'&&!S.eln&&ELN.link(S.country))openCountry(S.country,false)},
+ /* never awaited: a slow or broken document must not hold up the news */
+ load(db){try{NEWS.wait(db.doc('news_meta/elnight').get(),15000).then(m=>{const d=m&&m.exists!==false?m.data():null,go=()=>S.booted?ELN.use(d):setTimeout(go,250);if(d)go()}).catch(()=>{})}catch(e){}},
+ /* ----- banner ----- */
+ /* what a dismissal covers: each vote's status, round, whether figures, a certified count or a reported outcome are in, how many sides claim it, and who leads
+    the newest official count. A bigger share counted alone doesn't bring the banner back */
+ sig:e=>e.votes.map(v=>{const c=ELN.main(v),r=c?ELN.order(c.res)[0]:null;return [v.id,v.status,v.round||'',c?r?r.name:'-':'',c&&c.cert?'c':'',v.outcomes.length?'o':'',v.counts.filter(c=>c.kind==='claim').length].join(':')}).join('|'),
+ seen(){try{const o=JSON.parse(localStorage.getItem('atlas-eln'));return o&&typeof o==='object'?o:{}}catch(e){return {}}},
+ fresh(){const o=ELN.seen();return ELN.L.filter(e=>e.votes.some(v=>v.status!=='voting')&&o[e.id]!==ELN.sig(e))},
+ dismiss(id){const e=ELN.L.find(e=>e.id===id),o=ELN.seen(),keep={};if(!e)return;for(const x of ELN.L)if(o[x.id])keep[x.id]=o[x.id];keep[id]=ELN.sig(e);try{localStorage.setItem('atlas-eln',JSON.stringify(keep))}catch(x){}ELN.gone=(ELN.gone||new Set()).add(id+ELN.sig(e));ELN.i=0;ELN.sync()},
+ line(e){const V=e.votes.filter(v=>v.status!=='voting'),v=V.find(v=>v.status==='disputed')||V.find(v=>v.status==='counting')||V.find(v=>v.status==='provisional')||V[0]||e.votes[0],c=V.length===1?ELN.main(v):null;
+  return (v.status==='counting'?'COUNTING · PROVISIONAL':ELN.ST[v.status][0])+(c&&c.counted!=null&&v.status!=='certified'?` · ${ELN.pc(c.counted)} COUNTED`:V.length>1?` · ${V.length} VOTES`:'')},
+ sync(){const el=$('#elnb'),F=ELN.off?[]:ELN.fresh().filter(e=>!(ELN.gone&&ELN.gone.has(e.id+ELN.sig(e))));el.hidden=!F.length;if(!F.length){el.innerHTML='';ELN.drawn='';return}
+  const e=F[ELN.i%=F.length],key=F.map(x=>x.id+ELN.sig(x)).join()+ELN.i;if(key===ELN.drawn)return;const first=!ELN.drawn;ELN.drawn=key;
+  el.innerHTML=`<div class="elnbx"${first?'':' style="animation:none"'}><button class="elnbo" data-eln="${esc(e.id)}"><i></i><span><b>ELECTION NIGHT · ${esc(e.country.toUpperCase())}</b><small>${esc(ELN.line(e))}</small></span></button>${F.length>1?`<button class="elnm" data-elnm aria-label="Next election, ${F.length-1} more" title="Next election">+${F.length-1}</button>`:''}<button class="elnd" data-elnd="${esc(e.id)}" aria-label="Dismiss the ${esc(e.country)} banner">×</button></div>`},
+ hide(){ELN.off=true;if(S.eln){ELN.back=ELN.from=null;ELN.close()}ELN.sync()},show(){ELN.off=false;ELN.sync()},
+ /* ----- ways in from the calendar and the Politics tab ----- */
+ live:n=>ELN.L.filter(e=>e.country===n),
+ go:e=>`<button class="elngo" data-eln="${esc(e.id)}"><b>ELECTION NIGHT · ${esc(e.country.toUpperCase())}</b><br>${esc(ELN.line(e))} ›</button>`,
+ link:n=>ELN.live(n).map(ELN.go).join(''),
+ calRows:()=>ELN.L.length?`<h4>NOW</h4>${ELN.L.map(ELN.go).join('')}`:'',
+ btn(n,e){const k=ECAL.key(e);return k?`<button class="elnp" data-elnn="${esc(n)}" data-elnk="${esc(k)}" aria-label="Vote page: ${esc(n)}, ${esc(ECAL.when(e))}">Vote page ›</button>`:''},
+ /* ----- open and close ----- */
+ open(o){if(!o)return;const e=o.id&&ELN.L.find(e=>e.id===o.id),n=e?e.country:o.n;if(o.id&&!e||!S.byName[n])return;
+  if(!S.eln){ELN.from=document.activeElement;ELN.back={story:S.story,country:S.country};if(S.cmp.open)cmpLeave()}
+  ECAL.open(false);S.eln={...o,n,c:o.c||0};if(e&&!o.c)S.eln.c=Math.max(0,e.votes.findIndex(v=>v.status!=='voting'));document.body.classList.add('eln');$('#eln').hidden=false;ELN.size();
+  ELN.busy=true;try{openCountry(n,true)}finally{ELN.busy=false}
+  $('#elnv').scrollTop=0;ELN.render();$('#elnv').focus({preventScroll:true});ELN.need()},
+ openVote(n,k){const near=ELN.live(n).find(e=>e.votes.some(v=>v.dates.includes(k)));ELN.open(near?{id:near.id}:{n,k})},
+ size(){$('#eln').style.setProperty('--elnh',SH.hi()+'px')},
+ /* called (through cmpLeave) by whatever takes the side panel next */
+ leave(){if(!S.eln||ELN.busy)return;S.eln=null;document.body.classList.remove('eln');$('#eln').hidden=true;$('#elnv').innerHTML='';offset()},
+ /* the close button: back to the story or country that was open before */
+ close(){if(!S.eln)return;const b=ELN.back||{},f=ELN.from;ELN.leave();blip(420,.05);if(b.story)openStory(b.story,false);else if(b.country)openCountry(b.country,b.country!==S.country);else closeSide();
+  if(f&&f.isConnected&&f.offsetParent)f.focus({preventScroll:true});ELN.sync()},
+ /* data files the page needs; it is drawn at once and filled in when they arrive */
+ need(){loadPol();ECAL.load();loadElIndex();const s=S.eln,n=s.n,t0=performance.now(),had=!!POL&&!!ECAL.d&&!!ELX&&n in ELN.prev;if(had)return;
+  const t=()=>{if(!S.eln||S.eln.n!==n)return;if(ELX&&!(n in ELN.prev)){ELN.prev[n]=undefined;const ix=ELX[n];if(ix&&/^[A-Z]{3}$/.test(ix.iso3))fetch(`data/elections/${ix.iso3}.json`).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{ELN.prev[n]=d});else ELN.prev[n]=null}
+   if(POL&&ECAL.d&&ELX&&ELN.prev[n]!==undefined||performance.now()-t0>20000)ELN.render();else setTimeout(t,120)};t()},
+ /* ----- pieces ----- */
+ pc:v=>nf(v,Number.isInteger(v)?0:Number.isInteger(+(v*10).toFixed(6))?1:2)+'%',
+ at:t=>t?t.length<11?ECAL.fmt(t):`${ECAL.fmt(new Date(t).toISOString().slice(0,10))}, ${new Date(t).toISOString().slice(11,16)} UTC`:'No information',
+ a:s=>s?`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a>`:'',
+ chip:(t,c,s)=>`<span class="elnst${s?' s':''}${t==='CERTIFIED'?' fill':''}" style="--c:${c}">${esc(t)}</span>`,
+ order:R=>{const k=['pct','votes','seats'].find(k=>R.some(r=>r[k]!=null));return k?[...R].sort((a,b)=>(b[k]??-1)-(a[k]??-1)):R},
+ /* the count the banner quotes: the newest round's official one, else a news organisation's */
+ main(v){const C=v.counts.filter(c=>c.kind!=='claim'&&(!v.round||!c.round||c.round===v.round));return C.find(c=>c.kind==='official')||C[0]||null},
+ key:s=>s?FIND.norm(String(s)):'',
+ kind:t=>t==='legislative'?'lower':t==='upper house'?'upper':null,
+ chamber(n,v){const w=ELN.kind(v.type),d=POL&&POL.countries[n],C=(d&&d.chambers||[]).filter(c=>c&&Array.isArray(c.parties));if(!w)return null;return w==='upper'?C.find(c=>c.type==='upper')||null:C.find(c=>c.type!=='upper')||null},
+ /* official colour and left-right position of a party, by name, from politics.json; no match = grey */
+ party(n,name,short){const d=POL&&POL.countries[n],P=(d&&d.chambers||[]).flatMap(c=>c.parties||[]),a=ELN.key(name),b=ELN.key(short);return P.find(p=>a&&ELN.key(p.name)===a)||P.find(p=>b&&ELN.key(p.short)===b)||null},
+ col(n,r){const p=r.color?null:ELN.party(n,r.party||r.name,r.short),c=r.color||p&&p.color;return /^#[0-9a-f]{6}$/i.test(c||'')?c:'#6b737b'},
+ /* the last certified result before this vote, and whether its shares can be compared (same round, not a first round against a runoff) */
+ last(n,v){const d=ELN.prev[n];if(!d||!ELX||!ELX[n])return null;const p=d[v.type==='legislative'?'legislative':v.type==='presidential'||v.type==='governor'?'presidential':''];if(!p||!Array.isArray(p.national))return null;
+  const s=[p.round,p.name,p.vote].join(' '),rd=/second|run-?off|2nd/i.test(s)?2:/first[- ]round|1st/i.test(s)?1:null;return {p,rd,newer:String(p.date)>=v.dates[0]}},
+ delta(L,r,round){if(!L||L.newer||r.pct==null)return null;if((L.rd===2)!==((round||1)>=2))return null;const a=ELN.key(r.name),b=ELN.key(r.party),q=L.p.national.find(p=>p.candidate?a===ELN.key(p.candidate)||b&&b===ELN.key(p.party):a===ELN.key(p.party)||b&&b===ELN.key(p.party));return q&&q.pct!=null?r.pct-q.pct:null},
+ bar(name,sub,val,extra,w,c,sm){return `<div class="elnr${sm?' sm':''}" style="--c:${c}"><span>${esc(name)}${sub?` <em>${esc(sub)}</em>`:''}</span><b>${val}${extra?`<small>${extra}</small>`:''}</b>${w==null?'':`<u><i style="width:${Math.max(0,Math.min(100,w)).toFixed(2)}%"></i></u>`}</div>`},
+ sg:(d,u)=>{const x=+d.toFixed(2);return (x?(x>0?'+':'−')+Math.abs(x).toLocaleString('en-US',{maximumFractionDigits:2}):'±0')+(u||'')},
+ count(e,v,c){const n=e.country,R=ELN.order(c.res),L=ELN.last(n,v),off=c.kind!=='claim',cls=c.cert?['CERTIFIED','#8ee05a']:off?['PROVISIONAL','#ffb02e']:['CLAIM, NOT CONFIRMED','#ff8a7a'];
+  const stat=(l,x)=>`<div>${x==null?'<span class="na">No information</span>':esc(x)}<small>${l}</small></div>`,two=(c.round||v.round||1)>=2;
+  let moved=false;const row=r=>{const d=off?ELN.delta(L,r,c.round||v.round):null;if(d!=null)moved=true;const sub=[r.short&&r.short!==r.name?r.short:'',r.party&&r.party!==r.name?r.party:''].filter(Boolean).join(' · ');
+   return ELN.bar(r.name,sub,r.pct!=null?esc(ELN.pc(r.pct)):'<small style="margin:0">share: No information</small>',[r.votes!=null?nf(r.votes)+' votes':'',d!=null?ELN.sg(d,' pts'):''].filter(Boolean).join(' · '),r.pct,ELN.col(n,r))};
+  const seatsOnly=R.length&&R.every(r=>r.pct==null&&r.votes==null)&&R.some(r=>r.seats!=null);
+  let h=`<div class="elnc"><div class="elnch">${ELN.chip(cls[0],cls[1],1)}<b>${c.round?`Round ${c.round} · `:''}${off?esc(c.by||c.source.name):'Claimed by '+esc(c.by||'an unnamed side')}</b></div>
+   <div class="elnk">${stat('counted'+(c.of?' · '+esc(c.of):''),c.counted!=null?ELN.pc(c.counted):null)}${stat('turnout',c.turnout!=null?ELN.pc(c.turnout):null)}<div style="font-size:13px;line-height:1.95;font-weight:500">${esc(ELN.at(c.asOf))}<small>time of these figures</small></div></div>`;
+  h+=!R.length?NOINFO:seatsOnly?'':`<div style="--h:50%">${R.map(row).join('')}</div>`;
+  if(R.some(r=>r.seats!=null))h+=ELN.seats(e,v,c,R);
+  return h+`<p class="elnx">Source: ${ELN.a(c.source)}${seatsOnly||!R.some(r=>r.pct!=null)?'':'. The line marks 50%'}${moved?`. Change in points on the certified ${esc(L.p.name)}, for names found in both`:''}.</p></div>`},
+ /* seats: the chart only when the size of the whole chamber is known and all of it was up, so that the majority line is right; undeclared seats stay dark */
+ seats(e,v,c,R){const n=e.country,ch=ELN.chamber(n,v),part=v.up&&v.total&&v.up<v.total,total=v.total||(ch&&!v.up?ch.total:null),sum=R.reduce((a,r)=>a+(r.seats||0),0),S_=R.filter(r=>r.seats!=null).sort((a,b)=>b.seats-a.seats),
+   before=c.kind!=='claim'&&ch&&!part&&ELN.asOf(ch)&&ELN.asOf(ch)<v.dates[0].slice(0,ELN.asOf(ch).length)&&sum===total,P=S_.map(r=>{const p=ELN.party(n,r.party||r.name,r.short);return {name:r.name,short:r.short,seats:r.seats,color:ELN.col(n,r),position:p&&p.position}});
+  let h=`<div class="lbl">SEATS${total?` · ${nf(sum)} OF ${nf(part?v.up:total)} DECLARED`:''}</div>`;
+  if(total&&!part&&sum<=total&&sum)h+=hemi({name:v.body+' (declared seats)',total,majority:v.majority||(ch&&ch.total===total?ch.majority:0),parties:P},'party');
+  let any=false;h+=S_.map(r=>{let d=null;if(before){const a=ELN.key(r.party||r.name),q=ch.parties.find(p=>ELN.key(p.name)===a);if(q){d=r.seats-(q.seats||0);any=true}}return ELN.bar(r.name,r.short&&r.short!==r.name?r.short:'',nf(r.seats),d==null?'':ELN.sg(d,''),null,ELN.col(n,r),1).replace('<span>',`<span><i style="display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px;background:${ELN.col(n,r)};box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)"></i>`)}).join('');
+  return h+(part?`<p class="elnx">${nf(v.up)} of the chamber’s ${nf(v.total)} seats were up in this vote.</p>`:!total?'<p class="elnx">Size of the chamber: No information, so no majority line is shown.</p>':!v.total?`<p class="elnx">Size of the chamber: as in the Politics tab${ELN.asOf(ch)?' ('+esc(ELN.asOf(ch))+')':''}.</p>`:'')+(any?`<p class="elnx">Change on the chamber before the vote (${esc(ELN.asOf(ch))}), for party names found in both.</p>`:'')},
+ asOf:ch=>{const s=String(ch&&ch.asOf||'');return /^\d{4}(-\d\d){0,2}$/.test(s)?s:''},
+ /* who holds the chamber or the office, from politics.json (certified results only) */
+ now(n,v){const d=POL&&POL.countries[n];if(!POL)return '<div class="lbl">BEFORE THE VOTE</div><p class="elnx">Loading…</p>';
+  if(ELN.kind(v.type)){const ch=ELN.chamber(n,v),when=ELN.asOf(ch),after=when&&when>=v.dates[0].slice(0,when.length),lab=after?'THE CHAMBER SINCE THE VOTE':v.pre?'THE CHAMBER NOW':'THE CHAMBER BEFORE THE VOTE';if(!ch||!ch.parties.length)return `<div class="lbl">${lab}</div>${NOINFO}`;
+   const P=[...ch.parties].sort((a,b)=>(b.seats||0)-(a.seats||0)),top=P.slice(0,6),rest=P.slice(6),r=p=>ELN.bar(p.name,p.short!==p.name?p.short:'',nf(p.seats),'',ch.total?100*(p.seats||0)/ch.total:null,ELN.col(n,p),1);
+   return `<div class="lbl">${lab}</div><div class="chh"><b>${esc(ch.name)}</b><span>${esc(ch.total)} seats${when?' · as of '+esc(when):''}</span></div>${hemi(ch,'bloc')}${hasSides(ch)?sideBar(ch):''}${top.map(r).join('')}${rest.length?`<details><summary>${rest.length} more</summary>${rest.map(r).join('')}</details>`:''}`}
+  if(v.type==='presidential'||v.type==='governor'){const L=d&&d.leaders||{},A=[['Head of state',L.headOfState],['Head of government',L.headOfGovernment]].filter(x=>x[1]&&x[1].name);
+   return `<div class="lbl">IN OFFICE · AS OF ${esc(ELN.at(ELN.day(POL.updated)).toUpperCase())}</div>`+(A.length?A.map(([k,x])=>`<div class="kv"><span>${k}</span><b style="font-weight:500">${esc((x.title?x.title+': ':'')+x.name)}</b></div>`).join('')+(d.ruling?`<div class="kv"><span>Governing</span><b style="font-weight:500">${esc(d.ruling)}</b></div>`:''):NOINFO)}
+  return ''},
+ before(n,v){if(v.type==='referendum'||v.type==='transition'||v.type==='other body')return '';const L=ELN.last(n,v),H='<div class="lbl">PREVIOUS CERTIFIED RESULT</div>';if(!ELX||ELN.prev[n]===undefined&&ELX[n])return H+'<p class="elnx">Loading…</p>';
+  if(!L)return H+NOINFO;if(L.newer)return `<div class="lbl">CERTIFIED RESULT OF THIS VOTE</div>`+ELN.oldList(n,v,L);return H+ELN.oldList(n,v,L)},
+ oldList(n,v,L){const p=L.p,R=[...p.national].sort((a,b)=>(b.pct||0)-(a.pct||0)),k=v.type==='legislative'?'legislative':'presidential',u=(p.sources||[]).map(ELN.url).find(Boolean),r=x=>ELN.bar(x.candidate||x.party,x.candidate?x.party:x.short!==x.party?x.short:'',x.pct!=null?ELN.pc(x.pct):'—','',x.pct,/^#[0-9a-f]{6}$/i.test(x.color||'')?x.color:'#6b737b',1);
+  return `<div class="chh"><b>${esc(p.name)}</b><span>${esc(ELN.day(p.date)?ECAL.fmt(p.date):p.date||'')}${p.round?' · '+esc(p.round):''}</span></div>${R.slice(0,6).map(r).join('')}${R.length>6?`<details><summary>${R.length-6} more</summary>${R.slice(6).map(r).join('')}</details>`:''}<p class="elnx">${u?ELN.a({url:u,name:'Source'}):''} <button class="lnk elnmap" data-elmap="${k}" style="font:inherit">Show on the globe</button></p>`},
+ /* the calendar's entry for this vote: same type, on (or due by) one of its days; else the one held on them */
+ cal(n,v){const c=ECAL.d&&ECAL.d.countries[n],E=(c&&c.elections||[]).filter(e=>e.type===v.type);return E.find(e=>v.dates.includes(ECAL.key(e)))||E.find(e=>e.last&&v.dates.includes(e.last.date))||null},
+ rules(n,v){const c=ECAL.d&&ECAL.d.countries[n],e=v.e||ELN.cal(n,v),kv=(k,x)=>x?`<div class="kv"><span>${k}</span><b style="font-weight:400">${x}</b></div>`:'',nx=e&&v.dates.includes(ECAL.key(e))?e.next||{}:{};
+  const h=kv('Country',esc(c&&c.system||''))+kv('Who votes',e?e.direct===false?'Indirect vote'+(e.system_note?': '+esc(e.system_note):''):'Voters, directly':'')+kv('System',esc(v.system||(e&&e.direct!==false?e.system_note||'':'')))+kv('Term',e&&e.term_years?`${esc(e.term_years)} years`:'')+kv('Date set by',esc(nx.rule||''))+kv('Note',esc(v.pre&&e&&e.note||''))+(ECAL.src(nx)?kv('Source',ECAL.src(nx)):'');
+  return `<div class="lbl">THE VOTE</div>${h||(ECAL.d?NOINFO:'<p class="elnx">Loading…</p>')}`},
+ stories(e){const L=e.stories.map(({date,id})=>{const d=S.news.days.find(d=>d.date===date),s=d&&d.stories.find(s=>s.id===id);if(d&&!s)return '';const k=s&&CATS[s.cat]||CATS.elections;return `<button class="item" data-day="${esc(date)}" data-sid="${esc(id)}" style="--c:${k.c}"><span class="bar"></span><span><h3>${s?esc(s.headline):'Story from the briefing of '+esc(ECAL.fmt(date))}</h3><span class="meta"><span>${esc(ECAL.fmt(date))}</span></span></span></button>`}).join('');return L?`<div class="lbl">RELATED STORIES</div>${L}`:''},
+ /* ----- the page ----- */
+ render(){const s=S.eln;if(!s)return;const box=$('#elnv'),y=box.scrollTop,e=s.id?ELN.L.find(e=>e.id===s.id):null;if(s.id&&!e){ELN.close();return}$('#elnk').textContent=e?'ELECTION NIGHT':'VOTE PAGE';
+  box.innerHTML=e?ELN.liveHTML(e,s):ELN.preHTML(s);box.scrollTop=y},
+ tabs:(V,i)=>V.length>1?`<div class="elnsw" role="group" aria-label="Votes held together">${V.map((v,j)=>`<button data-elnc="${j}" aria-pressed="${j===i}">${esc(v.body)}</button>`).join('')}</div>`:'',
+ liveHTML(e,s){const i=Math.min(s.c||0,e.votes.length-1),v=e.votes[i],n=e.country,st=ELN.ST[v.status],cur=v.round||Math.max(0,...v.counts.map(c=>c.round||0)),now=v.counts.filter(c=>!c.round||!cur||c.round===cur),old=v.counts.filter(c=>!now.includes(c)),claims=now.some(c=>c.kind==='claim'),cert=v.status==='certified';
+  let h=ELN.L.length>1?`<div class="elnsw" role="group" aria-label="Active elections">${ELN.L.map(x=>`<button data-eln="${esc(x.id)}" aria-pressed="${x===e}">${esc(x.country)}</button>`).join('')}</div>`:'';
+  h+=`<div class="elnh"><div><h2 id="elnt">${esc(n)}</h2><p>${esc(e.title||v.body)}</p><span class="mono">${esc(v.dates.map(ECAL.fmt).join(' and '))}${v.round?` · round ${v.round}`:''}</span></div>${ELN.chip(v.status==='counting'?'COUNTING · PROVISIONAL':st[0],st[1])}</div>${ELN.tabs(e.votes,i)}`;
+  if(v.status==='disputed')h+='<p class="elnn" style="border-color:#ff8a7a">The result is disputed. Each side’s figures are shown as its own claim, with their source; ATLAS endorses none of them.</p>';
+  h+=cert?'<p class="elnn" style="border-color:var(--elections)">Certified by the election authority. The Politics tab and the results map follow with their next refresh.</p>':v.status==='voting'?'':'<p class="elnn">Provisional figures: they can change until the election authority certifies the result. The Politics tab and the results map change only then.</p>';
+  h+=v.outcomes.length?`<div class="lbl">REPORTED OUTCOME</div>${v.outcomes.map(o=>`<div class="elnq">${esc(o.text)}<small>${o.by?'According to '+esc(o.by)+' · ':''}${ELN.a(o.source)}${o.time?' · '+esc(ELN.at(o.time)):''}</small></div>`).join('')}`:'';
+  if(v.runoff)h+=`<div class="elnq">${v.runoff.date?`Runoff on ${esc(ECAL.fmt(v.runoff.date))}`:'Runoff: no date set'}${v.runoff.text?'. '+esc(v.runoff.text):''}<small>${ELN.a(v.runoff.source)}</small></div>`;
+  h+=`<div class="lbl">RESULTS · ${esc(v.body.toUpperCase())}</div>${now.length?`<div class="elncs${claims?' two':''}">${now.map(c=>ELN.count(e,v,c)).join('')}</div>`:v.status==='voting'?'<p class="elnx">Voting is under way. No figures yet.</p>':NOINFO}`;
+  if(old.length)h+=`<details><summary>Earlier round</summary>${old.map(c=>ELN.count(e,v,c)).join('')}</details>`;
+  if(e.stake.length)h+=`<div class="lbl">WHAT IS AT STAKE</div><ul class="elnf">${e.stake.map(x=>`<li>${esc(x.text)} <span class="elnx">${ELN.a(x.source)}</span></li>`).join('')}</ul>`;
+  h+=`<div class="elng"><div>${ELN.now(n,v)}</div><div>${ELN.before(n,v)}</div></div>`;
+  if(e.updates.length)h+=`<div class="lbl">UPDATES</div><ol class="elnu">${e.updates.map(u=>`<li><time datetime="${esc(u.time)}">${esc(ELN.at(u.time))}</time><span>${esc(u.text)} <span class="elnx">${ELN.a(u.source)}</span></span></li>`).join('')}</ol>`;
+  h+=ELN.stories(e)+ELN.rules(n,v);
+  const all=new Map();for(const x of [...v.counts,...v.outcomes,v.runoff,...e.stake,...e.updates])if(x&&x.source)all.set(x.source.url,x.source.name);
+  if(all.size)h+=`<div class="lbl">SOURCES</div><div class="src">${[...all].map(([u,t])=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}<span>open ↗</span></a>`).join('')}</div>`;
+  return h+`<p class="soon">Updated by the nightly news scan${ELN.upd?', last on '+esc(ELN.at(ELN.upd)):''}.</p>`},
+ /* a coming vote: only what the calendar, politics and results files already hold */
+ preHTML(s){const c=ECAL.d&&ECAL.d.countries[s.n],V=(c&&c.elections||[]).filter(e=>ECAL.key(e)===s.k).map(e=>({id:e.type,type:e.type,body:e.body||ECAL.W[e.type],dates:[s.k],pre:true,e})),i=Math.min(s.c||0,Math.max(0,V.length-1)),v=V[i],late=s.k<ECAL.today();
+  let h=`<div class="elnh"><div><h2 id="elnt">${esc(s.n)}</h2>`;if(!v)return h+`</div></div>${ECAL.d?NOINFO:'<p class="elnx">Loading…</p>'}`;
+  const n=v.e.next||{},days=Math.round((Date.parse(s.k)-Date.parse(ECAL.today()))/864e5),far=late?'':days===0?'today':(n.date?'in ':'at the latest in ')+(days===1?'1 day':nf(days)+' days');
+  h+=`<p>${esc(V.length>1?V.map(v=>v.body).join(', '):n.name||v.body)}</p><span class="mono">${esc(ECAL.when(v.e))}${far?' · '+far:''}</span></div>${ELN.chip(late?'DATE PASSED':n.date?'UPCOMING':n.status==='promised'?'PROMISED':'DUE BY','#e8eaed')}</div>${ELN.tabs(V,i)}`;
+  if(late)h+='<p class="elnn">The date has passed and no result has been entered yet.</p>';
+  h+=`<div class="lbl">AT STAKE · ${esc(v.body.toUpperCase())}</div>`;const ch=ELN.chamber(s.n,v),f=[];
+  if(ch&&ch.total)f.push(`${nf(ch.total)} seats in the chamber${ch.majority?`; a majority takes ${nf(ch.majority)}`:''}.`);if(v.e.term_years)f.push(`A term of ${nf(v.e.term_years)} years.`);
+  const ap=v.type==='legislative'&&ch&&hasSides(ch)?sideSums(ch):null;if(ap)f.push(`Government parties hold ${nf(ap.gov)} seats${ap.support?`, with ${nf(ap.support)} more in support`:''}; the opposition holds ${nf(ap.opp)}.`);
+  h+=f.length?`<ul class="elnf">${f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:POL?NOINFO:'<p class="elnx">Loading…</p>';
+  return h+ELN.rules(s.n,v)+`<div class="elng"><div>${ELN.now(s.n,v)}</div><div>${ELN.before(s.n,v)}</div></div><p class="soon">Calendar checked ${esc(c.checked||ECAL.d.updated||'')}. Results appear here once the nightly news scan finds them.</p>`}};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-eln],[data-elnm],[data-elnd],[data-elnn],[data-elnc]');if(!t)return;const d=t.dataset;
+ if(d.elnd){ELN.dismiss(d.elnd);blip(520,.04)}else if('elnm' in d){ELN.i++;ELN.sync();const b=$('#elnb .elnm');if(b)b.focus();blip(820,.04)}
+ else if(d.elnc){S.eln.c=+d.elnc;$('#elnv').scrollTop=0;ELN.render();const b=$(`#elnv [data-elnc="${+d.elnc}"]`);if(b)b.focus();blip(820,.04)}
+ else if(d.elnn)ELN.openVote(d.elnn,d.elnk);else ELN.open({id:d.eln})});
+$('#elnx').addEventListener('click',()=>ELN.close());
+/* Escape closes the page first, not the card under it (this listener is registered before the side panel's) */
+addEventListener('keydown',e=>{if(e.key!=='Escape'||!S.eln)return;e.stopImmediatePropagation();if(!$('#ecal').hidden)ECAL.open(false);else if(!$('#settings').hidden)setOpen(false);else ELN.close()});
+addEventListener('resize',()=>{if(S.eln)ELN.size()});
 function pOrder(p){const i=POS.indexOf(p.position);return p.position==='big-tent'?3:i<0?7:i}
 function pColor(p,mode){if((mode==='overview'||mode==='official'||mode==='gov')&&/^#[0-9a-f]{6}$/i.test(p.color||''))return p.color;return SPEC[p.position]||'#6b737b'}
 const SIDES=[['gov','GOVERNMENT','#eef3f7',1],['support','SUPPORTS GOVT','#eef3f7',.75],['opp','OPPOSITION','#6f7b88',.4],['none','OTHER / UNPLACED','#3a4149',.4]];
@@ -1188,10 +1391,10 @@ function sideBar(ch){const t=sideSums(ch),N=Math.max(ch.total||0,t.gov+t.support
  return `<div class="gbar" aria-hidden="true">${SIDES.map(([k,,c,o])=>t[k]?`<i style="width:${100*t[k]/N}%;background:${c};opacity:${k==='support'?.6:1}"></i>`:'').join('')}<u style="left:${100*maj/N}%"></u></div><div class="gsum"><span>GOVT <b>${t.gov}</b>${t.support?` + ${t.support} support`:''}</span><span>${t.gov>=maj?'MAJORITY':t.gov+t.support>=maj?'MAJORITY WITH SUPPORT':'MINORITY'}</span><span>OPP <b>${t.opp}</b></span></div>`}
 const polSwitch=m=>`<div class="seg" role="group" aria-label="Chamber view"><button data-polmode="party" aria-pressed="${!GSEAT(m)}">Party</button><button data-polmode="bloc" aria-pressed="${GSEAT(m)}">Governing Bloc</button></div><button class="ovl" data-ovl aria-pressed="${OVL(m)}" title="Colour seats by left–right position"><i></i>Overlay</button>`;
 function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading politics data…</div>'}
- const d=POL.countries[name];if(!d)return NOINFO+ECAL.tab(name);
+ const d=POL.countries[name];if(!d)return ELN.link(name)+NOINFO+ECAL.tab(name);
  const L=d.leaders||{},row=(k,v)=>v?`<div class="kv"><span>${esc(k)}</span><b style="font-weight:500">${esc(v)}</b></div>`:'';
  const ldr=x=>x&&x.name?(x.title?x.title+': ':'')+x.name:null,m=S.polMode;
- let h=row('System',d.system)+row('Head of state',ldr(L.headOfState))+row('Head of government',ldr(L.headOfGovernment))+row('Governing',d.ruling)+wpRows(name,row);
+ let h=ELN.link(name)+row('System',d.system)+row('Head of state',ldr(L.headOfState))+row('Head of government',ldr(L.headOfGovernment))+row('Governing',d.ruling)+wpRows(name,row);
  {const ei=ELX&&ELX[name];if(!ELX)loadElIndex();if(ei){h+=`<div class="lbl">RESULTS MAP</div><div class="elbtns">${['legislative','presidential'].filter(k=>ei[k]).map(k=>`<button data-elmap="${k}" aria-pressed="${!!(S.el&&S.el.country===name&&S.el.kind===k)}"><b>${elLabel(ei.iso3,k)}</b><small>${esc(ei[k].name)}</small></button>`).join('')}</div><div class="soon">Shows the latest certified result on the globe, coloured by the leading ${ei.presidential?'party or candidate':'party'} in each region.</div>`}}
  if(d.chambers&&d.chambers.length){h+=polSwitch(m);
   for(const ch of d.chambers){const hs=hasSides(ch),ps=[...ch.parties].sort(hs?((a,b)=>sideI(a)-sideI(b)||b.seats-a.seats):((a,b)=>b.seats-a.seats));
@@ -1208,7 +1411,7 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  if(d.notes)h+=`<div class="soon" style="margin-top:12px">${esc(d.notes)}</div>`;
  if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
  return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
-function openCountry(name,go){const f=S.byName[name];if(!f)return;cmpLeave();S.res.dash=false;if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}if(tradeLeave())drawPolys();const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}if(go)RV.power(f);else if(!same)blip(660,.07);
+function openCountry(name,go){const f=S.byName[name];if(!f)return;if(go||S.country!==name)cmpLeave();/* a refresh of the open card leaves the vote page over it alone */S.res.dash=false;if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}if(tradeLeave())drawPolys();const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}if(go)RV.power(f);else if(!same)blip(660,.07);
  if(go)ARMS.show(name);else if(ARMS.cur!==name)ARMS.hide();
  const P=PLACES.D&&PLACES.D[name],[lng,lat]=P?(P.k||P.g):f.properties.c,[clng,clat]=P?P.g:f.properties.c;
  if(!same){const el=document.createElement('div');el.className='tag';S.tagEl=el;
@@ -2435,7 +2638,7 @@ function cmpFly(){const D=Math.PI/180,L=S.cmp.pins.map(p=>{const f=S.byName[p.n]
  const t=Math.max(...L.map(q=>Math.acos(Math.max(-1,Math.min(1,m[0]*q.v[0]+m[1]*q.v[1]+m[2]*q.v[2])))+q.r*.7));fly(Math.asin(m[2])/D,Math.atan2(m[1],m[0])/D,Math.max(.5,fitBox(t,t)))}
 /* arcs and story markers step aside while the comparison is open */
 function cmpArcs(){if(S.mode==='ally')allySetArcs();else if(S.mode==='sanc')sancSync();else if(S.mode==='rel')relArcs(true);else if(S.mode==='trade'){S.cmp.open?TR.hide():TR.show();lastCam=''}else if(S.mode==='res')resSetArcs();else if(newsMode()){MK.set(S.cmp.open?[]:visible());newsArcs()}}
-function openCompare(){if(S.cmp.open||S.cmp.pins.length<2)return;
+function openCompare(){if(S.cmp.open||S.cmp.pins.length<2)return;ELN.leave();
  const prev=S.country,full=!!S.story||!newsMode()||S.ov||!!(S.conf&&S.conf.sel);
  ARMS.hide();stopEl();allyStop();hideTip();ECAL.open(false);if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel)confLeave();tradeLeave();S.res.dash=false;S.story=null;S.country=null;
  S.cmp.open=true;document.body.classList.add('cmp');$('#sidehead').textContent='COMPARE';
@@ -2443,7 +2646,7 @@ function openCompare(){if(S.cmp.open||S.cmp.pins.length<2)return;
  if(full)drawPolys();else{hlRedraw(prev,null);cmpPatch(S.cmp.pins.map(p=>p.n))}
  cmpTags();RV.add(S.cmp.pins.map(p=>S.byName[p.n]),S.cmp.pins.map((p,i)=>i*.15));RV.sound();cmpFly()}
 /* called by whatever takes the side panel next; closing keeps the wide panel's width until it has slid out */
-function cmpLeave(closing){if(!S.cmp.open)return;const side=$('#side');if(closing&&!mobile()){side.style.width=side.offsetWidth+'px';setTimeout(()=>{if(!S.cmp.open)side.style.width=''},380)}
+function cmpLeave(closing){ELN.leave();if(!S.cmp.open)return;const side=$('#side');if(closing&&!mobile()){side.style.width=side.offsetWidth+'px';setTimeout(()=>{if(!S.cmp.open)side.style.width=''},380)}
  S.cmp.open=false;document.body.classList.remove('cmp');$('#card').className='card';$('#card').innerHTML='';world.htmlElementsData([]);hideTip();cmpArcs();
  if(newsMode()&&!S.ov)cmpPatch(S.cmp.pins.map(p=>p.n));else drawPolys();cmpTray()}
 /* the frame is built once per opening, so adding or removing a country keeps the scroll positions and the search box */
@@ -2538,7 +2741,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-cmpt],[dat
 /* a change of what the globe should show ends the comparison (the pins stay in the tray) */
 for(const s of ['#ind','#wpv','#resc'])$(s).addEventListener('change',()=>{if(S.cmp.open)closeSide()});
 addEventListener('resize',()=>{if(S.cmp.pins.length)cmpTray()});
-window.__atlas={sanc:{loaded:()=>!!SANC,state:sancState,targets:sancTargets,arcs:sancArcs,setYear:sancSetYear,open:openSender,_stats:SANC_STATS,_setData:d=>{SANC=JSON.parse(JSON.stringify(d));sancIndex();sancRefresh()}},trade:{TR,loaded:()=>!!CKP,data:()=>CKP,open:openGate,flow:tradeFlow,tipHTML:n=>TR.cTip(n),_setData:(a,t,l)=>trdSet(a,t,l)},res:{loaded:()=>!!RES,data:()=>RES,set:resSet,map:()=>Object.fromEntries(resMap().m),links:n=>{const L=resLinks(n);return L&&{kind:L.kind,m:[...L.m]}},arcs:resArcs,tip:resTip,open:openRes,_q:RESQ,_setData:d=>{resUse(JSON.parse(JSON.stringify(d)));resRefresh();resFull();resSetArcs()}},rel:{REL,set:relSet,pick:relPick,links:relPair,ready:relReady},S,FIND,ECAL,fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,setMode,cmp:CMP,sideOn,STK,openStory,openCountry,wp:{loaded:()=>!!(WP&&POL),row:wpRow,key:wpKey,years:wpYears,tipHTML:wpTipHTML,setView:wpSetView,_setData:d=>{WP=JSON.parse(JSON.stringify(d));wpRefresh()}},conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
+window.__atlas={eln:ELN,sanc:{loaded:()=>!!SANC,state:sancState,targets:sancTargets,arcs:sancArcs,setYear:sancSetYear,open:openSender,_stats:SANC_STATS,_setData:d=>{SANC=JSON.parse(JSON.stringify(d));sancIndex();sancRefresh()}},trade:{TR,loaded:()=>!!CKP,data:()=>CKP,open:openGate,flow:tradeFlow,tipHTML:n=>TR.cTip(n),_setData:(a,t,l)=>trdSet(a,t,l)},res:{loaded:()=>!!RES,data:()=>RES,set:resSet,map:()=>Object.fromEntries(resMap().m),links:n=>{const L=resLinks(n);return L&&{kind:L.kind,m:[...L.m]}},arcs:resArcs,tip:resTip,open:openRes,_q:RESQ,_setData:d=>{resUse(JSON.parse(JSON.stringify(d)));resRefresh();resFull();resSetArcs()}},rel:{REL,set:relSet,pick:relPick,links:relPair,ready:relReady},S,FIND,ECAL,fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,setMode,cmp:CMP,sideOn,STK,openStory,openCountry,wp:{loaded:()=>!!(WP&&POL),row:wpRow,key:wpKey,years:wpYears,tipHTML:wpTipHTML,setView:wpSetView,_setData:d=>{WP=JSON.parse(JSON.stringify(d));wpRefresh()}},conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
 function stopEl(){if(!S.el)return;S.el=null;ARMS.suspend(false);hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;x.lineJoin='round';
@@ -2594,6 +2797,7 @@ const NEWS={db:null,from:null,wait:(p,ms)=>Promise.race([p,new Promise(r=>setTim
 async function liveNews(){
  try{const use=window.claude&&window.claude.use;if(!use)return;log('Checking live feed');
   const db=await NEWS.wait(use.call(window.claude,'db'),5000);if(!db)throw 0;
+  ELN.load(db);
   const got=await NEWS.wait(Promise.all([db.collection('news').orderBy('date','desc').limit(7).get(),db.doc('news_meta/feed').get().catch(()=>null)]),8000);if(!got)throw 0;
   const [q,m]=got,n=NEWS.add(q.docs);NEWS.db=db;if(q.docs.length===7)NEWS.from=q.docs[6].data().date;
   const md=m&&m.exists!==false?m.data():null;if(md&&md.updated&&!(new Date(md.updated)<new Date(S.news.updated)))S.news.updated=md.updated;
