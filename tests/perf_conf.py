@@ -23,6 +23,7 @@ MODE = "const s=document.querySelector('#mode');s.value='{m}';s.dispatchEvent(ne
 def run(b, label, vp, throttle=1):
     ctx = b.new_context(viewport=vp, is_mobile=vp['width'] < 768)
     pg = ctx.new_page(); errs = []
+    pg.add_init_script("window.__atlasBoot='skip'")  # no boot power-on while timing
     pg.on('pageerror', lambda e: errs.append(str(e)))
     pg.route('**/fonts.g*/**', lambda r: r.abort())
     pg.goto(URL); pg.wait_for_function('()=>document.querySelector("#boot")&&document.querySelector("#boot").classList.contains("gone")', timeout=90000)

@@ -10,6 +10,7 @@ MEAS = '''ms=>new Promise(r=>{const f=[];let last=performance.now();const t0=las
 with sync_playwright() as p:
     b = p.chromium.launch(args=ARGS)
     pg = b.new_page(viewport={'width': 1440, 'height': 900})
+    pg.add_init_script("window.__atlasBoot='skip'")  # no boot power-on while timing
     pg.goto('http://localhost:8765/index.html')
     pg.wait_for_function('document.querySelector("#boot")&&document.querySelector("#boot").classList.contains("gone")', timeout=90000)
     pg.wait_for_timeout(2800)

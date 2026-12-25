@@ -34,6 +34,7 @@ def main():
         vp = {'width': 1440, 'height': 900} if VP == 'desktop' else {'width': 390, 'height': 844}
         ctx = b.new_context(viewport=vp, is_mobile=VP != 'desktop', device_scale_factor=1 if VP == 'desktop' else 2)
         pg = ctx.new_page(); errs = []
+        pg.add_init_script("window.__atlasBoot='skip'")  # no boot power-on while timing
         pg.on('pageerror', lambda e: errs.append(str(e)))
         pg.route('**/fonts.g*/**', lambda r: r.abort())
         pg.goto(URL)

@@ -22,13 +22,14 @@ PLAY = '''async()=>{const A=__atlas.ally;A.allySetYear(1946);await new Promise(r
 
 def one(b, label, vp):
     ctx = b.new_context(viewport=vp, is_mobile=vp['width'] < 768)
-    ctx.add_init_script("localStorage.setItem('atlas-mode','ally')")
+    ctx.add_init_script("window.__atlasBoot='skip'")
     pg = ctx.new_page(); errs = []
     pg.on('pageerror', lambda e: errs.append(str(e)))
     pg.route('**/fonts.g*/**', lambda r: r.abort())
     if os.environ.get('GLOBE_GL'):
         pg.route('**/globe.gl.min.js', lambda r: r.fulfill(path=os.environ['GLOBE_GL'], content_type='application/javascript'))
-    pg.goto(URL); pg.wait_for_function('()=>window.__atlas&&__atlas.S.mode==="ally"&&document.querySelector("#allyPlay")', timeout=60000)
+    pg.goto(URL); pg.wait_for_function('window.__atlas&&__atlas.S.booted', timeout=60000)
+    pg.select_option('#mode', 'ally'); pg.wait_for_function('()=>document.querySelector("#allyPlay")', timeout=60000)
     pg.wait_for_timeout(5000)
     print(label, json.dumps({'idleFps': pg.evaluate(IDLE), 'play': pg.evaluate(PLAY)}), errs[:3])
     ctx.close()

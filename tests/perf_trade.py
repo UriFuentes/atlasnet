@@ -23,6 +23,7 @@ if __name__ == '__main__':
         b = p.chromium.launch(args=ARGS)
         ph = 'phone' in sys.argv
         pg = b.new_context(**(p.devices['iPhone 13'] if ph else {'viewport': {'width': 1440, 'height': 900}})).new_page()
+        pg.add_init_script("window.__atlasBoot='skip'")  # no boot power-on while timing
         if os.environ.get('GLOBE_GL'):
             pg.route('**/globe.gl.min.js', lambda r: r.fulfill(path=os.environ['GLOBE_GL'], content_type='application/javascript'))
             pg.route('**/fonts.g*/**', lambda r: r.abort())

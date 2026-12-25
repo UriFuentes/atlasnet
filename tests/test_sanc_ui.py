@@ -206,6 +206,6 @@ def test_switching_with_the_other_arc_modes(browser):
         assert all(a) and len(a) == pg.evaluate('__atlas.sanc.arcs().length') if m == 'sanc' else not any(a), (m, a[:5])
     pg.evaluate('__atlas.openCountry("Iran",true)')
     tabs = pg.eval_on_selector_all('#card [data-tab]', 'e=>e.map(x=>[x.dataset.tab,x.scrollWidth<=x.clientWidth+1])')
-    assert len(tabs) == 8 and all(ok for _, ok in tabs), tabs
+    assert len(tabs) >= 10 and all(ok for _, ok in tabs), tabs
     assert pg.errors == [], pg.errors
     pg.context.close()
