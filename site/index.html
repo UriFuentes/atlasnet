@@ -3455,7 +3455,7 @@ const BOOT={on:false,ms:0,an:[],tx:[],t0:0,raf:0,tm:0,hl:null,fx:null,q:null,
   on($('.brand b'),.3);on($('.live'),.45);
   let i=0;for(const e of all('.status>span'))if(on(e,.5+i*.07))i++;
   i=0;for(const e of $('.ctrl').children)if(on(e,.6+i*.07))i++;
-  const pan={x:Math.max(0,B.x),y:B.y,r:B.r,b:B.b};on($('#briefhead'),.8,{clip:pan});
+  const pan={x:Math.max(0,B.x),y:B.y,r:B.r,b:B.b};on($('#briefhead'),.8,{clip:pan});if($('#playb'))on($('#playb'),.9,mobile()?{}:{clip:pan});if(!$('#elnb').hidden)on($('#elnb'),1.1);
   i=0;for(const e of $('#filters').children)if(on(e,.95+i*.05,{clip:pan}))i++;
   const L=box($('#list')),list={...pan,y:Math.max(L.y,B.y),b:Math.min(L.b,B.b)},rows=[...$('#list').children].filter(e=>{const r=e.getBoundingClientRect();return r.bottom>list.y&&r.top<list.b-1});
   rows.forEach((e,k)=>on(e,1.15+k*Math.min(.11,1/rows.length),{clip:list}));

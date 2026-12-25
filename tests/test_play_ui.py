@@ -271,7 +271,7 @@ def test_interruptions_leave_cleanly(page, act, after):
 
 
 def test_day_change_and_live_news(page):
-    page.evaluate("()=>{const b=document.createElement('button');b.dataset.day='2026-12-22';b.dataset.sid='none';document.body.append(b);b.click();b.remove()}")
+    page.evaluate("()=>{document.querySelector('#day').click();document.querySelector('[data-cal=\"2026-12-22\"]').click()}")
     assert st(page, 'S.day') == 1
     start(page, 1)
     assert st(page, IDS) == ['old1', 'old2'] and page.text_content('#play .pln') == '2 / 2'
