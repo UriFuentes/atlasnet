@@ -108,7 +108,7 @@ select,.btn{white-space:nowrap;height:34px;border:1px solid var(--line);backgrou
 .close{width:34px;height:34px;border-radius:6px;font-size:18px;color:var(--dim)}
 .close:hover{color:var(--ink);background:rgba(255,255,255,.06)}
 .cat{display:inline-flex;align-items:center;gap:6px;font:500 11px "IBM Plex Mono",monospace;color:var(--c)}
-.cat i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.cat>i{width:8px;height:8px;border-radius:50%;background:var(--c)}
 .card h2{font-size:22px;line-height:1.22;margin:10px 0 10px;font-weight:600;text-wrap:balance}
 .card p{margin:0 0 12px;color:#cfd3d8}
 .why{border-left:2px solid var(--c);padding:6px 0 6px 12px;margin:14px 0;color:var(--ink)}
@@ -320,7 +320,7 @@ body.cmp{--right:clamp(560px,60vw,1100px)}body.cmp .legend{display:none!importan
  .cmpp{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}.cmpp::-webkit-scrollbar{display:none}.cmpp>section{flex:0 0 100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;padding:0 14px 24px}
  .cmpcs{grid-template-columns:repeat(min(var(--n),2),1fr)}.cmpt thead th:first-child{width:27%}.cmpat td{font-size:11.5px}.cmpat td .am{display:block;margin:2px 0 3px}}
 /* ticker */
-footer{position:fixed;left:0;right:0;bottom:0;height:var(--tick);display:flex;align-items:center;background:rgba(5,7,10,.92);border-top:1px solid var(--line);z-index:20;overflow:hidden}
+footer{position:fixed;left:0;right:0;bottom:0;height:var(--tick);display:flex;align-items:center;background:#05070a;border-top:1px solid var(--line);z-index:20;overflow:hidden}
 .tlabel{flex:none;position:relative;z-index:2;padding:0 12px;height:100%;display:flex;align-items:center;font:600 11px "IBM Plex Mono",monospace;color:#05070a;background:var(--trade);letter-spacing:.08em}
 .track{display:flex;flex:none;width:max-content;white-space:nowrap;animation:tick 160s linear infinite}
 footer:hover .track{animation-play-state:paused}
