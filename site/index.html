@@ -520,11 +520,11 @@ function tagTint(){if(S.tagEl&&S.country)S.tagEl.style.setProperty('--c',tagC(S.
 function drawPolysRegion(r){if(!MAP.full)MAP.rects.push(r);mapQueue()}
 function mapQueue(){if(!MAP.q){MAP.q=true;queueMicrotask(mapFlush)}}
 function mapFlush(){MAP.q=false;if(!MAP.base)return;const x=MAP.ctx,k=MAP.W/4096;
- if(MAP.full){MAP.full=false;MAP.rects=[];x.clearRect(0,0,MAP.W,MAP.H);baseBlit(x,{x:0,y:0,w:MAP.W,h:MAP.H});paintPolys(x,k);if(MAP.tex)MAP.tex.needsUpdate=true;if(DET.on)detDraw();return}
+ if(MAP.full){MAP.full=false;MAP.rects=[];x.clearRect(0,0,MAP.W,MAP.H);baseBlit(x,{x:0,y:0,w:MAP.W,h:MAP.H});paintPolys(x,k);if(MAP.tex)MAP.tex.needsUpdate=true;if(DET.on)detDraw();ARMS.tint();return}
  const rs=MAP.rects;MAP.rects=[];let up=false;
  for(const r of rs){x.save();x.beginPath();x.rect(r.x,r.y,r.w,r.h);x.clip();x.clearRect(r.x,r.y,r.w,r.h);baseBlit(x,r);MAP.clip=r;paintPolys(x,k);MAP.clip=null;x.restore();
   if(MAP.tex&&!MAP.tex.needsUpdate){if(texPatch(MAP.tex,x,r,MAP.H,false))up=true;else MAP.tex.needsUpdate=true}if(DET.on)detPatch(r)}
- if(up&&!MAP.tex.needsUpdate)texMip(MAP.tex)}
+ if(up&&!MAP.tex.needsUpdate)texMip(MAP.tex);ARMS.tint(rs)}
 /* uploads rectangle r of canvas context x into texture t, which must already be on the GPU (otherwise returns false: upload it whole) */
 function texPatch(t,x,r,H,mip=true){const R=world.renderer(),p=R.properties.get(t);if(!p.__webglTexture||p.__version!==t.version)return false;
  const gl=R.getContext(),d=x.getImageData(r.x,r.y,r.w,r.h);R.state.bindTexture(gl.TEXTURE_2D,p.__webglTexture);
@@ -954,7 +954,21 @@ RV.sound=()=>{if(!sfx||!AC)return;try{const t=AC.currentTime+.005;RV.click(t,.05
    No colour-layer repaint; one texture upload per country (cached). data/arms.json: name -> {b, x, y, iw, ih (sheet cell), ar, w, c, lic, by, page}. */
 const ARMS={D:null,cur:null,vis:false,sus:false,tok:0,tex:new Map(),SCALE:.65,BIG:{China:.5,India:.5,Russia:.5},OP:.6,
  U:{uMap:{value:null},uC:{value:null},uE:{value:null},uN:{value:null},uW:{value:1},uAR:{value:1},uU:{value:.25},uMin:{value:90},
-  uT:{value:0},uT0:{value:0},uOut:{value:-1},uOp:{value:.6},uPx:{value:[1/512,1/512]}}};
+  uT:{value:0},uT0:{value:0},uOut:{value:-1},uOp:{value:.6},uPx:{value:[1/512,1/512]},uTn:{value:1},uFl:{value:0},uTc:{value:new Float32Array(64)}}};
+/* the tint (see ARMS.tint): the drawing keeps its own light and dark and takes the fill's colour offset (the "color" blend). An
+   emblem in its ground's own hue has only light and dark left to stand out with, so the drawing gets a steeper curve; that gives it
+   more lightness contrast than the grey emblem has on the same ground, for every palette colour from navy to pale yellow, at the
+   same 60% opacity. White areas are held at 94% so that they show the hue as well.
+   Silhouettes that are dark all over (uFl: Iran, India, Pakistan, Qatar ...) would hide the hue in black: they take a deep shade of
+   it, or a light one on a dark or medium fill */
+ARMS.TINT=`varying vec3 vP;uniform float uTn,uFl;uniform vec4 uTc[16];
+vec3 armsHue(vec3 g,vec4 T){if(T.a<=0.)return g;const vec3 Y=vec3(.299,.587,.114);
+ vec3 d=T.rgb-dot(T.rgb,Y);float s=max(max(T.r,T.g),T.b)-min(min(T.r,T.g),T.b);d*=clamp(s,.36,.8)/max(s,.05);
+ float q=dot(g,Y),L=uFl>.5?(dot(T.rgb,Y)<.52?.8:.12)+q*.2:smoothstep(0.,1.,q)*.94;vec3 c=L+d;float lo=min(min(c.r,c.g),c.b),hi=max(max(c.r,c.g),c.b);
+ if(lo<0.)c=L+(c-L)*L/(L-lo);if(hi>1.)c=L+(c-L)*(1.-L)/(hi-L);return mix(g,c,T.a);}
+vec3 armsTint(vec3 g){if(uTn<1.5)return armsHue(g,uTc[0]);
+ float lng=atan(vP.x,vP.z)*57.29578,lat=asin(clamp(normalize(vP).y,-1.,1.))*57.29578,b=((lng+180.)/360.*4096.+(90.-lat)/180.*2048.)/10.;/* stripes() */
+ return armsHue(g,uTc[int(mod(floor(b),uTn))]);}`;
 ARMS.load=()=>ARMS.P||(ARMS.P=fetch('data/arms.json').then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>ARMS.D=d));
 ARMS.init=()=>{if(ARMS.mesh)return true;if(!HI.T||!MK.init())return false;const V=world.camera().position.constructor,N=24,pos=[],idx=[];
  for(let j=0;j<=N;j++)for(let i=0;i<=N;i++)pos.push(i/N-.5,j/N-.5,0);
@@ -962,18 +976,18 @@ ARMS.init=()=>{if(ARMS.mesh)return true;if(!HI.T||!MK.init())return false;const 
  const g=new MK.rip.geometry.constructor();
  g.setAttribute('position',new MK.Attr(new Float32Array(pos),3));g.setIndex(idx);
  const m=new MK.Mat({transparent:true,depthWrite:false,side:2});ARMS.U.uC.value=new V(0,0,1);ARMS.U.uE.value=new V(1,0,0);ARMS.U.uN.value=new V(0,1,0);
- m.onBeforeCompile=sh=>{Object.assign(sh.uniforms,ARMS.U);sh.vertexShader=`uniform vec3 uC,uE,uN;uniform float uW,uAR,uU,uMin;varying vec2 vUv;
+ m.onBeforeCompile=sh=>{Object.assign(sh.uniforms,ARMS.U);sh.vertexShader=`uniform vec3 uC,uE,uN;uniform float uW,uAR,uU,uMin;varying vec2 vUv;varying vec3 vP;
 void main(){float w=max(uW,uMin*uU);vec2 o=position.xy;vUv=o+.5;
- vec3 p=normalize(uC*100.+uE*o.x*w+uN*o.y*w/uAR)*100.12;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`;
-  sh.fragmentShader=`uniform sampler2D uMap;uniform float uT,uT0,uOut,uOp;uniform vec2 uPx;varying vec2 vUv;
+ vec3 p=normalize(uC*100.+uE*o.x*w+uN*o.y*w/uAR)*100.12;vP=p;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`;
+  sh.fragmentShader=`uniform sampler2D uMap;uniform float uT,uT0,uOut,uOp;uniform vec2 uPx;varying vec2 vUv;`+ARMS.TINT+`
 void main(){float t=uT-uT0,fo=uOut<0.?1.:1.-clamp((uT-uOut)/.45,0.,1.);vec2 uv=vUv;
  {float i=floor(t/.16),q=i<1.?48.:i<2.?24.:i<3.?12.:i<4.?6.:i<5.?3.:0.;if(q>0.){vec2 n=1./(uPx*q);uv=(floor(uv*n)+.5)/n;}}
- vec4 c=texture2D(uMap,uv);vec3 col=c.rgb;float a=c.a;
+ vec4 c=texture2D(uMap,uv);vec3 col=armsTint(c.rgb);float a=c.a;
  a*=uOp*(t<0.?0.:1.);
  a*=fo;if(a<.004)discard;gl_FragColor=vec4(col,a);}`};
  m.customProgramCacheKey=()=>'atlas-arms';
  const me=ARMS.mesh=new MK.rip.constructor(g,m);me.frustumCulled=false;me.renderOrder=12;me.visible=false;
- me.onBeforeRender=(r,s,cam)=>{ARMS.U.uT.value=MK.now();ARMS.U.uU.value=Math.max(.01,cam.position.length()-100)*Math.tan(cam.fov*Math.PI/360)/(r.domElement.clientHeight/2)};
+ me.onBeforeRender=(r,s,cam)=>{ARMS.U.uT.value=MK.now();if(ARMS.ease)ARMS.step();ARMS.U.uU.value=Math.max(.01,cam.position.length()-100)*Math.tan(cam.fov*Math.PI/360)/(r.domElement.clientHeight/2)};
  world.scene().add(me);return true};
 /* place: centre and local east/north from globe.gl's own coordinates, so its axis conventions don't matter here */
 ARMS.place=a=>{const [lng,lat]=a.c,V=world.camera().position.constructor,p=world.getCoords(lat,lng,0),C=new V(p.x,p.y,p.z).normalize(),
@@ -990,15 +1004,47 @@ ARMS.sheet=b=>{let p=ARMS.sheets.get(b);if(!p){const img=new Image();img.src='im
   if(ARMS.sheets.size>4)ARMS.sheets.delete(ARMS.sheets.keys().next().value)}return p};
 ARMS.texture=async name=>{if(ARMS.tex.has(name))return ARMS.tex.get(name);const a=ARMS.D[name],img=await ARMS.sheet(a.b),
   cv=document.createElement('canvas');cv.width=a.iw;cv.height=a.ih;cv.getContext('2d').drawImage(img,a.x,a.y,a.iw,a.ih,0,0,a.iw,a.ih);
- const t=new HI.T.Texture(cv);t.anisotropy=4;t.needsUpdate=true;ARMS.tex.set(name,t);return t};
+ const t=new HI.T.Texture(cv);t.anisotropy=4;t.needsUpdate=true;t.__flat=ARMS.flat(cv);ARMS.tex.set(name,t);return t};
+/* 1 when the drawing has no light part (under 5% of it above half brightness), judged on a 48 px copy */
+ARMS.flat=cv=>{const c=document.createElement('canvas');c.width=c.height=48;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(cv,0,0,48,48);const d=x.getImageData(0,0,48,48).data;let n=0,l=0;
+ for(let i=0;i<d.length;i+=4)if(d[i+3]>127){n++;if(d[i]>127)l++}return l<n*.05?1:0};
 /* direct selection: load (cached) and play the entrance; a newer show/hide wins over a slow load */
 ARMS.show=async name=>{const tok=++ARMS.tok;ARMS.cur=name;await ARMS.load();const a=ARMS.D[name];
  if(!a){ARMS.off();return}if(!ARMS.init())return;let t;try{t=await ARMS.texture(name)}catch(e){return}if(tok!==ARMS.tok)return;
- const U=ARMS.U;U.uMap.value=t;U.uPx.value=[1/t.image.width,1/t.image.height];ARMS.place(a);U.uT0.value=MK.now();U.uOut.value=-1;
+ const U=ARMS.U;U.uMap.value=t;U.uFl.value=t.__flat;U.uPx.value=[1/t.image.width,1/t.image.height];ARMS.place(a);U.uT0.value=MK.now();U.uOut.value=-1;ARMS.on=name;ARMS.tint(null,true);
  ARMS.vis=true;ARMS.mesh.visible=!ARMS.sus};
 ARMS.hide=()=>{++ARMS.tok;const was=ARMS.vis;ARMS.cur=null;ARMS.vis=false;if(!ARMS.mesh||!ARMS.mesh.visible||!was){ARMS.off();return}
  const tok=ARMS.tok;ARMS.U.uOut.value=MK.now();setTimeout(()=>{if(tok===ARMS.tok)ARMS.mesh.visible=false},500)};
 ARMS.off=()=>{ARMS.vis=false;if(ARMS.mesh)ARMS.mesh.visible=false};
+/* TINT: the emblem takes the colour its country is filled with on the map, in whatever mode; no fill or a grey one = the grey
+   emblem, unchanged. The fill comes from the painter itself, so a mode needs no code for it as long as it paints f.path through
+   each(): ARMS.fill runs paintPolys on a one-row canvas where only the selected country gets through (MAP.cull), outlines are
+   ignored and a fill covers the whole row, then reads the row back. That is one extra pass over the country list per colour-layer
+   paint, with nothing rasterised but the row. White fills are the selection highlight, not a colour.
+   Stripes (stripes(), confPattern(): 45-degree bands of 10 colour-layer px) tint the emblem band by band, exactly over the same bands
+   of the ground. uTc holds a colour and a strength per band, uTn the number of bands; a change eases them over ARMS.EASE seconds. */
+ARMS.EASE=.3;ARMS.BANDS=16;ARMS.ease=null;ARMS.key='';
+ARMS.fill=f=>{const W=ARMS.BANDS*20;let x=ARMS.px;
+ if(!x){const c=document.createElement('canvas');c.width=W;c.height=1;x=ARMS.px=c.getContext('2d',{willReadFrequently:true});x.stroke=()=>{};
+  x.fill=p=>{const s=x.fillStyle;if(p===ARMS.pf&&!(typeof s==='string'&&/^(#ffffff|rgba\(255, 255, 255)/.test(s)))x.fillRect(0,0,W,1)}}
+ x.clearRect(0,0,W,1);ARMS.pf=f.path;const cull=MAP.cull;MAP.cull=g=>g===f?[0]:[];x.save();
+ try{paintPolys(x,1)}catch(e){return [[0,0,0,0]]}finally{MAP.cull=cull;x.restore()}
+ const d=x.getImageData(0,0,W,1).data,at=i=>[d[4*i],d[4*i+1],d[4*i+2],d[4*i+3]],eq=(a,b)=>a.every((v,i)=>Math.abs(v-b[i])<9),B=[];
+ for(let i=0;i<W/10;i++){B.push(at(10*i+5));if(!eq(B[i],at(10*i+3))||!eq(B[i],at(10*i+7))){/* not bands of 10 px: the most common colour */
+   const n=new Map();for(let j=0;j<W;j++){const c=at(j),k=c.map(v=>v>>3).join();if(c[3]){const e=n.get(k)||[0,c];e[0]++;n.set(k,e)}}return [([...n.values()].sort((a,b)=>b[0]-a[0])[0]||[0,[0,0,0,0]])[1]]}}
+ let n=1;while(n<ARMS.BANDS&&!B.every((c,i)=>eq(c,B[i%n])))n++;return B.slice(0,n)};
+/* a fill -> [r, g, b, strength]: greys (max - min under 0.09) don't tint, very faint fills (an observer's) tint less */
+ARMS.hue=([r,g,b,a])=>{r/=255;g/=255;b/=255;const c=Math.max(r,g,b)-Math.min(r,g,b),w=Math.min(1,Math.max(0,(c-.09)/.06))*Math.min(1,a/255/.14);return w?[r,g,b,w]:[0,0,0,0]};
+/* called after each colour-layer paint (rs = the patches painted, none = everything) and when an emblem appears (now = no easing) */
+ARMS.tint=(rs,now)=>{const n=ARMS.cur;if(!n||ARMS.on!==n||ARMS.sus&&!now)return;const f=S.byName[n];if(!f)return;
+ if(rs&&f.bb&&!bbRects(f).some(b=>rs.some(r=>r.x<b.x+b.w&&r.x+r.w>b.x&&r.y<b.y+b.h&&r.y+r.h>b.y)))return;
+ const to=ARMS.fill(f).map(ARMS.hue),key=to.join('|');if(key===ARMS.key&&!now)return;ARMS.key=key;
+ const U=ARMS.U,n0=U.uTn.value,n1=to.length,N=n0>n1&&n0%n1===0?n0:n1,from=U.uTc.value.slice(),A=new Float32Array(64),B=new Float32Array(64);
+ /* an untinted end borrows the other end's hue, so the ease fades the tint in or out instead of passing through black */
+ for(let i=0;i<N;i++){const a=from.slice(4*(i%n0),4*(i%n0)+4),b=to[i%n1];for(let j=0;j<4;j++){A[4*i+j]=j<3&&!a[3]?b[j]:a[j];B[4*i+j]=j<3&&!b[3]?a[j]:b[j]}}
+ ARMS.ease={A,B,n:n1,t:now?-1:MK.now()};U.uTn.value=N;ARMS.step()};
+ARMS.step=()=>{const e=ARMS.ease,c=ARMS.U.uTc.value,t=e.t<0?1:Math.min(1,(MK.now()-e.t)/ARMS.EASE),k=t*t*(3-2*t);for(let i=0;i<64;i++)c[i]=t<1?e.A[i]+(e.B[i]-e.A[i])*k:e.B[i];
+ if(t>=1){ARMS.ease=null;ARMS.U.uTn.value=e.n}};
 /* results map: hide while it shows, back without replaying the entrance */
 ARMS.suspend=on=>{ARMS.sus=on;if(ARMS.mesh)ARMS.mesh.visible=ARMS.vis&&!on};
 ARMS.credit=name=>{const a=ARMS.D&&ARMS.D[name];if(!a)return '';
