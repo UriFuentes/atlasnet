@@ -58,11 +58,10 @@ def rows():
     return G + none, C
 
 
-VETOES = '''<html><body><h1>MADE-UP veto list for tests</h1><table>
-<tr><th>Date</th><th>Draft</th><th>Written Record</th><th>Agenda Item</th><th>Permanent Member Casting Negative Vote</th></tr>
-<tr><td>20 December 2024</td><td>S/2024/TEST1</td><td>S/PV.TEST1</td><td>Made-up vetoed draft on kites</td><td>China<br>Russian Federation</td></tr>
-<tr><td>3 June 1971</td><td>S/TEST2</td><td>S/PV.TEST2</td><td>Made-up vetoed draft of 1971</td><td>USSR</td></tr>
-</table></body></html>'''
+VETOES = '''id,year,date,draft_res#,record,url_for_res#,url_for_record,#_of_pms,agenda,short_agenda,china,russian_federation_ussr,france,united_states,united_kingdom,last_update
+2,2024,2024-12-20,S/2024/TEST1,9999,https://example.org/d,https://example.org/r,2,Made-up vetoed draft on kites,Kites,1,1,0,0,0,2026-01-01
+1,1971,1971-06-03,S/TEST2,1500,https://example.org/d,https://example.org/r ,1,Made-up vetoed draft of 1971,Old,0,1,0,0,0,2026-01-01
+'''
 
 
 def write_raw(folder):
@@ -73,7 +72,7 @@ def write_raw(folder):
             w = csv.DictWriter(f, cols)
             w.writeheader()
             w.writerows(R)
-    (folder / 'vetoes.htm').write_text(VETOES)
+    (folder / 'vetoes.csv').write_text(VETOES)
 
 
 def build(tmp, *args, raw=None):

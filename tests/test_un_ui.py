@@ -69,11 +69,14 @@ def search(pg, q, n):
     pg.wait_for_function('([q,n])=>__atlas.S.un.q===q&&document.querySelectorAll("#list .uni").length===n', arg=[q, n])
 
 
-def test_opens_with_the_latest_vote(page):
+def test_opens_with_the_latest_roll_call(browser, out):
+    page = boot(browser, out)
     assert ids(page) == [VETO1, '201', '103', '102', '101', '104', '202', '105', '204', VETO2, '203', '106']
-    assert page.evaluate('__atlas.un.row().id') == VETO1 and not page.evaluate('__atlas.sideOn()')
-    assert 'latest recorded vote' in page.inner_text('#legend') and page.inner_text('#briefhead').startswith('UN VOTES · 12 RECORDED')
+    assert page.evaluate('__atlas.un.row().id') == '201' and not page.evaluate('__atlas.sideOn()')   # the veto list has no roll calls
+    assert 'latest vote with a roll call' in page.inner_text('#legend') and page.inner_text('#briefhead').startswith('UN VOTES · 12 RECORDED')
     assert 'adopted without a vote' in page.inner_text('#list')
+    assert page.errors == []
+    page.context.close()
 
 
 def test_search(page):
@@ -149,7 +152,7 @@ def test_council_vote_and_veto(page):
     assert [vote(page, n) for n in ('China', 'Russia', 'Brazil', 'Germany')] == ['N', 'N', '?', None]
     open_vote(page, VETO1)
     t = page.inner_text('#card')
-    assert 'Not adopted · vetoed by China and Russia' in t and 'names only the permanent members' in t
+    assert 'Vetoed by China and Russia' in t and 'names only the permanent members' in t
     assert 'No information' in page.inner_text('#legend')
 
 
@@ -195,7 +198,7 @@ def test_vetoes_in_the_country_tab(page):
     page.evaluate('__atlas.openCountry("Russia",false)')
     page.wait_for_selector('#card .ptab')
     t = page.inner_text('#card')
-    assert '2 vetoed drafts, to Dec 20, 2024, including those of the Soviet Union' in t
+    assert '2 vetoes, to Dec 20, 2024, including those of the Soviet Union' in t
     page.evaluate('__atlas.openCountry("Puerto Rico",false)')
     assert 'is not a member state of the United Nations' in page.inner_text('#card')
     assert len(page.query_selector_all('.tabs .tab')) >= 9

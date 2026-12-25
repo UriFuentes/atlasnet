@@ -1,11 +1,12 @@
-"""UN votes: raw/unvotes/ga.csv + sc.csv + vetoes.(csv|htm) -> site/data/unvotes/ (sources, licence and refresh steps: see fetch.py).
+"""UN votes: raw/unvotes/ga.csv + sc.csv + vetoes.csv -> site/data/unvotes/ (sources, licence and refresh steps: see fetch.py).
 
   python3 pipelines/unvotes/build.py [--raw DIR] [--out DIR] [--no-vetoes] [--allow-extra]
 
-ASSUMPTIONS ABOUT THE FILES, to check on the first real download (a wrong one stops the build, except where marked "listed"):
+THE FILES (checked on the versions of October 2026; a change stops the build, except where marked "listed"):
  1. One row per country and vote, UTF-8 (BOM allowed), comma separated, with the header names in GA_COLS and SC_COLS below. Columns are read
     by name, never by position; a missing one or one that is not in the lists stops the build (--allow-extra only lists the latter).
- 2. ms_vote is Y, N, A, or X / empty for a member that did not vote. A record in which nobody has Y, N or A was adopted without a vote: left out.
+ 2. ms_vote is Y, N, A, or X / empty for a member that did not vote. Security Council resolutions adopted without a
+    vote have X for every member: a record in which nobody has Y, N or A is left out.
  3. date is YYYY-MM-DD; undl_id identifies the vote record; undl_link opens it.
  4. The rows of a General Assembly vote cover every member of that day (their number is total_ms): a country with no row was not a member.
     For the Security Council they are its 11 (to 1965) or 15 members, or fewer when a seat was empty (listed).
@@ -39,7 +40,6 @@ import argparse
 import collections
 import csv
 import datetime
-import html.parser
 import json
 import pathlib
 import re
@@ -56,7 +56,7 @@ COMMON = ['undl_id', 'ms_code', 'ms_name', 'ms_vote', 'date', 'resolution', 'dra
 GA_COLS = {'need': [c for c in COMMON if c != 'vote_note'] + ['session', 'title'], 'known': ['vote_note', 'committee_report', 'agenda_title']}
 SC_COLS = {'need': [c for c in COMMON if c != 'vote_note'] + ['description'], 'known': ['vote_note', 'permanent_member', 'agenda', 'modality']}
 # older codes for a membership that goes on under today's code
-CODES = {'SUN': 'RUS', 'SVU': 'RUS', 'SU': 'RUS', 'BYS': 'BLR', 'ZAR': 'COD', 'ROM': 'ROU', 'TMP': 'TLS', 'BUR': 'MMR', 'DHY': 'BEN', 'HVO': 'BFA',
+CODES = {'GER': 'DEU', 'SUN': 'RUS', 'SVU': 'RUS', 'SU': 'RUS', 'BYS': 'BLR', 'ZAR': 'COD', 'ROM': 'ROU', 'TMP': 'TLS', 'BUR': 'MMR', 'DHY': 'BEN', 'HVO': 'BFA',
          'SCG': 'SRB', 'UAR': 'EGY', 'MYA': 'MYS'}
 HIST = {'YUG': 'Yugoslavia', 'CSK': 'Czechoslovakia', 'DDR': 'German Democratic Republic', 'YAR': 'Yemen (Arab Republic)', 'YMD': 'Democratic Yemen',
         'EAT': 'Tanganyika', 'EAZ': 'Zanzibar', 'ROC': 'Republic of China'}
@@ -172,66 +172,8 @@ def read_votes(path, body, extra_ok=False, log=None):
     return out
 
 
-class Table(html.parser.HTMLParser):
-    """Cells of every table row of a page; links are kept per row."""
-    def __init__(self):
-        super().__init__()
-        self.rows, self.row, self.cell = [], None, None
-
-    def handle_starttag(self, tag, attrs):
-        if tag == 'tr':
-            self.row = []
-        elif tag in ('td', 'th') and self.row is not None:
-            self.cell = []
-        elif tag == 'br' and self.cell is not None:
-            self.cell.append(' ')
-
-    def handle_data(self, data):
-        if self.cell is not None:
-            self.cell.append(data)
-
-    def handle_endtag(self, tag):
-        if tag in ('td', 'th') and self.cell is not None:
-            self.row.append(re.sub(r'\s+', ' ', ''.join(self.cell)).strip())
-            self.cell = None
-        elif tag == 'tr' and self.row:
-            self.rows.append(self.row)
-            self.row = None
-
-
-# the veto lists: our field -> header names accepted (lower case). Neither file could be opened when this was written, so these are to be checked
-VETO_COLS = {'date': ['date'], 'draft': ['draft', 'draft resolution', 'draft_resolution', 'draft symbol'], 'meeting': ['written record', 'meeting record', 'meeting', 'record', 'meeting_record'],
-             'title': ['agenda item', 'agenda', 'agenda_item', 'topic'],
-             'by': ['permanent member casting negative vote', 'vetoing permanent member', 'veto_by', 'vetoed_by', 'permanent member', 'permanent_member', 'vetoing permanent members']}
-VETO_WHO = [('REPUBLIC OF CHINA', 'ROC'), ('CHINA', 'CHN'), ('FRANCE', 'FRA'), ('USSR', 'RUS'), ('SOVIET UNION', 'RUS'), ('RUSSIAN FEDERATION', 'RUS'), ('RUSSIA', 'RUS'),
-            ('UNITED KINGDOM', 'GBR'), ('UK', 'GBR'), ('UNITED STATES', 'USA'), ('USA', 'USA'), ('US', 'USA')]
-MONTHS = {m: i + 1 for i, m in enumerate('january february march april may june july august september october november december'.split())}
-
-
-def veto_date(s):
-    s = s.strip()
-    m = re.match(r'(\d{4}-\d\d-\d\d)', s)
-    if m:
-        return m[1]
-    m = re.match(r'(\d{1,2})(?:[-–]\d{1,2})? ([A-Za-z]+)\.? (\d{4})', s)
-    k = m and [v for n, v in MONTHS.items() if n.startswith(m[2].lower())]
-    if not k:
-        raise SystemExit(f'vetoes: date {s!r}')
-    return f'{int(m[3]):04d}-{k[0]:02d}-{int(m[1]):02d}'
-
-
-def veto_who(s, date):
-    n, got = ' ' + norm(s) + ' ', []
-    for w, c in VETO_WHO:
-        if f' {w} ' in n:
-            n = n.replace(f' {w} ', ' ')
-            c = seat('CHN', '', date) if c in ('CHN', 'ROC') else c
-            if c not in got:
-                got.append(c)
-    left = re.sub(r'\b(AND|OF|AMERICA|THE|NORTHERN IRELAND|GREAT BRITAIN)\b', '', n).strip()
-    if not got or left:
-        raise SystemExit(f'vetoes: cannot read the vetoing members in {s!r} ({date})')
-    return got
+VETO_WHO = {'china': 'CHN', 'russian_federation_ussr': 'RUS', 'france': 'FRA', 'united_states': 'USA', 'united_kingdom': 'GBR'}
+VETO_COLS = ['id', 'date', 'draft_res#', 'record', 'url_for_record', '#_of_pms', 'agenda', *VETO_WHO]
 
 
 def on_council(council, d):
@@ -241,50 +183,35 @@ def on_council(council, d):
 
 
 def read_vetoes(path, council):
-    """Vetoed drafts. The lists name only the permanent members that voted against, so everybody else on the Council is '?' (no information)."""
-    if path.suffix == '.csv':
-        with open(path, newline='', encoding='utf-8-sig') as f:
-            rows = list(csv.reader(f))
-    else:
-        t = Table()
-        t.feed(path.read_text(encoding='utf-8', errors='replace'))
-        rows = t.rows
-    head = next((i for i, r in enumerate(rows) if 'date' in [c.lower() for c in r]), None)
-    if head is None:
-        raise SystemExit(f'vetoes: no header row with "Date" in {path.name}')
-    cols = [c.lower().strip() for c in rows[head]]
-    ix = {}
-    for k, al in VETO_COLS.items():
-        hit = [i for i, c in enumerate(cols) if c in al]
-        if len(hit) != 1:
-            raise SystemExit(f'vetoes: column for {k!r} not found once in {cols}')
-        ix[k] = hit[0]
-    by = {}
-    for r in rows[head + 1:]:
-        if len(r) < len(cols) or not r[ix['date']]:
-            continue
-        d, dr = veto_date(r[ix['date']]), r[ix['draft']]
-        key = (d, dr, r[ix['meeting']])
-        v = by.get(key)
-        if v is None:
-            v = by[key] = {'id': 'V' + re.sub(r'[^A-Za-z0-9]+', '-', f'{d}-{dr}').strip('-'), 'b': 1, 'd': d, 'no': '', 'dr': dr, 'm': r[ix['meeting']], 's': '',
-                           't': clean_title(r[ix['title']]), 'ag': '', 'sub': [], 'v': {s: '?' for s in on_council(council, d)}, 'veto': [], 'url': VETO_LINK, 'tot': None}
-        for s in veto_who(r[ix['by']], d):   # one row per veto, or per draft with every name: both work
-            v['v'][s] = 'N'
-            if s not in v['veto']:
-                v['veto'].append(s)
-    seen = collections.Counter(v['id'] for v in by.values())
-    out = {}
-    for v in by.values():
-        if seen[v['id']] > 1:
-            v['id'] += '-' + re.sub(r'[^A-Za-z0-9]+', '-', v['m'])
-        while v['id'] in out:   # several votes on one draft in one meeting (paragraph by paragraph)
-            v['id'] += 'x'
-        out[v['id']] = v
+    """The UN's veto list: one row per vote, 1 under each permanent member that cast a veto. It also has votes on single paragraphs and on whether a
+    question was procedural. It says nothing about the others, so everybody else on the Council is '?' (no information)."""
+    out, seen = {}, set()
+    with open(path, newline='', encoding='utf-8-sig') as f:
+        rd = csv.DictReader(f)
+        miss = [c for c in VETO_COLS if c not in (rd.fieldnames or [])]
+        if miss:
+            raise SystemExit(f'vetoes: columns missing: {miss}; found {rd.fieldnames}')
+        rows = sorted(rd, key=lambda r: int(r['id']))
+    for r in rows:
+        r = {k: re.sub(r'\s+', ' ', q or '').strip() for k, q in r.items()}
+        d = r['date'][:10]
+        if not re.fullmatch(r'(19|20)\d\d-\d\d-\d\d', d) or r['id'] in seen:
+            raise SystemExit(f'vetoes: row {r["id"]}: date {d!r}, or the id twice')
+        seen.add(r['id'])
+        if any(r[c] not in ('0', '1') for c in VETO_WHO):
+            raise SystemExit(f'vetoes: row {r["id"]}: a member column is not 0 or 1')
+        by = [seat(c, '', d) for k, c in VETO_WHO.items() if r[k] == '1']
+        if not by or len(by) != num(r['#_of_pms']):
+            raise SystemExit(f'vetoes: row {r["id"]}: {len(by)} members marked, {r["#_of_pms"]} counted')
+        dr = r['draft_res#']
+        i = 'V' + re.sub(r'[^A-Za-z0-9]+', '-', f'{d}-{dr}').strip('-')
+        while i in out:   # several votes on one draft (paragraph by paragraph)
+            i += 'x'
+        out[i] = {'id': i, 'b': 1, 'd': d, 'no': '', 'dr': dr, 'm': r['record'] if r['record'].startswith('S/') else 'S/PV.' + r['record'], 's': '', 't': clean_title(r['agenda']),
+                  'ag': '', 'sub': [], 'v': {**{s: '?' for s in on_council(council, d)}, **{s: 'N' for s in by}}, 'veto': by, 'url': r['url_for_record'], 'tot': None}
     return out
 
 
-VETO_LINK = 'https://www.un.org/depts/dhl/resguide/scact_veto_table_en.htm'
 LINK = 'https://digitallibrary.un.org/record/'
 
 
@@ -348,9 +275,9 @@ def main():
             v['veto'] = [s for s, q in v['v'].items() if q == 'N' and s in VETOERS]
     votes = [*ga.values(), *sc.values()]
     if not a.no_vetoes:
-        src = next((p for p in (a.raw / 'vetoes.csv', a.raw / 'vetoes.htm') if p.exists()), None)
-        if not src:
-            raise SystemExit('no vetoes.csv or vetoes.htm in the raw folder (see fetch.py); --no-vetoes builds without them')
+        src = a.raw / 'vetoes.csv'
+        if not src.exists():
+            raise SystemExit('no vetoes.csv in the raw folder (see fetch.py); --no-vetoes builds without it')
         have = {v['dr'] for v in sc.values() if v['veto']}
         vetoes = [v for v in read_vetoes(src, council).values() if v['dr'] not in have]
         for v in vetoes:

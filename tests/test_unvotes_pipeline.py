@@ -102,10 +102,17 @@ def test_numbers():
     assert [build.res_number(r, 0) for r in ('A/RES/79/1', 'A/RES/2758(XXVI)', 'S/RES/2728 (2024)', 'S/RES/82(1950)')] == ['79/1', '2758 (XXVI)', '2728 (2024)', '82 (1950)']
 
 
-def test_veto_table_with_unknown_member_stops():
-    with pytest.raises(SystemExit):
-        build.veto_who('Atlantis', '2000-01-01')
-    assert build.veto_who('France / United Kingdom of Great Britain and Northern Ireland / US', '1990-01-01') == ['FRA', 'GBR', 'USA']
+@pytest.mark.parametrize('old,new,msg', [(',2,Made-up', ',3,Made-up', '2 members marked, 3 counted'), ('china,', 'prc,', 'columns missing'), ('2024-12-20', '20 December 2024', 'date')])
+def test_unexpected_veto_list_stops_the_build(tmp_path, old, new, msg):
+    fx.write_raw(tmp_path / 'raw')
+    p = tmp_path / 'raw/vetoes.csv'
+    p.write_text(p.read_text().replace(old, new))
+    with pytest.raises(RuntimeError, match=msg):
+        fx.build(tmp_path)
+
+
+def test_veto_by_china_goes_to_the_seat_of_that_day():
+    assert [build.seat('CHN', '', d) for d in ('1955-12-13', '1972-08-25')] == ['ROC', 'CHN']
 
 
 def test_fetch_picks_the_newest_file():

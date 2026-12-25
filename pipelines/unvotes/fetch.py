@@ -1,17 +1,18 @@
 """UN votes: download the voting datasets of the UN Dag Hammarskjöld Library into raw/unvotes/ (git-ignored).
 
-Sources (UN Digital Library; each record is one CSV, replaced now and then by a newer file with the date in its name, e.g. 2025_7_23_ga_voting.csv):
+Sources (UN Digital Library; each record is one CSV, replaced now and then by a newer file with the date in its name, e.g. 2026_10_15_votes_ga.csv):
   ga  https://digitallibrary.un.org/record/4060887   General Assembly voting data (adopted resolutions put to a recorded vote, from 1946)
   sc  https://digitallibrary.un.org/record/4055387   Security Council voting data (adopted resolutions, from 1946)
-Vetoed drafts are not resolutions, so neither file has them. Two official lists do; the first is used when both are there:
-  vetoes.csv  DPPA Peace and Security Data Hub, dataset DPPA-SCVETOES, https://psdata.un.org/dataset/DPPA-SCVETOES (save its CSV by hand)
-  vetoes.htm  the Library's veto list, https://www.un.org/depts/dhl/resguide/scact_veto_table_en.htm
-Licence: UN terms of use, https://digitallibrary.un.org/pages/?page=tos: free to use with the United Nations named as the source.
+Vetoed drafts are not resolutions, so neither file has them. The UN's Peace and Security Data Hub lists them, updated daily:
+  vetoes.csv  dataset DPPA-SCVETOES, https://psdata.un.org/dataset/DPPA-SCVETOES
+The Library's record pages answer scripts with a browser check (seen 25 Dec 2026), which this script does not try to pass: open the record in a browser,
+note the file's name and give it with --ga / --sc (the files themselves download normally).
+Licence: UN terms of use, https://digitallibrary.un.org/pages/?page=tos: non-commercial use, with the United Nations named as the source.
 
 Refresh: python3 pipelines/unvotes/fetch.py && python3 pipelines/unvotes/build.py && python3 pipelines/unvotes/validate.py
   fetch.py            downloads what is newer than the cached copy; prints CURRENT when there is nothing new
   fetch.py --check    only says which files are newer (exit code 3 when there are any)
-  fetch.py --ga F.csv --sc F.csv --vetoes F     use files saved by hand (the Library sometimes answers scripts with a browser check)
+  fetch.py --ga F.csv --sc F.csv --vetoes F.csv   use these: a file saved by hand, or for ga and sc the name of a file on its record page
 Standard library only; paths are relative to the repository."""
 import argparse
 import json
@@ -25,7 +26,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 RAW = ROOT / 'raw' / 'unvotes'
 HOST = 'https://digitallibrary.un.org'
 RECORDS = {'ga': 4060887, 'sc': 4055387}
-VETO_URL = 'https://www.un.org/depts/dhl/resguide/scact_veto_table_en.htm'
+VETO_URL = 'https://api.psdata.un.org/public/data/DPPA-SCVETOES/csv'
 UA = {'User-Agent': 'atlas-unvotes/1.0'}
 
 
@@ -41,10 +42,10 @@ def stamp(name):
 
 def newest_csv(html, body):
     """The newest voting CSV linked from a record's file page."""
-    names = {m for m in re.findall(r'/record/%d/files/([^"\'?#<> ]+\.csv)' % RECORDS[body], html) if f'{body}_voting' in m.lower()}
+    names = {m for m in re.findall(r'/record/%d/files/([^"\'?#<> ]+\.csv)' % RECORDS[body], html) if {body, 'votes'} <= set(re.split(r'[_.]', m.lower())) or f'{body}_voting' in m.lower()}
     if not names:
-        raise SystemExit(f'{body}: no *_{body}_voting*.csv link on the record page: its layout changed, or it answered with a browser check. '
-                         f'Open {HOST}/record/{RECORDS[body]} in a browser, save the CSV and pass it with --{body}.')
+        raise SystemExit(f'{body}: no voting CSV linked on the record page: its layout changed, or it answered with a browser check. '
+                         f'Open {HOST}/record/{RECORDS[body]} in a browser and pass the CSV (saved, or its name there) with --{body}.')
     return max(names, key=lambda n: (stamp(n), n))
 
 
@@ -72,11 +73,23 @@ def main():
     news = []
     manual = [k for k in ('ga', 'sc', 'vetoes') if getattr(a, k)]
     for k in manual:
-        src = pathlib.Path(getattr(a, k))
-        dest = RAW / (k + (src.suffix.lower() if k == 'vetoes' else '.csv'))
-        shutil.copyfile(src, dest)
+        src, dest = pathlib.Path(getattr(a, k)), RAW / (k + '.csv')
+        if src.exists():
+            shutil.copyfile(src, dest)
+        elif k in RECORDS and src.name == str(src):
+            with open_url(f'{HOST}/record/{RECORDS[k]}/files/{src.name}') as r:
+                save(r, dest)
+        else:
+            raise SystemExit(f'{k}: no file {src}')
         have[k] = src.name
         print(f'{k}: {src.name} -> {dest}')
+    if not a.vetoes and not a.check:   # changes daily and is small: always fetched
+        try:
+            with open_url(VETO_URL) as r:
+                save(r, RAW / 'vetoes.csv')
+            print('vetoes: refreshed')
+        except OSError as e:
+            print(f'vetoes: not refreshed ({e}); the copy in raw/unvotes is kept')
     if not manual:
         for body, rec in RECORDS.items():
             with open_url(f'{HOST}/record/{rec}/files') as r:
@@ -90,13 +103,6 @@ def main():
                 with open_url(f'{HOST}/record/{rec}/files/{name}') as r:
                     save(r, RAW / f'{body}.csv')
                 have[body] = name
-        if not a.check and not (RAW / 'vetoes.csv').exists():
-            try:
-                with open_url(VETO_URL) as r:
-                    save(r, RAW / 'vetoes.htm')
-                have['vetoes'] = VETO_URL.rsplit('/', 1)[1]
-            except OSError as e:
-                print(f'vetoes: not refreshed ({e}); the copy in raw/unvotes is kept')
     if not a.check:
         log.write_text(json.dumps(have, indent=1))
     if a.check and news:
