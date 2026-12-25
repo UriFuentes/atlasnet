@@ -2644,10 +2644,13 @@ const PLAY={N:8,WPM:190,list:[],it:[],i:0,t:0,paused:false,away:false,moved:fals
  sync(){const b=$('#playb');b.hidden=!newsMode();if(b.hidden||S.play||!S.news)return;const L=PLAY.pick(visible());b.disabled=!L.length;
   b.querySelector('small').textContent=L.length?`${L.length} ${L.length===1?'story':'stories'} · ${PLAY.mins(L.map(PLAY.item))} min`:''},
  /* ---- running ---- */
+ /* for other overlays: PLAY.on() says whether it runs, PLAY.exit() ends it. The election-night banner (ELN), where the page has one, steps aside meanwhile */
+ on:()=>!!S.play,
+ others(show){if(typeof ELN!=='undefined'&&ELN.hide&&ELN.show)show?ELN.show():ELN.hide()},
  start(){if(S.play||!newsMode()||!S.booted)return;const L=PLAY.pick(visible());if(!L.length)return;
   CAL.open(false);ECAL.open(false);setOpen(false);FIND.close();stkCardClose();
   PLAY.save={ov:S.ov,story:S.story,country:S.country,arms:ARMS.cur,el:S.el&&S.el.kind,scroll:$('#card').scrollTop,pov:world.pointOfView(),rot:ctr.autoRotate};
-  stopEl();if(sideOn())closeSide();PLAY.list=L;S.play={s:null};if(S.ov){S.ov=false;drawPolys()}PLAY.dark();ctr.autoRotate=false;
+  PLAY.others(false);stopEl();if(sideOn())closeSide();PLAY.list=L;S.play={s:null};if(S.ov){S.ov=false;drawPolys()}PLAY.dark();ctr.autoRotate=false;
   document.body.classList.remove('playx');document.body.classList.add('play');PLAY.el.hidden=false;PLAY.paused=PLAY.away=PLAY.moved=false;
   PLAY.build();offset();mkPick();PLAY.go(-1);PLAY.q('[data-pl=play]').focus({preventScroll:true});PLAY.awake(true)},
  build(){PLAY.it=PLAY.list.map(PLAY.item);const d=S.news.days[S.day].date;PLAY.q('.plday').textContent=fmtDate(d);
@@ -2714,7 +2717,7 @@ const PLAY={N:8,WPM:190,list:[],it:[],i:0,t:0,paused:false,away:false,moved:fals
  /* ---- leaving: the only clean-up, safe to call at any time ---- */
  stop(){if(!S.play)return;const ov=PLAY.save.ov;cancelAnimationFrame(PLAY.raf);PLAY.raf=0;PLAY.fl=null;PLAY.dark();S.play=null;PLAY.awake(false);
   PLAY.el.hidden=true;document.body.classList.remove('play');document.body.classList.add('playx');clearTimeout(PLAY.x);PLAY.x=setTimeout(()=>document.body.classList.remove('playx'),400);
-  if(ov){S.ov=true;drawPolys();newsArcs()}offset();PLAY.sync()},
+  if(ov){S.ov=true;drawPolys();newsArcs()}offset();PLAY.sync();PLAY.others(true)},
  exit(){if(!S.play)return;const v=PLAY.save;PLAY.stop();blip(420,.05);
   if(v.story)openStory(v.story,false);else if(v.country){openCountry(v.country,false);if(v.arms===v.country)ARMS.show(v.arms)}
   $('#card').scrollTop=v.scroll;world.pointOfView(v.pov,PLAY.cut()?0:900);ctr.autoRotate=v.rot;if(v.country&&v.el)startEl(v.country,v.el);$('#playb').focus({preventScroll:true})}};

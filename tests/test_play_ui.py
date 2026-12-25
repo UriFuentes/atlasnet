@@ -223,9 +223,9 @@ def test_keyboard(page):
     page.keyboard.press('ArrowRight')          # stepping while paused stays paused and shows the first caption
     assert st(page, 'P.paused') is True and page.text_content('#play .plx p') == st(page, 'P.it[1].ch[0]')
     page.keyboard.press(' ')
-    assert st(page, 'P.paused') is False
+    assert st(page, 'P.paused') is False and st(page, 'P.on()') is True
     page.keyboard.press('Escape')
-    assert st(page, 'S.play') is None and not page.is_visible('#play') and page.is_visible('header')
+    assert st(page, 'P.on()') is False and st(page, 'S.play') is None and not page.is_visible('#play') and page.is_visible('header')
     assert st(page, 'document.activeElement.id') == 'playb'
 
 
