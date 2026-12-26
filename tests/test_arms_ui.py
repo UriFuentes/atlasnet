@@ -18,6 +18,15 @@ def browser():
         b.close()
 
 
+@pytest.fixture(autouse=True)
+def close_pages(request):
+    """pages left open keep drawing their globe and slow the next ones down until they time out"""
+    yield
+    if 'browser' in request.fixturenames:
+        for c in request.getfixturevalue('browser').contexts:
+            c.close()
+
+
 def boot(browser):
     ctx = browser.new_context(viewport={'width': 1440, 'height': 900})
     pg = ctx.new_page()

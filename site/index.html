@@ -575,7 +575,7 @@ const world=new Globe($('#globe'),{animateIn:true})
  .arcAltitudeAutoScale(.32).arcsTransitionDuration(900)
  .pointResolution(14).pointsTransitionDuration(400)
  .ringMaxRadius(3.2).ringPropagationSpeed(2.2).ringRepeatPeriod(1100)
- .htmlElementsData([]).htmlAltitude(.02);
+ .htmlElementsData([]).htmlLat('lat').htmlLng('lng').htmlElement('el').htmlAltitude(.02);
 try{const m=world.globeMaterial();m.color&&m.color.set('#a9adb2')}catch(e){}
 const ctr=world.controls();ctr.autoRotate=true;ctr.autoRotateSpeed=.35;ctr.minDistance=115;ctr.maxDistance=900;
 let idleT;ctr.addEventListener('start',()=>{ctr.autoRotate=false;clearTimeout(idleT);idleT=setTimeout(()=>{if(!sideOn()&&!S.play)ctr.autoRotate=true},45000)});
@@ -1242,7 +1242,7 @@ function fitBox(w,h){const tv=Math.tan(world.camera().fov*Math.PI/360),H=Math.ma
  alt=(t,T)=>{t=Math.min(Math.max(t,.0005),1.4);return Math.sin(t)/(FIT*T)-1+Math.cos(t)};
  return Math.min(3,Math.max(.15,alt(w,tv*Math.max(120,vw)/H),alt(h,tv*Math.max(120,vh)/H)))}/* .15 = controls.minDistance 115 */
 function fly(lat,lng,alt=1.55){ctr.autoRotate=false;world.pointOfView({lat,lng,altitude:alt},1300)}
-function openStory(s,go){cmpLeave();ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel)confLeave();tradeLeave();const prev=S.country;S.story=s;drawPolys();if(newsMode())newsArcs();S.country=null;sancSync();world.htmlElementsData([]);blip(980,.07);
+function openStory(s,go){cmpLeave();ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel)confLeave();tradeLeave();const prev=S.country;S.story=s;drawPolys();if(newsMode())newsArcs();S.country=null;sancSync();TAG.set([]);blip(980,.07);
  const c=CATS[s.cat].c;$('#sidehead').textContent=s.space?'STORY · ORBIT':'STORY';
  $('#card').innerHTML=`${THR.bar()}<div class="cat" style="--c:${c}"><i></i>${esc(CATS[s.cat].n)} · ${pips(s.level,c)}</div>
  <h2>${esc(s.headline)}</h2><div class="coord">${esc(s.place)} · ${fmtLL(s.lat,s.lng)} · ${esc(S.news.days[S.day].date)}</div><br>
@@ -1547,38 +1547,55 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  if(d.notes)h+=`<div class="soon" style="margin-top:12px">${esc(d.notes)}</div>`;
  if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
  return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
-/* TAG: the selected country's name tag comes in. Every digit of the coordinates spins, then they lock from left to right; the name types
-   itself behind a block caret, as in the power-on (BOOT). The whole text is in place from the start, so the tag keeps its size. The clock
-   starts when the tag is first in view (a country picked from a list can be behind the globe) and a slow frame counts for at most 50 ms.
-   Speed: Settings slider (temporary, atlas-tagspeed); it scales everything but the rate at which the digits spin. */
-const TAG={el:null,raf:0,speed:1,HOLD:.35,LOCK:.095,SPIN:.045,
+/* TAG: the selected country's name tag comes in. Its two boxes slide open in place from their left edge, one after the other; every digit of
+   the coordinates spins, then they lock from left to right; the name types itself behind a block caret, as in the power-on (BOOT). The whole
+   text is in place from the start, so the tag keeps its size. On the way out the boxes slide shut to the left. The clock starts when the tag
+   is first in view (a country picked from a list can be behind the globe) and a slow frame counts for at most 50 ms.
+   Speed: Settings slider (temporary, atlas-tagspeed); it scales everything but the rate at which the digits spin.
+   Every tag on the globe goes through TAG.set, which keeps a replaced or closed one until it has slid shut (TAG.outs). */
+const TAG={el:null,d:null,outs:[],raf:0,oraf:0,speed:1,IN:.22,OUT:.16,STEP:.07,HOLD:.4,LOCK:.095,SPIN:.045,
  nameDur:n=>Math.max(.35,Math.min(1.1,n*.06)),
- play(el,lat,lng){TAG.stop();if(BOOT.calm())return;const c=el.querySelector('.c'),n=el.querySelector('.n'),ct=c.textContent,nt=n.textContent,D=[...ct.matchAll(/\d/g)].map(m=>m.index);
-  Object.assign(TAG,{el,lat,lng,c,n,ct,nt,D,cur:[...ct],t:0,sp:0,last:0,k:-1,i:-1,on:false});TAG.draw();TAG.raf=requestAnimationFrame(TAG.tick)},
- shown:el=>world.htmlElementsData().some(d=>d.el===el),
- inView(){if(!TAG.el.isConnected||TAG.el.style.display==='none')return false;const p=world.getScreenCoords(TAG.lat,TAG.lng,.02);return p.x>0&&p.y>0&&p.x<innerWidth&&p.y<innerHeight},
- tick(now){if(!TAG.shown(TAG.el)){TAG.stop();return}TAG.raf=requestAnimationFrame(TAG.tick);
-  if(!TAG.on){if(!TAG.inView())return;TAG.on=true;TAG.last=now}
+ /* how far open the coordinate and name boxes are, 0-1: quick start and soft landing on the way in; shut in the opposite order */
+ open:t=>[t,t-TAG.STEP].map(v=>1-(1-Math.max(0,Math.min(1,v/TAG.IN)))**3),
+ shut:t=>[t-TAG.STEP/2,t].map(v=>1-Math.max(0,Math.min(1,v/TAG.OUT))**2),
+ clip(el,p){[...el.children].forEach((e,j)=>{const v=p[j]>=1?'':`inset(0 ${((1-p[j])*100).toFixed(1)}% 0 0)`;if(e._clip!==v){e._clip=v;e.style.clipPath=v}})},
+ set(data){const d=TAG.d;if(d&&!data.includes(d)){TAG.d=null;TAG.leave(d)}
+  TAG.outs=TAG.outs.filter(o=>!data.some(e=>e.lat===o.d.lat&&e.lng===o.d.lng));world.htmlElementsData([...data,...TAG.outs.map(o=>o.d)])},
+ /* a tag that isn't on screen just goes, and so does one whose place another tag takes (set) */
+ leave(d){const mine=TAG.el===d.el,p=mine?TAG.p:[1,1],gone=BOOT.calm()||mine&&!TAG.on||!TAG.inView(d);
+  if(mine){cancelAnimationFrame(TAG.raf);TAG.el=null;$('#settings').classList.remove('aside')}if(gone)return;
+  d.out=true;TAG.outs.push({d,p,t:0});if(TAG.outs.length===1){cancelAnimationFrame(TAG.oraf);TAG.olast=performance.now();TAG.oraf=requestAnimationFrame(TAG.otick)}},
+ otick(now){const dt=Math.min(.05,Math.max(0,(now-TAG.olast)/1000))*TAG.speed,n=TAG.outs.length;TAG.olast=now;
+  TAG.outs=TAG.outs.filter(o=>{o.t+=dt;const q=TAG.shut(o.t);TAG.clip(o.d.el,q.map((v,j)=>v*o.p[j]));return q[0]>0||q[1]>0});
+  if(TAG.outs.length<n){const live=new Set(TAG.outs.map(o=>o.d));world.htmlElementsData(world.htmlElementsData().filter(d=>!d.out||live.has(d)))}
+  if(TAG.outs.length)TAG.oraf=requestAnimationFrame(TAG.otick)},
+ play(d,again){TAG.stop();TAG.d=d;if(BOOT.calm())return;const el=d.el,c=el.querySelector('.c'),n=el.querySelector('.n'),ct=c.textContent,nt=n.textContent,D=[...ct.matchAll(/\d/g)].map(m=>m.index);
+  Object.assign(TAG,{el,c,n,ct,nt,D,cur:[...ct],t:again?-TAG.OUT-TAG.STEP:0,sp:0,last:0,k:-1,i:-1,on:false});TAG.draw();TAG.raf=requestAnimationFrame(TAG.tick)},
+ shown:el=>!!TAG.d&&TAG.d.el===el,
+ inView(d){if(!d.el.isConnected||d.el.style.display==='none')return false;const p=world.getScreenCoords(d.lat,d.lng,.02);return p.x>0&&p.y>0&&p.x<innerWidth&&p.y<innerHeight},
+ tick(now){TAG.raf=requestAnimationFrame(TAG.tick);
+  if(!TAG.on){if(!TAG.inView(TAG.d))return;TAG.on=true;TAG.last=now}
   const dt=Math.min(.05,Math.max(0,(now-TAG.last)/1000));TAG.last=now;TAG.t+=dt*TAG.speed;TAG.sp+=dt;TAG.draw()},
- /* writes only when a digit changes or a letter is added */
- draw(){const {t,D,c,n,ct,nt}=TAG,k=Math.max(0,Math.min(D.length,Math.floor((t-TAG.HOLD)/TAG.LOCK)+1)),i=Math.min(nt.length,Math.floor(t/TAG.nameDur(nt.length)*nt.length));
+ /* writes only when a box moves, a digit changes or a letter is added; a replay starts below 0 with the finished tag sliding shut */
+ draw(){const {t,D,c,n,ct,nt}=TAG;TAG.p=t<0?TAG.shut(t+TAG.OUT+TAG.STEP):TAG.open(t);TAG.clip(TAG.el,TAG.p);if(t<0)return;
+  const k=Math.max(0,Math.min(D.length,Math.floor((t-TAG.HOLD)/TAG.LOCK)+1)),i=Math.max(0,Math.min(nt.length,Math.floor((t-TAG.IN)/TAG.nameDur(nt.length)*nt.length)));
   if(k===D.length&&i===nt.length){TAG.stop();return}
   if(k!==TAG.k||k<D.length&&TAG.sp>=TAG.SPIN){TAG.sp=0;TAG.k=k;const at=k<D.length?D[k]:ct.length;
    for(let j=k;j<D.length;j++)TAG.cur[D[j]]=String((+TAG.cur[D[j]]+1+Math.floor(Math.random()*9))%10);/* never the same digit twice running */
    c.replaceChildren(ct.slice(0,at),TAG.i_(TAG.cur.slice(at).join('')))}
   if(i!==TAG.i){TAG.i=i;n.replaceChildren(nt.slice(0,i),TAG.i_(nt.slice(i,i+1)),TAG.i_(nt.slice(i+1)))}},
  i_(s){const e=document.createElement('i');e.textContent=s;return e},
- /* ends it with the real text in place */
- stop(){cancelAnimationFrame(TAG.raf);if(TAG.el){TAG.c.textContent=TAG.ct;TAG.n.textContent=TAG.nt;$('#settings').classList.remove('aside')}TAG.el=null},
- /* the settings popup turns see-through while a replay runs behind it (phones) */
- replay(){const d=world.htmlElementsData().find(d=>d.el===S.tagEl);if(!d)return;TAG.stop();TAG.play(d.el,d.lat,d.lng);if(!TAG.el)return;
+ /* ends the entrance with the real text in place */
+ stop(){cancelAnimationFrame(TAG.raf);if(TAG.el){TAG.c.textContent=TAG.ct;TAG.n.textContent=TAG.nt;TAG.clip(TAG.el,[1,1]);$('#settings').classList.remove('aside')}TAG.el=null},
+ /* out and in again; the settings popup turns see-through while it runs behind it (phones) */
+ replay(){const d=TAG.d;if(!d)return;TAG.play(d,true);if(!TAG.el)return;
   const a=$('#settings').getBoundingClientRect(),b=d.el.getBoundingClientRect();$('#settings').classList.toggle('aside',b.width>0&&a.left<b.right&&b.left<a.right&&a.top<b.bottom&&b.top<a.bottom)}};
 function openCountry(name,go){const f=S.byName[name];if(!f)return;if(go||S.country!==name)cmpLeave();/* a refresh of the open card leaves the vote page over it alone */S.res.dash=false;if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}if(tradeLeave())drawPolys();const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}if(go)RV.power(f);else if(!same)blip(660,.07);
  if(go)ARMS.show(name);else if(ARMS.cur!==name)ARMS.hide();
  const P=PLACES.D&&PLACES.D[name],[lng,lat]=P?(P.k||P.g):f.properties.c,[clng,clat]=P?P.g:f.properties.c;
  if(!same){const el=document.createElement('div');el.className='tag';S.tagEl=el;
   const a=document.createElement('span');a.className='c';a.textContent=fmtLL(lat,lng);const b=document.createElement('span');b.className='n';b.textContent=name.toUpperCase();el.append(a,b);
-  world.htmlElementsData([{lat,lng,el}]).htmlLat('lat').htmlLng('lng').htmlElement('el');TAG.play(el,lat,lng)}
+  const d={lat,lng,el};TAG.set([d]);TAG.play(d)}
  tagTint();
  const mine=sorted(visible().filter(s=>s.countries.includes(name))),t=S.ctab;
  $('#sidehead').textContent='COUNTRY';
@@ -1589,7 +1606,7 @@ function openCountry(name,go){const f=S.byName[name];if(!f)return;if(go||S.count
  if(!same||go){openSide();renderList();hlRedraw(prev,name);resSync()}sancSync();
  if(go)fly(clat,clng,S.mode==='res'&&resMap().L?Math.max(2,fitAlt(f)):fitAlt(f))}/* trade arcs reach across the world: stay high enough to see them */
 function openSide(){$('#side').style.width='';$('#side').classList.add('open');document.body.classList.add('sideopen');if(mobile())$('#brief').classList.remove('up');offset()}
-function closeSide(){if(S.mode==='un'&&unBack())return;const rel=S.mode==='rel',cmp=S.cmp.open;if(rel&&S.rel.b&&(S.country||S.story||cmp)){relShow();return}/* a country, a story or the comparison opened over a pair: back to the pair */cmpLeave(true);if(rel)S.rel.b=null;ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}if(tradeLeave())drawPolys();const prev=S.country,hadS=S.story;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}S.country=null;world.htmlElementsData([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();hlRedraw(prev,null);sancSync();if(rel)relSync();S.res.dash=false;resSync();offset();blip(420,.05)}
+function closeSide(){if(S.mode==='un'&&unBack())return;const rel=S.mode==='rel',cmp=S.cmp.open;if(rel&&S.rel.b&&(S.country||S.story||cmp)){relShow();return}/* a country, a story or the comparison opened over a pair: back to the pair */cmpLeave(true);if(rel)S.rel.b=null;ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}if(tradeLeave())drawPolys();const prev=S.country,hadS=S.story;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}S.country=null;TAG.set([]);$('#side').classList.remove('open');document.body.classList.remove('sideopen');renderList();hlRedraw(prev,null);sancSync();if(rel)relSync();S.res.dash=false;resSync();offset();blip(420,.05)}
 $('#close').addEventListener('click',closeSide);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&sideOn())closeSide()});
 /* ---------- ECONOMY ---------- */
@@ -1922,7 +1939,7 @@ function resDashHTML(){const c=resC(),P=Object.entries(c.p),top=P.slice(0,3).red
  if(c.r&&Object.keys(c.r).length)h+=`<div class="lbl">RESERVES · ${c.ry}</div>`+resBars(Object.entries(c.r).slice(0,6).map(([n,v])=>[n,v[1],resRsv(c,v[0]),'']),'#8b939c');
  return h+`<div class="lbl">SOURCES</div><div class="soon">${RES_SRC(c)}.</div>`}
 function resRenderDash(){$('#sidehead').textContent='COMMODITY';$('#card').innerHTML=resDashHTML()}
-function openRes(){if(!resC())return;cmpLeave();const prev=S.country;ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}S.country=null;S.story=null;world.htmlElementsData([]);S.res.dash=true;resRenderDash();openSide();$('#card').scrollTop=0;renderList();hlRedraw(prev,null);resSync();blip(700,.06)}
+function openRes(){if(!resC())return;cmpLeave();const prev=S.country;ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}S.country=null;S.story=null;TAG.set([]);S.res.dash=true;resRenderDash();openSide();$('#card').scrollTop=0;renderList();hlRedraw(prev,null);resSync();blip(700,.06)}
 /* ---------- country panel: Resources tab ---------- */
 function resCountryHTML(n){if(!RES){loadRes();return '<div class="empty">Loading resources data…</div>'}if(RES.failed)return NOINFO;
  const go=(c,v)=>`<button class="lnk" data-resgo="${esc(c.id)}" data-resgov="${v}" title="Show on the map">${esc(c.n)}</button>`;
@@ -2219,7 +2236,7 @@ function allyFocus(id){if(!allyGroup(id))return;S.ally.shown.clear();S.ally.show
 $('#card').addEventListener('click',e=>{const g=e.target.closest('[data-ally-g]');if(g)allyFocus(g.dataset.allyG)});
 function openGroup(id){const g=allyGroup(id);if(!g)return;cmpLeave();const prev=S.country,hadS=S.story;
  if(!S.ally.shown.has(id)){S.ally.shown.add(id);allySaveShown();if(S.mode==='ally'){renderFilters();allyRepaint()}}
- ARMS.hide();S.ally.sel=id;S.country=null;S.story=null;if(hadS)drawPolys();world.htmlElementsData([]);
+ ARMS.hide();S.ally.sel=id;S.country=null;S.story=null;if(hadS)drawPolys();TAG.set([]);
  $('#sidehead').textContent='GROUP';openSide();allyRenderGroup();renderList();if(prev)hlRedraw(prev,null);blip(700,.06)}
 function allyStop(){if(S.ally.playing){clearInterval(S.ally.playing);S.ally.playing=null}const b=$('#allyPlay');if(b)b.textContent='▶'}
 function allyPlay(){if(S.ally.playing){allyStop();return}if(S.ally.year>=ALLY_Y1)allySetYear(ALLY_Y0);$('#allyPlay').textContent='❚❚';
@@ -2313,7 +2330,7 @@ function sancTabBody(name){const y=S.sanc.year,R=(SANC.byN[name]||[]).slice().so
 /* ---- sender dashboard (side panel) ---- */
 function openSender(id){const s=sancSender(id);if(!s)return;cmpLeave();const prev=S.country,hadS=S.story;if(S.mode!=='sanc'){S.country=null;setMode('sanc')}
  if(!S.sanc.shown.has(id)){S.sanc.shown.add(id);sancSave();renderFilters();sancRepaint()}
- ARMS.hide();S.sanc.sel=id;S.country=null;S.story=null;if(hadS)drawPolys();world.htmlElementsData([]);
+ ARMS.hide();S.sanc.sel=id;S.country=null;S.story=null;if(hadS)drawPolys();TAG.set([]);
  $('#sidehead').textContent='SANCTIONS';openSide();sancRenderSender();$('#card').scrollTop=0;renderList();if(prev)hlRedraw(prev,null);sancSync();blip(700,.06)}
 function sancRenderSender(){const s=sancSender(S.sanc.sel);if(!s)return;const y=S.sanc.year,R=SANC.regimes.filter(r=>r.by===s.id),nm=(a,b)=>a.n.localeCompare(b.n),cur=R.filter(r=>sancOn(r,y)).sort(nm),past=R.filter(r=>r.y1!=null&&r.y1<=y).sort(nm),T=SANC.themes.filter(t=>t.by===s.id),gap=(SANC.gaps||{})[s.id];
  $('#card').innerHTML=`<div class="cat" style="--c:${s.colour}"><i></i>WHO SANCTIONS WHOM</div><h2>${esc(s.name)}</h2><div class="coord">${esc(s.full||'')}</div>
@@ -2427,7 +2444,7 @@ const unSes=s=>s.replace(/^(\d+)(em)?sp$/,(_,n,e)=>n+(/1[123]$/.test(n)?'th':['t
 const unThrough=()=>{const t=UN.meta.through;return `Records run to ${t[0]?unDate(t[0]):'—'} (Assembly) and ${t[1]?unDate(t[1]):'—'} (Council)${UN.meta.vetoes?`, vetoes to ${unDate(UN.meta.vetoes.through)}`:''}.`};
 function unRenderCard(){const r=unRow();if(!r)return;const a=document.activeElement,k=a&&a.dataset&&a.dataset.unk;$('#sidehead').textContent='UN VOTE';$('#card').innerHTML=unCardHTML(r);
  if(k){const b=$(`#card [data-unk="${k}"]:not(:disabled)`)||$('#card [data-unk]:not(:disabled)');if(b)b.focus({preventScroll:true})}}
-function unOpen(id){if(id)S.un.id=id;if(!unRow())return;cmpLeave();const prev=S.country;ARMS.hide();S.country=null;S.story=null;world.htmlElementsData([]);S.un.card=true;unRenderCard();openSide();$('#card').scrollTop=0;hlRedraw(prev,null);unPut();blip(700,.06)}
+function unOpen(id){if(id)S.un.id=id;if(!unRow())return;cmpLeave();const prev=S.country;ARMS.hide();S.country=null;S.story=null;TAG.set([]);S.un.card=true;unRenderCard();openSide();$('#card').scrollTop=0;hlRedraw(prev,null);unPut();blip(700,.06)}
 /* closing a country, a story or the comparison opened over a vote's card goes back to the card (closeSide) */
 function unBack(){if(S.un.card&&(S.country||S.story||S.cmp.open)){unOpen();return true}S.un.card=false;return false}
 $('#card').addEventListener('click',e=>{const q=s=>e.target.closest(s),g=q('[data-ungo]'),d=q('[data-unall]'),s=q('[data-unsub]');
@@ -2576,7 +2593,7 @@ function confArcs(c){const A=[];if(!c||!c.centre)return A;const [el,ea]=c.centre
   A.push({startLat:a,startLng:l,endLat:ea,endLng:el,col:confSideCol(c,s),alpha:.9,conf:true,id:c.id,lbl:`${b.n} → ${p?p.name:'side '+b.side} (${b.kind})`})}return A}
 function confSetArcs(c){const A=c?confArcs(c):[];world.arcsData(A);ARC.set(A)}
 async function openConflict(id,go=true){await loadConf();const c=CONF&&CONF.byId&&CONF.byId[id];if(!c)return;cmpLeave();
- const prev=S.country,hadS=S.story;ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;S.country=null;S.story=null;world.htmlElementsData([]);
+ const prev=S.country,hadS=S.story;ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;S.country=null;S.story=null;TAG.set([]);
  S.conf.sel=id;S.conf.areas=undefined;S.conf.areasReady=false;
  $('#sidehead').textContent='CONFLICT';$('#card').innerHTML=typeof confCardHTML==='function'?confCardHTML(c):`<h2>${esc(c.name)}</h2>`;openSide();renderList();
  drawPolys();confSetArcs(c);blip(700,.06);
@@ -2703,7 +2720,7 @@ function tradeCardHTML(p){const t=TR.traf(p.id),s=TR.st(p.id),T=TR.T,lnk=confLnk
  h+=`<div class="lbl">RELATED NEWS</div>`+(N.length?N.map(o=>`<button class="item" data-conf-story="${o.date}|${esc(o.story.id)}" style="--c:${CATS[o.story.cat]?CATS[o.story.cat].c:'#fff'};padding-inline:0"><span class="bar"></span><span><h3>${esc(o.story.headline)}</h3><span class="meta"><span>${esc(o.story.place)} · ${esc(o.date)}</span></span></span></button>`).join(''):'<div class="empty">No stories name this chokepoint in the last 7 days.</div>');
  return h+`<div class="lbl">SOURCES</div><div class="src">${(CKP.sources||[]).map(u=>`<a href="${esc(u.url)}" target="_blank" rel="noopener">${esc(u.name)}<span>open ↗</span></a>`).join('')}</div>`}
 async function openGate(id,go=true){await loadCkp();const p=TR.byId[id];if(!p)return;
- cmpLeave();ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;S.country=null;S.story=null;world.htmlElementsData([]);TR.all=false;S.trade.sel=id;hideTip();
+ cmpLeave();ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;S.country=null;S.story=null;TAG.set([]);TR.all=false;S.trade.sel=id;hideTip();
  $('#sidehead').textContent='CHOKEPOINT';$('#card').innerHTML=tradeCardHTML(p);$('#card').scrollTop=0;openSide();renderList();renderFilters();TR.light();drawPolys();lastCam='';blip(700,.06);
  const fs=TR.rows(p,S.trade.flow).filter(r=>r[1]>=TR.BINS[TR.BINS.length-1][0]).map(r=>S.byName[r[0]]).filter(Boolean);if(fs.length)RV.add(fs,fs.map(()=>0));
  const on=$('#list .trg.on');if(on&&!mobile())on.scrollIntoView({block:'nearest'});
@@ -2833,8 +2850,8 @@ const relAt=n=>{const P=PLACES.D&&PLACES.D[n],f=S.byName[n];return P&&(P.k||P.g)
 /* one arc from a to b, only when something links them */
 function relArcs(force){const {a,b}=S.rel,on=!S.cmp.open&&a&&b&&REL.all&&REL.all.has(b),key=on?a+'|'+b:'';if(!force&&key===REL.arcKey)return;REL.arcKey=key;
  const A=[];if(on){const p=relAt(a),q=relAt(b);A.push({startLat:p[1],startLng:p[0],endLat:q[1],endLng:q[0],col:'#ffffff',alpha:.9,rel:true,lbl:`${a} – ${b}`})}world.arcsData(A);ARC.set(A)}
-function relTags(){if(S.cmp.open)return;world.htmlElementsData(['a','b'].filter(k=>S.rel[k]).map(k=>{const n=S.rel[k],[lng,lat]=relAt(n),el=document.createElement('div'),t=document.createElement('span');
- el.className='tag';el.style.setProperty('--c',REL.COL[k]);t.className='n';t.textContent=n.toUpperCase();el.append(t);return {lat,lng,el}})).htmlLat('lat').htmlLng('lng').htmlElement('el')}
+function relTags(){if(S.cmp.open)return;TAG.set(['a','b'].filter(k=>S.rel[k]).map(k=>{const n=S.rel[k],[lng,lat]=relAt(n),el=document.createElement('div'),t=document.createElement('span');
+ el.className='tag';el.style.setProperty('--c',REL.COL[k]);t.className='n';t.textContent=n.toUpperCase();el.append(t);return {lat,lng,el}}))}
 /* bring map, slots, list and arc in line with S.rel */
 function relSync(){try{localStorage.setItem('atlas-rel',JSON.stringify([S.rel.a,S.rel.b]))}catch(e){}
  if(!REL.all||REL.for!==S.rel.a){relCompute();REL.for=S.rel.a}relPaint();relArcs();if(!S.country)relTags();renderFilters();renderList()}
@@ -3092,7 +3109,7 @@ function cmpTags(){const R=Math.PI/180,near=(a,b)=>Math.sin(a.lat*R)*Math.sin(b.
  const T=S.cmp.pins.map(p=>{const f=S.byName[p.n],P=PLACES.D&&PLACES.D[p.n],[lng,lat]=P?(P.k||P.g):f.properties.c,el=document.createElement('div'),b=document.createElement('span');
   el.className='tag';el.style.setProperty('--c',cmpCol(p));b.className='n';b.textContent=cmpIso(p);el.append(b);return {lat,lng,el,b}});
  for(const t of T){const g=T.filter(u=>near(t,u)).sort((u,v)=>v.lat-u.lat);if(g.length>1){t.b.style.position='relative';t.b.style.top=(g.indexOf(t)-(g.length-1)/2)*28+'px'}}
- world.htmlElementsData(T).htmlLat('lat').htmlLng('lng').htmlElement('el')}
+ TAG.set(T)}
 /* view that holds every pinned country: centred on the mean of their centres, as far out as the farthest one's edge needs */
 function cmpFly(){const D=Math.PI/180,L=S.cmp.pins.map(p=>{const f=S.byName[p.n],P=PLACES.D&&PLACES.D[p.n],[lng,lat]=P?P.g:f.properties.c,b=landBox(f)||{w:.1,h:.1};
   return {r:Math.max(b.w,b.h),v:[Math.cos(lat*D)*Math.cos(lng*D),Math.cos(lat*D)*Math.sin(lng*D),Math.sin(lat*D)]}});
@@ -3109,7 +3126,7 @@ function openCompare(){if(S.cmp.open||S.cmp.pins.length<2)return;PLAY.stop();ELN
  cmpTags();RV.add(S.cmp.pins.map(p=>S.byName[p.n]),S.cmp.pins.map((p,i)=>i*.15));RV.sound();cmpFly()}
 /* called by whatever takes the side panel next; closing keeps the wide panel's width until it has slid out */
 function cmpLeave(closing){PLAY.stop();ELN.leave();if(!S.cmp.open)return;const side=$('#side');if(closing&&!mobile()){side.style.width=side.offsetWidth+'px';setTimeout(()=>{if(!S.cmp.open)side.style.width=''},380)}
- S.cmp.open=false;document.body.classList.remove('cmp');$('#card').className='card';$('#card').innerHTML='';world.htmlElementsData([]);hideTip();cmpArcs();
+ S.cmp.open=false;document.body.classList.remove('cmp');$('#card').className='card';$('#card').innerHTML='';TAG.set([]);hideTip();cmpArcs();
  if(newsMode()&&!S.ov)cmpPatch(S.cmp.pins.map(p=>p.n));else drawPolys();cmpTray()}
 /* the frame is built once per opening, so adding or removing a country keeps the scroll positions and the search box */
 function cmpFrame(){const c=$('#card');c.className='card cmpc';c.innerHTML=`<div class="cmph"><div class="cmpks" id="cmpks"></div><div class="cmpa" id="cmpa"><input id="cmpq" type="search" placeholder="Add country" aria-label="Add a country to the comparison" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="cmpl" aria-autocomplete="list"><ul id="cmpl" role="listbox" aria-label="Matching countries" hidden></ul></div></div>

@@ -1,4 +1,4 @@
-"""Name tag entrance (TAG in index.html): the coordinate digits spin and lock one by one, the name types itself, and the temporary speed
+"""Name tag entrance (TAG in index.html): the boxes slide open and shut, the coordinate digits spin and lock one by one, the name types itself, and the temporary speed
 slider in Settings. Needs the local server: python -m http.server 8765 --directory site (GLOBE_GL: see conftest.py).
 Two layouts: `-k desktop`, `-k phone`."""
 import re
@@ -12,7 +12,7 @@ PHONE = {'viewport': {'width': 390, 'height': 844}, 'is_mobile': True, 'has_touc
 LAYOUTS = [pytest.param(DESK, id='desktop'), pytest.param(PHONE, id='phone')]
 USA = '38.90°N 77.04°W'
 # hold the clock and move it by hand to t seconds, so slow software frames don't matter
-SEEK = '''t=>{const T=__atlas.TAG;cancelAnimationFrame(T.raf);T.t=t;T.sp=1;T.draw();
+SEEK = '''t=>{const T=__atlas.TAG;cancelAnimationFrame(T.raf);T.t=t;T.sp=1;if(T.el)T.draw();
  const c=T.c||{},n=T.n||{};return {run:!!T.el,c:c.textContent,n:n.textContent,lock:T.el?c.firstChild.data:c.textContent,typed:T.el?n.firstChild.data:n.textContent,
  w:[c.offsetWidth,n.offsetWidth]}}'''
 
@@ -87,6 +87,8 @@ def test_changing_or_closing_the_country_stops_it(browser):
     select(pg)
     pg.evaluate('()=>__atlas.openCountry("France",true)')
     pg.wait_for_function('()=>!__atlas.TAG.el&&document.querySelector(".tag .n")?.textContent==="FRANCE"', timeout=30000)
+    pg.wait_for_function('()=>!__atlas.TAG.outs.length', timeout=30000)
+    pg.wait_for_timeout(300)
     assert pg.evaluate('()=>[...document.querySelectorAll(".tag .n")].map(e=>e.textContent)') == ['FRANCE']
     pg.evaluate('()=>{__atlas.openCountry("Japan",true);__atlas.closeSide()}')
     pg.wait_for_function('()=>!__atlas.TAG.el', timeout=10000)
@@ -98,6 +100,64 @@ def test_reduced_motion_shows_the_tag_at_once(browser):
     pg = boot(browser, reduced_motion='reduce')
     select(pg)
     assert pg.evaluate('()=>[!!__atlas.TAG.el,document.querySelector(".tag .c").textContent]') == [False, USA]
+    pg.evaluate('()=>__atlas.closeSide()')  # and it goes at once
+    assert pg.evaluate('()=>__atlas.world.htmlElementsData().length') == 0
+    pg.context.close()
+
+
+# how much of each box is hidden at its right side, in %
+CLIP = '''el=>[...el.children].map(e=>e.style.clipPath?+e.style.clipPath.match(/inset\\(0(?:px)? ([\\d.]+)%/)[1]:0)'''
+# act, then read the tag's boxes every frame until nothing moves any more: [coordinates, name, name text, tags on the globe]
+WATCH = f'''act=>new Promise(done=>{{const T=__atlas.TAG,clip={CLIP},el=T.d.el,L=[];T.speed=.25;act==='close'?__atlas.closeSide():act==='replay'?T.replay():__atlas.openCountry(act,false);
+ const f=()=>{{if(el.isConnected)L.push([...clip(el),el.querySelector('.n').textContent,__atlas.world.htmlElementsData().length]);
+  if(act==='replay'?T.el:T.outs.length)requestAnimationFrame(f);else{{T.speed=1;requestAnimationFrame(()=>requestAnimationFrame(()=>done(L)))}}}};f()}})'''
+
+
+@pytest.mark.parametrize('layout', LAYOUTS)
+def test_boxes_slide_open_and_shut(browser, layout):
+    pg = boot(browser, layout)
+    select(pg)
+    clips = []
+    for i in range(20):
+        pg.evaluate(SEEK, .02 * i)
+        clips.append(pg.evaluate(f'()=>({CLIP})(__atlas.TAG.d.el)'))
+    c, n = [x[0] for x in clips], [x[1] for x in clips]
+    assert c[0] == n[0] == 100 and c[-1] == n[-1] == 0  # shut, then fully open
+    assert c == sorted(c, reverse=True) and n == sorted(n, reverse=True) and all(a <= b for a, b in clips) and c[5] < n[5]  # coordinates lead
+    pg.evaluate('()=>{const T=__atlas.TAG;T.stop();T.last=performance.now()}')
+    pg.wait_for_timeout(2500)  # the camera has arrived
+    # a replay slides the finished tag shut before it comes in again
+    r = pg.evaluate(WATCH, 'replay')
+    k = next(i for i, x in enumerate(r) if x[:2] == [100, 100])
+    assert 0 < k < len(r) - 1 and all(x[2] == 'UNITED STATES' for x in r) and r[-1][:2] == [0, 0]
+    # closing the country keeps the tag until both boxes are shut, then it leaves the globe
+    r = pg.evaluate(WATCH, 'close')
+    c, n = [x[0] for x in r], [x[1] for x in r]
+    assert len(set(c)) > 3 and c == sorted(c) and n == sorted(n) and all(a <= b for a, b in zip(c, n)) and r[0][3] == 1
+    assert pg.evaluate('()=>[__atlas.world.htmlElementsData().length,__atlas.TAG.outs.length,document.querySelectorAll(".tag").length]') == [0, 0, 0]
+    assert pg.errors == []
+    pg.context.close()
+
+
+def test_switching_overlaps_and_the_same_place_swaps(browser):
+    pg = boot(browser)
+    select(pg)
+    pg.wait_for_function('()=>!__atlas.TAG.el', timeout=30000)
+    pg.wait_for_timeout(2500)
+    r = pg.evaluate(WATCH, 'Mexico')  # the old tag slides shut while the new one opens
+    assert r[0][3] == 2 and r[0][2] == 'UNITED STATES' and len(r) > 3
+    assert pg.evaluate('()=>__atlas.world.htmlElementsData().map(d=>d.el.querySelector(".n").textContent)') == ['MEXICO']
+    pg.wait_for_function('()=>!__atlas.TAG.el', timeout=30000)
+    # closed and picked again at once: one tag, not two on top of each other
+    assert pg.evaluate('()=>{__atlas.closeSide();const a=__atlas.TAG.outs.length;__atlas.openCountry("Mexico");return [a,__atlas.TAG.outs.length,__atlas.world.htmlElementsData().length]}') == [1, 0, 1]
+    pg.wait_for_function('()=>!__atlas.TAG.el', timeout=30000)
+    # cut short while it comes in: it shuts from where it was, with the text it had
+    pg.evaluate('()=>__atlas.TAG.replay()')
+    pg.evaluate(SEEK, .15)
+    a = pg.evaluate(f'()=>({CLIP})(__atlas.TAG.d.el)')
+    r = pg.evaluate(WATCH, 'close')
+    assert 0 < a[0] < a[1] < 100 and abs(r[0][0] - a[0]) < .2 and abs(r[0][1] - a[1]) < .2
+    assert pg.errors == []
     pg.context.close()
 
 
