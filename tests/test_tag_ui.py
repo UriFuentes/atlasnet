@@ -46,6 +46,8 @@ def select(pg, name='United States'):
 def test_digits_lock_one_by_one_and_the_name_types(browser, layout):
     pg = boot(browser, layout)
     select(pg)
+    pg.evaluate(SEEK, 0)  # spinning digits look like locked ones
+    assert pg.evaluate('()=>{const c=e=>getComputedStyle(e).color;return c(document.querySelector(".tag .c i"))===c(document.querySelector(".tag .c"))}')
     seen = [pg.evaluate(SEEK, .02 * i) for i in range(80)]
     run = [s for s in seen if s['run']]
     digits = [len(re.findall(r'\d', s['lock'])) for s in run]
