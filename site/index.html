@@ -99,6 +99,7 @@ body.eln{--right:clamp(520px,52vw,900px)}body.eln #side{visibility:hidden}
 #settings[hidden]{display:none}#settings>b{font-weight:600;letter-spacing:.1em;color:var(--dim)}
 #settings .srow{display:flex;flex-direction:column;gap:6px}#settings .srow.h{flex-direction:row;justify-content:space-between;align-items:center}#settings .srow[hidden]{display:none}
 #settings label{display:flex;gap:8px;align-items:center;cursor:pointer}#settings input{accent-color:var(--diplomacy);margin:0}
+#settings .tagsr{display:flex;justify-content:space-between;gap:12px}#settings input[type=range]{width:100%;min-height:24px;cursor:pointer}#settings #tagreplay:disabled{opacity:.45;cursor:default}#settings.aside{opacity:.12}
 /* briefing calendar (CAL) */
 #day::after{content:"▾";margin-left:8px;color:var(--dim)}#day[aria-expanded=true]{border-color:var(--diplomacy)}
 #cal{position:fixed;top:calc(var(--top) + 6px);right:58px;width:292px;padding:10px 12px 12px;background:rgba(10,13,18,.97);border:1px solid var(--line);border-radius:6px;font:12px "IBM Plex Mono",monospace;color:var(--ink)}
@@ -397,6 +398,7 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
 .tag{pointer-events:none;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:flex-start;gap:2px;font-family:"IBM Plex Mono",monospace}
 .tag .c{background:#0b0d10;color:#fff;font-size:11px;padding:2px 6px;border:1px solid rgba(255,255,255,.5)}
 .tag .n{background:var(--c,#fff);color:#05070a;font-weight:600;font-size:12px;padding:2px 6px;letter-spacing:.06em}
+.tag .c i{font-style:normal;color:#8b98a5}.tag .n i{font-style:normal;color:transparent}.tag .n i:first-of-type{background:#05070a}/* TAG: digits still spinning; the caret, then the letters still to come */
 .tip{font:13px/1.35 "IBM Plex Sans",sans-serif;max-width:260px;background:rgba(10,13,18,.95);border:1px solid var(--line);padding:8px 10px;border-radius:6px;color:var(--ink)}
 .tip .stk{margin-top:6px;font:11px "IBM Plex Mono",monospace;color:var(--dim)}.tip .stk span{color:var(--diplomacy);margin-left:6px}
 #mkcard{position:fixed;z-index:56;width:min(320px,calc(100vw - 16px));max-width:none;touch-action:none;user-select:none}#mkcard .mkb{cursor:pointer}
@@ -510,6 +512,8 @@ body.play :is(header,footer,#brief,.legend,#cmptray){transition:opacity .35s,vis
     <label><input type="radio" name="selanim" value="2" checked> Wide dot field</label>
     <label><input type="radio" name="selanim" value="1"> Dots in the brackets</label>
     <label><input type="radio" name="selanim" value="3"> Scanning dots</label></div>
+   <div class="srow" id="settag"><div class="tagsr"><label for="tagspeed">Name tag speed (temporary)</label><output id="tagspeedv" for="tagspeed"></output></div>
+    <input type="range" id="tagspeed" min="0.25" max="3" step="0.05"><button class="btn" id="tagreplay">Replay on the selected country</button></div>
   </div>
  </div>
 </header>
@@ -1543,12 +1547,38 @@ function polHTML(name){if(!POL){loadPol();return '<div class="empty">Loading pol
  if(d.notes)h+=`<div class="soon" style="margin-top:12px">${esc(d.notes)}</div>`;
  if(d.sources&&d.sources.length)h+=`<div class="lbl">SOURCES</div><div class="src">${d.sources.slice(0,6).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48))}<span>open ↗</span></a>`).join('')}</div>`;
  return h+`<div class="soon">Politics data as of ${esc(POL.updated||'')}; refreshed monthly.</div>`}
+/* TAG: the selected country's name tag comes in. Every digit of the coordinates spins, then they lock from left to right; the name types
+   itself behind a block caret, as in the power-on (BOOT). The whole text is in place from the start, so the tag keeps its size. The clock
+   starts when the tag is first in view (a country picked from a list can be behind the globe) and a slow frame counts for at most 50 ms.
+   Speed: Settings slider (temporary, atlas-tagspeed); it scales everything but the rate at which the digits spin. */
+const TAG={el:null,raf:0,speed:1,HOLD:.35,LOCK:.095,SPIN:.045,
+ nameDur:n=>Math.max(.35,Math.min(1.1,n*.06)),
+ play(el,lat,lng){TAG.stop();if(BOOT.calm())return;const c=el.querySelector('.c'),n=el.querySelector('.n'),ct=c.textContent,nt=n.textContent,D=[...ct.matchAll(/\d/g)].map(m=>m.index);
+  Object.assign(TAG,{el,lat,lng,c,n,ct,nt,D,cur:[...ct],t:0,sp:0,last:0,k:-1,i:-1,on:false});TAG.draw();TAG.raf=requestAnimationFrame(TAG.tick)},
+ shown:el=>world.htmlElementsData().some(d=>d.el===el),
+ inView(){if(!TAG.el.isConnected||TAG.el.style.display==='none')return false;const p=world.getScreenCoords(TAG.lat,TAG.lng,.02);return p.x>0&&p.y>0&&p.x<innerWidth&&p.y<innerHeight},
+ tick(now){if(!TAG.shown(TAG.el)){TAG.stop();return}TAG.raf=requestAnimationFrame(TAG.tick);
+  if(!TAG.on){if(!TAG.inView())return;TAG.on=true;TAG.last=now}
+  const dt=Math.min(.05,Math.max(0,(now-TAG.last)/1000));TAG.last=now;TAG.t+=dt*TAG.speed;TAG.sp+=dt;TAG.draw()},
+ /* writes only when a digit changes or a letter is added */
+ draw(){const {t,D,c,n,ct,nt}=TAG,k=Math.max(0,Math.min(D.length,Math.floor((t-TAG.HOLD)/TAG.LOCK)+1)),i=Math.min(nt.length,Math.floor(t/TAG.nameDur(nt.length)*nt.length));
+  if(k===D.length&&i===nt.length){TAG.stop();return}
+  if(k!==TAG.k||k<D.length&&TAG.sp>=TAG.SPIN){TAG.sp=0;TAG.k=k;const at=k<D.length?D[k]:ct.length;
+   for(let j=k;j<D.length;j++)TAG.cur[D[j]]=String((+TAG.cur[D[j]]+1+Math.floor(Math.random()*9))%10);/* never the same digit twice running */
+   c.replaceChildren(ct.slice(0,at),TAG.i_(TAG.cur.slice(at).join('')))}
+  if(i!==TAG.i){TAG.i=i;n.replaceChildren(nt.slice(0,i),TAG.i_(nt.slice(i,i+1)),TAG.i_(nt.slice(i+1)))}},
+ i_(s){const e=document.createElement('i');e.textContent=s;return e},
+ /* ends it with the real text in place */
+ stop(){cancelAnimationFrame(TAG.raf);if(TAG.el){TAG.c.textContent=TAG.ct;TAG.n.textContent=TAG.nt;$('#settings').classList.remove('aside')}TAG.el=null},
+ /* the settings popup turns see-through while a replay runs behind it (phones) */
+ replay(){const d=world.htmlElementsData().find(d=>d.el===S.tagEl);if(!d)return;TAG.stop();TAG.play(d.el,d.lat,d.lng);if(!TAG.el)return;
+  const a=$('#settings').getBoundingClientRect(),b=d.el.getBoundingClientRect();$('#settings').classList.toggle('aside',b.width>0&&a.left<b.right&&b.left<a.right&&a.top<b.bottom&&b.top<a.bottom)}};
 function openCountry(name,go){const f=S.byName[name];if(!f)return;if(go||S.country!==name)cmpLeave();/* a refresh of the open card leaves the vote page over it alone */S.res.dash=false;if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel){confLeave();drawPolys()}if(tradeLeave())drawPolys();const same=S.country===name,prev=S.country;if(!same&&S.el&&S.el.country!==name)stopEl();const hadS=S.story;S.country=name;S.story=null;if(hadS){drawPolys();if(newsMode())newsArcs()}if(go)RV.power(f);else if(!same)blip(660,.07);
  if(go)ARMS.show(name);else if(ARMS.cur!==name)ARMS.hide();
  const P=PLACES.D&&PLACES.D[name],[lng,lat]=P?(P.k||P.g):f.properties.c,[clng,clat]=P?P.g:f.properties.c;
  if(!same){const el=document.createElement('div');el.className='tag';S.tagEl=el;
   const a=document.createElement('span');a.className='c';a.textContent=fmtLL(lat,lng);const b=document.createElement('span');b.className='n';b.textContent=name.toUpperCase();el.append(a,b);
-  world.htmlElementsData([{lat,lng,el}]).htmlLat('lat').htmlLng('lng').htmlElement('el')}
+  world.htmlElementsData([{lat,lng,el}]).htmlLat('lat').htmlLng('lng').htmlElement('el');TAG.play(el,lat,lng)}
  tagTint();
  const mine=sorted(visible().filter(s=>s.countries.includes(name))),t=S.ctab;
  $('#sidehead').textContent='COUNTRY';
@@ -2943,7 +2973,7 @@ function stkWheelOn(e){return S.wheel==='shift'?e.shiftKey:true}
 /* settings popup (gear): sound effects, and whether the plain wheel or Shift+wheel cycles a stack (atlas-stackwheel) */
 try{S.wheel=localStorage.getItem('atlas-stackwheel')==='shift'?'shift':'wheel'}catch(e){S.wheel='wheel'}
 document.querySelector(`input[name=stackwheel][value=${S.wheel}]`).checked=true;
-function setOpen(on){$('#settings').hidden=!on;$('#gear').setAttribute('aria-expanded',on);if(on)$('#setwheel').hidden=mobile()||matchMedia('(hover: none)').matches}/* no wheel on phones and touch-only tablets */
+function setOpen(on){$('#settings').hidden=!on;$('#gear').setAttribute('aria-expanded',on);if(on){$('#setwheel').hidden=mobile()||matchMedia('(hover: none)').matches;$('#tagreplay').disabled=!S.tagEl||!TAG.shown(S.tagEl)}}/* no wheel on phones and touch-only tablets */
 $('#gear').addEventListener('click',()=>{setOpen($('#settings').hidden);blip(820,.04)});
 addEventListener('pointerdown',e=>{if(!$('#settings').hidden&&!e.target.closest('#settings,#gear'))setOpen(false)},{passive:true});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#settings').hidden)setOpen(false)});
@@ -2977,6 +3007,11 @@ document.querySelectorAll('input[name=stackwheel]').forEach(r=>r.addEventListene
 /* selected-story animation (MK.U.uS, atlas-selanim): 2 wide dot field (default), 1 dots in the brackets, 3 scanning dots; a uniform, no rebuild */
 document.querySelector(`input[name=selanim][value="${MK.U.uS.value}"]`).checked=true;
 document.querySelectorAll('input[name=selanim]').forEach(r=>r.addEventListener('change',()=>{MK.U.uS.value=+r.value;try{localStorage.setItem('atlas-selanim',r.value)}catch(e){}blip(820,.04)}));
+/* temporary: how fast the name tag's entrance plays (TAG.speed, atlas-tagspeed); letting go of the slider replays it */
+{const r=$('#tagspeed'),show=()=>{$('#tagspeedv').textContent=TAG.speed.toFixed(2)+'×'};try{const v=+localStorage.getItem('atlas-tagspeed');if(v>=.25&&v<=3)TAG.speed=v}catch(e){}r.value=TAG.speed;show();
+ r.addEventListener('input',()=>{TAG.speed=+r.value;show()});
+ r.addEventListener('change',()=>{try{localStorage.setItem('atlas-tagspeed',r.value)}catch(e){}TAG.replay()});
+ $('#tagreplay').addEventListener('click',()=>{TAG.replay();blip(820,.04)})}
 MK.stkReset=()=>{if(STK.card){STK.card=false;mkCard.hidden=true}STK.list=null;STK.key='';STK.i=0;STK.acc=0;mkKey='';mkCur=null;mkTip.hidden=true};/* MK.set rebuilt the markers (all undimmed) */
 function mkTipShow(){const f=STK.list?STK.list[STK.i]:mkCur;mkTip.hidden=!f;if(!f){mkKey='';return}
  const key=f.id+'#'+STK.key+'#'+STK.i+'#'+S.wheel;if(key===mkKey)return;mkKey=key;
@@ -3540,7 +3575,7 @@ const BOOT={on:false,ms:0,an:[],tx:[],t0:0,raf:0,tm:0,hl:null,fx:null,q:null,
   for(const a of BOOT.an)a.cancel();BOOT.an=[];BOOT.tx=[];if(BOOT.hl)CSS.highlights.delete('boottype');BOOT.hl=null;if(BOOT.fx)BOOT.fx.remove();BOOT.fx=null},
  /* cut short: markers still queued for their entrance start now */
  skip(){if(!BOOT.on)return;BOOT.finish();const now=MK.now();MK.next=now;for(const m of MK.L)if(m.t0>now)m.on=undefined}};
-window.__atlas.boot=BOOT;
+window.__atlas.boot=BOOT;window.__atlas.TAG=TAG;
 /* ---------- load ---------- */
 (async()=>{try{
  log('Loading news feed');bar(.1);S.news=await getJSON('data/news.json','news feed');log('News feed',true);bar(.3);

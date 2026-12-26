@@ -143,10 +143,12 @@ def test_tag_on_capital_and_emblem_on_centre(browser):
     pg = boot(browser)
     select(pg, 'United States')
     shown(pg, 'United States')
+    pg.wait_for_function('()=>!__atlas.TAG.el', timeout=30000)  # the tag's digits have locked
     assert pg.inner_text('.tag .c') == '38.90°N 77.04°W'  # Washington, D.C.
     assert pg.inner_text('#card .coord') == '38.90°N 77.04°W'
     lat, lng = pg.evaluate('()=>{const c=__atlas.ARMS.U.uC.value,g=__atlas.world.toGeoCoords({x:c.x*100,y:c.y*100,z:c.z*100});return [g.lat,g.lng]}')
     assert abs(lat - 39.525) < .2 and abs(lng + 99.146) < .2  # main-landmass centre (Kansas)
     select(pg, 'Antarctica')  # no capital: the tag falls back to the centre
     pg.wait_for_function('()=>{const e=document.querySelector(".tag .n");return !!e&&e.textContent==="ANTARCTICA"}', timeout=15000)
+    pg.wait_for_function('()=>!__atlas.TAG.el', timeout=30000)
     assert pg.inner_text('.tag .c') == '74.50°S 75.05°W'
