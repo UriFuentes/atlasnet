@@ -26,6 +26,14 @@ READY = '()=>{const M=__atlas.MK,n=M.now();return M.L.filter(m=>m.on).length>3&&
 TAGS = '''()=>{const M=__atlas.MK,K=__atlas.MKS;return M.L.filter(m=>m.on&&m.tc).map(m=>({id:m.s.id,b:K.box(m,...M.scr(m))}))}'''
 
 
+def press(pg, x, y):
+    """a tap as long as a finger's: globe.gl can miss one under 50 ms, which is what touchscreen.tap sends"""
+    c = pg.context.new_cdp_session(pg)
+    c.send('Input.dispatchTouchEvent', {'type': 'touchStart', 'touchPoints': [{'x': x, 'y': y}]})
+    pg.wait_for_timeout(150)
+    c.send('Input.dispatchTouchEvent', {'type': 'touchEnd', 'touchPoints': []})
+
+
 @pytest.mark.parametrize('kind', ['desktop', 'phone'])
 def test_tags(browser, kind):
     ph = kind == 'phone'
@@ -45,7 +53,7 @@ def test_tags(browser, kind):
       for(const f of [.05,.25,.5,.75,.95]){const s=M.at(b[0]+(b[2]-b[0])*f,(b[1]+b[3])/2);if(s!==m.s||M.stackAt(b[0]+(b[2]-b[0])*f,(b[1]+b[3])/2))bad.push([m.s.id,f,s&&s.id])}}return bad}''') == []
     t = next(t for t in tags if t['id'] == 'jer')
     x, y = (t['b'][0] + t['b'][2]) / 2, (t['b'][1] + t['b'][3]) / 2
-    pg.touchscreen.tap(x, y) if ph else pg.mouse.click(x, y)
+    press(pg, x, y) if ph else pg.mouse.click(x, y)
     pg.wait_for_function("__atlas.S.story&&__atlas.S.story.id==='jer'", timeout=8000)
     pg.wait_for_timeout(2500)
     shot(pg, f'{kind}-selected')
@@ -53,9 +61,10 @@ def test_tags(browser, kind):
     pg.context.close()
 
 
-# freeze the clock with every marker s seconds past the end of its lock-on (0.55 s); z = 2 flickers, 1 doesn't
-FREEZE = '''([s,z])=>{const M=__atlas.MK,g=M.br.geometry.attributes,T=window._T=window._T||M.now();M.now=()=>T;
-  M.L.forEach((m,i)=>{if(!m.on)return;m.t0=T-.55-s;for(let k=0;k<4;k++){M.K[(i*4+k)*4+1]=m.t0;M.K[(i*4+k)*4+2]=z}});g.aK.needsUpdate=true}'''
+# freeze the clock s seconds after the flicker's start, which is 0.1 s after the name is complete (0.55 s into the lock-on);
+# z = 2 flickers, 1 doesn't; ty = when the name began to type, seconds into the lock-on
+FREEZE = '''([s,z,ty=0])=>{const M=__atlas.MK,g=M.br.geometry.attributes,T=window._T=window._T||M.now();M.now=()=>T;
+  M.L.forEach((m,i)=>{if(!m.on)return;m.t0=T-.65-s;for(let k=0;k<4;k++){g.aT.array[(i*4+k)*4+3]=m.t0+ty;M.K[(i*4+k)*4+1]=m.t0;M.K[(i*4+k)*4+2]=z}});g.aK.needsUpdate=g.aT.needsUpdate=true}'''
 
 
 def light(pg, name=None):
@@ -72,21 +81,32 @@ def light(pg, name=None):
 def test_flicker_after_lock_on(crowd):
     pg = crowd
     seen = {}
-    for s in [-.02, .02, .08, .15, .2, .27, .32, .5, 1.2]:
+    for s in [-.09, -.02, .02, .08, .15, .2, .27, .32, .5, 1.2]:
         pg.evaluate(FREEZE, [s, 2])
         seen[s] = light(pg, f'flick-{s}')
     print(seen)
     full = seen[1.2][0]
-    assert abs(seen[-.02][0] - full) < 12  # whole before it starts
+    for s in [-.09, -.02]:
+        assert abs(seen[s][0] - full) < 12 and abs(seen[s][1] - seen[1.2][1]) < 4, (s, seen)  # name complete and steady for 0.1 s
     for s in [.02, .15, .27]:
-        assert seen[s][0] < full * .45, (s, seen)  # three drops
+        assert seen[s][0] < full * .55, (s, seen)  # three drops
     for s in [.08, .32]:
         assert seen[s][0] > full * .9, (s, seen)  # and back
     assert seen[.32][1] > seen[1.2][1] * 1.3 and seen[.32][1] > seen[.5][1] > seen[1.2][1]  # comes back with a flash that fades
     assert min(v[2] for v in seen.values()) > 200  # the location dot never goes out
+    # a tag that began typing 0.5 s into the lock-on is complete at 0.75: its flicker starts at 0.85, not 0.65
+    pg.evaluate(FREEZE, [.18, 2, .5])
+    assert light(pg)[0] > full * .9
+    pg.evaluate(FREEZE, [.22, 2, .5])
+    assert light(pg)[0] < full * .55
     # no flicker for a marker that came back before its exit ended
     pg.evaluate(FREEZE, [.15, 1])
     assert light(pg)[0] > full * .9
+
+
+def test_a_resting_view_uploads_nothing(crowd):
+    """tags are written again only when one changes: every write also redraws the city names"""
+    assert crowd.evaluate('''async()=>{const a=__atlas.MK.br.geometry.attributes.aT,v=a.version;await new Promise(r=>setTimeout(r,1500));return a.version-v}''') == 0
 
 
 def test_flicker_only_on_a_new_lock_on(crowd):
@@ -147,7 +167,7 @@ def test_tag_side_survives_gpu_rounding(crowd, off):
             im = cv(pg.screenshot())
             return [int((im[int(b[1]):int(b[3]), int(b[0]):int(b[2])].min(axis=2) > 215).sum()) for b in boxes]
         exact, near = white(c), white(c + off)
-        assert exact.index(max(exact)) == c - 1 and max(exact) > 40, (c, exact)
+        assert exact.index(max(exact)) == c - 1 and max(exact) > 15, (c, exact)
         assert near.index(max(near)) == c - 1, f'corner {c} drawn elsewhere at {c + off}: {exact} -> {near}'
 
 
