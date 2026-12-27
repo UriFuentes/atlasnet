@@ -98,6 +98,7 @@ def test_desktop_panel_and_globe(desk):
     pg.keyboard.press('Escape')
     pg.wait_for_function('()=>!__atlas.S.cmp.open')
     pg.wait_for_timeout(500)
+    pg.wait_for_selector('#brief', state='visible', timeout=5000)  # it slides back in over 0.35 s
     assert not pg.evaluate('()=>__atlas.S.cmp.open') and pg.is_visible('#brief') and pg.is_visible('#cmptray')
     assert layer(pg, 'Germany')[3] == 0
 
