@@ -437,15 +437,6 @@ body.sideopen .legend{right:calc(var(--right) + 30px)}.legend span{display:inlin
 @media (prefers-reduced-motion:reduce){.track{animation:none}.live i{animation:none}}
 .ovsw{height:24px;padding:0 8px;font-size:11px}
 @media (max-width:760px){body.rel .legend .elg{min-width:0}body.rel:not(.elon) .legend .elg span{display:inline-flex!important}body:not(.econ):not(.elon):not(.ally):not(.wp):not(.res):not(.trade):not(.sanc) .legend{display:flex;left:12px;right:auto;bottom:calc(var(--tick) + 66px)}body:not(.econ):not(.elon):not(.ally):not(.wp):not(.res):not(.trade):not(.sanc) .legend span{display:none}body:not(.econ):not(.elon):not(.ally):not(.wp):not(.res):not(.trade):not(.sanc) #brief.up~.legend,body:not(.econ):not(.elon):not(.ally):not(.wp):not(.res):not(.trade):not(.sanc).sideopen .legend{display:none}}
-/* marker style comparison (MKS), temporary: News mode only */
-#mkp{position:fixed;left:calc(var(--left) + 24px);bottom:calc(var(--tick) + 54px);z-index:13;width:196px;background:rgba(10,13,18,.92);border:1px solid var(--line);border-radius:6px;font:12px "IBM Plex Mono",monospace;overflow:hidden}
-#mkph{display:flex;justify-content:space-between;align-items:center;width:100%;height:32px;padding:0 10px;font:600 11px "IBM Plex Mono",monospace;letter-spacing:.08em;color:var(--dim)}#mkph::after{content:"–"}#mkp.min #mkph::after{content:"+"}#mkph small{font-size:10px;font-weight:400;letter-spacing:0;margin:0 auto 0 8px}
-#mkpl{display:grid;border-top:1px solid var(--line);padding:4px}#mkp.min #mkpl{display:none}#mkpl button{display:flex;gap:10px;align-items:center;height:30px;padding:0 8px;border-radius:4px;font:12px "IBM Plex Mono",monospace;color:var(--dim);text-align:left}#mkpl button b{width:1ch;font-weight:500}
-#mkpl button:hover{color:var(--ink)}#mkpl button[aria-pressed=true]{color:var(--ink);background:rgba(53,208,230,.14)}#mkpl button[aria-pressed=true] b{color:var(--diplomacy)}
-body.tray #mkp{bottom:calc(var(--tick) + 26px + var(--trayh,44px))}
-body:is(.econ,.ally,.sanc,.conf,.wp,.trade,.res,.rel,.un,.demo,.elon,.cmp,.eln,.play) #mkp{display:none}
-@media (max-width:760px){#mkp{left:8px;right:8px;width:auto;bottom:calc(var(--tick) + 104px)}body.tray #mkp{bottom:calc(var(--tick) + 116px)}#mkph{height:26px}#mkpl{grid-template-columns:repeat(5,minmax(0,1fr));gap:2px}#mkpl button{flex-direction:column;justify-content:center;gap:2px;height:44px;padding:0 2px;font-size:10px;line-height:1.1;text-align:center}
- #mkp.min{right:auto}#brief.up~#mkp{display:none}body.sideopen #mkp{bottom:calc(var(--tick) + var(--sideh,38vh) + 5px)}body.sideopen.tray #mkp{bottom:calc(var(--tick) + var(--sideh,38vh) + 58px)}}
 /* briefing playback (PLAY) */
 #playb{display:flex;align-items:center;gap:8px;margin:0 12px 10px;border-color:rgba(53,208,230,.45);letter-spacing:.06em;text-align:left}#playb[hidden]{display:none}#playb:hover{border-color:var(--diplomacy);background:rgba(53,208,230,.1)}#playb:disabled{opacity:.4;cursor:default}
 #playb svg{color:var(--diplomacy);flex:none}#playb small{margin-left:auto;font-size:11px;letter-spacing:0;color:var(--dim)}
@@ -519,7 +510,7 @@ body.play :is(header,footer,#brief,.legend,#cmptray){transition:opacity .35s,vis
     <label><input type="radio" name="stackwheel" value="shift"> Shift + scroll wheel</label></div>
    <div class="srow" id="setselanim"><span>Selected story animation</span>
     <label><input type="radio" name="selanim" value="2" checked> Wide dot field</label>
-    <label><input type="radio" name="selanim" value="1"> Dots in the brackets</label>
+    <label><input type="radio" name="selanim" value="1"> Small dot field</label>
     <label><input type="radio" name="selanim" value="3"> Scanning dots</label></div>
    <div class="srow" id="settag"><div class="tagsr"><label for="tagspeed">Name tag speed (temporary)</label><output id="tagspeedv" for="tagspeed"></output></div>
     <input type="range" id="tagspeed" min="0.25" max="3" step="0.05"><button class="btn" id="tagreplay">Replay on the selected country</button></div>
@@ -541,7 +532,7 @@ body.play :is(header,footer,#brief,.legend,#cmptray){transition:opacity .35s,vis
 </section>
 
 <div class="legend" id="legend"></div>
-<div id="mkp" role="group" aria-label="Marker style, temporary comparison"><button id="mkph" aria-controls="mkpl">MARKER STYLE <small>TEMPORARY</small></button><div id="mkpl"></div></div>
+
 <div id="cmptray" role="region" aria-label="Countries to compare" hidden></div>
 <div id="elnb" role="region" aria-label="Election night" aria-live="polite" hidden></div>
 <section id="eln" role="dialog" aria-labelledby="elnt" hidden><div class="ph"><span id="elnk"></span><button class="close" id="elnx" aria-label="Close the election page">×</button></div><div id="elnv" tabindex="-1"></div></section>
@@ -868,20 +859,19 @@ function arcsFor(list){const out=[];
   if(Math.hypot(lat-s.lat,lng-s.lng)<4)continue;
   const base={s,to:c,startLat:s.lat,startLng:s.lng,endLat:lat,endLng:lng,col:CATS[s.cat].c};
   out.push(base)}}return out}
-/* MKS: marker styles, TEMPORARY while Uriel compares them (panel #mkp, News mode; atlas-mkstyle). 0 = the brackets above; 1 fine brackets,
-   2 reticle, 8 callout tag, 9 dot matrix (numbers from mockups/markers). One uniform (MK.U.uD) switches the shader, so a change costs no rebuild.
-   Once one is chosen: keep its GLSL, drop the others, the panel and the storage key.
-   Tags (style 8): the text comes from one canvas texture, a row per story; place() gives each tag the first free corner, biggest story first,
-   at most 8 times a second, and folds away a tag with no room. Only style 8 puts dark ground behind itself. */
-const MKS={hit:false,last:0,N:[[0,'Current'],[1,'Fine brackets'],[2,'Reticle'],[8,'Callout tag'],[9,'Dot matrix']],CODE:{conflict:'CON',diplomacy:'DIP',trade:'TRD',elections:'ELE',other:'OTH'},
+/* MKS: the story markers' look, a callout tag: a ringed dot on the location, a leader line and a box saying "CON 3 KYIV" (category, level, place).
+   The text comes from one canvas texture, a row per story; place() gives each tag the first free corner, biggest story first,
+   at most 8 times a second, and folds away a tag with no room. When a marker has finished locking on it flickers once (FLICK in the shader);
+   a tag that only changes corner types out again without flickering. */
+const MKS={hit:false,last:0,CODE:{conflict:'CON',diplomacy:'DIP',trade:'TRD',elections:'ELE',other:'OTH'},
  lab:s=>MKS.CODE[s.cat]+' '+s.level+' '+String(s.place||'').split(',')[0].trim().toUpperCase().slice(0,24),
- labels(){if(MK.U.uD.value!==8||!MK.L.length)return;const cv=document.createElement('canvas'),n=MK.L.length;cv.width=512;cv.height=n*32;const x=cv.getContext('2d');x.font='500 20px "IBM Plex Mono",ui-monospace,monospace';x.fillStyle='#fff';
+ labels(){if(!MK.L.length)return;const cv=document.createElement('canvas'),n=MK.L.length;cv.width=512;cv.height=n*32;const x=cv.getContext('2d');x.font='500 20px "IBM Plex Mono",ui-monospace,monospace';x.fillStyle='#fff';
   MK.L.forEach((m,i)=>{const s=MKS.lab(m.s);x.fillText(s,0,i*32+23,500);m.tw=Math.min(250,x.measureText(s).width/2)+5});
   const o=MK.U.uX.value,t=new HI.T.Texture(cv);t.flipY=false;t.generateMipmaps=false;t.minFilter=t.magFilter=1006;t.needsUpdate=true;MK.U.uX.value=t;MK.U.uN.value=n;if(o)o.dispose();MKS.last=0},
  /* a tag's box on screen; corner 1-4 = up right, up left, down right, down left */
- box(m,x,y,c=m.tc){if(MK.U.uD.value!==8||!c)return null;const X=c%2?x+12:x-14-m.tw,Y=c<3?y-30:y-2;return [X,Y,X+m.tw+2,Y+18]},
- at(cx,cy){if(MK.U.uD.value!==8)return null;for(const m of MK.L){if(!m.on||!m.tc)continue;const b=MKS.box(m,...MK.scr(m));if(cx>=b[0]&&cx<=b[2]&&cy>=b[1]-3&&cy<=b[3]+3)return m.s}return null},
- place(){if(MK.U.uD.value!==8||!MK.U.uX.value)return;const p=performance.now();if(p-MKS.last<120)return;MKS.last=p;
+ box(m,x,y,c=m.tc){if(!c)return null;const X=c%2?x+12:x-14-m.tw,Y=c<3?y-30:y-2;return [X,Y,X+m.tw+2,Y+18]},
+ at(cx,cy){for(const m of MK.L){if(!m.on||!m.tc)continue;const b=MKS.box(m,...MK.scr(m));if(cx>=b[0]&&cx<=b[2]&&cy>=b[1]-3&&cy<=b[3]+3)return m.s}return null},
+ place(){if(!MK.U.uX.value)return;const p=performance.now();if(p-MKS.last<120)return;MKS.last=p;
   const L=MK.L.filter(m=>m.on),P=new Map(L.map(m=>[m,MK.scr(m)])),used=L.map(m=>{const [x,y]=P.get(m);return {m,b:[x-7,y-7,x+7,y+7]}}),now=MK.now();let ch=false;
   const side=e=>{const r=$(e).getBoundingClientRect();return r.width&&getComputedStyle($(e)).visibility!=='hidden'?r:null},br=mobile()?null:side('#brief'),sd=mobile()||!sideOn()?null:side('#side'),x0=br&&br.right>0?br.right:0,x1=sd?sd.left:innerWidth;
   for(const m of [...L].sort((a,b)=>(b.s===S.story)-(a.s===S.story)||b.s.level-a.s.level)){const [x,y]=P.get(m);let c=0;
@@ -890,44 +880,32 @@ const MKS={hit:false,last:0,N:[[0,'Current'],[1,'Fine brackets'],[2,'Reticle'],[
    if(c!==m.tc){m.tc=c;m.tt=now;ch=true}}
   const at=MK.br.geometry.attributes.aT;MK.L.forEach((m,i)=>{if(at.array[i*16+1]!==m.tw||at.array[i*16+2]!==m.tc)ch=true;if(ch)for(let k=0;k<4;k++)at.array.set([i,m.tw,m.tc,m.tt],(i*4+k)*4)});
   if(ch){at.needsUpdate=true;lastCam=''}},
- /* switch: every marker in view locks on again in the new style */
- set(v){MK.U.uD.value=v;try{localStorage.setItem('atlas-mkstyle',v)}catch(e){}for(const m of MK.L)m.tc=0;if(MK.br)MKS.labels();MKS.replay();MKS.ui()},
- replay(){const now=MK.now();MK.next=now;for(const m of MK.L)m.on=undefined;lastCam=''},
- ui(){const o=!$('#mkp').classList.contains('min');$('#mkph').setAttribute('aria-expanded',o);document.querySelectorAll('#mkp [data-mks]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.mks===MK.U.uD.value))},
- init(){$('#mkpl').innerHTML=MKS.N.map(([v,n])=>`<button data-mks="${v}">${v?`<b>${v}</b>`:'<b>·</b>'}<span>${n}</span></button>`).join('');try{if(localStorage.getItem('atlas-mkpmin')==='1')$('#mkp').classList.add('min')}catch(e){}
-  $('#mkpl').addEventListener('click',e=>{const b=e.target.closest('[data-mks]');if(b){MKS.set(+b.dataset.mks);blip(820,.04)}});
-  $('#mkph').addEventListener('click',()=>{const m=$('#mkp').classList.toggle('min');try{localStorage.setItem('atlas-mkpmin',m?'1':'0')}catch(e){}MKS.ui();blip(820,.04)});MKS.ui();
-  document.fonts.load('500 20px "IBM Plex Mono"').then(()=>{if(MK.br)MKS.labels()}).catch(()=>{})},
+ /* the text again once its font is in */
+ init(){document.fonts.load('500 20px "IBM Plex Mono"').then(()=>{if(MK.br)MKS.labels()}).catch(()=>{})},
  glsl:`
-uniform float uD,uA,uN;uniform sampler2D uX;float ink=0.,hot=0.,sh=0.;
+uniform float uA,uN;uniform sampler2D uX;float ink=0.,hot=0.,sh=0.;
 /* li = line of width w at distance d, fi = filled where d<0 (one device pixel of smoothing); ink = topic colour, hot = white, sh = dark ground */
 float li(float d,float w){return clamp((w*.5-abs(d))/uA+.5,0.,1.);}
 float fi(float d){return clamp(.5-d/uA,0.,1.);}
-float hs(vec2 v){return fract(sin(dot(v,vec2(12.9898,78.233)))*43758.5453);}
-void mks(float R,float t){vec2 p=vP,q=abs(p);float r=length(p),lv=R<18.?1.:R<23.?2.:3.,k=clamp(t/.55,0.,1.),z=1.-pow(1.-k,3.),n=min(q.x,q.y),m=max(q.x,q.y),sd=fract(vT.x*.6180339);
- if(uD<8.5){hot=fi(r-1.2);ink=max(fi(r-2.1),.4*exp(-r*r/16.));}
- if(uD<1.5){float b=R*.92*(2.-z),arm=R*.3,d=m-b;/* fine brackets: hairline corners with bright tips, mid-side ticks, level pips */
-  ink=max(ink,z*max(max(li(d,1.15)*step(b-arm,n),.24*exp(-d*d/5.)*smoothstep(b-arm-2.,b-arm+2.,n)),.6*li(n,1.)*step(b-4.,m)*step(m,b)));hot=max(hot,z*fi(length(q-b)-1.));
-  for(int i=0;i<3;i++){vec2 c=abs(p-vec2((float(i)-1.)*5.,-b-6.));ink=max(ink,fi(max(c.x-1.6,c.y-.8))*(float(i)<lv-.5?1.:.3)*z);}
- }else if(uD<2.5){float an=(1.-z)*1.3,rr=R*.8*(1.9-.9*z);vec2 c=abs(mat2(cos(an),-sin(an),sin(an),cos(an))*p);n=min(c.x,c.y);/* reticle: broken ring + ticks; level 2 an inner ring, level 3 an outer one that rotates */
-  ink=max(ink,z*max(max(li(r-rr,1.15)*smoothstep(R*.15,R*.15+1.,n),.2*exp(-(r-rr)*(r-rr)/5.)),li(n,1.1)*fi(abs(r-rr)-4.)));
-  if(lv>1.5)ink=max(ink,.5*li(r-R*.45,1.)*z);if(lv>2.5)ink=max(ink,.85*li(r-rr-7.,1.2)*smoothstep(.45,.5,cos(2.*atan(p.x,p.y)-uT*.9))*z);
- }else if(uD<8.5){ink=max(ink,li(r-5.5,1.15)*z);sh=.45*fi(r-6.5)*z;/* callout tag: leader line to "CON 3 KYIV" */
+/* FLICK: s = seconds since the lock-on finished; x = how much of the marker is lit (three quick drops), y = the white flash it comes back with */
+vec2 flick(float s){if(s<0.)return vec2(1.,0.);
+ return s<.05?vec2(.08,0.):s<.12?vec2(1.,.35):s<.18?vec2(.05,0.):s<.23?vec2(.55,0.):s<.3?vec2(.08,0.):vec2(1.,exp(-(s-.3)*7.)*(1.-smoothstep(.6,.8,s)));}
+void mks(float t){vec2 p=vP;float r=length(p),k=clamp(t/.55,0.,1.),z=1.-pow(1.-k,3.),pin=max(fi(r-2.1),.4*exp(-r*r/16.)),bx=0.;
+  ink=li(r-5.5,1.15)*z;sh=.45*fi(r-6.5)*z;
   float cn=floor(vT.z+.5);/* whole again: a GPU can hand over 1.9999999 for corner 2, which flipped left-hand tags to the right and back */
   if(cn>.5){vec2 dr=vec2(mod(cn,2.)>.5?1.:-1.,cn<2.5?1.:-1.),c=p*dr;float g=min(clamp((k-.35)/.65,0.,1.),clamp((uT-vT.w)/.25,0.,1.)),w=vT.y*g,o=mix(4.,14.,min(z,clamp((uT-vT.w)/.1,0.,1.)));
    ink=max(ink,li((c.x-c.y)*.7071,1.1)*step(4.,c.x)*step(c.x,o));float x=dr.x>0.?p.x-14.:p.x+14.+vT.y,y=p.y-dr.y*14.,cx=dr.x>0.?x:vT.y-x;
-   if(g>0.&&cx>=-3.&&cx<=w+3.)sh=max(sh,.78*fi(abs(y-7.)-7.5));if(cx>=-.5&&cx<=w){ink=max(ink,li(y,1.1));if(y>0.&&y<16.&&x>0.){float a=texture2D(uX,vec2(x/256.,(vT.x+1.-y/16.)/uN)).a;if(x<33.)ink=max(ink,a);else hot=max(hot,.95*a);}}}
- }else{float P=3.7;vec2 c=floor(p/P+.5)*P;float rc=length(c),fl=clamp(1.-rc/(R*.98),0.,1.),wv=.5+.5*cos(rc*.42-uT*(1.6+lv*.7)-sd*6.),h=hs(c+floor(mod(uT,60.)*5.+sd*9.));/* dot matrix: LED dots with waves running outward */
-  float g=fl*(.3+.7*wv)+.22*h*fl,on=step(hs(c+3.),k*1.15)*step(.001,fl),rd=.5+1.15*g,d=length(p-c);
-  ink=(.38+.8*g)*on*fi(d-rd);hot=(rc<P*.5?1.:.55*g*g)*on*fi(d-rd*.8);}}
+   if(g>0.&&cx>=-3.&&cx<=w+3.){bx=fi(abs(y-7.)-7.5);sh=max(sh,.78*bx);}if(cx>=-.5&&cx<=w){ink=max(ink,li(y,1.1));if(y>0.&&y<16.&&x>0.){float a=texture2D(uX,vec2(x/256.,(vT.x+1.-y/16.)/uN)).a;if(x<33.)ink=max(ink,a);else hot=max(hot,.95*a);}}}
+  if(vK.z>1.5){vec2 f=flick(uT-vK.y-.55);ink=max(ink,.5*bx*f.y)*f.x;hot=max(hot,.8*ink*f.y)*f.x;sh*=.55+.45*f.x;}/* the dot stays lit, so the location never disappears */
+  ink=max(ink,pin);hot=max(hot,fi(r-1.2));}
 `};
 /* story markers, two merged meshes (one draw call each, 4 vertices a story); the shaders animate from a time uniform:
    - ripple: flat on the surface, spreading from the story's location (sized in screen pixels via uU = world units per pixel);
-   - brackets: screen-facing lock-on brackets. Each frame a short loop over the stories finds which are in view (front side of the
+   - callout tags: screen-facing (drawn by MKS.glsl). Each frame a short loop over the stories finds which are in view (front side of the
      globe, on screen); a story coming into view locks on (staggered), one leaving plays the lock-on backwards and disappears.
      The selected story shows a halftone dot field (style from Settings, uS). City names touching a marker are left out (drawLabels). three's classes are borrowed from the globe's own objects. */
 const MK={L:[],DIM:.3,R:[0,16.1,20.7,26.45],RIP:[0,40,52,66],PER:[0,3.4,2.3,1.2],T0:performance.now(),GAP:.2,next:0,U:{uT:{value:0},uU:{value:.25},uV:{value:[1,1]},uS:{value:(()=>{try{const v=+localStorage.getItem('atlas-selanim');return v>=1&&v<=3?v:2}catch(x){return 2}})()},
- uD:{value:(()=>{try{const v=+localStorage.getItem('atlas-mkstyle');return [1,2,8,9].includes(v)?v:0}catch(x){return 0}})()},uA:{value:1},uN:{value:1},uX:{value:null}},sel:undefined};/* uD: marker style (temporary comparison, MKS below) */
+ uA:{value:1},uN:{value:1},uX:{value:null}},sel:undefined};/* uA = 1 / pixel ratio, uN = rows and uX = texture of the tags' text */
 MK.ll=(lat,lng,r)=>{const D=Math.PI/180,ph=(90-lat)*D,th=(90-lng)*D;return [r*Math.sin(ph)*Math.cos(th),r*Math.cos(ph),r*Math.sin(ph)*Math.sin(th)]};
 MK.now=()=>(performance.now()-MK.T0)/1000;
 MK.mat=(vs,fs,key)=>{const m=new MK.Mat({transparent:true,depthWrite:false,side:2});
@@ -937,31 +915,24 @@ MK.init=()=>{if(MK.rip)return true;const gm=world.globeMaterial();let gl;world.s
  const band='float band(float d,float w,float aa){return 1.-smoothstep(w,w+aa,abs(d));}';
  MK.rip=new gl.constructor(new Geo(),MK.mat(`uniform float uU;attribute vec2 aO;attribute vec3 aE,aN,aC;attribute vec4 aL,aF;attribute float aD;varying vec2 vP;varying vec3 vC;varying vec4 vL,vF;varying float vD;
 void main(){float h=aL.y+3.;vP=aO*h;vC=aC;vL=aL;vF=aF;vD=aD;vec3 p=position+(aE*aO.x+aN*aO.y)*h*uU;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,
- `uniform float uT,uD;varying vec2 vP;varying vec3 vC;varying vec4 vL,vF;varying float vD;${band}
-void main(){if(uD>8.5)discard;/* the dot matrix has its own waves */float f=vF.w>.5?smoothstep(vF.x+.66,vF.x+.96,uT):vF.z*(1.-clamp((uT-vF.x)/vF.y,0.,1.));if(f<.01)discard;/* fades in after the lock-on, out over the exit */
+ `uniform float uT;varying vec2 vP;varying vec3 vC;varying vec4 vL,vF;varying float vD;${band}
+void main(){float f=vF.w>.5?smoothstep(vF.x+.66,vF.x+.96,uT):vF.z*(1.-clamp((uT-vF.x)/vF.y,0.,1.));if(f<.01)discard;/* fades in after the lock-on, out over the exit */
  float r=length(vP),aa=max(fwidth(r),.75),p=fract(uT/vL.z+vL.w),a=f*.85*(1.-p)*band(r-vL.y*p,.9,aa)*vD;if(a<.01)discard;gl_FragColor=vec4(vC,a);}`,'atlas-mk-rip'));
- const bm=MK.mat(`uniform vec2 uV;uniform float uD;attribute vec2 aO;attribute vec3 aC;attribute vec4 aK,aT;attribute float aD;varying vec2 vP;varying vec3 vC;varying vec4 vK,vT;varying float vD;
-void main(){float h=uD>7.5&&uD<8.5&&aT.z>.5?max(aT.y+20.,aK.x*2.4+6.):aK.x*2.4+6.;vP=aO*h;vC=aC;vK=aK;vT=aT;vD=aD;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_Position.xy+=aO*h*2./uV*gl_Position.w;}`,
- `uniform float uT,uS;varying vec2 vP;varying vec3 vC;varying vec4 vK,vT;varying float vD;${band}${MKS.glsl}
-/* selected-story dot field (uS, Settings: 1 dots in the brackets, 2 wide round field, 3 scanning dots): a halftone grid whose dots grow
+ const bm=MK.mat(`uniform vec2 uV;attribute vec2 aO;attribute vec3 aC;attribute vec4 aK,aT;attribute float aD;varying vec2 vP;varying vec3 vC;varying vec4 vK,vT;varying float vD;
+void main(){float h=aT.z>.5?max(aT.y+20.,aK.x*2.4+6.):aK.x*2.4+6.;vP=aO*h;vC=aC;vK=aK;vT=aT;vD=aD;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_Position.xy+=aO*h*2./uV*gl_Position.w;}`,
+ `uniform float uT,uS;varying vec2 vP;varying vec3 vC;varying vec4 vK,vT;varying float vD;${MKS.glsl}
+/* selected-story dot field (uS, Settings: 1 small field, 2 wide round field, 3 scanning dots): a halftone grid whose dots grow
    and brighten under a drifting glow (dglow) or a downward sweep (dscan); q = the dot's cell centre in -1..1 */
 float dglow(vec2 q,float t){vec2 a=.55*vec2(sin(1.1*t),sin(.83*t+1.)),b=.55*vec2(cos(.71*t+2.),sin(.97*t+.5));
  return min(1.,max(exp(-dot(q-a,q-a)/.22),.8*exp(-dot(q-b,q-b)/.22)));}
 float dscan(vec2 q,float t){float y=1.2-2.4*fract(t/2.6);return exp(-(q.y-y)*(q.y-y)/.06)*(.75+.25*sin(q.x*3.+t*2.));}
-float br(vec2 p,float b,float arm,float aa){vec2 q=abs(p);
- return max(band(q.x-b,1.,aa)*smoothstep(b-arm-aa,b-arm,q.y)*(1.-smoothstep(b+1.,b+1.+aa,q.y)),band(q.y-b,1.,aa)*smoothstep(b-arm-aa,b-arm,q.x)*(1.-smoothstep(b+1.,b+1.+aa,q.x)));}
 float dots(float R){bool wide=uS>1.5&&uS<2.5;float H=wide?R*2.1:R-3.,P=wide?3.5:3.;vec2 c=floor(vP/P+.5)*P,q=c/H;
   float ed=wide?1.-pow(min(length(q),1.),4.):step(max(abs(q.x),abs(q.y)),1.);if(ed<=0.)return 0.;
   float g=uS>2.5?dscan(q,uT):dglow(q,uT),r=.28+.85*g;return (.14+.8*g)*ed*clamp(r+.5-length(vP-c),0.,1.)*min(1.,3.14*r*r);}
 void main(){float R=vK.x,e=uT-vK.y,t=vK.z>.5?min(e,.66):.66-e;if(t<=0.)discard;
- if(uD>.5){mks(R,t);if(vK.w>.5&&t>=.55)ink=max(ink,dots(R));ink=min(ink,1.);hot=min(hot,1.);
-  float a=max(ink,hot),A=a+sh*(1.-a);if(A*vD<.01)discard;vec3 c=mix(vC,vec3(1.),hot/max(a,.001)*.92);
-  gl_FragColor=vec4((c*a+vec3(.012,.016,.024)*sh*(1.-a))/A,A*vD);return;}
- float aa=.75,k=clamp(t/.4,0.,1.),ez=1.-pow(1.-k,3.),b=R*(2.4-1.4*ez),al=.3+.7*ez;
- float a=al*max(br(vP,b,R*.45,aa),1.-smoothstep(2.5,2.5+aa,length(vP)));
- if(t>.4&&t<.66&&mod(floor(t*18.),2.)>.5)a=max(a,.5*br(vP,R+4.,R*.45,aa));
- if(vK.w>.5&&k>=1.)a=max(a,dots(R));
- a*=vD;if(a<.01)discard;gl_FragColor=vec4(vC,a);}`,'atlas-mk-br');bm.depthTest=false;
+ mks(t);if(vK.w>.5&&t>=.55)ink=max(ink,dots(R));ink=min(ink,1.);hot=min(hot,1.);
+ float a=max(ink,hot),A=a+sh*(1.-a);if(A*vD<.01)discard;vec3 c=mix(vC,vec3(1.),hot/max(a,.001)*.92);
+ gl_FragColor=vec4((c*a+vec3(.012,.016,.024)*sh*(1.-a))/A,A*vD);}`,'atlas-mk-br');bm.depthTest=false;
  MK.br=new gl.constructor(new Geo(),bm);
  for(const m of [MK.rip,MK.br]){m.frustumCulled=false;m.renderOrder=20;world.scene().add(m)}MK.br.renderOrder=21;
  MK.rip.onBeforeRender=(r,s,cam)=>{MK.U.uT.value=MK.now();MK.U.uU.value=Math.max(.01,cam.position.length()-100)*Math.tan(cam.fov*Math.PI/360)/(r.domElement.clientHeight/2)};
@@ -980,11 +951,11 @@ MK.rf=(m,now)=>{if(m.on){const x=Math.min(1,Math.max(0,(now-m.t0-.66)/.3));retur
 MK.track=cam=>{const K=MK.K;if(!K)return;const o=cam.position,v=o.clone(),now=MK.now();let ch=false;
  const sel=S.story;if(sel!==MK.sel){MK.sel=sel;ch=true;MK.L.forEach((m,i)=>{for(let k=0;k<4;k++)K[(i*4+k)*4+3]=m.s===sel?1:0})}
  MK.L.forEach((m,i)=>{const on=MK.inView(m,o,v,cam)&&(!S.play||S.play.s===m.s);/* playback: only the focused story */if(on===m.on)return;ch=true;
-  let t0;if(on){const back=m.on===false?Math.max(0,.66-(now-m.t0)):0;t0=back>0?now-back:Math.max(now,MK.next);if(!back)MK.next=t0+MK.GAP}/* GAP: least time between any two lock-ons (they queue) *//* re-entering mid-exit continues from where it was */
+  let t0,fresh=false;if(on){const back=m.on===false?Math.max(0,.66-(now-m.t0)):0;t0=back>0?now-back:Math.max(now,MK.next);fresh=!back;if(fresh)MK.next=t0+MK.GAP}/* GAP: least time between any two lock-ons (they queue) *//* re-entering mid-exit continues from where it was */
   else{const [x,y,z]=m.c,hid=!m.s.space&&x*(o.x-x)+y*(o.y-y)+z*(o.z-z)<0,into=m.on===undefined||hid?0:Math.min(.66,now-m.t0);/* already behind the globe: gone at once */t0=now-(.66-into)}
   if(m.ri>=0){const F=MK.F,was=MK.rf(m,now),fd=Math.max(.05,on?1:.66-(now-t0)),row=on?[t0,1,0,1]:[now,fd,was,0];
    if(!on){m.fx=now;m.fd=fd;m.rf=was}for(let k=0;k<4;k++)F.set(row,(m.ri*4+k)*4);MK.rip.geometry.attributes.aF.needsUpdate=true}
-  m.on=on;m.t0=t0;for(let k=0;k<4;k++){const j=(i*4+k)*4;K[j+1]=t0;K[j+2]=on?1:0}});
+  m.on=on;m.t0=t0;m.z=!on?0:fresh&&!BOOT.calm()?2:1;for(let k=0;k<4;k++){const j=(i*4+k)*4;K[j+1]=t0;K[j+2]=m.z}});/* aK.z: 2 = locks on and flickers, 1 = without the flicker (back before its exit ended, or reduced motion), 0 = leaving */
  if(ch){MK.br.geometry.attributes.aK.needsUpdate=true;lastCam=''}};/* lastCam='': city names redraw around the markers now in view */
 MK.set=list=>{if(!MK.init()){setTimeout(()=>MK.set(list),150);return}
  const n=list.length,P=new Float32Array(n*12),Q=new Float32Array(n*12),O=new Float32Array(n*8),E=new Float32Array(n*12),N=new Float32Array(n*12),L=new Float32Array(n*16),K=new Float32Array(n*16),I=[],J=[];
@@ -993,8 +964,8 @@ MK.set=list=>{if(!MK.init()){setTimeout(()=>MK.set(list),150);return}
   let e=[u[2],0,-u[0]];const el=Math.hypot(...e)||1;e=e.map(v=>v/el);if(Math.hypot(u[0],u[2])<1e-4)e=[1,0,0];
   const nn=[u[1]*e[2]-u[2]*e[1],u[2]*e[0]-u[0]*e[2],u[0]*e[1]-u[1]*e[0]];
   let ph=0;for(const ch of s.headline||'')ph=(ph*31+ch.charCodeAt(0))%997;ph/=997;
-  const R=MK.R[s.level]||14,prev=old.get(s),m={s,c,R,on:prev?prev.on:undefined,t0:prev?prev.t0:-9,ri:s.space?-1:r,tc:0,tt:-9,tw:0};
-  [[-1,-1],[1,-1],[1,1],[-1,1]].forEach((o,k)=>{const j=i*4+k;Q.set(c,j*3);O.set(o,j*2);K.set([R,m.t0,m.on?1:0,s===S.story?1:0],j*4);
+  const R=MK.R[s.level]||14,prev=old.get(s),m={s,c,R,on:prev?prev.on:undefined,t0:prev?prev.t0:-9,z:prev?prev.z:0,ri:s.space?-1:r,tc:0,tt:-9,tw:0};
+  [[-1,-1],[1,-1],[1,1],[-1,1]].forEach((o,k)=>{const j=i*4+k;Q.set(c,j*3);O.set(o,j*2);K.set([R,m.t0,m.on?m.z:0,s===S.story?1:0],j*4);
    if(!s.space){const q=r*4+k;P.set(c,q*3);E.set(e,q*3);N.set(nn,q*3);L.set([R,MK.RIP[s.level]||40,MK.PER[s.level]||3,ph],q*4)}});
   I.push(i*4,i*4+1,i*4+2,i*4,i*4+2,i*4+3);if(!s.space){const b=r*4;J.push(b,b+1,b+2,b,b+2,b+3);r++}
   return m});
@@ -1005,11 +976,11 @@ MK.set=list=>{if(!MK.init()){setTimeout(()=>MK.set(list),150);return}
  g.setAttribute('aN',new A(N.slice(0,r*12),3));g.setAttribute('aC',new A(RC,3));g.setAttribute('aL',new A(L.slice(0,r*16),4));g.setAttribute('aF',new A(RF,4));MK.F=g.attributes.aF.array;g.setAttribute('aD',new A(new Float32Array(r*4).fill(1),1));MK.RD=g.attributes.aD.array;g.setIndex(J);MK.rip.visible=r>0;
  const b=MK.br.geometry;b.setAttribute('position',new A(Q,3));b.setAttribute('aO',new A(O,2));b.setAttribute('aC',new A(new Float32Array(list.flatMap(s=>{const h=CATS[s.cat].c,col=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);return [...col,...col,...col,...col]})),3));
  b.setAttribute('aK',new A(K,4));b.setAttribute('aD',new A(new Float32Array(n*4).fill(1),1));b.setAttribute('aT',new A(new Float32Array(n*16),4));b.setIndex(I);MK.K=b.attributes.aK.array;MKS.labels();if(MK.stkReset)MK.stkReset();MK.D=b.attributes.aD.array;/* aD: per-marker dim (stacks), 1 = full *//* the attribute class copies its array: write to its own */MK.sel=S.story;MK.br.visible=n>0;lastCam=''};
-/* the story under a screen point: nearest marker that is in view, within its bracket box (a little more on touch screens) */
+/* the story under a screen point: nearest marker that is in view, within its reach R (a little more on touch screens) */
 MK.at=(cx,cy)=>{MKS.hit=false;if(!MK.L.length||!MK.br||!MK.br.visible)return null;const tg=MKS.at(cx,cy);if(tg){MKS.hit=true;return tg}/* a tag can lie within a neighbour's reach: the tag wins */const cam=world.camera(),r=world.renderer().domElement.getBoundingClientRect(),v=cam.position.clone();
  let best=null,bd=1e9;for(const m of MK.L){if(!m.on)continue;v.set(...m.c).project(cam);const sx=r.left+(v.x+1)/2*r.width,sy=r.top+(1-v.y)/2*r.height,d=Math.hypot(sx-cx,sy-cy),lim=Math.max(m.R*1.3,mobile()?22:14);
   if(d<lim&&d<bd){bd=d;best=m.s}}return best};
-/* ---------- stacks: markers whose brackets touch on screen (distance < R1+R2), chains included ---------- */
+/* ---------- stacks: markers whose reaches touch on screen (distance < R1+R2), chains included ---------- */
 MK.scr=m=>{const cam=world.camera(),r=world.renderer().domElement.getBoundingClientRect(),v=(MK.v3||(MK.v3=cam.position.clone())).set(...m.c).project(cam);
  return [r.left+(v.x+1)/2*r.width,r.top+(1-v.y)/2*r.height]};
 MK.groups=pts=>{const p=pts.map((_,i)=>i),f=i=>p[i]===i?i:(p[i]=f(p[i]));/* union-find over a handful of points */
@@ -1018,7 +989,7 @@ MK.groups=pts=>{const p=pts.map((_,i)=>i),f=i=>p[i]===i?i:(p[i]=f(p[i]));/* unio
 /* the stack (2+ in-view markers, biggest story first) holding the marker under a screen point; null for a lone marker */
 MK.stackAt=(cx,cy)=>{const hit=MK.at(cx,cy);if(!hit||MKS.hit)return null;/* a callout tag names one story */const L=MK.L.filter(m=>m.on),
  g=MK.groups(L.map(m=>{const [x,y]=MK.scr(m);return {x,y,R:m.R}})).find(g=>g.some(i=>L[i].s===hit));return g&&g.length>1?sorted(g.map(i=>L[i].s)):null};
-/* fade a stack's markers except the focused one (brackets + ripple) and draw the focused one last; null clears. One small upload, no repaint */
+/* fade a stack's markers except the focused one (tag + ripple) and draw the focused one last; null clears. One small upload, no repaint */
 MK.setDim=(list,focus)=>{if(!MK.D)return;const set=list?new Set(list):null,D=MK.D,RD=MK.RD;let fi=-1;
  MK.L.forEach((m,i)=>{const d=set&&set.has(m.s)&&m.s!==focus?MK.DIM:1;if(m.s===focus)fi=i;for(let k=0;k<4;k++)D[i*4+k]=d;if(m.ri>=0)for(let k=0;k<4;k++)RD[m.ri*4+k]=d});
  const b=MK.br.geometry,ix=b.index.array;let q=0;const put=i=>{const v=i*4;ix.set([v,v+1,v+2,v,v+2,v+3],q);q+=6};
@@ -1270,7 +1241,7 @@ function drawLabels(){requestAnimationFrame(drawLabels);if(!S.cities.length)retu
  const alt=cam.length()/100-1,tr=S.mode==='trade'&&!S.cmp.open;if(alt>1.15&&LC.blank&&!tr)return;/* zoomed out there are no labels: clear once, not every frame of a rotation */
  LX.setTransform(LD,0,0,LD,0,0);LX.clearRect(0,0,innerWidth,innerHeight);LC.blank=alt>1.15;const boxes=[];if(tr)TR.labels(LX,boxes);if(LC.blank)return;
  const all=alt<.6,mb=[];let drawn=0;
- /* story markers win: a name (dot included) touching an in-view marker's bracket box is left out (MK.track asks for a redraw when one locks on or off) */
+ /* story markers win: a name (dot included) touching an in-view marker's reach or tag is left out (MK.track asks for a redraw when one locks on or off) */
  if(MK.br&&MK.br.visible)for(const m of MK.L){if(!m.on)continue;const [x,y]=MK.scr(m),h=m.R+2;mb.push([x-h,y-h,x+h,y+h]);const b=MKS.box(m,x,y);if(b)mb.push(b)}
  LX.font='500 11px "IBM Plex Mono",monospace';LX.textBaseline='middle';LX.lineJoin='round';
  for(const c of S.cities){if(!all&&!c.cap)continue;
@@ -3042,7 +3013,7 @@ const PTR=[0,0];addEventListener('pointermove',e=>{PTR[0]=e.clientX;PTR[1]=e.cli
 /* marker hover (desktop): one hit test per frame, a tooltip and a pointer cursor; clicks off the globe reach orbit (space) stories */
 const mkTip=document.createElement('div');mkTip.className='tip';mkTip.id='mktip';mkTip.style.cssText='position:fixed;z-index:55;pointer-events:none';mkTip.hidden=true;document.body.appendChild(mkTip);
 let mkQ=false,mkCur=null,mkDown=null,mkKey='';
-/* stacks: markers whose brackets touch share one preview; the wheel (or Shift+wheel, see settings) and the up/down keys step through them,
+/* stacks: markers whose reaches touch share one preview; the wheel (or Shift+wheel, see settings) and the up/down keys step through them,
    biggest story first, and a click opens the focused one. The others in the stack are dimmed (MK.setDim: one small upload, no repaint).
    Leaving the stack and coming back within 2 s keeps the place. */
 let touchUI=false;addEventListener('pointerdown',e=>{touchUI=e.pointerType==='touch'},{capture:true,passive:true});
@@ -3089,7 +3060,7 @@ const FIND={i:-1,hits:[],
  inp.addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement!==inp)FIND.close()},150));
  $('#findl').addEventListener('pointerdown',e=>{const li=e.target.closest('[data-find]');if(!li)return;e.preventDefault();FIND.pick(li.dataset.find)})}
 document.querySelectorAll('input[name=stackwheel]').forEach(r=>r.addEventListener('change',()=>{S.wheel=r.value;try{localStorage.setItem('atlas-stackwheel',S.wheel)}catch(e){}blip(820,.04)}));
-/* selected-story animation (MK.U.uS, atlas-selanim): 2 wide dot field (default), 1 dots in the brackets, 3 scanning dots; a uniform, no rebuild */
+/* selected-story animation (MK.U.uS, atlas-selanim): 2 wide dot field (default), 1 small dot field, 3 scanning dots; a uniform, no rebuild */
 document.querySelector(`input[name=selanim][value="${MK.U.uS.value}"]`).checked=true;
 document.querySelectorAll('input[name=selanim]').forEach(r=>r.addEventListener('change',()=>{MK.U.uS.value=+r.value;try{localStorage.setItem('atlas-selanim',r.value)}catch(e){}blip(820,.04)}));
 /* temporary: how fast the name tag's entrance plays (TAG.speed, atlas-tagspeed); letting go of the slider replays it */
@@ -3608,7 +3579,7 @@ const BOOT={on:false,ms:0,an:[],tx:[],t0:0,raf:0,tm:0,hl:null,fx:null,q:null,
  K:[[0,0],[.01,0],[.01,1],[.05,1],[.05,0],[.12,0],[.12,.8],[.17,.8],[.17,0],[.26,0],[.26,1],[.8,1]],
  F:[[0,.5],[.05,.5],[.05,0],[.12,0],[.12,.4],[.17,.4],[.17,0],[.26,0],[.26,.9],[.4,.42],[.55,.16],[.8,0]],
  play(){if(BOOT.on||window.__atlasBoot==='skip'||document.hidden)return;BOOT.on=true;for(const t of BOOT.EV)addEventListener(t,BOOT.skip,{capture:true,passive:true});
-  if(BOOT.calm()){for(const s of ['header','#brief','#legend','#mkp','#cmptray','footer'])BOOT.run($(s),[{opacity:0},{opacity:1}],0,.5);BOOT.end(.6);return}
+  if(BOOT.calm()){for(const s of ['header','#brief','#legend','#cmptray','footer'])BOOT.run($(s),[{opacity:0},{opacity:1}],0,.5);BOOT.end(.6);return}
   const fx=BOOT.fx=document.createElement('div');fx.id='bootfx';fx.setAttribute('aria-hidden','true');
   BOOT.hl=window.Highlight&&CSS.highlights?new Highlight():null;BOOT.q=document.createRange();
   const box=e=>{const r=e.getBoundingClientRect();return {x:r.left,y:r.top,r:r.right,b:r.bottom}},fy=box($('footer')).y,all=s=>[...document.querySelectorAll(s)],
@@ -3628,7 +3599,7 @@ const BOOT={on:false,ms:0,an:[],tx:[],t0:0,raf:0,tm:0,hl:null,fx:null,q:null,
   i=0;for(const e of $('#filters').children)if(on(e,.95+i*.05,{clip:pan}))i++;
   const L=box($('#list')),list={...pan,y:Math.max(L.y,B.y),b:Math.min(L.b,B.b)},rows=[...$('#list').children].filter(e=>{const r=e.getBoundingClientRect();return r.bottom>list.y&&r.top<list.b-1});
   rows.forEach((e,k)=>on(e,1.15+k*Math.min(.11,1/rows.length),{clip:list}));
-  i=0;for(const e of [...$('#legend').children,...$('#mkp').children,...$('#cmptray').children])if(on(e,1.05+i*.07))i++;
+  i=0;for(const e of [...$('#legend').children,...$('#cmptray').children])if(on(e,1.05+i*.07))i++;
   on($('.tlabel'),.9);on($('#track'),1.2,{dark:true});
   document.body.append(fx);if(BOOT.hl)CSS.highlights.set('boottype',BOOT.hl);
   MK.next=Math.max(MK.next,MK.now()+1.3);/* the stories lock on over the globe while their headlines type */

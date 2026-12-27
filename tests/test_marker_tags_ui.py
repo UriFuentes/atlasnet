@@ -1,5 +1,5 @@
-"""Temporary marker style comparison (MKS, panel #mkp): switching, storage, callout tags, visibility per mode, desktop and phone.
-Needs the local server: python -m http.server 8765 --directory site. SHOTS=<dir> also saves a picture per style."""
+"""Story markers as callout tags (MKS in index.html): placement, clicks, and the flicker once a marker has locked on, desktop and phone.
+Needs the local server: python -m http.server 8765 --directory site. SHOTS=<dir> also saves pictures."""
 import copy
 import io
 import os
@@ -11,9 +11,6 @@ from PIL import Image
 import test_stack_ui as stack
 from test_stack_ui import browser, boot  # noqa: F401  (browser is the shared fixture)
 
-STYLES = [0, 1, 2, 8, 9]
-
-
 def cv(png):
     return np.asarray(Image.open(io.BytesIO(png)).convert('RGB'))
 
@@ -23,30 +20,22 @@ def shot(pg, name):
         pg.screenshot(path=f"{os.environ['SHOTS']}/{name}.png")
 
 
-def pick(pg, v):
-    pg.click(f'#mkpl [data-mks="{v}"]')
-    pg.wait_for_function('()=>{const M=__atlas.MK,n=M.now();return M.L.filter(m=>m.on).length>3&&M.L.every(m=>!m.on||n-m.t0>1)}', timeout=30000)
-    pg.wait_for_timeout(500)
+READY = '()=>{const M=__atlas.MK,n=M.now();return M.L.filter(m=>m.on).length>3&&M.L.every(m=>!m.on||n-Math.max(m.t0,m.tt)>1.6)}'
 
 
 TAGS = '''()=>{const M=__atlas.MK,K=__atlas.MKS;return M.L.filter(m=>m.on&&m.tc).map(m=>({id:m.s.id,b:K.box(m,...M.scr(m))}))}'''
 
 
 @pytest.mark.parametrize('kind', ['desktop', 'phone'])
-def test_styles(browser, kind):
+def test_tags(browser, kind):
     ph = kind == 'phone'
-    pg = boot(browser, vp={'width': 390, 'height': 844}, touch=True, mobile=True) if ph else boot(browser)
-    assert pg.get_attribute('#mkpl [data-mks="0"]', 'aria-pressed') == 'true'  # today's marker until one is picked
-    for v in STYLES[1:] + [0]:
-        pick(pg, v)
-        assert pg.evaluate('__atlas.MK.U.uD.value') == v
-        assert pg.evaluate("localStorage.getItem('atlas-mkstyle')") == str(v)
-        assert pg.locator('#mkpl [aria-pressed=true]').count() == 1
-        shot(pg, f'{kind}-{v}')
-        tags = pg.evaluate(TAGS)
-        assert bool(tags) == (v == 8)
-    pick(pg, 8)
+    # the comparison panel is gone, and a style saved while it existed changes nothing
+    pg = boot(browser, storage=[['atlas-mkstyle', '2']], **(dict(vp={'width': 390, 'height': 844}, touch=True, mobile=True) if ph else {}))
+    assert pg.locator('#mkp').count() == 0
+    pg.wait_for_function(READY, timeout=30000)
+    shot(pg, kind)
     tags = pg.evaluate(TAGS)
+    assert len(tags) > 1
     for i, a in enumerate(tags):
         for b in tags[i + 1:]:
             a_, b_ = a['b'], b['b']
@@ -54,33 +43,73 @@ def test_styles(browser, kind):
     # every spot of a tag belongs to its own story, also inside a neighbouring marker's reach or a stack
     assert pg.evaluate('''()=>{const M=__atlas.MK,K=__atlas.MKS,bad=[];for(const m of M.L.filter(m=>m.on&&m.tc)){const b=K.box(m,...M.scr(m));
       for(const f of [.05,.25,.5,.75,.95]){const s=M.at(b[0]+(b[2]-b[0])*f,(b[1]+b[3])/2);if(s!==m.s||M.stackAt(b[0]+(b[2]-b[0])*f,(b[1]+b[3])/2))bad.push([m.s.id,f,s&&s.id])}}return bad}''') == []
-    t = next(t for t in pg.evaluate(TAGS) if t['id'] == 'jer')
+    t = next(t for t in tags if t['id'] == 'jer')
     x, y = (t['b'][0] + t['b'][2]) / 2, (t['b'][1] + t['b'][3]) / 2
     pg.touchscreen.tap(x, y) if ph else pg.mouse.click(x, y)
     pg.wait_for_function("__atlas.S.story&&__atlas.S.story.id==='jer'", timeout=8000)
     pg.wait_for_timeout(2500)
-    shot(pg, f'{kind}-8-selected')
-    box = pg.locator('#mkp').bounding_box()
-    side = pg.locator('#side').bounding_box()
-    assert box['x'] >= 0 and box['x'] + box['width'] <= pg.viewport_size['width']
-    assert box['y'] + box['height'] <= side['y'] if ph else box['x'] + box['width'] <= side['x']
+    shot(pg, f'{kind}-selected')
     assert not pg.errors
     pg.context.close()
 
 
-def test_panel_and_storage(browser):
-    pg = boot(browser, storage=[['atlas-mkstyle', '2']])
-    assert pg.evaluate('__atlas.MK.U.uD.value') == 2 and pg.get_attribute('#mkpl [data-mks="2"]', 'aria-pressed') == 'true'
-    pg.click('#mkph')
-    assert not pg.is_visible('#mkpl') and pg.get_attribute('#mkph', 'aria-expanded') == 'false'
-    pg.click('#mkph')
-    assert pg.is_visible('#mkpl')
-    for m in ['econ', 'demo', 'news']:
-        pg.select_option('#mode', m)
-        pg.wait_for_timeout(300)
-        assert pg.is_visible('#mkp') == (m == 'news')
-    assert not pg.errors
-    pg.context.close()
+# freeze the clock with every marker s seconds past the end of its lock-on (0.55 s); z = 2 flickers, 1 doesn't
+FREEZE = '''([s,z])=>{const M=__atlas.MK,g=M.br.geometry.attributes,T=window._T=window._T||M.now();M.now=()=>T;
+  M.L.forEach((m,i)=>{if(!m.on)return;m.t0=T-.55-s;for(let k=0;k<4;k++){M.K[(i*4+k)*4+1]=m.t0;M.K[(i*4+k)*4+2]=z}});g.aK.needsUpdate=true}'''
+
+
+def light(pg, name=None):
+    """brightness of baghdad's tag box and of the dot on its location"""
+    pg.wait_for_timeout(250)
+    b, (x, y) = pg.evaluate("()=>{const M=__atlas.MK,m=M.L.find(m=>m.s.id==='baghdad'),p=M.scr(m);return [__atlas.MKS.box(m,...p),p]}")
+    im = cv(pg.screenshot()).astype(float)
+    if name and os.environ.get('SHOTS'):
+        Image.fromarray(im[int(y) - 60:int(y) + 60, int(x) - 60:int(x) + 160].astype('uint8')).resize((660, 360), 0).save(f"{os.environ['SHOTS']}/{name}.png")
+    box = im[int(b[1]) + 2:int(b[3]) - 2, int(b[0]) + 2:int(b[2]) - 2]
+    return float(np.percentile(box.max(axis=2), 97)), float(box.mean()), float(im[int(y) - 1:int(y) + 2, int(x) - 1:int(x) + 2].max())
+
+
+def test_flicker_after_lock_on(crowd):
+    pg = crowd
+    seen = {}
+    for s in [-.02, .02, .08, .15, .2, .27, .32, .5, 1.2]:
+        pg.evaluate(FREEZE, [s, 2])
+        seen[s] = light(pg, f'flick-{s}')
+    print(seen)
+    full = seen[1.2][0]
+    assert abs(seen[-.02][0] - full) < 12  # whole before it starts
+    for s in [.02, .15, .27]:
+        assert seen[s][0] < full * .45, (s, seen)  # three drops
+    for s in [.08, .32]:
+        assert seen[s][0] > full * .9, (s, seen)  # and back
+    assert seen[.32][1] > seen[1.2][1] * 1.3 and seen[.32][1] > seen[.5][1] > seen[1.2][1]  # comes back with a flash that fades
+    assert min(v[2] for v in seen.values()) > 200  # the location dot never goes out
+    # no flicker for a marker that came back before its exit ended
+    pg.evaluate(FREEZE, [.15, 1])
+    assert light(pg)[0] > full * .9
+
+
+def test_flicker_only_on_a_new_lock_on(crowd):
+    """a tag that changes corner, a marker back mid-exit and a redraw of the list don't flicker again; a new lock-on does"""
+    pg = crowd
+    Z = "()=>{const m=__atlas.MK.L.find(m=>m.s.id==='baghdad'),K=__atlas.MK.K,i=__atlas.MK.L.indexOf(m);return [m.on,m.z,K[i*16+2],__atlas.MK.now()-m.t0>1.6]}"
+    assert pg.evaluate(Z) == [True, 2, 2, True]
+    pg.evaluate("()=>{const M=__atlas.MK;M.L.find(m=>m.s.id==='baghdad').tc=0;__atlas.MKS.last=0}")
+    pg.wait_for_timeout(600)
+    assert pg.evaluate(Z) == [True, 2, 2, True]  # placed again, same lock-on
+    pg.evaluate('()=>__atlas.MK.set(__atlas.MK.L.map(m=>m.s))')
+    pg.wait_for_timeout(400)
+    assert pg.evaluate(Z) == [True, 2, 2, True]
+    # leaving and back at once: continues from where it was
+    pg.evaluate("()=>{const M=__atlas.MK,m=M.L.find(m=>m.s.id==='baghdad');m.on=false;m.t0=M.now()-.1}")
+    pg.wait_for_function("()=>__atlas.MK.L.find(m=>m.s.id==='baghdad').on", timeout=5000)
+    assert pg.evaluate(Z)[:3] == [True, 1, 1]
+    # long gone and back: locks on afresh; with reduced motion it doesn't flicker
+    for media, z in [('no-preference', 2), ('reduce', 1)]:
+        pg.emulate_media(reduced_motion=media)
+        pg.evaluate("()=>{const M=__atlas.MK,m=M.L.find(m=>m.s.id==='baghdad');m.on=false;m.t0=M.now()-5}")
+        pg.wait_for_function("()=>__atlas.MK.L.find(m=>m.s.id==='baghdad').on", timeout=5000)
+        assert pg.evaluate(Z)[:3] == [True, z, z]
 
 
 # the stories in view when tags flickered on a real GPU (27 Dec 2026)
@@ -96,8 +125,8 @@ def crowd(browser, monkeypatch):
     fix['days'][0]['stories'] = [stack.story(*c) for c in CROWD]
     monkeypatch.setattr(stack, 'FIX', fix)
     monkeypatch.setattr(stack, 'ON_SCREEN', ['beirut', 'baghdad', 'kyiv'])
-    pg = boot(browser, storage=[['atlas-mkstyle', '8']])
-    pg.wait_for_function('()=>{const M=__atlas.MK,n=M.now();return M.L.filter(m=>m.on).length>9&&M.L.every(m=>!m.on||n-Math.max(m.t0,m.tt)>1.2)}', timeout=30000)
+    pg = boot(browser)
+    pg.wait_for_function('()=>{const M=__atlas.MK,n=M.now();return M.L.filter(m=>m.on).length>9&&M.L.every(m=>!m.on||n-Math.max(m.t0,m.tt)>1.7)}', timeout=30000)
     yield pg
     assert not pg.errors
     pg.context.close()
