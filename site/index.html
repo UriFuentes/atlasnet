@@ -874,12 +874,12 @@ function arcsFor(list){const out=[];
   out.push(base)}}return out}
 /* MKS: the story markers' look, a callout tag: a ringed dot on the location, a leader line and a box saying "CON 3 KYIV" (category, level, place).
    The text comes from one canvas texture, a row per story; place() gives each tag the first free corner, biggest story first,
-   at most 8 times a second, and folds away a tag with no room. When a marker has finished locking on it flickers once (FLICK in the shader);
+   at most 8 times a second, and folds away a tag with no room. 0.1 s after a new marker's name is complete it flickers once (FLICK in the shader);
    a tag that only changes corner types out again without flickering. */
 const MKS={hit:false,last:0,CODE:{conflict:'CON',diplomacy:'DIP',trade:'TRD',elections:'ELE',other:'OTH'},
  lab:s=>MKS.CODE[s.cat]+' '+s.level+' '+String(s.place||'').split(',')[0].trim().toUpperCase().slice(0,24),
  labels(){if(!MK.L.length)return;const cv=document.createElement('canvas'),n=MK.L.length;cv.width=512;cv.height=n*32;const x=cv.getContext('2d');x.font='500 20px "IBM Plex Mono",ui-monospace,monospace';x.fillStyle='#fff';
-  MK.L.forEach((m,i)=>{const s=MKS.lab(m.s);x.fillText(s,0,i*32+23,500);m.tw=Math.min(250,x.measureText(s).width/2)+5});
+  MK.L.forEach((m,i)=>{const s=MKS.lab(m.s);x.fillText(s,0,i*32+23,500);m.tw=Math.ceil(Math.min(250,x.measureText(s).width/2))+5});/* whole pixels: place() compares it with the 32-bit copy in aT */
   const o=MK.U.uX.value,t=new HI.T.Texture(cv);t.flipY=false;t.generateMipmaps=false;t.minFilter=t.magFilter=1006;t.needsUpdate=true;MK.U.uX.value=t;MK.U.uN.value=n;if(o)o.dispose();MKS.last=0},
  /* a tag's box on screen; corner 1-4 = up right, up left, down right, down left */
  box(m,x,y,c=m.tc){if(!c)return null;const X=c%2?x+12:x-14-m.tw,Y=c<3?y-30:y-2;return [X,Y,X+m.tw+2,Y+18]},
@@ -900,7 +900,7 @@ uniform float uA,uN;uniform sampler2D uX;float ink=0.,hot=0.,sh=0.;
 /* li = line of width w at distance d, fi = filled where d<0 (one device pixel of smoothing); ink = topic colour, hot = white, sh = dark ground */
 float li(float d,float w){return clamp((w*.5-abs(d))/uA+.5,0.,1.);}
 float fi(float d){return clamp(.5-d/uA,0.,1.);}
-/* FLICK: s = seconds since the lock-on finished; x = how much of the marker is lit (three quick drops), y = the white flash it comes back with */
+/* FLICK: s = seconds since its start, 0.1 s after the name is complete; x = how much of the marker is lit (three quick drops), y = the white flash it comes back with */
 vec2 flick(float s){if(s<0.)return vec2(1.,0.);
  return s<.05?vec2(.08,0.):s<.12?vec2(1.,.35):s<.18?vec2(.05,0.):s<.23?vec2(.55,0.):s<.3?vec2(.08,0.):vec2(1.,exp(-(s-.3)*7.)*(1.-smoothstep(.6,.8,s)));}
 void mks(float t){vec2 p=vP;float r=length(p),k=clamp(t/.55,0.,1.),z=1.-pow(1.-k,3.),pin=max(fi(r-2.1),.4*exp(-r*r/16.)),bx=0.;
@@ -909,7 +909,7 @@ void mks(float t){vec2 p=vP;float r=length(p),k=clamp(t/.55,0.,1.),z=1.-pow(1.-k
   if(cn>.5){vec2 dr=vec2(mod(cn,2.)>.5?1.:-1.,cn<2.5?1.:-1.),c=p*dr;float g=min(clamp((k-.35)/.65,0.,1.),clamp((uT-vT.w)/.25,0.,1.)),w=vT.y*g,o=mix(4.,14.,min(z,clamp((uT-vT.w)/.1,0.,1.)));
    ink=max(ink,li((c.x-c.y)*.7071,1.1)*step(4.,c.x)*step(c.x,o));float x=dr.x>0.?p.x-14.:p.x+14.+vT.y,y=p.y-dr.y*14.,cx=dr.x>0.?x:vT.y-x;
    if(g>0.&&cx>=-3.&&cx<=w+3.){bx=fi(abs(y-7.)-7.5);sh=max(sh,.78*bx);}if(cx>=-.5&&cx<=w){ink=max(ink,li(y,1.1));if(y>0.&&y<16.&&x>0.){float a=texture2D(uX,vec2(x/256.,(vT.x+1.-y/16.)/uN)).a;if(x<33.)ink=max(ink,a);else hot=max(hot,.95*a);}}}
-  if(vK.z>1.5){vec2 f=flick(uT-vK.y-.55);ink=max(ink,.5*bx*f.y)*f.x;hot=max(hot,.8*ink*f.y)*f.x;sh*=.55+.45*f.x;}/* the dot stays lit, so the location never disappears */
+  if(vK.z>1.5){float nm=vK.y+.55;if(vT.w<nm+.1)nm=max(nm,vT.w+.25);/* name complete: with the lock-on, or later when the tag moved during it */vec2 f=flick(uT-nm-.1);ink=max(ink,.5*bx*f.y)*f.x;hot=max(hot,.8*ink*f.y)*f.x;sh*=.55+.45*f.x;}/* the dot stays lit, so the location never disappears */
   ink=max(ink,pin);hot=max(hot,fi(r-1.2));}
 `};
 /* story markers, two merged meshes (one draw call each, 4 vertices a story); the shaders animate from a time uniform:
