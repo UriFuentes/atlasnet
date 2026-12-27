@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATLAS marker designs</title>
+<meta name="claude:search" content="Ten animated design drafts for the news markers on the ATLAS globe, next to the current square brackets. Pick a design to see it on a dark grayscale globe, zoom in, replay the lock-on animation, click a marker to select it, or compare with the current one. Also a marker lab, icon options or map pin concepts page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#05070a;--line:rgba(255,255,255,.12);--ink:#e8eaed;--dim:#9aa2ab;--cy:#35d0e6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+button{font:500 14px/1.2 "IBM Plex Mono",ui-monospace,monospace;color:var(--dim);background:rgba(10,13,18,.86);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 14px;cursor:pointer}
+button:hover{color:var(--ink)}button[aria-pressed=true]{color:var(--ink);border-color:var(--cy);background:rgba(53,208,230,.12)}
+button:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+#stage{position:relative;height:min(74vh,700px);min-height:420px;overflow:hidden;background:#05070a no-repeat;border-bottom:1px solid var(--line);scroll-margin-top:0}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%}
+#stage>header{position:absolute;top:0;left:0;right:0;padding:18px max(16px,3vw) 40px;pointer-events:none;background:linear-gradient(rgba(5,7,10,.9),transparent)}
+h1{margin:0;font:600 clamp(20px,3vw,30px)/1.1 "IBM Plex Mono",monospace}
+#ds{margin:0;padding:10px max(16px,3vw) 18px;border-bottom:1px solid var(--line);color:#c3c8ce;min-height:4.4em}
+#read{position:absolute;left:max(16px,3vw);bottom:16px;max-width:min(400px,calc(100% - 32px));background:rgba(10,13,18,.9);border:1px solid var(--line);border-radius:6px;padding:10px 14px;font-size:15px;line-height:1.4;pointer-events:none}
+#read small{display:block;font:13px/1.5 "IBM Plex Mono",monospace;color:var(--dim)}
+#tools{display:flex;flex-wrap:wrap;gap:8px;padding:14px max(16px,3vw) 0}
+#pick{display:flex;gap:8px;overflow-x:auto;padding:12px max(16px,3vw) 4px}#pick button{flex:none}
+main{max-width:1320px;margin:auto;padding:28px max(16px,3vw) 56px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:32px 24px}
+article.on .pv{border-color:var(--cy)}
+.pv{position:relative;display:block;width:100%;height:450px;padding:0;overflow:hidden;background:#07090d}
+.pv i{position:absolute;left:0;right:0;top:0;height:290px;background:url(globe.jpg) no-repeat;background-size:1240px 760px}
+.pv canvas{position:absolute;inset:0;width:100%;height:100%}
+.pv span{position:absolute;left:0;right:0;bottom:7px;display:grid;grid-template-columns:repeat(4,1fr);font-size:13px;text-align:center;color:var(--dim)}
+h2{margin:12px 0 4px;font:600 18px/1.2 "IBM Plex Mono",monospace}
+article p{margin:0 0 4px;font-size:15px;color:#c3c8ce}article p b{font-weight:500;color:var(--ink)}
+footer{max-width:1320px;margin:auto;padding:0 max(16px,3vw) 48px;color:var(--dim);font-size:14px}footer p{max-width:72ch;margin:0 0 8px}
+</style>
+</head>
+<body>
+<section id="stage" aria-label="Selected design on the globe"><canvas id="sc"></canvas>
+<header><h1 id="nm">News marker designs</h1></header>
+<div id="read" aria-live="polite">Click a marker to see it selected.</div></section>
+<div id="tools"><button id="vg" aria-pressed="true">Globe</button><button id="vr" aria-pressed="false">Zoomed in</button><button id="rp">Replay lock-on</button><button id="cmp" aria-pressed="false">Compare with current</button></div>
+<nav id="pick" aria-label="Designs"></nav><p id="ds"></p>
+<main id="grid"></main>
+<footer><p>Map previews are captures of ATLAS with stories from its 3 December briefing, and the markers are drawn at their real size. The rows of four are enlarged. The colours are the current category colours.</p><p>Every design keeps the lock-on entrance at about today’s length, the three story levels and the dot field on the selected story. The spreading ripple is left out where the marker has its own movement (3, 6 and 9).</p></footer>
+<script id="lib" type="x-shader">
+precision highp float;
+varying vec2 vP;varying vec3 vC;varying vec4 vK,vT;varying vec4 vE;
+uniform float uT,uA,uN;uniform sampler2D uX;
+#define PI 3.14159265
+#define TAU 6.2831853
+float ink=0.,hot=0.,sh=0.,aa,R,lv,ct,e,k,ez,sd,r,a01;vec2 p,q;
+/* line of width w at distance d; filled shape where d<0; I = colour, H = white-hot, D = dark glass behind */
+float L(float d,float w){return clamp((w*.5-abs(d))/aa+.5,0.,1.);}
+float F(float d){return clamp(.5-d/aa,0.,1.);}
+void I(float v){ink=max(ink,v);}void H(float v){hot=max(hot,v);}void D(float v){sh=max(sh,v);}
+float hash(vec2 v){return fract(sin(dot(v,vec2(12.9898,78.233)))*43758.5453);}
+void core(float s){H(F(r-1.2*s));I(F(r-2.1*s));I(.4*exp(-r*r/(16.*s*s)));D(.55*exp(-r*r/40.));}
+void pips(vec2 c){for(int i=0;i<3;i++){vec2 z=abs(p-c-vec2((float(i)-1.)*5.,0.));I(F(max(z.x-1.6,z.y-.8))*(float(i)<lv-.5?1.:.3)*ez);D(.6*F(max(z.x-2.8,z.y-2.)));}}
+</script>
+<script>
+{
+const $=s=>document.querySelector(s),C={conflict:'#ff4d4d',diplomacy:'#35d0e6',trade:'#ffb02e',elections:'#8ee05a',other:'#e8eaed'},CK=Object.keys(C),CODE=['CON','DIP','TRD','ELE','OTH'],RR=[0,16.1,20.7,26.45];
+const V={"globe":{"w":1240,"h":760,"m":[{"h":"Russian drone and missile barrage kills at least 24 across Ukraine and damages Germany’s Kyiv embassy","p":"Kyiv, Ukraine","c":"conflict","l":3,"x":634.5,"y":192.8,"e":[0.966,-0.014],"n":[-0.037,-0.841]},{"h":"Kremlin warns of ‘symmetrical’ response after Rubio backs Poland’s right to down Russian missiles","p":"Brussels, Belgium","c":"diplomacy","l":2,"x":487.9,"y":180.3,"e":[0.818,0.121],"n":[0.332,-0.791]},{"h":"Iran threatens to wipe out Gulf energy infrastructure if its own facilities are hit","p":"Strait of Hormuz","c":"trade","l":3,"x":842.3,"y":383.6,"e":[0.75,-0.226],"n":[-0.178,-0.925]},{"h":"Debris from intercepted Houthi cruise missile hits Riyadh office tower, injuring four","p":"Riyadh, Saudi Arabia","c":"conflict","l":2,"x":776.6,"y":417,"e":[0.883,-0.166],"n":[-0.113,-0.959]},{"h":"First international troops to enter Gaza within 60 days, stabilization force commander says","p":"Rafah, Gaza","c":"diplomacy","l":2,"x":670.8,"y":366.3,"e":[0.99,-0.052],"n":[-0.057,-0.998]},{"h":"Eisenkot’s bid to unseat Netanyahu survives as Bennett’s party splits from him","p":"Jerusalem","c":"elections","l":2,"x":678.3,"y":361.1,"e":[0.985,-0.06],"n":[-0.067,-0.996]},{"h":"Trump declares Syria eligible for US military aid","p":"Damascus, Syria","c":"diplomacy","l":1,"x":685.7,"y":343.9,"e":[0.979,-0.067],"n":[-0.082,-0.991]},{"h":"India’s parliament passes bills to enlarge the Lok Sabha, redraw seats and reserve a third for women","p":"New Delhi, India","c":"elections","l":2,"x":940,"y":318.6,"e":[0.381,-0.293],"n":[-0.267,-0.808]},{"h":"More than 50 killed in two days of attacks on Kambari villages in Nigeria’s Niger State","p":"Borgu, Niger State, Nigeria","c":"conflict","l":2,"x":416.9,"y":536.2,"e":[0.786,0.239],"n":[-0.006,-0.815]},{"h":"Feijóo and Vox’s Abascal open talks on Spain’s next government","p":"Madrid, Spain","c":"elections","l":1,"x":411.3,"y":256.2,"e":[0.707,0.193],"n":[0.341,-0.868]},{"h":"Ebola deaths in Congo pass 6,000 as first Bundibugyo-strain vaccine trial begins","p":"Ituri, DR Congo","c":"other","l":3,"x":639.6,"y":626.9,"e":[0.936,-0.026],"n":[0.008,-0.71]},{"h":"Nepal declares 3,915 missing in August glacial flood dead","p":"Northern Nepal","c":"other","l":1,"x":962.4,"y":300.9,"e":[0.235,-0.301],"n":[-0.267,-0.758]}]},"region":{"w":1240,"h":760,"m":[{"h":"Russian drone and missile barrage kills at least 24 across Ukraine and damages Germany’s Kyiv embassy","p":"Kyiv, Ukraine","c":"conflict","l":3,"x":603.5,"y":161.9,"e":[1,0.009],"n":[0.018,-0.95]},{"h":"Kremlin warns of ‘symmetrical’ response after Rubio backs Poland’s right to down Russian missiles","p":"Brussels, Belgium","c":"diplomacy","l":2,"x":263.3,"y":111.2,"e":[0.709,0.19],"n":[0.367,-0.837]},{"h":"Iran threatens to wipe out Gulf energy infrastructure if its own facilities are hit","p":"Strait of Hormuz","c":"trade","l":3,"x":1066,"y":614.5,"e":[0.689,-0.315],"n":[-0.051,-0.788]},{"h":"Debris from intercepted Houthi cruise missile hits Riyadh office tower, injuring four","p":"Riyadh, Saudi Arabia","c":"conflict","l":2,"x":912.9,"y":703.1,"e":[0.848,-0.221],"n":[-0.019,-0.798]},{"h":"First international troops to enter Gaza within 60 days, stabilization force commander says","p":"Rafah, Gaza","c":"diplomacy","l":2,"x":671.6,"y":603,"e":[0.996,-0.038],"n":[-0.015,-0.945]},{"h":"Eisenkot’s bid to unseat Netanyahu survives as Bennett’s party splits from him","p":"Jerusalem","c":"elections","l":2,"x":690.3,"y":591.4,"e":[0.994,-0.051],"n":[-0.021,-0.951]},{"h":"Trump declares Syria eligible for US military aid","p":"Damascus, Syria","c":"diplomacy","l":1,"x":710.2,"y":551.4,"e":[0.996,-0.064],"n":[-0.033,-0.971]},{"h":"Feijóo and Vox’s Abascal open talks on Spain’s next government","p":"Madrid, Spain","c":"elections","l":1,"x":101.2,"y":283.5,"e":[0.516,0.298],"n":[0.285,-0.827]}]}};
+/* n name, d what it is, l how the story level shows, g GLSL body, rip: keeps the ripple on the ground */
+const X=[
+{n:'Current',d:'Today’s brackets, for comparison: 2 px strokes in flat colour and an empty middle.',l:'size only.',rip:1,g:`
+ float t=min(e,.66),kk=clamp(t/.4,0.,1.),z=1.-pow(1.-kk,3.),b=R*(2.4-1.4*z),al=.3+.7*z,arm=R*.45;
+ float m=max(q.x,q.y),n=min(q.x,q.y);float s=L(m-b,2.6)*step(b-arm,n);I(al*max(s,F(r-3.)));
+ if(t>.4&&t<.66&&mod(floor(t*18.),2.)>.5)I(.5*L(m-R-4.,2.6)*step(R+4.-arm,n));`},
+{n:'Fine brackets',d:'The same idea, machined: hairline corners with bright tips, mid-side ticks and a soft dark ground behind the point.',l:'size, plus the three pips from the story list.',rip:1,g:`
+ float b=R*.92*(2.-ez),arm=R*.3,m=max(q.x,q.y),n=min(q.x,q.y),d=m-b;
+ I(L(d,1.15)*step(b-arm,n)*ez);I(.24*exp(-d*d/5.)*smoothstep(b-arm-2.,b-arm+2.,n)*ez);
+ I(.6*L(n,1.)*step(b-4.,m)*step(m,b)*ez);H(F(length(q-b)-1.)*ez);D(.42*exp(-r*r/(R*R*.45))*ez);pips(vec2(0.,-b-6.));core(1.);`},
+{n:'Reticle',d:'An optical sight: thin ring broken by four ticks, turning into place as it locks.',l:'one ring, two rings, then an outer ring that keeps rotating.',rip:1,g:`
+ float an=(1.-ez)*1.3,rr=R*.8*(1.9-.9*ez);vec2 z=abs(mat2(cos(an),-sin(an),sin(an),cos(an))*p);float n=min(z.x,z.y);
+ I(L(r-rr,1.15)*smoothstep(R*.15,R*.15+1.,n)*ez);I(.2*exp(-(r-rr)*(r-rr)/5.)*ez);I(L(n,1.1)*F(abs(r-rr)-4.)*ez);
+ if(lv>1.5)I(.5*L(r-R*.45,1.)*ez);if(lv>2.5)I(.85*L(r-rr-7.,1.2)*smoothstep(.45,.5,cos(2.*TAU*a01-uT*.9))*ez);D(.34*F(r-rr)*ez);core(1.);`},
+{n:'Bearing dial',d:'A graduated instrument ring of 36 marks. A pointer travels round it and the marks glow as it passes.',l:'one third, two thirds or all of the dial lit.',g:`
+ float ro=R,c=floor(a01*36.+.5),da=(a01*36.-c)*TAU/36.*r;c=mod(c,36.);float len=mod(c,9.)<.5?7.:3.6;
+ float t=L(da,1.1)*F(abs(r-ro+len*.5)-len*.5)*step(c/36.,k*1.05),d=fract(uT/9.+sd-a01),lit=c/36.<lv/3.-.01?.95:.32;
+ I(t*lit);I(t*exp(-d*9.));H(t*exp(-d*26.));I(.55*L(r-ro+10.,1.)*exp(-d*7.)*k);D(.4*F(r-ro-1.5)*k);core(1.);`},
+{n:'Track symbols',d:'Radar track symbols: each topic gets its own shape, so it reads without colour. Diamond conflict, circle diplomacy, square trade, triangle elections, hexagon other.',l:'one, two or three outlines.',rip:1,g:`
+ float s=R*.4,d;if(ct<.5)d=(q.x+q.y)*.7071-s*.92;else if(ct<1.5)d=r-s;else if(ct<2.5)d=max(q.x,q.y)-s*.88;
+ else if(ct<3.5)d=max(-p.y,.866*q.x+.5*p.y)-s*.72;else d=max(q.x*.866+q.y*.5,q.y)-s*.95;
+ I(.26*F(d)*ez);D(.6*F(d-2.)*ez);for(int i=0;i<3;i++){float f=float(i);if(f<lv-.5){float o=f*4.6+(1.-ez)*(10.+8.*f);
+  I(L(d-o,1.25)*(1.-.27*f)*ez*(i==0?1.:.78+.22*sin(uT*2.6-f*1.4+sd*6.)));}}
+ I(.16*exp(-d*d/7.)*ez);H(F(r-1.3));`},
+{n:'Survey stake',d:'A thin mast planted on the exact spot, with a signal running up it. The place itself stays uncovered.',l:'mast height, and one to three flags.',rip:1,g:`
+ float h=R*1.75*ez,x=q.x,u=clamp(p.y/max(h,1.),0.,1.),in_=step(0.,p.y)*step(p.y,h-4.);
+ I(L(p.x,1.15)*in_*mix(.5,1.,u));D(.6*F(x-1.8)*in_);float g=length(p*vec2(1.,2.));I(.9*L(g-5.,1.4));D(.5*F(g-6.));H(F(r-1.2));
+ float y=h*fract(uT/2.4+sd);H(L(p.x,1.4)*in_*exp(-(p.y-y)*(p.y-y)/7.));
+ vec2 z=p-vec2(0.,h);float d=(abs(z.x)+abs(z.y)-5.)*.7071;D(.75*F(d-1.));I(L(d,1.2));I(.3*F(d));H(F(length(z)-1.2));I(.25*exp(-dot(z,z)/40.));
+ for(int i=0;i<3;i++){float f=float(i),yy=h-10.-f*4.2,w=11.-2.4*f;float bx=max(abs(p.x-2.5-w*.5)-w*.5,abs(p.y-yy)-.8);
+  D(.6*F(bx-1.2)*k);I(F(bx)*(f<lv-.5?1.:.28)*step(.7+.1*f,k));}`},
+{n:'Radar scope',d:'A small dark scope with a rotating sweep over a faint grid.',l:'size, pips, and a faster sweep for bigger stories.',g:`
+ float ro=R*.92*ez,n=min(q.x,q.y),per=lv>2.5?2.6:lv>1.5?3.8:5.2,d=fract(uT/per+sd-a01),in_=F(r-ro);
+ D(.66*in_);I(.85*L(r-ro,1.1));I(.28*L(r-ro*.52,1.)*in_);I(.2*L(n,1.)*in_);I(.6*exp(-d*5.5)*in_);H(.75*exp(-d*70.)*in_);
+ I(.9*L(n,1.1)*F(abs(r-ro-2.)-2.));pips(vec2(0.,-R*.92-8.));core(1.);`},
+{n:'Level gauge',d:'A ring of three segments that fill in turn, like a status gauge. Readable at a glance, even small.',l:'one, two or three lit segments.',rip:1,g:`
+ float rr=R*.76,c=floor(a01*3.),f=fract(a01*3.),gp=min(f,1.-f)*TAU/3.*r,on=step(f,clamp(k*3.-c,0.,1.)),lit=c<lv-.5?1.:0.,d=r-rr;
+ float s=F(2.-gp);I(s*on*mix(.42*L(d,1.),L(d,2.3),lit));I(.26*lit*on*exp(-d*d/8.)*s);
+ float ch=.5+.5*cos(uT*2.2-c*2.094);H(.8*lit*on*s*L(d,1.)*ch*ch*ch*step(2.5,lv));I(.34*L(r-rr-5.,1.)*ez);D(.42*F(r-rr-5.)*ez);core(1.);`},
+{n:'Callout tag',d:'A small point with a leader line to a typed label: topic, level and place. It says the most, and needs the most room. Tags with no free space fold away.',l:'the number in the label.',rip:1,g:`
+ vec2 dr=vT.zw,z=p*dr;float w=vT.y*clamp((k-.35)/.65,0.,1.);core(1.);I(L(r-5.5,1.15)*ez);D(.45*F(r-6.5));
+ if(dr.x!=0.){float o=mix(4.,14.,ez);I(L((z.x-z.y)*.7071,1.1)*step(4.,z.x)*step(z.x,o));float x=dr.x>0.?p.x-14.:p.x+14.+vT.y,y=p.y-dr.y*14.;
+  float cx=dr.x>0.?x:vT.y-x;if(cx>=-.5&&cx<=w){I(L(y,1.1));D(.78*F(abs(y-7.)-7.5));
+   if(y>0.&&y<16.&&x>0.){float t=texture2D(uX,vec2(x/256.,(vT.x+1.-y/16.)/uN)).a;if(x<33.)I(t);else H(.95*t);}}}`},
+{n:'Dot matrix',d:'A round patch of LED dots with waves running out from the centre. It matches the dot field that selected stories already use.',l:'size, and faster waves for bigger stories.',g:`
+ float P=3.7;vec2 c=floor(p/P+.5)*P;float rc=length(c),fl=clamp(1.-rc/(R*.98),0.,1.),wv=.5+.5*cos(rc*.42-uT*(1.6+lv*.7)-sd*6.),n=hash(c+floor(uT*5.+sd*9.));
+ float g=fl*(.3+.7*wv)+.22*n*fl,on=step(hash(c+3.),k*1.15)*step(.001,fl),rd=.5+1.15*g,d=length(p-c);
+ I((.38+.8*g)*on*F(d-rd));H((rc<P*.5?1.:.55*g*g)*on*F(d-rd*.8));D(.55*smoothstep(0.,.35,1.-r/(R*1.02))*k);`},
+{n:'Crosshair',d:'Four hairlines that fade out from the spot, with pulses running in. The lightest option on a busy map.',l:'one, two or three range ticks on each line.',rip:1,g:`
+ float n=min(q.x,q.y),m=max(q.x,q.y),ex=R*1.5,g=mix(ex,R*.26,ez),in_=step(g,m)*step(m,ex),fd=pow(clamp(1.-m/ex,0.,1.),.6);
+ I(L(n,1.15)*in_*fd*1.2);D(.6*F(n-1.6)*in_*fd);for(int i=0;i<3;i++){float f=float(i);if(f<lv-.5){float t=m-R*(.5+.27*f);I(.8*L(t,1.)*F(n-3.+.6*f)*ez*(1.-.2*f));D(.35*F(abs(t)-1.4)*F(n-3.8+.6*f)*ez);}}
+ float t=m-mix(ex,R*.26,fract(uT/2.6+sd));H(L(n,1.2)*in_*exp(-t*t/5.));core(1.);`}];
+const ATT=[['aO',2],['aP',2],['aK',4],['aC',3],['aE',4],['aT',4],['aX',4]],N=ATT.reduce((a,b)=>a+b[1],0);
+const VS=`attribute vec2 aO,aP;attribute vec4 aK,aE,aT,aX;attribute vec3 aC;varying vec2 vP;varying vec3 vC;varying vec4 vK,vT,vE;uniform vec2 uV;
+void main(){vC=aC;vK=aK;vT=aT;vE=aE;
+#ifdef RIP
+ float h=aK.x*2.6;vP=aO*h;vec2 s=aP+(aX.xy*vP.x+aX.zw*vP.y)*aE.y;
+#else
+ float h=QH;vP=aO*h;vec2 s=aP+vP*vec2(1.,-1.)*aE.y;
+#endif
+ gl_Position=vec4(s/uV*2.-1.,0.,1.)*vec4(1.,-1.,1.,1.);}`;
+/* the selected story's dot field, as in the app (Settings: wide dot field) */
+const END=`
+ if(vK.w>.5&&k>=1.){float Q=R*2.1,P=3.5;vec2 c=floor(p/P+.5)*P,w=c/Q;float ed=1.-pow(min(length(w),1.),4.);if(ed>0.){float t=uT;vec2 a=.55*vec2(sin(1.1*t),sin(.83*t+1.)),b=.55*vec2(cos(.71*t+2.),sin(.97*t+.5));
+  float g=min(1.,max(exp(-dot(w-a,w-a)/.22),.8*exp(-dot(w-b,w-b)/.22))),rd=.28+.85*g;ink=max(ink,(.14+.8*g)*ed*clamp(rd+.5-length(p-c),0.,1.)*min(1.,3.14*rd*rd));}}
+ ink=min(ink,1.);hot=min(hot,1.);float a=max(ink,hot);vec3 c=mix(vC,vec3(1.),hot/max(a,.001)*.92)*a;gl_FragColor=vec4(c+vec3(.012,.016,.024)*sh*(1.-a),a+sh*(1.-a));}`;
+const head=`void main(){p=vP;q=abs(p);r=length(p);aa=uA/vE.y;R=vK.x;lv=vK.y;ct=vK.z;sd=vE.z;e=uT-vE.x;if(e<=0.)discard;k=clamp(e/.55,0.,1.);ez=1.-pow(1.-k,3.);a01=fract(atan(p.x,p.y)/TAU+1.);`;
+const RIPF=`precision highp float;varying vec2 vP;varying vec3 vC;varying vec4 vK,vT,vE;uniform float uT,uA;
+void main(){float per=vK.y>2.5?1.2:vK.y>1.5?2.3:3.4,s=vK.y>2.5?66.:vK.y>1.5?52.:40.,t=fract(uT/per+vE.z),r=length(vP),f=smoothstep(.66,.96,uT-vE.x)*.85*vE.w;
+ float a=f*(1.-t)*clamp((.9-abs(r-s*t))/uA+.5,0.,1.);gl_FragColor=vec4(vC*a,a);}`;
+const gc=document.createElement('canvas'),gl=gc.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false,preserveDrawingBuffer:true});
+const quiet=matchMedia('(prefers-reduced-motion: reduce)').matches,DPR=Math.min(2,devicePixelRatio||1);
+if(!gl)$('#read').textContent='This page needs WebGL to draw the markers, and this browser has it turned off.';
+else{
+const mk=(vs,fs)=>{const P=gl.createProgram();for(const [t,s] of [[gl.VERTEX_SHADER,vs],[gl.FRAGMENT_SHADER,fs]]){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));gl.attachShader(P,o)}
+ ATT.forEach((a,i)=>gl.bindAttribLocation(P,i,a[0]));gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(P));P.u={};for(const n of ['uV','uT','uA','uN','uX'])P.u[n]=gl.getUniformLocation(P,n);return P};
+const lib=$('#lib').textContent;
+X.forEach((x,i)=>x.p=mk(VS.replace('QH',i===8?'170.':'aK.x*2.4+8.'),lib+head+"{"+x.g+"}"+END));
+const RP=mk('#define RIP\n'+VS,RIPF),buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+let o=0;ATT.forEach((a,i)=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,a[1],gl.FLOAT,false,N*4,o*4);o+=a[1]});
+gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
+/* label atlas for the callout tags, one row per label */
+const rows=[],row=s=>{let i=rows.indexOf(s);if(i<0)i=rows.push(s)-1;return i},tx=document.createElement('canvas'),tex=gl.createTexture();
+const lab=m=>CODE[CK.indexOf(m.c)]+' '+m.l+(m.p?' '+m.p.split(',')[0].toUpperCase():'');
+for(const v of Object.values(V))v.m.forEach(m=>row(lab(m)));for(let l=1;l<4;l++)row('CON '+l);
+const atlas=()=>{tx.width=512;tx.height=rows.length*32;const c=tx.getContext('2d');c.font='500 20px "IBM Plex Mono",ui-monospace,monospace';c.fillStyle='#fff';rows.forEach((s,i)=>{c.fillText(s,0,i*32+23)});
+ gl.bindTexture(gl.TEXTURE_2D,tex);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,tx);for(const [a,b] of [[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b)};
+atlas();document.fonts&&document.fonts.load('500 20px "IBM Plex Mono"').then(()=>{atlas();if(quiet)draw()}).catch(()=>{});
+/* tags: first free corner, biggest story first; none free = no tag */
+const tags=(ms,W,Ht)=>{const used=ms.map(m=>[m.x-7,m.y-7,m.x+7,m.y+7]);[...ms].sort((a,b)=>b.l-a.l).forEach(m=>{const w=lab(m).length*6+5;m.t=[row(lab(m)),w,0,0];
+ for(const [dx,dy] of [[1,1],[-1,1],[1,-1],[-1,-1]]){const x0=dx>0?m.x+10:m.x-14-w,y0=dy>0?m.y-30:m.y+0,b=[x0,y0,x0+w+4,y0+16];if(b[0]<2||b[2]>W-2||b[1]<2||b[3]>Ht)continue;
+  const own=used[ms.indexOf(m)];if(used.some(u=>u!==own&&b[0]<u[2]&&b[2]>u[0]&&b[1]<u[3]&&b[3]>u[1]))continue;used.push(b);m.t=[row(lab(m)),w,dx,dy];break}})};
+let T0=performance.now();const now=()=>quiet?5:(performance.now()-T0)/1000;
+const paint=(cv,W,Ht,ms,d)=>{const w=Math.round(W*DPR),h=Math.round(Ht*DPR);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
+ if(gc.width<w||gc.height<h){gc.width=Math.max(gc.width,w);gc.height=Math.max(gc.height,h)}
+ const A=new Float32Array(ms.length*6*N);let i=0;for(const m of ms){const h=C[m.c],col=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);
+  for(const [x,y] of [[-1,-1],[1,-1],[1,1],[-1,-1],[1,1],[-1,1]]){A.set([x,y,m.x,m.y,RR[m.l],m.l,CK.indexOf(m.c),m.on?1:0,...col,m.t0,m.z||1,m.sd,m.nr?0:1,...(m.t||[0,0,0,0]),...(m.e||[1,0]),...(m.n||[0,-1])],i);i+=N}}
+ gl.viewport(0,gc.height-h,w,h);gl.enable(gl.SCISSOR_TEST);gl.scissor(0,gc.height-h,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.bufferData(gl.ARRAY_BUFFER,A,gl.STREAM_DRAW);
+ for(const P of X[d].rip?[RP,X[d].p]:[X[d].p]){gl.useProgram(P);gl.uniform2f(P.u.uV,W,Ht);gl.uniform1f(P.u.uT,now());gl.uniform1f(P.u.uA,1/DPR);gl.uniform1f(P.u.uN,rows.length);gl.uniform1i(P.u.uX,0);gl.drawArrays(gl.TRIANGLES,0,ms.length*6)}
+ const c=cv.getContext('2d');c.clearRect(0,0,w,h);c.drawImage(gc,0,0,w,h,0,0,w,h)};
+let cur=1,cmp=false,view='globe',sel=null,sm=[],sW=0,sH=0;
+const st=$('#stage'),seed=i=>(i*.6180339)%1,lock=(ms,at)=>ms.forEach((m,i)=>m.t0=quiet?0:at+i*.12);
+const layout=()=>{const v=V[view];sW=st.clientWidth;sH=st.clientHeight;const s=Math.max(sW/v.w,sH/v.h),fx=view==='globe'?.51:.53,fy=view==='globe'?.4:.42,
+  ox=Math.min(0,Math.max(sW-v.w*s,sW/2-v.w*s*fx)),oy=Math.min(0,Math.max(sH-v.h*s,sH/2-v.h*s*fy));
+ st.style.backgroundImage=`url(${view}.jpg)`;st.style.backgroundSize=`${v.w*s}px ${v.h*s}px`;st.style.backgroundPosition=`${ox}px ${oy}px`;
+ const old=new Map(sm.map(m=>[m.src,m.t0]));sm=v.m.map((m,i)=>({...m,src:m,sd:seed(i),x:m.x*s+ox,y:m.y*s+oy,on:m.p===sel,t0:old.has(m)?old.get(m):now()+.3+i*.12})).filter(m=>m.x>0&&m.x<sW&&m.y>0&&m.y<sH);tags(sm,sW,sH)};
+/* cards */
+$('#pick').innerHTML=X.map((x,i)=>`<button id="b${i}" data-i="${i}">${i?i+' ':''}${x.n}</button>`).join('');
+$('#grid').innerHTML=X.map((x,i)=>i?`<article data-i="${i}"><button class="pv" data-i="${i}" aria-label="Show ${x.n} on the globe"><i></i><canvas></canvas><span><b>Level 1</b><b>Level 2</b><b>Level 3</b><b>Selected</b></span></button><h2>${i} ${x.n}</h2><p>${x.d}</p><p><b>Level:</b> ${x.l}</p></article>`:'').join('');
+const cards=[...document.querySelectorAll('.pv')].map(b=>({b,i:+b.dataset.i,cv:b.querySelector('canvas'),bg:b.querySelector('i'),vis:false,ms:[]}));
+const lay=c=>{const W=c.b.clientWidth,ox=628-W/2,oy=153;c.W=W;c.bg.style.backgroundPosition=`${-ox}px ${-oy+30}px`;
+ const map=V.globe.m.map((m,i)=>({...m,sd:seed(i),x:m.x-ox,y:m.y-oy+30})).filter(m=>m.x>12&&m.x<W-12&&m.y>12&&m.y<272);tags(map,W,286);
+ const sp=[1,2,3,1].map((l,j)=>({c:'conflict',l,z:W<480?1.2:1.6,nr:1,sd:.3,on:j===3,x:W*(j+.5)/4-(c.i===8?W<480?26:36:0),y:c.i===5?400:c.i===8?376:358,t:[row('CON '+l),33,1,1]}));c.ms=[...map,...sp];lock(c.ms,now()+.1)};
+const io=new IntersectionObserver(es=>{for(const x of es){const c=cards.find(c=>c.b===x.target);if(x.isIntersecting&&!c.vis)lock(c.ms,now()+.1);c.vis=x.isIntersecting}if(quiet)draw()});
+cards.forEach(c=>{lay(c);io.observe(c.b)});
+const draw=()=>{const s=st.getBoundingClientRect();if(s.bottom>0&&sW)paint($('#sc'),sW,sH,sm,cmp?0:cur);for(const c of cards)if(c.vis)paint(c.cv,c.W,450,c.ms,c.i)};
+const show=()=>{const x=X[cmp?0:cur];$('#nm').textContent=(cmp||!cur?'':cur+' ')+x.n;$('#ds').textContent=x.d;document.querySelectorAll('#pick button,article').forEach(b=>{const on=+b.dataset.i===cur;b.tagName==='BUTTON'?b.setAttribute('aria-pressed',on):b.classList.toggle('on',on)});
+ $('#cmp').setAttribute('aria-pressed',cmp);$('#vg').setAttribute('aria-pressed',view==='globe');$('#vr').setAttribute('aria-pressed',view!=='globe');if(quiet)draw()};
+const go=i=>{cur=i;cmp=false;lock(sm,now()+.05);show();const b=$('#b'+i);b.parentNode.scrollTo({left:b.offsetLeft-b.parentNode.clientWidth/2+b.offsetWidth/2,behavior:quiet?'auto':'smooth'})};
+$('#pick').onclick=ev=>{const b=ev.target.closest('button');if(b)go(+b.dataset.i)};
+$('#grid').onclick=ev=>{const b=ev.target.closest('.pv');if(b){go(+b.dataset.i);st.scrollIntoView({behavior:quiet?'auto':'smooth'})}};
+$('#rp').onclick=()=>{lock(sm,now()+.05);show()};$('#cmp').onclick=()=>{cmp=!cmp;show()};
+for(const [id,v] of [['#vg','globe'],['#vr','region']])$(id).onclick=()=>{view=v;layout();lock(sm,now()+.2);show()};
+$('#stage').onclick=ev=>{const r=st.getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top;let b=null,bd=34;for(const m of sm){const d=Math.hypot(m.x-x,m.y-y);if(d<bd){bd=d;b=m}}
+ sel=b&&b.p!==sel?b.p:null;sm.forEach(m=>m.on=m.p===sel);const R=$('#read');R.textContent=sel?b.h:'Click a marker to see it selected.';if(sel){const s=document.createElement('small');s.textContent=`${b.c}, level ${b.l} · ${b.p}`;R.append(s)}if(quiet)draw()};
+const ro=new ResizeObserver(()=>{layout();cards.forEach(c=>{if(c.W!==c.b.clientWidth)lay(c)});if(quiet)draw()});ro.observe(st);
+layout();show();window.__lab={go,at:p=>{const m=sm.find(m=>m.p===p),r=st.getBoundingClientRect();return [r.left+m.x,r.top+m.y]},set:(v,c)=>{view=v;cmp=!!c;layout();lock(sm,now());show()}};
+if(!quiet){const loop=()=>{draw();requestAnimationFrame(loop)};requestAnimationFrame(loop)}}
+}
+</script>
+</body>
+</html>
