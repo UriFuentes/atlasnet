@@ -243,6 +243,107 @@ def test_phone(browser):
     pg.context.close()
 
 
+PIE = '()=>{const e=document.querySelector("#respie");return e.hidden?null:e.innerText}'
+ROWS = '()=>[...document.querySelectorAll("#respie .rpr>*")].map(e=>[e.querySelector("span").innerText.trim(),e.querySelector("b").innerText])'
+
+
+def test_trade_panel_shows_where_exports_go(page):
+    reset(page)
+    assert page.evaluate(PIE) is None  # nothing selected
+    page.evaluate("__atlas.openCountry('DR Congo',true)")
+    # China 90% of 4000, Finland 40% of 600, Japan 3% of 400 = 3852 of the 5090 all importers report
+    s = page.evaluate("(()=>{const D=__atlas.res.share('DR Congo');return [D.tot,D.world,D.rows.map(r=>r[0]),D.y0,D.y1]})()")
+    assert s[0] == pytest.approx(3852) and s[1] == pytest.approx(100 * 3852 / 5090) and s[2:] == [['China', 'Finland', 'Japan'], 2024, 2025]
+    assert page.evaluate(ROWS) == [['1 China', '93%'], ['2 Finland', '6.2%'], ['3 Japan', '0.3%']]
+    txt = page.evaluate(PIE)
+    assert 'COBALT EXPORTS · DR CONGO' in txt and '$3.9B' in txt and '76% of reported world trade' in txt
+    # the slices are the map's colours and fill the circle in proportion
+    a = page.evaluate("""()=>{const M=__atlas.res.map(),g=[...document.querySelectorAll('#respie .rpb g')];
+      return [g.map(e=>e.querySelector('path,circle').getAttribute('fill')),__atlas.res.pie.D.P.map(q=>M[q.n])]}""")
+    assert a[0] == a[1] and None not in a[0]
+    shot(page, 'panel-exports')
+
+
+def test_trade_panel_shows_where_imports_come_from(page):
+    reset(page, v='imp')
+    page.evaluate("__atlas.openCountry('Japan',true)")
+    assert page.evaluate(ROWS) == [['1 Philippines', '55%'], ['2 Finland', '20%'], ['3 DR Congo', '3.0%'], ['Others', '22%']]
+    page.evaluate("__atlas.openCountry('Germany',true)")  # keeps its suppliers confidential
+    assert page.evaluate(ROWS) == [['Origin not stated', '100%']]
+    assert page.locator('#respie circle').count() == 1
+
+
+def test_trade_panel_follows_the_selection(page):
+    reset(page)
+    page.evaluate("__atlas.openCountry('Japan',true)")
+    assert page.evaluate(PIE) is None  # imports cobalt, but no buyer reports any from it
+    page.click('#legend [data-resv=imp]')
+    assert 'IMPORTS · JAPAN' in page.evaluate(PIE)
+    page.click('#respie .rpr [data-country="DR Congo"]')  # a partner opens its own card
+    assert page.evaluate('__atlas.S.country') == 'DR Congo' and page.evaluate(PIE) is None
+    page.click('#legend [data-resv=prod]')
+    assert 'EXPORTS · DR CONGO' in page.evaluate(PIE)
+    page.click('#respie [data-rpx]')
+    assert page.evaluate(PIE) is None and page.evaluate('__atlas.S.country') == 'DR Congo'
+    page.evaluate("__atlas.openCountry('DR Congo',false)")  # a refresh of the card leaves it closed, selecting the country again opens it
+    assert page.evaluate(PIE) is None
+    page.evaluate("__atlas.openCountry('DR Congo',true)")
+    assert page.evaluate(PIE)
+    page.evaluate('__atlas.res.open()')
+    assert page.evaluate(PIE) is None
+    page.evaluate("__atlas.openCountry('DR Congo',true)")
+    page.evaluate("__atlas.setMode('news')")
+    assert page.evaluate(PIE) is None
+    page.evaluate("__atlas.setMode('res')")
+    assert page.evaluate(PIE)
+    page.evaluate('__atlas.closeSide()')
+    assert page.evaluate(PIE) is None
+
+
+def test_trade_panel_hover(page):
+    reset(page)
+    page.evaluate("__atlas.openCountry('DR Congo',true)")
+    page.hover('#respie .rpr>*:nth-child(2)')
+    tip = page.inner_text('#eltip')
+    assert 'Finland' in tip and '$240M' in tip and '6.2%' in tip and '40%' in tip
+    assert page.evaluate("[...document.querySelectorAll('#respie .rpb g')].map(e=>e.classList.contains('on'))") == [False, True, False]
+    page.mouse.move(700, 620)
+    assert page.evaluate("document.querySelector('#respie').classList.contains('hv')") is False
+
+
+def test_trade_panel_powers_on(page):
+    """like the start screen: nothing is lit at t = 0, it comes on in turn, and nothing is left behind"""
+    reset(page)
+    left = '[__atlas.boot.on,!!document.querySelector("#bootfx"),CSS.highlights.has("boottype")]'
+    seek = """t=>{const B=__atlas.boot;cancelAnimationFrame(B.raf);clearTimeout(B.tm);for(const a of B.an){a.pause();a.currentTime=t*1000}
+      return ['#respie','#respie .rpb g','#respie .rpr>*:last-child'].map(s=>+getComputedStyle(document.querySelector(s)).opacity)}"""
+    try:
+        page.evaluate("()=>{window.__atlasBoot=null;__atlas.openCountry('DR Congo',true)}")
+        assert page.evaluate(left) == [True, True, True]
+        assert page.evaluate(seek, 0) == [0, 0, 0]
+        assert page.evaluate(seek, .55) == [1, 0, 0]
+        assert page.evaluate(seek, 2.5) == [1, 1, 1]
+        page.evaluate("__atlas.openCountry('DR Congo',false)")  # a refresh doesn't start it again
+        page.evaluate("__atlas.res.set('cobalt','imp')")  # closing the panel half-way cleans up
+        assert page.evaluate(left) == [False, False, False] and page.evaluate(PIE) is None
+        page.evaluate("__atlas.res.set('cobalt','prod')")
+        page.wait_for_function('!__atlas.boot.on', timeout=20000)  # left alone it ends by itself
+        assert page.evaluate(left) == [False, False, False] and page.evaluate(PIE)
+    finally:
+        page.evaluate("()=>{window.__atlasBoot='skip';__atlas.boot.finish()}")
+
+
+def test_trade_panel_on_a_phone(browser):
+    pg = new_page(browser, {'width': 390, 'height': 844}, is_mobile=True, has_touch=True)
+    pg.evaluate("()=>{__atlas.res.set('cobalt','prod');__atlas.openCountry('DR Congo',true)}")
+    r = pg.eval_on_selector('#respie', 'e=>{const r=e.getBoundingClientRect();return [r.left,r.right,r.top,r.bottom]}')
+    side = pg.eval_on_selector('#side', 'e=>innerHeight-document.querySelector("footer").offsetHeight-e.offsetHeight')
+    assert r[0] >= 0 and r[1] <= 390 and r[2] >= 48 and r[3] < side - 150  # room for the globe between the panel and the sheet
+    shot(pg, 'panel-phone')
+    assert pg.errors == []
+    pg.context.close()
+
+
 def test_shipped_data(browser):  # the real file: every country's tab and every overview, both views
     d = json.loads((ROOT / 'site/data/resources.json').read_text(encoding='utf-8'))
     pg = new_page(browser, {'width': 1440, 'height': 900})
