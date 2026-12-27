@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATLAS ripple designs</title>
+<meta name="claude:search" content="Ten animated drafts for the ground animation under the ATLAS news markers, next to the current expanding ring. Pick a draft to see it on a dark grayscale globe, zoom in, or flip back to the current ripple. Also a ripple lab, marker pulse options or map ping concepts page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#05070a;--line:rgba(255,255,255,.12);--ink:#e8eaed;--dim:#9aa2ab;--cy:#35d0e6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+button{font:500 14px/1.2 "IBM Plex Mono",ui-monospace,monospace;color:var(--dim);background:rgba(10,13,18,.86);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 14px;cursor:pointer}
+button:hover{color:var(--ink)}button[aria-pressed=true]{color:var(--ink);border-color:var(--cy);background:rgba(53,208,230,.12)}
+button:focus-visible{outline:2px solid var(--cy);outline-offset:2px}[hidden]{display:none!important}
+#stage{position:relative;height:min(70vh,700px);min-height:420px;overflow:hidden;background:#05070a no-repeat;border-bottom:1px solid var(--line)}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%}
+#stage>header{position:absolute;top:0;left:0;right:0;padding:18px max(16px,3vw) 40px;pointer-events:none;background:linear-gradient(rgba(5,7,10,.9),transparent)}
+h1{margin:0;font:600 clamp(20px,3vw,30px)/1.1 "IBM Plex Mono",monospace}
+#ds{margin:0;padding:10px max(16px,3vw) 18px;border-bottom:1px solid var(--line);color:#c3c8ce;min-height:4.4em}
+#tools{display:flex;flex-wrap:wrap;gap:8px;padding:14px max(16px,3vw) 0}
+#pick{display:flex;gap:8px;overflow-x:auto;padding:12px max(16px,3vw) 4px}#pick button{flex:none}
+main{max-width:1320px;margin:auto;padding:28px max(16px,3vw) 56px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:32px 24px}
+article.on .pv{border-color:var(--cy)}
+.pv{position:relative;display:block;width:100%;height:440px;padding:0;overflow:hidden;background:#07090d}
+.pv i{position:absolute;left:0;right:0;top:0;height:250px;background:url(globe.jpg) no-repeat;background-size:1240px 760px}
+.pv canvas{position:absolute;inset:0;width:100%;height:100%}
+.pv span{position:absolute;left:0;right:0;bottom:10px;display:grid;grid-template-columns:repeat(3,1fr);font-size:13px;text-align:center;color:var(--dim)}.pv b{font-weight:500}
+h2{margin:12px 0 4px;font:600 18px/1.2 "IBM Plex Mono",monospace}
+article p{margin:0 0 4px;font-size:15px;color:#c3c8ce}article p b{font-weight:500;color:var(--ink)}
+footer{max-width:1320px;margin:auto;padding:0 max(16px,3vw) 48px;color:var(--dim);font-size:14px}footer p{max-width:72ch;margin:0}
+</style>
+</head>
+<body>
+<section id="stage" aria-label="Selected draft on the globe"><canvas id="sc"></canvas><header><h1 id="nm">Ripple designs</h1></header></section>
+<div id="tools"><button id="vg" aria-pressed="true">Globe</button><button id="vr" aria-pressed="false">Zoomed in</button><button id="cmp" aria-pressed="false">Compare with current</button><button id="rp">Replay lock-on</button><button id="play" hidden>Play animations</button></div>
+<nav id="pick" aria-label="Drafts"></nav><p id="ds"></p>
+<main id="grid"></main>
+<footer><p>Map previews are captures of ATLAS with stories from its 3 December briefing. Each draft lies flat on the globe at the size it would have in the app; the row of three shows it from straight above. The brackets are today’s.</p></footer>
+<script id="lib" type="x-shader">
+#extension GL_OES_standard_derivatives : enable
+precision highp float;
+varying vec2 vP;varying vec3 vC;varying vec4 vK,vE;uniform float uT,uA;
+#define TAU 6.2831853
+float ink=0.,hot=0.,aR,aT,aX,aY,aM,R,S,lv,sd,r,a01,m,n;vec2 p,q;
+/* L: line of width w at distance d; F: filled where d<0; s = how much ground one screen pixel covers in that direction. I = topic colour, H = white-hot */
+float L(float d,float w,float s){return clamp((w*.5-abs(d))/s+.5,0.,1.);}
+float F(float d,float s){return clamp(.5-d/s,0.,1.);}
+void I(float v){ink=max(ink,v);}void H(float v){hot=max(hot,v);}
+float hash(vec2 v){return fract(sin(dot(v,vec2(12.9898,78.233)))*43758.5453);}
+float by(float a,float b,float c){return lv>2.5?c:lv>1.5?b:a;}
+float ft(vec2 d){return max(length(vec2(dot(dFdx(vP),d),dot(dFdy(vP),d))),.001);}
+</script>
+<script>
+{
+const $=s=>document.querySelector(s),C={conflict:'#ff4d4d',diplomacy:'#35d0e6',trade:'#ffb02e',elections:'#8ee05a',other:'#e8eaed'},RR=[0,16.1,20.7,26.45];
+const V={"globe":{"w":1240,"h":760,"m":[{"h":"Russian drone and missile barrage kills at least 24 across Ukraine and damages Germany’s Kyiv embassy","p":"Kyiv, Ukraine","c":"conflict","l":3,"x":634.5,"y":192.8,"e":[0.966,-0.014],"n":[-0.037,-0.841]},{"h":"Kremlin warns of ‘symmetrical’ response after Rubio backs Poland’s right to down Russian missiles","p":"Brussels, Belgium","c":"diplomacy","l":2,"x":487.9,"y":180.3,"e":[0.818,0.121],"n":[0.332,-0.791]},{"h":"Iran threatens to wipe out Gulf energy infrastructure if its own facilities are hit","p":"Strait of Hormuz","c":"trade","l":3,"x":842.3,"y":383.6,"e":[0.75,-0.226],"n":[-0.178,-0.925]},{"h":"Debris from intercepted Houthi cruise missile hits Riyadh office tower, injuring four","p":"Riyadh, Saudi Arabia","c":"conflict","l":2,"x":776.6,"y":417,"e":[0.883,-0.166],"n":[-0.113,-0.959]},{"h":"First international troops to enter Gaza within 60 days, stabilization force commander says","p":"Rafah, Gaza","c":"diplomacy","l":2,"x":670.8,"y":366.3,"e":[0.99,-0.052],"n":[-0.057,-0.998]},{"h":"Eisenkot’s bid to unseat Netanyahu survives as Bennett’s party splits from him","p":"Jerusalem","c":"elections","l":2,"x":678.3,"y":361.1,"e":[0.985,-0.06],"n":[-0.067,-0.996]},{"h":"Trump declares Syria eligible for US military aid","p":"Damascus, Syria","c":"diplomacy","l":1,"x":685.7,"y":343.9,"e":[0.979,-0.067],"n":[-0.082,-0.991]},{"h":"India’s parliament passes bills to enlarge the Lok Sabha, redraw seats and reserve a third for women","p":"New Delhi, India","c":"elections","l":2,"x":940,"y":318.6,"e":[0.381,-0.293],"n":[-0.267,-0.808]},{"h":"More than 50 killed in two days of attacks on Kambari villages in Nigeria’s Niger State","p":"Borgu, Niger State, Nigeria","c":"conflict","l":2,"x":416.9,"y":536.2,"e":[0.786,0.239],"n":[-0.006,-0.815]},{"h":"Feijóo and Vox’s Abascal open talks on Spain’s next government","p":"Madrid, Spain","c":"elections","l":1,"x":411.3,"y":256.2,"e":[0.707,0.193],"n":[0.341,-0.868]},{"h":"Ebola deaths in Congo pass 6,000 as first Bundibugyo-strain vaccine trial begins","p":"Ituri, DR Congo","c":"other","l":3,"x":639.6,"y":626.9,"e":[0.936,-0.026],"n":[0.008,-0.71]},{"h":"Nepal declares 3,915 missing in August glacial flood dead","p":"Northern Nepal","c":"other","l":1,"x":962.4,"y":300.9,"e":[0.235,-0.301],"n":[-0.267,-0.758]}]},"region":{"w":1240,"h":760,"m":[{"h":"Russian drone and missile barrage kills at least 24 across Ukraine and damages Germany’s Kyiv embassy","p":"Kyiv, Ukraine","c":"conflict","l":3,"x":603.5,"y":161.9,"e":[1,0.009],"n":[0.018,-0.95]},{"h":"Kremlin warns of ‘symmetrical’ response after Rubio backs Poland’s right to down Russian missiles","p":"Brussels, Belgium","c":"diplomacy","l":2,"x":263.3,"y":111.2,"e":[0.709,0.19],"n":[0.367,-0.837]},{"h":"Iran threatens to wipe out Gulf energy infrastructure if its own facilities are hit","p":"Strait of Hormuz","c":"trade","l":3,"x":1066,"y":614.5,"e":[0.689,-0.315],"n":[-0.051,-0.788]},{"h":"Debris from intercepted Houthi cruise missile hits Riyadh office tower, injuring four","p":"Riyadh, Saudi Arabia","c":"conflict","l":2,"x":912.9,"y":703.1,"e":[0.848,-0.221],"n":[-0.019,-0.798]},{"h":"First international troops to enter Gaza within 60 days, stabilization force commander says","p":"Rafah, Gaza","c":"diplomacy","l":2,"x":671.6,"y":603,"e":[0.996,-0.038],"n":[-0.015,-0.945]},{"h":"Eisenkot’s bid to unseat Netanyahu survives as Bennett’s party splits from him","p":"Jerusalem","c":"elections","l":2,"x":690.3,"y":591.4,"e":[0.994,-0.051],"n":[-0.021,-0.951]},{"h":"Trump declares Syria eligible for US military aid","p":"Damascus, Syria","c":"diplomacy","l":1,"x":710.2,"y":551.4,"e":[0.996,-0.064],"n":[-0.033,-0.971]},{"h":"Feijóo and Vox’s Abascal open talks on Spain’s next government","p":"Madrid, Spain","c":"elections","l":1,"x":101.2,"y":283.5,"e":[0.516,0.298],"n":[0.285,-0.827]}]}};
+/* n name, d what moves, l how the story level shows, w what to weigh, g GLSL body. S = reach (40/52/66 px by level, as today), R = bracket half-size */
+const X=[
+{n:'Current',d:'Today’s ripple: one thin ring that grows and fades, over and over.',g:`
+ float t=fract(uT/by(3.4,2.3,1.2)+sd);I(.85*(1.-t)*L(r-S*t,1.8,aR));`},
+{n:'Sonar ping',d:'A ring snaps outward with a glowing wake and slows as it fades. A faint echo comes back, the marker glows, then it goes quiet.',l:'reach, and shorter pauses.',w:'the closest to today’s ripple, with real rests between pings.',g:`
+ float t=fract(uT/by(4.8,3.6,2.6)+sd)*by(4.8,3.6,2.6),u=min(t,1.),b=pow(1.-u,.7),o=S*(1.-pow(1.-u,2.4)),k=clamp((t-1.)/.9,0.,1.);
+ I(b*L(r-o,1.8,aR));I(.36*b*exp((r-o)/(S*.16))*step(r,o));H(.7*b*b*L(r-o,1.,aR));
+ I(.4*sin(k*TAU*.5)*L(r-S*.95*(1.-k),1.2,aR));if(t>1.8)I(.55*exp((1.8-t)*4.)*exp(-r*r/(R*R*.5)));`},
+{n:'Radar sweep',d:'A beam turns around the spot inside a graduated ring and leaves a fading trail.',l:'reach, and a faster beam.',w:'reads as radar at once, but never rests, so a crowded region gets busy.',g:`
+ float d=fract(uT/by(5.4,4.,2.8)+sd-a01),in_=F(r-S+1.5,aR),e=min(d,1.-d)*TAU*r;
+ I(.45*exp(-d*5.)*in_*(.3+.7*r/S));I(L(e,1.4,aT)*in_*.95);H(.6*L(e,1.,aT)*in_*r/S);
+ I(.42*L(r-S+1.5,1.,aR));float c=abs(fract(a01*12.+.5)-.5)/12.*TAU*r;I(.6*L(c,1.,aT)*F(abs(r-S+4.5)-2.5,aR));`},
+{n:'Range rings',d:'Fixed rings with compass ticks. Light passes from the inner ring to the outer one.',l:'one, two or three rings.',w:'the level is countable at a glance; on strike stories, rings can be mistaken for a blast radius.',g:`
+ float t=fract(uT/by(3.4,3.2,2.6)+sd)*(lv+1.8);
+ for(int i=0;i<3;i++){float f=float(i);if(f<lv-.5){float o=S-1.-13.*(lv-1.-f),g=smoothstep(f,f+.12,t)*exp(-max(t-f,0.)*2.2);
+  I(L(r-o,1.1+.8*g,aR)*(.42+.58*g));H(.6*g*g*L(r-o,1.,aR));I(L(n,1.,aM)*F(abs(r-o)-3.,aR)*(.5+.5*g));}}`},
+{n:'Bracket echo',d:'Copies of the lock-on brackets lie flat on the ground, slide outward and fade.',l:'one, two or three echoes in motion.',w:'uses the shape ATLAS already has; close neighbours overlap more, since squares reach further at the corners.',g:`
+ for(int i=0;i<3;i++){float f=float(i);if(f<lv-.5){float t=fract(uT/by(2.8,3.4,3.6)+sd+f/lv),b=mix(R*1.05,S*.86,1.-(1.-t)*(1.-t));
+  I(smoothstep(0.,.12,t)*pow(1.-t,.7)*L(m-b,2.1,aM)*F(b*.6-n,aM)*F(n-b-.9,aM));}}`},
+{n:'Closing marks',d:'The ripple in reverse: arrowheads close in from four sides, meet the brackets, and the spot glows.',l:'one, two or three arrowheads a side.',w:'pulls the eye to the place instead of away from it.',g:`
+ float t=fract(uT/by(3.4,2.8,2.1)+sd),k=clamp(t/.6,0.,1.),z=k*k*(3.-2.*k),o=mix(S-4.-6.5*(lv-1.),R*1.04,z),v=smoothstep(0.,.25,k)*(1.-smoothstep(.62,.85,t));
+ for(int i=0;i<3;i++){float f=float(i);if(f<lv-.5)I(v*(1.-.24*f)*L((m-o-6.5*f-n*.8)*.78,2.4,aM)*F(n-5.,aM));}
+ if(t>.58)I(.6*exp((.58-t)*7.)*exp(-r*r/(R*R*.6)));`},
+{n:'Seismic trace',d:'A pen runs around a circle and draws a jagged signal that settles back into a smooth line.',l:'a taller signal and a faster pen.',w:'the most distinctive; on an earthquake-prone region it can suggest a quake.',pre:`
+ float tr(float a){float g=fract(uT/by(4.8,3.6,2.5)+sd-a);return S*.78+S*by(.12,.16,.19)*exp(-g*4.5)*smoothstep(0.,.012,g)*(sin(TAU*a*23.+2.)+.7*sin(TAU*a*37.+1.)+.5*sin(TAU*a*13.))/1.9;}`,g:`
+ float g=fract(uT/by(4.8,3.6,2.5)+sd-a01),y=tr(a01),s=(tr(a01+.0015)-y)/(.0015*TAU*max(r,1.));
+ I(L((r-y)/sqrt(1.+s*s),1.5,aR)*(.3+.7*exp(-g*2.4)));float e=min(g,1.-g)*TAU*r;vec2 z=vec2(e,r-S*.78);H(F(length(z)-1.8,max(aR,aT)));I(.5*exp(-dot(z,z)/22.));`},
+{n:'Contour lines',d:'Irregular map contours drift outward, each third line heavier, as on a survey map. Every story gets its own outline.',l:'reach, and faster drift.',w:'the most cartographic; close to the borders and relief already on the map, so it is the easiest to overlook.',g:`
+ float h=a01*TAU,z=r*(1.+.2*(.5*sin(2.*h+sd*20.)+.3*sin(3.*h+sd*41.+uT*.25)+.2*sin(5.*h-uT*.2+sd*9.))),x=z/8.5-uT*by(.35,.55,.9),c=floor(x+.5),j=step(mod(c,3.),.5);
+ I(L((x-c)*8.5,mix(1.1,2.,j),aR)*mix(.6,1.,j)*pow(clamp(1.-z/S,0.,1.),.6)*smoothstep(R*.3,R*.8,r));`},
+{n:'Grid pulse',d:'The ground breaks into map cells. A wave lights them outward from the spot and they switch off unevenly.',l:'reach, and quicker waves.',w:'the most digital; matches the pixel entrance of the coats of arms and the dots on a selected story.',g:`
+ float G=6.6,t=fract(uT/by(3.6,2.8,1.9)+sd),o=S*1.35*t,cy=floor(uT/by(3.6,2.8,1.9)+sd);vec2 c=floor(p/G+.5)*G,z=abs(p-c);float k=length(c),ed=clamp(1.-k/S,0.,1.),
+  g=step(k,o)*exp((k-o)/(S*mix(.1,.34,hash(c+cy))))*pow(ed,.45),b=F(max(z.x,z.y)-G*.5+.9,max(aX,aY));
+ I(.85*g*b);H(.22*b*g*step(o-k,G*1.2));`},
+{n:'Servo rings',d:'Broken rings turn against each other in small steps: a quick move, a flash, a pause.',l:'one, two or three rings.',w:'mechanical and precise; always on screen, like the radar sweep.',g:`
+ float x=uT*by(.55,.7,.95)+sd*7.,f=fract(x),s=(floor(x)+smoothstep(0.,.28,f))/12.,g=.5+.5*(1.-smoothstep(.2,.75,f));
+ for(int i=0;i<3;i++){float j=float(i);if(j<lv-.5){float o=S-2.-(S-R*1.5)*.36*j,N=j<.5?3.:j<1.5?2.:4.,a=fract((a01+(j==1.?s:-s))*N),e=(abs(a-.3)-.3)/N*TAU*r;
+  I(g*(1.-.2*j)*L(r-o,j<.5?1.9:1.3,aR)*F(e,aT));if(j<.5)I(g*F(abs(e+.8)-.8,aT)*F(abs(r-o+3.5)-3.5,aR));}}`},
+{n:'Signal burst',d:'Packets of dashes stream outward like a coded transmission, never the same twice.',l:'reach, and faster packets.',w:'suits “news coming in”; at the smallest size the dashes blur into a soft ring.',g:`
+ float W=6.,x=r/W-uT*by(1.6,2.1,3.),c=floor(x),e=fract(uT/by(3.4,2.7,1.9)+sd-r/S*.62),on=step(hash(vec2(floor(a01*22.),mod(c,97.)+sd*50.)),.46),g=exp(-e*3.2)*pow(clamp(1.-r/S,0.,1.),.4)*smoothstep(R*.2,R*.5,r);
+ I(L((x-c-.5)*W,2.2,aR)*on*g);H(.6*L((x-c-.5)*W,1.2,aR)*on*g*exp(-e*12.));`}];
+const HEAD=`void main(){p=vP;q=abs(p);r=max(length(p),.001);R=vK.x;lv=vK.y;sd=vE.z;S=by(40.,52.,66.);m=max(q.x,q.y);n=min(q.x,q.y);a01=fract(atan(p.x,p.y)/TAU+1.);
+ vec2 u=p/r;aR=ft(u);aT=ft(vec2(-u.y,u.x));aX=ft(vec2(1.,0.));aY=ft(vec2(0.,1.));aM=q.x>q.y?aX:aY;float f=smoothstep(.66,.96,uT-vE.x)*.9;if(f<=0.)discard;{`;
+const TAIL=`}ink=min(ink,1.);hot=min(hot,1.);float a=max(ink,hot);gl_FragColor=vec4(mix(vC,vec3(1.),hot/max(a,.001)*.8)*a,a)*f;}`;
+/* today's brackets, with the wide dot field on the selected story */
+const BR=`void main(){p=vP;q=abs(p);r=length(p);R=vK.x;float s=uA,e=uT-vE.x;if(e<=0.)discard;
+ float t=min(e,.66),k=clamp(t/.4,0.,1.),z=1.-pow(1.-k,3.),b=R*(2.4-1.4*z),al=.3+.7*z,arm=R*.45;m=max(q.x,q.y);n=min(q.x,q.y);
+ I(al*max(L(m-b,2.6,s)*step(b-arm,n),F(r-3.,s)));if(t>.4&&t<.66&&mod(floor(t*18.),2.)>.5)I(.5*L(m-R-4.,2.6,s)*step(R+4.-arm,n));
+ if(vK.w>.5&&k>=1.){float Q=R*2.1,P=3.5;vec2 c=floor(p/P+.5)*P,w=c/Q;float ed=1.-pow(min(length(w),1.),4.);if(ed>0.){float t=uT;vec2 a=.55*vec2(sin(1.1*t),sin(.83*t+1.)),b=.55*vec2(cos(.71*t+2.),sin(.97*t+.5));
+  float g=min(1.,max(exp(-dot(w-a,w-a)/.22),.8*exp(-dot(w-b,w-b)/.22))),d=.28+.85*g;ink=max(ink,(.14+.8*g)*ed*clamp(d+.5-length(p-c),0.,1.)*min(1.,3.14*d*d));}}
+ ink=min(ink,1.);gl_FragColor=vec4(vC*ink,ink);}`;
+const ATT=[['aO',2],['aP',2],['aK',4],['aC',3],['aE',4],['aX',4]],N=ATT.reduce((a,b)=>a+b[1],0);
+const VS=`attribute vec2 aO,aP;attribute vec4 aK,aE,aX;attribute vec3 aC;varying vec2 vP;varying vec3 vC;varying vec4 vK,vE;uniform vec2 uV;
+void main(){vC=aC;vK=aK;vE=aE;
+#ifdef GROUND
+ float h=aK.x*2.6;vP=aO*h;vec2 s=aP+(aX.xy*vP.x+aX.zw*vP.y)*aE.y;
+#else
+ float h=aK.x*2.4+8.;vP=aO*h;vec2 s=aP+vP*vec2(1.,-1.);
+#endif
+ gl_Position=vec4(s/uV*2.-1.,0.,1.)*vec4(1.,-1.,1.,1.);}`;
+const gc=document.createElement('canvas'),gl=gc.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false,preserveDrawingBuffer:true});
+const DPR=Math.min(2,devicePixelRatio||1);let quiet=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!gl||!gl.getExtension('OES_standard_derivatives'))$('#ds').textContent='This page needs WebGL to draw the animations, and this browser has it turned off.';
+else{
+const mk=(vs,fs)=>{const P=gl.createProgram();for(const [t,s] of [[gl.VERTEX_SHADER,vs],[gl.FRAGMENT_SHADER,fs]]){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));gl.attachShader(P,o)}
+ ATT.forEach((a,i)=>gl.bindAttribLocation(P,i,a[0]));gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(P));P.u={};for(const n of ['uV','uT','uA'])P.u[n]=gl.getUniformLocation(P,n);return P};
+const lib=$('#lib').textContent.trim()+'\n';
+X.forEach((x,i)=>{try{x.p=mk('#define GROUND\n'+VS,lib+(x.pre||'')+HEAD+x.g+TAIL)}catch(e){throw Error(x.n+': '+e.message)}});
+const BP=mk(VS,lib+BR);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
+let o=0;ATT.forEach((a,i)=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,a[1],gl.FLOAT,false,N*4,o*4);o+=a[1]});
+gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
+let T0=performance.now(),fixed=null;const now=()=>fixed!==null?fixed:quiet?5.45:(performance.now()-T0)/1000;
+const paint=(cv,W,Ht,ms,d)=>{const w=Math.round(W*DPR),h=Math.round(Ht*DPR);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
+ if(gc.width<w||gc.height<h){gc.width=Math.max(gc.width,w);gc.height=Math.max(gc.height,h)}
+ const A=new Float32Array(ms.length*6*N);let i=0;for(const m of ms){const h=C[m.c],col=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);
+  for(const [x,y] of [[-1,-1],[1,-1],[1,1],[-1,-1],[1,1],[-1,1]]){A.set([x,y,m.x,m.y,RR[m.l],m.l,0,m.on?1:0,...col,m.t0,m.z||1,m.sd,1,...(m.e||[1,0]),...(m.n||[0,-1])],i);i+=N}}
+ gl.viewport(0,gc.height-h,w,h);gl.enable(gl.SCISSOR_TEST);gl.scissor(0,gc.height-h,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.bufferData(gl.ARRAY_BUFFER,A,gl.STREAM_DRAW);
+ for(const P of [X[d].p,BP]){gl.useProgram(P);gl.uniform2f(P.u.uV,W,Ht);gl.uniform1f(P.u.uT,now());gl.uniform1f(P.u.uA,1/DPR);gl.drawArrays(gl.TRIANGLES,0,ms.length*6)}
+ const c=cv.getContext('2d');c.clearRect(0,0,w,h);c.drawImage(gc,0,0,w,h,0,0,w,h)};
+let cur=1,cmp=false,view='globe',sel=null,sm=[],sW=0,sH=0;
+const st=$('#stage'),seed=i=>(i*.6180339)%1,lock=(ms,at)=>ms.forEach((m,i)=>m.t0=quiet||fixed!==null?0:at+i*.12);
+const layout=()=>{const v=V[view];sW=st.clientWidth;sH=st.clientHeight;const s=Math.max(sW/v.w,sH/v.h),fx=view==='globe'?.51:.53,fy=view==='globe'?.4:.42,
+  ox=Math.min(0,Math.max(sW-v.w*s,sW/2-v.w*s*fx)),oy=Math.min(0,Math.max(sH-v.h*s,sH/2-v.h*s*fy));
+ st.style.backgroundImage=`url(${view}.jpg)`;st.style.backgroundSize=`${v.w*s}px ${v.h*s}px`;st.style.backgroundPosition=`${ox}px ${oy}px`;
+ const old=new Map(sm.map(m=>[m.src,m.t0]));sm=v.m.map((m,i)=>({...m,src:m,sd:seed(i),x:m.x*s+ox,y:m.y*s+oy,on:m.p===sel,t0:old.has(m)?old.get(m):now()+.3+i*.12})).filter(m=>m.x>0&&m.x<sW&&m.y>0&&m.y<sH)};
+$('#pick').innerHTML=X.map((x,i)=>`<button id="b${i}" data-i="${i}">${i?i+' ':''}${x.n}</button>`).join('');
+$('#grid').innerHTML=X.map((x,i)=>i?`<article data-i="${i}"><button class="pv" data-i="${i}" aria-label="Show ${x.n} on the globe"><i></i><canvas></canvas><span><b>Level 1</b><b>Level 2</b><b>Level 3</b></span></button><h2>${i} ${x.n}</h2><p>${x.d}</p><p><b>Level:</b> ${x.l}</p><p><b>Weigh:</b> ${x.w}</p></article>`:'').join('');
+const cards=[...document.querySelectorAll('.pv')].map(b=>({b,i:+b.dataset.i,cv:b.querySelector('canvas'),bg:b.querySelector('i'),vis:false,ms:[]}));
+const lay=c=>{const W=c.b.clientWidth,ox=640-W/2,oy=128;c.W=W;c.bg.style.backgroundPosition=`${-ox}px ${-oy}px`;
+ const map=V.globe.m.map((m,i)=>({...m,sd:seed(i),x:m.x-ox,y:m.y-oy})).filter(m=>m.x>12&&m.x<W-12&&m.y>12&&m.y<226);
+ c.ms=[...map,...[1,2,3].map(l=>({c:'conflict',l,sd:.1*l,z:Math.min(1.05,W/3/138),x:W*(l-.5)/3,y:334}))];lock(c.ms,now()+.1)};
+const io=new IntersectionObserver(es=>{for(const x of es){const c=cards.find(c=>c.b===x.target);if(x.isIntersecting&&!c.vis)lock(c.ms,now()+.1);c.vis=x.isIntersecting}if(quiet)draw()});
+const draw=()=>{const s=st.getBoundingClientRect();if(s.bottom>0&&sW)paint($('#sc'),sW,sH,sm,cmp?0:cur);for(const c of cards)if(c.vis)paint(c.cv,c.W,440,c.ms,c.i)};
+cards.forEach(c=>{lay(c);io.observe(c.b)});
+const show=()=>{const x=X[cmp?0:cur];$('#nm').textContent=(cmp||!cur?'':cur+' ')+x.n;$('#ds').textContent=x.d;document.querySelectorAll('#pick button,article').forEach(b=>{const on=+b.dataset.i===cur;b.tagName==='BUTTON'?b.setAttribute('aria-pressed',on):b.classList.toggle('on',on)});
+ $('#cmp').setAttribute('aria-pressed',cmp);$('#vg').setAttribute('aria-pressed',view==='globe');$('#vr').setAttribute('aria-pressed',view!=='globe');if(quiet)draw()};
+const go=i=>{cur=i;cmp=false;show();const b=$('#b'+i);b.parentNode.scrollTo({left:b.offsetLeft-b.parentNode.clientWidth/2+b.offsetWidth/2,behavior:quiet?'auto':'smooth'})};
+$('#pick').onclick=ev=>{const b=ev.target.closest('button');if(b)go(+b.dataset.i)};
+$('#grid').onclick=ev=>{const b=ev.target.closest('.pv');if(b){go(+b.dataset.i);st.scrollIntoView({behavior:quiet?'auto':'smooth'})}};
+$('#rp').onclick=()=>{lock(sm,now()+.05);show()};$('#cmp').onclick=()=>{cmp=!cmp;show()};
+for(const [id,v] of [['#vg','globe'],['#vr','region']])$(id).onclick=()=>{view=v;layout();lock(sm,now()+.2);show()};
+$('#stage').onclick=ev=>{const r=st.getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top;let b=null,bd=34;for(const m of sm){const d=Math.hypot(m.x-x,m.y-y);if(d<bd){bd=d;b=m}}
+ sel=b&&b.p!==sel?b.p:null;sm.forEach(m=>m.on=m.p===sel);if(quiet)draw()};
+const ro=new ResizeObserver(()=>{layout();cards.forEach(c=>{if(c.W!==c.b.clientWidth)lay(c)});if(quiet)draw()});ro.observe(st);
+layout();show();
+const loop=()=>{if(fixed===null)draw();requestAnimationFrame(loop)};if(quiet){$('#play').hidden=false;$('#play').onclick=()=>{quiet=false;$('#play').hidden=true;T0=performance.now();[sm,...cards.map(c=>c.ms)].forEach(a=>lock(a,.1));loop()}}else loop();
+window.__lab={go,at:t=>{fixed=t;[sm,...cards.map(c=>c.ms)].forEach(a=>a.forEach(m=>m.t0=0));draw()},run:()=>{fixed=null},cost(d,n){gl.finish();const px=new Uint8Array(4),t=performance.now();for(let i=0;i<n;i++)paint($('#sc'),sW,sH,sm,d);gl.readPixels(0,0,1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);return (performance.now()-t)/n}};
+}}
+</script>
+</body>
+</html>
