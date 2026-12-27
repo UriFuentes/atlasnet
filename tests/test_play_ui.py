@@ -133,9 +133,8 @@ def test_broadcast_shows_one_story(page):
     start(page)
     assert page.text_content('#play .plcat') == 'Daily briefing' and '8 top stories of 11' in page.text_content('#play .plx')
     page.keyboard.press(' ')
-    page.wait_for_timeout(500)
     for s in ('header', 'footer', '#brief', '#legend'):
-        assert not page.is_visible(s), s
+        page.wait_for_selector(s, state='hidden', timeout=10000)  # they fade out
     page.wait_for_function('!__atlas.MK.L.some(m=>m.on)', timeout=20000)
     page.keyboard.press(' ')
     go(page, 0)
