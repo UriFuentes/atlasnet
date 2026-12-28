@@ -8,9 +8,9 @@ import os
 import pathlib
 import pytest
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 NEWS = json.loads((pathlib.Path(__file__).resolve().parent.parent / 'site/data/news.json').read_text(encoding='utf-8'))
 BASE = NEWS['days'][0]['stories'][0]
 

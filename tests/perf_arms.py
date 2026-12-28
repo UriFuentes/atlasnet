@@ -1,8 +1,8 @@
-"""Frame time with the coat of arms shown vs hidden while the globe rotates (headless Chrome + SwiftShader).
+"""Frame time with the coat of arms shown vs hidden while the globe rotates (headless Chrome).
 Needs the local server on :8765. Usage: python tests/perf_arms.py"""
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 MEAS = '''ms=>new Promise(r=>{const f=[];let last=performance.now();const t0=last;(function L(n){f.push(n-last);last=n;
  if(n-t0<ms)requestAnimationFrame(L);else{f.shift();f.sort((a,b)=>a-b);r({mean:+(f.reduce((a,b)=>a+b,0)/f.length).toFixed(1),
  p95:+f[Math.floor(f.length*.95)].toFixed(1),n:f.length})}})(last)})'''

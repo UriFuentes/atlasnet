@@ -2,9 +2,9 @@
 import json
 import pytest
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 
 FIX = {'updated': '2026-12-05', 'statusDefs': {'member': 'Default member meaning.', 'observer': 'Default observer meaning.', 'partner': 'Default partner meaning.',
                       'suspended': 'Default suspended meaning.'},

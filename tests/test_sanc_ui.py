@@ -3,9 +3,9 @@ import json
 import pathlib
 import pytest
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 
 
 def row(by, n, a, b=None, **k):

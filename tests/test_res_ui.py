@@ -5,9 +5,9 @@ import os
 import pathlib
 import pytest
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = json.loads((ROOT / 'site/data/resources.json').read_text(encoding='utf-8'))
 for c in D['commodities']:

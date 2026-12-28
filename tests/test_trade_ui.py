@@ -4,9 +4,9 @@ import json
 import os
 import pytest
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 story = lambda i, h, **k: {'id': i, 'cat': 'trade', 'level': 2, 'place': 'Muscat, Oman', 'lat': 23.6, 'lng': 58.4, 'countries': ['Oman'], 'headline': h,
                            'summary': 's', 'why': 'w', 'sources': [], 'space': False, 'thread': [], **k}
 NEWS = {'updated': '2026-12-23T20:00:00-04:00', 'note': '', 'days': [

@@ -1,13 +1,13 @@
 """Trade routes frame timing: globe turning at the same speed in News and in Trade routes (lanes + 24 names redrawn every frame), then entering the
 mode and selecting chokepoints. Prints p50 / p95 / max frame ms. Needs the local server; GLOBE_GL as in test_trade_ui.py.
-Usage: python tests/perf_trade.py [desktop|phone] [gpu]. SwiftShader draws on the CPU: use its numbers to compare modes, not as a frame rate.
+Usage: python tests/perf_trade.py [desktop|phone] [gpu|swiftshader]. SwiftShader draws on the CPU: use its numbers to compare modes, not as a frame rate.
 `js` is the page's own work per frame (labels, uniforms, three.js draw calls), which does not depend on the GPU."""
 import json
 import os
 import sys
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
-ARGS = (['--enable-gpu', '--ignore-gpu-blocklist'] if 'gpu' in sys.argv else ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'])
 PHASE = '''async([act,ms])=>{const fr=[];let last=performance.now(),run=true;(function loop(t){if(!run)return;fr.push(t-last);last=t;requestAnimationFrame(loop)})(last);
  await (new Function('return (async()=>{'+act+'})()'))();await new Promise(r=>setTimeout(r,ms));run=false;fr.shift();fr.sort((a,b)=>a-b);
  const q=p=>+fr[Math.min(fr.length-1,Math.floor(fr.length*p))].toFixed(1);return {frames:fr.length,p50:q(.5),p95:q(.95),max:q(1)}}'''

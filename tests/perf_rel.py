@@ -1,12 +1,11 @@
 """Relations mode timing with the shipped data and a year of made-up briefings: script time of picking a first country (ranks and
-repaints everything) and a second one (two patches). `gpu` uses the real GPU. Needs the :8765 server; GLOBE_GL as in test_calendar_ui.py."""
+repaints everything) and a second one (two patches). Usage: python tests/perf_rel.py [gpu|swiftshader]. Needs the :8765 server; GLOBE_GL as in test_calendar_ui.py."""
 import json
-import sys
 from playwright.sync_api import sync_playwright
 import os
-ARGS = [] if 'gpu' in sys.argv else ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
+from browser_gl import ARGS
 with sync_playwright() as p:
-    b = p.chromium.launch(args=ARGS, headless='gpu' not in sys.argv)
+    b = p.chromium.launch(args=ARGS)
     pg = b.new_page(viewport={'width': 1440, 'height': 900})
     pg.add_init_script("window.__atlasBoot='skip'")  # no boot power-on while timing
     if os.environ.get('GLOBE_GL'):

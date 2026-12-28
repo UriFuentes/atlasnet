@@ -5,10 +5,10 @@ import os
 
 import pytest
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS as GL_ARGS
 
 URL = os.environ.get('ATLAS_URL', 'http://localhost:8765/index.html')
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist',
-        '--autoplay-policy=document-user-activation-required']
+ARGS = [*GL_ARGS, '--autoplay-policy=document-user-activation-required']
 PLAYING = '__atlas.MUS.src&&__atlas.AC.state==="running"'
 # loudness of what the music sends to the speakers over the next second
 LEVEL = '''async()=>{const A=__atlas.AC,n=A.createAnalyser();n.fftSize=32768;__atlas.MUS.gain.connect(n);

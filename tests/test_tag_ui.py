@@ -4,9 +4,9 @@ Two layouts: `-k desktop`, `-k phone`."""
 import re
 import pytest
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 DESK = {'viewport': {'width': 1440, 'height': 900}}
 PHONE = {'viewport': {'width': 390, 'height': 844}, 'is_mobile': True, 'has_touch': True}
 LAYOUTS = [pytest.param(DESK, id='desktop'), pytest.param(PHONE, id='phone')]

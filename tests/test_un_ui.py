@@ -7,9 +7,9 @@ from playwright.sync_api import sync_playwright
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import unvotes_fixture as fx  # noqa: E402
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 VETO1, VETO2 = 'V2024-12-20-S-2024-TEST1', 'V1971-06-03-S-TEST2'
 
 

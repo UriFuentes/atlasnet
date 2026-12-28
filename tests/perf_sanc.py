@@ -3,13 +3,10 @@ GLOBE_GL=<globe.gl.min.js> serves a local globe.gl. Needs the local server (pyth
 use them to compare versions, and the browser pane / a phone for absolute figures."""
 import json
 import os
-import sys
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
-MODE_ARG = sys.argv[1] if len(sys.argv) > 1 else 'swiftshader'  # 'gpu' = the machine's real GPU (D3D11), as in perf_fly.py
-ARGS = {'gpu': ['--enable-gpu', '--ignore-gpu-blocklist', '--use-angle=d3d11', '--enable-zero-copy'],
-        'swiftshader': ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']}[MODE_ARG]
 IDLE = '''async()=>{let n=0;const t0=performance.now();await new Promise(r=>{(function f(t){n++;if(t-t0<2500)requestAnimationFrame(f);else r()})(t0)});return +(n/2.5).toFixed(1)}'''
 PLAY = '''async()=>{const A=__atlas.sanc;A.setYear(1990);await new Promise(r=>setTimeout(r,1500));
  const lt=[];const ob=new PerformanceObserver(l=>{for(const e of l.getEntries())lt.push(Math.round(e.duration))});ob.observe({entryTypes:['longtask']});

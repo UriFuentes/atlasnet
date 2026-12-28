@@ -4,10 +4,10 @@ mode; no fill or a grey one leaves it grey. Uses the shipped data. Needs the loc
 import pathlib
 import pytest
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
 INDEX = pathlib.Path(__file__).resolve().parent.parent / 'site' / 'index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 NATO, FVEY = (0x3d, 0x7d, 0xff), (0xe8, 0xe3, 0x6a)
 
 

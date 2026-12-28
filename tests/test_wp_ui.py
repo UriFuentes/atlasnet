@@ -2,9 +2,9 @@
 import json
 import pytest
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 SRC = 'https://example.org/a'
 POL = {'updated': '2026-12-03', 'countries': {
     n: {'country': n, 'system': 's', 'leaders': {'headOfState': {'title': 'President', 'name': a}, 'headOfGovernment': {'title': 'Prime Minister', 'name': b}},

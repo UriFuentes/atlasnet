@@ -2,9 +2,9 @@
    Run -k desktop and -k phone as separate processes if memory is short."""
 import pytest
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 SETTLED = '()=>{const d=__atlas.demo;return !d._q.raf&&__atlas.S.countries.every(f=>d.shown(f.properties.n)===(d.cls(f.properties.n)??-1))}'
 
 

@@ -2,6 +2,7 @@
 Usage: python perf_tiles.py <old index.html> [new index.html]   (needs the local server on :8765)"""
 import asyncio, json, sys
 from playwright.async_api import async_playwright
+from browser_gl import ARGS
 OLD = sys.argv[1]; NEW = sys.argv[2] if len(sys.argv) > 2 else None
 M = '''async ([pov,spin])=>{const w=window.__atlas.world;w.controls().autoRotate=spin>0;w.controls().autoRotateSpeed=spin;w.pointOfView(pov,0);
  await new Promise(r=>setTimeout(r,4000));const r=w.renderer();let n=0,mx=0,last=performance.now();const t0=last;
@@ -22,7 +23,7 @@ async def one(b, label, path, vp):
     await ctx.close()
 async def run():
     async with async_playwright() as p:
-        b = await p.chromium.launch(args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'])
+        b = await p.chromium.launch(args=ARGS)
         for vp in ({'width': 1440, 'height': 900}, {'width': 390, 'height': 844}):
             await one(b, 'old', OLD, vp); await one(b, 'new', NEW, vp)
         await b.close()

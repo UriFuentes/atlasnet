@@ -1,11 +1,16 @@
 """Puts the repo root on sys.path. GLOBE_GL=<globe.gl.min.js> serves globe.gl from a local file in every browser suite (for places
 where jsDelivr is blocked). Every context starts without the boot power-on (BOOT in index.html), so the suites don't wait for it or race
-it: pass new_context(boot_fx=True) to see it, or set BOOT_FX=1 to run any suite with it."""
+it: pass new_context(boot_fx=True) to see it, or set BOOT_FX=1 to run any suite with it.
+The globe is drawn on the graphics card (browser_gl.py) and the tests run at low priority. Run one suite at a time."""
 import os
 import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+
+from browser_gl import low_priority  # noqa: E402
+
+low_priority()
 
 try:
     from playwright.sync_api import Browser

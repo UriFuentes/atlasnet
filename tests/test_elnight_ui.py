@@ -10,9 +10,9 @@ import pytest
 from playwright.sync_api import sync_playwright
 
 from tests.fixtures import elnight_fictional as F
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 SITE = pathlib.Path(__file__).resolve().parent.parent / 'site'
 read = lambda p: json.loads((SITE / p).read_text(encoding='utf-8'))  # noqa: E731
 NEWS, POL, EIX = read('data/news.json'), read('data/politics.json'), read('data/elections/index.json')

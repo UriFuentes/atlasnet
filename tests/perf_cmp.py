@@ -1,11 +1,9 @@
 """Compare countries: main-thread cost of opening, adding, removing, hovering and closing (4 countries, China's 2,977 seats included),
-next to selecting a country for scale. Needs the :8765 server. `gpu` uses the real GPU; GLOBE_GL serves a local globe.gl."""
-import sys
+next to selecting a country for scale. Needs the :8765 server. Usage: python tests/perf_cmp.py [gpu|swiftshader]; GLOBE_GL serves a local globe.gl."""
 import os
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
-GPU = 'gpu' in sys.argv
-ARGS = ['--ignore-gpu-blocklist'] + (['--use-angle=d3d11'] if GPU and os.name == 'nt' else [] if GPU else ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'])
 # script = the call itself, layout = style + layout it causes, long = longest task until the next 700 ms have passed
 RUN = '''async ([src])=>{const f=new Function('A',src),L=[];const o=new PerformanceObserver(l=>{for(const e of l.getEntries())L.push(e.duration)});o.observe({entryTypes:['longtask']});
  const t0=performance.now();f(__atlas);const t1=performance.now();document.querySelector('#side').getBoundingClientRect();const t2=performance.now();
@@ -13,7 +11,7 @@ RUN = '''async ([src])=>{const f=new Function('A',src),L=[];const o=new Performa
 STEPS = [('select a country (scale)', 'A.openCountry("Spain",true)'), ('open, 4 countries', 'A.cmp.open()'), ('remove one', 'A.cmp.remove("China")'),
          ('add China back', 'A.cmp.add("China")'), ('close', 'A.closeSide()'), ('open again', 'A.cmp.open()'), ('to a country card', 'A.openCountry("Germany",true)')]
 with sync_playwright() as p:
-    b = p.chromium.launch(args=ARGS, headless=not GPU)
+    b = p.chromium.launch(args=ARGS)
     for name, vp in (('desktop', {'viewport': {'width': 1440, 'height': 900}}), ('phone', {'viewport': {'width': 390, 'height': 844}, 'is_mobile': True, 'has_touch': True})):
         c = b.new_context(**vp)
         if os.environ.get('GLOBE_GL'):

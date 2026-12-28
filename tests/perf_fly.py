@@ -5,12 +5,10 @@ frame p95/max, frames over 25/50 ms, which page functions ran in slow frames, an
 Usage: python tests/perf_fly.py [gpu|swiftshader] [desktop|phone]"""
 import json, sys
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
-MODE = sys.argv[1] if len(sys.argv) > 1 else 'gpu'
 VP = sys.argv[2] if len(sys.argv) > 2 else 'desktop'
-ARGS = {'gpu': ['--enable-gpu', '--ignore-gpu-blocklist', '--use-angle=d3d11', '--enable-zero-copy'],
-        'swiftshader': ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']}[MODE]
 SEQ = ['Iran', 'Iraq', 'Turkey', 'Bulgaria', 'Romania', 'Moldova', 'Ukraine', 'Russia', 'China', 'Nepal']
 # createImageBitmap is the one global the tile engine leans on: time its synchronous part per frame
 WRAP = '''()=>{const T=window.__T={fn:{},frame:{}},o=window.createImageBitmap;window.createImageBitmap=function(){const t=performance.now();try{return o.apply(this,arguments)}finally{const d=performance.now()-t,n='createImageBitmap';T.frame[n]=(T.frame[n]||0)+d;const s=T.fn[n]||(T.fn[n]={n:0,ms:0,max:0});s.n++;s.ms+=d;s.max=Math.max(s.max,d)}};return 1}'''

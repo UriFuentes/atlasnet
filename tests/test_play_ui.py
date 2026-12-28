@@ -6,9 +6,9 @@ import pathlib
 
 import pytest
 from playwright.sync_api import sync_playwright
+from browser_gl import ARGS
 
 URL = 'http://localhost:8765/index.html'
-ARGS = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']
 NEWS = json.loads((pathlib.Path(__file__).resolve().parent.parent / 'site/data/news.json').read_text(encoding='utf-8'))
 TEXT = ('Test sentence one about the U.S. Senate and Dr. Example is short. The second test sentence is a good deal longer, with several clauses, '
         'and it keeps going so that it can only be shown in pieces; this part comes after a semicolon, and then it ends. Third one.')
