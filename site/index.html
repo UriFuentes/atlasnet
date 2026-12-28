@@ -938,6 +938,7 @@ void mks(float t){vec2 p=vP;float r=length(p),k=clamp(t/.55,0.,1.),z=1.-pow(1.-k
 `};
 /* story markers, two merged meshes (one draw call each, 4 vertices a story); the shaders animate from a time uniform:
    - ripple: flat on the surface, spreading from the story's location (sized in screen pixels via uU = world units per pixel);
+     the selected story plays a sonar ping there instead (ping, attribute aS);
    - callout tags: screen-facing (drawn by MKS.glsl). Each frame a short loop over the stories finds which are in view (front side of the
      globe, on screen); a story coming into view locks on (staggered), one leaving plays the lock-on backwards and disappears.
      The selected story shows a halftone dot field (style from Settings, uS). City names touching a marker are left out (drawLabels). three's classes are borrowed from the globe's own objects. */
@@ -950,11 +951,17 @@ MK.mat=(vs,fs,key)=>{const m=new MK.Mat({transparent:true,depthWrite:false,side:
 MK.init=()=>{if(MK.rip)return true;const gm=world.globeMaterial();let gl;world.scene().traverse(o=>{if(!gl&&o.isMesh&&o.material===gm)gl=o});if(!gl)return false;
  MK.Attr=gl.geometry.attributes.position.constructor;MK.Mat=gm.constructor;const Geo=Object.getPrototypeOf(gl.geometry.constructor);
  const band='float band(float d,float w,float aa){return 1.-smoothstep(w,w+aa,abs(d));}';
- MK.rip=new gl.constructor(new Geo(),MK.mat(`uniform float uU;attribute vec2 aO;attribute vec3 aE,aN,aC;attribute vec4 aL,aF;attribute float aD;varying vec2 vP;varying vec3 vC;varying vec4 vL,vF;varying float vD;
-void main(){float h=aL.y+3.;vP=aO*h;vC=aC;vL=aL;vF=aF;vD=aD;vec3 p=position+(aE*aO.x+aN*aO.y)*h*uU;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,
- `uniform float uT;varying vec2 vP;varying vec3 vC;varying vec4 vL,vF;varying float vD;${band}
+ MK.rip=new gl.constructor(new Geo(),MK.mat(`uniform float uU;attribute vec2 aO;attribute vec3 aE,aN,aC;attribute vec4 aL,aF;attribute vec2 aS;attribute float aD;varying vec2 vP,vS;varying vec3 vC;varying vec4 vL,vF;varying float vD;
+void main(){float h=aL.y+3.;vP=aO*h;vC=aC;vL=aL;vF=aF;vS=aS;vD=aD;vec3 p=position+(aE*aO.x+aN*aO.y)*h*uU;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,
+ `uniform float uT;varying vec2 vP,vS;varying vec3 vC;varying vec4 vL,vF;varying float vD;${band}
+/* selected story: sonar ping, t = seconds since it was selected. A ring snaps out with a wake (1 s), a faint echo comes back (0.9 s), the spot
+   glows, then it rests; one ping every 4.8 / 3.6 / 2.6 s by level. x = topic colour, y = white-hot */
+vec2 ping(float r,float t,float aa){float S=vL.y;t=mod(t,vL.z>3.?4.8:vL.z>2.?3.6:2.6);float u=min(t,1.),b=pow(1.-u,.7),o=S*(1.-pow(1.-u,2.4)),k=clamp((t-1.)/.9,0.,1.),g=band(r-o,.9,aa);
+ float a=max(b*max(g,.36*exp((r-o)/(S*.16))*step(r,o)),.4*sin(k*3.1416)*band(r-S*.95*(1.-k),.6,aa));if(t>1.8)a=max(a,.55*exp((1.8-t)*4.)*exp(-r*r/150.));return vec2(a,.7*b*b*g);}
 void main(){float f=vF.w>.5?smoothstep(vF.x+.66,vF.x+.96,uT):vF.z*(1.-clamp((uT-vF.x)/vF.y,0.,1.));if(f<.01)discard;/* fades in after the lock-on, out over the exit */
- float r=length(vP),aa=max(fwidth(r),.75),p=fract(uT/vL.z+vL.w),a=f*.85*(1.-p)*band(r-vL.y*p,.9,aa)*vD;if(a<.01)discard;gl_FragColor=vec4(vC,a);}`,'atlas-mk-rip'));
+ float r=length(vP),aa=max(fwidth(r),.75),p=fract(uT/vL.z+vL.w),so=1.-clamp((uT-vS.y)/.3,0.,1.),a=.85*(1.-p)*band(r-vL.y*p,.9,aa)*(1.-clamp((uT-vS.x)/.2,0.,1.)*so),w=0.;/* vS: when selected, when deselected; the ripple gives way to the ping and comes back */
+ if(uT>vS.x&&so>0.){vec2 g=.9*so*ping(r,uT-vS.x,aa);a=max(a,g.x);w=g.y;}
+ float A=max(a,w),q=A*f*vD;if(q<.01)discard;gl_FragColor=vec4(mix(vC,vec3(1.),w/A*.8),q);}`,'atlas-mk-rip'));
  const bm=MK.mat(`uniform vec2 uV;attribute vec2 aO;attribute vec3 aC;attribute vec4 aK,aT;attribute float aD;varying vec2 vP;varying vec3 vC;varying vec4 vK,vT;varying float vD;
 void main(){float h=aT.z>.5?max(aT.y+20.,aK.x*2.4+6.):aK.x*2.4+6.;vP=aO*h;vC=aC;vK=aK;vT=aT;vD=aD;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_Position.xy+=aO*h*2./uV*gl_Position.w;}`,
  `uniform float uT,uS;varying vec2 vP;varying vec3 vC;varying vec4 vK,vT;varying float vD;${MKS.glsl}
@@ -985,10 +992,13 @@ MK.inView=(m,o,v,cam)=>{const [x,y,z]=m.c;
  v.set(x,y,z).project(cam);return v.z<1&&Math.abs(v.x)<=1&&Math.abs(v.y)<=1};
 /* ripple strength now (as the shader computes it), to start a fade-out from where it is */
 MK.rf=(m,now)=>{if(m.on){const x=Math.min(1,Math.max(0,(now-m.t0-.66)/.3));return x*x*(3-2*x)}return m.fx===undefined?0:m.rf*(1-Math.min(1,Math.max(0,(now-m.fx)/m.fd)))};
+/* the selected story's ping (aS: from, until): start or end it on marker m; at = a later start, for a marker that is still locking on */
+MK.ping=(m,on,at)=>{if(on===m.sl&&!at)return false;m.sl=on;if(on){m.s0=at||MK.now();m.s1=1e9}else m.s1=MK.now();return true};
+MK.pingPut=m=>{if(m.ri<0)return;const a=MK.rip.geometry.attributes.aS;for(let k=0;k<4;k++)a.array.set([m.s0,m.s1],(m.ri*4+k)*2);a.needsUpdate=true};
 MK.track=cam=>{const K=MK.K;if(!K)return;const o=cam.position,v=o.clone(),now=MK.now();let ch=false;
- const sel=S.story;if(sel!==MK.sel){MK.sel=sel;ch=true;MK.L.forEach((m,i)=>{for(let k=0;k<4;k++)K[(i*4+k)*4+3]=m.s===sel?1:0})}
+ const sel=S.story;if(sel!==MK.sel){MK.sel=sel;ch=true;MK.L.forEach((m,i)=>{for(let k=0;k<4;k++)K[(i*4+k)*4+3]=m.s===sel?1:0;if(MK.ping(m,m.s===sel))MK.pingPut(m)})}
  MK.L.forEach((m,i)=>{const on=MK.inView(m,o,v,cam)&&(!S.play||S.play.s===m.s);/* playback: only the focused story */if(on===m.on)return;ch=true;
-  let t0,fresh=false;if(on){const back=m.on===false?Math.max(0,.66-(now-m.t0)):0;t0=back>0?now-back:Math.max(now,MK.next);fresh=!back;if(fresh)MK.next=t0+MK.GAP}/* GAP: least time between any two lock-ons (they queue) *//* re-entering mid-exit continues from where it was */
+  let t0,fresh=false;if(on){const back=m.on===false?Math.max(0,.66-(now-m.t0)):0;t0=back>0?now-back:Math.max(now,MK.next);fresh=!back;if(fresh){MK.next=t0+MK.GAP;if(m.sl&&MK.ping(m,true,t0+.66))MK.pingPut(m)}}/* GAP: least time between any two lock-ons (they queue) *//* re-entering mid-exit continues from where it was */
   else{const [x,y,z]=m.c,hid=!m.s.space&&x*(o.x-x)+y*(o.y-y)+z*(o.z-z)<0,into=m.on===undefined||hid?0:Math.min(.66,now-m.t0);/* already behind the globe: gone at once */t0=now-(.66-into)}
   if(m.ri>=0){const F=MK.F,was=MK.rf(m,now),fd=Math.max(.05,on?1:.66-(now-t0)),row=on?[t0,1,0,1]:[now,fd,was,0];
    if(!on){m.fx=now;m.fd=fd;m.rf=was}for(let k=0;k<4;k++)F.set(row,(m.ri*4+k)*4);MK.rip.geometry.attributes.aF.needsUpdate=true}
@@ -1001,7 +1011,7 @@ MK.set=list=>{if(!MK.init()){setTimeout(()=>MK.set(list),150);return}
   let e=[u[2],0,-u[0]];const el=Math.hypot(...e)||1;e=e.map(v=>v/el);if(Math.hypot(u[0],u[2])<1e-4)e=[1,0,0];
   const nn=[u[1]*e[2]-u[2]*e[1],u[2]*e[0]-u[0]*e[2],u[0]*e[1]-u[1]*e[0]];
   let ph=0;for(const ch of s.headline||'')ph=(ph*31+ch.charCodeAt(0))%997;ph/=997;
-  const R=MK.R[s.level]||14,prev=old.get(s),m={s,c,R,on:prev?prev.on:undefined,t0:prev?prev.t0:-9,z:prev?prev.z:0,ri:s.space?-1:r,tc:0,tt:-9,tw:0};
+  const R=MK.R[s.level]||14,prev=old.get(s),m={s,c,R,on:prev?prev.on:undefined,t0:prev?prev.t0:-9,z:prev?prev.z:0,ri:s.space?-1:r,tc:0,tt:-9,tw:0,sl:prev?prev.sl:false,s0:prev?prev.s0:1e9,s1:prev?prev.s1:1e9};MK.ping(m,s===S.story);
   [[-1,-1],[1,-1],[1,1],[-1,1]].forEach((o,k)=>{const j=i*4+k;Q.set(c,j*3);O.set(o,j*2);K.set([R,m.t0,m.on?m.z:0,s===S.story?1:0],j*4);
    if(!s.space){const q=r*4+k;P.set(c,q*3);E.set(e,q*3);N.set(nn,q*3);L.set([R,MK.RIP[s.level]||40,MK.PER[s.level]||3,ph],q*4)}});
   I.push(i*4,i*4+1,i*4+2,i*4,i*4+2,i*4+3);if(!s.space){const b=r*4;J.push(b,b+1,b+2,b,b+2,b+3);r++}
@@ -1010,7 +1020,7 @@ MK.set=list=>{if(!MK.init()){setTimeout(()=>MK.set(list),150);return}
  const RC=new Float32Array(r*12),RO=new Float32Array(r*8),RF=new Float32Array(r*16);for(const m of MK.L)if(m.ri>=0)for(let k=0;k<4;k++)RF.set(m.on?[m.t0,1,0,1]:[-9,1,0,0],(m.ri*4+k)*4);let q=0;list.forEach((s,i)=>{if(s.space)return;const h=CATS[s.cat].c,col=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);
   for(let k=0;k<4;k++){RC.set(col,(q*4+k)*3);RO.set([[-1,-1],[1,-1],[1,1],[-1,1]][k],(q*4+k)*2)}q++});
  const g=MK.rip.geometry,A=MK.Attr;g.setAttribute('position',new A(P.slice(0,r*12),3));g.setAttribute('aO',new A(RO,2));g.setAttribute('aE',new A(E.slice(0,r*12),3));
- g.setAttribute('aN',new A(N.slice(0,r*12),3));g.setAttribute('aC',new A(RC,3));g.setAttribute('aL',new A(L.slice(0,r*16),4));g.setAttribute('aF',new A(RF,4));MK.F=g.attributes.aF.array;g.setAttribute('aD',new A(new Float32Array(r*4).fill(1),1));MK.RD=g.attributes.aD.array;g.setIndex(J);MK.rip.visible=r>0;
+ g.setAttribute('aN',new A(N.slice(0,r*12),3));g.setAttribute('aC',new A(RC,3));g.setAttribute('aL',new A(L.slice(0,r*16),4));g.setAttribute('aF',new A(RF,4));MK.F=g.attributes.aF.array;g.setAttribute('aS',new A(new Float32Array(r*8),2));for(const m of MK.L)MK.pingPut(m);g.setAttribute('aD',new A(new Float32Array(r*4).fill(1),1));MK.RD=g.attributes.aD.array;g.setIndex(J);MK.rip.visible=r>0;
  const b=MK.br.geometry;b.setAttribute('position',new A(Q,3));b.setAttribute('aO',new A(O,2));b.setAttribute('aC',new A(new Float32Array(list.flatMap(s=>{const h=CATS[s.cat].c,col=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);return [...col,...col,...col,...col]})),3));
  b.setAttribute('aK',new A(K,4));b.setAttribute('aD',new A(new Float32Array(n*4).fill(1),1));b.setAttribute('aT',new A(new Float32Array(n*16),4));b.setIndex(I);MK.K=b.attributes.aK.array;MKS.labels();if(MK.stkReset)MK.stkReset();MK.D=b.attributes.aD.array;/* aD: per-marker dim (stacks), 1 = full *//* the attribute class copies its array: write to its own */MK.sel=S.story;MK.br.visible=n>0;lastCam=''};
 /* the story under a screen point: nearest marker that is in view, within its reach R (a little more on touch screens) */
