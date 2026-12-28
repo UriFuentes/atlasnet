@@ -1045,7 +1045,8 @@ MK.setDim=(list,focus)=>{if(!MK.D)return;const set=list?new Set(list):null,D=MK.
 MK.dimOf=s=>{const i=MK.L.findIndex(m=>m.s===s);return i<0||!MK.D?null:MK.D[i*4]};
 /* ---------- ARCS: "launch track" ----------
    Each arc draws out from the story's location with a white-hot head, holds, then retracts into the target country (5 s cycle that
-   repeats); a ring flashes at the origin on launch and a ripple spreads where it lands. News shows only the selected story's arcs,
+   repeats); a ripple spreads where it lands and, outside News, a ring flashes at the origin on launch (in News it ran
+   into the story marker's own ripple). News shows only the selected story's arcs,
    launched one after another 0.25 s apart, or every visible story's arcs at once while the COUNTRY OVERLAY switch is on; Alliances
    shows its hub arcs. All arcs are one merged ribbon mesh (screen-space, constant pixel width at any zoom) + one quad mesh for the
    endpoint rings, animated in the shaders from MK's time uniform. globe.gl still gets the arcs, never drawn, for hover labels/clicks. */
@@ -1084,18 +1085,18 @@ ARC.ribbons=A=>{const N=64,n=A.length*(N+1)*2,pos=new Float32Array(n*3),nx=new F
   for(const sd of [-1,1]){pos.set(p,v*3);nx.set(q,v*3);C.set(c,v*3);Dd.set([i/N,L,0,a.born],v*4);E.set([sd,1],v*2);Al[v]=a.alpha;v++}
   if(i<N){const b=v-2;I.push(b,b+1,b+3,b,b+3,b+2)}}}
  const g=new ARC.Geo(),At=MK.Attr;g.setAttribute('position',new At(pos,3));g.setAttribute('aNx',new At(nx,3));g.setAttribute('aC',new At(C,3));g.setAttribute('aD',new At(Dd,4));g.setAttribute('aE',new At(E,2));g.setAttribute('aA',new At(Al,1));g.setIndex(I);return g};
-/* endpoint quads: origin (aQ.x 0) and target (aQ.x 1) of every arc */
-ARC.quads=A=>{const n=A.length*8,pos=new Float32Array(n*3),O=new Float32Array(n*2),C=new Float32Array(n*3),Dd=new Float32Array(n*4),Qa=new Float32Array(n*4),Al=new Float32Array(n),I=[];let j=0;
- for(const a of A){const {P}=ARC.path(a,1),c=ARC.col(a.col);for(const k of [0,1]){[[-1,-1],[1,-1],[1,1],[-1,1]].forEach((o,q)=>{const v=j*4+q;pos.set(P[k],v*3);O.set(o,v*2);C.set(c,v*3);Dd.set([k,0,0,a.born],v*4);Qa.set([k,0,0,0],v*4);Al[v]=a.alpha});
+/* endpoint quads: target (aQ.x 1) of every arc, and its origin (aQ.x 0) when `flash` is on */
+ARC.quads=(A,flash)=>{const ends=flash?[0,1]:[1],n=A.length*ends.length*4,pos=new Float32Array(n*3),O=new Float32Array(n*2),C=new Float32Array(n*3),Dd=new Float32Array(n*4),Qa=new Float32Array(n*4),Al=new Float32Array(n),I=[];let j=0;
+ for(const a of A){const {P}=ARC.path(a,1),c=ARC.col(a.col);for(const k of ends){[[-1,-1],[1,-1],[1,1],[-1,1]].forEach((o,q)=>{const v=j*4+q;pos.set(P[k],v*3);O.set(o,v*2);C.set(c,v*3);Dd.set([k,0,0,a.born],v*4);Qa.set([k,0,0,0],v*4);Al[v]=a.alpha});
   const b=j*4;I.push(b,b+1,b+2,b,b+2,b+3);j++}}
  const g=new ARC.Geo(),At=MK.Attr;g.setAttribute('position',new At(pos,3));g.setAttribute('aO',new At(O,2));g.setAttribute('aC',new At(C,3));g.setAttribute('aD',new At(Dd,4));g.setAttribute('aQ',new At(Qa,4));g.setAttribute('aA',new At(Al,1));g.setIndex(I);return g};
 ARC.clear=()=>{for(const m of ARC.meshes){world.scene().remove(m);m.geometry.dispose()}ARC.meshes=[]};
-/* list: [{startLat,startLng,endLat,endLng,col,alpha}] (one per arc). Every arc launches now, or one after another `gap` seconds apart. */
-ARC.set=(list,gap=0)=>{ARC.list=list;ARC.clear();ARC.hushSoon();if(!list.length||!MK.init())return;
+/* list: [{startLat,startLng,endLat,endLng,col,alpha}] (one per arc). Every arc launches now, or one after another `gap` seconds apart; `flash` = a ring at the origin on launch. */
+ARC.set=(list,gap=0,flash=true)=>{ARC.list=list;ARC.clear();ARC.hushSoon();if(!list.length||!MK.init())return;
  if(!ARC.Geo){let gl;const gm=world.globeMaterial();world.scene().traverse(o=>{if(!gl&&o.isMesh&&o.material===gm)gl=o});ARC.Geo=Object.getPrototypeOf(gl.geometry.constructor);ARC.Mesh=gl.constructor}
  const now=MK.now(),A=list.map((a,i)=>({...a,alpha:a.alpha==null?1:a.alpha,born:now+i*gap}));
  if(!ARC.mats)ARC.mats=[ARC.mat(ARC.LINE_VS,ARC.LINE_FS,'atlas-arc-line'),ARC.mat(ARC.QUAD_VS,ARC.QUAD_FS,'atlas-arc-ends')];
- [ARC.ribbons(A),ARC.quads(A)].forEach((g,i)=>{const m=new ARC.Mesh(g,ARC.mats[i]);m.frustumCulled=false;m.renderOrder=19;
+ [ARC.ribbons(A),ARC.quads(A,flash)].forEach((g,i)=>{const m=new ARC.Mesh(g,ARC.mats[i]);m.frustumCulled=false;m.renderOrder=19;
   /* uV (viewport px) is MK's uniform: keep it fresh even when no story markers are shown */
   m.onBeforeRender=(r,sc,cam)=>{if(!i)ARC.hush();MK.U.uT.value=MK.now();MK.U.uV.value=[r.domElement.clientWidth,r.domElement.clientHeight];
    MK.U.uU.value=Math.max(.01,cam.position.length()-100)*Math.tan(cam.fov*Math.PI/360)/(r.domElement.clientHeight/2)};
@@ -1109,7 +1110,7 @@ ARC.hush=()=>{let g=ARC.grp;
 ARC.hushSoon=()=>{ARC.hushEnd=performance.now()+2000;if(ARC.hushRaf)return;const f=()=>{ARC.hush();ARC.hushRaf=performance.now()<ARC.hushEnd?requestAnimationFrame(f):0};ARC.hushRaf=requestAnimationFrame(f)};
 /* News arcs: the selected story's (staggered), else every visible story's while the overlay is on, else none (also outside News) */
 function newsArcs(){const s=newsMode()?S.story:null,L=!newsMode()||S.cmp.open?[]:s?arcsFor([s]):S.ov?arcsFor(visible()):[];
- world.arcsData(L);ARC.set(L,s?ARC.GAP:0);litStage(s,L)}
+ world.arcsData(L);ARC.set(L,s?ARC.GAP:0,false);litStage(s,L)}
 /* country shading waits for the arcs: a selected story's countries light one by one as each arc lands (the same moment its impact
    ripple starts), the story's own country (no arc to it) with the first landing; with the overlay on, the whole overlay appears when
    the arcs (all launched together) land. Each landing repaints only that country's patch. */
