@@ -59,7 +59,10 @@ def test_only_the_selected_story_pings(browser):
 def test_what_it_draws(browser):
     """the clock is frozen, so two pictures differ only by the ping; doha (level 1): ring out to 40 px in 1 s, then an echo and a rest"""
     pg = boot(browser)
-    pg.evaluate('()=>{const M=__atlas.MK,T=M.now();window._T=T;M.now=()=>window._T;}')
+    pg.wait_for_timeout(3000)  # the camera eases on by fractions of a pixel, which moves the city names between two pictures
+    # doha's own ripple is still fading at 0.1 s: freeze the clock where that ripple is only just leaving the centre
+    pg.evaluate('''()=>{const M=__atlas.MK,m=M.L.find(m=>m.s.id==='doh'),a=M.rip.geometry.attributes.aL.array,P=a[m.ri*16+2],h=a[m.ri*16+3];
+      window._T=(Math.ceil(M.now()/P+h)+.02-h)*P;M.now=()=>window._T}''')
     at = '''([sel,t])=>{const M=__atlas.MK,m=M.L.find(m=>m.s.id==='doh');m.s0=sel?window._T-t:1e9;m.s1=1e9;M.pingPut(m)}'''
     pics = {}
     for t in [None, .1, .3, .6, 1.4, 1.95, 4.0]:

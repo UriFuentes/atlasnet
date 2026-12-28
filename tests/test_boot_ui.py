@@ -99,6 +99,9 @@ def test_any_input_ends_it_and_still_works_desktop(browser, act):
     if act == 'click':  # a row that isn't on yet
         pg.click('#list .item:nth-child(2)')
         assert pg.evaluate('()=>__atlas.S.story.id===document.querySelector("#list .item:nth-child(2)").dataset.id')
+        assert pg.evaluate('()=>__atlas.boot.on&&__atlas.boot.el.id==="stt"')  # what runs now is the story title's own power-on
+        assert set(pg.evaluate(VISIBLE, '.brand b,#list>.item.on,.tlabel')) == {1}
+        pg.wait_for_function('()=>!__atlas.boot.on', timeout=15000)
     elif act == 'key':
         pg.focus('#gear')
         pg.keyboard.press('Enter')

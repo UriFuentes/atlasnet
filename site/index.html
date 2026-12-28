@@ -278,6 +278,14 @@ body.res #count{opacity:.4}body.res .elg{background:rgba(8,11,15,.88)}.rescap{ma
 .rstr{display:flex;justify-content:space-between;gap:14px;margin:3px 0}.rstr span{color:var(--dim)}.rstr b{font:500 12px "IBM Plex Mono",monospace;white-space:nowrap}#eltip .rn{display:block;color:var(--dim)}
 @media (max-width:760px){body.res .legend{display:flex;left:12px;right:12px;bottom:calc(var(--tick) + 66px)}body.res #brief.up~.legend,body.res.sideopen .legend{display:none}body.res .elg{min-width:0;width:100%}body.res .legend .resk span{display:inline-flex}.rescap{max-width:none}#resc{max-width:44vw}}
 @media (max-width:480px){body.res .brand{display:none}.ctrl select#resc{flex:0 1 160px;min-width:0;max-width:none}body.res .ctrl select#mode{flex:0 0 96px;max-width:none}}
+/* the selected story's title on the map (STT); it only shows, so the globe can be dragged through it */
+#stt{position:fixed;top:calc(var(--top) + 12px);left:calc(var(--left) + 24px);max-width:min(460px,calc(100vw - var(--left) - var(--right) - 48px));z-index:13;padding:11px 14px 13px;background:rgba(8,11,15,.92);border:1px solid var(--line);border-radius:10px;pointer-events:none}
+#stt[hidden],body:is(.eln,.cmp,.play) #stt{display:none}body:has(#elnb:not([hidden])) #stt{top:calc(var(--top) + 64px)}
+.sttm{display:flex;flex-wrap:wrap;gap:2px 12px;margin-bottom:6px;font:11px/1.5 "IBM Plex Mono",monospace;color:var(--dim)}#stt b{display:block;font-size:19px;line-height:1.26;font-weight:600;text-wrap:balance}
+@media (max-width:980px){#stt{display:none}}/* no map left between the two panels */
+@media (max-width:760px){#stt{display:block;top:calc(var(--top) + 8px);left:8px;right:8px;max-width:none;padding:8px 12px 10px}.sttm{margin-bottom:3px}#stt b{font-size:15px}}
+/* the list steps back behind the selected story */
+#list:has(>.item.on[data-id])>.item:not(.on):not(:hover):not(:focus-visible){opacity:.5}
 /* trade panel (RPIE): a country's exports or imports of the commodity by partner */
 #respie{position:fixed;top:calc(var(--top) + 12px);left:calc(var(--left) + 24px);width:330px;max-width:calc(100vw - var(--left) - var(--right) - 48px);z-index:13;padding:0 12px 10px;background:rgba(8,11,15,.92);border:1px solid var(--line);border-radius:10px;font:12px "IBM Plex Mono",monospace;color:var(--ink)}
 #respie[hidden],body:is(.eln,.elon,.play) #respie{display:none}body:has(#elnb:not([hidden])) #respie{top:calc(var(--top) + 64px)}
@@ -525,6 +533,8 @@ body.play :is(header,footer,#brief,.legend,#cmptray){transition:opacity .35s,vis
     <label><input type="radio" name="selanim" value="2" checked> Wide dot field</label>
     <label><input type="radio" name="selanim" value="1"> Small dot field</label>
     <label><input type="radio" name="selanim" value="3"> Scanning dots</label></div>
+   <div class="srow h"><span>Story title on the map</span><button class="btn" id="sttb" aria-label="Story title on the map" aria-pressed="true">ON</button></div>
+   <div class="srow h"><span>Zoom to a story's countries</span><button class="btn" id="stzb" aria-label="Zoom to a story's countries" aria-pressed="true">ON</button></div>
    <div class="srow" id="settag"><div class="tagsr"><label for="tagspeed">Name tag speed (temporary)</label><output id="tagspeedv" for="tagspeed"></output></div>
     <input type="range" id="tagspeed" min="0.25" max="3" step="0.05"><button class="btn" id="tagreplay">Replay on the selected country</button></div>
   </div>
@@ -544,6 +554,7 @@ body.play :is(header,footer,#brief,.legend,#cmptray){transition:opacity .35s,vis
  <div class="card" id="card"></div>
 </section>
 
+<div id="stt" aria-hidden="true" hidden></div>
 <div id="respie" role="region" aria-label="Trade by partner" hidden></div>
 <div class="legend" id="legend"></div>
 
@@ -635,7 +646,15 @@ SH.set=px=>{SH.f=Math.min(SH.hi(),Math.max(SH.lo(),px))/innerHeight;offset()};
  $('#grab').addEventListener('keydown',e=>{const d=e.key==='ArrowUp'?1:e.key==='ArrowDown'?-1:0;if(!d)return;e.preventDefault();SH.set(SH.px()+d*40);try{localStorage.setItem('atlas-sheet',SH.f.toFixed(4))}catch(_){}})}
 /* width the left panel takes from the map (it slides away while comparing countries) */
 function briefW(){return S.cmp.open||S.eln?0:($('#brief').offsetWidth||0)+12}
-function offset(){let x=0,y=0;const sh=SH.apply();if(mobile()){if(sideOn())y=($('header').offsetHeight+innerHeight-$('footer').offsetHeight-sh+($('#respie').hidden?0:$('#respie').offsetHeight+8))/2-innerHeight/2;/* between the trade panel and the sheet */else if(S.mode==='rel'&&$('#brief').classList.contains('up'))y=($('header').offsetHeight+innerHeight-$('footer').offsetHeight-$('#brief').offsetHeight)/2-innerHeight/2/* the ranked list is up: centre the globe above it */}else{x=briefW()/2;if(sideOn())x-=(($('#side').offsetWidth||0)+12)/2}
+/* STT: a selected story's title in a panel on the map, powered on like the start screen (BOOT.pop). offset() calls sync, because everything that
+   opens, replaces or closes a story ends there. It repeats the card's heading, so screen readers skip it. Settings: atlas-storytitle; zoom = the
+   camera takes in all the story's countries (storyView), atlas-storyzoom. */
+const STT={on:true,zoom:true,s:null,
+ sync(){const E=$('#stt'),s=STT.on&&S.story&&!S.play&&!S.eln&&!S.cmp.open?S.story:null;if(s===STT.s)return;STT.s=s;MKS.last=0;
+  if(!s){if(BOOT.on&&BOOT.el===E)BOOT.finish();E.hidden=true;return}
+  const c=CATS[s.cat];E.innerHTML=`<div class="sttm"><span class="cat" style="--c:${c.c}" data-pop><i></i>${esc(c.n)}</span><span data-pop>${esc(s.place)}</span></div><b data-pop>${esc(s.headline)}</b>`;E.hidden=false;BOOT.pop(E)}};
+try{STT.on=localStorage.getItem('atlas-storytitle')!=='off';STT.zoom=localStorage.getItem('atlas-storyzoom')!=='off'}catch(e){}
+function offset(){STT.sync();let x=0,y=0;const sh=SH.apply();if(mobile()){if(sideOn())y=($('header').offsetHeight+innerHeight-$('footer').offsetHeight-sh+($('#respie').hidden?0:$('#respie').offsetHeight+8))/2-innerHeight/2;/* between the trade panel and the sheet */else if(S.mode==='rel'&&$('#brief').classList.contains('up'))y=($('header').offsetHeight+innerHeight-$('footer').offsetHeight-$('#brief').offsetHeight)/2-innerHeight/2/* the ranked list is up: centre the globe above it */}else{x=briefW()/2;if(sideOn())x-=(($('#side').offsetWidth||0)+12)/2}
  if(S.play)[x,y]=PLAY.off();
  try{world.globeOffset([x,y])}catch(e){}lastCam=''}
 addEventListener('resize',size);
@@ -910,7 +929,7 @@ const MKS={hit:false,last:0,CODE:{conflict:'CON',diplomacy:'DIP',trade:'TRD',ele
  at(cx,cy){for(const m of MK.L){if(!m.on||!m.tc)continue;const b=MKS.box(m,...MK.scr(m));if(cx>=b[0]&&cx<=b[2]&&cy>=b[1]-3&&cy<=b[3]+3)return m.s}return null},
  place(){if(!MK.U.uX.value)return;const p=performance.now();if(p-MKS.last<120)return;MKS.last=p;
   const L=MK.L.filter(m=>m.on),P=new Map(L.map(m=>[m,MK.scr(m)])),used=L.map(m=>{const [x,y]=P.get(m);return {m,b:[x-7,y-7,x+7,y+7]}}),now=MK.now();let ch=false;
-  const side=e=>{const r=$(e).getBoundingClientRect();return r.width&&getComputedStyle($(e)).visibility!=='hidden'?r:null},br=mobile()?null:side('#brief'),sd=mobile()||!sideOn()?null:side('#side'),x0=br&&br.right>0?br.right:0,x1=sd?sd.left:innerWidth;
+  const side=e=>{const r=$(e).getBoundingClientRect();return r.width&&getComputedStyle($(e)).visibility!=='hidden'?r:null},br=mobile()?null:side('#brief'),sd=mobile()||!sideOn()?null:side('#side'),x0=br&&br.right>0?br.right:0,x1=sd?sd.left:innerWidth,tt=STT.s&&side('#stt');if(tt)used.push({m:null,b:[tt.left,tt.top,tt.right,tt.bottom]});/* tags keep clear of the title panel */
   for(const m of [...L].sort((a,b)=>(b.s===S.story)-(a.s===S.story)||b.s.level-a.s.level)){const [x,y]=P.get(m);let c=0;
    for(const k of m.tc?[m.tc,1,2,3,4]:[1,2,3,4]){const b=MKS.box(m,x,y,k),e=k===m.tc?0:4;/* a new place needs a little spare room, so tags don't flip back and forth */
     if(b[0]<x0+e||b[2]>x1-e||b[1]<52+e||b[3]>innerHeight-40-e||used.some(u=>u.m!==m&&b[0]-e<u.b[2]&&b[2]+e>u.b[0]&&b[1]-e<u.b[3]&&b[3]+e>u.b[1]))continue;c=k;used.push({m,b});break}
@@ -942,7 +961,7 @@ void mks(float t){vec2 p=vP;float r=length(p),k=clamp(t/.55,0.,1.),z=1.-pow(1.-k
    - callout tags: screen-facing (drawn by MKS.glsl). Each frame a short loop over the stories finds which are in view (front side of the
      globe, on screen); a story coming into view locks on (staggered), one leaving plays the lock-on backwards and disappears.
      The selected story shows a halftone dot field (style from Settings, uS). City names touching a marker are left out (drawLabels). three's classes are borrowed from the globe's own objects. */
-const MK={L:[],DIM:.3,R:[0,16.1,20.7,26.45],RIP:[0,40,52,66],PER:[0,3.4,2.3,1.2],T0:performance.now(),GAP:.2,next:0,U:{uT:{value:0},uU:{value:.25},uV:{value:[1,1]},uS:{value:(()=>{try{const v=+localStorage.getItem('atlas-selanim');return v>=1&&v<=3?v:2}catch(x){return 2}})()},
+const MK={L:[],DIM:.3,FADE:.28,R:[0,16.1,20.7,26.45],RIP:[0,40,52,66],PER:[0,3.4,2.3,1.2],T0:performance.now(),GAP:.2,next:0,U:{uT:{value:0},uU:{value:.25},uV:{value:[1,1]},uS:{value:(()=>{try{const v=+localStorage.getItem('atlas-selanim');return v>=1&&v<=3?v:2}catch(x){return 2}})()},
  uA:{value:1},uN:{value:1},uX:{value:null}},sel:undefined};/* uA = 1 / pixel ratio, uN = rows and uX = texture of the tags' text */
 MK.ll=(lat,lng,r)=>{const D=Math.PI/180,ph=(90-lat)*D,th=(90-lng)*D;return [r*Math.sin(ph)*Math.cos(th),r*Math.cos(ph),r*Math.sin(ph)*Math.sin(th)]};
 MK.now=()=>(performance.now()-MK.T0)/1000;
@@ -995,8 +1014,9 @@ MK.rf=(m,now)=>{if(m.on){const x=Math.min(1,Math.max(0,(now-m.t0-.66)/.3));retur
 /* the selected story's ping (aS: from, until): start or end it on marker m; at = a later start, for a marker that is still locking on */
 MK.ping=(m,on,at)=>{if(on===m.sl&&!at)return false;m.sl=on;if(on){m.s0=at||MK.now();m.s1=1e9}else m.s1=MK.now();return true};
 MK.pingPut=m=>{if(m.ri<0)return;const a=MK.rip.geometry.attributes.aS;for(let k=0;k<4;k++)a.array.set([m.s0,m.s1],(m.ri*4+k)*2);a.needsUpdate=true};
-MK.track=cam=>{const K=MK.K;if(!K)return;const o=cam.position,v=o.clone(),now=MK.now();let ch=false;
- const sel=S.story;if(sel!==MK.sel){MK.sel=sel;ch=true;MK.L.forEach((m,i)=>{for(let k=0;k<4;k++)K[(i*4+k)*4+3]=m.s===sel?1:0;if(MK.ping(m,m.s===sel))MK.pingPut(m)})}
+MK.track=cam=>{const K=MK.K;if(!K)return;const o=cam.position,v=o.clone(),now=MK.now(),dt=Math.min(.1,Math.max(0,now-(MK.lt||now)));let ch=false,dm=false;MK.lt=now;
+ const sel=S.story;if(sel!==MK.sel){MK.sel=sel;ch=dm=true;MK.L.forEach((m,i)=>{for(let k=0;k<4;k++)K[(i*4+k)*4+3]=m.s===sel?1:0;if(MK.ping(m,m.s===sel))MK.pingPut(m)})}
+ for(const m of MK.L){const w=MK.want(m);if(m.sd!==w){m.sd=BOOT.calm()?w:w<m.sd?Math.max(w,m.sd-dt*2.4):Math.min(w,m.sd+dt*2.4);dm=true}}if(dm)MK.dimPut();
  MK.L.forEach((m,i)=>{const on=MK.inView(m,o,v,cam)&&(!S.play||S.play.s===m.s);/* playback: only the focused story */if(on===m.on)return;ch=true;
   let t0,fresh=false;if(on){const back=m.on===false?Math.max(0,.66-(now-m.t0)):0;t0=back>0?now-back:Math.max(now,MK.next);fresh=!back;if(fresh){MK.next=t0+MK.GAP;if(m.sl&&MK.ping(m,true,t0+.66))MK.pingPut(m)}}/* GAP: least time between any two lock-ons (they queue) *//* re-entering mid-exit continues from where it was */
   else{const [x,y,z]=m.c,hid=!m.s.space&&x*(o.x-x)+y*(o.y-y)+z*(o.z-z)<0,into=m.on===undefined||hid?0:Math.min(.66,now-m.t0);/* already behind the globe: gone at once */t0=now-(.66-into)}
@@ -1011,7 +1031,7 @@ MK.set=list=>{if(!MK.init()){setTimeout(()=>MK.set(list),150);return}
   let e=[u[2],0,-u[0]];const el=Math.hypot(...e)||1;e=e.map(v=>v/el);if(Math.hypot(u[0],u[2])<1e-4)e=[1,0,0];
   const nn=[u[1]*e[2]-u[2]*e[1],u[2]*e[0]-u[0]*e[2],u[0]*e[1]-u[1]*e[0]];
   let ph=0;for(const ch of s.headline||'')ph=(ph*31+ch.charCodeAt(0))%997;ph/=997;
-  const R=MK.R[s.level]||14,prev=old.get(s),m={s,c,R,on:prev?prev.on:undefined,t0:prev?prev.t0:-9,z:prev?prev.z:0,ri:s.space?-1:r,tc:0,tt:-9,tw:0,sl:prev?prev.sl:false,s0:prev?prev.s0:1e9,s1:prev?prev.s1:1e9};MK.ping(m,s===S.story);
+  const R=MK.R[s.level]||14,prev=old.get(s),m={s,c,R,on:prev?prev.on:undefined,t0:prev?prev.t0:-9,z:prev?prev.z:0,ri:s.space?-1:r,tc:0,tt:-9,tw:0,sl:prev?prev.sl:false,s0:prev?prev.s0:1e9,s1:prev?prev.s1:1e9};m.sd=prev?prev.sd:MK.want(m);MK.ping(m,s===S.story);
   [[-1,-1],[1,-1],[1,1],[-1,1]].forEach((o,k)=>{const j=i*4+k;Q.set(c,j*3);O.set(o,j*2);K.set([R,m.t0,m.on?m.z:0,s===S.story?1:0],j*4);
    if(!s.space){const q=r*4+k;P.set(c,q*3);E.set(e,q*3);N.set(nn,q*3);L.set([R,MK.RIP[s.level]||40,MK.PER[s.level]||3,ph],q*4)}});
   I.push(i*4,i*4+1,i*4+2,i*4,i*4+2,i*4+3);if(!s.space){const b=r*4;J.push(b,b+1,b+2,b,b+2,b+3);r++}
@@ -1022,7 +1042,7 @@ MK.set=list=>{if(!MK.init()){setTimeout(()=>MK.set(list),150);return}
  const g=MK.rip.geometry,A=MK.Attr;g.setAttribute('position',new A(P.slice(0,r*12),3));g.setAttribute('aO',new A(RO,2));g.setAttribute('aE',new A(E.slice(0,r*12),3));
  g.setAttribute('aN',new A(N.slice(0,r*12),3));g.setAttribute('aC',new A(RC,3));g.setAttribute('aL',new A(L.slice(0,r*16),4));g.setAttribute('aF',new A(RF,4));MK.F=g.attributes.aF.array;g.setAttribute('aS',new A(new Float32Array(r*8),2));for(const m of MK.L)MK.pingPut(m);g.setAttribute('aD',new A(new Float32Array(r*4).fill(1),1));MK.RD=g.attributes.aD.array;g.setIndex(J);MK.rip.visible=r>0;
  const b=MK.br.geometry;b.setAttribute('position',new A(Q,3));b.setAttribute('aO',new A(O,2));b.setAttribute('aC',new A(new Float32Array(list.flatMap(s=>{const h=CATS[s.cat].c,col=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);return [...col,...col,...col,...col]})),3));
- b.setAttribute('aK',new A(K,4));b.setAttribute('aD',new A(new Float32Array(n*4).fill(1),1));b.setAttribute('aT',new A(new Float32Array(n*16),4));b.setIndex(I);MK.K=b.attributes.aK.array;MKS.labels();if(MK.stkReset)MK.stkReset();MK.D=b.attributes.aD.array;/* aD: per-marker dim (stacks), 1 = full *//* the attribute class copies its array: write to its own */MK.sel=S.story;MK.br.visible=n>0;lastCam=''};
+ b.setAttribute('aK',new A(K,4));b.setAttribute('aD',new A(new Float32Array(n*4).fill(1),1));b.setAttribute('aT',new A(new Float32Array(n*16),4));b.setIndex(I);MK.K=b.attributes.aK.array;MKS.labels();if(MK.stkReset)MK.stkReset();MK.D=b.attributes.aD.array;MK.stk=null;MK.fi=-1;MK.dimPut();/* aD: per-marker dim, 1 = full *//* the attribute class copies its array: write to its own */MK.sel=S.story;MK.br.visible=n>0;lastCam=''};
 /* the story under a screen point: nearest marker that is in view, within its reach R (a little more on touch screens) */
 MK.at=(cx,cy)=>{MKS.hit=false;if(!MK.L.length||!MK.br||!MK.br.visible)return null;const tg=MKS.at(cx,cy);if(tg){MKS.hit=true;return tg}/* a tag can lie within a neighbour's reach: the tag wins */const cam=world.camera(),r=world.renderer().domElement.getBoundingClientRect(),v=cam.position.clone();
  let best=null,bd=1e9;for(const m of MK.L){if(!m.on)continue;v.set(...m.c).project(cam);const sx=r.left+(v.x+1)/2*r.width,sy=r.top+(1-v.y)/2*r.height,d=Math.hypot(sx-cx,sy-cy),lim=Math.max(m.R*1.3,mobile()?22:14);
@@ -1036,12 +1056,15 @@ MK.groups=pts=>{const p=pts.map((_,i)=>i),f=i=>p[i]===i?i:(p[i]=f(p[i]));/* unio
 /* the stack (2+ in-view markers, biggest story first) holding the marker under a screen point; null for a lone marker */
 MK.stackAt=(cx,cy)=>{const hit=MK.at(cx,cy);if(!hit||MKS.hit)return null;/* a callout tag names one story */const L=MK.L.filter(m=>m.on),
  g=MK.groups(L.map(m=>{const [x,y]=MK.scr(m);return {x,y,R:m.R}})).find(g=>g.some(i=>L[i].s===hit));return g&&g.length>1?sorted(g.map(i=>L[i].s)):null};
-/* fade a stack's markers except the focused one (tag + ripple) and draw the focused one last; null clears. One small upload, no repaint */
-MK.setDim=(list,focus)=>{if(!MK.D)return;const set=list?new Set(list):null,D=MK.D,RD=MK.RD;let fi=-1;
- MK.L.forEach((m,i)=>{const d=set&&set.has(m.s)&&m.s!==focus?MK.DIM:1;if(m.s===focus)fi=i;for(let k=0;k<4;k++)D[i*4+k]=d;if(m.ri>=0)for(let k=0;k<4;k++)RD[m.ri*4+k]=d});
- const b=MK.br.geometry,ix=b.index.array;let q=0;const put=i=>{const v=i*4;ix.set([v,v+1,v+2,v,v+2,v+3],q);q+=6};
- MK.L.forEach((m,i)=>{if(i!==fi)put(i)});if(fi>=0)put(fi);
- b.attributes.aD.needsUpdate=true;b.index.needsUpdate=true;if(MK.rip.geometry.attributes.aD)MK.rip.geometry.attributes.aD.needsUpdate=true};
+/* how strongly each marker (tag + ripple) is drawn. While a story is selected all others fade back to FADE over 0.3 s (m.sd, eased in MK.track);
+   a hovered stack shows its focused marker in full and the rest of it at DIM. The focused one, else the selected one, is drawn last. Small uploads, no repaint. */
+MK.want=m=>S.story&&!S.play&&m.s!==S.story?MK.FADE:1;
+MK.setDim=(list,focus)=>{MK.stk=list?{set:new Set(list),focus}:null;MK.dimPut()};
+MK.dimPut=()=>{if(!MK.D)return;const k=MK.stk,D=MK.D,RD=MK.RD,last=k?k.focus:S.story;let fi=-1;
+ MK.L.forEach((m,i)=>{const d=k&&m.s===k.focus?1:k&&k.set.has(m.s)?MK.DIM:m.sd;if(m.s===last)fi=i;for(let k=0;k<4;k++)D[i*4+k]=d;if(m.ri>=0)for(let k=0;k<4;k++)RD[m.ri*4+k]=d});
+ const b=MK.br.geometry;b.attributes.aD.needsUpdate=true;if(MK.rip.geometry.attributes.aD)MK.rip.geometry.attributes.aD.needsUpdate=true;if(fi===MK.fi)return;MK.fi=fi;
+ const ix=b.index.array;let q=0;const put=i=>{const v=i*4;ix.set([v,v+1,v+2,v,v+2,v+3],q);q+=6};
+ MK.L.forEach((m,i)=>{if(i!==fi)put(i)});if(fi>=0)put(fi);b.index.needsUpdate=true};
 MK.dimOf=s=>{const i=MK.L.findIndex(m=>m.s===s);return i<0||!MK.D?null:MK.D[i*4]};
 /* ---------- ARCS: "launch track" ----------
    Each arc draws out from the story's location with a white-hot head, holds, then retracts into the target country (5 s cycle that
@@ -1317,16 +1340,45 @@ const FIT=.62;
 function landBox(f){if(f._lb)return f._lb;const g=f.geometry,P=g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:[],D=Math.PI/180;
  const pc=P.map(p=>{const r=p[0];let a=0;for(let i=0,j=r.length-1;i<r.length;j=i++)a+=(r[j][0]-r[i][0])*(r[j][1]+r[i][1]);const la=r.reduce((t,q)=>t+q[1],0)/r.length;return {r,a:Math.abs(a/2)*Math.cos(la*D)}});
  if(!pc.length)return f._lb=null;const tot=pc.reduce((t,q)=>t+q.a,0),big=pc.reduce((m,q)=>q.a>m.a?q:m),use=big.a>=tot/2?[big]:pc,ref=big.r[0][0];
- const b=[1e9,1e9,-1e9,-1e9];for(const q of use)for(const [x,y] of q.r){const l=((x-ref+540)%360)-180;b[0]=Math.min(b[0],l);b[2]=Math.max(b[2],l);b[1]=Math.min(b[1],y);b[3]=Math.max(b[3],y)}
+ f._lr=use.map(q=>q.r);const b=[1e9,1e9,-1e9,-1e9];for(const q of use)for(const [x,y] of q.r){const l=((x-ref+540)%360)-180;b[0]=Math.min(b[0],l);b[2]=Math.max(b[2],l);b[1]=Math.min(b[1],y);b[3]=Math.max(b[3],y)}
  return f._lb={w:(b[2]-b[0])/2*Math.cos((b[1]+b[3])/2*D)*D,h:(b[3]-b[1])/2*D}}/* half width / half height, radians of arc */
 function fitAlt(f){const lb=landBox(f);return lb?fitBox(lb.w,lb.h):Math.min(S.alt,1.8)}
-function fitBox(w,h){const tv=Math.tan(world.camera().fov*Math.PI/360),H=Math.max(1,world.renderer().domElement.clientHeight),
- bar=$('header').offsetHeight+$('footer').offsetHeight,
- vw=mobile()?innerWidth:innerWidth-briefW()-(($('#side').offsetWidth||0)+12),/* the map left uncovered by the panels (offset() centres the globe in it) */
- vh=innerHeight-bar-(mobile()?SH.px():0),
+/* the map left uncovered by the panels, in px (offset() centres the globe in it) */
+function freeMap(){return [mobile()?innerWidth:innerWidth-briefW()-(($('#side').offsetWidth||0)+12),innerHeight-$('header').offsetHeight-$('footer').offsetHeight-(mobile()?SH.px():0)]}
+function fitBox(w,h){const tv=Math.tan(world.camera().fov*Math.PI/360),H=Math.max(1,world.renderer().domElement.clientHeight),[vw,vh]=freeMap(),
  alt=(t,T)=>{t=Math.min(Math.max(t,.0005),1.4);return Math.sin(t)/(FIT*T)-1+Math.cos(t)};
  return Math.min(3,Math.max(.15,alt(w,tv*Math.max(120,vw)/H),alt(h,tv*Math.max(120,vh)/H)))}/* .15 = controls.minDistance 115 */
 function fly(lat,lng,alt=1.55){ctr.autoRotate=false;world.pointOfView({lat,lng,altitude:alt},1300)}
+/* ---- a story's view: all its countries and its own location, in the free part of the map ----
+   Points are unit vectors. landPts: a country's main land (landBox) as the 16 outermost points of its outline, and their middle.
+   aimAt: a camera that shows every point: as low as it can be while all of them face it (m; lowest alone would push countries to the edge of the globe,
+   where they look small), with their box about in the middle of the free map below the title panel and the first point, the story's location, not
+   too far out. A coarse grid over
+   the globe, then smaller and smaller steps around the best spot (about 200 tries, under 2 ms). From distance 1+a a point (x, y, z in the
+   camera's axes) shows at x/(1+a-z), and is on the near side while z > 1/(1+a). */
+const V3={of(lat,lng){const D=Math.PI/180;return [Math.cos(lat*D)*Math.cos(lng*D),Math.cos(lat*D)*Math.sin(lng*D),Math.sin(lat*D)]},dot:(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],
+ unit(v){const l=Math.hypot(...v)||1;return v.map(x=>x/l)},mix:(a,b,k)=>V3.unit(a.map((v,i)=>v+(b[i]-v)*k)),mid:L=>V3.unit([0,1,2].map(i=>L.reduce((t,p)=>t+p[i],0))),
+ axes(c){const e=V3.unit([-c[1],c[0],0]);return [e,[c[1]*e[2]-c[2]*e[1],c[2]*e[0]-c[0]*e[2],c[0]*e[1]-c[1]*e[0]]]}};
+function landPts(f){if(f._fp)return f._fp;landBox(f);const A=(f._lr||[[f.properties.c]]).flatMap(r=>r.map(([x,y])=>V3.of(y,x))),[e,u]=V3.axes(V3.mid(A)),p=[];
+ for(let i=0;i<16;i++){const a=i*Math.PI/8,d=e.map((v,j)=>v*Math.cos(a)+u[j]*Math.sin(a));let b=null,m=-9;for(const q of A){const w=V3.dot(q,d);if(w>m){m=w;b=q}}p.push(b)}
+ return f._fp={p,c:V3.mid(p)}}
+function aimAt(P,low){const H=Math.max(1,world.renderer().domElement.clientHeight),tv=Math.tan(world.camera().fov*Math.PI/360)/H,E=$('#stt'),[vw,vh]=freeMap(),t=Math.min(E.offsetHeight?E.offsetHeight+12:0,Math.max(0,vh-160)),
+  K=.74,X=tv*Math.max(120,vw)*K,yc=-tv*t,Y=tv*Math.max(120,vh-t)*K,up=Math.max(Y*.3,Y+yc),dn=Y-yc,LAT=56;/* no closer to a pole: the map is hard to read there */
+ const at=(lat,lng)=>{const c=V3.of(lat,lng),[e,u]=V3.axes(c);let a=low,m=1,x0=9,x1=-9,y0=9,y1=-9;
+  for(const p of P){const x=V3.dot(p,e),y=V3.dot(p,u),z=V3.dot(p,c);if(z<m)m=z;if(m>=.15)a=Math.max(a,Math.abs(x)/X-1+z,(y>0?y/up:-y/dn)-1+z,1/(z-.1)-1)}
+  if(m<.15)return {s:100-m,a:99};/* round the back: the less, the better */
+  for(const p of P){const d=1+a-V3.dot(p,c),x=V3.dot(p,e)/d,y=V3.dot(p,u)/d;x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)}
+  return {s:a+.35*a*(Math.abs(x0+x1)/2+Math.abs((y0+y1)/2-yc))+3*(1-m)+.5*(1-V3.dot(P[0],c)),a,lat,lng}};
+ let b={s:1e9};const go=(lat,lng)=>{if(Math.abs(lat)>LAT)return false;const v=at(lat,lng);if(v.s>=b.s)return false;b={lat,lng,...v};return true};
+ for(let l=-50;l<=50;l+=25)for(let g=-180;g<180;g+=20)go(l,g);
+ for(let d=12;d>.04;d/=2)for(let n=0;n<12;n++){const {lat,lng}=b,w=d/Math.cos(lat*Math.PI/180);let hit=false;for(const [i,j] of [[0,1],[0,-1],[1,0],[-1,0],[1,1],[1,-1],[-1,1],[-1,-1]])hit=go(lat+i*d,lng+j*w)||hit;if(!hit)break}
+ return {lat:b.lat,lng:((b.lng+540)%360+360)%360-180,altitude:b.a}}
+/* whole countries while they fit from a moderate height; when they lie far apart their inner halves, then their centres, so none is squeezed against
+   the edge of the globe; else without the country farthest from the story, and so on (the arcs still lead there). [share of the country, highest camera] */
+function storyView(s){const o=V3.of(s.lat,s.lng),T=mobile()?[[1,3],[.5,3.6],[0,5.8]]:[[1,2],[.5,2.4],[0,2.8]];let F=[...new Set(s.countries)].map(n=>S.byName[n]).filter(Boolean).map(landPts).sort((a,b)=>V3.dot(b.c,o)-V3.dot(a.c,o));
+ for(;F.length;F=F.slice(0,-1))for(const [k,max] of T){const v=aimAt([o,...F.flatMap(f=>k?f.p.map(p=>V3.mix(f.c,p,k)):[f.c])],s.space?2.1:.6);if(v.altitude<=max)return v}
+ return null}
+function storyFly(s){const v=STT.zoom&&storyView(s);if(v)fly(v.lat,v.lng,v.altitude);else fly(s.lat,s.lng,s.space?2.1:1.5)}
 function openStory(s,go){cmpLeave();ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel)confLeave();tradeLeave();const prev=S.country;S.story=s;drawPolys();if(newsMode())newsArcs();S.country=null;sancSync();TAG.set([]);blip(980,.07);
  const c=CATS[s.cat].c;$('#sidehead').textContent=s.space?'STORY · ORBIT':'STORY';
  $('#card').innerHTML=`${THR.bar()}<div class="cat" style="--c:${c}"><i></i>${esc(CATS[s.cat].n)} · ${pips(s.level,c)}</div>
@@ -1336,7 +1388,7 @@ function openStory(s,go){cmpLeave();ARMS.hide();if(S.ally)S.ally.sel=null;if(S.s
  <div class="lbl">COUNTRIES INVOLVED</div><div class="cts">${s.countries.map(n=>`<button class="ct" style="--c:${c}" data-country="${esc(n)}">${esc(n)}</button>`).join('')}</div>${confStoryLinks(s)}${tradeStoryLinks(s)}
  <div class="lbl">SOURCES</div><div class="src">${s.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}<span>open ↗</span></a>`).join('')}</div>
  <div class="soon" style="margin-top:14px">${esc(S.news.note||'')}</div>`;
- openSide();renderList();hlRedraw(prev,null);S.res.dash=false;resSync();if(go)fly(s.lat,s.lng,s.space?2.1:1.5)}
+ openSide();renderList();hlRedraw(prev,null);S.res.dash=false;resSync();if(go)requestAnimationFrame(()=>{if(S.story===s&&!S.play)storyFly(s)})}/* a frame later: working out the view needs the new layout, and the click has done enough */
 function fmtLL(lat,lng){return `${Math.abs(lat).toFixed(2)}°${lat>=0?'N':'S'} ${Math.abs(lng).toFixed(2)}°${lng>=0?'E':'W'}`}
 /* ---------- country panel: News + Politics ---------- */
 const POS=['far-left','left','centre-left','centre','centre-right','right','far-right'];
@@ -2007,7 +2059,7 @@ function resPieHTML(D){const k=mobile()?4:6,M=resMap().m,cut=D.rows.length>k+1?k
  <div class="rps"><a href="https://comtradeplus.un.org" target="_blank" rel="noopener">UN Comtrade</a> ${ys}, as reported by ${D.imp?'the importer':'the buyers'}</div>`}
 /* brings the panel in line with the selection; called with every legend redraw, does nothing while the state is the same */
 function resPie(){const E=$('#respie'),D=S.mode==='res'&&RES&&!S.cmp.open&&!S.el&&!S.res.dash?resShare(S.country):null,key=D?[D.c.id,S.res.view,D.n,mobile()].join('|'):null;
- if(!D||key===RPIE.off){if(!E.hidden){if(BOOT.on)BOOT.finish();E.hidden=true;hideTip();if(mobile())offset()}RPIE.key=RPIE.D=null;return}
+ if(!D||key===RPIE.off){if(!E.hidden){if(BOOT.on&&BOOT.el===E)BOOT.finish();E.hidden=true;hideTip();if(mobile())offset()}RPIE.key=RPIE.D=null;return}
  if(key===RPIE.key)return;const ph=RPIE.key&&RPIE.key.replace(/\|\w+$/,'')===key.replace(/\|\w+$/,'');RPIE.key=key;RPIE.D=D;E.classList.remove('hv');E.innerHTML=resPieHTML(D);E.hidden=false;if(mobile())offset();if(!ph)BOOT.pop(E)}
 {const E=$('#respie'),mark=j=>{E.classList.toggle('hv',j!=null);for(const e of E.querySelectorAll('[data-ri]'))e.classList.toggle('on',e.dataset.ri===j)};
  const over=e=>{const g=e.target.closest('[data-ri]');mark(g?g.dataset.ri:null);if(!g||mobile()||e.pointerType==='touch'){hideTip();return}
@@ -3142,12 +3194,15 @@ document.querySelectorAll('input[name=stackwheel]').forEach(r=>r.addEventListene
 /* selected-story animation (MK.U.uS, atlas-selanim): 2 wide dot field (default), 1 small dot field, 3 scanning dots; a uniform, no rebuild */
 document.querySelector(`input[name=selanim][value="${MK.U.uS.value}"]`).checked=true;
 document.querySelectorAll('input[name=selanim]').forEach(r=>r.addEventListener('change',()=>{MK.U.uS.value=+r.value;try{localStorage.setItem('atlas-selanim',r.value)}catch(e){}blip(820,.04)}));
+/* selected story: its title on the map (atlas-storytitle) and the camera on all its countries (atlas-storyzoom); a change shows at once */
+for(const [id,k,key,go] of [['#sttb','on','atlas-storytitle',STT.sync],['#stzb','zoom','atlas-storyzoom',()=>{if(S.story&&!S.play&&!S.eln)storyFly(S.story)}]]){const b=$(id),show=()=>{b.setAttribute('aria-pressed',STT[k]);b.textContent=STT[k]?'ON':'OFF'};show();
+ b.addEventListener('click',()=>{STT[k]=!STT[k];show();try{localStorage.setItem(key,STT[k]?'on':'off')}catch(e){}go();blip(820,.04)})}
 /* temporary: how fast the name tag's entrance plays (TAG.speed, atlas-tagspeed); letting go of the slider replays it */
 {const r=$('#tagspeed'),show=()=>{$('#tagspeedv').textContent=TAG.speed.toFixed(2)+'×'};try{const v=+localStorage.getItem('atlas-tagspeed');if(v>=.25&&v<=3)TAG.speed=v}catch(e){}r.value=TAG.speed;show();
  r.addEventListener('input',()=>{TAG.speed=+r.value;show()});
  r.addEventListener('change',()=>{try{localStorage.setItem('atlas-tagspeed',r.value)}catch(e){}TAG.replay()});
  $('#tagreplay').addEventListener('click',()=>{TAG.replay();blip(820,.04)})}
-MK.stkReset=()=>{if(STK.card){STK.card=false;mkCard.hidden=true}STK.list=null;STK.key='';STK.i=0;STK.acc=0;mkKey='';mkCur=null;mkTip.hidden=true};/* MK.set rebuilt the markers (all undimmed) */
+MK.stkReset=()=>{if(STK.card){STK.card=false;mkCard.hidden=true}STK.list=null;STK.key='';STK.i=0;STK.acc=0;mkKey='';mkCur=null;mkTip.hidden=true};/* MK.set rebuilt the markers (no stack dimmed) */
 function mkTipShow(){const f=STK.list?STK.list[STK.i]:mkCur;mkTip.hidden=!f;if(!f){mkKey='';return}
  const key=f.id+'#'+STK.key+'#'+STK.i+'#'+S.wheel;if(key===mkKey)return;mkKey=key;
  mkTip.innerHTML=`${esc(f.headline)}<small>${esc(f.place)} · ${esc(CATS[f.cat].n)}</small>`+(STK.list?`<div class="stk">◂ ${STK.i+1} / ${STK.list.length} ▸ <span>${S.wheel==='shift'?'⇧ scroll':'scroll'}</span></div>`:'')}
@@ -3338,7 +3393,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-cmpt],[dat
 /* a change of what the globe should show ends the comparison (the pins stay in the tray) */
 for(const s of ['#ind','#wpv','#resc'])$(s).addEventListener('change',()=>{if(S.cmp.open)closeSide()});
 addEventListener('resize',()=>{if(S.cmp.pins.length)cmpTray()});
-window.__atlas={MUS,get AC(){return AC},MKS,get thr(){return THR},demo:DEMO_API,eln:ELN,un:{UN,UNC,q:UNQ,row:unRow,open:unOpen,set:unSet,same:unSame,tip:unTip},sanc:{loaded:()=>!!SANC,state:sancState,targets:sancTargets,arcs:sancArcs,setYear:sancSetYear,open:openSender,_stats:SANC_STATS,_setData:d=>{SANC=JSON.parse(JSON.stringify(d));sancIndex();sancRefresh()}},trade:{TR,loaded:()=>!!CKP,data:()=>CKP,open:openGate,flow:tradeFlow,tipHTML:n=>TR.cTip(n),_setData:(a,t,l)=>trdSet(a,t,l)},res:{loaded:()=>!!RES,data:()=>RES,set:resSet,map:()=>Object.fromEntries(resMap().m),links:n=>{const L=resLinks(n);return L&&{kind:L.kind,m:[...L.m]}},arcs:resArcs,tip:resTip,share:resShare,pie:RPIE,open:openRes,_q:RESQ,_setData:d=>{resUse(JSON.parse(JSON.stringify(d)));resRefresh();resFull();resSetArcs()}},rel:{REL,set:relSet,pick:relPick,links:relPair,ready:relReady},S,FIND,ECAL,fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,setMode,cmp:CMP,sideOn,STK,openStory,openCountry,wp:{loaded:()=>!!(WP&&POL),row:wpRow,key:wpKey,years:wpYears,tipHTML:wpTipHTML,setView:wpSetView,_setData:d=>{WP=JSON.parse(JSON.stringify(d));wpRefresh()}},conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
+window.__atlas={STT,storyView,landPts,MUS,get AC(){return AC},MKS,get thr(){return THR},demo:DEMO_API,eln:ELN,un:{UN,UNC,q:UNQ,row:unRow,open:unOpen,set:unSet,same:unSame,tip:unTip},sanc:{loaded:()=>!!SANC,state:sancState,targets:sancTargets,arcs:sancArcs,setYear:sancSetYear,open:openSender,_stats:SANC_STATS,_setData:d=>{SANC=JSON.parse(JSON.stringify(d));sancIndex();sancRefresh()}},trade:{TR,loaded:()=>!!CKP,data:()=>CKP,open:openGate,flow:tradeFlow,tipHTML:n=>TR.cTip(n),_setData:(a,t,l)=>trdSet(a,t,l)},res:{loaded:()=>!!RES,data:()=>RES,set:resSet,map:()=>Object.fromEntries(resMap().m),links:n=>{const L=resLinks(n);return L&&{kind:L.kind,m:[...L.m]}},arcs:resArcs,tip:resTip,share:resShare,pie:RPIE,open:openRes,_q:RESQ,_setData:d=>{resUse(JSON.parse(JSON.stringify(d)));resRefresh();resFull();resSetArcs()}},rel:{REL,set:relSet,pick:relPick,links:relPair,ready:relReady},S,FIND,ECAL,fitAlt,world,HI,MK,MAP,ARC,RV,ARMS,sorted,closeSide,setMode,cmp:CMP,sideOn,STK,openStory,openCountry,wp:{loaded:()=>!!(WP&&POL),row:wpRow,key:wpKey,years:wpYears,tipHTML:wpTipHTML,setView:wpSetView,_setData:d=>{WP=JSON.parse(JSON.stringify(d));wpRefresh()}},conf:{loaded:()=>!!CONF,sideCol:confSideCol,data:()=>CONF,confDur,confDurText,confTierOf,deselect:confDeselect,open:openConflict,state:()=>({sel:S.conf.sel,areasReady:!!S.conf.areasReady,last:CONF_STATS.last}),_stats:CONF_STATS,_setData:d=>{CONF=JSON.parse(JSON.stringify(d));confIndex();if(S.mode==='conf'){renderList();renderFilters();drawPolys()}}},ally:{loadAlly,allyGroup,allyStatus,allyMembers,allyState,allySetYear,_stats:ALLY_STATS,_refresh:()=>allyRefresh(),_setData:d=>{ALLY=JSON.parse(JSON.stringify(d));allyIndex();allyRefresh()}}};
 function stopEl(){if(!S.el)return;S.el=null;ARMS.suspend(false);hideTip();drawPolys();renderFilters();document.body.classList.remove('elon');refreshElButtons()}
 function refreshElButtons(){document.querySelectorAll('[data-elmap]').forEach(b=>b.setAttribute('aria-pressed',!!(S.el&&S.el.country===S.country&&S.el.kind===b.dataset.elmap)))}
 function drawEl(x,k){const E=S.el;if(!E||!E.regs)return;x.lineJoin='round';
@@ -3651,7 +3706,7 @@ addEventListener('pointerdown',e=>{if(CAL.on()&&!e.target.closest('#cal,#day'))C
    (screen readers have it all from the start; a browser without CSS highlights gets the flicker only), and lines, flashes and carets sit on
    their own layer, #bootfx. A list or clock redrawn half-way simply shows its new text. The first click, key, wheel or touch ends it and
    then does its job as usual. Only what is on screen takes part. A page that sets window.__atlasBoot='skip' before loading starts without it (tests). */
-const BOOT={on:false,ms:0,an:[],tx:[],t0:0,raf:0,tm:0,hl:null,fx:null,q:null,
+const BOOT={on:false,el:null,ms:0,an:[],tx:[],t0:0,raf:0,tm:0,hl:null,fx:null,q:null,
  calm:()=>matchMedia('(prefers-reduced-motion:reduce)').matches,
  EV:['pointerdown','touchstart','wheel','keydown','click','input','change','resize'],
  /* [seconds, opacity] of an element; the same beats for its white flash */
@@ -3677,13 +3732,13 @@ const BOOT={on:false,ms:0,an:[],tx:[],t0:0,raf:0,tm:0,hl:null,fx:null,q:null,
   on($('.tlabel'),.9);on($('#track'),1.2,{dark:true});
   MK.next=Math.max(MK.next,MK.now()+1.3);/* the stories lock on over the globe while their headlines type */
   BOOT.go()},
- /* a panel that opens later powers on the same way: frame, surface, then its lines of text and the pie's slices one by one */
- pop(E){BOOT.finish();if(window.__atlasBoot==='skip'||document.hidden)return;BOOT.on=true;
+ /* a panel that opens later (E: trade panel, story title) powers on the same way: frame, surface, then its lines of text ([data-pop]) and the pie's slices one by one */
+ pop(E){BOOT.finish();if(window.__atlasBoot==='skip'||document.hidden)return;BOOT.on=true;BOOT.el=E;
   if(BOOT.calm()){BOOT.run(E,[{opacity:0},{opacity:1}],0,.3);BOOT.end(.4);return}
   BOOT.layer();BOOT.frame(BOOT.rect(E),0);BOOT.run(E,[{opacity:0},{opacity:1}],.2,.25);let t=.3;
-  for(const e of E.querySelectorAll('.rph>*,.rpt'))BOOT.light(e,t+=.06);
+  for(const e of E.querySelectorAll('.rph>*,.rpt,[data-pop]'))BOOT.light(e,t+=.06);
   E.querySelectorAll('.rpr>*').forEach((e,i)=>BOOT.light(e,.6+i*.09));E.querySelectorAll('.rpb g').forEach((e,i)=>BOOT.light(e,.6+i*.09,{dark:true}));
-  BOOT.light(E.querySelector('.rps'),1.1);BOOT.go()},
+  E.querySelectorAll('.rps').forEach(e=>BOOT.light(e,1.1));BOOT.go()},
  layer(){const fx=BOOT.fx=document.createElement('div');fx.id='bootfx';fx.setAttribute('aria-hidden','true');BOOT.hl=window.Highlight&&CSS.highlights?new Highlight():null;BOOT.q=document.createRange()},
  rect(e){const r=e.getBoundingClientRect();return {x:r.left,y:r.top,r:r.right,b:r.bottom}},
  frame(B,t){BOOT.line(B.x,B.y,B.r-B.x,1,t,'0 0');BOOT.line(B.r-1,B.y,1,B.b-B.y,t+.1,'0 0');BOOT.line(B.x,B.b-1,B.r-B.x,1,t,'100% 0');BOOT.line(B.x,B.y,1,B.b-B.y,t+.1,'0 100%')},
@@ -3716,7 +3771,7 @@ const BOOT={on:false,ms:0,an:[],tx:[],t0:0,raf:0,tm:0,hl:null,fx:null,q:null,
   for(const [c,o,x,y,q] of W){if(!o){c.remove();continue}if(q.k!==o){q.k=o;c.style.cssText=`opacity:1;background:${o.col};width:${(o.fs*.58).toFixed(1)}px;height:${(o.fs*1.12).toFixed(1)}px`}
    c.style.transform=`translate(${x.toFixed(1)}px,${(y-o.fs*.56).toFixed(1)}px)`}},
  end(s){BOOT.ms=s*1000;clearTimeout(BOOT.tm);BOOT.tm=setTimeout(BOOT.finish,BOOT.ms)},
- finish(){if(!BOOT.on)return;BOOT.on=false;clearTimeout(BOOT.tm);cancelAnimationFrame(BOOT.raf);for(const t of BOOT.EV)removeEventListener(t,BOOT.skip,{capture:true});
+ finish(){if(!BOOT.on)return;BOOT.on=false;BOOT.el=null;clearTimeout(BOOT.tm);cancelAnimationFrame(BOOT.raf);for(const t of BOOT.EV)removeEventListener(t,BOOT.skip,{capture:true});
   for(const a of BOOT.an)a.cancel();BOOT.an=[];BOOT.tx=[];if(BOOT.hl)CSS.highlights.delete('boottype');BOOT.hl=null;if(BOOT.fx)BOOT.fx.remove();BOOT.fx=null},
  /* cut short: markers still queued for their entrance start now */
  skip(){if(!BOOT.on)return;BOOT.finish();const now=MK.now();MK.next=now;for(const m of MK.L)if(m.t0>now)m.on=undefined}};
