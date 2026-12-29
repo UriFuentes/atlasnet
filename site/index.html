@@ -278,14 +278,14 @@ body.res #count{opacity:.4}body.res .elg{background:rgba(8,11,15,.88)}.rescap{ma
 .rstr{display:flex;justify-content:space-between;gap:14px;margin:3px 0}.rstr span{color:var(--dim)}.rstr b{font:500 12px "IBM Plex Mono",monospace;white-space:nowrap}#eltip .rn{display:block;color:var(--dim)}
 @media (max-width:760px){body.res .legend{display:flex;left:12px;right:12px;bottom:calc(var(--tick) + 66px)}body.res #brief.up~.legend,body.res.sideopen .legend{display:none}body.res .elg{min-width:0;width:100%}body.res .legend .resk span{display:inline-flex}.rescap{max-width:none}#resc{max-width:44vw}}
 @media (max-width:480px){body.res .brand{display:none}.ctrl select#resc{flex:0 1 160px;min-width:0;max-width:none}body.res .ctrl select#mode{flex:0 0 96px;max-width:none}}
-/* the selected story's title on the map (STT); it only shows, so the globe can be dragged through it */
-#stt{position:fixed;top:calc(var(--top) + 12px);left:calc(var(--left) + 24px);max-width:min(460px,calc(100vw - var(--left) - var(--right) - 48px));z-index:13;padding:11px 14px 13px;background:rgba(8,11,15,.92);border:1px solid var(--line);border-radius:10px;pointer-events:none}
-#stt[hidden],body:is(.eln,.cmp,.play) #stt{display:none}body:has(#elnb:not([hidden])) #stt{top:calc(var(--top) + 64px)}
+/* the selected story's title on the map: STT.move places it beside the story; it only shows, so the globe can be dragged through it */
+#stt{position:fixed;top:0;left:0;width:max-content;will-change:transform;max-width:min(460px,calc(100vw - var(--left) - var(--right) - 48px));z-index:13;padding:11px 14px 13px;background:rgba(8,11,15,.92);border:1px solid var(--line);border-radius:10px;pointer-events:none}
+#stt[hidden],body:is(.eln,.cmp,.play) #stt{display:none}
 .sttm{display:flex;flex-wrap:wrap;gap:2px 12px;margin-bottom:6px;font:11px/1.5 "IBM Plex Mono",monospace;color:var(--dim)}#stt b{display:block;font-size:19px;line-height:1.26;font-weight:600;text-wrap:balance}
 @media (max-width:980px){#stt{display:none}}/* no map left between the two panels */
-@media (max-width:760px){#stt{display:block;top:calc(var(--top) + 8px);left:8px;right:8px;max-width:none;padding:8px 12px 10px}.sttm{margin-bottom:3px}#stt b{font-size:15px}}
+@media (max-width:760px){#stt{display:block;max-width:calc(100vw - 16px);padding:8px 12px 10px}.sttm{margin-bottom:3px}#stt b{font-size:15px}}
 /* the list steps back behind the selected story */
-#list:has(>.item.on[data-id])>.item:not(.on):not(:hover):not(:focus-visible){opacity:.5}
+#list:has(>.item.on[data-id])>.item:not(.on):not(:hover):not(:focus-visible){opacity:.8}
 /* trade panel (RPIE): a country's exports or imports of the commodity by partner */
 #respie{position:fixed;top:calc(var(--top) + 12px);left:calc(var(--left) + 24px);width:330px;max-width:calc(100vw - var(--left) - var(--right) - 48px);z-index:13;padding:0 12px 10px;background:rgba(8,11,15,.92);border:1px solid var(--line);border-radius:10px;font:12px "IBM Plex Mono",monospace;color:var(--ink)}
 #respie[hidden],body:is(.eln,.elon,.play) #respie{display:none}body:has(#elnb:not([hidden])) #respie{top:calc(var(--top) + 64px)}
@@ -648,11 +648,49 @@ SH.set=px=>{SH.f=Math.min(SH.hi(),Math.max(SH.lo(),px))/innerHeight;offset()};
 function briefW(){return S.cmp.open||S.eln?0:($('#brief').offsetWidth||0)+12}
 /* STT: a selected story's title in a panel on the map, powered on like the start screen (BOOT.pop). offset() calls sync, because everything that
    opens, replaces or closes a story ends there. It repeats the card's heading, so screen readers skip it. Settings: atlas-storytitle; zoom = the
-   camera takes in all the story's countries (storyView), atlas-storyzoom. */
-const STT={on:true,zoom:true,s:null,
+   camera takes in all the story's countries (storyView), atlas-storyzoom.
+   The panel belongs to the story's location and moves with it (move, once a frame), but never leaves the free part of the map: when the location
+   goes out of view or behind the globe, the panel waits at the edge nearest to it. pick chooses its side four times a second: close to the
+   location, off the story's countries, arcs and the other markers, clear of the legend and the like; it changes sides only for a clearly better one
+   and glides there. While the camera flies to a story, and while the title types, it already stands where it will end up. */
+const STT={on:true,zoom:true,s:null,due:false,cam:null,till:0,hold:false,o:[0,0],q:null,d:[0,0],t0:0,p:null,last:0,w:0,h:0,R:null,B:[],
  sync(){const E=$('#stt'),s=STT.on&&S.story&&!S.play&&!S.eln&&!S.cmp.open?S.story:null;if(s===STT.s)return;STT.s=s;MKS.last=0;
-  if(!s){if(BOOT.on&&BOOT.el===E)BOOT.finish();E.hidden=true;return}
-  const c=CATS[s.cat];E.innerHTML=`<div class="sttm"><span class="cat" style="--c:${c.c}" data-pop><i></i>${esc(c.n)}</span><span data-pop>${esc(s.place)}</span></div><b data-pop>${esc(s.headline)}</b>`;E.hidden=false;BOOT.pop(E)}};
+  if(!s){STT.due=false;if(BOOT.on&&BOOT.el===E)BOOT.finish();E.hidden=true;return}
+  const c=CATS[s.cat];E.innerHTML=`<div class="sttm"><span class="cat" style="--c:${c.c}" data-pop><i></i>${esc(c.n)}</span><span data-pop>${esc(s.place)}</span></div><b data-pop>${esc(s.headline)}</b>`;
+  E.style.visibility='hidden';E.hidden=false;STT.due=true;STT.cam=null;requestAnimationFrame(()=>requestAnimationFrame(STT.show))},/* openStory shows it a frame earlier, once it knows where the camera goes */
+ show(){if(!STT.due)return;const E=$('#stt');STT.due=false;E.style.visibility='';STT.p=STT.q=null;STT.last=0;if(!STT.cam)STT.cam=world.pointOfView();STT.hold=true;STT.move();BOOT.pop(E)},
+ /* the camera is on its way there */
+ fly(v){STT.cam=v;STT.till=performance.now()+1400;STT.last=0},
+ /* where points of the globe (unit vectors, r = distance from its centre) show on the page for a camera {lat,lng,altitude}; those behind the globe
+    show at its rim, with false */
+ view(v){const H=Math.max(1,world.renderer().domElement.clientHeight),c=V3.of(v.lat,v.lng),[e,u]=V3.axes(c),d=1+v.altitude,F=H/2/Math.tan(world.camera().fov*Math.PI/360),[ox,oy]=world.globeOffset(),
+   X=innerWidth/2+ox,Y=H/2+oy,rim=Math.sqrt(1-1/d/d);
+  return (p,r=1)=>{let x=V3.dot(p,e)*r,y=V3.dot(p,u)*r,z=V3.dot(p,c)*r;const on=z>1/d||r>1&&Math.hypot(x,y)>rim;if(!on){const l=Math.hypot(x,y)||1;x*=rim/l;y*=rim/l;z=1/d}
+   const k=F/Math.max(.02,d-z);return [X+x*k,Y-y*k,on]}},
+ /* the free map [x0,y0,x1,y1], and what else stands on it */
+ room(){const m=mobile(),g=m?8:12,y0=$('header').offsetHeight+($('#elnb').hidden?g:64),l=m?g:briefW()+g,R=[l,y0,innerWidth-(m?g:(sideOn()?$('#side').offsetWidth+12:0)+g),innerHeight-$('footer').offsetHeight-g-(m&&sideOn()?SH.px():0)];
+  STT.B=[...document.querySelectorAll('.legend,#cmptray>*,#respie,#mkcard')].map(e=>e.getBoundingClientRect()).filter(r=>r.width&&r.height).map(r=>[r.left,r.top,r.right,r.bottom]);
+  const E=$('#stt');STT.w=E.offsetWidth;STT.h=E.offsetHeight;return STT.R=R},
+ fit([x,y]){const R=STT.R;return [Math.max(R[0],Math.min(R[2]-STT.w,x)),Math.max(R[1],Math.min(R[3]-STT.h,y))]},
+ loc(at){const s=STT.s;return at(V3.of(s.lat,s.lng),s.space?1.32:1)},
+ /* the best place now, as an offset from the location */
+ pick(at){const s=STT.s,w=STT.w,h=STT.h,[ax,ay]=STT.loc(at),o=V3.of(s.lat,s.lng),P=[];
+  for(const n of new Set(s.countries)){const f=S.byName[n];if(!f)continue;const {p,c}=landPts(f),add=(v,k,r)=>{const q=at(v,r);if(q[2])P.push([q[0],q[1],k])};add(c,1);
+   for(const q of p){add(q,.04);add(V3.mix(c,q,.5),.05)}
+   if(V3.dot(c,o)<.998){const g=Math.acos(Math.max(-1,V3.dot(c,o)));for(const k of [.2,.4,.6,.8])add(V3.mix(o,c,k),.2,1+.12*g*Math.sin(Math.PI*k))}}
+  if(newsMode())for(const m of MK.L)if(m.on&&m.s!==s){const q=at(V3.of(m.s.lat,m.s.lng));if(q[2])P.push([q[0],q[1],.5])}
+  const cost=(d)=>{const [x,y]=STT.fit([ax+d[0],ay+d[1]]),X=x+w,Y=y+h,gap=Math.hypot(Math.max(x-ax,0,ax-X),Math.max(y-ay,0,ay-Y));let t=gap/130+(gap<26?30*(1-gap/26):0);
+   for(const p of P)if(p[0]>x-6&&p[0]<X+6&&p[1]>y-6&&p[1]<Y+6)t+=p[2];
+   for(const b of STT.B)if(b[0]<X&&b[2]>x&&b[1]<Y&&b[3]>y)t+=12;return t};
+  let best=STT.o,c=STT.q?cost(best)-.5:1e9;
+  for(const g of [34,64,110,170,240,320])for(const [i,j] of [[0,-1],[1,-1],[-1,-1],[1,0],[-1,0],[0,1],[1,1],[-1,1]]){const k=i&&j?g*.72:g,d=[i>0?k:i<0?-k-w:-w/2,j>0?k:j<0?-k-h:-h/2],v=cost(d);if(v<c-1e-6){c=v;best=d}}
+  return best},
+ move(){if(!STT.s||STT.due)return;const E=$('#stt'),now=performance.now(),hold=now<STT.till||BOOT.on&&BOOT.el===E,at=STT.view(hold?STT.cam:world.pointOfView());let jump=hold!==STT.hold;STT.hold=hold;
+  if(now-STT.last>250){STT.last=now;const r=String(STT.R);jump=String(STT.room())!==r||jump;if(!STT.w)return;const o=STT.pick(at);if(o!==STT.o){STT.o=o;jump=true}}
+  const [ax,ay]=STT.loc(at),q=STT.q=STT.fit([ax+STT.o[0],ay+STT.o[1]]);
+  if(!STT.p||BOOT.calm())STT.d=[0,0];else if(jump){STT.d=[STT.p[0]-q[0],STT.p[1]-q[1]];STT.t0=now}
+  const k=1-Math.min(1,(now-STT.t0)/450),e=k*k*k,x=q[0]+STT.d[0]*e,y=q[1]+STT.d[1]*e;
+  if(STT.p&&Math.abs(STT.p[0]-x)<.2&&Math.abs(STT.p[1]-y)<.2)return;STT.p=[x,y];const D=devicePixelRatio||1;E.style.transform=`translate(${Math.round(x*D)/D}px,${Math.round(y*D)/D}px)`}};
 try{STT.on=localStorage.getItem('atlas-storytitle')!=='off';STT.zoom=localStorage.getItem('atlas-storyzoom')!=='off'}catch(e){}
 function offset(){STT.sync();let x=0,y=0;const sh=SH.apply();if(mobile()){if(sideOn())y=($('header').offsetHeight+innerHeight-$('footer').offsetHeight-sh+($('#respie').hidden?0:$('#respie').offsetHeight+8))/2-innerHeight/2;/* between the trade panel and the sheet */else if(S.mode==='rel'&&$('#brief').classList.contains('up'))y=($('header').offsetHeight+innerHeight-$('footer').offsetHeight-$('#brief').offsetHeight)/2-innerHeight/2/* the ranked list is up: centre the globe above it */}else{x=briefW()/2;if(sideOn())x-=(($('#side').offsetWidth||0)+12)/2}
  if(S.play)[x,y]=PLAY.off();
@@ -807,7 +845,7 @@ function hiStart(){if(!HI.on||HI.gl)return;const gm=world.globeMaterial();let gr
  /* the old sphere is hidden (the engine does that); only two small caps of it remain for the poles, which Mercator tiles don't reach */
  const G=gl.geometry.constructor;HI.cap=(t0,t1,mat)=>{const g=new G(HI.R*.9995,64,3,0,Math.PI*2,t0,t1-t0),uv=g.attributes.uv,n=uv.count;/* just under the tiles where they overlap */
    for(let i=0;i<n;i++){const iy=Math.floor(i/65);uv.setY(i,1-(t0+(t1-t0)*iy/3)/Math.PI)}const m=new gl.constructor(g,mat);m.rotation.copy(gl.rotation);gl.parent.add(m);return m};
- {const sc=world.scene(),pre=sc.onBeforeRender;sc.onBeforeRender=function(){hiVis();if(pre)return pre.apply(this,arguments)}}/* tile visibility, right before each render */
+ {const sc=world.scene(),pre=sc.onBeforeRender;sc.onBeforeRender=function(){hiVis();STT.move();if(pre)return pre.apply(this,arguments)}}/* tile visibility, right before each render */
  buildBase(null,true);drawPolys();requestAnimationFrame(hiTick);hiBorders()}
 /* tiles blend the colour layer (MAP.cv, equirectangular) into their own shading: one pass instead of a second transparent globe */
 function hiShader(sh){const u=this.userData.ov||[-180,360];sh.uniforms.ovMap={value:MAP.tex};sh.uniforms.ovL0={value:u[0]};sh.uniforms.ovLs={value:u[1]};
@@ -961,7 +999,7 @@ void mks(float t){vec2 p=vP;float r=length(p),k=clamp(t/.55,0.,1.),z=1.-pow(1.-k
    - callout tags: screen-facing (drawn by MKS.glsl). Each frame a short loop over the stories finds which are in view (front side of the
      globe, on screen); a story coming into view locks on (staggered), one leaving plays the lock-on backwards and disappears.
      The selected story shows a halftone dot field (style from Settings, uS). City names touching a marker are left out (drawLabels). three's classes are borrowed from the globe's own objects. */
-const MK={L:[],DIM:.3,FADE:.28,R:[0,16.1,20.7,26.45],RIP:[0,40,52,66],PER:[0,3.4,2.3,1.2],T0:performance.now(),GAP:.2,next:0,U:{uT:{value:0},uU:{value:.25},uV:{value:[1,1]},uS:{value:(()=>{try{const v=+localStorage.getItem('atlas-selanim');return v>=1&&v<=3?v:2}catch(x){return 2}})()},
+const MK={L:[],DIM:.3,FADE:.8,R:[0,16.1,20.7,26.45],RIP:[0,40,52,66],PER:[0,3.4,2.3,1.2],T0:performance.now(),GAP:.2,next:0,U:{uT:{value:0},uU:{value:.25},uV:{value:[1,1]},uS:{value:(()=>{try{const v=+localStorage.getItem('atlas-selanim');return v>=1&&v<=3?v:2}catch(x){return 2}})()},
  uA:{value:1},uN:{value:1},uX:{value:null}},sel:undefined};/* uA = 1 / pixel ratio, uN = rows and uX = texture of the tags' text */
 MK.ll=(lat,lng,r)=>{const D=Math.PI/180,ph=(90-lat)*D,th=(90-lng)*D;return [r*Math.sin(ph)*Math.cos(th),r*Math.cos(ph),r*Math.sin(ph)*Math.sin(th)]};
 MK.now=()=>(performance.now()-MK.T0)/1000;
@@ -1353,9 +1391,8 @@ function fly(lat,lng,alt=1.55){ctr.autoRotate=false;world.pointOfView({lat,lng,a
 /* ---- a story's view: all its countries and its own location, in the free part of the map ----
    Points are unit vectors. landPts: a country's main land (landBox) as the 16 outermost points of its outline, and their middle.
    aimAt: a camera that shows every point: as low as it can be while all of them face it (m; lowest alone would push countries to the edge of the globe,
-   where they look small), with their box about in the middle of the free map below the title panel and the first point, the story's location, not
-   too far out. A coarse grid over
-   the globe, then smaller and smaller steps around the best spot (about 200 tries, under 2 ms). From distance 1+a a point (x, y, z in the
+   where they look small), with their box about in the middle of the free map below a strip as high as the title panel (so there is room for it) and
+   the first point, the story's location, not too far out. A coarse grid over the globe, then smaller and smaller steps around the best spot (about 200 tries, under 2 ms). From distance 1+a a point (x, y, z in the
    camera's axes) shows at x/(1+a-z), and is on the near side while z > 1/(1+a). */
 const V3={of(lat,lng){const D=Math.PI/180;return [Math.cos(lat*D)*Math.cos(lng*D),Math.cos(lat*D)*Math.sin(lng*D),Math.sin(lat*D)]},dot:(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],
  unit(v){const l=Math.hypot(...v)||1;return v.map(x=>x/l)},mix:(a,b,k)=>V3.unit(a.map((v,i)=>v+(b[i]-v)*k)),mid:L=>V3.unit([0,1,2].map(i=>L.reduce((t,p)=>t+p[i],0))),
@@ -1379,7 +1416,7 @@ function aimAt(P,low){const H=Math.max(1,world.renderer().domElement.clientHeigh
 function storyView(s){const o=V3.of(s.lat,s.lng),T=mobile()?[[1,3],[.5,3.6],[0,5.8]]:[[1,2],[.5,2.4],[0,2.8]];let F=[...new Set(s.countries)].map(n=>S.byName[n]).filter(Boolean).map(landPts).sort((a,b)=>V3.dot(b.c,o)-V3.dot(a.c,o));
  for(;F.length;F=F.slice(0,-1))for(const [k,max] of T){const v=aimAt([o,...F.flatMap(f=>k?f.p.map(p=>V3.mix(f.c,p,k)):[f.c])],s.space?2.1:.6);if(v.altitude<=max)return v}
  return null}
-function storyFly(s){const v=STT.zoom&&storyView(s);if(v)fly(v.lat,v.lng,v.altitude);else fly(s.lat,s.lng,s.space?2.1:1.5)}
+function storyFly(s){const v=STT.zoom&&storyView(s)||{lat:s.lat,lng:s.lng,altitude:s.space?2.1:1.5};fly(v.lat,v.lng,v.altitude);STT.fly(v)}
 function openStory(s,go){cmpLeave();ARMS.hide();if(S.ally)S.ally.sel=null;if(S.sanc)S.sanc.sel=null;if(S.conf&&S.conf.sel)confLeave();tradeLeave();const prev=S.country;S.story=s;drawPolys();if(newsMode())newsArcs();S.country=null;sancSync();TAG.set([]);blip(980,.07);
  const c=CATS[s.cat].c;$('#sidehead').textContent=s.space?'STORY · ORBIT':'STORY';
  $('#card').innerHTML=`${THR.bar()}<div class="cat" style="--c:${c}"><i></i>${esc(CATS[s.cat].n)} · ${pips(s.level,c)}</div>
@@ -1389,7 +1426,7 @@ function openStory(s,go){cmpLeave();ARMS.hide();if(S.ally)S.ally.sel=null;if(S.s
  <div class="lbl">COUNTRIES INVOLVED</div><div class="cts">${s.countries.map(n=>`<button class="ct" style="--c:${c}" data-country="${esc(n)}">${esc(n)}</button>`).join('')}</div>${confStoryLinks(s)}${tradeStoryLinks(s)}
  <div class="lbl">SOURCES</div><div class="src">${s.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}<span>open ↗</span></a>`).join('')}</div>
  <div class="soon" style="margin-top:14px">${esc(S.news.note||'')}</div>`;
- openSide();renderList();hlRedraw(prev,null);S.res.dash=false;resSync();if(go)requestAnimationFrame(()=>{if(S.story===s&&!S.play)storyFly(s)})}/* a frame later: working out the view needs the new layout, and the click has done enough */
+ openSide();renderList();hlRedraw(prev,null);S.res.dash=false;resSync();requestAnimationFrame(()=>{if(S.story!==s||S.play)return;if(go)storyFly(s);STT.show()})}/* a frame later: working out the view needs the new layout, and the click has done enough */
 function fmtLL(lat,lng){return `${Math.abs(lat).toFixed(2)}°${lat>=0?'N':'S'} ${Math.abs(lng).toFixed(2)}°${lng>=0?'E':'W'}`}
 /* ---------- country panel: News + Politics ---------- */
 const POS=['far-left','left','centre-left','centre','centre-right','right','far-right'];

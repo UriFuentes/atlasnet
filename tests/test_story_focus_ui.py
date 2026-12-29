@@ -1,4 +1,4 @@
-"""What selecting a news story does to the map: the other stories fade back, its title comes on in a panel (STT), and the camera takes in all its
+"""What selecting a news story does to the map: the other stories fade back, its title comes on in a panel beside it (STT), and the camera takes in all its
 countries (storyView), with the Settings switches for the last two. The stories are made up.
 Needs the local server: python -m http.server 8765 --directory site. Run `-k desktop`, `-k phone` and `-k views` as separate processes.
 SHOTS=<dir> also saves pictures."""
@@ -65,12 +65,15 @@ def pick(pg, id, go=False):
 DIMS = '''()=>Object.fromEntries(__atlas.MK.L.map((m,i)=>[m.s.id,[+__atlas.MK.D[i*4].toFixed(2),m.ri<0?null:+__atlas.MK.RD[m.ri*4].toFixed(2)]]))'''
 
 
+RECT = "()=>{const e=document.querySelector('#stt'),r=e.getBoundingClientRect();return [r.left,r.top,r.right,r.bottom,getComputedStyle(e).pointerEvents]}"
+
+
 def dims(pg, sel):
     """waits for the fade, then checks tag and ripple of every story"""
     want = '''sel=>__atlas.MK.L.every((m,i)=>Math.abs(__atlas.MK.D[i*4]-(!sel||m.s.id===sel?1:__atlas.MK.FADE))<1e-4)'''
     pg.wait_for_function(want, arg=sel, timeout=8000)
     for id, (tag, rip) in pg.evaluate(DIMS).items():
-        assert tag == (1 if not sel or id == sel else .28) and rip in (None, tag), (id, tag, rip)
+        assert tag == (1 if not sel or id == sel else .8) and rip in (None, tag), (id, tag, rip)
 
 
 @pytest.mark.parametrize('kind', ['desktop', 'phone'])
@@ -81,17 +84,19 @@ def test_select(browser, kind):
     assert panel.is_hidden()
     pick(pg, 'riyadh', True)
     dims(pg, 'riyadh')
+    pg.wait_for_function('!__atlas.STT.due')
     assert panel.is_visible() and panel.locator('b').inner_text() == 'Made-up headline about riyadh' and 'Riyadh place' in panel.inner_text()
     # the selected marker is drawn last, on top of the others
     assert pg.evaluate("()=>{const M=__atlas.MK,ix=M.br.geometry.index.array;return M.L[ix[ix.length-1]>>2].s.id}") == 'riyadh'
     if kind == 'desktop':
         op = pg.evaluate("()=>[...document.querySelectorAll('#list .item')].map(e=>[e.classList.contains('on'),+getComputedStyle(e).opacity])")
-        assert len(op) == len(DAY) and all(o == (1 if on else .5) for on, o in op)
+        assert len(op) == len(DAY) and all(o == (1 if on else .8) for on, o in op)
     # it leaves the globe free: no pointer events, and between the panels
-    r = pg.evaluate("()=>{const r=document.querySelector('#stt').getBoundingClientRect();return [r.left,r.top,r.right,r.bottom,getComputedStyle(document.querySelector('#stt')).pointerEvents]}")
+    r = pg.evaluate(RECT)
     lim = pg.evaluate("()=>[innerWidth<=760?0:document.querySelector('#brief').getBoundingClientRect().right,document.querySelector('header').offsetHeight,innerWidth<=760?innerWidth:innerWidth-400,innerWidth<=760?document.querySelector('#side').getBoundingClientRect().top:innerHeight]")
     assert r[0] >= lim[0] and r[1] >= lim[1] and r[2] <= lim[2] and r[3] < innerH(pg) and r[4] == 'none'
     pg.wait_for_timeout(1700)
+    r = pg.evaluate(RECT)
     if os.environ.get('SHOTS'):
         pg.screenshot(path=f"{os.environ['SHOTS']}/focus-{kind}.png")
     # no tag sits under it
@@ -101,7 +106,7 @@ def test_select(browser, kind):
     dims(pg, 'jerusalem')
     assert panel.locator('b').inner_text() == 'Made-up headline about jerusalem'
     s = pg.evaluate('''()=>{const M=__atlas.MK,f=id=>M.L.find(m=>m.s.id===id).s;M.setDim([f('kyiv'),f('gulf')],f('gulf'));const a=['kyiv','gulf','suva','jerusalem'].map(id=>+M.dimOf(f(id)).toFixed(2));M.setDim(null);return a}''')
-    assert s == [.3, 1, .28, 1]
+    assert s == [.3, 1, .8, 1]
     pg.evaluate('()=>__atlas.MK.set(__atlas.MK.L.map(m=>m.s))')
     dims(pg, 'jerusalem')
     pg.evaluate('__atlas.closeSide()')
@@ -109,6 +114,7 @@ def test_select(browser, kind):
     dims(pg, None)
     # whatever takes the story's place takes the panel away
     pick(pg, 'kyiv')
+    pg.wait_for_function('!__atlas.STT.due')
     assert panel.is_visible()
     pg.evaluate("__atlas.openCountry('Peru',false)")
     assert panel.is_hidden()
@@ -120,6 +126,7 @@ def test_select(browser, kind):
     pg.wait_for_timeout(300)
     assert panel.is_hidden()
     pg.evaluate("__atlas.play.exit()")
+    pg.wait_for_function('!__atlas.STT.due')
     assert panel.is_visible()
     assert not pg.errors, pg.errors
     pg.context.close()
@@ -154,6 +161,7 @@ def test_settings(browser, kind):
     pick(pg, 'kyiv')
     assert pg.locator('#stt').is_hidden()
     pg.click('#sttb')
+    pg.wait_for_function('!__atlas.STT.due')
     assert pg.locator('#stt b').inner_text() == 'Made-up headline about kyiv'
     pg.click('#sttb')
     # both are remembered
@@ -172,16 +180,20 @@ def test_power_on(browser, kind):
     pg = boot(browser, kind)
     pg.evaluate("()=>{window.__atlasBoot=''}")
     pick(pg, 'kyiv')
+    pg.wait_for_function('!__atlas.STT.due')  # shown a frame after the click, once its place is known
     assert pg.evaluate("()=>__atlas.boot.on&&!!document.querySelector('#bootfx i')&&CSS.highlights.has('boottype')")
     pick(pg, 'riyadh')
+    pg.wait_for_function('!__atlas.STT.due')
     assert pg.evaluate("()=>__atlas.boot.on&&document.querySelectorAll('#bootfx').length") == 1
     pg.wait_for_function("()=>!__atlas.boot.on", timeout=15000)
     assert pg.evaluate("()=>[!!document.querySelector('#bootfx'),CSS.highlights.has('boottype'),getComputedStyle(document.querySelector('#stt')).opacity]") == [False, False, '1']
     pick(pg, 'gulf')
+    pg.wait_for_function('!__atlas.STT.due')
     pg.evaluate('__atlas.closeSide()')  # closed while it still types
     assert pg.evaluate("()=>[__atlas.boot.on,!!document.querySelector('#bootfx')]") == [False, False]
     pg.emulate_media(reduced_motion='reduce')
     pick(pg, 'gulf')
+    pg.wait_for_function('!__atlas.STT.due')
     assert pg.evaluate("()=>[__atlas.boot.on,!!document.querySelector('#bootfx')]") == [True, False]
     assert pg.evaluate("()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r([...__atlas.MK.D].filter(v=>v===1).length))))") == 4
     assert not pg.errors, pg.errors
@@ -191,7 +203,7 @@ def test_power_on(browser, kind):
 SEEN = '''async([id])=>{const A=__atlas,s=A.S.news.days[0].stories.find(s=>s.id===id),v=A.storyView(s);if(!v)return null;
   A.world.pointOfView({lat:v.lat,lng:v.lng,altitude:v.altitude},0);await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));/* the camera turns on the next frame */
   const cam=A.world.camera(),o=cam.position,ph=innerWidth<=760,
-   box=e=>document.querySelector(e).getBoundingClientRect(),L=ph?0:box('#brief').right,R=ph?innerWidth:innerWidth-412,T=box('#stt').bottom,B=ph?box('#side').top:box('footer').top;
+   box=e=>document.querySelector(e).getBoundingClientRect(),L=ph?0:box('#brief').right,R=ph?innerWidth:innerWidth-412,T=box('header').bottom+document.querySelector('#stt').offsetHeight,/* a strip as high as the title panel stays free, so there is room for it */B=ph?box('#side').top:box('footer').top;
   /* the points it used are [cos lat cos lng, cos lat sin lng, sin lat]; the scene has y up */
   const at=([a,b,c])=>{const lat=Math.asin(c)*180/Math.PI,lng=Math.atan2(b,a)*180/Math.PI,q=A.MK.ll(lat,lng,100),n=[o.x-q[0],o.y-q[1],o.z-q[2]],front=q[0]*n[0]+q[1]*n[1]+q[2]*n[2]>0,p=A.world.getScreenCoords(lat,lng,0);
    return front&&p.x>L&&p.x<R&&p.y>T&&p.y<B};
@@ -217,5 +229,60 @@ def test_views(browser, kind):
     # no country to show: the view of before
     pick(pg, 'sea', True)
     pg.wait_for_function("()=>{const p=__atlas.world.pointOfView();return Math.abs(p.lat)<.3&&Math.abs(p.lng+150)<.3&&Math.abs(p.altitude-1.5)<.02}", timeout=8000)
+    assert not pg.errors, pg.errors
+    pg.context.close()
+
+
+# the panel's box, the free map, the story's location on the page, and the story's countries whose middle the panel covers
+PLACE = '''()=>{const A=__atlas,T=A.STT,s=T.s,r=document.querySelector('#stt').getBoundingClientRect(),at=T.view(A.world.pointOfView()),l=T.loc(at),
+  R=T.room(),x0=r.left,y0=r.top,x1=r.right,y1=r.bottom;
+  return {box:[x0,y0,x1,y1],free:x0>=R[0]-1&&y0>=R[1]-1&&x1<=R[2]+1&&y1<=R[3]+1,loc:l,gap:Math.hypot(Math.max(x0-l[0],0,l[0]-x1),Math.max(y0-l[1],0,l[1]-y1)),
+   hides:s.countries.filter(n=>{const p=at(A.landPts(A.S.byName[n]).c);return p[2]&&p[0]>x0&&p[0]<x1&&p[1]>y0&&p[1]<y1}),over:T.B.filter(b=>b[0]<x1&&b[2]>x0&&b[1]<y1&&b[3]>y0).length}}'''
+
+
+@pytest.mark.parametrize('kind', ['desktop', 'phone'])
+def test_panel_place(browser, kind):
+    """the title panel stands by the story, off its countries; it follows the globe and never leaves the free map"""
+    pg = boot(browser, kind)
+    pick(pg, 'riyadh', True)
+    pg.wait_for_function('!__atlas.STT.due')
+    first = pg.evaluate(PLACE)['box']
+    pg.wait_for_timeout(700)
+    assert pg.evaluate(PLACE)['box'] == first  # already at its final place while the camera flies
+    pg.wait_for_timeout(1700)
+    # its idea of the story's location matches where the page draws the marker
+    d = pg.evaluate("()=>{const A=__atlas,T=A.STT,a=T.loc(T.view(A.world.pointOfView())),b=A.MK.scr(A.MK.L.find(m=>m.s===T.s));return Math.hypot(a[0]-b[0],a[1]-b[1])}")
+    assert d < 3
+    for id in ['riyadh', 'kyiv', 'gulf', 'brussels', 'jerusalem', 'suva', 'sea', 'orbit']:
+        if id != 'riyadh':
+            pick(pg, id)
+            pg.evaluate("()=>{const v=__atlas.storyView(__atlas.S.story);if(v)__atlas.world.pointOfView(v,0)}")
+            pg.wait_for_timeout(1000)
+        r = pg.evaluate(PLACE)
+        assert r['free'] and not r['hides'] and not r['over'] and 20 < r['gap'] < 340, (id, r)
+    # turned: it moves along, also when the location is behind the globe or out of view
+    pick(pg, 'jerusalem')
+    seen = set()
+    for lat, lng, alt in [(31, 35, 1.5), (31, 5, 1.5), (31, 65, 1.5), (0, 35, 1.5), (31, -145, 1.5), (31, 80, .4), (-20, 35, .4)]:
+        pg.evaluate('([lat,lng,altitude])=>__atlas.world.pointOfView({lat,lng,altitude},0)', [lat, lng, alt])
+        pg.wait_for_timeout(900)
+        r = pg.evaluate(PLACE)
+        assert r['free'] and not r['over'], (lat, lng, alt, r)
+        seen.add(tuple(round(v / 20) for v in r['box'][:2]))
+    assert len(seen) >= (3 if kind == 'phone' else 5), seen
+    # a small turn moves it by the same distance
+    pg.evaluate('()=>__atlas.world.pointOfView({lat:31,lng:35,altitude:1.5},0)')
+    pg.wait_for_timeout(900)
+    a = pg.evaluate(PLACE)
+    pg.evaluate('()=>__atlas.world.pointOfView({lat:34,lng:35,altitude:1.5},0)')
+    pg.wait_for_timeout(900)
+    b = pg.evaluate(PLACE)
+    assert abs((b['box'][1] - a['box'][1]) - (b['loc'][1] - a['loc'][1])) < 2, (a, b)
+    if kind == 'phone':  # the sheet pulled up: still above it
+        pg.evaluate('()=>__atlas.STT&&(document.querySelector("#grab").focus(),0)')
+        for _ in range(3):
+            pg.keyboard.press('ArrowUp')
+        pg.wait_for_timeout(900)
+        assert pg.evaluate(PLACE)['free']
     assert not pg.errors, pg.errors
     pg.context.close()
