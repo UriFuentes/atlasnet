@@ -282,8 +282,7 @@ body.res #count{opacity:.4}body.res .elg{background:rgba(8,11,15,.88)}.rescap{ma
 #stt{position:fixed;top:0;left:0;width:max-content;will-change:transform;max-width:min(460px,calc(100vw - var(--left) - var(--right) - 48px));z-index:13;padding:11px 14px 13px;background:rgba(8,11,15,.92);border:1px solid var(--line);border-radius:10px;pointer-events:none}
 #stt[hidden],body:is(.eln,.cmp,.play) #stt{display:none}
 .sttm{display:flex;flex-wrap:wrap;gap:2px 12px;margin-bottom:6px;font:11px/1.5 "IBM Plex Mono",monospace;color:var(--dim)}#stt b{display:block;font-size:19px;line-height:1.26;font-weight:600;text-wrap:balance}
-@media (max-width:980px){#stt{display:none}}/* no map left between the two panels */
-@media (max-width:760px){#stt{display:block;max-width:calc(100vw - 16px);padding:8px 12px 10px}.sttm{margin-bottom:3px}#stt b{font-size:15px}}
+@media (max-width:980px){#stt{display:none}}/* no map left between the two panels; never on phones */
 /* the list steps back behind the selected story */
 #list:has(>.item.on[data-id])>.item:not(.on):not(:hover):not(:focus-visible){opacity:.8}
 /* trade panel (RPIE): a country's exports or imports of the commodity by partner */
@@ -533,7 +532,7 @@ body.play :is(header,footer,#brief,.legend,#cmptray){transition:opacity .35s,vis
     <label><input type="radio" name="selanim" value="2" checked> Wide dot field</label>
     <label><input type="radio" name="selanim" value="1"> Small dot field</label>
     <label><input type="radio" name="selanim" value="3"> Scanning dots</label></div>
-   <div class="srow h"><span>Story title on the map</span><button class="btn" id="sttb" aria-label="Story title on the map" aria-pressed="true">ON</button></div>
+   <div class="srow h" id="setstt"><span>Story title on the map</span><button class="btn" id="sttb" aria-label="Story title on the map" aria-pressed="true">ON</button></div>
    <div class="srow h"><span>Zoom to a story's countries</span><button class="btn" id="stzb" aria-label="Zoom to a story's countries" aria-pressed="true">ON</button></div>
    <div class="srow" id="settag"><div class="tagsr"><label for="tagspeed">Name tag speed (temporary)</label><output id="tagspeedv" for="tagspeed"></output></div>
     <input type="range" id="tagspeed" min="0.25" max="3" step="0.05"><button class="btn" id="tagreplay">Replay on the selected country</button></div>
@@ -654,7 +653,7 @@ function briefW(){return S.cmp.open||S.eln?0:($('#brief').offsetWidth||0)+12}
    location, off the story's countries, arcs and the other markers, clear of the legend and the like; it changes sides only for a clearly better one
    and glides there. While the camera flies to a story, and while the title types, it already stands where it will end up. */
 const STT={on:true,zoom:true,s:null,due:false,cam:null,till:0,hold:false,o:[0,0],q:null,d:[0,0],t0:0,p:null,last:0,w:0,h:0,R:null,B:[],
- sync(){const E=$('#stt'),s=STT.on&&S.story&&!S.play&&!S.eln&&!S.cmp.open?S.story:null;if(s===STT.s)return;STT.s=s;MKS.last=0;
+ sync(){const E=$('#stt'),s=STT.on&&!mobile()&&S.story&&!S.play&&!S.eln&&!S.cmp.open?S.story:null;if(s===STT.s)return;STT.s=s;MKS.last=0;
   if(!s){STT.due=false;if(BOOT.on&&BOOT.el===E)BOOT.finish();E.hidden=true;return}
   const c=CATS[s.cat];E.innerHTML=`<div class="sttm"><span class="cat" style="--c:${c.c}" data-pop><i></i>${esc(c.n)}</span><span data-pop>${esc(s.place)}</span></div><b data-pop>${esc(s.headline)}</b>`;
   E.style.visibility='hidden';E.hidden=false;STT.due=true;STT.cam=null;requestAnimationFrame(()=>requestAnimationFrame(STT.show))},/* openStory shows it a frame earlier, once it knows where the camera goes */
@@ -3198,7 +3197,7 @@ MKS.init();
 /* settings popup (gear): sound effects, and whether the plain wheel or Shift+wheel cycles a stack (atlas-stackwheel) */
 try{S.wheel=localStorage.getItem('atlas-stackwheel')==='shift'?'shift':'wheel'}catch(e){S.wheel='wheel'}
 document.querySelector(`input[name=stackwheel][value=${S.wheel}]`).checked=true;
-function setOpen(on){$('#settings').hidden=!on;$('#gear').setAttribute('aria-expanded',on);if(on){$('#setwheel').hidden=mobile()||matchMedia('(hover: none)').matches;$('#tagreplay').disabled=!S.tagEl||!TAG.shown(S.tagEl)}}/* no wheel on phones and touch-only tablets */
+function setOpen(on){$('#settings').hidden=!on;$('#gear').setAttribute('aria-expanded',on);if(on){$('#setwheel').hidden=mobile()||matchMedia('(hover: none)').matches;$('#setstt').hidden=mobile();$('#tagreplay').disabled=!S.tagEl||!TAG.shown(S.tagEl)}}/* no wheel on phones and touch-only tablets */
 $('#gear').addEventListener('click',()=>{setOpen($('#settings').hidden);blip(820,.04)});
 addEventListener('pointerdown',e=>{if(!$('#settings').hidden&&!e.target.closest('#settings,#gear'))setOpen(false)},{passive:true});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#settings').hidden)setOpen(false)});

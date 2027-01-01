@@ -76,7 +76,7 @@ def dims(pg, sel):
         assert tag == (1 if not sel or id == sel else .8) and rip in (None, tag), (id, tag, rip)
 
 
-@pytest.mark.parametrize('kind', ['desktop', 'phone'])
+@pytest.mark.parametrize('kind', ['desktop'])
 def test_select(browser, kind):
     pg = boot(browser, kind)
     panel = pg.locator('#stt')
@@ -136,7 +136,27 @@ def innerH(pg):
     return pg.viewport_size['height'] * (.62 if pg.viewport_size['width'] <= 760 else 1)
 
 
-@pytest.mark.parametrize('kind', ['desktop', 'phone'])
+def test_phone_no_title(browser):
+    """phones never show the title panel, whatever the saved setting; the rest of the story focus still works"""
+    pg = boot(browser, 'phone', storage=[('atlas-storytitle', 'on')])
+    panel = pg.locator('#stt')
+    for id in ['riyadh', 'kyiv']:
+        pick(pg, id, True)
+        dims(pg, id)
+        pg.wait_for_timeout(1700)
+        assert panel.is_hidden() and pg.evaluate('()=>__atlas.STT.s') is None
+        assert pg.locator('#side').is_visible() and 'Made-up headline about ' + id in pg.inner_text('#side')
+    if os.environ.get('SHOTS'):
+        pg.screenshot(path=f"{os.environ['SHOTS']}/focus-phone.png")
+    pg.click('#gear')
+    assert pg.locator('#sttb').is_hidden() and pg.locator('#stzb').is_visible()
+    pg.click('#stzb')  # zoom off: back to the story's own location
+    pg.wait_for_function('()=>Math.abs(__atlas.world.pointOfView().altitude-1.5)<.02', timeout=8000)
+    assert not pg.errors, pg.errors
+    pg.context.close()
+
+
+@pytest.mark.parametrize('kind', ['desktop'])
 def test_settings(browser, kind):
     pg = boot(browser, kind)
     goal = '''([lat,lng,alt])=>{const p=__atlas.world.pointOfView();return Math.abs(p.lat-lat)<.3&&Math.abs(p.lng-lng)<.3&&Math.abs(p.altitude-alt)<.02}'''
@@ -174,7 +194,7 @@ def test_settings(browser, kind):
     pg.context.close()
 
 
-@pytest.mark.parametrize('kind', ['desktop', 'phone'])
+@pytest.mark.parametrize('kind', ['desktop'])
 def test_power_on(browser, kind):
     """the panel comes on like the start screen, a click doesn't cut it short, and it ends clean; with reduced motion it only fades in"""
     pg = boot(browser, kind)
@@ -240,7 +260,7 @@ PLACE = '''()=>{const A=__atlas,T=A.STT,s=T.s,r=document.querySelector('#stt').g
    hides:s.countries.filter(n=>{const p=at(A.landPts(A.S.byName[n]).c);return p[2]&&p[0]>x0&&p[0]<x1&&p[1]>y0&&p[1]<y1}),over:T.B.filter(b=>b[0]<x1&&b[2]>x0&&b[1]<y1&&b[3]>y0).length}}'''
 
 
-@pytest.mark.parametrize('kind', ['desktop', 'phone'])
+@pytest.mark.parametrize('kind', ['desktop'])
 def test_panel_place(browser, kind):
     """the title panel stands by the story, off its countries; it follows the globe and never leaves the free map"""
     pg = boot(browser, kind)
@@ -269,7 +289,7 @@ def test_panel_place(browser, kind):
         r = pg.evaluate(PLACE)
         assert r['free'] and not r['over'], (lat, lng, alt, r)
         seen.add(tuple(round(v / 20) for v in r['box'][:2]))
-    assert len(seen) >= (3 if kind == 'phone' else 5), seen
+    assert len(seen) >= 5, seen
     # a small turn moves it by the same distance
     pg.evaluate('()=>__atlas.world.pointOfView({lat:31,lng:35,altitude:1.5},0)')
     pg.wait_for_timeout(900)
@@ -278,11 +298,5 @@ def test_panel_place(browser, kind):
     pg.wait_for_timeout(900)
     b = pg.evaluate(PLACE)
     assert abs((b['box'][1] - a['box'][1]) - (b['loc'][1] - a['loc'][1])) < 2, (a, b)
-    if kind == 'phone':  # the sheet pulled up: still above it
-        pg.evaluate('()=>__atlas.STT&&(document.querySelector("#grab").focus(),0)')
-        for _ in range(3):
-            pg.keyboard.press('ArrowUp')
-        pg.wait_for_timeout(900)
-        assert pg.evaluate(PLACE)['free']
     assert not pg.errors, pg.errors
     pg.context.close()
